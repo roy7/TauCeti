@@ -253,8 +253,6 @@ theorem exists_continuousMap_comp_faceInclusion (a : Fin (n + 2))
     obtain ⟨y, rfl⟩ := (mem_range_map_succAbove_iff i x).2 hx
     exact ⟨⟨⟨i, hi⟩, y⟩, rfl⟩
   -- A continuous surjection from a compact space onto a Hausdorff space is a quotient map.
-  have : T2Space (StdSimplex ℝ (Fin (n + 2))) :=
-    (isEmbedding_toFun_comp_weights ℝ (Fin (n + 2))).t2Space
   have hq : Topology.IsQuotientMap p := p.continuous.isClosedMap.isQuotientMap p.continuous hsurj
   let G : C(Σ j : {j : Fin (n + 2) // j ≠ a}, StdSimplex ℝ (Fin (n + 1)), X) :=
     ⟨fun s => g s.1.val s.1.property s.2, continuous_sigma fun j => (g j.val j.property).continuous⟩
