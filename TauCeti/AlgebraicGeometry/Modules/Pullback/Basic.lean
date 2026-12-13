@@ -792,10 +792,6 @@ lemma pullback_map_braiding_hom_comp_δ (M N : Y.Modules) :
         (β_ ((pullback f).obj M) ((pullback f).obj N)).hom :=
   SheafOfModules.pullback_map_braiding_hom_comp_δ f.toRingCatSheafHom M N
 
-instance : IsIso (Functor.OplaxMonoidal.η (pullback f)) := by
-  rw [pullback_η]
-  infer_instance
-
 /-- The unit comparison `𝒪_X ⟶ f^* 𝒪_Y` of strong monoidal pullback is the inverse of
 `pullbackObjUnitIso f`. -/
 @[simp]
