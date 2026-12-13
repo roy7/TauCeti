@@ -192,9 +192,6 @@ theorem isNilpotent_ad_of_mem (I : LieIdeal R L) [LieRing.IsNilpotent I] {x : L}
   rw [← haction]
   exact LieModule.isNilpotent_toEnd_of_isNilpotent R (↥I) L xI
 
-instance isNilpotentBot : LieRing.IsNilpotent (⊥ : LieIdeal R L) :=
-  (isNilpotent_iff_exists_lcs_eq_bot _).2 ⟨1, by simp⟩
-
 /-- The series of a supremum of two ideals is caught between the series of the two summands: after
 `n` steps every summand of the bound has spent `i` steps inside `I` and `n - i` steps inside `J`.
 This is the combinatorial heart of `LieIdeal.isNilpotentSup`. -/
@@ -289,7 +286,7 @@ instance nilradicalIsNilpotent [IsNoetherian R L] : LieRing.IsNilpotent (nilradi
   have hwf := LieSubmodule.wellFoundedGT_of_noetherian R L L
   rw [← isSupClosedCompact_iff_wellFoundedGT] at hwf
   refine hwf { I : LieIdeal R L | LieRing.IsNilpotent I } ⟨⊥, ?_⟩ fun I hI J hJ ↦ ?_
-  · exact LieIdeal.isNilpotentBot
+  · exact inferInstance
   · rw [Set.mem_ofPred_eq] at hI hJ ⊢
     exact LieIdeal.isNilpotentSup I J
 
@@ -380,7 +377,7 @@ theorem exists_isNilpotent_ideal_of_mem_nilradical {n : L} (hn : n ∈ nilradica
     rintro _ ⟨I, hI, rfl⟩ _ ⟨J, hJ, rfl⟩
     exact ⟨LieSubmodule.toSubmodule (I ⊔ J), ⟨I ⊔ J, LieIdeal.isNilpotentSup I J, rfl⟩,
       sup_le_iff.mp le_rfl⟩
-  have hne : S.Nonempty := ⟨_, ⊥, LieIdeal.isNilpotentBot, rfl⟩
+  have hne : S.Nonempty := ⟨_, ⊥, inferInstance, rfl⟩
   obtain ⟨_, ⟨J, hJ, rfl⟩, hnJ⟩ := (Submodule.mem_sSup_of_directed hne hdir).mp hn'
   exact ⟨J, hJ, hnJ⟩
 
