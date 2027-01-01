@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.SuccessorArray
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 public import Mathlib.Dynamics.BirkhoffSum.NormedSpace
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import TauCeti.Probability.Process.PathLaw.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Occupation counts and finite shifts

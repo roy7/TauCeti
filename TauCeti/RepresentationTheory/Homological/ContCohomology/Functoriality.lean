@@ -8,8 +8,9 @@ module
 public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Continuous.Restriction
 public import TauCeti.RepresentationTheory.Continuous.Invariants
-public import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction, inflation and coefficient maps in continuous cohomology

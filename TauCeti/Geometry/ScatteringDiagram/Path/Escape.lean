@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Consistency
-public import TauCeti.Analysis.Convex.Polyhedron.Escape
+import TauCeti.Analysis.Convex.Polyhedron.Escape
 import TauCeti.Analysis.Convex.Topology
+import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.LinearAlgebra.AffineSpace.Transverse
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
+public import TauCeti.Analysis.Convex.Recession.Basic
 
 /-!
 # Trivial transport for walls escaping in a common direction

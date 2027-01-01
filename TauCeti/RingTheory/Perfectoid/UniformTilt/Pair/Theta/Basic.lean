@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Pair.Basic
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Theta
 public import TauCeti.RingTheory.WittVector.MapEquiv
+import TauCeti.RingTheory.Huber.Pair.Complete
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fontaine's map of a Huber pair

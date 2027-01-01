@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Data.Fin.Basic
 public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
-public import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.GroupTheory.Coxeter.Restriction
 public import TauCeti.GroupTheory.Perm.Coxeter
 public import TauCeti.GroupTheory.Perm.FiberSubgroup
 public import TauCeti.GroupTheory.Perm.SumCongr
@@ -15,6 +15,9 @@ import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Order.Fin.Basic
 import TauCeti.Data.Fin.PrefixCount.CutPairs
 import TauCeti.Data.Fin.Shuffle
+import TauCeti.GroupTheory.Coxeter.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Standard parabolic subgroups of `S_n`: two blocks and the level sets of a monotone function

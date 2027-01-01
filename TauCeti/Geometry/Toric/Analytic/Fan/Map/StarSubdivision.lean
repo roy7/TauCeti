@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Equiv
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Subdivision
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Subfan
-public import TauCeti.Geometry.Toric.Analytic.Fan.Subfan.Holomorphic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Equiv
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Subdivision
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Subfan
+import TauCeti.Geometry.Toric.Analytic.Fan.Subfan.Holomorphic
+import TauCeti.Geometry.Toric.Analytic.Fan.Subfan.Orbit
+public import TauCeti.Geometry.Toric.Algebraic.Fan.StarSubdivision
+public import TauCeti.Geometry.Toric.Analytic.Fan.Boundary.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # The blow-down of a star subdivision away from the exceptional divisor

@@ -15,6 +15,7 @@ import TauCeti.Algebra.BigOperators.Finset.Powerset
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Distributions.Uniform.Finite.Inclusion
 import TauCeti.Probability.PopulationSampling.Reindex
+import TauCeti.Probability.Distributions.Uniform.Permutation
 
 /-!
 # The design and moments of simple random sampling without replacement

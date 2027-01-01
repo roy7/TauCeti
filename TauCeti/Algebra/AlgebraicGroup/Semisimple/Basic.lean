@@ -5,9 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Radical.Basic
+import TauCeti.Algebra.AlgebraicGroup.Radical.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # Semisimple affine groups

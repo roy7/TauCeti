@@ -9,6 +9,7 @@ public import Mathlib.Topology.MetricSpace.Lipschitz
 public import TauCeti.Analysis.PDE.HopfLax.Basic
 import TauCeti.Analysis.Convex.Superlinear
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Hopf–Lax formula for Lipschitz initial data

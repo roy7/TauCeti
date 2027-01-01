@@ -6,16 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Comma
-public import TauCeti.CategoryTheory.Idempotents.FunctorExtension
+import TauCeti.CategoryTheory.Idempotents.FunctorExtension
 public import TauCeti.CategoryTheory.Linear.Karoubi
 public import TauCeti.CategoryTheory.Linear.Mat
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.CategoryTheory.ObjectProperty.Presented
-public import TauCeti.CategoryTheory.Preadditive.Mat.Karoubi
+import TauCeti.CategoryTheory.Preadditive.Mat.Karoubi
 public import TauCeti.CategoryTheory.Preadditive.ModCat.FiniteFree
-public import TauCeti.CategoryTheory.Preadditive.Projective.FiniteProducts
+import TauCeti.CategoryTheory.Preadditive.Projective.FiniteProducts
 import TauCeti.CategoryTheory.Idempotents.Karoubi
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Finitely generated projectives over a preadditive category

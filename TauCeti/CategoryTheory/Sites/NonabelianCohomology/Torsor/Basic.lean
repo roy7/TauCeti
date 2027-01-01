@@ -15,8 +15,8 @@ public import Mathlib.CategoryTheory.Sites.CoversTop.Basic
 public import Mathlib.CategoryTheory.Sites.LocalProperties
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
 public import Mathlib.CategoryTheory.Skeletal
-public import TauCeti.CategoryTheory.Limits.Types.Sections
-public import TauCeti.CategoryTheory.Sites.CoversTop
+import TauCeti.CategoryTheory.Limits.Types.Sections
+import TauCeti.CategoryTheory.Sites.CoversTop
 import TauCeti.CategoryTheory.Sites.Limits
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf
 import TauCeti.GroupTheory.GroupAction.Free

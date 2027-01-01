@@ -5,9 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Distortion
-public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.Distortion
+import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Distance
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+public import TauCeti.Geometry.RicciFlow.ShrinkingCylinder.Basic
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Topology.Sets.Opens.Prod
 
 /-!
 # Intrinsic distances in round neck coordinates

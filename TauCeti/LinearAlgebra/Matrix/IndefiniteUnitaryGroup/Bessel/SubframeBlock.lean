@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
 import TauCeti.Logic.Function.Extend
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The block of the frame products at a subframe

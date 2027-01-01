@@ -7,9 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.TensorFiltration
 public import TauCeti.Algebra.AlgebraicGroup.Connected.Comultiplication
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Comparison
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Comparison
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.WeightFiltration
 import TauCeti.Data.Set.Function
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Filtrations of representations and the identity component

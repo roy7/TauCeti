@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Topology
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Topology
 public import TauCeti.AlgebraicGeometry.Stack.Algebraic
 public import TauCeti.AlgebraicGeometry.Stack.Immersion
 public import TauCeti.AlgebraicGeometry.Stack.PointSet.OfHom
 import TauCeti.AlgebraicGeometry.Stack.PointSet.FiberProduct
 import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
 
 /-!
 # The topological space of an algebraic stack

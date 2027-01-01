@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Defs
-public import TauCeti.Data.ZMod.Units
+import TauCeti.Data.ZMod.Units
 import TauCeti.Data.ZMod.MulCastHom
 
 /-!

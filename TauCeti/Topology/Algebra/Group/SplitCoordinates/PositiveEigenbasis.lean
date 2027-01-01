@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Algebra.Unipotent
 public import TauCeti.LinearAlgebra.Eigenspace.PositiveEigenbasis
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
-public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Contracting
+import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+import TauCeti.Topology.Algebra.Group.SplitCoordinates.Contracting
 import TauCeti.LinearAlgebra.Basis.Diagonal
+public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Basic
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.ContractingSubgroup
 
 /-!
 # Split coordinates for a diagonal conjugation action

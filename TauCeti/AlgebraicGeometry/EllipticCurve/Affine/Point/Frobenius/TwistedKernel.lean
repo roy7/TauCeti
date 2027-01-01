@@ -7,9 +7,12 @@ module
 
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Frobenius.Fixed
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapEquiv
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Frobenius.Fixed
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapEquiv
 import TauCeti.Algebra.CharP.Lemmas
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The twisted Frobenius kernel of a Weierstrass curve over a finite field

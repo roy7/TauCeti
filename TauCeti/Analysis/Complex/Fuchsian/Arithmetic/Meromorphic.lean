@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Descend
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.Extension
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
 import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Modular functions from invariant functions on the upper half-plane

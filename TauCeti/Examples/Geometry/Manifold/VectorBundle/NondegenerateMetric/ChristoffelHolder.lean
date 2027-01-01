@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Geometry.Manifold.VectorBundle.NondegenerateMetric.Holder
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Holder
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Holder
 import TauCeti.Analysis.SpecialFunctions.Pow.Holder
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Within
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Christoffel symbols of a metric of class `C^{1,α}`: checks

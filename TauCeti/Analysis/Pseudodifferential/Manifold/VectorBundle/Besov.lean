@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Besov
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartPatching
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Besov
+import TauCeti.Analysis.Pseudodifferential.Besov
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartPatching
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Besov
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LocalizedChangeOfVariables
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.LittleBesov
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hölder–Zygmund and Besov estimates for pseudodifferential operators between vector bundles

@@ -7,11 +7,17 @@ module
 
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Completeness
+import TauCeti.RepresentationTheory.Symmetric.Specht.Completeness
 import TauCeti.RepresentationTheory.BaseChange.NoetherDeuring
 import TauCeti.RepresentationTheory.CharacterTable.Independence
 import TauCeti.RepresentationTheory.Irreducible.Absolute.BaseChange
 import TauCeti.RepresentationTheory.Symmetric.Specht.AbsoluteIrreducibility
+import TauCeti.RepresentationTheory.CharacterTable.SimpleModuleCount
+import TauCeti.RepresentationTheory.Symmetric.Specht.Distinctness
+import TauCeti.RepresentationTheory.Symmetric.Specht.StandardBasis
+public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The complex Specht modules classify the irreducible complex representations of `Sₙ`

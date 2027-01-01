@@ -19,6 +19,7 @@ import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Periods
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Addition
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Periodicity
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
+import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Quadratic
 
 /-!
 # Jacobi's zeta and epsilon functions

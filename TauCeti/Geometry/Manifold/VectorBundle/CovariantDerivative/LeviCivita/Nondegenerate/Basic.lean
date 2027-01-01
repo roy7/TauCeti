@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Pairing
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Pairing
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 
 /-!

@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Corr
 import TauCeti.GroupTheory.PGroup.Basic
 import TauCeti.RepresentationTheory.CharacterTable.External.Cyclic
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.LinearCharacter
+import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Glauberman's restriction formulas for cyclic acting groups

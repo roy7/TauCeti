@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Basic
-public import TauCeti.MeasureTheory.Group.Convolution.Support
-public import TauCeti.MeasureTheory.Integral.Bochner.Set
+import TauCeti.MeasureTheory.Group.Convolution.Support
+import TauCeti.MeasureTheory.Integral.Bochner.Set
 public import Mathlib.MeasureTheory.Group.Integral
 public import Mathlib.MeasureTheory.Integral.Prod
 public import Mathlib.Topology.ContinuousMap.CompactlySupported

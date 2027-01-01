@@ -13,6 +13,8 @@ import Mathlib.Tactic.Module
 import TauCeti.Analysis.Convex.Join
 import TauCeti.Analysis.Convex.Star
 import TauCeti.Geometry.Convex.Cone.FiniteDuality
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Feasible directions of polytopes

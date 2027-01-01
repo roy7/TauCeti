@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Space
-public import TauCeti.Analysis.Normed.Order.PrincipalIdeal.ContinuousMap
+import TauCeti.Analysis.Normed.Order.PrincipalIdeal.ContinuousMap
 public import TauCeti.Topology.ContinuousMap.Complexification
 import TauCeti.Algebra.Order.Module.Lattice
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Order.Lattice.Basic
 import TauCeti.Topology.ContinuousMap.PiLp
+public import TauCeti.Analysis.Normed.Order.PrincipalIdeal
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Complex principal ideals as continuous functions

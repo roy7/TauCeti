@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
 import TauCeti.AlgebraicGeometry.Morphisms.Etale.Stalk
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Descent
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normal crossings divisors

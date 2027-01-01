@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-!
 # Codimension-one minors of a matrix with left and right null vectors

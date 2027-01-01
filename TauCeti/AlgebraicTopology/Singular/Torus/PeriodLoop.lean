@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Torus.Lattice
 public import Mathlib.Analysis.Convex.PathConnected
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Period loops in additive quotients

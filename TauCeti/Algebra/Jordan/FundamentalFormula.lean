@@ -5,10 +5,11 @@ Authors: Bryan Ehrlich
 -/
 module
 
-public import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Jordan.Basic
 public import TauCeti.Algebra.Jordan.Quadratic
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Jordan.Basic
 
 /-!
 # The fundamental formula for the quadratic representation

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
-public import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.RingTheory.Perfectoid.Untilt
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Primitive compatible systems of `p`-power roots of unity in a tilt

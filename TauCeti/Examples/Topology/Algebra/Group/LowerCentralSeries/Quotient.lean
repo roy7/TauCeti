@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Quotient
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Heisenberg
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Class-two quotients of `ℤ_p²` and of the Heisenberg group over `ℤ_p`

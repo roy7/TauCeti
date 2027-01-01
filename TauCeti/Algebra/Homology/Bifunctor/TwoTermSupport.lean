@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 public import TauCeti.Algebra.Homology.Bifunctor.Basic
-public import TauCeti.Algebra.Homology.Bifunctor.Single
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.Algebra.Homology.ShortComplex.Splitting
+import TauCeti.Algebra.Homology.Bifunctor.Single
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.Splitting
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import TauCeti.Algebra.Homology.Bifunctor.Support
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Two-term support sequences under cochain bifunctor totalization

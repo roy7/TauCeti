@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Inclusion
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Zygmund
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Zygmund
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.BesselPotential
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Besov.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.ContMDiffSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
 import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Zygmund
+public import TauCeti.Geometry.Manifold.VectorBundle.Holder.BundleDistribution
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hölder embeddings of the spaces `H^{s,p}` and `B^s_{p,q}` of sections

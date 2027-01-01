@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Comparison
-public import TauCeti.RepresentationTheory.Tensor.Induction.Diagonal
+import TauCeti.RepresentationTheory.Tensor.Induction.Diagonal
 public import TauCeti.RepresentationTheory.Tensor.Induction.Smooth
 public import TauCeti.LinearAlgebra.PiTensorProduct.Decomposition
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.CoboundaryShift
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+import Mathlib.Topology.Algebra.Group.Torsor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tensor induction of the total coinduced resolution

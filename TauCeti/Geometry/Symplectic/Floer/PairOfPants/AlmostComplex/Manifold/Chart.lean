@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Chart
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The capped and pair-of-pants structures in the charts of a manifold

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
-public import TauCeti.Analysis.PDE.Schrodinger.FreeHamiltonian.FormDomain
+import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+import TauCeti.Analysis.PDE.Schrodinger.FreeHamiltonian.FormDomain
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DerivNorm
+public import TauCeti.Analysis.PDE.Schrodinger.FreeHamiltonian.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.SquareRoot.Basic
 
 /-!
 # A check for the form of the free Hamiltonian

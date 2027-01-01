@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Iterate.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Iterate.Basic
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.RingTheory.Huber.LocalizationTopology.Trivial
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SheafyRing
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Strongly sheafy Huber rings

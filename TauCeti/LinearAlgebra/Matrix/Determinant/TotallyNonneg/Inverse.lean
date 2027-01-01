@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
+import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg
 
 /-!
 # The checkerboard sign pattern of the inverse of a totally nonnegative matrix

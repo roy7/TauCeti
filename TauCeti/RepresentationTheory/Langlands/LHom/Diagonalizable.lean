@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Automorphism
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CrossedCocycle
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CrossedCocycle
 public import TauCeti.RepresentationTheory.Langlands.LHom.Admissible
 public import TauCeti.RepresentationTheory.Langlands.LHom.Commutative
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Functoriality
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # L-homomorphisms between diagonalizable groups

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedPareto.Cdf
-public import TauCeti.Probability.Distributions.Exponential.Quantile
+import TauCeti.Probability.Distributions.GeneralizedPareto.Cdf
+import TauCeti.Probability.Distributions.Exponential.Quantile
 import TauCeti.Probability.Quantile.Map
+public import TauCeti.Probability.Distributions.GeneralizedPareto.Basic
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Quantiles of generalized Pareto laws

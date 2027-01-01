@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.ExteriorPower.ExtensionFiltration
 public import TauCeti.RingTheory.DeRham.Pullback
 import TauCeti.LinearAlgebra.Quotient.Map
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # The Koszul filtration of the de Rham complex of a tower

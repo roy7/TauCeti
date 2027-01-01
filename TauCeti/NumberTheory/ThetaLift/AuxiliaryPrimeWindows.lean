@@ -9,6 +9,7 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Logarithmic prime windows for cyclic hosts

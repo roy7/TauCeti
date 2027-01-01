@@ -7,9 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
 public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
-public import TauCeti.NumberTheory.Height.Arakelov.BombieriVaaler
-public import TauCeti.NumberTheory.Height.Arakelov.Comparison
-public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
+import TauCeti.NumberTheory.Height.Arakelov.BombieriVaaler
+import TauCeti.NumberTheory.Height.Arakelov.Comparison
+import TauCeti.NumberTheory.Height.Arakelov.Subspace.Covolume
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.PlaceDecomposition
 
 import TauCeti.LinearAlgebra.LinearIndependent.Extraction.Estimates
@@ -18,6 +18,10 @@ import TauCeti.MeasureTheory.Measure.Haar.Cube
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.NumberTheory.GeometryOfNumbers.MinkowskiSecond
+public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
+public import TauCeti.NumberTheory.Height.ProjectiveTuple
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
 
 /-!
 # Kernel bases and subspace bases of bounded height over number fields

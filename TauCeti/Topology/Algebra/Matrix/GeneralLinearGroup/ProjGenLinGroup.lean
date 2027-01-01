@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Subgroup
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.GLPos.Basic
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+public import Mathlib.Topology.Instances.Sign
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.Group.Quotient
 
 /-!
 # The quotient topology on the projective general linear group

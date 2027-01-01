@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.GeodesicEdges
+import TauCeti.GroupTheory.FreeGroup.GeodesicEdges
 public import TauCeti.GroupTheory.HaagerupProperty.Basic
 import TauCeti.Data.List.Finite
 import TauCeti.GroupTheory.HaagerupProperty.DirectedUnion
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Free groups have the Haagerup property

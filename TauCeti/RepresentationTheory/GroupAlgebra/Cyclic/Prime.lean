@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
-public import TauCeti.RepresentationTheory.GroupAlgebra.Average
-public import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.RepresentationTheory.GroupAlgebra.Average
+import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The rational group algebra of a group of prime order

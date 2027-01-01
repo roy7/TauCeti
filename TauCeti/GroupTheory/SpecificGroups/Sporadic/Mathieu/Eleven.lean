@@ -7,10 +7,12 @@ module
 
 public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.Perm.Cycle.Concrete
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
-public import TauCeti.GroupTheory.GroupAction.Simple.Basic
+import TauCeti.GroupTheory.GroupAction.Simple.Basic
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
+import TauCeti.Algebra.Group.Subgroup.Closure
 
 /-!
 # The permutation model of `M₁₁`: its order, simplicity, and the surjection from its presented group

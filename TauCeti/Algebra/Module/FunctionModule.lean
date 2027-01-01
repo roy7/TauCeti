@@ -16,6 +16,7 @@ import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.LinearAlgebra.Quotient.Pi.Generators
 import TauCeti.RingTheory.DiscreteValuationRing.MatlisDual
 import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.MatlisDuality.PrincipalIdealRing
 
 /-!
 # Modules of functions with values in `O ⧸ (p)`

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.Restricted
+import TauCeti.RingTheory.Affinoid.Restricted
 public import Mathlib.RingTheory.TensorProduct.Maps
 
 import TauCeti.RingTheory.Affinoid.QuotientNorm
 import TauCeti.Topology.Algebra.Ring.Ideal
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+public import TauCeti.RingTheory.Affinoid.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The affinoid pushout `A⟨X, Y⟩ ⧸ (I, J)`

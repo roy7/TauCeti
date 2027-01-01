@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UnitDisc.TotallyRealBoundary.Holder
-public import TauCeti.Analysis.Holder.OpenSet.Superposition
+import TauCeti.Analysis.Holder.OpenSet.Superposition
 import Mathlib.Analysis.Calculus.ImplicitContDiff
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nonlinear perturbations of the Cauchy–Riemann equation on the disc

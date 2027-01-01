@@ -7,8 +7,15 @@ module
 
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.NormResidueSymbol
 public import TauCeti.NumberTheory.NumberField.NormResidueSymbol.Basic
-public import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Quadratic
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The quadratic factors in Hilbert's product formula

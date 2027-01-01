@@ -19,6 +19,7 @@ import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Independence
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Joint Gaussianity of independent Gaussian processes

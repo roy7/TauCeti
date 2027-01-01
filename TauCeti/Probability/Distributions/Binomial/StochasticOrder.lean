@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Distributions.Binomial.Basic
-public import TauCeti.Probability.StochasticOrder.Basic
-public import TauCeti.Probability.StochasticOrder.LikelihoodRatio
+import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.StochasticOrder.Basic
+import TauCeti.Probability.StochasticOrder.LikelihoodRatio
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import TauCeti.Data.Nat.Choose.Ratio
 import TauCeti.Probability.Distributions.Binomial.ConvolutionPower
@@ -16,6 +16,10 @@ import TauCeti.Probability.Distributions.Poisson.ConvolutionPower
 import TauCeti.Probability.Distributions.PoissonBinomial.Count
 import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Probability.StochasticOrder.Convolution
+public import TauCeti.Probability.StochasticOrder.HazardRate
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Basic
+public import Mathlib.Probability.Distributions.Binomial
+import TauCeti.Probability.Distributions.Poisson.Basic
 
 /-!
 # Stochastic comparison of binomial laws

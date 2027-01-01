@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.WittChain
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.WittChain
+public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Descending diagonal invariants to isometry classes

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.TwistedCentralizer
+import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Affine groups that represent the `σ`-centralizer functor

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+public import Mathlib.Topology.OpenPartialHomeomorph.Basic
+public import Mathlib.Topology.Algebra.MulAction
 
 /-!
 # Splitting a space along an equivariant map to the acting group

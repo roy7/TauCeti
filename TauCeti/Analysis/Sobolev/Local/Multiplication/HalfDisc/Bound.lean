@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.ImDilation
 public import TauCeti.Analysis.Sobolev.Local.Norm
 import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.Higher
 import TauCeti.Analysis.Sobolev.Local.Reflection.Bound
+import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local bounds for mixed-exponent products on half-discs

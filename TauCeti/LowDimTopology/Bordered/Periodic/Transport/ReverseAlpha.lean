@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.Periodic.Transport
 public import TauCeti.LowDimTopology.Bordered.Reverse.Alpha
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Periodic transports along reversals of `α`-curves, and winding upwards

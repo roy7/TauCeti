@@ -10,6 +10,10 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.OrbitB
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The embedding version of cotangent reduction

@@ -5,15 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Sphere
+import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Sphere
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
-public import TauCeti.Analysis.Fredholm.SemiFredholm
+import TauCeti.Analysis.Fredholm.SemiFredholm
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 import TauCeti.Analysis.Calculus.BumpFunction.LipschitzCutoff
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Fredholm.ContinuousFamily
-import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
 import TauCeti.Geometry.Symplectic.Floer.Linearization.Infinity
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Cokernel
 import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Function.L2Space.InnerSL
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized Floer operator on `W^{1,2}` of the Riemann sphere

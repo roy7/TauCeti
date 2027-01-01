@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Block almost complex structures read in product charts

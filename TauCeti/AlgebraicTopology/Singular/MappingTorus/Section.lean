@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
 public import TauCeti.Topology.MappingTorus.Section
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Wang boundary of the classes swept by a family of sections

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.DifferentialForm
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.DifferentialForm
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Translation
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.HodgeStar
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.HodgeStar
 import TauCeti.Analysis.Calculus.DifferentialForm.HodgeLaplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Translation-invariant forms on the flat torus

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Orientation.ShortExact
-public import TauCeti.LinearAlgebra.Prod
+import TauCeti.LinearAlgebra.Prod
 import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Basis.Exact
 
 /-!
 # Orientations of kernels at a breaking

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Balanced
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Pivotal structures from balanced structures

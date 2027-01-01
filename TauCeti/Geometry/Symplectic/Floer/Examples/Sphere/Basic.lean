@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
+import TauCeti.Geometry.Symplectic.Floer.Cap.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
 public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
 public import TauCeti.Geometry.Symplectic.Floer.Laurent
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.SphericalArea
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
 
 /-!
 # Capped Floer coefficients on the two-sphere

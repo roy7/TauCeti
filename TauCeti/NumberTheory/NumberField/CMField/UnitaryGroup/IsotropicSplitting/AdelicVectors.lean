@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
+import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Composition
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Adelic vectors along an isotropic splitting

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.JordanCurve.Basic
 import TauCeti.Topology.Circle.Arc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Two points cut a Jordan curve into two arcs

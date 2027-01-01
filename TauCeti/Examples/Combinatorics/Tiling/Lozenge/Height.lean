@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Height
-public import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
+import TauCeti.Combinatorics.Tiling.Lozenge.RowTiling
 import Mathlib.Tactic.FinCases
 
 /-!

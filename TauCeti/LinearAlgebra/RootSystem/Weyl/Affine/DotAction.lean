@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The dot action of the affine Weyl group

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
-public import TauCeti.Analysis.Normed.Field.UnitsBall
+import TauCeti.Analysis.Normed.Field.UnitsBall
 import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 import TauCeti.Algebra.Polynomial.Eval.Nonarchimedean
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Eigenvalues of integral matrices over an ultrametric normed field

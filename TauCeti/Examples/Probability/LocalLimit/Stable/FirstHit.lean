@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.Stable.FirstHit
+import TauCeti.Probability.LocalLimit.Stable.FirstHit
 public import TauCeti.Probability.RandomWalk.Simple
 import Mathlib.Probability.CentralLimitTheorem
 import TauCeti.Probability.Distributions.Gaussian.Basic

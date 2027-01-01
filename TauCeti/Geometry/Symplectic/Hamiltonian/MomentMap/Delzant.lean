@@ -5,10 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Vertex
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Lattice
-public import TauCeti.Geometry.Toric.Delzant.VertexCone
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Vertex
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Lattice
+import TauCeti.Geometry.Toric.Delzant.VertexCone
 import TauCeti.Geometry.Toric.Delzant.Interior
+public import TauCeti.Geometry.Toric.Delzant.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The moment polytope of a symplectic toric manifold is Delzant

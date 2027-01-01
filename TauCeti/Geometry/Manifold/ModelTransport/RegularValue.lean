@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
 public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regular points and values under boundaryless model transport

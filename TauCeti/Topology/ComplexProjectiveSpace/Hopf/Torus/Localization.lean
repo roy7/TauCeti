@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
-public import TauCeti.Topology.VectorBundle.Associated.Circle.Cover
+import TauCeti.Topology.VectorBundle.Associated.Circle.Cover
+import TauCeti.Topology.Algebra.GroupAction.CharacterAverage
+public import TauCeti.Topology.FiberBundle.Associated.FiberInclusion
+public import TauCeti.Topology.FiberBundle.Associated.Map
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Nonzero weights kill the equivariant cohomology of a torus space away from its fixed points

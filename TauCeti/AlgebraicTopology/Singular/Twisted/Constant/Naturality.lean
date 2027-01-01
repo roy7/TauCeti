@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # The constant-system comparison for relative singular homology

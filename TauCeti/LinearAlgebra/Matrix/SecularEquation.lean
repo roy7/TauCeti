@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-!
 # The secular equation for rank-one perturbations

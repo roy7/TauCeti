@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Pi
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.PDeriv
 import TauCeti.RingTheory.MvPolynomial.PoincareLemma
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # The Nédélec space and the polynomial de Rham complex

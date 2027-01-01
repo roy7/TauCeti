@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CyclicClass
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CyclicClass
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.NumberTheory.LocalField.Norm.Unramified.Basic
 import TauCeti.NumberTheory.LocalField.Unramified.Maximal
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
 
 /-!
 # The local symbol of two units at a tame exponent

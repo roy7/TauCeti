@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.CubicAlgebra.Basic
-import Mathlib.LinearAlgebra.Transvection.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!

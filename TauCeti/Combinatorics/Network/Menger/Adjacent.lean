@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Menger.Vertex
+import TauCeti.Combinatorics.Network.Menger.Vertex
+public import TauCeti.Combinatorics.Network.MixedCapacity
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Menger's theorem for directed paths between adjacent terminals

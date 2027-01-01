@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.Basic
 public import TauCeti.Geometry.Toric.Delzant.Quotient.FacetLine
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
 import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Stanley–Reisner relations among the facet classes of a Delzant toric manifold

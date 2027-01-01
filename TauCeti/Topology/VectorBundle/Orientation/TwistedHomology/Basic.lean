@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Constant
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Sign
+import TauCeti.AlgebraicTopology.LocalCoefficient.Constant
+import TauCeti.AlgebraicTopology.Singular.Twisted.Sign
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 import TauCeti.RingTheory.Ideal.Quotient.LinearEquiv
+import TauCeti.AlgebraicTopology.Singular.Twisted.Coinvariants
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Zero
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Zeroth homology with coefficients in the orientation local system

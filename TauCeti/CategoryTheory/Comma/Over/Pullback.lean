@@ -10,8 +10,8 @@ public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 public import Mathlib.CategoryTheory.Monoidal.Closed.Basic
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
 public import Mathlib.CategoryTheory.MorphismProperty.Limits
-public import TauCeti.CategoryTheory.Comma.Over
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.EqToHom
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.EqToHom
 import TauCeti.CategoryTheory.Adjunction.Mates
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 

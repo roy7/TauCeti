@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Point.Comap
-public import TauCeti.CategoryTheory.Sites.Point.Monoidal
+import TauCeti.CategoryTheory.Sites.Point.Comap
+import TauCeti.CategoryTheory.Sites.Point.Monoidal
 public import TauCeti.CategoryTheory.Sites.Pullback.Monoidal
+public import Mathlib.CategoryTheory.Sites.Point.Basic
+public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
 
 /-!
 # Pullback of sheaves commutes with tensor products and units on stalks

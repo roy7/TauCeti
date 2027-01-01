@@ -7,6 +7,8 @@ module
 
 public import TauCeti.KnotTheory.Khovanov.Resolution.Edge
 import TauCeti.KnotTheory.Khovanov.Mark
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Reverse saddles and neck cutting

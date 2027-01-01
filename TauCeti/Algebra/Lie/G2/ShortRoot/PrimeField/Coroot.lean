@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Differential
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
-public import TauCeti.Algebra.Lie.Matrix.IntegralCast
+import TauCeti.Algebra.Lie.Matrix.IntegralCast
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Root.Space
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 
 /-!
 # Coroot differentials of the short-root G₂ carrier over 𝔽₃

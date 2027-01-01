@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.GrowthOrder
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.SpecialFunctions.Log.TwoAdd
 
 /-!
 # Logarithmic growth bounds and complex order

@@ -7,6 +7,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.ModularForms.VectorValued.WeakFrame
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A rank-one scalar adjustment

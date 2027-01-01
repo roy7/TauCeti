@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 public import TauCeti.LinearAlgebra.BilinearForm.Complexification
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
+public import TauCeti.Topology.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hermitian metric of the complexification of a Riemannian bundle

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.ScalarShift
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.IdAddComp
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.ScalarShift
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.IdAddComp
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The energy form of a nonnegative elliptic operator on a Hermitian bundle

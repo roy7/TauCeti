@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Weighted
-public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Weighted.Density
+import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Weighted
+import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge.Weighted.Density
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass
 public import TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Lorentz
+public import Mathlib.Algebra.Module.LinearMap.FiniteRange
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Lorentz operator ideals `L^(p,1)`

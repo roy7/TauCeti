@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Snake
+import TauCeti.Analysis.Fredholm.Snake
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ShortExact
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Exact
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.BundleMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Fredholm
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.ShortExact
 public import TauCeti.LinearAlgebra.Determinant.Snake
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Short exact sequences of real Cauchy–Riemann operators

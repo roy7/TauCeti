@@ -10,8 +10,9 @@ public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
 public import TauCeti.Algebra.Homology.DerivedCategory.Homology.Qh
 public import TauCeti.Algebra.Homology.LinearHomComplex.Cohomology
 public import TauCeti.Algebra.Homology.LinearHomComplex.Homotopy
-public import TauCeti.Algebra.Homology.LinearHomComplex.KInjective
-public import TauCeti.Algebra.Homology.LinearHomComplex.KProjective
+import TauCeti.Algebra.Homology.LinearHomComplex.KInjective
+import TauCeti.Algebra.Homology.LinearHomComplex.KProjective
+public import Mathlib.Algebra.Homology.HomotopyCategory.KProjective
 
 /-!
 # The derived Hom complex of unbounded complexes

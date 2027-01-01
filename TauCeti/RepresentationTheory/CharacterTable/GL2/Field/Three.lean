@@ -23,6 +23,8 @@ import Mathlib.Algebra.CharP.CharAndCard
 import Mathlib.FieldTheory.Finite.Extension
 -- Non-public: `(i√2) ^ 2 = -2`, for the values of the cuspidal characters.
 import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.RepresentationTheory.CharacterTable.GL2.CharacterValues
+import TauCeti.RepresentationTheory.CharacterTable.GL2.PrincipalSeries.CharacterValues
 
 /-!
 # The character table of `GL₂(𝔽₃)`

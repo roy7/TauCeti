@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NormNum
 import TauCeti.Analysis.Complex.PowSubstitution
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: the Newton coefficients and exponents of the normal cycle

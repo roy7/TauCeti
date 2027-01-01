@@ -7,13 +7,19 @@ module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.Translate
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Decomposition
 import TauCeti.AlgebraicGeometry.Cohomology.Genus.Family
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RationalPoint
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Nonspecial.DisjointSections
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Picard scheme of a smooth proper curve over a separably closed field

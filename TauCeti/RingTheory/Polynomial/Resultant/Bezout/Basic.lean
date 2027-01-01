@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Polynomial.Bivariate
 public import Mathlib.RingTheory.Polynomial.Resultant.Basic
-public import TauCeti.Algebra.Polynomial.DivX
+import TauCeti.Algebra.Polynomial.DivX
 import Mathlib.LinearAlgebra.Matrix.Block
 import TauCeti.GroupTheory.Perm.Inversion
 import TauCeti.RingTheory.Polynomial.Resultant.Basic

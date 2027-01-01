@@ -10,9 +10,10 @@ public import Mathlib.RingTheory.Idempotents
 public import Mathlib.RingTheory.Jacobson.Radical
 import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 import TauCeti.Analysis.Complex.Germ.Idempotent
-import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic
+public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Basic
 import TauCeti.RingTheory.Idempotents.Lifting.Jacobson
 import TauCeti.RingTheory.Jacobson.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Lifting idempotents modulo the Jacobson radical of a Banach algebra

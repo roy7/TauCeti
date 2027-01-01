@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.BaseChange.Dual
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Checks for base change of duals of hermitian vector bundles

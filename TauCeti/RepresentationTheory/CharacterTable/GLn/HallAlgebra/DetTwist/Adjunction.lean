@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.DetTwi
 
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Determinant twisting, cuspidality, and Hall-algebra adjunction

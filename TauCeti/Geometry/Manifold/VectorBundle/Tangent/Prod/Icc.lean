@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Icc
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import Mathlib.Geometry.Manifold.Instances.Real
 
 /-!
 # The differential of the inclusion of a product with an interval

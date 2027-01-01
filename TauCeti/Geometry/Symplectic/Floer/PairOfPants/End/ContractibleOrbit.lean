@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Monotone.Orbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Linearized.Reverse
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Contractible orbits read in the positive end charts of the pair of pants

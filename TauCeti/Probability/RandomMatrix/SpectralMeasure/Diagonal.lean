@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Diagonal
-public import TauCeti.Probability.StrongLaw
+import TauCeti.Analysis.Matrix.SpectralMeasure.Diagonal
+import TauCeti.Probability.StrongLaw
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+public import Mathlib.Probability.IdentDistrib
+public import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Removing the diagonal of a random matrix

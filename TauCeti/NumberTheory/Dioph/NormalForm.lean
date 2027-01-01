@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Sum
-public import TauCeti.NumberTheory.Dioph.MvPolynomial
+import TauCeti.Algebra.MvPolynomial.Sum
+import TauCeti.NumberTheory.Dioph.MvPolynomial
+public import Mathlib.NumberTheory.Dioph
+public import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!
 # The finite normal form of Diophantine sets

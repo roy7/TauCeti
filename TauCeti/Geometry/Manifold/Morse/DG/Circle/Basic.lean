@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
 public import TauCeti.Geometry.Manifold.Morse.Examples.Circle.Basic
 public import Mathlib.Topology.Covering.FundamentalGroupCircle
 import TauCeti.Algebra.AddCircle
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Angle
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 import TauCeti.Geometry.Manifold.Morse.Examples.Circle.PseudoGradient
+public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Barraud–Cornea cocycle of the height function of the circle

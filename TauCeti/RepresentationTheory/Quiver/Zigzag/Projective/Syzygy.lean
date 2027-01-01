@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Hom
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Hom
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Radical
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Kernels and images of right multiplication between zigzag vertex projectives

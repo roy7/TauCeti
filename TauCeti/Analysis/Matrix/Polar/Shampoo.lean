@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Polar.Shampoo
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 public import TauCeti.Analysis.Matrix.Polar.Rectangular
 import TauCeti.Analysis.Matrix.EuclideanLin
 

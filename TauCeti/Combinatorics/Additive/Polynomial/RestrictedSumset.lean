@@ -17,6 +17,8 @@ import TauCeti.Data.Fin.Basic
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Alternant
 import TauCeti.RingTheory.MvPolynomial.Vandermonde
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomial restrictions on sumsets

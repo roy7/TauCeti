@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Bracket
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Hamiltonian.Bracket
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 public import TauCeti.Geometry.Symplectic.Prequantization.Exact
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
 
 /-!
 # Prequantum operators

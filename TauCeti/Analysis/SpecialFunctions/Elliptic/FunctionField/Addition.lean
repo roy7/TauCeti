@@ -15,6 +15,8 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.RationalFunction
 import TauCeti.Order.Filter.Germ
 import TauCeti.Order.Filter.Germ.AlgebraicIndependent
 import TauCeti.Topology.Codiscrete
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The algebraic addition theorem for elliptic functions

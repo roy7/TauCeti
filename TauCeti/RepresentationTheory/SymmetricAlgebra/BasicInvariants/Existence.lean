@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Pseudoreflection
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.BasicInvariants.Basic
 import TauCeti.RepresentationTheory.SymmetricAlgebra.ShephardTodd
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Existence of basic invariants

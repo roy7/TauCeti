@@ -15,6 +15,7 @@ import TauCeti.Probability.Distributions.Gaussian.Coordinate.Basic
 import TauCeti.Probability.Distributions.Gaussian.MixedMoments
 import TauCeti.Probability.Distributions.Gaussian.Wick
 import TauCeti.RingTheory.MvPolynomial.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian integrals of polynomials and the formal Gaussian functional

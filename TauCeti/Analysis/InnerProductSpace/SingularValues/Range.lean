@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Lower bounds for the adjoint on the range

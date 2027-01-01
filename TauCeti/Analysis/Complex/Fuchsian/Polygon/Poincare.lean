@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.FundamentalPolygon
+import TauCeti.Analysis.Complex.Fuchsian.FundamentalPolygon
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Presentation
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.HorodiscChart
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
 
 /-!
 # Poincaré's polygon theorem

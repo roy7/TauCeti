@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.CriticalPair.Ratio
-public import TauCeti.NumberTheory.Height.RatioProducts
+import TauCeti.NumberTheory.Height.RatioProducts
+public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Families of twists with small ratios

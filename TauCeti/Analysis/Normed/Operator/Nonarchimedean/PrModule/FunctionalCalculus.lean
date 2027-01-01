@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FunctionalCalculus
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Entire
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FunctionalCalculus
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.Entire
+public import TauCeti.Analysis.Polynomial.Coleman.Entire
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Entire spectral mapping on modules with property (Pr)

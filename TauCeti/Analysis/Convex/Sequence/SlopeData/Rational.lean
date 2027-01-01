@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Sequence.SlopeData.Basic
-public import TauCeti.Analysis.Convex.Sequence.Rationality
-public import TauCeti.Data.Rat.Cast.Order
+import TauCeti.Analysis.Convex.Sequence.Rationality
+import TauCeti.Data.Rat.Cast.Order
+public import TauCeti.Analysis.Convex.Sequence.Envelope
 
 /-!
 # Rational presentations of finite convex envelopes

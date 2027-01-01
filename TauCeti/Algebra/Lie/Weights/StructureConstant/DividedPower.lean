@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Root.KostantStability
+import TauCeti.Algebra.Lie.Weights.Root.KostantStability
+public import TauCeti.Algebra.Lie.Weights.Chevalley.System
+import TauCeti.Algebra.Lie.Weights.Root.String
+public import TauCeti.Algebra.Lie.Weights.Basic
 
 /-!
 # Integral divided root-string coefficients

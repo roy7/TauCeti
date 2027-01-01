@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Vandermonde
-public import TauCeti.Data.Nat.Factorial.SuperFactorial
+import TauCeti.Data.Nat.Factorial.SuperFactorial
 public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
 import TauCeti.LinearAlgebra.Vandermonde
 

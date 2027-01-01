@@ -9,8 +9,8 @@ public import Mathlib.Data.Fintype.Order
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 public import Mathlib.Order.GaloisConnection.Basic
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
-public import TauCeti.Data.EReal.Operations
-public import TauCeti.Topology.Instances.EReal.Affine
+import TauCeti.Data.EReal.Operations
+import TauCeti.Topology.Instances.EReal.Affine
 
 /-!
 # The infimal `c`-transform, `c`-concavity, and contact sets

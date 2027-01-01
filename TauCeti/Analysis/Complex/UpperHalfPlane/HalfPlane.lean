@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
-public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Affine
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Half-planes bounded by a geodesic line

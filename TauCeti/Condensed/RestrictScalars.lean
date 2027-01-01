@@ -9,8 +9,9 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.Algebra.Category.ModuleCat.Limits
 public import Mathlib.Condensed.Discrete.Characterization
 public import Mathlib.Condensed.Module
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ChangeOfRings
-public import TauCeti.CategoryTheory.Sites.Preadditive
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ChangeOfRings
+import TauCeti.CategoryTheory.Sites.Preadditive
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Restriction of scalars for condensed modules

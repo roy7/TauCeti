@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Character
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Character
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Geometry.Manifold.Complex.Compact
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # Automatic holomorphy of algebra homomorphisms between rings of holomorphic functions

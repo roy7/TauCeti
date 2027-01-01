@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Chart
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Base change of pointed Weierstrass charts

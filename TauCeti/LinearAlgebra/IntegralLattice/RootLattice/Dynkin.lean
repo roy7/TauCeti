@@ -8,7 +8,11 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.SimpleRoots
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimplyLaced
+import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The root lattice of a simply-laced Dynkin type

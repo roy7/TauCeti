@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.Correlation
-public import TauCeti.Probability.Determinantal.Count
+import TauCeti.Probability.Determinantal.Correlation
+import TauCeti.Probability.Determinantal.Count
 public import TauCeti.Probability.Determinantal.Kernel.Matrix
 public import Mathlib.Analysis.Fourier.AddCircle
 public import Mathlib.LinearAlgebra.Vandermonde
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.MeasureTheory.Constructions.Pi
+public import TauCeti.Probability.Determinantal.PointProcess
+public import TauCeti.Probability.PointProcess.ParticleCount
+public import TauCeti.Probability.Determinantal.Ensemble
+import TauCeti.MeasureTheory.Integral.Determinant.Andreief
 
 /-!
 # The kernel of the circular unitary ensemble

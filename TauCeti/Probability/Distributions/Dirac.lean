@@ -9,6 +9,7 @@ public import Mathlib.Probability.Moments.Basic
 public import Mathlib.Probability.Moments.IntegrableExpMul
 public import TauCeti.Probability.Quantile
 import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.Probability.Cdf
 
 /-!
 # Distributional formulas for Dirac measures

@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesi
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 import TauCeti.Topology.IsLocalHomeomorph.Basic
 import TauCeti.Topology.Maps.IsInducing
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normal domains of a connection

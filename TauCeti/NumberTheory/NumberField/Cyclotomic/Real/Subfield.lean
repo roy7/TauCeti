@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Subfield
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
+import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.Algebra.GroupWithZero.Divisibility
 import TauCeti.Data.ZMod.DyadicOrder
@@ -15,6 +15,7 @@ import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 
 /-!
 # Real cyclotomic subfields and short signed Frobenius orbits

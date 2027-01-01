@@ -8,6 +8,9 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
 import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The rank of a finite étale moduli problem

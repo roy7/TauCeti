@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Asymptotic orbits at the ends of a finite-energy Floer four-punctured sphere in a manifold

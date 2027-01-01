@@ -11,6 +11,8 @@ public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Polynomial
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
 import TauCeti.Algebra.HopfAlgebra.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Weights of polynomial functions on a representation

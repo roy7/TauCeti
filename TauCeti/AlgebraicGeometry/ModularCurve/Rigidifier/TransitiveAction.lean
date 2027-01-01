@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.FreeAction
 import TauCeti.AlgebraicGeometry.Descent.Galois
+public import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
 
 /-!
 # Transitive actions on a rigidifier

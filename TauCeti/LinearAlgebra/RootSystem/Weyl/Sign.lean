@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Determinant
 public import TauCeti.LinearAlgebra.RootSystem.LongestElement
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
 import TauCeti.LinearAlgebra.Reflection
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The sign character of a Weyl group

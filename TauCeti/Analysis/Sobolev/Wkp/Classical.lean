@@ -16,6 +16,8 @@ import TauCeti.Analysis.Calculus.Morse.Linearization
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Classical derivatives of smooth Sobolev representatives

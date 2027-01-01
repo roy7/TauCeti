@@ -14,6 +14,13 @@ public import Mathlib.CategoryTheory.Adjunction.Restrict
 public import Mathlib.CategoryTheory.Localization.HasLocalization
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.RingTheory.Almost.SerreClass
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Firm modules over a basic setup

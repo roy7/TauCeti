@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.NormalOrdering
+import TauCeti.RingTheory.DividedPowers.NormalOrdering
+public import TauCeti.RingTheory.DividedPowers.Associative
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # Normal ordering divided powers along the chain `β`, `α + β`, `2α + β`

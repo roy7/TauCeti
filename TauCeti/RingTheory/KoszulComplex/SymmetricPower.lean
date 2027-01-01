@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import TauCeti.RingTheory.KoszulComplex.BaseChange
 import TauCeti.RingTheory.GradedAlgebra.Basic
 import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 
 /-!
 # The graded pieces of the Koszul complex of a symmetric algebra

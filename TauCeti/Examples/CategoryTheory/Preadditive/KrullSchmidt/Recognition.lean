@@ -19,6 +19,47 @@ public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
 public import TauCeti.CategoryTheory.Preadditive.SingleObj
 public import TauCeti.Data.ZMod.LocalRing
 public import TauCeti.RingTheory.Idempotents.Corner.Local
+import TauCeti.CategoryTheory.Exact.Bicartesian
+import TauCeti.CategoryTheory.Abelian.CommSq.Basic
+import TauCeti.CategoryTheory.Functor.LocalEnd
+import TauCeti.RingTheory.Idempotents.Semiperfect
+import TauCeti.RingTheory.Idempotents.Corner.Jacobson
+import TauCeti.Algebra.Module.Projective.Local
+import TauCeti.RingTheory.Idempotents.Conjugate
+import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.Order.Atoms
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Quotient.Principal
+import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.Algebra.Category.ModuleCat.FiniteLength.Basic
+import TauCeti.Algebra.Category.ModuleCat.Quotient
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.CategoryTheory.Exact.Biproduct
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
+import TauCeti.RingTheory.LocalRing.Residue
+import TauCeti.RingTheory.Jacobson.MulOpposite
+import TauCeti.Algebra.Module.SpanRank
+import TauCeti.Algebra.Ring.Units
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.RingTheory.Idempotents.Module
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.RingTheory.KrullSchmidt.Existence
+import TauCeti.RingTheory.KrullSchmidt.Uniqueness
+import TauCeti.Logic.Equiv.Option
+import TauCeti.RingTheory.KrullSchmidt.Exchange
+import TauCeti.LinearAlgebra.Projection
+import TauCeti.Order.SupIndep
+import TauCeti.Algebra.Group.Idempotent
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Tests: summand decompositions and the recognition of Krull-Schmidt categories

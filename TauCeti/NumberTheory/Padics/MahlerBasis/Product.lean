@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
 import TauCeti.Algebra.Group.ForwardDiff.Basic
+public import Mathlib.NumberTheory.Padics.MahlerBasis
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 
 /-!
 # Products in Mahler coordinates

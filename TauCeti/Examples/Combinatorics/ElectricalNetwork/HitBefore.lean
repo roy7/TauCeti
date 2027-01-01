@@ -9,6 +9,7 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 public import TauCeti.Combinatorics.ElectricalNetwork.HitBefore
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A hitting probability on a path with unequal conductances

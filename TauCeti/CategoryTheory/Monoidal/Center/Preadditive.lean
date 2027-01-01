@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.CategoryTheory.Monoidal.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Biproduct
 public import TauCeti.CategoryTheory.Monoidal.Center.Basic
 public import TauCeti.CategoryTheory.Monoidal.Preadditive
 

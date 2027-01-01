@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TensorProduct.Ideal
-public import TauCeti.RingTheory.Jacobson.BaseChange
+import TauCeti.Algebra.TensorProduct.Ideal
+import TauCeti.RingTheory.Jacobson.BaseChange
 public import TauCeti.RingTheory.Semisimple.Wedderburn.Split
-public import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
+import TauCeti.RingTheory.TensorProduct.MonoidAlgebra
 
 /-!
 # The Jacobson radical of a group algebra under scalar extension

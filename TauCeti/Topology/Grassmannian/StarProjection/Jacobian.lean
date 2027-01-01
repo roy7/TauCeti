@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Grassmannian.StarProjection.NormDet
+import TauCeti.Topology.Grassmannian.StarProjection.NormDet
 
 import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import TauCeti.Topology.Grassmannian.StarProjection.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Jacobian of a linear map along a plane

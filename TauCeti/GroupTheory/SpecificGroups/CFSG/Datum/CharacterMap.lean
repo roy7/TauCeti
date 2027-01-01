@@ -7,7 +7,10 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Steinberg
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.GeckCarrier
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.CharacterMap
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.CharacterMap
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.TwistedFrobenius
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The root-datum Steinberg maps as character maps on the Geck carrier

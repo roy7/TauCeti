@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-public import TauCeti.Analysis.SierpinskiGasket.CellSeparation
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
 public import TauCeti.Analysis.SierpinskiGasket.LevelGraph
 import TauCeti.Algebra.BigOperators.Fin
 

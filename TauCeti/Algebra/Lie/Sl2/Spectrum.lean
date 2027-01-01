@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Weights.Basic
-public import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
+import TauCeti.Algebra.Lie.Sl2.CompleteReducibility
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Semisimple
+import TauCeti.LinearAlgebra.Eigenspace.Semisimple
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.Order.Int.LeastGreatest
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Eigenspace.BaseChange
 import TauCeti.LinearAlgebra.Eigenspace.IntCast
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.LinearAlgebra.Eigenspace.Smul
+import TauCeti.Algebra.Lie.Sl2.WeightString
 
 /-!
 # The spectrum of the Cartan element of an `sl₂` triple

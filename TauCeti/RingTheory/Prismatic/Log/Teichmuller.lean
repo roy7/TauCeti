@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.DeltaRing.WittVector
 public import TauCeti.RingTheory.Prismatic.Log.PrelogPrism
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Teichmüller prelog prisms

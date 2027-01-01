@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The free pro-`p` group on no generators

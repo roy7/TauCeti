@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.NormalSubgroup.Perfect.Product
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RankOne
+import TauCeti.GroupTheory.NormalSubgroup.Perfect.Product
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RankOne
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # Subdirect products of symplectic groups

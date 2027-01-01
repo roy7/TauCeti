@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Node.LocalRing
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.InverseFunction
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.InverseFunction
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
 
 /-!
 # Branchwise maps of analytic node rings

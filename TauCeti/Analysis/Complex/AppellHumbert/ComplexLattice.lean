@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Complex
-public import TauCeti.Analysis.Complex.AppellHumbert.Basic
+import TauCeti.Algebra.Module.ZLattice.Complex
+import TauCeti.Analysis.Complex.AppellHumbert.Basic
 public import TauCeti.Analysis.Complex.AppellHumbert.Positive
 public import TauCeti.Analysis.Complex.AppellHumbert.Translation
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
 import TauCeti.LinearAlgebra.Complex.Determinant
 import Mathlib.Algebra.Ring.Int.Parity
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Appell–Humbert data of a lattice in `ℂ`

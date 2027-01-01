@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import TauCeti.Data.Nat.Prime.Basic
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.Algebra.Group.Even
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic.SquareClass
@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.NumberField.Global.Approximation.SquareClass
 import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.SerreSigns
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
+import TauCeti.NumberTheory.LocalField.Squares
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Fundamental discriminants with prescribed local square classes

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Semistable
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Semistable
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PolynomialWeight.Basic
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # The equality case of the bound on the degree of the functional `j`-invariant

@@ -7,15 +7,20 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.Coaction
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
+import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Kernel
 import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation.PointsAction
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.TensorProduct.Ideal
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Submodule
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The normalizer of a closed subgroup

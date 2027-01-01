@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Division
+import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Division
 public import Mathlib.RingTheory.Ideal.Span
 public import Mathlib.LinearAlgebra.Quotient.Defs
 import Mathlib.RingTheory.PrincipalIdealDomain
 import TauCeti.LinearAlgebra.Quotient.SpanSingleton
 import TauCeti.RingTheory.Ideal.Quotient.Defs
+public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Support
+import TauCeti.Algebra.SkewMonoidAlgebra.NoZeroDivisors
+public import Mathlib.RingTheory.Ideal.Quotient.Defs
 
 /-!
 # Principal ideal property of skew Laurent operators over a division ring

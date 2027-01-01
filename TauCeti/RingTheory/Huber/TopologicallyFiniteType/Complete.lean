@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.Topology.Algebra.Ring.Ideal
 import TauCeti.Topology.Algebra.IsUniformGroup.Quotient
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Algebras topologically of finite type are complete, separated and Tate

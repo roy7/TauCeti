@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.Analysis.Convex.Contractible
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.Local.Orientation
-public import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Contractible
 public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.AlgebraicTopology.Cohomology.Local.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Relative
 
 /-!
 # Capping with a generating class of a bounded star-convex subset of a vector space

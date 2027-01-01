@@ -10,6 +10,7 @@ import TauCeti.Probability.BrownianMotion.LevyTriplet
 import TauCeti.Probability.LevyProcesses.Modification
 import TauCeti.Probability.LevyProcesses.Poisson.Basic
 import TauCeti.Probability.Process.Poisson.Existence
+public import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Examples: Lévy processes with continuous paths

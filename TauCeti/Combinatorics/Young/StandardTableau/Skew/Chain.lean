@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Covers
+import TauCeti.Combinatorics.Young.Covers
 public import TauCeti.Combinatorics.Young.StandardTableau.LatticeWord
-public import TauCeti.Combinatorics.Young.StandardTableau.Order
+import TauCeti.Combinatorics.Young.StandardTableau.Order
 public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Basic
 
 import TauCeti.Combinatorics.Young.PPartition
 import TauCeti.Order.Grade
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Standard skew tableaux are saturated chains in Young's lattice

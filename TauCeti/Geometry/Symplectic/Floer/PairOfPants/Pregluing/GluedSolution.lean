@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Gluing
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Error
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The glued pairs of pants are classical, transversal and locally unique

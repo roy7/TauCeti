@@ -7,12 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Algebra.Module.DiscreteValuationRing.Injective
+import TauCeti.Algebra.Module.DiscreteValuationRing.Injective
 
 import TauCeti.Algebra.Module.Injective.Bidual
 import TauCeti.Algebra.Module.Injective.Reflexive
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.LocalRing.Quotient
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Reflexivity over truncated discrete valuation rings

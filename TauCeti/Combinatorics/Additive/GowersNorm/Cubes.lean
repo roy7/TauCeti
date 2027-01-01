@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Pointwise.Finset.Scalar
-public import TauCeti.Combinatorics.Additive.FreimanHom
+import TauCeti.Combinatorics.Additive.FreimanHom
 public import TauCeti.Combinatorics.Additive.GowersNorm.DiscreteCube
+public import Mathlib.Combinatorics.Additive.FreimanHom
 
 /-!
 # Cubes in a finite subset of an abelian group

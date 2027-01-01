@@ -8,12 +8,13 @@ module
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Ample
 import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Translation.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.Cube.Theorem
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Néron–Severi group of an abelian variety

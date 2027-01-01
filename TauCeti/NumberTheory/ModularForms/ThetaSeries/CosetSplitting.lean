@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.GaussSum
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Functoriality
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Asymptotics
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.SlashActions
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 
 /-!
 # Theta series of an even lattice under `SL(2, ℤ)`: the coset splitting

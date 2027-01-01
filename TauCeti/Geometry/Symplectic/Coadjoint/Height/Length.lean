@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Length
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Length
 public import TauCeti.Geometry.Lie.Subgroup.Weyl.RootPairing
 public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Weyl
-import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Reflection
-import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
+public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Reduced
+public import TauCeti.Algebra.Group.Pointwise.Set.Finite
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Morse indices of regular heights by the length function of the Weyl group

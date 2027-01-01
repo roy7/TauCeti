@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Order.Cadlag
-public import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Algebra.Order.Floor.Ring
 
 import Mathlib.Tactic.Ring
 import Mathlib.Topology.Algebra.Group.ContinuousDiv

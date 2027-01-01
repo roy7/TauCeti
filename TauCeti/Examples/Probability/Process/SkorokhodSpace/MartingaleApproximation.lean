@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import TauCeti.Examples.Probability.Process.SkorokhodSpace.FiniteDimensional
-public import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation
+import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.NNReal
 import TauCeti.MeasureTheory.Measure.Tight.Basic
@@ -15,6 +15,8 @@ import TauCeti.Probability.Process.SkorokhodSpace.Continuous
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Tight
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Probability.Process.MartingaleApproximation
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: tightness through martingale approximations

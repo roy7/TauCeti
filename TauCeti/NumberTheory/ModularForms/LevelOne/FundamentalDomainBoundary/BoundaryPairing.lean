@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Modular
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
 public import TauCeti.NumberTheory.ModularForms.Order.OfVanishing
 import TauCeti.Analysis.Complex.UpperHalfPlane.Translation
 import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Pairing the boundary divisor points of the fundamental domain

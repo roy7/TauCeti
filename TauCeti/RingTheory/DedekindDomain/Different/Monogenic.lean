@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Conductor
 public import Mathlib.RingTheory.DedekindDomain.Different
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.RingTheory.DedekindDomain.Different.Basic
 
 /-!

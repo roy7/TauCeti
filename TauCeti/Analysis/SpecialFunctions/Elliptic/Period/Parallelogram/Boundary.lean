@@ -15,6 +15,7 @@ import TauCeti.Analysis.Contour.Residue.Cycle
 import TauCeti.Analysis.Contour.Winding.StarConvex
 import TauCeti.Analysis.Green.Polygonal.Geometry
 import TauCeti.LinearAlgebra.Complex.Determinant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary of a period parallelogram as a contour

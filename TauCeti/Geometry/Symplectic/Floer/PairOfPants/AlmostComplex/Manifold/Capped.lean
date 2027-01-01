@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Capped
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Basic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capping
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped
+import TauCeti.Geometry.Symplectic.Cayley.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost complex structures on the capped pair of pants in a manifold

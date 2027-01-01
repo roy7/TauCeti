@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Map
-public import TauCeti.LinearAlgebra.BilinearMap.IntLinear
-public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Map
+import TauCeti.LinearAlgebra.BilinearMap.IntLinear
+import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Functoriality
+public import TauCeti.LinearAlgebra.SesquilinearForm.NumericalQuotient.Basic
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Descent
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-!
 # Numerical quotients of the Ext-Euler pairing

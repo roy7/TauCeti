@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
-public import TauCeti.RepresentationTheory.LinearCharacter.Tensor
+import TauCeti.RepresentationTheory.LinearCharacter.Tensor
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # Linear characters in the exact Grothendieck ring

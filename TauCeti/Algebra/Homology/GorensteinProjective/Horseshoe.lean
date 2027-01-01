@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Projective
-public import TauCeti.CategoryTheory.Exact.Biproduct
+import TauCeti.Algebra.Homology.GorensteinProjective.Projective
+import TauCeti.CategoryTheory.Exact.Biproduct
 import Mathlib.RingTheory.Finiteness.Prod
+import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.Split
 
 /-!
 # The positive horseshoe step for complete resolutions

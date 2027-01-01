@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MDP.Optimality
+import TauCeti.Probability.MDP.Optimality
 public import Mathlib.SetTheory.Cardinal.Finite
 import TauCeti.Probability.MDP.ValueIteration
+public import TauCeti.Probability.MDP.Bellman
 
 /-!
 # Policy improvement and policy iteration for a discounted Markov decision process

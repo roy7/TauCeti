@@ -8,6 +8,7 @@ module
 import Mathlib.Tactic.NormNum
 import TauCeti.Probability.MarkovChain.Examples.LazyCycle.Bottleneck
 import TauCeti.Probability.MarkovChain.Examples.LazyCycle.Spectrum
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples for the lazy walk on the cycle

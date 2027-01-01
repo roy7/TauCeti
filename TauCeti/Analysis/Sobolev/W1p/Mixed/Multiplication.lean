@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
+import TauCeti.Analysis.Sobolev.W1p.SobolevEmbedding
 public import Mathlib.MeasureTheory.Function.Holder
 import Mathlib.Basic.Real.ConjExponents
 import TauCeti.Analysis.Sobolev.GraphStep.Coordinates
 import TauCeti.Data.ENNReal.Holder
+import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.W1p.Basic
 
 /-!
 # Interior mixed Sobolev multiplication

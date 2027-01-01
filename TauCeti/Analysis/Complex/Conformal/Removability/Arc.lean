@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
-public import TauCeti.Analysis.Complex.Conformal.Removability.Circle
+import TauCeti.Analysis.Complex.Conformal.Removability.Circle
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
+import TauCeti.Analysis.Complex.Conformal.Removability.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Painlevé removability across an analytic arc

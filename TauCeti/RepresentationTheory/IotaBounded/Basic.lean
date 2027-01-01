@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Semisimple
 public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Dual.BaseChange
 import Mathlib.LinearAlgebra.Dual.Lemmas

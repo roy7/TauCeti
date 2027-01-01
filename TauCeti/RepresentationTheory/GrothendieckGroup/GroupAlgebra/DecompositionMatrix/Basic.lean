@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BrauerCharacter.Lattice
+import TauCeti.RepresentationTheory.BrauerCharacter.Lattice
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMap.Basic
-public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
+import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
 import TauCeti.Algebra.Category.ModuleCat.Algebra
 import TauCeti.RepresentationTheory.BrauerCharacter.Multiplicity
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.DecompositionMap.Surjectivity
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PGroup
+public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The decomposition matrix

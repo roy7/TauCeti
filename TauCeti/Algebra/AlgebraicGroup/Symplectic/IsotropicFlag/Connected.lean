@@ -5,12 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Levi
-import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.UnipotentGeneration
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.UnipotentGeneration
 import Mathlib.RingTheory.Localization.Away.Basic
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Basic
 
 /-!
 # Geometric connectedness of the symplectic flag stabilizer

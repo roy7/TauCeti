@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupWithZero.Hom
+import TauCeti.Algebra.GroupWithZero.Hom
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
 
 /-!

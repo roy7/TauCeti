@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Heisenberg
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Quadric
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Section.Point
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Section.Point
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.PlaceData.Orbit
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Topology.MetricSpace.Polish.LocallyCompact
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Measures on the sections of the isotropic cone of a floor

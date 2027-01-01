@@ -7,11 +7,15 @@ module
 
 -- The weight spaces of a tensor power of the standard representation: their span by the monomial
 -- basis, their independence, and their preservation by the symmetric-group action.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.TensorPower
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.TensorPower
 -- The Weyl module and the two halves of its vanishing criterion on a monomial basis vector.
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Basic
 -- Weight spaces are nonzero along the whole Weyl-group orbit.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Weyl
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Combinatorics
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DominantWeight
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The highest weight of a Weyl module

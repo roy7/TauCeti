@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Jet.Bounds
-public import TauCeti.Analysis.Normed.Operator.Holder
-public import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Holder.Jet.Bounds
+import TauCeti.Analysis.Normed.Operator.Holder
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.FDeriv.Bilinear
 import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.MeanValue
+import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Higher Hölder bounds for bilinear products

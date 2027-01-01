@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Conjugacy
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Conjugacy
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Maximal
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.Torus.Conjugation
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 
 /-!
 # Conjugating diagonalizable subgroups of `SL_{r+1}` into the diagonal torus

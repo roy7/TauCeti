@@ -13,6 +13,11 @@ public import TauCeti.Algebra.Homology.LinearHomComplex.Bidual
 public import TauCeti.Algebra.Homology.LinearHomComplex.Composition
 public import TauCeti.Algebra.Homology.LinearHomComplex.Curry
 public import TauCeti.Algebra.Homology.LinearHomComplex.Tensor.Basic
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The dual-tensor comparison of cochain complexes of modules

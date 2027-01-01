@@ -11,6 +11,12 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
 import TauCeti.LinearAlgebra.LinearMap.Comp
 import TauCeti.RingTheory.Derivation.Ideal
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Lie algebra of the kernel of an affine group morphism

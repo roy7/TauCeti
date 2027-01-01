@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Hermitian
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Normal.Tube
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.Hermitian
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Hermitian
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Normal.Tube
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.Hermitian
 import Mathlib.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
@@ -19,6 +19,18 @@ import TauCeti.Topology.IsLocalHomeomorph.Basic
 import TauCeti.Topology.VectorBundle.Riemannian.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Topology.VectorBundle.Pullback
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
+public import TauCeti.Topology.VectorBundle.Complex.Hermitian
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+public import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.Basic
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The tube of pseudoholomorphic normal discs in the normal bundle of a submanifold

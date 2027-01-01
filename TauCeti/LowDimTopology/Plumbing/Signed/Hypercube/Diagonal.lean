@@ -12,6 +12,8 @@ import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.LowDimTopology.Plumbing.Cube.VertexWeight
 import TauCeti.RingTheory.PowerSeries.Zigzag.Splitting
+import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # The longest arrow of a surgery hypercube of a plumbing graph

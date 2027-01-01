@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Khovanov.Complex
-public import TauCeti.KnotTheory.Khovanov.Rank
+import TauCeti.KnotTheory.Khovanov.Rank
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Khovanov homology of crossing-free diagrams

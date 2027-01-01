@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Basic
 public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
-public import TauCeti.Analysis.Normed.Module.Basic
+import TauCeti.Analysis.Normed.Module.Basic
 public import TauCeti.Analysis.QuantumMetric.ExtendedLipschitzSeminorm
 public import Mathlib.Topology.Semicontinuity.Basic
 import Mathlib.Topology.MetricSpace.UniformConvergence

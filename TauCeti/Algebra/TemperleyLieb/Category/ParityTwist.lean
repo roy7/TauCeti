@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
+import TauCeti.Algebra.TemperleyLieb.Category.Monoidal
 public import TauCeti.Algebra.TemperleyLieb.Category.Sign
 public import TauCeti.CategoryTheory.Monoidal.InvolutionTwist
 import Mathlib.Tactic.LinearCombination

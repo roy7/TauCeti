@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Gumbel.Basic
 import TauCeti.MeasureTheory.Measure.Measurability
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # The generalized extreme-value distribution

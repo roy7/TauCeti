@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Khovanov.Complex
-public import TauCeti.KnotTheory.Khovanov.Resolution.EulerCharacteristic
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.KnotTheory.Khovanov.Resolution.EulerCharacteristic
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Quantum-component Khovanov cohomology

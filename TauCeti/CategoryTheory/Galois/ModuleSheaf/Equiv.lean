@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
-public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
+import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
 public import TauCeti.CategoryTheory.Galois.ModuleSheaf.Basic
 public import TauCeti.RepresentationTheory.Smooth.Category
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Sheaves of modules on finite continuous `G`-sets are smooth representations

@@ -5,8 +5,10 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.GaussSum
+import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.GaussSum
 import Mathlib.Tactic.NormNum.IsSquare
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Basic
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.GaussSum
 
 /-!
 # Vanishing Gauss sign does not imply metabolicity

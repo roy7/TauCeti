@@ -18,6 +18,8 @@ import TauCeti.RepresentationTheory.BaseChange.Radical
 import TauCeti.RepresentationTheory.BrauerCharacter.FiniteFieldSplitting
 import TauCeti.RepresentationTheory.GroupAlgebra.Split
 import TauCeti.RingTheory.Semisimple.Wedderburn.Jacobson
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Fields of characteristic `p` with enough roots of unity split finite groups

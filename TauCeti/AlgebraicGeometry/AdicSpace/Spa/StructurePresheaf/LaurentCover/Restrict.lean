@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentC
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Localization
 
 import TauCeti.RingTheory.Huber.LocalizationTopology.StronglyNoetherian
+import TauCeti.RingTheory.Huber.OpenIdeal
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Laurent cover restricted to a rational subset

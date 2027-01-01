@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.Integration
+import TauCeti.Analysis.Asymptotics.Integration
 public import TauCeti.Analysis.Asymptotics.Expansion.Basic
 import TauCeti.Analysis.Asymptotics.Expansion.Poincare
 import Mathlib.MeasureTheory.Integral.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.Analysis.SpecialFunctions.Integrability.Rpow
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Termwise integration of Poincaré expansions

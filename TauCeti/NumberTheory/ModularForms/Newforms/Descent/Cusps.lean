@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
+import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Slash
 public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Sum
+public import Mathlib.NumberTheory.ModularForms.BoundedAtCusp
 
 /-!
 # The descent slash sum at the cusps

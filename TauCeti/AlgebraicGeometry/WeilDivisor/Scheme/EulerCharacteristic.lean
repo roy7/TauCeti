@@ -7,8 +7,18 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Degree
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ResidueSequence.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Space
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ResidueSequence.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Space
+import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Invertible
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.QuasiAffine
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Euler characteristic of `𝒪_X(D)` and the degree of a line bundle

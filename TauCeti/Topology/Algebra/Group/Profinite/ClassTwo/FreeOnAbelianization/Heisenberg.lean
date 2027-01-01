@@ -15,6 +15,9 @@ public import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ClassTwo.FreeOnAbelianization.Basic
 import TauCeti.Topology.Algebra.Group.DenseRange
 import TauCeti.Topology.Algebra.Group.LocallyConstant.AlternatingPairing
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Heisenberg groups and groups free on their abelianization

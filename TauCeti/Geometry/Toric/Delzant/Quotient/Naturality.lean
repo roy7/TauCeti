@@ -8,7 +8,9 @@ module
 public import TauCeti.Geometry.Toric.Delzant.Equiv
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
-public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of the Delzant quotient

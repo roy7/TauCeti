@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
 import TauCeti.Topology.VectorBundle.Complex.Operations
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of a product on the classes of its factors

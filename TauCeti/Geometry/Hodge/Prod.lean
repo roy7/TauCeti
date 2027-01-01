@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
-public import TauCeti.Geometry.Hodge.Zero
-public import TauCeti.LinearAlgebra.Submodule.Compl
+import TauCeti.Geometry.Hodge.Zero
+import TauCeti.LinearAlgebra.Submodule.Compl
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.CategoryTheory.Limits.Constructions.FiniteProductsOfBinaryProducts
+public import TauCeti.Geometry.Hodge.Category
 
 /-!
 # Direct sums of polarizable pure Hodge structures

@@ -13,6 +13,7 @@ import Mathlib.Analysis.Normed.Affine.AddTorsorBases
 import Mathlib.Topology.Instances.Real.Lemmas
 import TauCeti.Analysis.Convex.Caratheodory
 import TauCeti.LinearAlgebra.Complex.Module
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The region bounded by a convex table

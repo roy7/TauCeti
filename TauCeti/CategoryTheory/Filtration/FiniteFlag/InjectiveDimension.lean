@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.ProjectiveDimension
+import TauCeti.CategoryTheory.Abelian.Injective.Dimension.Basic
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.ProjectiveDimension
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Functor
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
 
 /-!
 # Injective dimension bounds for finite flags

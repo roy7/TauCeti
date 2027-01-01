@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Vector.Filtered
-public import TauCeti.Probability.BrownianMotion.WeightedQuadraticVariation.Limit
+import TauCeti.Probability.BrownianMotion.WeightedQuadraticVariation.Limit
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure

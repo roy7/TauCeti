@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 import Mathlib.Algebra.BigOperators.Pi
 import TauCeti.Algebra.Ring.Pi
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Sets generating the unit two-sided ideal

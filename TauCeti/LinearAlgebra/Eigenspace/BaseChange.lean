@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Decomposition
 public import Mathlib.RingTheory.Algebraic.Defs
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import Mathlib.LinearAlgebra.Matrix.Charpoly.LinearMap
 import Mathlib.RingTheory.Polynomial.Tower

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Kernel
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Integral.HaarToSphere.Line
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 
 /-!
 # The Calderón–Zygmund method-of-rotations kernel

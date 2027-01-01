@@ -6,7 +6,7 @@ Authors: Jon Crall, Claude Opus 5
 module
 
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.Spectrum
 
 /-!
 # Eigenfamilies and corresponding eigenblocks

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.Basic
+import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.Basic
 public import TauCeti.AlgebraicGeometry.Limits.GeometricPushout
 
 import TauCeti.Algebra.Category.Ring.Pullback
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-!
 # Recognizing geometric pushouts on affine charts

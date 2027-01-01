@@ -11,6 +11,12 @@ public import Mathlib.RingTheory.Smooth.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell.OpenImmersion
 import TauCeti.AlgebraicGeometry.AffineScheme.OpenImmersion
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Rational translates of the dynamic big cell cover the points over a local ring

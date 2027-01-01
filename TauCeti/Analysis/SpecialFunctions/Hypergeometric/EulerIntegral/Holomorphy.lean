@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.Basic
 import TauCeti.Analysis.SpecialFunctions.Beta.Holomorphy
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Joint holomorphy of Euler's integral in its parameters

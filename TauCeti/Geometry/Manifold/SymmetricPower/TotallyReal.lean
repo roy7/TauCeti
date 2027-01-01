@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Geometry.Manifold.SymmetricPower.Transition
+import TauCeti.Geometry.Manifold.SymmetricPower.Transition
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
-public import TauCeti.LinearAlgebra.TotallyReal.Complex
+import TauCeti.LinearAlgebra.TotallyReal.Complex
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Manifold.SymmetricPower.Manifold
 import TauCeti.LinearAlgebra.TotallyReal.Finrank
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+public import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of curves in the symmetric power: total reality and transversality

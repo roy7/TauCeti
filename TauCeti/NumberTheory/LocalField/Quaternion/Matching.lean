@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Quaternion.Matching.Basic
 import TauCeti.Algebra.Quaternion.CentralSimple
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Discriminant
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
+import Mathlib.RingTheory.Henselian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matching conjugacy classes over a nonarchimedean local field

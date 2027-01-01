@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Basic
-public import TauCeti.GroupTheory.Coxeter.NilCoxeter
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.NilCoxeter
 public import Mathlib.LinearAlgebra.Pi
 public import Mathlib.LinearAlgebra.Quotient.Basic
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+public import Mathlib.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Coxeter generators acting on filtered modules

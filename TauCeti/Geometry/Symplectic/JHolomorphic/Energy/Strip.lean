@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.CompactSupport
-public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.CompactSupport
+import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 import TauCeti.Analysis.Sobolev.Poincare.TransverseBoundary
 import TauCeti.Geometry.Symplectic.Area.Basic
 import TauCeti.Geometry.Symplectic.CompatibleMetric
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.DivergenceTheorem
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Cauchy--Riemann energy identity with linear isotropic boundary

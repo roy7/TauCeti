@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Subgroup
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.Root.Differential
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Differential
 
 /-!
 # Differentials at every root of the short-root F₄ carrier

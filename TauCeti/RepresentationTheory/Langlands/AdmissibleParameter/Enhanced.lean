@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.GroupTheory.WildInertialParameter.EnhancementGroup.Restriction
 public import TauCeti.RepresentationTheory.Langlands.AdmissibleParameter.WildRestriction
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 
 /-!
 # Enhanced Langlands parameters and extended wild inertial parameters

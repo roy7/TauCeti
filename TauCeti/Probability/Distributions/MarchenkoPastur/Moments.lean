@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.NoncrossingPartition.Narayana
+import TauCeti.Combinatorics.NoncrossingPartition.Narayana
 public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
 public import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.Algebra.Polynomial.Div
@@ -16,6 +16,12 @@ import TauCeti.Analysis.RCLike.AtInfinity
 import TauCeti.Basic.Complex.OfRealSub
 import TauCeti.Combinatorics.NoncrossingPartition.PowerSeries
 import TauCeti.Probability.Distributions.MarchenkoPastur.ResolventTransform
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Combinatorics.NoncrossingPartition.Catalan
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
+public import Mathlib.RingTheory.PowerSeries.Substitution
 
 /-!
 # Moments of the Marchenko–Pastur law

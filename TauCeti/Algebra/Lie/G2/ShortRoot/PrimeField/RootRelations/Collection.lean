@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
 import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.RootRelations.Collection
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Positive-root collection in the characteristic-three G₂ carrier

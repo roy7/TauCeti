@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
 public import TauCeti.Analysis.Normed.Module.TensorProduct.FiniteDimension
-public import TauCeti.LinearAlgebra.Determinant.Semilinear
-public import TauCeti.LinearAlgebra.Determinant.TensorProduct
+import TauCeti.LinearAlgebra.Determinant.Semilinear
+import TauCeti.LinearAlgebra.Determinant.TensorProduct
 public import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!

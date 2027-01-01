@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 import TauCeti.Analysis.Pseudodifferential.Manifold.Topology.Composition
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the composition of pseudodifferential operators between bundles

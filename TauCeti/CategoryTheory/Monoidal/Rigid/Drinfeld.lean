@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
+import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 
 /-!
 # The Drinfeld isomorphism

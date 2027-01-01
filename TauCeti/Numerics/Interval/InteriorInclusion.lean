@@ -10,6 +10,7 @@ public import TauCeti.Numerics.Interval.Matrix
 import TauCeti.Algebra.Order.Interval.Basic
 import TauCeti.Analysis.Matrix.ApproximateInverse
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
+import TauCeti.Algebra.Order.Interval.Pointwise
 
 /-!
 # Interior inclusion bounds the spectral radius

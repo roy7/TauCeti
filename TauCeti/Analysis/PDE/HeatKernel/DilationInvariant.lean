@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
+import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The heat flow of a datum invariant under dilations

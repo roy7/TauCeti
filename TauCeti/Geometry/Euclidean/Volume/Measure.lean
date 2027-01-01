@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Euclidean.Volume.Measure
 public import Mathlib.MeasureTheory.Measure.Regular
-public import TauCeti.MeasureTheory.Measure.Hausdorff
+import TauCeti.MeasureTheory.Measure.Hausdorff
 import TauCeti.Analysis.InnerProductSpace.OfLinearIsometry
 public import TauCeti.Geometry.Euclidean.Volume.UnitBall
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic

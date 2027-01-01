@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.FullyFaithful
-public import TauCeti.AlgebraicGeometry.Stack.Representable.SchemeProperty
+import TauCeti.AlgebraicGeometry.Stack.Representable.SchemeProperty
 public import TauCeti.CategoryTheory.Sites.Descent.Discrete.EssImage
 import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+public import TauCeti.AlgebraicGeometry.Stack.Representable.Property
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
 
 /-!
 # Representable properties of fully faithful morphisms

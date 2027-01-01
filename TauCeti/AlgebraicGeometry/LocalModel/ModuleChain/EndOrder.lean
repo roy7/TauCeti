@@ -12,6 +12,8 @@ import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.Algebra.TensorProduct.Subalgebra
 import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Periodicity
 import TauCeti.RingTheory.TensorProduct.AlgEquiv
+import TauCeti.Algebra.Module.Lattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The order of endomorphisms of a chain of lattices

@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Normalize
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
 import TauCeti.Analysis.Normed.Group.ENorm
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The cut time and the cut locus of a point

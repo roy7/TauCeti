@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Off-diagonal decay from exponentially weighted integral inequalities

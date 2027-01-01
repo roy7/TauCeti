@@ -9,6 +9,8 @@ public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Hermitian
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
 public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Examples: the normalizations of the large-parameter Seiberg–Witten equations

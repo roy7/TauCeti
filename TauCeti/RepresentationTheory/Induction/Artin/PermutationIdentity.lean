@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.ArtinCoefficient
-public import TauCeti.RepresentationTheory.CharacterTable.FixedPointCount
-public import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.RepresentationTheory.CharacterTable.FixedPointCount
+import TauCeti.GroupTheory.GroupAction.Burnside
 public import TauCeti.RepresentationTheory.BaseChange
 public import Mathlib.Data.SetLike.Fintype
 import Mathlib.GroupTheory.QuotientGroup.Finite
+public import Mathlib.Algebra.Group.Action.Sigma
+public import Mathlib.Algebra.Group.Action.Sum
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Artin's identity as an equivalence of permutation representations

@@ -6,8 +6,8 @@ Authors: Codex
 module
 
 public import Mathlib.Analysis.Normed.Affine.AddTorsorBases
-public import TauCeti.LinearAlgebra.AffineSpace.FiniteDimensional
-public import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+import TauCeti.LinearAlgebra.AffineSpace.FiniteDimensional
+import TauCeti.LinearAlgebra.AffineSpace.AffineMap
 public import TauCeti.LinearAlgebra.AffineSpace.Generic
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.GroupTheory.CosetCover

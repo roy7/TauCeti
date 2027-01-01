@@ -10,6 +10,7 @@ import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.LinearAlgebra.Matrix.RowCol
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.NormOneVectors
 import TauCeti.Topology.Algebra.Support.LeftInverse
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Sums over the rational vectors of one norm

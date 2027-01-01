@@ -13,6 +13,7 @@ import TauCeti.RingTheory.Affinoid.MaximumModulus
 import TauCeti.RingTheory.Affinoid.MinimalPolynomial
 import TauCeti.RingTheory.Affinoid.NoetherNormalization
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
 
 /-!
 # The value group of the supremum seminorm

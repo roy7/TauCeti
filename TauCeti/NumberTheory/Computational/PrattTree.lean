@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.List.Prime
 public import Mathlib.Data.Set.List
 public import Mathlib.NumberTheory.LucasPrimality
-public import TauCeti.Data.Nat.Log
+import TauCeti.Data.Nat.Log
 
 /-!
 # Pratt primality certificates

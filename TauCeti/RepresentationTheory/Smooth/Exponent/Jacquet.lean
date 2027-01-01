@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
+import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
 import TauCeti.RepresentationTheory.Intertwining
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
 
 /-!
 # Comparison between exponents and equivariant forms on a Jacquet-type quotient

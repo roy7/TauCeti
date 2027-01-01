@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.Chart
-public import TauCeti.Geometry.Manifold.SymmetricPower.Transition
+import TauCeti.Geometry.Manifold.Complex.Chart
+import TauCeti.Geometry.Manifold.SymmetricPower.Transition
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Complex.Analytic
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The symmetric power of a complex curve is a complex analytic manifold

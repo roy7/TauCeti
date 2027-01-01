@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.CategoryTheory.Limits.Preserves.Finite
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
-public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Basic
 public import TauCeti.CategoryTheory.Preadditive.AdditiveFunctor.Restriction
 
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Module-valued lifts of additive functors

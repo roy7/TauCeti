@@ -13,6 +13,42 @@ import TauCeti.RingTheory.Huber.Restricted.Comparison.Basic
 import TauCeti.RingTheory.PowerSeries.Adic.Complete
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
 import TauCeti.RingTheory.PowerSeries.Restricted
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Kernel
+import TauCeti.RingTheory.AdicCompletion.UniformCompletion
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Polynomial
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Sum
+import TauCeti.RingTheory.Huber.Restricted.Adic
+import TauCeti.RingTheory.Huber.Completion.Noetherian
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.MvPowerSeries.Rescale
+import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Examples of restricted power series over adic, discrete, and `p`-adic rings

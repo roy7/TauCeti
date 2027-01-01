@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.PartitionOfUnity.Basic
+import TauCeti.Topology.PartitionOfUnity.Basic
 import TauCeti.Topology.Order.Lattice
+public import Mathlib.Topology.PartitionOfUnity
 
 /-!
 # Finite-subset gaps of a partition of unity and their countable recolouring

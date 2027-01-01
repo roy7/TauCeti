@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.AlgebraicSpace.SmallEtale.SchemeSite
 import TauCeti.AlgebraicGeometry.Sites.Big.StructureSheaf
 import TauCeti.AlgebraicGeometry.Sites.Etale.Subcanonical
 import TauCeti.CategoryTheory.Sites.KernelPair
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # The structure sheaf of an algebraic space

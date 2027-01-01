@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.CochainComplex.Antidiagonal
+import TauCeti.Algebra.Homology.CochainComplex.Antidiagonal
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Filtration.Integral
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Filtration.ModTwo
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Opposite
+import TauCeti.Geometry.Manifold.Morse.Boundary.Opposite
 public import Mathlib.LinearAlgebra.Dual.Defs
 import TauCeti.Algebra.Ring.Parity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Duality between the bands of a Morse function and of its negation

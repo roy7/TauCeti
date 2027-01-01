@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UnitInterval
-public import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
-public import TauCeti.Topology.Homotopy.OfApplyZero
+import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
+import TauCeti.Topology.Homotopy.OfApplyZero
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # Deformations of an attached space

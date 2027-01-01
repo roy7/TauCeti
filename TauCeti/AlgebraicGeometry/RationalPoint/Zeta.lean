@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.RationalPoint.ClosedPoint
-public import TauCeti.RingTheory.PowerSeries.EulerTransform
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import Mathlib.RingTheory.PowerSeries.Log
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Point-count zeta series and integral Euler products

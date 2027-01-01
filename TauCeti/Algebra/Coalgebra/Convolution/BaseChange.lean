@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Coalgebra.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.Convolution
+public import Mathlib.RingTheory.Bialgebra.Basic
+public import Mathlib.RingTheory.Coalgebra.Convolution
+public import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Convolution over a base-changed coalgebra

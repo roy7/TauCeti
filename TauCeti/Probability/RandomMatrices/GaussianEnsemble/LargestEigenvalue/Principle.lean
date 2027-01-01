@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.UpperBound
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.OperatorNorm
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.UpperBound
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.OperatorNorm
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Probability.Distributions.BetaGas.OneParticle
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.SubGaussian.Gaussian.Real
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.EdgeLimit
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.LowerBound
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LargestEigenvalue.Rate
+import TauCeti.Probability.LargeDeviations.RateFunction
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+public import TauCeti.Probability.LargeDeviations.Weak
+public import TauCeti.Probability.Distributions.BetaGas.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # The large deviation principle for the largest eigenvalue of the Gaussian ensembles

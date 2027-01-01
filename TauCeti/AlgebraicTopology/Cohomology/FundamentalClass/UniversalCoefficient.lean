@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.CategoryTheory.Linear.Int

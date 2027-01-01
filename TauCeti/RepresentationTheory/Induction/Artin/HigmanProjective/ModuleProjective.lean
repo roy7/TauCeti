@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Artin.HigmanProjective
-public import TauCeti.RepresentationTheory.NormSplit.Higman
+import TauCeti.RepresentationTheory.Induction.Artin.HigmanProjective
+import TauCeti.RepresentationTheory.NormSplit.Higman
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.Data.ZMod.Defs
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.Algebra.MonoidAlgebra.Defs
 
 /-!
 # Multiplicative functions that are trivial on modules projective over `𝔽_ℓ[Δ]`

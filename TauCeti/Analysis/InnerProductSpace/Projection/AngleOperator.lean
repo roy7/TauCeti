@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Modulus
 public import TauCeti.Analysis.InnerProductSpace.Projection.PrincipalAngle
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # The cosine and sine angle operators of two subspaces

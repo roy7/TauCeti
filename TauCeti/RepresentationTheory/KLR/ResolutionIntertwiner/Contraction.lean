@@ -10,6 +10,7 @@ import TauCeti.Algebra.Polynomial.Semiconj
 import TauCeti.RepresentationTheory.KLR.Scalars
 import Mathlib.Algebra.Ring.Semiconj
 import Mathlib.Tactic.NoncommRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Contracting a crossing with a resolution intertwiner

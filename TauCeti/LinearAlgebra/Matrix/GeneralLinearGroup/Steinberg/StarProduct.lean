@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Symbol
 import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Normalizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.UniversalCentralExtension
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.BlockSum
 
 /-!
 # The star product of commuting elementary matrices

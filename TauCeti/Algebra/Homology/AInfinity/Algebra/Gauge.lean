@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
+import TauCeti.Algebra.Homology.AInfinity.Algebra.BarDifferential
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hochschild.Basic
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Minimal
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Exp
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.CoalgHom
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.CoalgHom
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gauge transformations of `A∞` structures

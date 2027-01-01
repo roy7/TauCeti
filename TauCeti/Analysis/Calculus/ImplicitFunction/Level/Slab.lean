@@ -7,14 +7,16 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Prod
 public import Mathlib.Analysis.ODE.Basic
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
-public import TauCeti.Analysis.Calculus.VectorField
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.VectorField
 public import TauCeti.Dynamics.Flow.TimeDependent
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible.Prod
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+public import Mathlib.Analysis.Calculus.VectorField
 
 /-!
 # Level-adapted coordinates in a slab of regular levels

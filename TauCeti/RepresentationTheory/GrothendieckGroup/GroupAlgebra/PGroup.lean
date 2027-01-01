@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PowerOrder
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Finrank
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PowerOrder
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Finrank
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.AsModule
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Grothendieck group of a finite `p`-group in characteristic `p`

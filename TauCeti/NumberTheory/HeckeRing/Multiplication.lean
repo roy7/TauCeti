@@ -5,7 +5,9 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+public import TauCeti.NumberTheory.HeckeRing.Multiplicity.Basic
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Hecke rings: the convolution product

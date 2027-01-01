@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.MeasurableSpace
-public import TauCeti.Probability.Independence.Integration
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Probability.Independence.Integration
+import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Probability.Moments.WeightedTruncation
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.Matrix.DotProduct
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Second-moment bounds for independent quadratic forms

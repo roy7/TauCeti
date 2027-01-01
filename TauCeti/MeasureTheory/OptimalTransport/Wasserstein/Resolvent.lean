@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.PotentialEnergy
 import TauCeti.Analysis.GradientFlow.MoreauYosida.Existence
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Compactness
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.LowerSemicontinuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Existence of the Jordan–Kinderlehrer–Otto step

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import TauCeti.Algebra.Lie.Symplectic.SpecialLinear
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
 import TauCeti.Algebra.Lie.SpecialLinear.Killing
 import TauCeti.Algebra.Lie.Symplectic.Killing
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
+public import TauCeti.LinearAlgebra.Matrix.Realify
 
 /-!
 # `Sp(2, ℝ)`, `O(2)` and `GL(1, ℂ)` in rank one, and the Killing forms of `𝔰𝔭(2)` and `𝔰𝔭(4)`

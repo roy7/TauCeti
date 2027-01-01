@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.Exponent
+import TauCeti.Analysis.Normed.Interpolation.Exponent
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Density of the intersection in the real interpolation spaces

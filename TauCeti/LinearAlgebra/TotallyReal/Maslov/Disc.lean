@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Annulus
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Prod
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Annulus
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Prod
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Map
+public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Index
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The boundary Maslov index on the disc

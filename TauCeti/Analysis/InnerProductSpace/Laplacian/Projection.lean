@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Trace
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Laplacian of the squared norm of an orthogonal projection

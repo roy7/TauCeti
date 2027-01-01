@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.ContentIdeal
-public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Faithful
+import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Faithful
 public import TauCeti.Algebra.Coalgebra.Comodule.Character
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Naturality
 import TauCeti.LinearAlgebra.Charpoly.Nilpotent
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
 
 /-!
 # The unipotence ideal of a representation

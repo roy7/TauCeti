@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.RealReductive.Iwasawa.RestrictedWeylGroup
+import TauCeti.Geometry.Lie.RealReductive.Iwasawa.RestrictedWeylGroup
 import TauCeti.Geometry.Lie.RealReductive.MaximalAbelian
 import TauCeti.Geometry.Lie.RealReductive.Polar
 import TauCeti.Geometry.Lie.RealReductive.Quotient
+public import TauCeti.Geometry.Lie.RealReductive.RestrictedWeylGroup
+public import TauCeti.Geometry.Lie.RealReductive.Iwasawa.Basic
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The decomposition `G = K A K` of a real reductive group

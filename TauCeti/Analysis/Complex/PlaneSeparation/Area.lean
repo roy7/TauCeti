@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
 -- Supplies the locally convex, hence locally connected, instance on the complex plane.
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The area enclosed by a Jordan curve

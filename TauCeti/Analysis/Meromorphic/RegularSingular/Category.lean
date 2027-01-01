@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Subcategory
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Subcategory
 public import TauCeti.Analysis.Meromorphic.RegularSingular
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Equivalence
 
 /-!
 # The category of regular singular q-difference modules

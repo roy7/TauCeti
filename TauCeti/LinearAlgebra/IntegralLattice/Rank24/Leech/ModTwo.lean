@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.ModTwo
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.AntipodalPairs
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.AntipodalPairs
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Isometry
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Leech minimal pairs in the mod-two module

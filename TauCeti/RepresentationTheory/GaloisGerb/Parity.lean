@@ -11,6 +11,9 @@ import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.LinearAlgebra.Determinant.Complex.ConjugateLinear
 import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Parity for real gerb representations of odd weight

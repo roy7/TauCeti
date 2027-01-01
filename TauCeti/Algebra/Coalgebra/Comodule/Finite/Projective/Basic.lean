@@ -8,12 +8,13 @@ module
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.RingTheory.SimpleModule.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.StrongMonoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
 public import TauCeti.CategoryTheory.Monoidal.Subcategory
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.CategoryTheory.ObjectProperty.Biproducts
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 
 /-!
 # Finite projective comodules

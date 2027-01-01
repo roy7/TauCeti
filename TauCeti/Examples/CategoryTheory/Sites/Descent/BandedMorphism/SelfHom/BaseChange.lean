@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.SelfHom.BaseChange
+public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Checks for base change of the self-morphism sheaves and transport

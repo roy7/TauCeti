@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Huber.TateGauge.Basic
 public import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unit-ball Tate gauge and discrete rounding

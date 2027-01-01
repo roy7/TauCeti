@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Rescale.Basic
 public import TauCeti.RepresentationTheory.KLR.Restrict.Basic
 import TauCeti.Data.Set.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rescaling and colour restriction of quiver Hecke algebras

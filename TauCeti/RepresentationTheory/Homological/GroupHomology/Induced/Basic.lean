@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
 public import TauCeti.RepresentationTheory.Induction.TrivialSubgroup
-public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homology of modules induced from the trivial subgroup

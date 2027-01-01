@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.Calculus.ImplicitContDiff
-public import TauCeti.Analysis.Analytic.Inverse
+import TauCeti.Analysis.Analytic.Inverse
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Analysis.Analytic.IteratedDeriv

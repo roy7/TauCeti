@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.CompositeCorrespondence.Degree
-public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Alteration
+import TauCeti.AlgebraicGeometry.Birational.CompositeCorrespondence.Degree
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Alteration
+public import TauCeti.AlgebraicGeometry.Birational.CompositeCorrespondence.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Alteration
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # `(q_Y, q_Z)` is an alteration

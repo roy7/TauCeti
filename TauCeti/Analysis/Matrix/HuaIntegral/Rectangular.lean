@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.HuaIntegral.Basic
+import TauCeti.Analysis.Matrix.HuaIntegral.Basic
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.Analysis.Real.Pi.Bounds
 import TauCeti.LinearAlgebra.Matrix.Gram.Completion
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Hua bounds for rectangular affine families

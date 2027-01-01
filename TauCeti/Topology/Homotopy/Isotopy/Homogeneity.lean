@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Isotopy.PointMotion
+import TauCeti.Topology.Homotopy.Isotopy.PointMotion
 public import Mathlib.LinearAlgebra.Dimension.Basic
 import TauCeti.Geometry.Manifold.Connected
+public import TauCeti.Topology.Homotopy.Isotopy.Basic
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Homogeneity of connected topological manifolds

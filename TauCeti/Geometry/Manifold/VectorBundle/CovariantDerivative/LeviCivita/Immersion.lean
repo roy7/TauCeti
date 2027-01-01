@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The Levi-Civita connection of an isometric immersion

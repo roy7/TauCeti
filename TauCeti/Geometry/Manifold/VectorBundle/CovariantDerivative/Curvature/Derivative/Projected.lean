@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Projected
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Projected
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.Analysis.Normed.Group.FiniteSum
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Projected
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The covariant derivative of the curvature of the projected connection

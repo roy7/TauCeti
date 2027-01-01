@@ -8,10 +8,10 @@ module
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Topology.Algebra.Constructions
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Positive
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Positive
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
 
 import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Topology.Algebra.Group.Units
@@ -21,6 +21,7 @@ import TauCeti.Analysis.Matrix.Triangular
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.Topology.Algebra.UnitaryGroup
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Positive
+import TauCeti.Topology.Algebra.Star.Unitary
 
 /-!
 # The Iwasawa decomposition of `GL n ℝ` and `GL n ℂ`

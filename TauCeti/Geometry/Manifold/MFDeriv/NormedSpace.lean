@@ -10,6 +10,8 @@ public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Derivatives of vector-valued functions

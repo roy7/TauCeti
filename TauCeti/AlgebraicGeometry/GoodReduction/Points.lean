@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
+import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
 public import TauCeti.AlgebraicGeometry.GoodReduction.AbelianVariety
 public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange

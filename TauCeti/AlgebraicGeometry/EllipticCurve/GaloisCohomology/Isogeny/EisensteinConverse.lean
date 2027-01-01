@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Character
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Isogeny
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Eisenstein converse condition

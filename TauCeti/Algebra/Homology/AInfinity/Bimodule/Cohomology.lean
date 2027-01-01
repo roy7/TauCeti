@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Components
-public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
+import TauCeti.Algebra.Homology.AInfinity.Bimodule.Components
+import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
 public import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.Algebra.Homology.SquareZero
+public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Unary cohomology of A-infinity bimodules

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.Vacuum.VectorField
-public import TauCeti.Algebra.Vertex.Reconstruction
+import TauCeti.Algebra.Vertex.Reconstruction
 public import TauCeti.Algebra.Vertex.Subalgebra
 
 /-!

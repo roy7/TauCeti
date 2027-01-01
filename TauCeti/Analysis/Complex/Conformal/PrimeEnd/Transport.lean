@@ -10,6 +10,9 @@ import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Separation.InvFunOn
+import TauCeti.Topology.Path.Map
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transporting prime ends along maps injective on the closure

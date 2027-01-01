@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
-public import TauCeti.LinearAlgebra.End.Nilpotent.Centralizer
+import TauCeti.Algebra.Lie.GeneralLinear.Finrank
+import TauCeti.LinearAlgebra.End.Nilpotent.Centralizer
 import TauCeti.Algebra.Lie.OfAssociative
 import TauCeti.Combinatorics.Enumerative.Partition.ColumnSquares
+public import TauCeti.LinearAlgebra.End.JordanChain.Partition
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
+public import Mathlib.Algebra.Lie.Classical
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Dimensions of nilpotent orbits in `gl n` and `sl n`

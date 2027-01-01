@@ -11,6 +11,8 @@ public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.Bas
 import TauCeti.Analysis.Analytic.Binomial
 import TauCeti.Analysis.SpecialFunctions.Beta.Holomorphy
 import TauCeti.RingTheory.Binomial
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Euler's integral for Appell's `F₁`

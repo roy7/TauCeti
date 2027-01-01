@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Circle.RestrictTorsion
+import TauCeti.Analysis.Complex.Circle.RestrictTorsion
 public import Mathlib.NumberTheory.MulChar.Basic
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Circle-valued multiplicative characters

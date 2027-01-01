@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Sobolev.Local.Trace.FlatSegment
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.BoundaryCondition
+public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Trace boundary conditions on bordered Sobolev sections

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.StandardComodule
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 import TauCeti.Data.List.Involutive
 import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
+import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Levi
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
 
 /-!
 # Complete reducibility of the doubled minuscule E₆ representation

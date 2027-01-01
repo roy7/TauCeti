@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.CircleFamily.Pullback
 public import TauCeti.Geometry.Manifold.DifferentialForm.Torus
 public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Torus
+import TauCeti.Geometry.Manifold.DifferentialForm.Leibniz
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The angle forms and the time forms of a smooth family of tori

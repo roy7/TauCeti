@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.BumpFunction.DerivativeApproximation
 import TauCeti.Geometry.Manifold.ContMDiff.Chart.Cutoff
 import TauCeti.Geometry.Manifold.ExtChartAt.Image
 import TauCeti.Topology.Algebra.Support
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth approximation in a single chart

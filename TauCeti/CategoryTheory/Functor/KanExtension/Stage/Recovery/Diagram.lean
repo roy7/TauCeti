@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Basic
-public import TauCeti.CategoryTheory.Functor.KanExtension.Stage.Recovery.Basic
+import TauCeti.CategoryTheory.Functor.KanExtension.Stage.Recovery.Basic
+public import Mathlib.CategoryTheory.Functor.KanExtension.Basic
 
 /-!
 # Recovering a presheaf from restrictions to stages

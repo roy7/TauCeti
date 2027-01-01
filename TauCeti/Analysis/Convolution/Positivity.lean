@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convolution.Basic
-public import TauCeti.Analysis.Convex.Topology
+import TauCeti.Analysis.Convolution.Basic
+import TauCeti.Analysis.Convex.Topology
+public import Mathlib.Analysis.Convolution
 
 /-!
 # Strict positivity of convolutions

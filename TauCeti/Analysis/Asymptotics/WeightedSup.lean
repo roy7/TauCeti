@@ -11,6 +11,9 @@ public import TauCeti.Analysis.Asymptotics.RapidDecay
 public import TauCeti.Analysis.MvPolynomial.L1Norm
 import Mathlib.Basic.ENNReal.Operations
 import Mathlib.Topology.Instances.ENNReal.Lemmas
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weighted sup seminorms over a set

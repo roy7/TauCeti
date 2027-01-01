@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.GroupAction.Equiv
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Functoriality of explicit continuous cohomology in degrees one and two

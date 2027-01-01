@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.ExponentialFamily.LogPartition
+import TauCeti.Statistics.ExponentialFamily.LogPartition
 
 import Mathlib.Analysis.Analytic.Linear
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.InnerProductSpace.Dual
+public import TauCeti.Statistics.ExponentialFamily.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # The mean map of a natural exponential family

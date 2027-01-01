@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.FiniteType.PointSeparation
-public import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.LinearAlgebra.TensorProduct.Separation
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Point separation after tensoring

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Entropy.Doubling
+import TauCeti.Dynamics.Entropy.Doubling
 public import TauCeti.Dynamics.Entropy.Pressure
 import TauCeti.Analysis.Asymptotics.ExpGrowth
 

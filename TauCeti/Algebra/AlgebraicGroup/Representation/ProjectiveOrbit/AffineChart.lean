@@ -6,9 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
+import TauCeti.Algebra.AlgebraicGroup.Solvable.LieKolchin
 import TauCeti.LinearAlgebra.Unimodular
 import Mathlib.RingTheory.HopfAlgebra.GroupLike
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Affine charts containing solvable projective orbits

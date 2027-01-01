@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.Defs
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.OreExtension.Division
+import TauCeti.Algebra.OreExtension.Division
 
 import Mathlib.Tactic
+public import TauCeti.Algebra.OreExtension.Degree
 
 /-!
 # Cyclic modules over Ore extensions

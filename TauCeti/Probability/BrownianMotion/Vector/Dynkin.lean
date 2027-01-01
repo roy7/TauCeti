@@ -18,6 +18,9 @@ import TauCeti.Probability.Process.Filtration.Version
 import TauCeti.Probability.Process.Progressive
 import TauCeti.Probability.Process.TimeIntegral
 import TauCeti.Probability.Process.TimeMeasure
+import TauCeti.Probability.Process.Stopping
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Dynkin's formula for Brownian motion in an inner product space

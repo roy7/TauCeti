@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.OffDiagonal
+import TauCeti.Algebra.Group.OffDiagonal
 public import TauCeti.Combinatorics.SimpleGraph.Cohomology.Map
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Rooting
-public import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
+import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
 public import TauCeti.RepresentationTheory.KLR.Parameters.Rescale
 
 import TauCeti.Algebra.Group.PowMonoidHom
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rescaling classes of quiver Hecke parameters

@@ -14,6 +14,9 @@ import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Roots
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Charpoly
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut.Kronecker
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The spectrum of conjugation on a matrix algebra

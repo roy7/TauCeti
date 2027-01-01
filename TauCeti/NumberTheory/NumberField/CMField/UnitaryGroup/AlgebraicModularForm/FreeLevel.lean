@@ -6,14 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FixedSubmodule
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Centralizer
 public import TauCeti.GroupTheory.DoubleCoset.Mass
-public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.GroupTheory.Index.Basic
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
-import TauCeti.RepresentationTheory.Coinduced.FreeLevel
+public import TauCeti.RepresentationTheory.Coinduced.FreeLevel
 
 /-!
 # Dimension of algebraic modular forms at a free unitary level

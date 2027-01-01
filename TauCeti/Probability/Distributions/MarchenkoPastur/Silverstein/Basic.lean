@@ -13,6 +13,7 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.IterateContraction
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Basic.Complex.OfRealSub
 import TauCeti.MeasureTheory.Integral.OneAddOfRealMul.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Silverstein's equation

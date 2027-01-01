@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
-public import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
 import TauCeti.NumberTheory.NumberField.IntegralSqrt
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The discriminant of a quadratic field is its fundamental discriminant

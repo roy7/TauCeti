@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.Mass
+import TauCeti.InformationTheory.ConditionalLabelEntropy.Mass
 import TauCeti.MeasureTheory.MeasurableSpace.FiniteLabels
+public import TauCeti.InformationTheory.ConditionalLabelEntropy
 
 /-!
 # Approximating entropy by finite observations

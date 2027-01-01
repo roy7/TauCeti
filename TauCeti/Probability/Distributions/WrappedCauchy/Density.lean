@@ -14,6 +14,8 @@ import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.MeasureTheory.Integral.Circle.Haar
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Fourier
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.Analysis.Complex.Poisson.Integral
+import TauCeti.Analysis.Complex.Poisson.Basic
 
 /-!
 # Density of the wrapped Cauchy law

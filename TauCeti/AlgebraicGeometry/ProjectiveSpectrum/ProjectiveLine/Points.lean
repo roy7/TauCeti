@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
+import TauCeti.CategoryTheory.Comma.Over
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Polynomial chart points of the projective line

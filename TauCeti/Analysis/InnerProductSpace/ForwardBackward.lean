@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Resolvent
 import TauCeti.Analysis.InnerProductSpace.KrasnoselskiiMann
+import TauCeti.Analysis.InnerProductSpace.FirmlyNonexpansive
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Forward–backward splitting

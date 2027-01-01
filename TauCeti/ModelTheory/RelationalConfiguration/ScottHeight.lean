@@ -7,6 +7,10 @@ module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.BackAndForth
 public import TauCeti.ModelTheory.Scott.Height
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Isomorphism of configurations at the Scott height

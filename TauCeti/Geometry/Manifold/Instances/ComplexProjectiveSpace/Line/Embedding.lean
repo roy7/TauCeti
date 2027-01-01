@@ -13,6 +13,10 @@ import TauCeti.Geometry.Manifold.Complex.Immersion
 import TauCeti.Geometry.Manifold.Projectivization.Map
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Projectivization
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Projectivization
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lines of complex projective space as pseudoholomorphic embeddings

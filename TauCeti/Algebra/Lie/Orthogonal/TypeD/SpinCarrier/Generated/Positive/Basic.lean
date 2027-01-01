@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Connected
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Smooth
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Connected
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Smooth
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Generated.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 
 /-!
 # The positive subgroup generated over a field in the type-Dₙ spin carrier

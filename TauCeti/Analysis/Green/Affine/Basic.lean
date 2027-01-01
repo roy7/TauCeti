@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Basic
-public import TauCeti.Analysis.Green.Cell
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.Analysis.Green.Cell
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.MeasureTheory.Integral.Bochner.Affine
 import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Convex.Hull
 import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import TauCeti.Analysis.Complex.Coordinates
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import TauCeti.LinearAlgebra.Complex.Determinant
 
 /-!
 # Affine pullback and invertible changes of planar coordinates

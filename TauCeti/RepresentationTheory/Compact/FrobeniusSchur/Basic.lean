@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.Averaging
-public import TauCeti.RepresentationTheory.Continuous.Square.Character
+import TauCeti.RepresentationTheory.Compact.Averaging
+import TauCeti.RepresentationTheory.Continuous.Square.Character
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.RepresentationTheory.Tensor.Square
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Continuous.Character
+public import TauCeti.RepresentationTheory.ExteriorPower
+public import TauCeti.RepresentationTheory.SymmetricPower
+import Mathlib.MeasureTheory.Group.Integral
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Frobenius-Schur indicator of a compact group

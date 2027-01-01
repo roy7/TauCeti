@@ -4,9 +4,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
-public import TauCeti.Analysis.Fourier.L2Multiplier.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
+import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Fourier
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Basic
+public import Mathlib.Analysis.Fourier.LpSpace
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Fourier representation of upper half-plane Hardy slices

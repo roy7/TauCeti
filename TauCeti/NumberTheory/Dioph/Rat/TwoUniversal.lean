@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Degrees
-public import TauCeti.NumberTheory.Dioph.Rat.SemilocalTrace
+import TauCeti.NumberTheory.Dioph.Rat.SemilocalTrace
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Algebra.MvPolynomial.Rename
 import TauCeti.Algebra.MvPolynomial.Monomial
@@ -14,6 +14,7 @@ import TauCeti.Algebra.MvPolynomial.Rename
 import TauCeti.Algebra.Ring.PythagorasNumber.Rat
 import TauCeti.NumberTheory.Padics.RatCast
 import TauCeti.NumberTheory.Quaternion.Ramification.Prime
+public import TauCeti.NumberTheory.Dioph.Rat.QuaternionTrace
 
 /-!
 # Koenigsmann's two-universal-variable definition of `ℤ` in `ℚ`

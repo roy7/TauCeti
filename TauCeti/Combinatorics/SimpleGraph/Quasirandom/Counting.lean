@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Quasirandom.Basic
 import TauCeti.Combinatorics.DenseGraphLimits.Counting
 import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.FiniteGraph.Basic
 import TauCeti.Combinatorics.SimpleGraph.Density
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
 
 /-!
 # Discrepancy controls the homomorphism densities

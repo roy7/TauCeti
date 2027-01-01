@@ -10,6 +10,10 @@ import TauCeti.FieldTheory.GaloisGroups.Certificate.Examples
 import TauCeti.FieldTheory.GaloisGroups.Cubic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.Normal.Closure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Solvably closed subfields of `ℚ^alg`

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.Analysis.Matrix.Ultra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Principal-minor series from two-sided matrix bounds

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Trace
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Trace
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Square
+public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # Clifford bivectors in an orthonormal basis

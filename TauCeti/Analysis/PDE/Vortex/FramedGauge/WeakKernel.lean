@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Linearization
-public import TauCeti.Analysis.PDE.Vortex.RightInverse
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Linearization
+import TauCeti.Analysis.PDE.Vortex.RightInverse
 public import TauCeti.Analysis.PDE.Vortex.WeakKernel
 public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Multiplication
+import TauCeti.MeasureTheory.Function.Lp.Operator.Multiplication
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.Analysis.Complex.Circle.Basic
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Basic
+import TauCeti.MeasureTheory.Function.L2Space
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gauge covariance of the weak kernel and the weak right inverse of the vortex operator

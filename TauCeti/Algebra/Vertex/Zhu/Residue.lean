@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Binomial
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.RingTheory.Binomial
 import TauCeti.RingTheory.Binomial.PascalSum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Zhu's binomial residues of fields

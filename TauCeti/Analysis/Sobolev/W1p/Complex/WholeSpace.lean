@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.Complex
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex Sobolev space `W^{1,2}(ℝ^ι; ℂ)` of the whole space

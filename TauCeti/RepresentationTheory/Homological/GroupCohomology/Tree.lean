@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupAction.Hom
-public import TauCeti.RepresentationTheory.Augmentation.Basic
+import TauCeti.RepresentationTheory.Augmentation.Basic
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Orbits
 public import TauCeti.RepresentationTheory.Rep.Permutation.Graph
 import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Permutation.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The cohomology exact sequence of a group acting on a tree

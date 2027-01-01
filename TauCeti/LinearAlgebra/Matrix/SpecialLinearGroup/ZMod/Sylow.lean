@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 public import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.GroupTheory.Sylow
 import TauCeti.Data.Nat.GCD
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
+public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-!
 # Order-`p` subgroups of `SL₂(𝔽ₚ)` are conjugate to the transvection subgroup

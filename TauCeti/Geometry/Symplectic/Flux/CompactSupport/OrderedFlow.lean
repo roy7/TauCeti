@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport
-public import TauCeti.Geometry.Symplectic.Flux.OrderedFlow
+import TauCeti.Geometry.Symplectic.Flux.OrderedFlow
 
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Symplectic.Flux.Velocity
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.OrderedFlow
+import TauCeti.Geometry.Symplectic.Flux.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Ordered flows of compactly supported symplectic vector fields

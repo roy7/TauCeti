@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Serre.Cycle.Examples
-public import TauCeti.GroupTheory.GraphOfGroups.Rank
+import TauCeti.Combinatorics.Graph.Serre.Cycle.Examples
+import TauCeti.GroupTheory.GraphOfGroups.Rank
 
 /-!
 # Fundamental groups and cycle modules of the double edge, the theta graph and the segment

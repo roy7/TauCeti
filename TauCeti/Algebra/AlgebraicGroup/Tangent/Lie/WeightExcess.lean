@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
 public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.HyperbolicShift.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Dual
 import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.Equivariance
 import TauCeti.Algebra.Lie.Sl2.ExtraneousPoints
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weight excesses

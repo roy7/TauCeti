@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Balanced.Basic
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
 import TauCeti.Algebra.Group.Submonoid.Closure
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # Restriction of a base under scalar restriction

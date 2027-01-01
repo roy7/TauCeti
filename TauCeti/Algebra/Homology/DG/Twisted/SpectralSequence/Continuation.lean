@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence
-public import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
+import TauCeti.Algebra.Homology.SpectralObject.SpectralSequenceMap
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Homotopy
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
 
 /-!
 # Continuation maps and the index spectral sequence

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 public import Mathlib.LinearAlgebra.Prod
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Ideal-power torsion in a module of compatible pairs

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.Rescaled
-public import TauCeti.Analysis.PDE.GreenFunction.Representation.Disk
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Rescaled
+import TauCeti.Analysis.PDE.GreenFunction.Representation.Disk
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
 import TauCeti.Analysis.Convolution.Basic
 import TauCeti.Analysis.Convolution.CompactSupport
@@ -18,6 +18,13 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Sobolev
 import TauCeti.MeasureTheory.Integral.Kernel.Potential
 import TauCeti.Geometry.Euclidean.Volume.Sphere
+public import TauCeti.Analysis.PDE.GreenFunction.Rescaled
+public import TauCeti.Analysis.PDE.GreenFunction.Disk
+import TauCeti.Analysis.PDE.FundamentalSolution.Sobolev
+public import TauCeti.Analysis.PDE.PoissonIntegral.Rescaled
+public import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Topology.Algebra.Support
+public import Mathlib.Analysis.Convolution
 
 /-!
 # The Green potential of a ball through the Poisson integral of a trace

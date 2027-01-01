@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ExteriorPower
-public import TauCeti.Topology.Algebra.Module.Multilinear.ModuleTopology
+import TauCeti.Topology.Algebra.Module.Multilinear.ModuleTopology
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Continuity of exterior powers of representations

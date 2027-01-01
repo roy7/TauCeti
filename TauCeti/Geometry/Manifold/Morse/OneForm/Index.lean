@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.OneForm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of a zero of a Morse one-form

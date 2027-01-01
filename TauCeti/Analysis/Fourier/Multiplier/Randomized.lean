@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
+import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
-public import TauCeti.Probability.Distributions.Steinhaus.Basic
+import TauCeti.Probability.Distributions.Steinhaus.Basic
 public import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.Norm
@@ -17,6 +17,11 @@ import TauCeti.Analysis.Fourier.Mollifier
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
 import TauCeti.MeasureTheory.Covering.DensityTheorem
 import TauCeti.MeasureTheory.Measure.Haar.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+import TauCeti.Analysis.Fourier.ChangeOfVariables
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Randomized tests for Fourier multiplier symbols

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Torsion.Basic
 public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Specialization
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+public import TauCeti.Algebra.Module.Torsion.Map
+import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Wild inertia on Tate-curve torsion

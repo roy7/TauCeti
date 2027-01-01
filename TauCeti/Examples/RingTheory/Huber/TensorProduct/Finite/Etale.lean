@@ -8,6 +8,34 @@ module
 public import TauCeti.RingTheory.Huber.TensorProduct.Finite.Etale
 public import Mathlib.RingTheory.Etale.Pi
 public import Mathlib.Topology.Instances.ZMod
+public import TauCeti.RingTheory.Huber.AdicHom.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import TauCeti.RingTheory.Huber.TensorProduct.Plus
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.RingTheory.Huber.ClosedSubmodule
+import TauCeti.RingTheory.Huber.DenseSubmodule
+import TauCeti.RingTheory.Huber.Perturbation
+import TauCeti.Topology.Algebra.Module.Noetherian
+import TauCeti.RingTheory.Huber.OpenMapping
+import TauCeti.RingTheory.Huber.ZeroSequenceOfUnits
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
+import TauCeti.Topology.Algebra.OpenMapping.Henkel
+import TauCeti.Topology.Algebra.OpenMapping.Complete
+import TauCeti.Topology.Algebra.OpenMapping.Sequence
+import TauCeti.Topology.Algebra.OpenMapping.Basic
+import TauCeti.Topology.Algebra.Group.Pointwise
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.LinearAlgebra.End.Split
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Module.Finite
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Finite étale base change along a nonflat map

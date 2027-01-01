@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
+import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.MeasureTheory.Integral.MeanInequalities
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # `L²` bounds on `β` and `∂bar_a α` at large parameter

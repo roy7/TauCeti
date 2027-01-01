@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature.Scalar
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Curvature.Scalar
 import TauCeti.Analysis.InnerProductSpace.Projection.Inner
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.LevelSet
+public import TauCeti.Geometry.Manifold.Riemannian.Submersion.ONeill.NormSq
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Integrability
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Smoothness
+public import TauCeti.Geometry.Manifold.Riemannian.Immersion.SecondFundamentalForm.Norm
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Riemann
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The fibres of a Riemannian submersion: totally geodesic fibres and O'Neill's formula

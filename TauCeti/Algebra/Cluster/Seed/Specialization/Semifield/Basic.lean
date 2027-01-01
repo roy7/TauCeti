@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.Regular
-public import TauCeti.Algebra.Cluster.Seed.Specialization.Semifield.Transport
+import TauCeti.Algebra.Cluster.Seed.Specialization.Semifield.Transport
 
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
+public import TauCeti.Algebra.Cluster.Seed.Normalized
+public import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
+public import TauCeti.Algebra.Cluster.Seed.Expansion
 
 /-!
 # Semifield functoriality and ring specialization of cluster algebras

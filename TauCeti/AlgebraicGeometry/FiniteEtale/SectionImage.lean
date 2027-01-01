@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
-public import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Section
+import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Section
 
 /-!
 # Detecting section images in a geometric fibre

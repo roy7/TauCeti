@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.GaloisSymbol
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.GaloisSymbol
 public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.SymbolGroup
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import TauCeti.Algebra.AddCircle
 import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Descent
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Invariant
 import TauCeti.RingTheory.RootsOfUnity.ZMod
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Symbol
+public import TauCeti.FieldTheory.GaloisCohomology.GaloisSymbol.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The local Tate isomorphism

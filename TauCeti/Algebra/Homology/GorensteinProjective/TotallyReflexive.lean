@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Ext
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Splice
-public import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Category.ModuleCat.Ext.Extension
-public import TauCeti.LinearAlgebra.Dual.Reflexive
+import TauCeti.Algebra.Homology.TotallyAcyclic.Ext
+import TauCeti.Algebra.Homology.TotallyAcyclic.Splice
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import TauCeti.Algebra.Category.ModuleCat.Ext.Extension
+import TauCeti.LinearAlgebra.Dual.Reflexive
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+import TauCeti.Algebra.Homology.TotallyAcyclic.Projective
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
+import TauCeti.Algebra.Homology.Ext.Presentation
+public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
 
 /-!
 # Totally reflexive modules

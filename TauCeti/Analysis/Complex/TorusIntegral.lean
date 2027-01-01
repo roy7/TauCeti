@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+public import Mathlib.MeasureTheory.Integral.TorusIntegral
 
 /-!
 # Analytic parameter dependence of torus integrals

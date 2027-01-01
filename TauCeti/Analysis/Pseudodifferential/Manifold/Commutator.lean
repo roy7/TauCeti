@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
+import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Algebra.Algebra.Bilinear
 import TauCeti.Algebra.Module.LinearMap.Basic
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Pseudodifferential.Composition.Compression
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.OutputSupport.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
 
 /-!
 # Commutators of pseudodifferential operators on a manifold

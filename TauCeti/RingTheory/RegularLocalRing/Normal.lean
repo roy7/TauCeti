@@ -6,6 +6,25 @@ Authors: Taylor Dupuy, Thomas Tucker, Zhuoran Wang
 module
 
 public import TauCeti.RingTheory.SerreCondition.Normal
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.CohenMacaulay.Normal
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.RingTheory.IntegralClosure.LocalRing
+import TauCeti.RingTheory.Ideal.Annihilator
+import TauCeti.RingTheory.SerreCondition.Localization
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
+import TauCeti.RingTheory.Regular.LinearMap
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import TauCeti.RingTheory.RegularLocalRing.Locus
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.RingTheory.Ideal.Colon
+import TauCeti.RingTheory.KrullDimension.Regular
+import TauCeti.LinearAlgebra.Span.Basic
 
 /-!
 # Regular rings are normal

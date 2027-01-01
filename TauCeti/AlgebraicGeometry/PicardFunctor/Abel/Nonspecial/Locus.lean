@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Fiber.Nonspecial
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Relative
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The rank-one nonspecial locus of a relative Picard class

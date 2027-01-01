@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
-public import TauCeti.Statistics.LinearModel.Aitken
+import TauCeti.Statistics.LinearModel.Aitken
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.LeastSquares.Estimable
 import TauCeti.Analysis.InnerProductSpace.Projection.CompAdjoint
 import TauCeti.Probability.Moments.Covariance.Basic
+public import TauCeti.Probability.Moments.SecondOrder
 
 /-!
 # The Gauss–Markov theorem

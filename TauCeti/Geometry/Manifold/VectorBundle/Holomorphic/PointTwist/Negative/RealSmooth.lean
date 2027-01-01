@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Negative.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.RealSmooth
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 
 /-!
 # The inclusion of a negative point twist, for real-smooth bundles

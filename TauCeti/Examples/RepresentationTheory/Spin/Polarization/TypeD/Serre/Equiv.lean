@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Polarization.Hyperbolic
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
+import TauCeti.RepresentationTheory.Spin.Polarization.Hyperbolic
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Serre.Equiv
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The type-D₄ Serre presentation: worked examples

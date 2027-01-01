@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Homogeneous
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.MonoidalAut
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!

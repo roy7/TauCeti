@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
+import TauCeti.Analysis.Asymptotics.RegularVariation.TruncatedMoment
 public import TauCeti.Probability.GaltonWatson.Kernel
 public import TauCeti.Probability.GaltonWatson.Tree
 import TauCeti.Probability.Distributions.Gaussian.Basic
@@ -15,6 +15,8 @@ import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.LocalLimit.Stable.FirstHit
 import TauCeti.Probability.Moments.Tail.Basic
 import TauCeti.Probability.Moments.Tail.Nat
+public import TauCeti.MeasureTheory.Integral.TruncatedMoment
+public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
 
 /-!
 # The size of a critical Bienaymé–Galton–Watson tree in the Gaussian domain of attraction

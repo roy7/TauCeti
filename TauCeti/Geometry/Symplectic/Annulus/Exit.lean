@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Data.ZMod.Induction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The exit set of the block of the cyclic action

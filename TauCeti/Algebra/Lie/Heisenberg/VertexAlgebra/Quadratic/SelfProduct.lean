@@ -6,9 +6,11 @@ Authors: jcguu95
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
 
-public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Contraction
+import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Contraction
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Quadratic.Defs
-public import TauCeti.LinearAlgebra.BilinearForm.Contraction
+import TauCeti.LinearAlgebra.BilinearForm.Contraction
+public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Self products of finite quadratic Fock states

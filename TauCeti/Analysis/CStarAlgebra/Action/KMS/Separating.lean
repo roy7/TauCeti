@@ -10,6 +10,8 @@ public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Basic
 public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
 import TauCeti.Analysis.CStarAlgebra.Action.GaussianSmearing
 import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The GNS vector of a KMS state is separating

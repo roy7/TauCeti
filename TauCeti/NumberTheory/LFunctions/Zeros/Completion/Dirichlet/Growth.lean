@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.FiniteOrder
-public import TauCeti.NumberTheory.LSeries.HurwitzZeta.Growth
+import TauCeti.NumberTheory.LSeries.HurwitzZeta.Growth
 
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Growth
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+import TauCeti.Analysis.Complex.GrowthOrder.Logarithmic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Order one of primitive Dirichlet completions

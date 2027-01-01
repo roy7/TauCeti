@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Centralizer.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import TauCeti.RingTheory.TensorProduct.LiftEquiv
 
 /-!
 # Base change of the centralizer of a homomorphism

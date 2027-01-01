@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Matrix.GeneralizedPower
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Analysis.Matrix.SelfAdjoint
 
 /-!
 # The derivative of the triangular Gram map

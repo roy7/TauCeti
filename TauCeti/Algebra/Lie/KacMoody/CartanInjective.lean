@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 import TauCeti.Algebra.Lie.OfAssociative
 import TauCeti.Algebra.Lie.Presentation.Serre.Lowering
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The Cartan subalgebra embeds in the Kac–Moody algebra

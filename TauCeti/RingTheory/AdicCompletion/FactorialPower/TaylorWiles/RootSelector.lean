@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.AdicCompletion.FactorialPower.TaylorWiles
 import Mathlib.Algebra.GroupWithZero.Idempotent
 import TauCeti.LinearAlgebra.End.CompositionRange
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
+import TauCeti.RingTheory.Idempotents.Localization
 
 /-!
 # Root selectors for Taylor–Wiles projectors

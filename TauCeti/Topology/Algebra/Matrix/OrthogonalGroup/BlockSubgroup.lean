@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.NormalForm
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry.NormalForm
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The block subgroups `O(1)^a × SO(2)^b` of the orthogonal group

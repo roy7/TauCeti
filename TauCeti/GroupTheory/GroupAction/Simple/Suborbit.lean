@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Subgroup.Simple
-public import TauCeti.GroupTheory.GroupAction.Primitive.Basic
+import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.Subgroup.Simple
+public import Mathlib.GroupTheory.GroupAction.Primitive
 
 /-!
 # Simplicity from a primitive suborbit

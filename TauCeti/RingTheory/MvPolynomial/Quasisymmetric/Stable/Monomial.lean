@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Basis
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
 import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Symmetric
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Products and symmetric functions in the monomial quasisymmetric functions

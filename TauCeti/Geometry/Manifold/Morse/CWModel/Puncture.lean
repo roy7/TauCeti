@@ -16,6 +16,10 @@ import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Puncture
 import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.LinearEquiv
 import TauCeti.Geometry.Manifold.Morse.CWModel.Proper
 import TauCeti.Geometry.Manifold.Morse.Generic.Strong
+import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Finite CW type of a compact smooth manifold with finitely many points removed

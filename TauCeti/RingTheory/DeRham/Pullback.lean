@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.RingTheory.DeRham.Complex
-public import TauCeti.RingTheory.Kaehler.DeRham.Basic
+import TauCeti.RingTheory.Kaehler.DeRham.Basic
 
 /-!
 # Pullback of ordinary differential forms

@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.GCD
+import TauCeti.Analysis.Polynomial.GCD
 
 import TauCeti.Topology.MetricSpace.SeparatedBalls
+import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Analysis.Normed.Field.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.MetricSpace.ProperSpace
 
 /-!
 # Common root matching for finite families of polynomials

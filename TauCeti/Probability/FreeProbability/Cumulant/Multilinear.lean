@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Multilinear.Basic
-public import TauCeti.Probability.FreeProbability.Cumulant.Product
+import TauCeti.Probability.FreeProbability.Cumulant.Product
+public import TauCeti.Probability.FreeProbability.Cumulant.Basic
 
 /-!
 # Multilinearity of free cumulants

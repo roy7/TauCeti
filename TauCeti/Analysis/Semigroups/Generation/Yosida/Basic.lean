@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Yosida
-public import TauCeti.Analysis.Semigroups.BoundedGenerator.Perturbation
+import TauCeti.Analysis.Semigroups.BoundedGenerator.Perturbation
 public import TauCeti.Analysis.Semigroups.Dissipative.Basic
 import TauCeti.Analysis.Normed.Algebra.Exponential
+public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
+import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Yosida approximations

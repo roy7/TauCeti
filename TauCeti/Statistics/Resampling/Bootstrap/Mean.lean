@@ -18,6 +18,7 @@ import TauCeti.Probability.CentralLimitTheorem.KolmogorovDist
 import TauCeti.Probability.CentralLimitTheorem.Lindeberg
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.StrongLaw
+import TauCeti.Probability.Cdf
 
 /-!
 # Consistency of the bootstrap of the mean

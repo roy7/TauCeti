@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.SublevelRegion
+import TauCeti.Topology.PathSpace.Moore.CodRestrict
+import TauCeti.Topology.PathSpace.Moore.SublevelSaturated
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The two halves of a continuation configuration between saturated regions

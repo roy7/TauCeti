@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
+import TauCeti.MeasureTheory.Measure.Haar.MulEquivHaarChar
 public import Mathlib.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Group.ModularCharacter
+public import Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Haar factor of an expanding automorphism

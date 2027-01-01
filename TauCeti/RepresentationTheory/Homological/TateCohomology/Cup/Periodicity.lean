@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TateNakayama
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.TateNakayama
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
+public import TauCeti.RepresentationTheory.Invariants
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Two-periodicity of a finite cyclic group by cup product

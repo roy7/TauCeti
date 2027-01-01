@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Injective.Envelope.Basic
-public import TauCeti.RingTheory.Artinian.FiniteLength
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.RingTheory.CompositionSeries.Additivity
 import TauCeti.Algebra.Module.LinearMap.HomLength
 import TauCeti.RingTheory.Length.Free
 import TauCeti.RingTheory.SimpleModule.Essential
 import TauCeti.RingTheory.Semisimple.Schur
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 
 /-!
 # Counting composition factors by Hom length into an injective envelope

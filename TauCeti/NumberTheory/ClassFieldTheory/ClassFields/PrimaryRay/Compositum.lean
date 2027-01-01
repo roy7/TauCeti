@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.Galois.Restriction
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.PrimaryRay.Basic
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Product
+import TauCeti.NumberTheory.NumberField.Global.RayClass.PurelyFinite
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Composita of primary ray class fields

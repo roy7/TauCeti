@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import TauCeti.LinearAlgebra.FixedSubmodule
-public import TauCeti.LinearAlgebra.FixedSubmodule.FiniteOrder
+import TauCeti.LinearAlgebra.FixedSubmodule.FiniteOrder
 public import TauCeti.LinearAlgebra.LinearMap.Ker
 public import TauCeti.LinearAlgebra.LinearMap.Range
 import Mathlib.Dynamics.FixedPoints.Basic

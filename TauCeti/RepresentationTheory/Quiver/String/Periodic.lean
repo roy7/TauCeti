@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Quiver.Path.Rotation
-public import TauCeti.RepresentationTheory.Quiver.String.Concatenation
+import TauCeti.RepresentationTheory.Quiver.String.Concatenation
 import TauCeti.Combinatorics.Quiver.Prefunctor
+public import TauCeti.RepresentationTheory.Quiver.String.Basic
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # Periodic strings

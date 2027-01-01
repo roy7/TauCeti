@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
 import TauCeti.Geometry.Manifold.Flow.Related
 import TauCeti.Geometry.Manifold.MFDeriv.Localized
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of the period lattice

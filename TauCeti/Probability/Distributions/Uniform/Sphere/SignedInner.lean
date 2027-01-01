@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Sphere.AbsInner
-public import TauCeti.MeasureTheory.Function.Sign
-public import TauCeti.Basic.Real.Sign
+import TauCeti.MeasureTheory.Function.Sign
+import TauCeti.Basic.Real.Sign
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Basic.Real.Sign
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Signed first moments on the sphere

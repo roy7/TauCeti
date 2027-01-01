@@ -7,9 +7,10 @@ module
 
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Basic
-import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
-import TauCeti.CategoryTheory.MorphismProperty.Limits
+public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+public import TauCeti.CategoryTheory.MorphismProperty.Limits
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
+import TauCeti.AlgebraicGeometry.ResidueField
 
 /-!
 # Elementary distinguished squares

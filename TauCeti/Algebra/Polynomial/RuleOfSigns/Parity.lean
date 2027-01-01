@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Sign.Basic
-public import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+public import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
 
 /-! # Signs of trailing coefficients of products of linear factors
 

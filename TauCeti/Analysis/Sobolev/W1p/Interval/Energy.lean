@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Dirichlet energy on an interval

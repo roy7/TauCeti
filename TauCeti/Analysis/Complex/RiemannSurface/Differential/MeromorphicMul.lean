@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Germ
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Twist
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Twist
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Germ
 
 /-!

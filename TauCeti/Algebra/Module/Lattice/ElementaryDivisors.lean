@@ -20,6 +20,10 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
 import TauCeti.RingTheory.OrderOfVanishing.Basic
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+public import TauCeti.Algebra.Module.Lattice
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Elementary divisors of two full lattices

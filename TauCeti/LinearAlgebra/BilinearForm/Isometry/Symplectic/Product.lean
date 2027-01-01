@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Symplectic.Coordinates
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Subdirect
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.Symplectic.Coordinates
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Subdirect
+public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+public import Mathlib.LinearAlgebra.FixedSubmodule
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Unbalanced unipotent pairs in symplectic spaces

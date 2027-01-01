@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 public import TauCeti.Topology.Category.TopCat.Limits.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
+import TauCeti.Topology.Coherent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The weak realization as a colimit of finite subcomplexes

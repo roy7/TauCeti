@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
+import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite presentation of effective Cartier divisors

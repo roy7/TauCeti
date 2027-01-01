@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Sum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The free special λ-ring on a set

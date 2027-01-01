@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.Unitary.Complexification
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.Form
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Enveloping
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Enveloping
 public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector
+import TauCeti.Algebra.Lie.BaseChange.Hom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `𝔤𝔩_n`-module of smooth vectors of a representation of `U(J)`

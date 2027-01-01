@@ -8,10 +8,11 @@ module
 public import Mathlib.Basic.NNReal.Basic
 public import TauCeti.RingTheory.Valuation.CharacteristicGroup
 public import TauCeti.RingTheory.Valuation.Continuous.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import TauCeti.RingTheory.Valuation.LtAddSubgroup
 import TauCeti.RingTheory.Valuation.SpanPow
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Continuity of valuations on adic rings

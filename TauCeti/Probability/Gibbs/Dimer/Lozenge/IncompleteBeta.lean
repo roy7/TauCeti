@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Kernel
+import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Kernel
 public import TauCeti.Combinatorics.Tiling.Lozenge.SineWeights
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Determinantal
 public import TauCeti.Combinatorics.Tiling.Lozenge.IncompleteBeta
 import TauCeti.Probability.Determinantal.Kernel.Matrix
 import TauCeti.Probability.Gibbs.Dimer.Lozenge.Mixing
 import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Ergodic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The incomplete beta process

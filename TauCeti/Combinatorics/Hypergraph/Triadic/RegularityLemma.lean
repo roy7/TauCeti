@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Hypergraph.PairColor.Approximation
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Stability
+import TauCeti.Combinatorics.Hypergraph.Polyad.Energy.Stability
 public import TauCeti.Combinatorics.Hypergraph.Triadic.StrongTopRegularization
 import Mathlib.Combinatorics.SimpleGraph.Regularity.Equitabilise
 import TauCeti.Combinatorics.Hypergraph.PairColor.Const
 import TauCeti.Data.Nat.Factorial.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Strong top regularization over a regular lower skeleton

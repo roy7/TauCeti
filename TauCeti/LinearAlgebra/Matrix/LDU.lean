@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.Block
 -- `TauCeti.unitDiagonalMatrixOfEntries` is a source of block unitriangular matrices.
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.Data.Matrix.Mul
 import TauCeti.Order.Fin.Basic
+public import Mathlib.LinearAlgebra.Matrix.Hermitian
 
 /-!
 # Block `LDU` factorization

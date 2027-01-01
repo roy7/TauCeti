@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Equivariant
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Equivariant
 public import TauCeti.Topology.Algebra.GroupAction.SubMulAction
 public import Mathlib.Topology.Homotopy.Basic
 
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.TubularNeighborhood.DeformationRetract
 import TauCeti.GroupTheory.GroupAction.FixedPoints
 import TauCeti.Topology.ContinuousMap.Glue.DisjointOpen
 import TauCeti.Topology.VectorBundle.Smul
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The fixed set is an equivariant deformation retract of an invariant neighbourhood

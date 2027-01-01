@@ -12,7 +12,7 @@ public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 public import Mathlib.Analysis.RCLike.Lemmas
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.Analysis.Normed.Module.BanachMazur
-public import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.Topology.Algebra.Module.Determinant
 
 import Mathlib.Analysis.InnerProductSpace.Trace
 import Mathlib.Analysis.LocallyConvex.Separation

@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.LocalField
-public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.CentralSimple
-public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.CrossedProduct
+import TauCeti.Algebra.Category.FiniteIsocrystal.Classification.LocalField
+import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.CentralSimple
+import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock.CrossedProduct
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
 import TauCeti.CategoryTheory.Endomorphism
 import TauCeti.CategoryTheory.Linear.Conj
 import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Cyclic
+public import TauCeti.Algebra.CrossedProduct.Cyclic.Generator
+public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock
+public import TauCeti.NumberTheory.LocalField.Unramified.Frobenius
+public import TauCeti.RingTheory.Isocrystal.DecentBasis.BlockSlopes
 
 /-!
 # The endomorphism algebra of a simple isocrystal over `Breve E`

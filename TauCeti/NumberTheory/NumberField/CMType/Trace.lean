@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMType.Basic
-public import TauCeti.RingTheory.Trace.RingHom
+import TauCeti.RingTheory.Trace.RingHom
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 /-!

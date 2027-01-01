@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CohenMacaulay.Basic
-public import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.RingTheory.KrullDimension.Quotient
 import TauCeti.RingTheory.Depth.WeaklyRegular
 import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import Mathlib.RingTheory.KrullDimension.Regular
+public import Mathlib.RingTheory.Ideal.Height
 
 /-!
 # Height and coheight of primes in a Cohen–Macaulay local ring

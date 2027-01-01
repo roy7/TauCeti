@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.VectorField
-public import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
+import TauCeti.AlgebraicGeometry.Blowup.VectorField
+import TauCeti.AlgebraicGeometry.Curves.Node.Normalization.Basic
 import TauCeti.AlgebraicGeometry.Curves.Node.Conductor
 import TauCeti.RingTheory.Derivation.Conductor
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.VectorField.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Node.Relative
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
 
 /-!
 # Vector fields on a nodal curve

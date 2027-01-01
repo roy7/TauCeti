@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.GlobalActionAngle
 public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.WindingNumber
 import Mathlib.Algebra.Group.Subgroup.Finsupp
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.LinearMonodromy
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Descent
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The spherical pendulum has no global action–angle coordinates around its focus–focus value

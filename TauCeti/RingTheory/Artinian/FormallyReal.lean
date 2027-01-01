@@ -12,6 +12,8 @@ public import Mathlib.RingTheory.Spectrum.Maximal.Basic
 import Mathlib.RingTheory.Artinian.Module
 import TauCeti.Algebra.Ring.IsFormallyReal
 import TauCeti.FieldTheory.RealClosure.AlgebraicClosed
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Finite formally real algebras over a real closed field

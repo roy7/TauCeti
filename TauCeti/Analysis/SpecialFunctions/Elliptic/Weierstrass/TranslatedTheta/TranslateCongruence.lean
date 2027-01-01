@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Twisted-translate congruences and integer dilations of `PeriodPair.translatedTheta`

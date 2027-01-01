@@ -10,6 +10,7 @@ public import TauCeti.Probability.DenoisingDiffusion.NoiseKernel
 public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Transition kernels of Gaussian noising paths

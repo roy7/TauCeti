@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Normed.Group.AddCircle
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
-public import TauCeti.Topology.MetricSpace.EuclideanCone.AngleSphere
+import TauCeti.Topology.MetricSpace.EuclideanCone.AngleSphere
 public import TauCeti.Topology.MetricSpace.IsometricSMul
 public import TauCeti.Topology.MetricSpace.Orbit.Quotient
 import Mathlib.Analysis.Real.Pi.Bounds
@@ -20,6 +20,9 @@ import TauCeti.Analysis.Complex.Circle.Torsion
 import TauCeti.Analysis.Normed.Group.AddCircle.Trigonometric
 import TauCeti.Analysis.Normed.Module.Sphere
 import TauCeti.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.Geometry.Euclidean.Angle.Unoriented.AngleSphere
+public import TauCeti.Topology.MetricSpace.EuclideanCone.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples of Euclidean cones

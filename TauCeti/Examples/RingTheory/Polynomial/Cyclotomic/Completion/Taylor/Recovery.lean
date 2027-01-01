@@ -9,6 +9,26 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Seri
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Adjugate
 import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Basic
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Matrix
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Resultant
+import TauCeti.Algebra.Polynomial.Module.Regular
+import TauCeti.Data.Nat.Totient
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.LinearAlgebra.Submodule.Filtration
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Module.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.Algebra.Polynomial.Taylor
+import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+import TauCeti.Algebra.Ring.Semireal
 
 /-!
 # Recovery of factorial digits from Taylor jets at precision five

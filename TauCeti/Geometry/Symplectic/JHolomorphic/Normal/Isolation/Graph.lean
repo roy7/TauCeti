@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
-public import TauCeti.Geometry.Symplectic.JHolomorphic.InvariantGraph.Section
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
+import TauCeti.Geometry.Symplectic.JHolomorphic.InvariantGraph.Section
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Incidence.Rigidity
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
+public import TauCeti.Geometry.Manifold.VectorBundle.Vertical.Deriv
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Small invariant normal graphs over a pseudoholomorphic curve

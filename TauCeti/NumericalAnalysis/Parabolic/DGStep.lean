@@ -7,9 +7,11 @@ module
 
 public import TauCeti.NumericalAnalysis.Parabolic.DiscontinuousTimeStep
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
-import Mathlib.Analysis.InnerProductSpace.Spectrum
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.RingTheory.Polynomial.DegreeLT
+import TauCeti.Analysis.Polynomial.Integral
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Operator-valued discontinuous Galerkin time steps

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.PowerSeries.Taylor
 public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 public import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 import TauCeti.RingTheory.PowerSeries.PiTopology
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Convergent translation of formal power series

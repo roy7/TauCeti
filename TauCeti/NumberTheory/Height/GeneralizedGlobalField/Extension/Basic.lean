@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Analysis.AbsoluteValue.Extension.Basic
 public import TauCeti.NumberTheory.Height.GeneralizedGlobalField.Basic
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Archimedean
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Archimedean
 public import TauCeti.NumberTheory.NumberField.PlacesOver.InfinitePlace.Basic
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.AbsoluteValue.Equivalence
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 import TauCeti.FieldTheory.Separable.GeometricallyReduced
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 
 /-!
 # The places of a finite extension of a generalized global field

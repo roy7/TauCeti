@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Separated
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Site
-public import TauCeti.CategoryTheory.Sites.IsSheafFor
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Separated
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Site
+import TauCeti.CategoryTheory.Sites.IsSheafFor
+public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Presheaf
+public import Mathlib.CategoryTheory.Sites.IsSheafFor
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gluing along refinements of affinoid covers

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.GL2.CompactCartan
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cayley change from the split to the compact Cartan basis of `𝔤𝔩₂(ℂ)`

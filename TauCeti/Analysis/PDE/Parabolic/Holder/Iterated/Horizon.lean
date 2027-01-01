@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Const
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.SpaceIndependent
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Const
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.LowOrder
+import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.SpaceIndependent
+import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
+import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
 import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Operator
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The constant of the parabolic Schauder estimate grows with the horizon

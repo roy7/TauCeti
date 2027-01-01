@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.WedgeNorm
-public import TauCeti.Dynamics.Cocycle.Measure
+import TauCeti.Dynamics.Cocycle.Measure
 public import TauCeti.Probability.Ergodic.SubadditiveProcess
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 import TauCeti.Dynamics.BirkhoffSum.Integrable
 import TauCeti.Dynamics.Cocycle.NormedRing
+public import TauCeti.Dynamics.Cocycle.Basic
 
 /-!
 # Logarithmic volume growth along a linear cocycle

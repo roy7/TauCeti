@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
-public import TauCeti.Analysis.Fredholm.IndexRange
+import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.IndexRange
 import Mathlib.Tactic.Abel
 import TauCeti.Analysis.InnerProductSpace.Polar.Connected
+public import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.InnerProductSpace.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Norm-path classification of Fredholm operators

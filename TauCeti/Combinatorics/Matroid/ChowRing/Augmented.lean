@@ -8,7 +8,7 @@ module
 public import Mathlib.Combinatorics.Matroid.Rank.ENat
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.Combinatorics.Matroid.Flat.Lattice
+import TauCeti.Combinatorics.Matroid.Flat.Lattice
 public import TauCeti.Combinatorics.Matroid.GradedMoebiusAlgebra
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 

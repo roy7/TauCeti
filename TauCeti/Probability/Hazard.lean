@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
-public import TauCeti.Probability.Cdf.Density
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.Probability.Cdf.Density
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
 
 /-!
 # Survival functions and hazard rates

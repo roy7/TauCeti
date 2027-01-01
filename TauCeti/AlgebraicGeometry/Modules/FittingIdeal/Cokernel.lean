@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Basic
 public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+public import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Fitting ideal sheaves of cokernels

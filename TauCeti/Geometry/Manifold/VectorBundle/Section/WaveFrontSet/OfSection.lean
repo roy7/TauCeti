@@ -13,6 +13,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Glu
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexValued
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth sections and the singular support of distributional sections

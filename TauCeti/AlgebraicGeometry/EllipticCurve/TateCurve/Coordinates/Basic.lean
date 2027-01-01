@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Field.Basic
+import TauCeti.Algebra.Field.Basic
 public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Evaluation
 public import Mathlib.Analysis.Normed.Field.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt

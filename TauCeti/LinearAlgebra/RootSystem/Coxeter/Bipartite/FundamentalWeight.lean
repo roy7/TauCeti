@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Walk
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Coefficients
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Coefficients
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
+import TauCeti.GroupTheory.Coxeter.AlternatingWord
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Bipartite.Basic
+public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
+public import TauCeti.LinearAlgebra.RootSystem.Flip
 
 /-!
 # Bipartite Weyl walks on fundamental weights

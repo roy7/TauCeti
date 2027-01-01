@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Graph
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Graph
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.FinitePresentation
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
+public import TauCeti.AlgebraicGeometry.BaseChangeSection
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.AlgebraicGeometry.IdealSheaf.Section
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-!
 # Relative effective Cartier divisors of degree one are sections

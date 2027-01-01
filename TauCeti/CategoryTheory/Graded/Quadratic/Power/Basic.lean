@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Graded.Quadratic.Square
+import TauCeti.CategoryTheory.Graded.Quadratic.Square
 public import Mathlib.Algebra.Category.ModuleCat.Semi
 public import Mathlib.Algebra.Module.ULift
+public import Mathlib.LinearAlgebra.TensorProduct.Defs
+public import Mathlib.Algebra.DirectSum.Module
 
 /-!
 # Positive composable tensor powers

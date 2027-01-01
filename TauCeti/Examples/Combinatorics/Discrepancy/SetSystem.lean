@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Discrepancy.Linear
 public import TauCeti.Combinatorics.Discrepancy.Restriction
+import TauCeti.Combinatorics.Discrepancy.BeckFiala
 
 /-!
 # Discrepancies of small families of sets

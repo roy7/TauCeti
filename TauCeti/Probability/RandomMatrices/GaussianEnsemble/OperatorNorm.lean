@@ -7,15 +7,17 @@ module
 
 public import Mathlib.Probability.Moments.SubGaussian
 public import TauCeti.Probability.LargeDeviations.Weak
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
 import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.LargestTerm
-import TauCeti.LinearAlgebra.Matrix.Triangular.StrictPart
+public import TauCeti.LinearAlgebra.Matrix.Triangular.StrictPart
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.LayerCake
 import TauCeti.Probability.Moments.SubGaussian.Matrix
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # The operator norm of the GOE and GUE and exponential tightness of the largest eigenvalue

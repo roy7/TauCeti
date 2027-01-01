@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Comap
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
-public import TauCeti.RingTheory.HahnSeries.Map
-public import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.WidthRatio
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Laurent `q`-expansions on the function field of a compactified Fuchsian quotient

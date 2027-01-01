@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Pow.Burkholder.Majorization
-public import TauCeti.MeasureTheory.Function.L1Space.Integrable
+import TauCeti.MeasureTheory.Function.L1Space.Integrable
+public import Mathlib.MeasureTheory.Function.L1Space.Integrable
 
 /-!
 # Integrability of the radial Burkholder function

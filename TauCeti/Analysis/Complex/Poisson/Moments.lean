@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Integral
+import TauCeti.Analysis.Complex.Poisson.Integral
 import TauCeti.MeasureTheory.Integral.Circle.Haar
 import TauCeti.Analysis.Fourier.AddCircle
 import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Analysis.Complex.Poisson
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # Fourier moments of the circle Poisson kernel

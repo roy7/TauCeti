@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.Pullback
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Pullback
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pullback and Čech cohomology

@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Zero
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Zero
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connected closed subgroups with zero Lie algebra

@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.Scheme.Sections.Tower
 import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
 import TauCeti.RingTheory.TensorProduct.BaseChange.Kernel
+import TauCeti.AlgebraicGeometry.Cover.Open
 
 /-!
 # The relative Grassmannian represents finite locally free quotients

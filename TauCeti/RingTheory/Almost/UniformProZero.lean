@@ -8,6 +8,9 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import TauCeti.RingTheory.Almost.ProZero
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Uniformly almost-pro-zero module towers

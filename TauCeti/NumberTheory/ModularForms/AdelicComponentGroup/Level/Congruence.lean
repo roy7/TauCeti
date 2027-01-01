@@ -7,12 +7,14 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.Level.RiemannSurface
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
 public import TauCeti.RingTheory.Ideal.Span.Basic
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 import TauCeti.NumberTheory.ModularForms.AdelicComponentGroup.PrincipalLevel
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Adelic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Determinant
+public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # The level spaces at the levels `K₀(N)` and `K₁(N)`

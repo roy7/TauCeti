@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Chevalley.Reductive
 public import TauCeti.Algebra.Lie.Chevalley.Semisimple
-public import TauCeti.Algebra.Lie.Chevalley.SignComparison
+import TauCeti.Algebra.Lie.Chevalley.SignComparison
 public import TauCeti.Algebra.Lie.BaseChange.Hom
 
 import TauCeti.LinearAlgebra.Basis.Basic
@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.Basis.RangeSpan
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.Algebra.Module.Torsion.Prod
 import Mathlib.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.Lie.Chevalley.Transport
+public import TauCeti.Algebra.Lie.Weights.Root.IntegralBasis
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Realization of a full Chevalley frame

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.Development.Common
+import TauCeti.Analysis.PDE.CompressibleEuler.Development.Common
 public import TauCeti.Examples.Analysis.PDE.CompressibleEuler.Development
-import TauCeti.Analysis.PDE.CompressibleEuler.CausalPast
+public import TauCeti.Analysis.PDE.CompressibleEuler.CausalPast
 import TauCeti.Analysis.PDE.CompressibleEuler.Development.OfSolution
 import TauCeti.Examples.Analysis.PDE.CompressibleEuler.DomainOfDependence
+import TauCeti.Analysis.PDE.CompressibleEuler.Development.Restriction
+import TauCeti.Analysis.PDE.CompressibleEuler.Development.Maximal
 
 /-!
 # Checks for maximal developments of data for the compressible Euler equations

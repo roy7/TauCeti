@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.Incompressible.MildSolution.Basic
 public import TauCeti.Data.ENNReal.Holder
 public import TauCeti.Data.ENNReal.Inv
 import TauCeti.Analysis.ODE.WeaklySingular.Lp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Uniqueness of mild solutions in the Prodi–Serrin class

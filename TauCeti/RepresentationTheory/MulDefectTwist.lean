@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Module
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.Module.Torsion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Twists by maps that are multiplicative only modulo an ideal

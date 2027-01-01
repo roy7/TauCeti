@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Semisimplification
-public import TauCeti.RepresentationTheory.Character.OfGL
+import TauCeti.RepresentationTheory.Semisimplification
+import TauCeti.RepresentationTheory.Character.OfGL
 public import TauCeti.RingTheory.Pseudocharacter.Basic
 import TauCeti.Algebra.MonoidAlgebra.CyclicLinearForm
 import TauCeti.RingTheory.Pseudocharacter.Reconstruction
 import TauCeti.RingTheory.TraceFunctional.Realization
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.RepresentationTheory.OfGL
+import TauCeti.Algebra.MonoidAlgebra.Basis
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Semisimple realization from all trace identities

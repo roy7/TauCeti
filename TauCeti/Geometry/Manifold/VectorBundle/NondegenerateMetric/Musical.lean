@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Trace.Basic
-public import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.Algebra.Module.BilinearForm.Trace
+public import TauCeti.Topology.Algebra.Module.Trace
 
 /-!
 # Strong nondegenerate metrics and the regularity of their musical isomorphisms

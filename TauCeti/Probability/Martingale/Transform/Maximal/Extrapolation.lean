@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.Maximal.Lp
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Variation
+import TauCeti.Probability.Martingale.Transform.Maximal.Lp
+import TauCeti.Probability.Martingale.Transform.OperatorField.Variation
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
 import TauCeti.Probability.Martingale.Davis.TwoSided
 import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Extrapolation of maximal martingale transforms

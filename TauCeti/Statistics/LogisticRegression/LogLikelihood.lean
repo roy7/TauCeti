@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.InnerProductSpace.Basic
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
 public import TauCeti.Statistics.Learning.Risk.Basic
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 import TauCeti.Analysis.Convex.Function.Basic
 import TauCeti.Analysis.InnerProductSpace.Continuous
 import TauCeti.Analysis.Variational.FirstVariation
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # The logistic log-likelihood: concavity, score equations and complete separation

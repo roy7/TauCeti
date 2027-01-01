@@ -8,9 +8,12 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.GNS
 public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Basic
 public import TauCeti.Analysis.CStarAlgebra.GNS.Conjugation.Basic
-public import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
+import TauCeti.Analysis.CStarAlgebra.GNS.VonNeumannAlgebra
 public import TauCeti.Analysis.InnerProductSpace.ConjOperator
 import TauCeti.Analysis.CStarAlgebra.Action.GaussianSmearing
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The modular conjugation of a KMS state

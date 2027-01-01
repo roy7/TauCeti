@@ -9,6 +9,10 @@ public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Perturbation
 public import Mathlib.Analysis.Distribution.TestFunction
 import TauCeti.Analysis.Calculus.Morse.MorseSmale.Generic.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse–Smale perturbations in every neighbourhood of zero among test functions

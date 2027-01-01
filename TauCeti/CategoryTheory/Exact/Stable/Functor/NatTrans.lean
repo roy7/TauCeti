@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Stable.Functor.Shift
-public import TauCeti.CategoryTheory.Shift.CommShift.Basic
+import TauCeti.CategoryTheory.Shift.CommShift.Basic
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # Natural transformations of stable functors commute with shifts

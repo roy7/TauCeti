@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
+import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
 import Mathlib.Algebra.Module.SpanRankOperations
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import TauCeti.RingTheory.Ideal.Cotangent.Localization
 import TauCeti.RingTheory.Ideal.Cotangent.Span
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
+import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # The cotangent space of polynomial invariants at the vertex

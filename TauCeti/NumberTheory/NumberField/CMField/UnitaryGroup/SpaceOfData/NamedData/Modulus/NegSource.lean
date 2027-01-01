@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.Neg
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Products
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Data modulo an ideal under negation of the source

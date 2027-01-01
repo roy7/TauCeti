@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SampleCovariance.Measurable
+import TauCeti.Analysis.Matrix.SampleCovariance.Measurable
 
 import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.MeasureTheory.Integral.Bind
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+public import Mathlib.Probability.CDF
 
 /-!
 # The expected sample covariance spectral measure

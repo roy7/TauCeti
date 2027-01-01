@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 public import TauCeti.Topology.CategoryTheory.Functor.EssentialEquivalence
-public import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
-public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
-public import TauCeti.Topology.CategoryTheory.IsomorphismClasses
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
-public import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
+import TauCeti.Topology.CategoryTheory.Groupoid.Basic
+import TauCeti.Topology.CategoryTheory.IsomorphismClasses
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+public import Mathlib.CategoryTheory.IsomorphismClasses
 
 /-!
 # Pullback groupoids

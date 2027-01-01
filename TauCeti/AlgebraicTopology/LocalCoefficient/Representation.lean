@@ -7,10 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient
 public import TauCeti.CategoryTheory.Groupoid.SingleObj
-public import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import TauCeti.CategoryTheory.Groupoid.ConnectedFunctor
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # The local system of a representation of the fundamental group

@@ -7,7 +7,7 @@ module
 
 -- `Matrix.scalar` and the `2 × 2` matrix notation occur in the statements below, and
 -- `TauCeti.mem_range_scalar_fin_two_iff` is how "non-scalar" is read off the entries.
-public import TauCeti.LinearAlgebra.Matrix.Commute
+import TauCeti.LinearAlgebra.Matrix.Commute
 -- `Matrix.det` occurs in the statements below, and `Matrix.det_fin_two_of` in the proofs.
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 -- `Matrix.trace` occurs in the statements below.

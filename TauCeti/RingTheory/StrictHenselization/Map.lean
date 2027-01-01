@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.Local
+import TauCeti.RingTheory.StrictHenselization.Local
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.RingTheory.Etale.Basic
+public import TauCeti.RingTheory.StrictHenselization.Algebra
+import TauCeti.RingTheory.Unramified.Diagonal
 
 /-!
 # Functoriality of pointed étale colimits

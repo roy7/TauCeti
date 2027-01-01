@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Coleman.Basic
+import TauCeti.Analysis.Polynomial.Coleman.Basic
 import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import TauCeti.RingTheory.PowerSeries.Entire.Majorant
+public import TauCeti.RingTheory.Polynomial.Resultant.Coleman
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coleman's transform with entire functional input

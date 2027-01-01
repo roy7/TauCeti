@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Chart
-public import TauCeti.Geometry.Symplectic.Floer.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Offset
+import TauCeti.Geometry.Symplectic.Floer.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Offset
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.TotalEnergy
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The total energy of a broken limit of the input-exchange family

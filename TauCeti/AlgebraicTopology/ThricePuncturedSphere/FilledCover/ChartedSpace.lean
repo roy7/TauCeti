@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.FilledCover.Basic
-public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
-public import TauCeti.Geometry.Manifold.Instances.PunctureFilling
+import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Geometry.Manifold.Instances.PunctureFilling
 
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import TauCeti.Geometry.Manifold.Complex.Chart
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Puncture
+import Mathlib.Geometry.Manifold.Algebra.Monoid
+public import Mathlib.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # The complex charts of the filled cover

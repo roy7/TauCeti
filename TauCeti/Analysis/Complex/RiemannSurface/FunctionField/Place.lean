@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.PointSeparation
-public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Map
+import TauCeti.FieldTheory.FunctionField.Place.Map
 public import TauCeti.FieldTheory.FunctionField.Place.OfAddValuation
 public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
@@ -16,6 +16,8 @@ import TauCeti.FieldTheory.FunctionField.Place.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
 
 /-!
 # The points of a compact Riemann surface are the places of its function field

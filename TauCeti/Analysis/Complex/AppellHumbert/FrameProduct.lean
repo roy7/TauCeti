@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Complex.AppellHumbert.RiemannRelation
 public import TauCeti.Analysis.Complex.AppellHumbert.StarDotProduct
 public import TauCeti.Topology.Algebra.Module.Matrix
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Theta products along a tight frame

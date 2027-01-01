@@ -11,6 +11,11 @@ public import TauCeti.AlgebraicGeometry.Curves.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LinearEquivalence
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Serre duality through the residue trace

@@ -5,13 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.ParameterDerivative
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Adjoint.IteratedDeriv
 import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.IteratedDeriv
 import TauCeti.MeasureTheory.Function.Lp.Adjoint
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Splitting
+import TauCeti.Analysis.PDE.Vortex.Kernel.Projection
+import TauCeti.Analysis.PDE.Vortex.WindowEstimate
+public import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.SoftMin
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted estimates centred on the zeros for the parameter derivatives of the vortex splitting

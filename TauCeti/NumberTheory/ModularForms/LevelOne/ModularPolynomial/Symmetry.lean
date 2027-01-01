@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.FunctionField
-public import TauCeti.LinearAlgebra.Matrix.PrimitiveRepsCard
+import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.FunctionField
+import TauCeti.LinearAlgebra.Matrix.PrimitiveRepsCard
+public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 
 /-!
 # Symmetry and bidegree of the classical modular polynomial

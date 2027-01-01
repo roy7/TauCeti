@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
+import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 public import TauCeti.LinearAlgebra.LinearPMap.Shift
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
 import TauCeti.Analysis.Normed.Operator.Compact.Spectrum
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Discreteness of the spectrum over a compactly embedded common domain

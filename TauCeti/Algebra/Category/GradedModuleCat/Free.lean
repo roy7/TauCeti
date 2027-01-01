@@ -10,9 +10,10 @@ public import Mathlib.LinearAlgebra.DirectSum.Finite
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.RingTheory.GradedAlgebra.Basic
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
 public import TauCeti.Algebra.Module.GradedModule.Generated
 import TauCeti.Algebra.Module.GradedModule.HomogeneousGenerators
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 
 /-!
 # Graded free modules and projective presentations

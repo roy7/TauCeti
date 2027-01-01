@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.Independence.Basic
 public import Mathlib.Probability.Process.Filtration
-public import TauCeti.Probability.Process.Cylinder
+import TauCeti.Probability.Process.Cylinder
 import Mathlib.Probability.ConditionalExpectation
 
 /-!

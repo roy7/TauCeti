@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
 public import TauCeti.RepresentationTheory.IotaBounded.GroupValued
 public import TauCeti.RepresentationTheory.Langlands.ArthurHom.Nilpotent
-public import TauCeti.RepresentationTheory.Langlands.ArthurHom.Weights
+import TauCeti.RepresentationTheory.Langlands.ArthurHom.Weights
 import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 import TauCeti.Algebra.AlgebraicGroup.Representation.Kernel
 import TauCeti.Algebra.Coalgebra.Comodule.Character

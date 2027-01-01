@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Frontier
+import TauCeti.Analysis.BoundedVariation.Weighted.Frontier
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
 
 /-!
 # Checks for the Gaussian perimeter of a ball

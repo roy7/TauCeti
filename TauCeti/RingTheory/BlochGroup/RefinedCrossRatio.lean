@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.BaseChange
+import TauCeti.LinearAlgebra.Projectivization.BaseChange
 public import TauCeti.LinearAlgebra.Projectivization.CrossRatio
 public import TauCeti.RingTheory.BlochGroup.RefinedPreBloch
 import TauCeti.LinearAlgebra.Matrix.Determinant.FinTwo
 import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.Projectivization.MultipleTransitivity
 
 /-!
 # The refined cross-ratio of four points of the projective line

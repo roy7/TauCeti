@@ -8,12 +8,15 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.EndLift
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Index
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Gluing.Index
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Restriction
 import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.Pregluing
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.Topology.UniformSpace.UniformConvergence.Translate
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 
 /-!
 # Index additivity for a continuation cylinder glued into the end of a PSS plane

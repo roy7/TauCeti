@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Flow.Translation
-public import TauCeti.Geometry.Manifold.MFDeriv.Translation
+import TauCeti.Geometry.Manifold.MFDeriv.Translation
 public import TauCeti.Geometry.Symplectic.Floer.Manifold
 
 /-!

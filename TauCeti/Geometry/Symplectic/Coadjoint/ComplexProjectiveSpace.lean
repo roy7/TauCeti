@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Unitary
-public import TauCeti.Geometry.Symplectic.Coadjoint.Homogeneous
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Orbit
+import TauCeti.Geometry.Symplectic.Coadjoint.Homogeneous
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Orbit
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ComplexProjectiveSpace
-public import TauCeti.Topology.ComplexProjectiveSpace.Homogeneous
+import TauCeti.Topology.ComplexProjectiveSpace.Homogeneous
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
+public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+import TauCeti.Geometry.Manifold.Instances.Unitary.Sphere.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex projective space as a coadjoint orbit of `U(n + 1)`

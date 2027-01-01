@@ -8,11 +8,12 @@ module
 public import TauCeti.Analysis.Sobolev.Circle.OfContinuousMap
 public import TauCeti.Analysis.Sobolev.Circle.VectorLp
 public import TauCeti.Analysis.Sobolev.Strip.SliceAverage
-public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
-public import TauCeti.MeasureTheory.Function.Lp.Curry
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
-public import TauCeti.MeasureTheory.Function.Lp.UnitAddCircle
+import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+import TauCeti.MeasureTheory.Function.Lp.Curry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.UnitAddCircle
 public import TauCeti.Topology.Instances.AddCircle.Coe
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sections of the cylinder as paths of loops

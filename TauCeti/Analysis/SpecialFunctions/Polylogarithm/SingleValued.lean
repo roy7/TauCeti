@@ -19,6 +19,8 @@ import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Distribution
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Holomorphy
 import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Inversion
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Analysis.SpecialFunctions.Polylogarithm.ClosedDisc
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Zagier's single-valued polylogarithms

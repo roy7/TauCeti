@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Schrodinger.Semilinear.Solution
 import TauCeti.Analysis.PDE.Schrodinger.Semilinear.Duhamel
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
+import TauCeti.Analysis.PDE.Schrodinger.Semilinear.Forcing
 
 /-!
 # Uniqueness of solutions of the nonlinear Schrödinger equation

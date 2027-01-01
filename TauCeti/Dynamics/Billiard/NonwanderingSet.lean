@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ClosedCylinder
-public import TauCeti.Dynamics.Billiard.Measure
+import TauCeti.Dynamics.Billiard.Measure
 public import TauCeti.Dynamics.NonwanderingSet
 import TauCeti.MeasureTheory.Measure.Subtype
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard map has no wandering points

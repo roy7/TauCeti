@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.Algebra.Module.Lattice
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Reduction
-public import TauCeti.RepresentationTheory.Lattice
+import TauCeti.RepresentationTheory.Lattice
 -- Non-public: `IsSMulRegular.submodule` is used only in proofs.
 import Mathlib.RingTheory.Regular.IsSMulRegular
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # Reductions of stable lattices

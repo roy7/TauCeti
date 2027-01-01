@@ -14,6 +14,9 @@ import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Ring
+public import TauCeti.Order.Grade.RankGenFun
+import TauCeti.Order.Partition.Grade
+import TauCeti.Order.Atoms.Finite
 
 /-!
 # Examples of rank-generating functions

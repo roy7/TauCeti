@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Rank
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
-public import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
+import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
 import Mathlib.LinearAlgebra.Matrix.MvPolynomial
 import TauCeti.MeasureTheory.Constructions.Pi
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Almost-sure rank of matrices with a density

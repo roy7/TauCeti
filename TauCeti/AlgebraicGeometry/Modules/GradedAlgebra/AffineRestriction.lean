@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.AffineRestriction
+import TauCeti.AlgebraicGeometry.Modules.AffineRestriction
 public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
 public import Mathlib.Algebra.Category.Ring.Constructions
 public import Mathlib.RingTheory.RingHom.FiniteType
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.RingTheory.IsTensorProduct.Pushout
+import TauCeti.RingTheory.IsTensorProduct.Pushout
 
 /-!
 # Graded rings of sections over nested affine opens

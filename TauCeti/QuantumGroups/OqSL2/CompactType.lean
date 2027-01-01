@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Integral.CompactType
-public import TauCeti.QuantumGroups.OqSL2.FundamentalComodule
+import TauCeti.Algebra.HopfAlgebra.Integral.CompactType
+import TauCeti.QuantumGroups.OqSL2.FundamentalComodule
 import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Coefficients
+public import TauCeti.QuantumGroups.OqSL2.Star
+public import TauCeti.Algebra.HopfAlgebra.Integral.Haar
+public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
 
 /-!
 # Compact type of the SU_q(2) coordinate algebra

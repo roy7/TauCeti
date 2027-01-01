@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Complement
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Complement
 public import Mathlib.Algebra.Group.Subgroup.Map
 public import Mathlib.LinearAlgebra.QuadraticForm.Prod
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 import Mathlib.Algebra.Group.Shrink
 import Mathlib.Data.Fintype.Shrink
+public import TauCeti.LinearAlgebra.FiniteBilinearModule.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite quadratic modules

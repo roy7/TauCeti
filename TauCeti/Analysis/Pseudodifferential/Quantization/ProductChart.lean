@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Quantization.Prod
+import TauCeti.Analysis.Pseudodifferential.Quantization.Prod
 public import TauCeti.Analysis.Pseudodifferential.Symbol.ConicLift
 import TauCeti.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Analysis.Normed.Lp.ProdLp.Topology
+public import TauCeti.Analysis.Distribution.SchwartzSpace.Slice.WithLp
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Chart operators of one factor in a product chart

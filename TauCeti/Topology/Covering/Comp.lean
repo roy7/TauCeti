@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.Basic
-public import TauCeti.Topology.Maps.FiniteSheets
+import TauCeti.Topology.Maps.FiniteSheets
 
 /-!
 # Composites of covering maps

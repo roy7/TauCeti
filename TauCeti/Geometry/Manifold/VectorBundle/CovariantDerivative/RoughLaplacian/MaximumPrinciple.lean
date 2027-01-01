@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Hessian
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Hessian
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
 
 /-!
 # The squared norm of a section and the maximum principle for the rough Laplacian

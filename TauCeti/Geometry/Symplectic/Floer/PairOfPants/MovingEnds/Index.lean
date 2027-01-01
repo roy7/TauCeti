@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Invariance
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.MapInvariance
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ModelKernel
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Quadratic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Invariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.MapInvariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ModelKernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Quadratic
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit
 import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index on spheres with moving input ends with the quadratic model ends

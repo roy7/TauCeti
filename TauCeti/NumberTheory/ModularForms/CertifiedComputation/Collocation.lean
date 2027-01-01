@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.QuasiPeriodic.Sampling
-public import TauCeti.NumberTheory.ModularForms.CertifiedComputation.HorocycleBound
+import TauCeti.NumberTheory.ModularForms.CertifiedComputation.HorocycleBound
 import TauCeti.Analysis.Complex.UpperHalfPlane.InversionBounds
 import TauCeti.Analysis.Normed.Group.Basic
+import TauCeti.Analysis.Complex.QuasiPeriodic.ShiftedSeries
 
 /-!
 # The Fourier collocation equation and its residual

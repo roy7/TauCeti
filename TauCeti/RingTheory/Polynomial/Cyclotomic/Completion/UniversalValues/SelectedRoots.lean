@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.UniversalValues.Injective
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.UniversalValues.Injective
 import TauCeti.RingTheory.Polynomial.Resultant.Basic
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Evaluation uniqueness at selected roots

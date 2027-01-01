@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
 import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.GramSchmidt
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.InnerDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Chern connection of a complex linear Cauchy–Riemann operator

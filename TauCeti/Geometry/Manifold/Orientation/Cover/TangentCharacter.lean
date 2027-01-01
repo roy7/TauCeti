@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Orientation.Basic
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
-public import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Topology
 
 /-!
 # The orientation character of a manifold and orientation-reversing loops

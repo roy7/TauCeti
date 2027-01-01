@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
 import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.Regularity
 

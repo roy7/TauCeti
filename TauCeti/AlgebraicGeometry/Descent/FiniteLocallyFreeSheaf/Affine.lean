@@ -5,12 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Affine
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Affine
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 import TauCeti.RingTheory.Finiteness.Descent
 import TauCeti.RingTheory.Flat.ProjectiveDimension
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Basic
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 
 /-!
 # Affine faithfully flat descent of finite locally free sheaves

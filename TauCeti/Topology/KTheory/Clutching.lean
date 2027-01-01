@@ -6,12 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
-public import TauCeti.Topology.KTheory.Ring
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Tensor
+import TauCeti.Topology.KTheory.Ring
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Tensor
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Homotopy
 import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 import TauCeti.Topology.Category.TopCat.Normal
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Clutching.Matrix
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Monoidal
+public import TauCeti.Topology.KTheory.Basic
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The clutching homomorphism to `K⁰` of a pushout

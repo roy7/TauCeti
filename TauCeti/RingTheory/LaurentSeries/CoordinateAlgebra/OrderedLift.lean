@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Multiset.Sort
 public import Mathlib.Order.Prod.Lex.Basic
 import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.Algebra.BigOperators.Finsupp.StandardMonomial
+import TauCeti.Algebra.BigOperators.Finsupp.StandardMonomial
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.Differential.Basic
 import TauCeti.Order.Filter.AtTopBot.Group
 import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology

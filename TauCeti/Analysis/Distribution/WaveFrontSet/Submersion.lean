@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Submersion
-public import TauCeti.Analysis.Distribution.TestFunction.FourierSeries
+import TauCeti.Analysis.Distribution.TestFunction.FourierSeries
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Cone
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
@@ -19,6 +19,13 @@ import TauCeti.Analysis.Distribution.WaveFrontSet.EllipticRegularity
 import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Analysis.InnerProductSpace.LinearCoord
 import TauCeti.MeasureTheory.Measure.Haar.Disintegration
+import TauCeti.Analysis.Distribution.Support
+public import TauCeti.Algebra.Module.ZLattice.Dual
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a pullback along a submersion

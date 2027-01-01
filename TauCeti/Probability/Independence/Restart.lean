@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Filtration.Draw
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.ProductMeasure
 import TauCeti.Probability.Ergodic.Bernoulli.Shift
 import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Probability.Independence.Stopping
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # Restarting an i.i.d. sequence at a stopping time

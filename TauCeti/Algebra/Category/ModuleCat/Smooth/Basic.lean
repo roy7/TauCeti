@@ -15,7 +15,8 @@ public import Mathlib.CategoryTheory.ObjectProperty.FiniteLimits
 public import Mathlib.Data.Fintype.Order
 public import Mathlib.RingTheory.Ideal.Maps
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Smooth modules and discrete modules

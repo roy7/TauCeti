@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
 import Mathlib.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Diffeomorphism.Sphere
 
 /-!
 # An oriented mapping torus of `S² × S¹` built from two reflections

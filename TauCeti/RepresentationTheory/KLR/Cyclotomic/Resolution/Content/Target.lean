@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Cokernel
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Summands
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The polynomial presentation target of fixed-content cyclotomic induction

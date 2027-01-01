@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
+import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import TauCeti.Analysis.Normed.Module.WeakSpace.FiniteDimensional
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Spheres of injective linear maps in the weak topology

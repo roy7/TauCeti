@@ -6,13 +6,19 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.SerreDuality.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Cohomology.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Ample
+import TauCeti.AlgebraicGeometry.Curves.Cohomology.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Ample
 import TauCeti.AlgebraicGeometry.Cohomology.DimensionOne
 import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 import TauCeti.AlgebraicGeometry.Curves.Projectivity
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Serre duality through the residue trace for coherent sheaves

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem.DomRestrict
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem.DomRestrict
 public import TauCeti.Analysis.Convex.Conjugate.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
@@ -14,6 +14,8 @@ import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import TauCeti.Analysis.Convex.Bregman
 import TauCeti.Analysis.Convex.SecondDeriv
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.Normed.Group.AddTorsor
 
 /-!
 # The smooth Legendre transform

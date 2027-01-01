@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
+import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Contraction
+public import Mathlib.Algebra.Homology.Embedding.Extend
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The coinduced resolution contraction in integer degrees

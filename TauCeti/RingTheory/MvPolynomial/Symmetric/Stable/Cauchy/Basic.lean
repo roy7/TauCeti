@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Rect.Partitions
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Cauchy
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Cauchy
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Bialgebra
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
 
 import Mathlib.RingTheory.MvPolynomial.Tower
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Cauchy element and the dual-basis criterion

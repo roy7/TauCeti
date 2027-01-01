@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Basic
 import Mathlib.NumberTheory.LSeries.Injectivity
 import TauCeti.AlgebraicGeometry.EllipticCurve.LFunction.Summable
+public import TauCeti.NumberTheory.LSeries.Continuation
+public import Mathlib.AlgebraicGeometry.EllipticCurve.LFunction
 
 /-!
 # Nonvanishing of the `L`-function of a Weierstrass curve at `s = 1`

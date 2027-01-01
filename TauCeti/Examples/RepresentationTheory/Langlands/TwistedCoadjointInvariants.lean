@@ -8,6 +8,7 @@ module
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Coadjoint.NilpotentCone
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
 import TauCeti.RepresentationTheory.Langlands.TwistedCoadjointInvariants
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the twisted coadjoint invariants of Langlands parameters

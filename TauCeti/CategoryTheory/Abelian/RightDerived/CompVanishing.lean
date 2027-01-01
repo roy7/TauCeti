@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.LongE
 public import TauCeti.CategoryTheory.Abelian.RightDerived.Acyclic
 import Mathlib.CategoryTheory.Abelian.Exact
 import TauCeti.Algebra.Homology.ShortComplex.Injective
+import TauCeti.Algebra.Homology.Single.Kernel
 
 /-!
 # Vanishing of the right derived functors of a composite

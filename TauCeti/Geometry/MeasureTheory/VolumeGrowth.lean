@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.ApproximateTangentSpace
-public import TauCeti.Geometry.MeasureTheory.Density
+import TauCeti.Geometry.MeasureTheory.Density
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import Mathlib.Topology.MetricSpace.Bounded
 

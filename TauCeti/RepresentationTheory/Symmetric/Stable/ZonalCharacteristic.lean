@@ -14,6 +14,11 @@ import TauCeti.RepresentationTheory.Character.Spherical.Integral
 import TauCeti.RepresentationTheory.Character.Spherical.Orthogonality
 import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic.FieldOfValues
 import TauCeti.RepresentationTheory.HeckeAlgebra.FixedDimension
+public import TauCeti.RepresentationTheory.Symmetric.Specht.Complex
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Data.Fintype.Fiber.Basic
 
 /-!
 # The zonal characteristic

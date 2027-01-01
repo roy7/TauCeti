@@ -12,6 +12,7 @@ public import TauCeti.Probability.GaltonWatson.Tree
 import TauCeti.Analysis.Analytic.ENNRealSeries
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.GaltonWatson.GenerationSize
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # Tilted laws at the fixed points of the generating function

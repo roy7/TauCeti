@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Semigroups.Dissipative.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Dissipative linear relations

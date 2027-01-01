@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
-public import TauCeti.Geometry.Manifold.IntegralCurve.Energy
+import TauCeti.Geometry.Manifold.IntegralCurve.Energy
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The energy identity for an adapted pseudo-gradient

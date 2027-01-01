@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
 public import TauCeti.Topology.PartitionOfUnity.Gap
+public import Mathlib.Topology.FiberBundle.Trivialization
 
 /-!
 # Countably many trivializations from partition-of-unity gaps

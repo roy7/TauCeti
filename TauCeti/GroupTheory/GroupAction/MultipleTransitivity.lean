@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
-public import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.GroupAction.Transitive
 import Mathlib.GroupTheory.GroupAction.Blocks
 import TauCeti.Algebra.Group.Subgroup.Finite
 import TauCeti.GroupTheory.GroupAction.Orbit.Card

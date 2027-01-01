@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Slice
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Matrix slices of translated vacua

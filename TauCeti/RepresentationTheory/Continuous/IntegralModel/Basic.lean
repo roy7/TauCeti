@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.StableLattice.Basic
-public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.Continuous.StableLattice.Basic
+import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.RepresentationTheory.BaseChange.Charpoly
 import TauCeti.RepresentationTheory.Charpoly
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuativeRel
+public import TauCeti.Algebra.Module.Lattice
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Integral models of continuous representations

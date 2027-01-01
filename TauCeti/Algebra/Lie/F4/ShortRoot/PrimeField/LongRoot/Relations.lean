@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
-public import TauCeti.Algebra.Lie.F4.ShortRoot.LongRoot.Relations
+import TauCeti.Algebra.Lie.F4.ShortRoot.LongRoot.Relations
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Long-root nested commutators in the characteristic-two F₄ carrier

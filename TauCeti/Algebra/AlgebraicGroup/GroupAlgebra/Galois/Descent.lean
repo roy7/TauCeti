@@ -9,8 +9,8 @@ public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.LinearAlgebra.TensorProduct.Map
 public import Mathlib.RepresentationTheory.Intertwining
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.Group.Action.End
-public import TauCeti.RepresentationTheory.ToMultiplicative
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.RepresentationTheory.ToMultiplicative
 
 /-!
 # Automorphism actions on group algebras

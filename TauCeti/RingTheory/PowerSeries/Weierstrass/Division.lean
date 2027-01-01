@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
+import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
 public import TauCeti.RingTheory.PowerSeries.MulDistinguished
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.Analysis.SpecificLimits.Basic
@@ -14,6 +14,8 @@ import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.GaussNorm.InfiniteSum
 import TauCeti.RingTheory.PowerSeries.TateAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weierstrass division for restricted power series

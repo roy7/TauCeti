@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.DivisibilityNormalization
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetScale
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.JetSize
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.PrimeSum
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.PrimeSum
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.TotalRemainder
 
 /-!

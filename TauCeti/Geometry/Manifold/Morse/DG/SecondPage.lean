@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
 public import TauCeti.AlgebraicTopology.DGLocalSystem.SecondPage
-public import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
+import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
+public import TauCeti.Geometry.Manifold.Morse.DG.Classical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The second page of the index spectral sequence of the DG Morse complex

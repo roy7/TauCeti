@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.HookLength.BetaNumbers
-public import TauCeti.Combinatorics.Young.StandardTableau.Corner.Basic
+import TauCeti.Combinatorics.Young.HookLength.BetaNumbers
+import TauCeti.Combinatorics.Young.StandardTableau.Corner.Basic
 -- Non-public: these appear only inside proofs, never in the type of an exported declaration.
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Combinatorics.Young.StandardTableau.Reading
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Vandermonde
+public import TauCeti.Combinatorics.Young.HookLength.Basic
+public import TauCeti.Combinatorics.Young.StandardTableau.Basic
+public import TauCeti.Combinatorics.Young.BetaNumbers
 
 /-!
 # The Frobenius determinant formula and the hook-length formula

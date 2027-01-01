@@ -20,6 +20,10 @@ import TauCeti.NumberTheory.NumberField.Quadratic.Model
 import TauCeti.NumberTheory.NumberField.Quadratic.Radicand
 import TauCeti.NumberTheory.NumberField.Quadratic.Siegel
 import TauCeti.NumberTheory.QuadraticOrder.Field
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import TauCeti.Algebra.Order.Ring.Square
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Imaginary quadratic fields of bounded class number

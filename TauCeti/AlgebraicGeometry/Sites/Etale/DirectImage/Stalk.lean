@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.PointLift
 public import TauCeti.AlgebraicGeometry.Sites.Etale.StrictlyHenselian
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.HigherDirectImage.Stalk
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The geometric-fibre comparison for small étale higher direct images

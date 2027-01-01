@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Cokernel
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Cokernel
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Elliptic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Surjective
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Trivial
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 
 /-!
 # Invertibility of the gauge-fixed linearized Seiberg–Witten equations at a large spinor

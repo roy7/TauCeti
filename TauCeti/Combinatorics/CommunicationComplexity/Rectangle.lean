@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Data.Fintype.Prod
 public import Mathlib.Order.Partition.Finpartition
-public import TauCeti.Combinatorics.CommunicationComplexity.Transcript
+import TauCeti.Combinatorics.CommunicationComplexity.Transcript
+public import TauCeti.Combinatorics.CommunicationComplexity.Basic
 
 /-!
 # The leaves of a protocol partition the inputs into monochromatic rectangles

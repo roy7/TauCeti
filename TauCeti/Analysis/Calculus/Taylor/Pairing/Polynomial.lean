@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
+import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
 public import TauCeti.Analysis.Calculus.IteratedGradient.Contraction
 public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
 import TauCeti.Analysis.Calculus.IteratedGradient.Integral

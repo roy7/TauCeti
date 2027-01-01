@@ -14,6 +14,8 @@ import TauCeti.Analysis.Matrix.SpectralMeasure.Continuous
 import TauCeti.MeasureTheory.Measure.TotalVariation.RNDeriv
 import TauCeti.Probability.RandomMeasure.Intensity
 import TauCeti.Probability.RandomMatrices.Ginibre.PointProcess
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The mean circular law for complex Ginibre matrices

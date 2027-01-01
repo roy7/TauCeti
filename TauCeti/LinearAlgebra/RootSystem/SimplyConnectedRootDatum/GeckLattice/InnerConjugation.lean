@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Inner conjugation of the Geck carrier

@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.Henselization.Lift
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.Henselization.Henselian
+import TauCeti.RingTheory.Henselization.Jacobson
+import TauCeti.RingTheory.Henselization.Residue
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The henselization of a local ring

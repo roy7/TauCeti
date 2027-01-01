@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Transvection
-public import TauCeti.LinearAlgebra.Matrix.Intertwining
+import TauCeti.LinearAlgebra.Matrix.Intertwining
 
 /-!
 # A vector in each of the two blocks of `n ⊕ n`

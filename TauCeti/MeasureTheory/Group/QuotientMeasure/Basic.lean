@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
-public import TauCeti.MeasureTheory.Group.Action
-public import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.ModularCharacter
 public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Quotient
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Scaling
 import TauCeti.MeasureTheory.Integral.Bind
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Quotient measures on orbit spaces

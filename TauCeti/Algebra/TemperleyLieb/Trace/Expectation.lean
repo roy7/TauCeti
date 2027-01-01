@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Dimension
-public import TauCeti.Algebra.TemperleyLieb.Trace.Radical
+import TauCeti.Algebra.TemperleyLieb.Dimension
+import TauCeti.Algebra.TemperleyLieb.Trace.Radical
 public import TauCeti.Algebra.TemperleyLieb.Trace.Star
-public import TauCeti.RingTheory.Ideal.Quotient.Star
+import TauCeti.RingTheory.Ideal.Quotient.Star
 public import TauCeti.RingTheory.TraceFunctional.Expectation
+import TauCeti.Algebra.TemperleyLieb.Tower
 
 /-!
 # Conditional expectations in the Jones quotient tower

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Nakayama.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
 public import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.RepresentationTheory.Homological.TateCohomology.FiniteGeneration
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The first and second cohomology of a lattice tensored with a class formation

@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationality
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ConstantExtension
+import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationality
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ConstantExtension
 import TauCeti.AlgebraicGeometry.Birational.AlgHom
 import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
+public import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Basic
+import TauCeti.AlgebraicGeometry.Curves.Genus.ConstantExtension
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Recognizing isomorphisms from a genus-one curve to a Weierstrass cubic

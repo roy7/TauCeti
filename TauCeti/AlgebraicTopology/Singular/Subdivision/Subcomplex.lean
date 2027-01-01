@@ -7,8 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Limits.MonoCoprod
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Homotopy
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
 import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Subdivision and its homotopy on affinely stable subcomplexes of singular chains

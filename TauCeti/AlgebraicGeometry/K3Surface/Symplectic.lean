@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.K3Surface.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Stabilizer
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.BaseChange
 import TauCeti.AlgebraicGeometry.Cohomology.Trivial
 import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Pullback
+import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
 
 /-!
 # Symplectic automorphisms of K3 surfaces

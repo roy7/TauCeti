@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.DenseOrbit
+import TauCeti.Dynamics.Ergodic.Action.DenseOrbit
 public import TauCeti.MeasureTheory.Group.TranslationStabilizer
 import TauCeti.MeasureTheory.Group.Action
 import Mathlib.Topology.Connected.TotallyDisconnected
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Dynamics.Ergodic.Action.AEInvariants
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Closed orbits and homogeneous ergodic measures

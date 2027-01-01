@@ -7,10 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.ComplexMultiplication
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Galois.ComplexMultiplication
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Galois.ComplexMultiplication
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Endomorphism
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Induction.Imprimitivity
+import TauCeti.RepresentationTheory.Induction.Imprimitivity
 -- Proof-only: the eigenspace of an operator commuting with a representation.
 import TauCeti.RepresentationTheory.Subrepresentation.GenEigenspace
 -- Proof-only: the characteristic polynomial, and the self-dual endomorphisms.
@@ -32,6 +32,12 @@ import TauCeti.Algebra.QuadraticDiscriminant
 import TauCeti.FieldTheory.IsAlgClosed.Automorphism
 -- Proof-only: a formally real field has characteristic zero.
 import Mathlib.Algebra.Ring.Semireal.Basic
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.Algebra.Lie.OfAssociative
+public import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Tate module of a curve with complex multiplication is induced

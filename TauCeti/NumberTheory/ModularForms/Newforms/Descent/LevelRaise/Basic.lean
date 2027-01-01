@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.LevelRaise
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.LevelRaise
 public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Sum
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The descent of a level-raise

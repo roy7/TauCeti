@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Analysis.Meromorphic.Counting.Basic
 public import TauCeti.Analysis.Meromorphic.ZeroFree
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
 public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
+import TauCeti.NumberTheory.LFunctions.Hecke.EulerCorrection.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Meromorphic orders, divisors, and zero counts under ray class induction

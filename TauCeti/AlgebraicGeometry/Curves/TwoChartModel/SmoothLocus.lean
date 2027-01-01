@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Smooth.Locus
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Curve
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Equivariance
-public import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Locus
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Curve
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Equivariance
+import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
 import Mathlib.RingTheory.Smooth.Field
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite orbits of nonsmooth places

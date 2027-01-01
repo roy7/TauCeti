@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Translation
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Invariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Translation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Invariance
 import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.MapInvariance
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Fredholm
 
 /-!
 # The index is constant along the capped exchange family

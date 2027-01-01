@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.TrivialF2.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Multiplication under the trivial F₂ tensor-induction comparison

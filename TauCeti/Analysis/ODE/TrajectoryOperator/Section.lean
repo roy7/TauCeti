@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.ODE.TrajectoryOperator.TimeDependentSection
 public import TauCeti.Topology.ContinuousMap.Bounded.Normed
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trajectory section of a vector field on Sobolev paths

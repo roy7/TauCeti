@@ -7,6 +7,16 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Subdivision.Homotopy
 public import Mathlib.AlgebraicTopology.SimplicialSet.NonsingularColimit
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Barycentric realization of the subdivision of a nonsingular simplicial set

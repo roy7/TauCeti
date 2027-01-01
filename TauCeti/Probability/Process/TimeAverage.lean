@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Arctan
+public import Mathlib.Probability.Process.Predictable
 
 /-!
 # Predictable backward time averages

@@ -11,6 +11,59 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.ResidueDegrees
 import TauCeti.NumberTheory.Chebotarev.Density.SplittingType
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.GroupTheory.AlmostConjugate
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.NumberTheory.NumberField.Frobenius.FixedField.SplittingType
+import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.DecompositionOrbits
+import TauCeti.NumberTheory.RamificationInertia.DoubleCoset.Invariant.Basic
+import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.IntermediateRing
+import TauCeti.NumberTheory.RamificationInertia.ResidueSeparable
+import TauCeti.GroupTheory.GroupAction.Orbit.CycleType
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Basic
+import TauCeti.NumberTheory.LSeries.Conjugate
+import TauCeti.NumberTheory.NumberField.Unramified.Tower
+import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+import TauCeti.NumberTheory.RamificationInertia.InfiniteGalois
+import TauCeti.RingTheory.DedekindDomain.RamificationLocus
+import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
+import TauCeti.NumberTheory.NumberField.FixedField
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.NumberTheory.LegendreSymbol.Frobenius
+import TauCeti.NumberTheory.NumberField.IntegralSqrt
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Galois
+import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.RingTheory.Invariant.Galois
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
+import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.GroupTheory.DoubleCoset.Finite
+import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.Algebra.Group.Subgroup.FiniteFiltration
+import TauCeti.Algebra.Ring.Action.End
+import TauCeti.FieldTheory.Galois.IsGaloisGroup
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.GroupTheory.DoubleCoset.Orbits
+import TauCeti.GroupTheory.GroupAction.Burnside
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.GroupTheory.DoubleCoset.Identity
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Data.Setoid.Basic
+import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.Algebra.Ring.Subgroup
+import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.Data.Int.Cast.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.Card
+import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Perlis' theorem for fixed fields and embeddings

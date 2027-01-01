@@ -8,7 +8,8 @@ module
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Analysis.Matrix.Normed
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperUnitriangular
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperUnitriangular
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
 
 /-!
 # Upper-unitriangular matrices as a real Lie group

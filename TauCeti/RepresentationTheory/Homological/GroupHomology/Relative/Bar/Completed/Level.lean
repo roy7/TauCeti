@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Coinvariants
 public import TauCeti.GroupTheory.QuotientGroup.Basic
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Relative.Bar.H1
 public import TauCeti.RepresentationTheory.QuotSMulTop
 

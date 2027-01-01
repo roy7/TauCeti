@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.NormalFamilies
+import TauCeti.Analysis.Complex.HolomorphicFunctions.NormalFamilies
 import TauCeti.Analysis.Complex.UniformLimit
 import TauCeti.Topology.ContinuousMap.Ascoli
+public import TauCeti.Analysis.Normed.Group.LocallyBounded
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Montel's selection theorem

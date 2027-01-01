@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.FundamentalGroupCircle
-public import TauCeti.Topology.Homotopy.LoopSpaceFibration
+import TauCeti.Topology.Homotopy.LoopSpaceFibration
 public import TauCeti.Topology.Homotopy.Path
-public import TauCeti.Topology.PathSpace.Moore.Between.Equiv
-public import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup
+import TauCeti.Topology.PathSpace.Moore.Between.Equiv
+import TauCeti.Topology.PathSpace.Moore.Comparison.FundamentalGroup
+public import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
 
 /-!
 # Moore loop maps of Hurewicz fibrations

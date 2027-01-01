@@ -8,7 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.LocalCoefficient.ExternalTensor
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.TensorPi
+import TauCeti.LinearAlgebra.TensorProduct.Pi.TensorPi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse boundary of a product with local coefficients

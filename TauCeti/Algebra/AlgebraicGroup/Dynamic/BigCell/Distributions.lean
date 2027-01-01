@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Distribution.Etale
-public import TauCeti.Algebra.AlgebraicGroup.Distribution.Product
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell.FormallyEtale
+import TauCeti.Algebra.AlgebraicGroup.Distribution.Etale
+import TauCeti.Algebra.AlgebraicGroup.Distribution.Product
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell.FormallyEtale
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
+public import TauCeti.Algebra.AlgebraicGroup.Distribution.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Triangular factorization of distributions on a dynamic big cell

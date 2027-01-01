@@ -10,6 +10,7 @@ import TauCeti.Analysis.Sobolev.DifferentialForm.LocallyIntegrable
 import TauCeti.Analysis.Sobolev.WeakDeriv.Hyperplane
 import TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry
 import TauCeti.Analysis.Sobolev.WeakDeriv.Truncation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hyperplane jumps of differential forms

@@ -11,6 +11,9 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basi
 import Mathlib.FieldTheory.Finite.GaloisField
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The normalizer of the non-split torus of `GL₂`

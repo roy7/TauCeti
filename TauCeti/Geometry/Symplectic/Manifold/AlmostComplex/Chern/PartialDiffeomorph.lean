@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pushforward
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Restriction
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pushforward
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Restriction
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number is local

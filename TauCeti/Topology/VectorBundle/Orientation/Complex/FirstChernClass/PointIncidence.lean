@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney.Pi
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.Orientation.Complex.Whitney.Pi
+import TauCeti.Topology.VectorBundle.Pullback
+public import TauCeti.Topology.VectorBundle.Pi
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Point incidence and the cup powers of the point class

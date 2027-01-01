@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.Action
 import TauCeti.MeasureTheory.Group.Action.Fiber
 import TauCeti.MeasureTheory.Measure.Haar.NormalizerConj
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Simultaneous returns along a normal subgroup

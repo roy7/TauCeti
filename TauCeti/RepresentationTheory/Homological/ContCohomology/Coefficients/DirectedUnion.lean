@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.TorsionBy
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FilteredColimits
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FilteredColimits
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Subquotients
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous cohomology of a directed union of subrepresentations

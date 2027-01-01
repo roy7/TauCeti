@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Relative
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.Restrict
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.Cohomology
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative global generation from the fibres

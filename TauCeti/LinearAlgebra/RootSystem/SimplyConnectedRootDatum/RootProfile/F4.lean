@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Candidate
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Bounds
 
 /-!
 # Adjoint root profiles in type F₄

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Cotangent
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.FundamentalIdeal
+public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Discriminant
 
 /-!
 # The signed discriminant on the Witt ring and `I/I² ≅ Kˣ/(Kˣ)²`

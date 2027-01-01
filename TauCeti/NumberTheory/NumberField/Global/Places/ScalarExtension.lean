@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Scalar extension at places of a number field

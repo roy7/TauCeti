@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyCompact
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyCompact
 public import Mathlib.Geometry.Manifold.IsManifold.ExtChartAt
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 
 /-!
 # Triangulations of finite-dimensional manifolds are locally finite

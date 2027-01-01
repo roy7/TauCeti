@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
-public import TauCeti.RepresentationTheory.Coinduced.Integral.Level
+import TauCeti.RepresentationTheory.Coinduced.Integral.Level
 import TauCeti.LinearAlgebra.Basis.RangeSpan
+public import TauCeti.RepresentationTheory.Coinduced.Integral.At
+import TauCeti.RepresentationTheory.Coinduced
 
 /-!
 # Local integrality of algebraic modular forms of character level

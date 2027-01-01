@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RankOneMap
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpanningColumns
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The frame `k` of the induced splitting of `Hom(V, T)` through rank-one maps

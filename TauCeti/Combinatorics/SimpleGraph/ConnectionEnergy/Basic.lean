@@ -9,9 +9,10 @@ public import Mathlib.Combinatorics.SimpleGraph.Basic
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.Data.Matrix.Composition
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.Analysis.Matrix.SelfAdjoint
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.SelfAdjoint
 import TauCeti.Data.Matrix.Composition
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Connection matrices of finite graphs and transport along edges

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
-public import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
+import TauCeti.Analysis.Normed.Operator.RowCompact.Idempotent
 public import Mathlib.Topology.Algebra.Module.Complement
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite projectivity of the stabilised Riesz eigenspace

@@ -8,8 +8,9 @@ module
 public import TauCeti.Analysis.Calculus.IteratedGradient.Multilinear
 public import TauCeti.Analysis.Sobolev.GraphStep.Iterated
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
-public import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
+import TauCeti.MeasureTheory.Function.Lp.ContinuousLinearEquiv
 import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # The real-valued iterated weak-derivative graph is `W^{k,p}(Ω)`

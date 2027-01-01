@@ -8,11 +8,13 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
 public import Mathlib.AlgebraicGeometry.PullbackCarrier
 public import Mathlib.RingTheory.DedekindDomain.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ZeroLocus
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ZeroLocus
 import TauCeti.AlgebraicGeometry.PuncturedSpectrum
 import TauCeti.Topology.Sober
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Principal
+public import TauCeti.AlgebraicGeometry.Fibers
 
 /-!
 # Irreducible components and multiplicities of the special fibre

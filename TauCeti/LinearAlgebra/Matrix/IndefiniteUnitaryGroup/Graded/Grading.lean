@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Basic
 public import TauCeti.Algebra.Group.Subgroup.Map
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gradings of a Gram matrix

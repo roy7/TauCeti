@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
-public import TauCeti.Analysis.Normed.Lp.Basic
-public import TauCeti.MeasureTheory.Function.SimpleFunc.Norm
+import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.MeasureTheory.Function.SimpleFunc.Norm
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 
 /-!
 # Finite representability of Bochner Lᵖ in ℓᵖ

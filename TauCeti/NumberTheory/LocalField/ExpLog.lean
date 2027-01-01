@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Exponential
-public import TauCeti.NumberTheory.LocalField.Logarithm
+import TauCeti.NumberTheory.LocalField.Exponential
+import TauCeti.NumberTheory.LocalField.Logarithm
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.Algebra.Order.Monoid.Unbundled.Pow
 import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
 import TauCeti.RingTheory.Valuation.Polynomial.Weighted
 import TauCeti.Topology.Algebra.ValuativeRel.HasSum
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # The exponential and the logarithm are inverse on deep units

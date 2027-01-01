@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Manifold
+import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Manifold
 import TauCeti.Topology.Separation.Regular
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer half-cylinders of small energy, uniformly

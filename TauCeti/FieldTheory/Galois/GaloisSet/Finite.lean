@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.GaloisSet.Sum
+import TauCeti.FieldTheory.Galois.GaloisSet.Sum
 import TauCeti.FieldTheory.Galois.FixedField
+public import TauCeti.FieldTheory.Galois.GaloisSet.Basic
 
 /-!
 # Finiteness of labelled Galois sets of a given size

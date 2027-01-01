@@ -13,6 +13,7 @@ import Mathlib.FieldTheory.PurelyInseparable.Basic
 import Mathlib.GroupTheory.Nilpotent
 import TauCeti.FieldTheory.Normal.FixedField
 import TauCeti.FieldTheory.PurelyInseparable.Exponent
+import TauCeti.FieldTheory.IntermediateField.ScalarTower
 
 /-!
 # Prime-to-`p` closures of a field

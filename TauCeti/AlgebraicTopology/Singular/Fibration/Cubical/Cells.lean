@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Additivity
 public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
 
 /-!
 # Relative cubical chains of the skeletal pairs of a Serre fibration

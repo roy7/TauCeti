@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import Mathlib.RingTheory.Finiteness.Cofinite
 import TauCeti.Analysis.Normed.Module.RieszLemma
 import TauCeti.Analysis.Normed.Operator.ClosedRange
 import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
 import TauCeti.LinearAlgebra.End.RangePow
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Riesz theory for compact perturbations of the identity

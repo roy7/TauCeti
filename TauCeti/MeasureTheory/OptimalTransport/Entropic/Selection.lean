@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.KullbackLeibler.Variational
-public import TauCeti.MeasureTheory.OptimalTransport.Entropic.ZeroTemperature
-public import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.InformationTheory.KullbackLeibler.Variational
+import TauCeti.MeasureTheory.OptimalTransport.Entropic.ZeroTemperature
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Basic
+import TauCeti.InformationTheory.KullbackLeibler.Convex
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Entropy selection at zero temperature

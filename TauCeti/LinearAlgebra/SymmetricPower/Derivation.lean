@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nilpotent.Exp
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Exp
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Exp
 public import TauCeti.LinearAlgebra.SymmetricPower.Algebra
 import TauCeti.Algebra.CharP.LinearMaps
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Nilpotent.Log
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.OfEnd
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The differential of a symmetric power

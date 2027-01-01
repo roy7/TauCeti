@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Category
-public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
+import TauCeti.Algebra.Homology.DG.Algebra.Hom.Basic
 public import TauCeti.Algebra.Homology.DG.Algebra.CochainComplex
-public import TauCeti.RingTheory.GradedAlgebra.AlgHom
+import TauCeti.RingTheory.GradedAlgebra.AlgHom
 
 /-!
 # The cochain map of a differential graded algebra morphism

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Node.Nodal
-public import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Etale
+import TauCeti.AlgebraicGeometry.Curves.SingularLocus.Etale
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.SourceDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.SourceDescent

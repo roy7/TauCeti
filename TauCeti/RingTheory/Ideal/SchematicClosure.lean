@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Flat.TorsionFree
 public import Mathlib.RingTheory.Localization.BaseChange
 public import Mathlib.RingTheory.TensorProduct.Quotient
-public import TauCeti.Algebra.Module.Torsion.Localization
+import TauCeti.Algebra.Module.Torsion.Localization
 public import TauCeti.RingTheory.Ideal.ScalarTorsion
 
 /-!

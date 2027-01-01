@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TriangleGroup.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
 import Mathlib.RingTheory.RootsOfUnity.Complex
+public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
 
 /-!
 # Euclidean triangle groups are infinite

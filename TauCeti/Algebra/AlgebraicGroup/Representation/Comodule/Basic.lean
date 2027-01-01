@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarExtension
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 
 import TauCeti.Algebra.Coalgebra.Convolution
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
+public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 
 /-!
 # Point representations and comodules

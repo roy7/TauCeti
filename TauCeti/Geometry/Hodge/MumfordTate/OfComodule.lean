@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Coordinate
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
-public import TauCeti.Geometry.Hodge.MumfordTate.HodgeComponent
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
+import TauCeti.Geometry.Hodge.MumfordTate.HodgeComponent
+public import TauCeti.Geometry.Hodge.MumfordTate.Basic
+public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
 
 /-!
 # From a representation of `S` to a Hodge structure and back

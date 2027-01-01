@@ -5,10 +5,11 @@ Authors: Jeromie Beasley
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.Parity
+import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.Parity
 import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 import TauCeti.LinearAlgebra.TensorProduct.Symmetric
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.RepresentationTheory.ClassicalGroups.Adjoint.Square.Embedding
 
 /-!
 # Dimensions of the two adjoint images in the tensor square

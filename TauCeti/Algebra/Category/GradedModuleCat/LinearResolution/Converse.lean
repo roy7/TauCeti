@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.MinimalResolution
-public import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
-public import TauCeti.Algebra.Category.GradedModuleCat.Degree.Quotient
-public import TauCeti.Algebra.Module.GradedModule.Linearity
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.MinimalResolution
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import TauCeti.Algebra.Category.GradedModuleCat.Degree.Quotient
+import TauCeti.Algebra.Module.GradedModule.Linearity
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 
 /-!
 # Detecting linearity of minimal resolutions by diagonal Ext

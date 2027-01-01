@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Condensed.AffinePoints
-public import TauCeti.Condensed.Quasiseparated
+import TauCeti.Condensed.Quasiseparated
+public import TauCeti.CategoryTheory.Topos.Quasicompact
 
 /-!
 # Quasicompactness of condensed points of closed subschemes

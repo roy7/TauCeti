@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Congruence
-public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Rank
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Rank
 import TauCeti.LinearAlgebra.Matrix.InnerInverse
+import Mathlib.Topology.Algebra.Star.Real
 
 /-!
 # Congruence images of bounded-rank positive-semidefinite cones

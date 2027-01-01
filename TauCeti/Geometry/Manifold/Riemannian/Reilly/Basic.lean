@@ -5,8 +5,10 @@ Authors: Giada Franz
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Bochner.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormSq
+import TauCeti.Geometry.Manifold.Riemannian.Bochner.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormSq
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 
 /-!
 # Reilly's vector field

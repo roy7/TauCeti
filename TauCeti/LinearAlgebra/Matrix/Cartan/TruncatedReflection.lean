@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.Cartan.ColumnReflection
 
-public import TauCeti.Algebra.BigOperators.GroupWithZero.Action
+import TauCeti.Algebra.BigOperators.GroupWithZero.Action
 
 /-!
 # Truncated reflections on coefficient columns

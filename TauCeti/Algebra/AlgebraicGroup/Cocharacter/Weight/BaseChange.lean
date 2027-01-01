@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.BaseChange
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Base change of the weight filtration of a cocharacter

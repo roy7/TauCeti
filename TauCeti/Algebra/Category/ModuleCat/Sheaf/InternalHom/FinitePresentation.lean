@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.FiniteType
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.FiniteType
 import TauCeti.Algebra.Category.ModuleCat.Presheaf.Restriction
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Stalk
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The internal-Hom stalk comparison for finitely presented sources

@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Projectivization.Constructions
-public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.DefiningEquations
+import TauCeti.Geometry.Manifold.AnalyticSubmanifold.DefiningEquations
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
 import TauCeti.Geometry.Manifold.Complex.Immersion
 import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
+import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Transport
+public import TauCeti.Geometry.Manifold.AnalyticSubmanifold.Basic
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The word `121` Bott–Samelson variety is a compact complex threefold

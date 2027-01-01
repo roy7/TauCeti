@@ -11,6 +11,8 @@ public import TauCeti.Analysis.Calculus.CoordinateDeriv
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.HormanderMikhlin.Basic
 import TauCeti.Analysis.Calculus.ContDiff.OffDiagonal
 import TauCeti.Analysis.Calculus.CoordinateDeriv.MultiIndex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hörmander–Mikhlin–Schur norm through partial derivatives

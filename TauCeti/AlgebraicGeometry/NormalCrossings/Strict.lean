@@ -22,6 +22,13 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.Locus
 import TauCeti.RingTheory.RegularLocalRing.AssociatedGraded
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.Quotient
+import TauCeti.RingTheory.KrullDimension.Fiber
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+import Mathlib.Algebra.Module.SpanRankOperations
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Strict normal crossings divisors

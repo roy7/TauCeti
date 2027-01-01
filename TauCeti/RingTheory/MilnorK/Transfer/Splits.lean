@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.SeparableClosure
-public import TauCeti.RingTheory.MilnorK.Transfer.BaseChange
+import TauCeti.RingTheory.MilnorK.Transfer.BaseChange
 import TauCeti.FieldTheory.Separable.SimpleRoot
 import TauCeti.RingTheory.AdjoinRoot.Basic
+public import TauCeti.RingTheory.MilnorK.Transfer
 
 /-!
 # The transfer restricted to a splitting field

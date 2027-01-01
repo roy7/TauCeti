@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Partitions
+import TauCeti.RingTheory.Perfectoid.PadicTest.Partitions
 public import TauCeti.Algebra.Category.CommAlgCat.TensorModule
 import Mathlib.CategoryTheory.Preadditive.Biproducts
 import TauCeti.Algebra.CharP.LinearMaps
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Partitions
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tensor coefficients on tilted tests

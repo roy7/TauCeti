@@ -8,8 +8,10 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.Completion
 public import TauCeti.Analysis.CStarAlgebra.Trace.Domain
-public import TauCeti.Analysis.Normed.Operator.Completion
+import TauCeti.Analysis.Normed.Operator.Completion
 public import TauCeti.Analysis.RCLike.SesquilinearForm
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The GNS space of a trace on a C⋆-algebra

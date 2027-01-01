@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Factorization
 import TauCeti.LinearAlgebra.QuadraticForm.Real
 import TauCeti.Topology.Algebra.QuadraticForm.LevelSet
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Path-connectedness of real Spin groups of indefinite signature

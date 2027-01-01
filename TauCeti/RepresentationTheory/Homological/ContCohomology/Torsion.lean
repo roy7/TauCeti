@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Torsion.Basic
-public import TauCeti.RepresentationTheory.Continuous.Coinduced
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.RepresentationTheory.Continuous.Coinduced
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
 import TauCeti.Algebra.Group.Primary.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+import TauCeti.Topology.CompactOpen
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Continuous cohomology of a compact group is torsion in positive degrees

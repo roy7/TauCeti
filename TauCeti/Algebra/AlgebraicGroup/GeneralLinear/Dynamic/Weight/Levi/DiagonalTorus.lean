@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.ClosedImmersion
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Levi.Basic
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Levi.Basic
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
 
 /-!
 # Injective-weight Levis and the diagonal torus

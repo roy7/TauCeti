@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Sobolev.ContinuousW1p.Superposition
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Sobolev.WeakDeriv.DifferentiableAt
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy–Riemann section on continuous `W^{1,p}` maps

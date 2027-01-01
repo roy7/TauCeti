@@ -11,6 +11,8 @@ import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Probability.Distributions.Uniform.Ball.LogarithmicPotential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Superharmonic functions with poles on a dense set

@@ -7,9 +7,12 @@ module
 
 import TauCeti.LinearAlgebra.IntegralLattice.Dual.Finiteness
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Index
+import TauCeti.LinearAlgebra.IntegralLattice.Index
 public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Isotropic
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The index and the discriminant of an overlattice

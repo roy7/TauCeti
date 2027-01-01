@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.PlaneShear
-public import TauCeti.Geometry.Manifold.Quasiregular.Opens
+import TauCeti.Geometry.Manifold.Quasiregular.Opens
 import TauCeti.Analysis.InnerProductSpace.LinearDistortion.Examples
 import TauCeti.Analysis.Quasiregular.Beltrami
 import TauCeti.Geometry.Manifold.Quasiregular.Euclidean
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.LinearDistortion
+public import TauCeti.Geometry.Manifold.Quasiregular.OuterDistortion
+public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Examples of restriction and locality for quasiregular maps

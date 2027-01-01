@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.GroupAlgebra.Cyclic.Prime
 public import TauCeti.RingTheory.IntegralOrder.Maximal
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal
+import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # The maximal order of the rational group algebra of a group of prime order

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.PaleyWalsh.Subordination.Basic
-public import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
+import TauCeti.Probability.Martingale.PaleyWalsh.Subordination.Basic
+import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
 import TauCeti.Analysis.Normed.Module.UMD.Burkholder.LowerBound
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.Probability.Martingale.PaleyWalsh.Cube
+public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
+public import TauCeti.Probability.Process.Filtration.Comp
 
 /-!
 # Sharpness of Hilbert-space differential subordination

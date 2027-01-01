@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.List.Cycle
 public import Mathlib.Logic.Equiv.Fin.Rotate
-public import TauCeti.Data.List.Zip
+import TauCeti.Data.List.Zip
 import Mathlib.Data.List.ChainOfFn
 import Mathlib.Data.List.OfFn
 import TauCeti.Logic.Equiv.Fin.Rotate

@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
 import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Equivalence
 import TauCeti.CategoryTheory.Sites.Equivalence
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 
 /-!
 # Topological invariance for sheaves on the small étale site

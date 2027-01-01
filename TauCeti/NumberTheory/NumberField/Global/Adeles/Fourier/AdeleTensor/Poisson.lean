@@ -7,10 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
 public import TauCeti.LinearAlgebra.Dual.Contragredient.Pairing
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Haar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Haar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.AdeleTensor.SchwartzBruhat
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
 import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basis

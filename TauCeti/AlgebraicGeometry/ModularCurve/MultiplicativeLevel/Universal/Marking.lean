@@ -10,6 +10,7 @@ import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
 import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Representability
 import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Weierstrass.Level
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.AlgebraicGeometry.ResidueField
 
 /-!
 # The universal marking of a Weierstrass curve

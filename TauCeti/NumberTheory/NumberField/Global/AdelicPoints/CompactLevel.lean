@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.RestrictedProduct
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.RestrictedProduct
 public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
 import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Topology
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.IntegralModel
 
 /-!
 # Compactness of the local subgroups of an integral model

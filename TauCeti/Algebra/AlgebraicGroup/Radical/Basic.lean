@@ -6,11 +6,14 @@ Authors: Codex
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # Geometric normal-subgroup-freeness properties

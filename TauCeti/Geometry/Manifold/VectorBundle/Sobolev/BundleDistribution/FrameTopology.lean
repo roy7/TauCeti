@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.PointwiseLimit
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth sections map continuously into the Sobolev spaces

@@ -10,6 +10,7 @@ import TauCeti.Combinatorics.Expanders.RotationMap.Cycle
 import TauCeti.Combinatorics.Expanders.RotationMap.Power
 import TauCeti.Combinatorics.Expanders.RotationMap.Tensor
 import TauCeti.Combinatorics.Expanders.RotationMap.ZigZag.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Spectral parameters of small cycles and of their products

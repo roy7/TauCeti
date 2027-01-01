@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Legendrian.Neighborhood
+import TauCeti.Geometry.Contact.Legendrian.Neighborhood
 import TauCeti.Geometry.Contact.OneJet.Connection
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartialDiffeomorph
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import TauCeti.Geometry.Contact.OneJet
+public import TauCeti.Geometry.Contact.Isotropic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Contactomorphisms of Legendrian neighbourhood germs

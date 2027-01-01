@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.RadialAction
 public import Mathlib.Analysis.Calculus.Deriv.Abs
 public import Mathlib.Analysis.Calculus.Deriv.Prod
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-!
 # Signed Kepler frequencies in action variables

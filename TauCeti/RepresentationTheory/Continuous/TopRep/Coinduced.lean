@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Continuous.TopRep
 public import TauCeti.RepresentationTheory.Continuous.Coinduced
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Coinduced topological representations in `TopRep`

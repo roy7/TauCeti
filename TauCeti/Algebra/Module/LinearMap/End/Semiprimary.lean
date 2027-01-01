@@ -10,6 +10,12 @@ public import Mathlib.RingTheory.Jacobson.Semiprimary
 import TauCeti.Algebra.Category.ModuleCat.Length
 import TauCeti.CategoryTheory.Abelian.EndSemiprimary
 import TauCeti.RingTheory.Jacobson.Quotient
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The endomorphism ring of a module of finite length is semiprimary

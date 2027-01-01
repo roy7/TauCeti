@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Interval.OneEndpoint
+import TauCeti.Analysis.Sobolev.W1p.Interval.OneEndpoint
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Integrals.Trigonometric.Oscillation
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Analysis.Sobolev.Poincare.SharpConstant
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Wirtinger
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 
 /-!
 # The sharp Poincaré–Friedrichs constant of an interval with one Dirichlet endpoint

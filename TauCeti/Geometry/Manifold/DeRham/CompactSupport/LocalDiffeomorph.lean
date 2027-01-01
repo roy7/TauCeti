@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.DeRham.ExtendByZero
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Compactly supported forms along injective local diffeomorphisms

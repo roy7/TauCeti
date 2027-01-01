@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.Haar.FormMeasure
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units.Haar.FormMeasure
 import TauCeti.NumberTheory.LFunctions.Mertens.ConvergenceFactor
+public import TauCeti.NumberTheory.LocalField.Units.FormMeasure
+public import TauCeti.NumberTheory.LocalField.Haar.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The vanishing product of form masses on the finite ideles

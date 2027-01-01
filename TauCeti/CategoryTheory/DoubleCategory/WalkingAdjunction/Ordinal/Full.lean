@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.TopOrdinal
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
 
 /-!
 # Fullness of the mixed ordinal interpretations

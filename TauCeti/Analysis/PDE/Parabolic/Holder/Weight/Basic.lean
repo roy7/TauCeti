@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Operator
-public import TauCeti.Analysis.Holder.Algebra
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Analysis.Holder.Algebra
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.Analysis.Calculus.FDeriv.ExpSmul
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugating parabolic operators by a spatial weight

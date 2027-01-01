@@ -5,8 +5,14 @@ Authors: Codex, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
 import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear factorization of the dynamic limit

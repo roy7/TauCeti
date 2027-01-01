@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 public import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
-import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 
 /-!
 # Smooth finite-dimensional families of continuous linear maps

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
 import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Covering
 import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Euclidean
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Flat tori as Riemannian symmetric spaces

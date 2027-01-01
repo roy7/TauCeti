@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Injective
-public import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 
 import Mathlib.RingTheory.Finiteness.Small
 import TauCeti.Algebra.Category.FGModuleCat.End
@@ -20,6 +20,12 @@ import TauCeti.RingTheory.Artinian.Subalgebra
 import TauCeti.RingTheory.MatlisDuality.ArtinAlgebra
 import TauCeti.RingTheory.MatlisDuality.Cogenerator
 import TauCeti.RingTheory.SimpleModule.InjectiveProjective
+import TauCeti.RingTheory.MatlisDuality.Semilocal
+public import TauCeti.CategoryTheory.Preadditive.AdditiveClosure.Basic
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.CategoryTheory.Generator.Basic
+public import Mathlib.RingTheory.Artinian.Defs
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Coseparators and injective modules over their endomorphism rings

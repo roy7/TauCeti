@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
+import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
 
 /-!
 # Checks for composites of morphisms representable by algebraic spaces

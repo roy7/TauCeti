@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Frobenius.PurelyInseparable
-public import TauCeti.AlgebraicGeometry.LineBundle.Limit.FieldExtension
-public import TauCeti.Algebra.Module.Torsion.Localization
+import TauCeti.AlgebraicGeometry.Frobenius.PurelyInseparable
+import TauCeti.AlgebraicGeometry.LineBundle.Limit.FieldExtension
+import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Frobenius
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.FieldTheory.PurelyInseparable.Exponent
+public import Mathlib.FieldTheory.PurelyInseparable.Exponent
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Picard groups under purely inseparable field extensions

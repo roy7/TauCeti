@@ -7,7 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Minimal.Basic
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.NumericalType
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ExceptionalCurve
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ExceptionalCurve
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Minimal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative minimality and minimal numerical types

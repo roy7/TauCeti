@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.CenterProjection
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
+import TauCeti.Geometry.Lie.Adjoint.CenterProjection
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Lie.Subgroup.Center
+public import TauCeti.GroupTheory.SurfaceGroup.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.Geometry.Lie.Basic
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # Surface group cohomology with coefficients in the adjoint representation of a compact group

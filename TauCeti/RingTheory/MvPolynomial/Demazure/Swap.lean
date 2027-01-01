@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
 
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Three-variable identities between transpositions and divided differences

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.ClassicalPower
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.ClassicalPower
 import TauCeti.Analysis.Pseudodifferential.Composition.Classical
 import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.DifferentialOperator
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.NegativePower
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 
 /-!
 # The positive powers of an operator of Laplace type are chart quantizations of classical symbols

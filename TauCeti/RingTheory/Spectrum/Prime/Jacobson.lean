@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Maximal.Topology
 public import Mathlib.RingTheory.Spectrum.Prime.Jacobson
-public import TauCeti.Topology.JacobsonSpace
+import TauCeti.Topology.JacobsonSpace
 
 /-!
 # Images of closed points of a Jacobson ring

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Amenable.Diagonal
+import TauCeti.Analysis.Normed.Algebra.Amenable.Diagonal
 public import TauCeti.Analysis.Normed.Algebra.HochschildCohomology.Complex
+public import TauCeti.Analysis.Normed.Algebra.Amenable.Basic
+public import TauCeti.Analysis.Normed.Module.Dual.Bilinear
 
 /-!
 # Cohomological characterizations of amenable normed algebras

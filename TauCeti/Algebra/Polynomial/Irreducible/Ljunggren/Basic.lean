@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.UnitTrinomial
-public import TauCeti.Algebra.Polynomial.UnitTrinomial
+import TauCeti.Algebra.Polynomial.UnitTrinomial
 import TauCeti.Algebra.Ring.GeomSum
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.Data.Nat.GCD

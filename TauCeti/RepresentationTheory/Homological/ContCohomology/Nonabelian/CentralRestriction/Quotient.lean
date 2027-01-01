@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Action
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.CentralRestriction
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Obstruction
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Classes with a central restriction and cohomology of the quotient

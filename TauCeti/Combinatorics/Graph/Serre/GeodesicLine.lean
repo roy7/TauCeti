@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Graph.Serre.Convex.Basic
 public import TauCeti.Combinatorics.Graph.Serre.Dist
+import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Geodesic lines in Serre graphs

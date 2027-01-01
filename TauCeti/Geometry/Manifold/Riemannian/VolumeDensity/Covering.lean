@@ -6,16 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
-public import TauCeti.MeasureTheory.Function.Lp.QuotientCovering
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import TauCeti.MeasureTheory.Function.Lp.QuotientCovering
 public import TauCeti.RepresentationTheory.Continuous.LpKoopman
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Quotient
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Covering
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Covering
 import TauCeti.MeasureTheory.Integral.LocalHomeomorph
 import TauCeti.MeasureTheory.Measure.LocalHomeomorph
 import TauCeti.Topology.Covering.Countable
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # Riemannian volume under quotient coverings

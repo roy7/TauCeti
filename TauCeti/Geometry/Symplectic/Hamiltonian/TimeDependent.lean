@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Dynamics.Flow.TimeDependent
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Flow
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 public import TauCeti.Analysis.Calculus.ParametricFDeriv
 public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 import Mathlib.Analysis.Calculus.Deriv.Shift
@@ -16,6 +16,9 @@ import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Dynamics.Flow.Periodic.Basic
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Dynamics.Flow.Variational
+public import TauCeti.Analysis.ODE.DysonSeries
 
 /-!
 # Time-dependent Hamiltonian flows on symplectic vector spaces

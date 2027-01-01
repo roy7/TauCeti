@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-public import TauCeti.Algebra.Module.LinearMap.Basic
+import TauCeti.Algebra.Module.LinearMap.Basic
 public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The dimension of a totally real subspace

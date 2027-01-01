@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Trivializa
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.CategoryTheory.Subfunctor.Representable
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Translating Picard components to degree zero by a base point

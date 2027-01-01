@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.LogLogTraceExample
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.ClosedDisc
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.ClosedDisc
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Analysis.Sobolev.Local.LogLogExample
 import TauCeti.Analysis.Sobolev.Local.ChangeOfVariables
 import TauCeti.Analysis.Sobolev.Local.Wkp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
+public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.ClosedDisc.Centered
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # A native Sobolev section without a bounded boundary reading on the closed disc

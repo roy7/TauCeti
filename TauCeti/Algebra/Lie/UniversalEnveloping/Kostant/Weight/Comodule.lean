@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Internal
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Internal
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
+public import TauCeti.Algebra.Coalgebra.Comodule.Basic
+public import Mathlib.RingTheory.Coalgebra.MonoidAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical torus coaction on an admissible lattice

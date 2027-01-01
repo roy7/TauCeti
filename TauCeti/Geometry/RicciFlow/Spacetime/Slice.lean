@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.RicciFlow.Spacetime.Worldline
 public import TauCeti.Geometry.Manifold.RegularValue.Level.Interior
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Time slices of a spacetime

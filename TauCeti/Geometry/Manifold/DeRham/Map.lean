@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import Mathlib.Geometry.Manifold.Diffeomorph
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import Mathlib.LinearAlgebra.Isomorphisms
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Functoriality of de Rham cohomology

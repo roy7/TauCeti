@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
-public import TauCeti.RepresentationTheory.Character.Twist
+import TauCeti.RepresentationTheory.Character.Twist
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # Determinant-power representations of the general linear group

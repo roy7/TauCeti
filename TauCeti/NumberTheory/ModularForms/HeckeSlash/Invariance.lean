@@ -5,7 +5,10 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Reindex
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Reindex
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The slash sum of a `Γ₁`-invariant function is `Γ₂`-invariant

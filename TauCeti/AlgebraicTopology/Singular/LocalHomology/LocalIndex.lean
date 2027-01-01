@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
 import Mathlib.Analysis.Complex.Tietze
 import Mathlib.Topology.Homotopy.Affine
 import TauCeti.Data.Set.Image

@@ -17,7 +17,8 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.Pullback
 public import TauCeti.Topology.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Regularity and functoriality of pullback bundles

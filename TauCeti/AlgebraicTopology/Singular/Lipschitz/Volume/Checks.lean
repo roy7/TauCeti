@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Mass
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Normalization and degenerate cases for simplex volume

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
-public import TauCeti.Data.Fin.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+import TauCeti.Data.Fin.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 
 /-!
 # The minuscule weight orbit of type E6

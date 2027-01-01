@@ -7,9 +7,11 @@ module
 
 public import TauCeti.GroupTheory.Perm.Partition
 public import TauCeti.RepresentationTheory.OfMulAction
-public import TauCeti.RepresentationTheory.CharacterTable.FixedPointCount
+import TauCeti.RepresentationTheory.CharacterTable.FixedPointCount
 import TauCeti.RepresentationTheory.OfMulAction.Charpoly
 import TauCeti.RepresentationTheory.Invariants
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Equivalent permutation representations descend to orbit spaces

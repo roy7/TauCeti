@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.DG
 public import TauCeti.Algebra.Homology.DG.Coalgebra.Cobar.TwistingCochain
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Cofree
-public import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
+import TauCeti.LinearAlgebra.TensorCoalgebra.GradedCoalgHom
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Grading
 import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
 

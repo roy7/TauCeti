@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Disk
+import TauCeti.AlgebraicTopology.Disk
 public import TauCeti.Analysis.Normed.Module.Ball.Radial.Push
+public import Mathlib.Topology.Category.TopCat.Sphere
 
 /-!
 # The radial push on the Euclidean disk

@@ -19,6 +19,7 @@ import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.LocalLimit.UniformBound
 import TauCeti.Probability.Moments.FukNagaev
 import TauCeti.Probability.Renewal.StableLimit
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 
 /-!
 # The local large deviation bound for a regularly varying tail

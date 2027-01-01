@@ -7,7 +7,15 @@ module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Full
 public import TauCeti.Algebra.Module.AuslanderReiten.Faithful
-public import TauCeti.Algebra.Module.AuslanderReiten.EssSurj
+import TauCeti.Algebra.Module.AuslanderReiten.EssSurj
+public import TauCeti.Algebra.Module.AuslanderReiten.DualPresentation
+public import TauCeti.Algebra.Module.AuslanderReiten.DoubleTranspose.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Auslander–Bridger stable equivalence

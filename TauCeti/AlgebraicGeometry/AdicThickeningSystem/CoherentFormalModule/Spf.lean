@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Modules.Pullback.GlobalSections
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Reduction
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 
 /-!
 # Global sections of coherent formal modules on `spf I`

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Hardy.Radial.Basic
+import TauCeti.Analysis.Calculus.Hardy.Radial.Basic
 import TauCeti.Analysis.Calculus.Hardy.Radial.LogProfile
 import TauCeti.MeasureTheory.Integral.Dilation
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Sharpness of the radial Hardy constant

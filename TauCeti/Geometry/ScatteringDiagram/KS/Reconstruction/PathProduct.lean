@@ -9,6 +9,7 @@ public import TauCeti.Geometry.ScatteringDiagram.KS.Reconstruction.Basic
 public import TauCeti.Geometry.ScatteringDiagram.KS.Path
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.LocalProduct
 import Mathlib.Topology.Instances.Sign
+import TauCeti.Algebra.Lie.Graded.Sign.Refinement
 
 /-!
 # Path products of reconstructed KS complexes

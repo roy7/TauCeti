@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # Graded Ext finiteness for quotients

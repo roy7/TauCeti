@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.SpinC
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine.AddCircleProd
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine.AddCircleProd
 public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
 
 /-!
 # `Spinᶜ` structures over `(ℝ / pℤ) × Y` with a determinant connection without circle curvature

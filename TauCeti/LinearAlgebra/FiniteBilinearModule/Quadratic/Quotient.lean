@@ -7,7 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Orthogonal.Quotient
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Basic
-import TauCeti.LinearAlgebra.QuadraticForm.Radical
+public import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quotients of finite quadratic modules

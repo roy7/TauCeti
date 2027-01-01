@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
 
 /-!
 # The index of a cylinder operator glued into an end of a sphere with moving input ends

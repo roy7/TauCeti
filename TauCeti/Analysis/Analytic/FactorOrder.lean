@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.ConstantOrder.Basic
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Analytic.ConstantOrder.Basic
+import TauCeti.Analysis.Analytic.Order
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Data.ENat.BigOperators
+import TauCeti.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Order
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Orders of factors in analytic families

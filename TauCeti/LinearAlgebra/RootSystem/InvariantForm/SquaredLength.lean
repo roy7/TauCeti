@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.LinearAlgebra.RootSystem.LacingNumber
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.InvariantForm
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.InvariantForm
 
 /-!
 # Squared root lengths of an invariant form and the Dynkin type

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.StructureGroupoid
-public import TauCeti.Geometry.Manifold.Foliation.EndpointMap
+import TauCeti.Geometry.Manifold.Foliation.EndpointMap
+public import TauCeti.Geometry.Manifold.Foliation.PlaqueChain
+public import TauCeti.Geometry.Manifold.Foliation.Transversal
 
 /-!
 # The holonomy pseudogroup of a transversal

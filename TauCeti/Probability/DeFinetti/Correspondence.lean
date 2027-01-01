@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.Barycenter
+import TauCeti.Probability.DeFinetti.Barycenter
 -- Public: the correspondence's point masses are characterized by extremality.
 public import TauCeti.Probability.Exchangeability.PathSpace.Law.Extreme
 -- Public: the bundled convex combinations in which the affinity of the correspondence is stated,
@@ -14,6 +14,10 @@ public import TauCeti.Probability.Exchangeability.PathSpace.Law.Convex
 -- Non-public: used only inside proofs — injectivity of the mixture is what makes the
 -- correspondence injective.
 import TauCeti.MeasureTheory.Measure.Mixture.Injective
+public import TauCeti.Probability.Process.PathLaw.Mixture
+public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The de Finetti correspondence

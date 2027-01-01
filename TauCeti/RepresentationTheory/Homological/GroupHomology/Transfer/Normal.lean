@@ -6,9 +6,12 @@ Authors: Claude
 module
 
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Conjugation
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Delta
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Delta
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Induced.Basic
 import TauCeti.RepresentationTheory.Induction.DimensionShift
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LongExactSequence
+public import TauCeti.RepresentationTheory.Homological.GroupHomology.Transfer.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Transfer of a corestriction from a normal subgroup

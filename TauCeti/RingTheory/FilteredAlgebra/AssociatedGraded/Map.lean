@@ -8,6 +8,8 @@ module
 public import TauCeti.RingTheory.FilteredAlgebra.AssociatedGraded.Rees
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 import TauCeti.RingTheory.Ideal.Quotient.Operations
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Maps on associated graded algebras

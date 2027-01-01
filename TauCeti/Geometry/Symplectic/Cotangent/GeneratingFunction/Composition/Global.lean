@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Chain
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Chain
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Correspondence
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Global composite generating functions

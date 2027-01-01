@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Geometry.Lie.Subgroup.Symplectic
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic
 import TauCeti.LinearAlgebra.Complex.RealForm
+import TauCeti.Topology.Algebra.SymplecticGroup
+import TauCeti.Algebra.Lie.Symplectic.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Star.Unitary
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # The compact symplectic group and its complexified Lie algebra

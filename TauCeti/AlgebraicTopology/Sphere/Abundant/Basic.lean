@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
 public import TauCeti.Topology.MappingSpace.Evaluation
-public import TauCeti.Topology.MappingSpace.Sphere.Basic
+import TauCeti.Topology.MappingSpace.Sphere.Basic
 public import TauCeti.Topology.Sphere.Suspension
 public import Mathlib.Topology.Homotopy.HomotopyGroup
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Manifolds abundant with two-spheres

@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Uniqueness
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Naturality of polynomial exponentials

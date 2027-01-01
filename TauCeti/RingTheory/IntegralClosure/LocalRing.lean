@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.LocalRing.Basic
-public import TauCeti.RingTheory.Ideal.Annihilator
+import TauCeti.RingTheory.Ideal.Annihilator
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 
 /-!

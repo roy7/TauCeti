@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Chart.Flat
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Chart.Ideal
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Chart.Flat
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Chart.Ideal
 public import TauCeti.RingTheory.MvPolynomial.CutOut
+public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Flatness of a reduced scheme whose dense points have ideals cut out by points

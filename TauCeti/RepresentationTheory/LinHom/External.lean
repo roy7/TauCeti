@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Tensor.External
 import TauCeti.RepresentationTheory.Character.Basic
 import all TauCeti.RepresentationTheory.LinHom.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # External Hom representations

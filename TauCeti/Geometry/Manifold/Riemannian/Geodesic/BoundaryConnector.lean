@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
 import TauCeti.Topology.Frontier
 import TauCeti.Topology.JordanCurve.Interval
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Short minimizing connectors from a geodesic side

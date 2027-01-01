@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.Excision
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Triple
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Topology.Algebra.Algebra
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The relative homology of a cylinder modulo its ends

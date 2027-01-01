@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Adjoint
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Cokernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Cokernel
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 
 /-!
 # The cokernel of the linearized operator along the pre-glued pair of pants

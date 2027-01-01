@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Topology.VectorBundle.TensorProduct.Operations
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial

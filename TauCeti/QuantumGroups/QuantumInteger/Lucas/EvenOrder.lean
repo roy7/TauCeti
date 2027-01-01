@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Lucas
+import TauCeti.QuantumGroups.QuantumInteger.Laurent.Lucas
 
 import Mathlib.Tactic
+public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
 
 /-!
 # The quantum Lucas theorem at a primitive root of unity of even order

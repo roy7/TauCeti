@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Lie.RankOne
 public import TauCeti.Geometry.Lie.Subgroup.Torus.Root.Character
 public import TauCeti.Topology.Algebra.Group.Conjugacy
 import TauCeti.Geometry.Lie.Adjoint.LieMap
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Root data under conjugation of a torus

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Division.Rectangle
+import TauCeti.Analysis.Green.Division.Rectangle
+public import TauCeti.Analysis.Green.Division.Basic
+public import TauCeti.Analysis.Green.BoundaryChain.Relations
+import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite square-grid divisions

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.FingerMove
+import TauCeti.LowDimTopology.Bordered.FingerMove
 public import TauCeti.LowDimTopology.Bordered.Grading.Glue
 public import TauCeti.LowDimTopology.Bordered.Torus.FingerMove
-public import TauCeti.LowDimTopology.Bordered.Torus.Glue
+import TauCeti.LowDimTopology.Bordered.Torus.Glue
 
 /-!
 # A weakly admissible diagram of `S¹ × S²` glued from two solid tori

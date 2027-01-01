@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.DGAlgebra
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # The cubical chain algebra as an internally graded DG algebra

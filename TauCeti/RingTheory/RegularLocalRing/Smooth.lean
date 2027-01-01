@@ -10,12 +10,14 @@ public import Mathlib.RingTheory.Smooth.Local
 public import Mathlib.RingTheory.Smooth.Locus
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
 public import TauCeti.RingTheory.RegularLocalRing.Locus
-public import TauCeti.RingTheory.RegularLocalRing.Quotient
+import TauCeti.RingTheory.RegularLocalRing.Quotient
 import TauCeti.RingTheory.EssentialFiniteness
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 import TauCeti.RingTheory.Smooth.Field
 import TauCeti.RingTheory.Smooth.Jacobian
 import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Regular local rings with formally smooth residue field are formally smooth

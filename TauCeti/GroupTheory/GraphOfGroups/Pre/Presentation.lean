@@ -8,9 +8,10 @@ module
 public import TauCeti.GroupTheory.GraphOfGroups.Pre.Basic
 public import TauCeti.GroupTheory.GraphOfGroups.Presentation
 public import TauCeti.Combinatorics.Graph.Serre.SpanningTree
-public import TauCeti.GroupTheory.FreeGroup.Basic
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.PresentedGroup
 import Mathlib.Tactic.Group
+public import Mathlib.GroupTheory.PresentedGroup
 
 /-!
 # The fundamental group of a pre-graph of groups relative to a set of edges

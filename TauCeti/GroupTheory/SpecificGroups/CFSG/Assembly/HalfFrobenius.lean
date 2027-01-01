@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The half-Frobenius of every Suzuki--Ree index

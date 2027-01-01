@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.TwistedBoundary
-public import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Frame
+import TauCeti.FieldTheory.QuadraticForm.StiefelWhitney.Evens.Kummer.Frame
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.LinearAlgebra.Matrix.PinPlusPlane.CartanDieudonne
+import TauCeti.Data.ZMod.Pow
+public import Mathlib.RingTheory.Trace.Defs
 
 /-!
 # The twisted boundary of the Kummer lift in a diagonal frame

@@ -8,6 +8,7 @@ module
 import TauCeti.RingTheory.AdicCompletion.LocalRing
 import TauCeti.RingTheory.Ideal.IntegralClosure.AnalyticallyUnramified
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral closures of Rees algebras over complete and regular local rings

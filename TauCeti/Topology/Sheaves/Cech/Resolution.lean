@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.GlobalSections
-public import TauCeti.Algebra.Homology.Ext.AcyclicResolution
-public import TauCeti.Algebra.Homology.Single.Kernel
+import TauCeti.Algebra.Homology.Ext.AcyclicResolution
+import TauCeti.Algebra.Homology.Single.Kernel
 public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
+public import TauCeti.Topology.Sheaves.Cohomology.Instances
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # Flasque resolutions compute Čech cohomology on compact normal spaces

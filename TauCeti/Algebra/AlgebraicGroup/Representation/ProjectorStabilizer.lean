@@ -5,15 +5,23 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.DefiningSubcomodule
+import TauCeti.Algebra.AlgebraicGroup.Representation.DefiningSubcomodule
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SubspaceStabilizer
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Pi
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Pi
 public import TauCeti.Algebra.AlgebraicGroup.Representation.VectorStabilizer
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Linearly reductive closed subgroups as projector stabilizers

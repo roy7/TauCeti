@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.Algebra.DualNumber.Basic
-public import TauCeti.Algebra.TrivSqZeroExt.TensorProduct
+import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.TrivSqZeroExt.TensorProduct
 
 /-!
 # Base change of the dual numbers

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.HomExtension
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
 
 /-!
 # The inclusion of a summand of a direct-sum bundle as a smooth bundle map

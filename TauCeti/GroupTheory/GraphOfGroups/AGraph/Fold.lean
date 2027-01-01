@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.GraphOfGroups.AGraph.Comparison
 import TauCeti.Algebra.Group.Equiv.Defs
 import TauCeti.GroupTheory.GraphOfGroups.Rank
 import TauCeti.GroupTheory.Rank
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # Folds of `𝔸`-graphs

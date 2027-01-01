@@ -6,13 +6,18 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Fppf.Basic
-public import TauCeti.AlgebraicGeometry.Pullback.FieldValued
+import TauCeti.AlgebraicGeometry.Pullback.FieldValued
 import TauCeti.AlgebraicGeometry.Curves.Degree.RationalPoint
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Finite
 import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
 import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints
 import TauCeti.AlgebraicGeometry.RationalPoint.IdealSheaf
+import TauCeti.AlgebraicGeometry.Curves.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Pullback.FirstProjection
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Field-valued points of the genus-one Abel–Jacobi map

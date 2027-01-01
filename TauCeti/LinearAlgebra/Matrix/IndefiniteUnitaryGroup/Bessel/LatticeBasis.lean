@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Algebra.Star.Basic
 
 /-!
 # The lattice basis of the split form

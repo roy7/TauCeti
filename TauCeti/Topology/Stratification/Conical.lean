@@ -12,6 +12,7 @@ public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 public import TauCeti.Topology.Constructions.OpenCone
 import TauCeti.Topology.Connected.Clopen
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Decompositions with conical charts

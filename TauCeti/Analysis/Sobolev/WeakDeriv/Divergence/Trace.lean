@@ -22,6 +22,8 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.Algebra.Support
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The weak divergence of a weakly differentiable vector field

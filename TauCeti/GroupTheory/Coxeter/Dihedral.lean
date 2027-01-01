@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Data.List.Chain
 public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # Rank-two standard parabolic subgroups, and Tits' lemma

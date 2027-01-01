@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 public import TauCeti.AlgebraicGeometry.Grassmannian.FiniteLocallyFree
-public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Criterion
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
+public import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.Basic
 
 /-!
 # The universal subgroup over the Hopf-ideal locus

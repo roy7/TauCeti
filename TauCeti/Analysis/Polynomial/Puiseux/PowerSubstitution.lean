@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
+import TauCeti.Analysis.Polynomial.SimpleRoots.Covering
 public import TauCeti.Topology.Covering.PowerSubstitution
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Topology.Connected.TotallyDisconnected
@@ -13,6 +13,10 @@ import TauCeti.Algebra.Polynomial.BigOperators
 import TauCeti.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Basic
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Limit
+import TauCeti.RingTheory.Polynomial.SymmetricPower
+import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.RingTheory.Polynomial.Roots
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Continuous roots after a power substitution

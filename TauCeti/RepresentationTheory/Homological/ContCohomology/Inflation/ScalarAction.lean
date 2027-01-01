@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Scalar.Action
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
 
 /-!
 # Inflation is `R`-linear

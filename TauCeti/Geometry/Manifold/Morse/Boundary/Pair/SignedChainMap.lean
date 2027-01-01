@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.CrossingTime
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.CrossingTime
 import TauCeti.Data.Set.Card
 import TauCeti.Geometry.Manifold.Boundary.EndpointCoordinate
 import TauCeti.Topology.Closure
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ChainMap
+public import TauCeti.Geometry.Manifold.Boundary.OrientingCoordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The integral pair map is a chain map

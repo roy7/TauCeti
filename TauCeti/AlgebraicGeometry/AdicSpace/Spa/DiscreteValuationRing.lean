@@ -17,6 +17,8 @@ import TauCeti.RingTheory.Valuation.LtAddSubgroup
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
 import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 import TauCeti.Topology.Order.Sierpinski
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The adic spectrum of a discrete valuation ring

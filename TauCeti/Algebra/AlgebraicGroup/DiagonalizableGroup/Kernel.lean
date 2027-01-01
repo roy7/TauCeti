@@ -9,7 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import Mathlib.LinearAlgebra.Dimension.Finite
-public import TauCeti.Algebra.MonoidAlgebra.MapDomain
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
 public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Augmentation
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 

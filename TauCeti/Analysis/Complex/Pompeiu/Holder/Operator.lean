@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Pompeiu.Basic
-public import TauCeti.Analysis.Complex.Pompeiu.Holder.Gain
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Gain
 public import TauCeti.Analysis.Holder.Normed
 import TauCeti.Topology.MetricSpace.Holder
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Bounded value and derivative operators for the actual Cauchy transform

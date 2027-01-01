@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.DynkinType
-public import TauCeti.LinearAlgebra.RootSystem.Flip
+import TauCeti.LinearAlgebra.RootSystem.Flip
 
 /-!
 # Duality of Dynkin types

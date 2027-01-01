@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RationalPoints
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Detection
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 
 /-!
 # Rational points of split tori

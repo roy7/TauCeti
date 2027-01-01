@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Topology.FiberBundle.Constructions
 public import Mathlib.Topology.VectorBundle.Basic
-public import TauCeti.Analysis.Normed.Operator.IdempotentRange
+import TauCeti.Analysis.Normed.Operator.IdempotentRange
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+public import TauCeti.Algebra.Ring.Idempotent.Pair
 
 /-!
 # The image bundle of a continuous family of projections

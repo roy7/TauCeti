@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Algebra.Category.FGModuleCat.PowTorsion
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.RestrictScalars
-public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.Devissage
+import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.Devissage
 public import TauCeti.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.CategoryTheory.ObjectProperty.Small
+public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup.SmallModel
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Dévissage for the G-theory of noetherian rings

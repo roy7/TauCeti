@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.FieldTheory.Galois.Quotient
+public import TauCeti.FieldTheory.Galois.Restriction
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Quotients of the absolute Galois group

@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Order.Monoid.Submonoid
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Basic
-public import TauCeti.AlgebraicGeometry.CartierDivisor.WeilComparison
+import TauCeti.AlgebraicGeometry.CartierDivisor.WeilComparison
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
+import TauCeti.AlgebraicGeometry.Scheme.Regular
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Effectivity under the Weil–Cartier correspondence

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Endomorphism.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Endomorphism.Descent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Endomorphism.Field
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Geometric
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # The geometric endomorphism order of an ordinary curve

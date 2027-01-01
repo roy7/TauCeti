@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.PreferredChartReading
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Preferred chart readings of differentiable sections

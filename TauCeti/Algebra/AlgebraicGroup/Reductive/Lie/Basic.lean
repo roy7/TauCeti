@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Tangent
+import TauCeti.Algebra.AlgebraicGroup.Derived.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import Mathlib.Algebra.Lie.Semisimple.Defs
@@ -16,6 +16,17 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.Algebra.Lie.Solvable.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Lie algebra of a reductive group in characteristic zero

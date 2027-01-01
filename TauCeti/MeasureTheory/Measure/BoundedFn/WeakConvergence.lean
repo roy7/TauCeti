@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Measure.BoundedFn.Basic
 
 import TauCeti.MeasureTheory.Measure.BoundedFn.Tight
 import TauCeti.MeasureTheory.Measure.Prokhorov
+import TauCeti.MeasureTheory.Measure.Tight.Basic
 
 /-!
 # Weak convergence in `ℓ^∞(T)` via marginals and equicontinuity

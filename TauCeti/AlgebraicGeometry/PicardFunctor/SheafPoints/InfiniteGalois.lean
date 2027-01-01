@@ -7,13 +7,19 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.SheafPoints.Galois
 public import TauCeti.AlgebraicGeometry.Fibers.FieldTower
-public import TauCeti.AlgebraicGeometry.LineBundle.Limit.FieldExtension
+import TauCeti.AlgebraicGeometry.LineBundle.Limit.FieldExtension
 public import TauCeti.AlgebraicGeometry.Curves.SeparablePoint
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.AlgebraicGeometry.LineBundle.FieldExtension
 import TauCeti.CategoryTheory.MorphismProperty.Limits
 import Mathlib.FieldTheory.Galois.Basic
 import Mathlib.FieldTheory.Normal.Closure
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Points of the relative Picard sheaf as invariant classes over an infinite Galois extension

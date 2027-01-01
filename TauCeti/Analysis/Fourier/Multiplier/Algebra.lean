@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
 public import TauCeti.MeasureTheory.Function.Lp.Linfty.Algebra
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.Multiplier.Complete
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Fourier.Multiplier.Limit
 import TauCeti.Analysis.Fourier.Multiplier.SymbolLowerBound
 import TauCeti.MeasureTheory.Function.Holder
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+public import TauCeti.Analysis.Fourier.Multiplier.Extension
 
 /-!
 # The Banach algebra of Fourier multipliers

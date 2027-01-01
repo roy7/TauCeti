@@ -7,11 +7,14 @@ module
 
 public import TauCeti.RingTheory.MvPowerSeries.CoefficientWitness
 public import TauCeti.RingTheory.PowerSeries.MaxDerivNorm
-public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.RingTheory.MvPowerSeries.IntegralMultipliers
 import TauCeti.RingTheory.MvPowerSeries.Rescale
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.LinearPullback
+import TauCeti.RingTheory.MvPowerSeries.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Coefficient witnesses from one-variable derivative bounds

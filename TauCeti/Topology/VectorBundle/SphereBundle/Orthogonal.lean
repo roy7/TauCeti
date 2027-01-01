@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.Topology.VectorBundle.IdempotentRange
-public import TauCeti.Topology.VectorBundle.SphereBundle.LocallyTrivial
+import TauCeti.Topology.VectorBundle.IdempotentRange
+import TauCeti.Topology.VectorBundle.SphereBundle.LocallyTrivial
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector
 import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Unit spheres orthogonal to a continuous orthonormal frame

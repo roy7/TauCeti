@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.PlacePermutation.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Basic
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.NumberTheory.RamificationInertia.Galois
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Algebra.Group.Action.Sum
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Archimedean factors in place permutation lattices

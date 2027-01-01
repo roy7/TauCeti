@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Coordinates
-public import TauCeti.Analysis.Calculus.QuotientRange
+import TauCeti.Analysis.Calculus.QuotientRange
 public import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Analysis.Normed.Operator.QuotientRange
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.QuotientRange
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Fixed complementary coordinates for intrinsic normal spaces

@@ -10,6 +10,10 @@ public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 public import TauCeti.RingTheory.Deformation.Module
 
 import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.RingTheory.Deformation.Lift
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Trace
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Module deformations are lifts up to strict conjugation

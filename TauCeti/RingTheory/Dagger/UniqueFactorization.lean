@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.Noetherian
-public import TauCeti.RingTheory.Dagger.Preparation
-public import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
+import TauCeti.RingTheory.Dagger.Noetherian
+import TauCeti.RingTheory.Dagger.Preparation
+import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 public import Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain
+import TauCeti.RingTheory.Dagger.Weierstrass
+public import TauCeti.RingTheory.Dagger.WashnitzerAlgebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Monsky–Washnitzer algebras are unique factorisation domains

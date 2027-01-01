@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.RealVectorSpace
-public import TauCeti.LinearAlgebra.Dimension.RealRat
+import TauCeti.LinearAlgebra.Dimension.RealRat
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # A discontinuous automorphism of the reals under addition

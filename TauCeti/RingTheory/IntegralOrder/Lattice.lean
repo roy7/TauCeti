@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
-public import TauCeti.LinearAlgebra.Span.ScalarTower
+import TauCeti.LinearAlgebra.Span.ScalarTower
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.RingTheory.Ideal.Quotient.Index
 

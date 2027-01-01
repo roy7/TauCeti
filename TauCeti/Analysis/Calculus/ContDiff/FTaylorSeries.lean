@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
 public import Mathlib.Analysis.Calculus.ContDiff.Basic
-public import TauCeti.Analysis.Calculus.FDeriv.Submodule
+import TauCeti.Analysis.Calculus.FDeriv.Submodule
 public import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 public import Mathlib.Analysis.Calculus.UniformLimitsDeriv
-public import TauCeti.Analysis.Calculus.UniformLimitsDeriv
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
 
 /-!
 # Taylor derivative series: transport, limits, and gluing

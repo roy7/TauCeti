@@ -15,6 +15,9 @@ import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
 -- Proof-only: a normalized valuation bounded by `1` on a Dedekind domain is the valuation of one
 -- of its height one primes.
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.PointIdeal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The class-group point map at an affine point

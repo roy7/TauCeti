@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.RootString
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.ShortRootWeight.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.RootString
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.ShortRootWeight.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Length
 
 /-!
 # Short-root neighbours of long roots in type F4

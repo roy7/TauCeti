@@ -14,6 +14,13 @@ import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.CharacterRepresentatio
 import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.MultiplicativeType
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.SeparableDescent
 import TauCeti.FieldTheory.Galois.FiniteLevel
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Faithful
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Groups of multiplicative type and finitely generated Galois modules

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DualizingComplex
+import TauCeti.RingTheory.DualizingComplex
 
 import TauCeti.Algebra.Module.Injective.DivisionRing
 

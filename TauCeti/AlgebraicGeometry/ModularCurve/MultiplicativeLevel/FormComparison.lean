@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.EquationDifferential
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Diamond
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Diamond
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ScalarExtension
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeaklyHolomorphicForm
 public import TauCeti.AlgebraicGeometry.ModularCurve.YMu
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.FormExtension
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Modular forms on `μ_N`-level structures as functions of Weierstrass equations

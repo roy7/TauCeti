@@ -13,6 +13,8 @@ import TauCeti.Analysis.CStarAlgebra.Action.Generator.Core
 import TauCeti.Analysis.Complex.Conformal.Reflection.Principle
 import TauCeti.Analysis.Complex.PhragmenLindelof.Basic
 import TauCeti.Analysis.SpecificLimits.SqLeMulDoubling
+import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Ground states of C⋆-algebra dynamics

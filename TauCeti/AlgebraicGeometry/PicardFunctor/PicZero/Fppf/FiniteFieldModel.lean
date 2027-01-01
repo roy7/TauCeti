@@ -5,11 +5,20 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.FieldDescent
-public import TauCeti.AlgebraicGeometry.Limits.FieldExtension.Representability
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Spreading
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.FieldDescent
+import TauCeti.AlgebraicGeometry.Limits.FieldExtension.Representability
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Spreading
 import TauCeti.AlgebraicGeometry.Descent.Projective.Field
 import TauCeti.CategoryTheory.Yoneda
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.BaseChange
+public import TauCeti.FieldTheory.IntermediateField.FilteredColimit
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.CategoryTheory.Adjunction.Representable
+public import TauCeti.CategoryTheory.EffectiveEpi.Representable
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A finite field of definition for a degree-zero Picard representative

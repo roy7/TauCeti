@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.Dynamics.Ergodic.Action.Mixing.Order
-public import TauCeti.MeasureTheory.Measure.Haar.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Basic
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Group.Arithmetic
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Ledrappier's shift is not mixing of order two

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ContinuousMap.Algebra
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Defect
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Defect
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ExactSequence
 public import TauCeti.Topology.Algebra.ConstMulAction.Discrete
 public import TauCeti.Topology.Algebra.Group.CrossedModule
-public import TauCeti.Topology.Discrete
+import TauCeti.Topology.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Degree-one continuous cohomology of a crossed module

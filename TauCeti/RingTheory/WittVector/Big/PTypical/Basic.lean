@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.Big.Teichmuller
-public import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
 public import TauCeti.RingTheory.WittVector.Truncated.Teichmuller
 public import TauCeti.RingTheory.WittVector.Truncated.Verschiebung
 

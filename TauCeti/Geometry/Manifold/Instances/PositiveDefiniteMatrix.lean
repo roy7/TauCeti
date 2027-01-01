@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosDef
-public import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.PosDef
+import TauCeti.Analysis.Matrix.Exponential.Log
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Analysis.Calculus.ContDiff.Star
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Analysis.Calculus.ContDiff.Star
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Exponential coordinates on the positive-definite cone

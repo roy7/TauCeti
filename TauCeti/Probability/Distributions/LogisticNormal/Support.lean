@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.LogisticNormal.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Probability.Distributions.Dirichlet.Density
-public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Dirac
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Support and singularity of simplex logistic-normal laws

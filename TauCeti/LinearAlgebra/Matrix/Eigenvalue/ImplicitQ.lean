@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Basic
-public import TauCeti.LinearAlgebra.Matrix.Eigenvalue.HessenbergQRStep
+import TauCeti.LinearAlgebra.Matrix.Eigenvalue.HessenbergQRStep
 import TauCeti.Analysis.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.Eigenvalue.QRIteration
+public import TauCeti.LinearAlgebra.Matrix.Hessenberg.Basic
 
 /-!
 # The implicit Q theorem

@@ -11,6 +11,8 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Complex.Conformal.PreSchwarzian
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Analysis.SpecialFunctions.Pow.LogDeriv
+import TauCeti.Analysis.Complex.UnitDisc.Basic
+public import Mathlib.Analysis.Complex.HasPrimitives
 
 /-!
 # The Schwarz--Christoffel formula on the unit disc

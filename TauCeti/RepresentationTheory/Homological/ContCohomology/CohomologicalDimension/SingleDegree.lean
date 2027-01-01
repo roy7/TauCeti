@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DimensionShifting.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteCoefficients
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cohomological dimension is detected in a single degree

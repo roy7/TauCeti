@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
+public import Mathlib.Combinatorics.Quiver.Path.Vertices
 
 /-!
 # Vertices, oriented edges, and backtracks in a doubled path algebra

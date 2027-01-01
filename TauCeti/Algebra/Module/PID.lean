@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.PID
-public import TauCeti.RingTheory.KrullSchmidt.DirectSum
+import TauCeti.RingTheory.KrullSchmidt.DirectSum
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Indecomposable torsion modules over a principal ideal domain

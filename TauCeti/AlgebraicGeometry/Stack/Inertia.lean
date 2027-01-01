@@ -8,8 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.Stack.FullyFaithful
 public import TauCeti.AlgebraicGeometry.Stack.Pi
 public import TauCeti.AlgebraicGeometry.Stack.Representable
-public import TauCeti.AlgebraicGeometry.Stack.TwoFiberProduct
-public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.IsoInserter
+import TauCeti.AlgebraicGeometry.Stack.TwoFiberProduct
+import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.IsoInserter
 
 /-!
 # Inertia of a stack in groupoids

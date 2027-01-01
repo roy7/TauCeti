@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Exponential.Log
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog
+import TauCeti.Analysis.Matrix.L2OpNorm
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The functional calculus of Kronecker products

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory
-public import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.Algebra.Homology.Homotopy
 public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Basic
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Basic
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Injective.Basic
 import TauCeti.CategoryTheory.Exact.HomologicalComplex.Projective.Basic
 
 /-!

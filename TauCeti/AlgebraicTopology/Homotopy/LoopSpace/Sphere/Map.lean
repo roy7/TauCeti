@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MappingSpace.HomotopyGroup
+import TauCeti.Topology.MappingSpace.HomotopyGroup
 public import TauCeti.Topology.Homotopy.HomotopyGroup.IteratedLoopSpace.Basic
-public import TauCeti.Topology.MappingSpace.Fibration
+import TauCeti.Topology.MappingSpace.Fibration
 public import TauCeti.Topology.MappingSpace.Sphere.Basic
+public import TauCeti.Topology.MappingSpace.Evaluation
 
 /-!
 # Homotopy groups of mapping spaces out of spheres

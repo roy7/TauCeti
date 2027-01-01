@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Conductor
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.ClassGroup
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Conductor
+import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.ClassGroup
 
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups
-import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FiniteOrder
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Hecke characters trivial on the identity component

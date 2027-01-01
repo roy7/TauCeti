@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Semilinear maps of the space of data that scale the finite translations

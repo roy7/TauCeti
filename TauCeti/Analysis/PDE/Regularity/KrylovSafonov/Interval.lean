@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Interval
+import TauCeti.Analysis.Sobolev.Wkp.Interval
 import TauCeti.Analysis.PDE.Regularity.Hessian.Interval
 import TauCeti.Analysis.Sobolev.Wkp.InteriorMorrey
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 /-!
 # The Krylov–Safonov estimate in dimension one

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.Partitions
-public import TauCeti.Probability.BrownianMotion.Taylor.Parameter
+import TauCeti.Analysis.Calculus.Taylor.Partitions
+import TauCeti.Probability.BrownianMotion.Taylor.Parameter
+public import Mathlib.Probability.BrownianMotion.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Second-order Taylor expansions along Brownian partitions

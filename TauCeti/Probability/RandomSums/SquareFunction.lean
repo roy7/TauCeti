@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Interchange
+import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Interchange
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.FiniteSum
+public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 
 /-!
 # Square functions of random sums

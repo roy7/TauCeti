@@ -17,6 +17,7 @@ import TauCeti.Analysis.BoundedVariation.DerivativeMeasure
 import TauCeti.Analysis.BoundedVariation.Hyperplane
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Variation and perimeter on the real line

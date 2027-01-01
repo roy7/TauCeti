@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Partition
-public import TauCeti.RepresentationTheory.FDRep.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.GroupTheory.Perm.Partition
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Character
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Specht modules of the one-row and the one-column shape

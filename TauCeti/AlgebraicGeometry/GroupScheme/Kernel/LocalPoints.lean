@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
 import TauCeti.AlgebraicGeometry.Scheme.HomExt
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+public import Mathlib.AlgebraicGeometry.Noetherian
+public import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-!
 # Vanishing on a kernel is tested at points with values in local rings

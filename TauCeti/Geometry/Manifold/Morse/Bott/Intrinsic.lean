@@ -10,6 +10,9 @@ import TauCeti.Geometry.Manifold.LinearSlice
 import TauCeti.Geometry.Manifold.Morse.Bott.Lemma
 import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
 import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse–Bott functions, intrinsically

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Valuation
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Topology
-public import TauCeti.Topology.Algebra.Valued.ColengthDvd
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Valuation
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Topology
+import TauCeti.Topology.Algebra.Valued.ColengthDvd
+import TauCeti.RingTheory.FittingIdeal.ColengthDvd
+public import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.Algebra.Module.Submodule.ColengthDvd
+public import Mathlib.NumberTheory.Padics.Complex
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The strict half-valuation colength bound in the algebraic p-adic field

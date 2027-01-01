@@ -7,10 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.FunctionField
 public import Mathlib.AlgebraicGeometry.Limits
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
-public import TauCeti.AlgebraicGeometry.Gluing.Pushout
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.Gluing.Pushout
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.RingTheory.Localization.Away.AdjoinInv
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
 
 /-!
 # The normalization of the projective line in an algebra, glued from two charts

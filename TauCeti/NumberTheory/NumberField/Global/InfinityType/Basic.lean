@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.RingTheory.AlgebraicCharacter
+import TauCeti.RingTheory.AlgebraicCharacter
 public import TauCeti.NumberTheory.NumberField.Embeddings
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 

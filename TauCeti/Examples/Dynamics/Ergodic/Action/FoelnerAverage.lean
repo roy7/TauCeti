@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Pi.Interval
-public import TauCeti.Analysis.InnerProductSpace.MeanErgodic.Foelner
-public import TauCeti.Dynamics.Ergodic.Action.FoelnerAverage
-public import TauCeti.MeasureTheory.Group.Foelner.Int
+import TauCeti.Analysis.InnerProductSpace.MeanErgodic.Foelner
+import TauCeti.Dynamics.Ergodic.Action.FoelnerAverage
+import TauCeti.MeasureTheory.Group.Foelner.Int
+public import TauCeti.Dynamics.Ergodic.Action.AEInvariants
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
+public import TauCeti.RepresentationTheory.Continuous.Invariants
 
 /-!
 # Checks for the Følner mean ergodic theorem

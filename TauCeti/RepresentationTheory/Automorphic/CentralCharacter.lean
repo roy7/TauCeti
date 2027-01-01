@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.FunLeft
 public import TauCeti.RepresentationTheory.LevelForms.Basic
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.RepresentationTheory.Coinduced.Level
+import TauCeti.RepresentationTheory.Coinduced
 
 /-!
 # Functions on a group with a central character

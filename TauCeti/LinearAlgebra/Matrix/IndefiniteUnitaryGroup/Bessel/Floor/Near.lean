@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
 import TauCeti.Data.Matrix.Mul
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Near points for the floors of the split unitary group

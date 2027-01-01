@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
-public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.InfinitePlace
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.GaloisGroup
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.InfinitePlace
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Real.Basic
 import TauCeti.FieldTheory.AlgHom
+import TauCeti.NumberTheory.Multiquadratic.Unramified.Maximality
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Ramification
+public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Genus fields of quadratic fields

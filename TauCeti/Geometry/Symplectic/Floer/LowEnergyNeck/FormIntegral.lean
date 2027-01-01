@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
-public import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Manifold
+import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Manifold
 import TauCeti.Geometry.Manifold.ContMDiff.HalfCylinder
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder.Narrow
@@ -18,6 +18,12 @@ import TauCeti.MeasureTheory.Integral.Bochner.DensityBound
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Integral.Rectangle
 import TauCeti.Topology.Order.IntermediateValue.Subdivision
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Closed two-forms over Floer cylinders of bounded energy

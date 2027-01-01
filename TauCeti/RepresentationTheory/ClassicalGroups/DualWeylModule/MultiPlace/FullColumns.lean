@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.FullColumns.Basic
+public import TauCeti.Combinatorics.Young.FullColumns
 
 /-!
 # Removing full columns at every place

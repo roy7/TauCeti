@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Moments.Covariance.Observations
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Control variates: the optimal coefficients

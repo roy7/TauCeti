@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.LFunctions.Data.DedekindZeta
 public import TauCeti.NumberTheory.LFunctions.Hecke.Data.Basic
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.TrivialZeros
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The trivial primitive Hecke character

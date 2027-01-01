@@ -10,6 +10,9 @@ public import TauCeti.Dynamics.Billiard.PolygonalTable.HalfDisc
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 import TauCeti.Topology.Frontier
 import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Billiard trajectories in a polygonal table

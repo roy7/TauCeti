@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ComparisonDegreeTwo
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ComparisonDegreeTwo
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
 
 /-!
 # Explicit inflation is canonical inflation

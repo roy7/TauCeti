@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.QExpansion
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Character
 import TauCeti.Analysis.Fourier.ZMod
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ArithmeticFunction.TwistedDivisorSum
+public import Mathlib.Analysis.Fourier.ZMod
 
 /-!
 # The `q`-expansion of the weight-one Eisenstein series with character

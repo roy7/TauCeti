@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Degree.Homological
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a closed surface covering an orbit torus

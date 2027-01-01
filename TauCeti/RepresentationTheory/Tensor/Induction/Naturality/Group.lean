@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Discrete
+import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Discrete
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Naturality of the tensor norm of a cocycle in the group

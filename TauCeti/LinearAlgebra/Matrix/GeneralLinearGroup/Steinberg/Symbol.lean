@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.Commute
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.K2
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Weyl.Basic
 import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Centrality
 
 /-!
 # Steinberg symbols in algebraic `K₂`

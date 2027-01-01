@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Morse.Stable.LevelPath
 import TauCeti.Geometry.Manifold.Morse.Stable.Stratum
 import TauCeti.Order.Interval.Set.Basic
 import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Spaces of broken trajectories with boundary

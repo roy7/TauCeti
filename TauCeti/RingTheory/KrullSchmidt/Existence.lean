@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.Order.SupIndep
+import TauCeti.Order.SupIndep
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 import TauCeti.Algebra.DirectSum.Internal
 

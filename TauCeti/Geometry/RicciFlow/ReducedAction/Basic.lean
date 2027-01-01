@@ -15,6 +15,9 @@ import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Piecewise
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The reduced action and its intrinsic first variation

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.JacobiSOR.MMatrix.Basic
+import TauCeti.Analysis.Matrix.JacobiSOR.MMatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.MMatrix
 import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Comparison
+import TauCeti.Analysis.Matrix.WeakRegularSplitting
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
 
 /-!
 # Splittings of an M-matrix by deleting off-diagonal entries

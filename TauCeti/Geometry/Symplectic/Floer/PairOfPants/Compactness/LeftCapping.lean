@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of the input-exchange family capped at `0`

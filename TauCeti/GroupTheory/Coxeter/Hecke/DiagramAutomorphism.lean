@@ -8,6 +8,8 @@ module
 public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
 public import TauCeti.GroupTheory.Coxeter.Hecke.Basic
 import TauCeti.GroupTheory.Coxeter.Restriction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Homomorphisms of Iwahori–Hecke algebras induced by maps of index types

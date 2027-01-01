@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Covering.DyadicCubes.Doubling
-public import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.MeasureTheory.Covering.DyadicCubes.Doubling
+import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Covering.DensityTheorem
+public import TauCeti.MeasureTheory.Covering.DyadicCubes.Basic
+public import TauCeti.MeasureTheory.Measure.Doubling
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Limits of averages over dyadic cubes

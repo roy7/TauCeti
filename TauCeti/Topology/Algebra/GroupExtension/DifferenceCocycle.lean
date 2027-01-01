@@ -10,6 +10,8 @@ public import TauCeti.Topology.Algebra.GroupExtension.TopologicalExtension
 
 import TauCeti.GroupTheory.GroupExtension.Over
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Conjugation
+public import TauCeti.GroupTheory.GroupExtension.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The difference cocycle of two maps of topological extensions

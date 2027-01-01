@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
 public import Mathlib.Probability.Distributions.Poisson.Basic
 import Mathlib.Algebra.Order.Interval.Set.SuccPred
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.MeasureTheory.Measure.Interval
 import TauCeti.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.CDF
 
 /-!
 # The cumulative masses of a Poisson law: closed forms and large rates

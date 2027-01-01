@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.SimpleModule.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.PrincipalSeries.Basic
 import TauCeti.Algebra.Algebra.Pi
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Irreducibility of the regular principal series of the affine Hecke algebra of `GL_n`

@@ -11,11 +11,12 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Congruence
 -- `TauCeti.blockDiagonal'GL`, the block-diagonal embedding with blocks of varying sizes.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Diagonal
 -- `Matrix.GeneralLinearGroup.diagonal` and conjugation by diagonal matrices.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 -- `TauCeti.commute_diagonal_of_apply_eq_zero`.
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 -- `Finset.prod_zpow_eq_zpow_sum`.
 import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Block-central cocharacters and the positive parahoric monoid

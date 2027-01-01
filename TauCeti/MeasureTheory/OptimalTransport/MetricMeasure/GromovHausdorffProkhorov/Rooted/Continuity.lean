@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Space
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Continuous maps to and from the rooted Gromov–Hausdorff–Prokhorov space

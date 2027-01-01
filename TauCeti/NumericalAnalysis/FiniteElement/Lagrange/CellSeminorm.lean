@@ -11,6 +11,10 @@ public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 import TauCeti.NumericalAnalysis.FiniteElement.ContinuousRepresentative
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interpolation
 import TauCeti.NumericalAnalysis.FiniteElement.ShapeRegularity
+import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polynomial approximation and nodal bounds in the scaled seminorm of a cell

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Distribution.Sobolev
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Conjugation
 public import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
-public import TauCeti.Analysis.LocallyConvex.PointwiseConvergence
+import TauCeti.Analysis.LocallyConvex.PointwiseConvergence
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 

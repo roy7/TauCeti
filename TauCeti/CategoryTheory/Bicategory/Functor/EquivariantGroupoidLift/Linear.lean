@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.MapActions
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Pullback.Basic
-public import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+public import Mathlib.CategoryTheory.Linear.LinearFunctor
 
 /-!
 # Scalar-linear equivariant groupoid transport

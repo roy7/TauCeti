@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.MeanValue.Quadratic
-public import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Basic
+import TauCeti.Analysis.Calculus.MeanValue.Quadratic
+import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.ImplicitFunction.FixedPoint
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The quadratic correction for differentiable maps

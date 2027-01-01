@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Dimension
-public import TauCeti.InformationTheory.Coding.Elementary.Basic
+import TauCeti.InformationTheory.Coding.Elementary.Basic
 import TauCeti.Analysis.Convex.StdSimplex.Directions
 
 /-!

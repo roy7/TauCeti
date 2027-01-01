@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Network.Isomorphism.Basic
 public import TauCeti.Combinatorics.Network.Connectivity.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Directed connectivity under network isomorphisms

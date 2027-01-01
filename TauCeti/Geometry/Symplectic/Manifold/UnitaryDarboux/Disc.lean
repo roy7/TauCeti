@@ -12,6 +12,11 @@ import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 import TauCeti.Geometry.Symplectic.Finrank
 import TauCeti.Topology.PartialHomeomorph.Contractible
+public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Nearly pseudoholomorphic discs through nearby points

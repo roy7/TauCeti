@@ -11,6 +11,8 @@ public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
 import TauCeti.KnotTheory.BraidWord.Cyclic
 import TauCeti.KnotTheory.BraidWord.FreeCancellation.Closure
 import TauCeti.KnotTheory.BraidWord.Stabilization
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Markov-equivalent braids have Reidemeister-equivalent closures

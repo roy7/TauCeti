@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.LinearAlgebra.SymmetricAlgebra.HomogeneousLocalization
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Scheme
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+import Mathlib.RingTheory.KrullDimension.Polynomial
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Krull dimension of projective space over a field

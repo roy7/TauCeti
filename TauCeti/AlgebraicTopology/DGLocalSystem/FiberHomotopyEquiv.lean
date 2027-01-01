@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
-public import TauCeti.Topology.PathSpace.Moore.Replacement.FiberHomotopyEquiv
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Restrict
+import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
+import TauCeti.Topology.PathSpace.Moore.Replacement.FiberHomotopyEquiv
+import TauCeti.Topology.PathSpace.Moore.Replacement.Restrict
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.HomotopyInvariance
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
+public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
 
 /-!
 # Invariance of the DG local system of a map

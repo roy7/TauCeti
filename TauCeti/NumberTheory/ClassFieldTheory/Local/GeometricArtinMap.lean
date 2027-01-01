@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.Ker
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Unramified
 import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.ArtinMap
+public import TauCeti.NumberTheory.LocalField.Unramified.Coordinate
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
 
 /-!
 # The geometric normalization of the absolute local Artin map

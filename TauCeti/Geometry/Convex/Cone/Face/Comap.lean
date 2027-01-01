@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Face.Exposed
-public import TauCeti.Geometry.Convex.Cone.MinkowskiWeyl
+import TauCeti.Geometry.Convex.Cone.Face.Exposed
+import TauCeti.Geometry.Convex.Cone.MinkowskiWeyl
+public import Mathlib.Geometry.Convex.Cone.Face.Basic
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Faces of the intersection of a cone with a preimage

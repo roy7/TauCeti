@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.SetTheory.Definable
 public import TauCeti.SetTheory.Forcing.CodedPreorder
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The codes of a coded preorder are definable parameters

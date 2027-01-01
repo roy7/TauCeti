@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Topology.Homotopy.DeformationRetract
 public import TauCeti.Topology.FiberBundle.Associated.Map
+public import Mathlib.Topology.Homotopy.Equiv
 
 /-!
 # Equivariant homotopies of the fibres of associated bundles

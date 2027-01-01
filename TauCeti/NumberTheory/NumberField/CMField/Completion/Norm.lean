@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.ConjCompletion
+import TauCeti.NumberTheory.NumberField.CMField.ConjCompletion
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.Henselian.InvolutionNorm
+public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Norms at finite places fixed by conjugation

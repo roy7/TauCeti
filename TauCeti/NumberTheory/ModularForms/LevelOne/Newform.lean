@@ -7,10 +7,17 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Discriminant.Eigenform
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
-public import TauCeti.NumberTheory.ModularForms.LFunction.EulerProduct
-public import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import TauCeti.NumberTheory.ModularForms.LFunction.EulerProduct
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.CoefficientFormula
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+public import Mathlib.NumberTheory.ModularForms.LFunction
+import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Newforms of level one

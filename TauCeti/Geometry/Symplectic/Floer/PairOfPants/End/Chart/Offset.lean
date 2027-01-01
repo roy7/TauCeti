@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The ends of the pair of pants with the output end recentred

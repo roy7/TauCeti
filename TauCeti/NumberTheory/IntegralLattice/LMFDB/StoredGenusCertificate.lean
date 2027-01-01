@@ -8,8 +8,9 @@ module
 public import TauCeti.NumberTheory.IntegralLattice.ClassNumber
 public import TauCeti.LinearAlgebra.IntegralLattice.Level
 public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Covolume
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
 
 /-!
 # Certificates for the stored columns of an LMFDB lattice record

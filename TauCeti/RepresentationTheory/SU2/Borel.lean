@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Group.Circle
 public import TauCeti.RepresentationTheory.Compact.Haar
 public import TauCeti.RepresentationTheory.SU2.Basic
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The Borel structure of `SU(2)`

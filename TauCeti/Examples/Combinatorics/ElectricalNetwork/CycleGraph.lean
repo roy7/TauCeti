@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
-public import TauCeti.Combinatorics.ElectricalNetwork.AldousBroder
-public import TauCeti.Combinatorics.ElectricalNetwork.BurtonPemantle
+import TauCeti.Combinatorics.ElectricalNetwork.AldousBroder
+import TauCeti.Combinatorics.ElectricalNetwork.BurtonPemantle
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
+public import TauCeti.Combinatorics.ElectricalNetwork.TransferCurrent
+public import TauCeti.Combinatorics.SimpleGraph.FirstEntranceTree
+public import TauCeti.Combinatorics.ElectricalNetwork.UniformSpanningTree
+public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Data.Fin.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transfer currents and first-entrance trees on a cycle

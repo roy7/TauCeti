@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Nullstellensatz for Tate algebras

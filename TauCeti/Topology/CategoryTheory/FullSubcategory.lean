@@ -9,11 +9,13 @@ public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.Combinatorics.Quiver.Subquiver
 public import Mathlib.CategoryTheory.ObjectProperty.ClosedUnderIsomorphisms
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
-public import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.Maps.Proper.Basic
 public import TauCeti.Combinatorics.Quiver.Prefunctor
 
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import Mathlib.Topology.IsLocalHomeomorph
+public import Mathlib.Topology.Maps.Proper.Basic
 
 /-!
 # Full restrictions of topological groupoids

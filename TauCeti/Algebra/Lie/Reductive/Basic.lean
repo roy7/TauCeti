@@ -11,11 +11,11 @@ public import Mathlib.Algebra.Lie.CartanCriterion
 -- `LieIdeal.eq_bot_of_le_of_isSolvable`, which proves it.
 public import TauCeti.Algebra.Lie.Prod
 public import TauCeti.Algebra.Lie.Solvable.Basic
-public import TauCeti.Algebra.Lie.Weights.Central
+import TauCeti.Algebra.Lie.Weights.Central
 -- `TauCeti.Algebra.Lie.LeviDecomposition.Abelian` supplies Weyl's theorem in the form used for the
 -- structure theorem: a central ideal with Killing quotient has a complementary ideal. Through it
 -- comes `LieIdeal.quotientEquivOfIsCompl`, which identifies the derived ideal with `L ⧸ Z(L)`.
-public import TauCeti.Algebra.Lie.LeviDecomposition.Abelian
+import TauCeti.Algebra.Lie.LeviDecomposition.Abelian
 -- Non-public: these appear only inside proofs, never in the type of an exported declaration.
 import Mathlib.Algebra.Lie.Derivation.Killing
 import Mathlib.Algebra.Lie.Normalizer
@@ -27,6 +27,8 @@ import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Perfect
 import TauCeti.Algebra.Lie.SemiDirect.Basic
 import TauCeti.LinearAlgebra.Semisimple
+import TauCeti.Algebra.Lie.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reductive Lie algebras: the structure theorem

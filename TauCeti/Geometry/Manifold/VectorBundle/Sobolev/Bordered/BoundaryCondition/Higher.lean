@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.BoundaryCondition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev sections of higher order with boundary values in a subbundle

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Character.Lattice
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Basic
 public import Mathlib.Algebra.Group.Equiv.TypeTags

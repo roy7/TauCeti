@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Topology.Compactness.SigmaCompact
 import TauCeti.Topology.LocallyFinite.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The strong Whitney topology for vector-valued maps

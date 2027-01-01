@@ -10,11 +10,12 @@ import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Algebra.Homology.ModuleCat.Finrank
 public import TauCeti.Algebra.Homology.Periodic.Basic
-public import TauCeti.Algebra.Homology.Periodic.ModuleCat
+import TauCeti.Algebra.Homology.Periodic.ModuleCat
 public import TauCeti.Algebra.Homology.Periodic.Shift
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Basic
 import TauCeti.Algebra.Homology.ShortComplex.Splitting
 import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The torsion of a based two-periodic complex over a field

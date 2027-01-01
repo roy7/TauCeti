@@ -15,6 +15,9 @@ import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.RingTheory.Flat.NonZeroDivisors
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.IntegralClosure.GoingDown
+import TauCeti.RingTheory.KrullDimension.Quotient
 
 /-!
 # The nodal equation is free over the sum of its coordinates

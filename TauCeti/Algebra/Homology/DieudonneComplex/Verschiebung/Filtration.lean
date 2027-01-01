@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DieudonneComplex.Saturated
+import TauCeti.Algebra.Homology.AddCommGrpCat.Basic
 
 /-!
 # The Verschiebung filtration of a saturated Dieudonné complex

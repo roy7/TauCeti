@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.GeneralLinear
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.GeneralLinear
 public import TauCeti.Examples.AlgebraicGeometry.Curves.StableMaps.ProjectiveLine
 -- Non-public: `Matrix.ProjGenLinGroup.mk_transvection_injective` is used in a proof only.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Transvection.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveAction
 
 /-!
 # `PGL₂` acting on a constant map from the projective line

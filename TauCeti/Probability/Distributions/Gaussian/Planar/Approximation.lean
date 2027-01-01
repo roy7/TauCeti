@@ -13,6 +13,8 @@ import TauCeti.Analysis.Convex.Quasiconvex
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Probability.Cdf
 import TauCeti.Topology.Order.ProjIcc
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Approximation of concave profiles for Gaussian perimeter comparison

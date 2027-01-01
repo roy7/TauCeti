@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.UMD.Basic
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.TypeCotype
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.TypeCotype
 import TauCeti.Analysis.Normed.Module.UMD.NonUMD
 import TauCeti.Analysis.Normed.Module.UMD.ChangeExponent.Basic
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Normed.Module.RademacherSum.Duality
 import TauCeti.Analysis.Normed.Module.RademacherSum.FiniteTest
 import TauCeti.Analysis.Normed.Module.RademacherSum.L1
 import TauCeti.Data.ENNReal.Holder
+public import TauCeti.Probability.Martingale.TypeCotype
+import TauCeti.Analysis.Normed.Module.UMD.Duality
+import TauCeti.Analysis.Normed.Module.UMD.ScalarField
+public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
 
 /-!
 # Type and cotype of UMD spaces

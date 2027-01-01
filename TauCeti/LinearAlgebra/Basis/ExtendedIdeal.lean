@@ -16,7 +16,7 @@ public import Mathlib.RingTheory.Nakayama
 public import TauCeti.RingTheory.Ideal.Extended
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.LinearAlgebra.Matrix.ToLin
-import TauCeti.LinearAlgebra.Submodule.Quotient
+public import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Jacobson.Basic

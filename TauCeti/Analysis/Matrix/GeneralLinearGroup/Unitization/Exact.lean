@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.IdentityComponent
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
+import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Half-exactness of `K₁`

@@ -12,6 +12,9 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.MultiplicativeMatrix
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LinearMap
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coefficient
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Torus
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+import TauCeti.LinearAlgebra.Basis.Diagonal
 
 /-!
 # Chevalley group schemes with a larger torus

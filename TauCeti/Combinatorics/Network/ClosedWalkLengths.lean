@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Network.Walk
 
 import Mathlib.Algebra.BigOperators.Ring.List
 import Mathlib.Algebra.Ring.Nat
+import TauCeti.Combinatorics.Quiver.Vertices
 
 /-!
 # Lengths of closed directed walks

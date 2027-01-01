@@ -5,13 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Pareto.PDF
+import TauCeti.Probability.Distributions.Pareto.PDF
 public import Mathlib.Probability.ConditionalProbability
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Algebra.Order.Interval.Set.Group
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Distributions.Pareto.Basic
+public import Mathlib.Probability.Distributions.Pareto
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Lévy measure of a scalar stable law

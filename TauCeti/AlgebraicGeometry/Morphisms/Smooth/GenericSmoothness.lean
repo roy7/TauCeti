@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Restrict
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.AlgebraicGeometry.Fiber
+public import TauCeti.Topology.PureDimension
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Generic smoothness over a field of characteristic zero

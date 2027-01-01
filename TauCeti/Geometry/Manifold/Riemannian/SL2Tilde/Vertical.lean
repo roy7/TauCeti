@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Curvature
 
 import TauCeti.Analysis.Calculus.FDeriv.ConstantDirection
 import Mathlib.Topology.Connected.TotallyDisconnected
+public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Connection
 
 /-!
 # Vertical fibres under isometries of `SL₂ℝ~`

@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.NumberField.CMField
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.CMField.Inertia
 import TauCeti.NumberTheory.RamificationInertia.Splitting
+import TauCeti.NumberTheory.RamificationInertia.Galois
 
 /-!
 # Splitting in a CM extension from splitting in a CM subfield

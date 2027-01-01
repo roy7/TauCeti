@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 public import Mathlib.Geometry.Manifold.Immersion
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 
 /-!
 # Lie-group atlases transported from closed subgroups

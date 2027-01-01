@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Envelope.ArtinAlgebra
+import TauCeti.Algebra.Module.Injective.Envelope.ArtinAlgebra
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+import Mathlib.Algebra.Category.ModuleCat.EpiMono
 
 /-!
 # Finite length of proper costandards over Artin algebras

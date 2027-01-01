@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.FiniteMeasure
+import TauCeti.Analysis.Sobolev.FiniteMeasure
 
 import Mathlib.Analysis.MeanInequalities
 import TauCeti.Analysis.Sobolev.W1p.Localization
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The borderline Sobolev embedding `p = n` and Trudinger's inequality

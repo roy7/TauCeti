@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.NahmSeries.DeformedSolution
 public import TauCeti.NumberTheory.NahmSeries.FormalSeries.Basic
 public import TauCeti.RingTheory.MvPowerSeries.Log
-public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Cyclotomic
+import TauCeti.RingTheory.Polynomial.GaussianBinomial.Cyclotomic
 public import Mathlib.RingTheory.MvPowerSeries.Expand
 import TauCeti.Algebra.Group.FreeAbelianCharacter
 import TauCeti.Algebra.Group.Pow
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Polynomial.Laurent.FractionRing
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.RingTheory.MvPowerSeries.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-!
 # Shift ratios of the formal Nahm series and their values at roots of unity

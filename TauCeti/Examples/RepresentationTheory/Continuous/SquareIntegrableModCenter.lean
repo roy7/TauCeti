@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 public import TauCeti.Geometry.Lie.Exponential.Units.Basic
 public import TauCeti.RepresentationTheory.Continuous.Unitary.SquareIntegrable.ModCenter.Essential
 import Mathlib.MeasureTheory.Group.Measure
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for square integrability modulo a central subgroup

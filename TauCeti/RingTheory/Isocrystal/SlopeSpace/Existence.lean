@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Isocrystal.DecentBasis.Existence
+import TauCeti.RingTheory.Isocrystal.DecentBasis.Existence
 public import TauCeti.RingTheory.Isocrystal.SlopeSpace.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Valuation
 

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
 import TauCeti.Topology.Algebra.Order.Ring
+import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Tail constants of stable Lévy measures

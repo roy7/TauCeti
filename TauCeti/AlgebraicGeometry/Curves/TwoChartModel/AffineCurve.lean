@@ -7,10 +7,15 @@ module
 
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Proper
 public import TauCeti.FieldTheory.FunctionField.AffineModel.IntegrallyClosed
 import TauCeti.AlgebraicGeometry.Birational.RationalMap.IsoOfOpenImmersion
 import TauCeti.RingTheory.NoetherNormalization.DimensionOne
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A normal affine curve is open in the projective model of its function field

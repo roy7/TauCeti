@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Bubble.Energy
+import TauCeti.Analysis.PDE.Yamabe.Bubble.Energy
 public import TauCeti.Analysis.Sobolev.D1p0.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.Analysis.Sobolev.SmoothCutoff
+public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
+import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Bubbles in the homogeneous Sobolev space

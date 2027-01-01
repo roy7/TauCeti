@@ -11,6 +11,7 @@ import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.RingTheory.Localization.FractionRing
 import TauCeti.Algebra.MonoidAlgebra.Units
 import Mathlib.Topology.Algebra.Group.Neighborhood
+import TauCeti.RingTheory.NovikovSeries.Functoriality
 
 /-!
 # The field components of a Novikov total quotient do not depend on the splitting

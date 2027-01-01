@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.RealReductive.Adjoint
+import TauCeti.Geometry.Lie.RealReductive.Adjoint
 public import TauCeti.Geometry.Lie.RealReductive.Conjugation
 import TauCeti.Algebra.GroupAction.QuotientAddGroup
 import TauCeti.Algebra.Lie.CartanInvolution.Conjugacy
@@ -17,6 +17,12 @@ import TauCeti.Geometry.Lie.RealReductive.Polar
 import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Lie.Subgroup.IdentityComponent
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Restriction
+import TauCeti.Geometry.Lie.Adjoint.LieMap
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+import TauCeti.Algebra.Lie.Reductive.Decomposition
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+public import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Conjugacy of Cartan involutions across components

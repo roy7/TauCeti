@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull.FixedComponent
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.AbsolutelyContinuous
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull.FixedComponent
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.AbsolutelyContinuous
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.AffineSpan
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Isotropy
+public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The walls of a torus moment map

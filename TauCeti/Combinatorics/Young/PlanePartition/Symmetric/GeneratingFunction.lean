@@ -20,6 +20,9 @@ import TauCeti.RingTheory.PowerSeries.CoeffProd
 import TauCeti.RingTheory.PowerSeries.Swap
 import TauCeti.RingTheory.PowerSeries.Trunc
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The generating functions of symmetric plane partitions

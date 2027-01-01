@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.EMetricSpace.VariationOnFromTo
 public import Mathlib.Topology.MetricSpace.Lipschitz
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.MetricSpace.Lipschitz.Basic
+public import Mathlib.Topology.UnitInterval
 
 /-!
 # Distance controlled by cumulative variation

@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Etale.Basic
 public import Mathlib.RingTheory.RamificationInertia.Basic
-public import TauCeti.RingTheory.RamificationInertia.Unramified
+import TauCeti.RingTheory.RamificationInertia.Unramified
 
 import Mathlib.FieldTheory.SeparableDegree
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure

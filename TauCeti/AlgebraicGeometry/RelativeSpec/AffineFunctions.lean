@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Functoriality
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Quasicoherent
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
+import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
 
 /-!
 # The coordinate algebra of an affine scheme over a base

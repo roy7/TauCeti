@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.Determinant
-public import TauCeti.RingTheory.NovikovSeries.Derivation
-public import TauCeti.RingTheory.NovikovSeries.ExpLog
+import TauCeti.RingTheory.Derivation.Determinant
+import TauCeti.RingTheory.NovikovSeries.Derivation
+import TauCeti.RingTheory.NovikovSeries.ExpLog
 public import TauCeti.RingTheory.NovikovSeries.FiniteIndex
-public import TauCeti.RingTheory.NovikovSeries.Matrix
+import TauCeti.RingTheory.NovikovSeries.Matrix
 public import Mathlib.RingTheory.Norm.Defs
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # Period estimates for finite-cover Novikov norms

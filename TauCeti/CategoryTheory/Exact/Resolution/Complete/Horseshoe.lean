@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Injective
+import TauCeti.CategoryTheory.Exact.Injective
 public import TauCeti.CategoryTheory.Exact.Resolution.Complete.Basic
-public import TauCeti.CategoryTheory.Exact.Resolution.ConflationRow
+import TauCeti.CategoryTheory.Exact.Resolution.ConflationRow
 
 /-!
 # The horseshoe lemma for complete resolutions

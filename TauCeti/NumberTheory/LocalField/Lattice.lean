@@ -8,13 +8,16 @@ module
 public import Mathlib.NumberTheory.LocalField.Basic
 public import Mathlib.Topology.Algebra.Module.Compact
 public import TauCeti.Algebra.Module.Lattice
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 public import TauCeti.NumberTheory.LocalField.NormalizedValuation
-public import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Topology.Algebra.Group.LocallyConstant
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
-public import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.Topology.Algebra.Module.ModuleTopology
 import TauCeti.NumberTheory.LocalField.Topology
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Lattices over a nonarchimedean local field

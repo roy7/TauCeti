@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Decomposition
+import TauCeti.RepresentationTheory.Induction.Clifford.Decomposition
 import TauCeti.LinearAlgebra.Trace.Pi
 import TauCeti.RepresentationTheory.OfModule
 import TauCeti.RepresentationTheory.Simple.Basic
 import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RepresentationTheory.Induction.Clifford.Orbit.Index
+public import TauCeti.RepresentationTheory.Induction.Inertia
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.AsModule
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The representation decomposition in Clifford's theorem

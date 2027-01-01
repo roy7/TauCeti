@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.ConjOperator
 public import TauCeti.NoncommutativeGeometry.SpectralTriple.Iso
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real structures on spectral triples

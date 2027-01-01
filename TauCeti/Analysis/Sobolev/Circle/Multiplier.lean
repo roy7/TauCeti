@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Circle.Basic
+import TauCeti.Analysis.Sobolev.Circle.Basic
 public import TauCeti.Analysis.Sobolev.Circle.Lp
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs

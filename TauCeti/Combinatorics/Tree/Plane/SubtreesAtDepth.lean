@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tree.Plane.LocallyFinite
-public import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
+import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 
 /-!
 # Cutting a plane tree at a given depth

@@ -6,14 +6,17 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Topology.Sheaves.Cech.Homeomorph
-public import TauCeti.Topology.Sheaves.Cech.Skyscraper.Basic
-public import TauCeti.Topology.Sheaves.Cech.LongExactSequence
+import TauCeti.Topology.Sheaves.Cech.Skyscraper.Basic
+import TauCeti.Topology.Sheaves.Cech.LongExactSequence
 public import Mathlib.Topology.Compactification.OnePoint.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Topology.Sheaves.Points
 public import Mathlib.CategoryTheory.Sites.Point.Skyscraper
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Universe
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Reindex
+public import TauCeti.Topology.Sheaves.Skyscraper
+import TauCeti.CategoryTheory.EqToHom
 
 /-!
 # Native Čech transport of nonzero sections

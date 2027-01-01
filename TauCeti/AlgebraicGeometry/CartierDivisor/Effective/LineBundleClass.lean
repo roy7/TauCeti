@@ -6,6 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Excision
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
+public import Mathlib.Algebra.Order.Monoid.Submonoid
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Effective line-bundle classes

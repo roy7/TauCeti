@@ -5,10 +5,14 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.Nested
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Projection
+import TauCeti.Analysis.InnerProductSpace.Projection.Nested
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Projection
 public import TauCeti.Probability.Distributions.NoncentralF.Basic
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Probability.Distributions.Gaussian.Projection
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The variance ratio of a Gaussian linear model and the `F`-test

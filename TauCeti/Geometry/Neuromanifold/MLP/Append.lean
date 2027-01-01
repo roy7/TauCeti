@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Neuromanifold.Composition
-public import TauCeti.Geometry.Neuromanifold.MLP.Congr
+import TauCeti.Geometry.Neuromanifold.Composition
+import TauCeti.Geometry.Neuromanifold.MLP.Congr
 public import Mathlib.Data.Fin.Tuple.Take
 public import Mathlib.Logic.Equiv.Fin.Basic
+public import TauCeti.Geometry.Neuromanifold.Basic
+public import TauCeti.Geometry.Neuromanifold.MLP.Basic
 
 /-!
 # Concatenation of MLP specifications

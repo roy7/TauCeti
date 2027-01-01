@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Plane.End.HeightChart.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Truncation
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
@@ -18,6 +18,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Existence
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.UnitaryFrame.Matching
 import TauCeti.Topology.Instances.Real.Periodic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary frames along a PSS plane which are orbit frames on the end

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.KummerPolynomial
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Unramified
 import TauCeti.Algebra.Polynomial.XPow.SubC
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ramification in an inseparable constant field extension

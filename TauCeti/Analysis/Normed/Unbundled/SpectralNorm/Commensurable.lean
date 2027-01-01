@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 public import TauCeti.Analysis.Normed.Ring.LogGauge.Rational
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Commensurability in algebraic extensions of complete fields

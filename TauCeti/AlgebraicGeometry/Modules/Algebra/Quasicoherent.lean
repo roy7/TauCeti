@@ -7,8 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.RegularFunctions
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Functor
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.FinitePresentation
 
 /-!
 # Quasi-coherent direct-image algebras

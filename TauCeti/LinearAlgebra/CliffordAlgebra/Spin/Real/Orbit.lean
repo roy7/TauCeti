@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Orbit
+import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.Orbit
 
 /-!
 # Orbits of compact real Spin groups

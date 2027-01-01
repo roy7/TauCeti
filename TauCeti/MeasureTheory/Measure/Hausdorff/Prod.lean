@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.CoveringNumber
+import TauCeti.Analysis.Normed.Module.CoveringNumber
 public import TauCeti.Topology.MetricSpace.BoxCountingDimension
 import TauCeti.MeasureTheory.Measure.Hausdorff.BallCover
 import TauCeti.MeasureTheory.Measure.Hausdorff.Frostman

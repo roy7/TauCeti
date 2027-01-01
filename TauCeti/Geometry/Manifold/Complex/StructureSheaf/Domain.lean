@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
-public import TauCeti.Topology.Sheaves.NoZeroDivisors
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.SmoothComparison
+import TauCeti.Topology.Sheaves.NoZeroDivisors
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.ContMDiff.Analytic
 import Mathlib.Algebra.Category.Ring.FilteredColimits
+public import Mathlib.Geometry.Manifold.Sheaf.Smooth
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 
 /-!
 # Holomorphic stalks are integral domains

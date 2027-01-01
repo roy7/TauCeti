@@ -9,11 +9,12 @@ public import Mathlib.Algebra.Lie.UniversalEnveloping
 public import TauCeti.Algebra.Lie.KacMoody.Basic
 public import TauCeti.Algebra.Module.Rat
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Realization
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Classical.Relations
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Classical.Relations
 public import TauCeti.RingTheory.DividedPowers.Associative
 
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Generators
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.AtOne.Basic
 
 /-!
 # The classical enveloping algebra map at `v = 1`

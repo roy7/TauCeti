@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.PowSections
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.Twisted.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.PowSections
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Base change of the sections over the nonvanishing locus of a section of a line bundle

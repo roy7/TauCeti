@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.MaximalProPExtension
-public import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.MaximalProPExtension
+import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dyadic marked presentations along finite extensions

@@ -19,6 +19,8 @@ import TauCeti.Analysis.PDE.Regularity.HarmonicReplacement
 import TauCeti.Analysis.PDE.WeakLaplacian
 import TauCeti.Analysis.Sobolev.WeakDeriv.Convolution.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Newtonian potential of square-integrable data

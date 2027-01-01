@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
+import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.Semigroups.Group.Stone.Basic
+public import TauCeti.Analysis.Semigroups.Group.Eigenspace
+public import TauCeti.Analysis.Semigroups.Group.Unitary
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 /-!
 # Checks: twisted averages of the identity group

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 public import Mathlib.Probability.Distributions.Binomial
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
 public import TauCeti.Probability.Kernel.Lazy
 public import TauCeti.Probability.MarkovChain.Period
 import TauCeti.MeasureTheory.Measure.TotalVariation.Integral

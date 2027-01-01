@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Operator.CountablePartition
+import TauCeti.MeasureTheory.Function.Lp.Operator.CountablePartition
 import TauCeti.GroupTheory.Amenable.Infinite
 import TauCeti.GroupTheory.Amenable.Int
-import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.MeasureTheory.Measure.Count.Topology
+public import TauCeti.MeasureTheory.Function.Lp.Operator.TensorExtension.Basic
+public import TauCeti.MeasureTheory.Function.Lp.Indicator
+import TauCeti.Topology.Algebra.Group.UCB.Discrete
 
 /-!
 # A positive operator on `L∞` which is not countably additive on partitions

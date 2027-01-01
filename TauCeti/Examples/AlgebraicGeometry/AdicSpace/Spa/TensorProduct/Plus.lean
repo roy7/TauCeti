@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Plus
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Plus
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 import TauCeti.RingTheory.Valuation.Integral.Basic
+public import TauCeti.RingTheory.Huber.Pair
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks for changes of tensor plus rings

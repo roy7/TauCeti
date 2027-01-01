@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.ProperSupport
+import TauCeti.Analysis.Pseudodifferential.Composition.ProperSupport
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.SchwartzSpace.SmoothKernel
 import TauCeti.Analysis.Pseudodifferential.Composition.Associativity
 import TauCeti.Analysis.Pseudodifferential.Composition.Quantization
 import TauCeti.Analysis.Pseudodifferential.Kernel
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
+public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Pseudodifferential.Symbol.FormalComposition
+public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Basic
+public import TauCeti.Analysis.Pseudodifferential.Composition.Basic
 
 /-!
 # Composition with a properly supported operator on the right

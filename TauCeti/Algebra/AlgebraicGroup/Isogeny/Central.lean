@@ -6,10 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.FiniteEtale
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.FiniteEtale
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.Etale
 import Mathlib.RingTheory.Unramified.Field
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 
 /-!
 # Connected affine isogenies with reduced kernel are central

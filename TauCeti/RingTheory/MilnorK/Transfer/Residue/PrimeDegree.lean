@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Normal.Defs
-public import TauCeti.RingTheory.MilnorK.Transfer.Residue.Basic
+import TauCeti.RingTheory.MilnorK.Transfer.Residue.Basic
 public import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
-import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
+public import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
 import Mathlib.RingTheory.Valuation.LocalSubring
 import TauCeti.FieldTheory.IntermediateField.Adjoin.BaseChange
 import TauCeti.FieldTheory.MilnorK.RestrictionKernel
@@ -22,6 +22,9 @@ import TauCeti.RingTheory.Valuation.Discrete.HasExtension
 import TauCeti.RingTheory.Valuation.FiniteExtension
 import TauCeti.RingTheory.Valuation.Ramification.BaseChange
 import TauCeti.RingTheory.Valuation.Ramification.FundamentalEquality
+import TauCeti.RingTheory.Valuation.Ramification.Tower
+public import TauCeti.RingTheory.MilnorK.Transfer.Tower
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The residue square for transfers of normal extensions of prime degree

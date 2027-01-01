@@ -8,6 +8,13 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.OneParameter
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.PolynomialCurve
+import TauCeti.LinearAlgebra.Matrix.Exponential.Polynomial
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Logarithms of unipotent points lie in the Lie algebra

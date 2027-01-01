@@ -9,6 +9,7 @@ public import Mathlib.Probability.Moments.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Chord
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Probability.Moments.Bounded
+import TauCeti.Probability.Moments.Basic
 
 /-!
 # Poisson moment bounds for sums of `[0, 1]`-valued variables

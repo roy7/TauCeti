@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 public import TauCeti.FieldTheory.Finite.Four
 public import TauCeti.InformationTheory.Coding.Basic
-public import TauCeti.InformationTheory.Hamming
+import TauCeti.InformationTheory.Hamming
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.CoordinatePower
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
 
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.InformationTheory.Hamming
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Quaternary codes in the `D₄` discriminant alphabet

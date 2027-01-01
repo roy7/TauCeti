@@ -7,11 +7,16 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.GradedCentralRing.Annihilator
 public import TauCeti.CategoryTheory.Monoidal.GradedCentralRing.Twist
-public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
+import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.ConeIdeal
-public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
 import TauCeti.CategoryTheory.Monoidal.Shift
 import TauCeti.CategoryTheory.Triangulated.ThickTensor.InvertibleCone
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.TensorNilpotent
+import TauCeti.CategoryTheory.Triangulated.ThickPower
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+public import Mathlib.CategoryTheory.Shift.CommShiftTwo
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Cones of homogeneous elements of the graded central ring

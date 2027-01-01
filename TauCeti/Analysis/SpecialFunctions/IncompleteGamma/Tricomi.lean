@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-public import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 import Mathlib.Analysis.Complex.TaylorSeries
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.EulerIntegral
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Parameters
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Transformation
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Tricomi's entire incomplete Gamma function

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Orbit
+import TauCeti.NumberTheory.LocalField.MassFormula.Orbit
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
+import TauCeti.FieldTheory.IntermediateField.Isomorphic
 
 /-!
 # Sums over representatives of the isomorphism classes

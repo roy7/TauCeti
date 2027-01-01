@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Torus.FourierCoeff
-public import TauCeti.Analysis.Fourier.Torus.SchwartzMultiplier
-public import TauCeti.MeasureTheory.Function.Lp.Dilation
+import TauCeti.Analysis.Fourier.Torus.FourierCoeff
+import TauCeti.Analysis.Fourier.Torus.SchwartzMultiplier
+import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.Analysis.Fourier.Kronecker
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Integral.BoundedContinuousFunction
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
 import Mathlib.Analysis.Fourier.RiemannLebesgueLemma
 import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!
 # Averaging rapidly oscillating periodic functions

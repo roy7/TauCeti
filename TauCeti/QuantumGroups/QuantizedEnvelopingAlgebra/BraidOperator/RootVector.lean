@@ -11,6 +11,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.Relation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.DividedPowerCommutation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Root vectors of a word

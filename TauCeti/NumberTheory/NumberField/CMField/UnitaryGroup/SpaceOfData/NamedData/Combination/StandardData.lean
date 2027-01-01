@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Combination
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Combination
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.StandardData
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Combination
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Residue
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # Data from functions modulo an ideal are multiples of standard data

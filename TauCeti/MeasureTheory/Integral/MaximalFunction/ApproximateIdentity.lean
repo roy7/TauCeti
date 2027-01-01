@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.RadialKernel
+import TauCeti.MeasureTheory.Integral.MaximalFunction.RadialKernel
 -- Proof-only: mollifying with a dilated kernel, `MeasureTheory.convolution_dilation_eq_integral`.
 import TauCeti.Analysis.Convolution.Basic
 -- Proof-only: Haar measures on finite-dimensional spaces are invariant under negation.
@@ -29,6 +29,8 @@ import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 -- `TauCeti.mem_superlevel_of_norm_le`, `TauCeti.bddAbove_norm_image_of_measure_ne_top` and
 -- `TauCeti.exists_ae_eq_ball_zero`.
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.MeasureTheory.Integral.MaximalFunction
+public import Mathlib.Analysis.Convolution
 
 /-!
 # Approximate identities with radially decreasing majorants

@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.ModularForms.Order.Orbits
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
 import TauCeti.NumberTheory.Modular.Orbits
 import TauCeti.NumberTheory.ModularForms.FiniteZeros
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Orbit-reduction machinery for the valence formula

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Pullback
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Pullback
 public import TauCeti.AlgebraicTopology.Singular.Twisted.GroupHomology
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
 
 /-!
 # Change of groups in twisted homology of quotient covers

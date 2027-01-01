@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.QuotientGroup.Map
+public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Sylow subgroups and the poset of pro-`p` subgroups

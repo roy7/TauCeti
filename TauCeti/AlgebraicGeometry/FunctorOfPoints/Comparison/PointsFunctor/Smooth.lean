@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.OpenSubfunctor
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.BaseChange
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Separated
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.EtaleCoordinates
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.BaseChange
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Separated
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.EtaleCoordinates
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.EtaleChart.Charting
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Charted
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Étale charts and atlases of the points of a smooth scheme

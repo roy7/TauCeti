@@ -9,6 +9,7 @@ public import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Covariant
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Regular
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.Function.L2Space.TranslationKernel
+import Mathlib.MeasureTheory.Covering.Besicovitch
 /-!
 # Twisted regular covariant pairs
 

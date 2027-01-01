@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.LocalIso
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.LocalIso
 public import TauCeti.AlgebraicGeometry.Sites.TopologyComparison
 import Mathlib.CategoryTheory.Sites.DenseSubsite.SheafEquiv
 import TauCeti.AlgebraicGeometry.Morphisms.Unramified.LocalIso
 import TauCeti.AlgebraicGeometry.Sites.Etale.Covering
+public import TauCeti.RingTheory.Henselian.Strict
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import Mathlib.AlgebraicGeometry.Morphisms.LocalIso
+public import Mathlib.AlgebraicGeometry.FunctionField
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # When étale sheaves are Zariski sheaves

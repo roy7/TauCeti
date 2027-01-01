@@ -12,6 +12,9 @@ public import TauCeti.MeasureTheory.Integral.EReal.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.Probability.Distributions.Uniform.Sphere.Circle
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The surface measure of the unit circle of `ℂ` is arc length

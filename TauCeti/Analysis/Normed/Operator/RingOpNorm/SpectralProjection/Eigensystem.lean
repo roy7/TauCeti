@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RingOpNorm.SpectralProjection
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
 
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Range
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Eigensystems on finite-dimensional spectral summands

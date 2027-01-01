@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Distribution.Rectifiable.Integral.Basic
 import TauCeti.Analysis.Distribution.CutoffPushforward
+import TauCeti.Analysis.Distribution.Support
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Extension by zero of compactly supported integral currents

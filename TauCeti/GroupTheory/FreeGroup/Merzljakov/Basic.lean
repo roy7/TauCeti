@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.FreeGroup.Merzljakov.Word
-public import TauCeti.Order.WellFounded.Basic
+import TauCeti.Order.WellFounded.Basic
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Merzljakov tuples

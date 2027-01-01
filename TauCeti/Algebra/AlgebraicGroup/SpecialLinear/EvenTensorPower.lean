@@ -7,12 +7,20 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Standard.Comodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.StrongMonoidal
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.StrongMonoidal
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.CentralIsogeny
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.EssImage
 import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The even tensor powers of the standard representation of `SL₂` come from `PGL₂`

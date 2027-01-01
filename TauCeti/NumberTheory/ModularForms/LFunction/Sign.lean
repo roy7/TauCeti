@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.ModularForms.LFunction.FunctionalEquation
 public import TauCeti.NumberTheory.ModularForms.Newforms.AnalyticInvariants
 public import TauCeti.NumberTheory.ModularForms.Newforms.SelfDual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The sign of the functional equation

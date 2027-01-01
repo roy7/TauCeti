@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Catalan.Basic
+import TauCeti.Combinatorics.Enumerative.Catalan.Basic
 public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Distributions.Semicircle.PDF
+public import Mathlib.Probability.Moments.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # Moments of the semicircle law

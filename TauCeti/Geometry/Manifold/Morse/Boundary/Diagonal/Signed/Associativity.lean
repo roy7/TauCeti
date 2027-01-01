@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Homotopy
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CupProduct
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The associativity homotopy of the integral Morse cup product

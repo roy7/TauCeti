@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Wigner.Resolvent
+import TauCeti.Probability.RandomMatrix.Wigner.Resolvent
 import TauCeti.Probability.StrongLaw
 import TauCeti.Probability.RandomMatrix.Wigner.Centering.SpectralMeasure
 import TauCeti.Probability.RandomMatrix.Wigner.Diagonal.SpectralMeasure
@@ -14,6 +14,15 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.L2Space
 import Mathlib.Data.Nat.Choose.Cast
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The almost-sure semicircle law

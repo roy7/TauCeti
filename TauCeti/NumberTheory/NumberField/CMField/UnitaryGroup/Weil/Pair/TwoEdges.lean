@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.FinitePart
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.FinitePart
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.Flip.ThetaFunctional
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.FinitePart
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Hom
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Rational
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ProductsAndTransport.WeilRep
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ThetaFunctional
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compatibility
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Joining two edges of dual pairs into one datum

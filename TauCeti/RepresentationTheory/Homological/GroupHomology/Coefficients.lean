@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.CoinvariantsTensor
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Naturality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Naturality
 public import Mathlib.RepresentationTheory.Homological.GroupHomology.LongExactSequence
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 

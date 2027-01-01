@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Finiteness.Finsupp
-public import TauCeti.LowDimTopology.Plumbing.ChainComplex
+import TauCeti.LowDimTopology.Plumbing.ChainComplex
 public import TauCeti.LowDimTopology.Plumbing.Cube.Sublevel
+public import TauCeti.LowDimTopology.Plumbing.Grading
+public import Mathlib.Algebra.Homology.HomologicalComplex
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The weight filtration on the lattice chain complex

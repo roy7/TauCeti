@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Action
-public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Floer.Action
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hamiltonian action of two exact graphs and the energy of Floer strips

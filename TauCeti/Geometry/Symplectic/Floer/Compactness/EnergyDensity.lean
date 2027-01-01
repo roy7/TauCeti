@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
 import TauCeti.Geometry.Manifold.ExtChartAt.ClosedBall
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Convergence of Floer energy densities

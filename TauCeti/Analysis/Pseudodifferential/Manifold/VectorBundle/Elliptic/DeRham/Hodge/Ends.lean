@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Defs
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Defs
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Function
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Green
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative.Complex
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
 
 /-!
 # The Hodge theory of the complexified de Rham complex in degree `0` and in the top degree

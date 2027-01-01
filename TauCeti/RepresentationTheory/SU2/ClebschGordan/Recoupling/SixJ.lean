@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.Basic
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Recursion
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.Basic
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Recursion
 import Mathlib.Data.Nat.Choose.Cast
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Factorial
 import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recursion
 import TauCeti.RepresentationTheory.SU2.ClebschGordan.SpecialValues
+public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Basic
 
 /-!
 # The recoupling theorem

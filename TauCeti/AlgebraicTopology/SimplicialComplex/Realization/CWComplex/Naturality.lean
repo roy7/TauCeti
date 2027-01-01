@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.InducedChainMap
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedChainComplex
-public import TauCeti.AlgebraicTopology.Cellular.Naturality
+import TauCeti.AlgebraicTopology.Cellular.Naturality
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.SimplicialApproximation
 import TauCeti.AlgebraicTopology.Cellular.LocalDegree
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance

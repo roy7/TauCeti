@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
 public import TauCeti.NumberTheory.LSeries.ApproximateFunctionalEquation
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Basic
+public import TauCeti.NumberTheory.LFunctions.Data.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The dual Mellin cutoff kernel of an analytic L-function

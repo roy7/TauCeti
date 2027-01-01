@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Central
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Central
 
 /-!
 # The center is commutative

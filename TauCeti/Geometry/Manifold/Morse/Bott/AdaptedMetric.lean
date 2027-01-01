@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
 import TauCeti.Analysis.Calculus.Bilinear
 import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
 import TauCeti.Topology.VectorBundle.Riemannian.FiniteDimensional
+public import TauCeti.Geometry.Manifold.Morse.Bott.Splitting
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibre metric adapted to the normal Hessian of a Morse–Bott submanifold

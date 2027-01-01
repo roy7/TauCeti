@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-public import TauCeti.Analysis.Fourier.CoreDuality
-public import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
+import TauCeti.Analysis.Fourier.CoreDuality
+import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.L1Inversion
 import TauCeti.Analysis.Fourier.Multiplier.Density
 import TauCeti.MeasureTheory.Integral.Bochner.OperatorField
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import TauCeti.Analysis.Fourier.Multiplier.Basic
+import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Adjoint estimates for operator-valued Fourier multipliers

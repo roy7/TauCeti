@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Neighborhood
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Neighborhood
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.HomotopyEquiv
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.EulerCharacteristic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.EulerCharacteristic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Homeomorph
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite CW models for complements of subcomplexes

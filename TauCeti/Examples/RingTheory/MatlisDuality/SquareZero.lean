@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.MatlisDuality.Residue
+import TauCeti.RingTheory.MatlisDuality.Residue
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.LocalRing.Length
 import TauCeti.Algebra.Module.Injective.TrivSqZeroExt
 import TauCeti.RingTheory.MvPolynomial.FirstJet
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.TrivSqZeroExt
+public import TauCeti.RingTheory.MatlisDuality.Basic
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The injective envelope of the residue field at a doubled point

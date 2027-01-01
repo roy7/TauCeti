@@ -11,6 +11,7 @@ public import Mathlib.Probability.Independence.Basic
 import Mathlib.Order.Fin.Tuple
 import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.Probability.Independence.TransitionDensity
+import TauCeti.Algebra.BigOperators.Fin
 
 /-!
 # Joint density of successive sums of independent exponential variables

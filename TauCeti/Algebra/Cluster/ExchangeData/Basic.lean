@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.CoefficientSystem.Hom
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.Divisibility
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Divisibility
 public import Mathlib.Data.Finsupp.Defs
 
 import Mathlib.Algebra.Field.Rat
@@ -16,6 +16,9 @@ import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import TauCeti.Data.Fin.VecNotation
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Basic
+import TauCeti.Algebra.Cluster.CoefficientSystem.ExchangePolynomial
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Exchange data and polynomial state mutation

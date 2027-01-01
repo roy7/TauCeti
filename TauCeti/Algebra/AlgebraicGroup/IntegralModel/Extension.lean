@@ -7,11 +7,15 @@ module
 
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Basic
-public import TauCeti.RingTheory.StrictHenselization.ResidueField
+import TauCeti.RingTheory.StrictHenselization.ResidueField
 import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.RingTheory.LocalRing.RingHom.Subalgebra
 import TauCeti.RingTheory.Smooth.StrictHenselianPoint
 import TauCeti.RingTheory.StrictHenselization.DiscreteValuationRing
+public import TauCeti.RingTheory.StrictHenselization.Algebra
+public import TauCeti.RingTheory.Henselian.Strict
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Bruhat–Tits extension principle

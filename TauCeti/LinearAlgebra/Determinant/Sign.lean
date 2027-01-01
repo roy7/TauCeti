@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Basic.Sign.Basic
 public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
-public import TauCeti.LinearAlgebra.Determinant.Line
-public import TauCeti.LinearAlgebra.LinearMap.Range
-public import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Determinant.Line
+import TauCeti.LinearAlgebra.LinearMap.Range
+import TauCeti.LinearAlgebra.Ray
 
 /-!
 # The sign of an orientation of the determinant line of a linear map

@@ -6,15 +6,30 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Consequences.BasePointFree
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Conorm
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.RiemannRoch
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Conorm
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.RiemannRoch
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.ResidueField
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import Mathlib.Algebra.Algebra.Shrink
 import Mathlib.Algebra.Field.Shrink
 import Mathlib.RingTheory.Finiteness.Small
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+import TauCeti.FieldTheory.FunctionField.Divisor.Equiv
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Very ample divisors

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The formation of the units of a separable closure

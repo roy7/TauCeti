@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
-public import TauCeti.CategoryTheory.Galois.Topology
+import TauCeti.CategoryTheory.Galois.Topology
 import TauCeti.CategoryTheory.Aut.Torsor
+public import Mathlib.CategoryTheory.Galois.Topology
 
 /-!
 # Functoriality of étale paths and étale fundamental groups

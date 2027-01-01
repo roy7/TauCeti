@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.SmoothOrbit
+import TauCeti.Analysis.HeisenbergModel.SmoothOrbit
 public import TauCeti.NumberTheory.NumberField.CMField.HeisenbergDatum
 public import TauCeti.NumberTheory.NumberField.Countable
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.BorelSpace
+public import TauCeti.Analysis.HeisenbergModel.Model
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+public import TauCeti.RingTheory.DedekindDomain.Countable
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rational representatives of finite Heisenberg translates

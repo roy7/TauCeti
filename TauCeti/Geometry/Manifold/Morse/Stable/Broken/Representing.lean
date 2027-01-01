@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Coefficients
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.OrientedChainSystem
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.OrientedChainSystem
 public import TauCeti.Data.Set.Image
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Orientation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Orientation
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.RigidOrientation
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.TotallyDisconnected
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Coefficients
@@ -20,6 +20,13 @@ import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Collar
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Corner.Chart
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Orientation
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.ContinuousMap.CodRestrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Representing chain systems of the Morse trajectory spaces

@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
 import Mathlib.Order.Fin.Tuple
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Ext
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Strict chains detected by extensions of standards

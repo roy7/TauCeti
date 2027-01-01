@@ -15,6 +15,7 @@ import TauCeti.Data.Setoid.Basic
 import TauCeti.Data.Setoid.Finite
 import TauCeti.Order.Partition.Coarsen
 import TauCeti.Order.Partition.Setoid
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Möbius inversion on set partitions and falling factorials

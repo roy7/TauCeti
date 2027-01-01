@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Trivial
+import TauCeti.Topology.FiberBundle.Trivial
 public import TauCeti.Topology.VectorBundle.Determinant
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The determinant line of a trivial bundle

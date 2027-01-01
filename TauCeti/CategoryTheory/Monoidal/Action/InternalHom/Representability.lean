@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Linear.Finite.Adjunction
+import TauCeti.CategoryTheory.Linear.Finite.Adjunction
 public import Mathlib.CategoryTheory.Monoidal.Action.Basic
 public import Mathlib.CategoryTheory.Adjunction.PartialAdjoint
+public import TauCeti.CategoryTheory.Linear.Finite.Basic
 
 /-!
 # Represented internal Homs for finite linear actions

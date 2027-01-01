@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.AdaptedChart
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Family
+import TauCeti.Analysis.Calculus.AdaptedChart
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem.Family
+public import TauCeti.Analysis.Calculus.NormalExtension.Basic
+public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Families of adapted charts

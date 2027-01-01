@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Algebra.Pushforward.Basic
+import TauCeti.AlgebraicGeometry.Modules.Algebra.Pushforward.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Algebra.Sections
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 
 /-!
 # Algebras of functions under pushforward

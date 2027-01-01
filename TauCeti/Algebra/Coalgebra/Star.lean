@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Star.BigOperators
 public import Mathlib.Algebra.Star.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Basic
+import TauCeti.Algebra.Coalgebra.Basic
+public import Mathlib.RingTheory.Coalgebra.Basic
 
 /-!
 # Star coalgebras

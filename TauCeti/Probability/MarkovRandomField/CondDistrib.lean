@@ -12,6 +12,7 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.Probability.Kernel.Disintegration.WithDensity
+import TauCeti.MeasureTheory.Measure.Prod.WithDensity
 
 /-!
 # Full conditionals are versions of conditional distributions

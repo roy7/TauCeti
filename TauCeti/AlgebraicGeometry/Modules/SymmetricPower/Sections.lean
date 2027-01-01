@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.LocallyBijective
-public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.LocallyBijective
+import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Localization
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.Modules.Sections
+public import Mathlib.AlgebraicGeometry.AffineScheme
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Sections of symmetric powers over affine opens

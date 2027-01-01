@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Maximal
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.DiagonalTorus
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Maximal
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.DiagonalTorus
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.ClosedImmersion
 
 /-!
 # A chosen split maximal torus of the symplectic group over a ring

@@ -11,6 +11,8 @@ import TauCeti.Analysis.PDE.HeatKernel.WeakHessian
 import TauCeti.Analysis.PDE.Incompressible.LerayExistence
 import TauCeti.Analysis.PDE.Incompressible.LerayRegularization.Strong
 import TauCeti.Analysis.PDE.Incompressible.WeakCompactness
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Strong solutions of the Navier–Stokes equations in the plane

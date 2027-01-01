@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.ModularForms.SelfDual
 public import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # A finite test for self-duality

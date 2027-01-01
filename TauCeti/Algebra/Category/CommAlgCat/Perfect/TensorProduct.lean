@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect.Colimits
 public import Mathlib.Algebra.Category.CommAlgCat.Monoidal
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tensor products of perfect algebras

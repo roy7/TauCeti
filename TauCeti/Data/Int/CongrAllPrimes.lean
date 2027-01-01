@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Data.Nat.PrimeFin
 public import Mathlib.Order.Filter.Cofinite
-public import TauCeti.Data.Int.Divisibility
+import TauCeti.Data.Int.Divisibility
 
 /-!
 # Integer vanishing and equality from divisibility

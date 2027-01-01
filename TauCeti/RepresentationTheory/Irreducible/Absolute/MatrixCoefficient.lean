@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Index
-public import TauCeti.RepresentationTheory.Irreducible.Absolute.Independence
+import TauCeti.RepresentationTheory.Irreducible.Absolute.Independence
 public import Mathlib.RepresentationTheory.Character
 import TauCeti.LinearAlgebra.Trace.Nondegenerate
 import TauCeti.RepresentationTheory.Trace.Coefficient
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+public import TauCeti.RepresentationTheory.Irreducible.Absolute
 
 /-!
 # Matrix coefficients of absolutely irreducible representations and squared dimensions

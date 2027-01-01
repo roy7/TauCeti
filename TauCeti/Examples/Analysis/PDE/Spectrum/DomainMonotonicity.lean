@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Spectrum.Interval.SineBasis
+import TauCeti.Analysis.PDE.Spectrum.Interval.SineBasis
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Dimension
 import TauCeti.MeasureTheory.Function.Lp.Basic
+import TauCeti.Analysis.PDE.Spectrum.Interval.Basic
+public import TauCeti.Analysis.PDE.Spectrum.MinMax
+public import TauCeti.Analysis.PDE.IntervalDomain
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Domain monotonicity of the Dirichlet eigenvalues on intervals, and the empty domain

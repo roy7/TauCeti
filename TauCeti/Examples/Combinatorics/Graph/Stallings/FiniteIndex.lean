@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Stallings.Certificate
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.FiniteIndex
-public import TauCeti.GroupTheory.FreeGroup.Schreier
+import TauCeti.Combinatorics.Graph.Stallings.Certificate
+import TauCeti.Combinatorics.Graph.Stallings.Coset.FiniteIndex
+import TauCeti.GroupTheory.FreeGroup.Schreier
 public import Mathlib.Algebra.Group.TypeTags.Finite
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Graph.Stallings.Construction
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
+public import TauCeti.Combinatorics.Graph.Stallings.OfDigraph
+public import Mathlib.GroupTheory.Schreier
 
 /-!
 # Index and rank computations with subgroup graphs of free groups

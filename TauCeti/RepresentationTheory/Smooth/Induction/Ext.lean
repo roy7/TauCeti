@@ -17,6 +17,8 @@ import TauCeti.RepresentationTheory.Smooth.Induction.DiscreteComparison
 import TauCeti.RepresentationTheory.Smooth.Induction.Exact
 import TauCeti.RepresentationTheory.Smooth.Projective
 import TauCeti.RepresentationTheory.Smooth.Res.Exact
+import Mathlib.Topology.NoetherianSpace
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Vanishing of `Ext` into smoothly induced representations

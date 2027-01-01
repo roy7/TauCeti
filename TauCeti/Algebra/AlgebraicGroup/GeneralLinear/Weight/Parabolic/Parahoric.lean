@@ -9,6 +9,10 @@ public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.TwoBlockLabel
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
+import TauCeti.Data.Set.BoolIndicator
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Parahoric subgroups of `GL_k` as preimages of weight parabolics

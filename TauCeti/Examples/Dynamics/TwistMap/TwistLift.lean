@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.TwistMap.TwistLift
-public import TauCeti.Topology.Order.IccReflect
+import TauCeti.Topology.Order.IccReflect
 
 /-!
 # Examples of twist lifts of a closed strip

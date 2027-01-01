@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Data.Fintype.Pi
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.Combinatorics.Enumerative.Composition
+import TauCeti.Combinatorics.Enumerative.Composition
 import TauCeti.Data.Fin.Adjacent
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Complete homogeneous symmetric polynomials as sums over words

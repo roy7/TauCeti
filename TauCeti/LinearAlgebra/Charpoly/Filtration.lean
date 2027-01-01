@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Int.Interval
 public import TauCeti.Algebra.Module.Filtration.Basic
-public import TauCeti.LinearAlgebra.Charpoly.Quotient
+import TauCeti.LinearAlgebra.Charpoly.Quotient
 
 import Mathlib.Algebra.Order.SuccPred
 import Mathlib.Order.SuccPred.Int
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Module.Filtration.Finite
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.LinearAlgebra.Charpoly.Degree
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # The characteristic polynomial of a filtered endomorphism

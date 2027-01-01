@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.Basic
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Torsion
+import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Torsion
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
 
 /-!
 # Tangent logarithms of a commutative group scheme with an action of a semiring

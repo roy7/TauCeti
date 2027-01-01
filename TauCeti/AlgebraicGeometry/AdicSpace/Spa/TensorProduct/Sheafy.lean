@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SheafyRing
-public import TauCeti.RingTheory.Huber.TensorProduct.Plus
+import TauCeti.RingTheory.Huber.TensorProduct.Plus
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StablySheafy
 import TauCeti.RingTheory.Huber.TensorProduct.TopologicallyFiniteType
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Sheafiness of completed tensor products over stably sheafy Huber rings

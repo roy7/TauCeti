@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+public import TauCeti.MeasureTheory.OptimalTransport.Monge
+import TauCeti.Analysis.Convex.Differentiability
+public import TauCeti.Analysis.Convex.Conjugate.Basic
+import TauCeti.Probability.HasLaw
+import TauCeti.Analysis.Calculus.Gradient
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Brenier's polar factorization

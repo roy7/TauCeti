@@ -14,6 +14,8 @@ import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.QuadraticForm.TensorProduct
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Localization of integral quadratic lattices

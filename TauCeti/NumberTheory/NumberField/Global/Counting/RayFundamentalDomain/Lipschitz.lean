@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.NormLeOneLipschitz
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.NormLeOneLipschitz
 public import TauCeti.NumberTheory.NumberField.Global.Counting.RayFundamentalDomain.Basic
 import TauCeti.Topology.Order.OrderClosed
+public import TauCeti.Topology.MetricSpace.Lipschitz.Parametrizable
+public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.NormLeOne
 
 /-!
 # A Lipschitz parametrization of the frontier of the ray fundamental domain

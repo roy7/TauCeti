@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.Quiver.Representation.Comparison
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 import TauCeti.CategoryTheory.Functor.Indecomposable
 import TauCeti.RepresentationTheory.Quiver.Representation.Indecomposable
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Vertex simples and vertex projectives as finite-dimensional representations

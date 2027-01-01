@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Comparison
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Energy
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Exponential metric bounds from curvature

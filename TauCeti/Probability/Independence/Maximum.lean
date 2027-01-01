@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Basic
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import TauCeti.Probability.Independence.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import Mathlib.Probability.BorelCantelli
 import Mathlib.Topology.Order.IsLUB
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.PartialSups
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # Maxima of independent identically distributed samples

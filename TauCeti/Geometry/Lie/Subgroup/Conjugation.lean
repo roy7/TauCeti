@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Units.Conjugation
-public import TauCeti.Algebra.Algebra.Unipotent
+import TauCeti.Topology.Algebra.Group.Units.Conjugation
+import TauCeti.Algebra.Algebra.Unipotent
 public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 public import Mathlib.Algebra.Lie.Normalizer
 public import Mathlib.Algebra.Ring.Action.ConjAct
 import TauCeti.Analysis.SpecialFunctions.Exponential
 import TauCeti.Geometry.Lie.Exponential.Units.Basic
 import TauCeti.Algebra.Lie.Subalgebra.Automorphism
 import TauCeti.Geometry.Lie.Adjoint.InvariantSubmodule
+public import TauCeti.Algebra.Group.Units.Conjugation
+import TauCeti.Analysis.Calculus.Deriv.ContinuousLinearMap
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugation and the linear Lie algebra of a subgroup

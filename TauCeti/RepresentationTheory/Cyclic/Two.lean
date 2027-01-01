@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.Augmentation.Basic
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Prod
+import TauCeti.Data.ZMod.Two
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reduction of the regular representation of the cyclic group of order two

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
 public import TauCeti.Analysis.CStarAlgebra.Module.Category.Biproduct
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Linear
 import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Biproduct
+public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Basic
 
 /-!
 # The closed ideal of module-compact morphisms

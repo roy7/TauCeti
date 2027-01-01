@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.OnCover.TwoSidedStopping
-public import TauCeti.Probability.Process.Filtration.BackwardLimit
+import TauCeti.Probability.Martingale.OnCover.TwoSidedStopping
+import TauCeti.Probability.Process.Filtration.BackwardLimit
+import TauCeti.Probability.Martingale.StoppingNorm
+public import TauCeti.Probability.Process.TwoSidedStopping
+public import Mathlib.Probability.Martingale.Basic
 
 /-!
 # Martingales stopped at times that may equal `−∞`

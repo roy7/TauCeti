@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
-public import TauCeti.Geometry.Symplectic.Complex.Complexification
+import TauCeti.Geometry.Symplectic.Complex.Complexification
 public import TauCeti.Topology.Algebra.Module.Alternating.BaseChange.Basic
 public import Mathlib.Analysis.Normed.Module.Alternating.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
+import TauCeti.LinearAlgebra.End.Aeval
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The `(p,q)` type of complex-valued smooth forms on an almost complex manifold

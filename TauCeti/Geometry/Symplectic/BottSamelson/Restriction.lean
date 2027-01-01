@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Conjugation
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Conjugation
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Kahler
 public import TauCeti.Geometry.Symplectic.BottSamelson.Ambient
 public import TauCeti.Geometry.Symplectic.BottSamelson.Submanifold
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
-public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
+public import TauCeti.Topology.ComplexProjectiveSpace.Conjugation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic form of the word `121` Bott–Samelson variety

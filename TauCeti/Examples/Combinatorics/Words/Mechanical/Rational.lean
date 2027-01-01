@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Words.Mechanical.Rational
+import TauCeti.Combinatorics.Words.Mechanical.Rational
+import TauCeti.Combinatorics.Words.Mechanical.Frequency
+public import TauCeti.Combinatorics.Words.Mechanical.Basic
+public import TauCeti.Combinatorics.Words.Occurrence
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Factor counts at slopes one half and one third

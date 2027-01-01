@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.KLR.Serre.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees in the Serre decomposition

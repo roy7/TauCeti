@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # Coordinatewise maps of exchangeable processes

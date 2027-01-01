@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
-public import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Immersion.Differential
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth embeddings with a left inverse

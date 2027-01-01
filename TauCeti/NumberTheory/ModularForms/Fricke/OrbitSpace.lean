@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Topology
 public import Mathlib.Topology.Homeomorph.Quotient
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Diamond.Basic
-public import TauCeti.NumberTheory.ModularForms.Fricke.Conjugation
+import TauCeti.NumberTheory.ModularForms.Fricke.Conjugation
 import TauCeti.NumberTheory.ModularForms.Fricke.Operator
+public import TauCeti.NumberTheory.ModularForms.Fricke.Matrix
 
 /-!
 # The Fricke involution of the orbit space `Γ₁(N) \ ℍ`

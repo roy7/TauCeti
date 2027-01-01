@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.GorensteinProjective.Frobenius
-public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Triangulated
-public import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
-public import TauCeti.CategoryTheory.Exact.Stable.Functor.Equivalence
+import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Triangulated
+import TauCeti.Algebra.Homology.TotallyAcyclic.FGModuleCat
+import TauCeti.CategoryTheory.Exact.Stable.Functor.Equivalence
+public import TauCeti.CategoryTheory.Exact.Stable.Functor.Basic
+public import TauCeti.Algebra.Homology.TotallyAcyclic.Abelian.Singularity
+public import TauCeti.CategoryTheory.Exact.Stable.Pretriangulated
+public import Mathlib.CategoryTheory.Triangulated.Adjunction
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The stable and singularity categories of Gorenstein-projective modules over a Noetherian ring

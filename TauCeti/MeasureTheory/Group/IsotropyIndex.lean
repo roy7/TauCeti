@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coset.Basic
-public import TauCeti.MeasureTheory.Group.Integral
-public import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.MeasureTheory.Group.Integral
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 -- Private: `FiniteDimensional.continuousConstSMul` is used only inside a proof.
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The isotropy-index formula for averaged integrals over finite actions

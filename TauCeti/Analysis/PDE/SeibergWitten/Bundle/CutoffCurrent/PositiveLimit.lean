@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
-public import TauCeti.Geometry.Manifold.Current.Positive.ConeDefect
+import TauCeti.Geometry.Manifold.Current.Positive.ConeDefect
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.DBar
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffArea
+public import TauCeti.Geometry.Manifold.Current.Positive.Basic
+public import TauCeti.Geometry.Manifold.Current.FormCurrent
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.PositiveCone
+import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Positive weak limits of cutoff currents on a closed four-manifold

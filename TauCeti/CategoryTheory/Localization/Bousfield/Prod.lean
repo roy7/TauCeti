@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Localization.Bousfield
-public import TauCeti.CategoryTheory.Products.Basic
+import TauCeti.CategoryTheory.Products.Basic
 
 /-!
 # Bousfield localization onto a product factor

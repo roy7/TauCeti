@@ -11,6 +11,11 @@ import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
 import TauCeti.Algebra.Polynomial.Bivariate.PowerGraphs
 import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.Tate
 import TauCeti.RingTheory.LaurentSeries.Transcendence
+import TauCeti.LinearAlgebra.Matrix.PrimitiveRepsCard
+import Mathlib.RingTheory.Radical.NatInt
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
 
 /-!
 # Kronecker's congruence for the prime-level modular polynomial

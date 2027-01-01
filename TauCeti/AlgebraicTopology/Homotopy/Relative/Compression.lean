@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
 public import TauCeti.Topology.Homotopy.Cube.Basic
+import TauCeti.Topology.Category.TopPair
 
 /-!
 # The compression criterion

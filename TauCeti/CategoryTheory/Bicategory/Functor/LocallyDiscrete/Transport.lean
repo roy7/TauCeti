@@ -9,8 +9,9 @@ public import Mathlib.CategoryTheory.Bicategory.Functor.Cat
 public import Mathlib.CategoryTheory.Bicategory.FunctorBicategory.Pseudo
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 
-import TauCeti.CategoryTheory.Bicategory.Functor.Cat
+public import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import Mathlib.Tactic.SetLike
 
 /-!
 # Transporting a pseudofunctor along equivalences of its fibres

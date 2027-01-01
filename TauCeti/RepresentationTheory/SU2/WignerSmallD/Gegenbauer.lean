@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
 public import TauCeti.RingTheory.Polynomial.Jacobi.Gegenbauer
+public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
 
 /-!
 # The Gegenbauer form of Wigner's small `d`-functions

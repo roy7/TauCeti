@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.BruhatTits.LatticeClass
 public import Mathlib.Data.Set.Card
 import Mathlib.RingTheory.Jacobson.Radical
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Homothety classes of a lattice chain

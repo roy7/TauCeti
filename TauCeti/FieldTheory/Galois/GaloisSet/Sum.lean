@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.GaloisSet.Basic
+import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Disjoint unions and invariant restrictions of labelled Galois sets

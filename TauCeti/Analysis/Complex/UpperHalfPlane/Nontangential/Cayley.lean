@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Limit
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Radii of the disc and nontangential approach

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.Disk
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.Disk
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiberComponents
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
-public import TauCeti.Topology.Homotopy.Affine
-public import TauCeti.Topology.Homotopy.SerreFibration.Section
+import TauCeti.Topology.Homotopy.Affine
+import TauCeti.Topology.Homotopy.SerreFibration.Section
 import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-!

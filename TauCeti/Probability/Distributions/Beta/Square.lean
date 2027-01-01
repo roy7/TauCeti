@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
 import TauCeti.Probability.Distributions.Beta.Reflection
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+public import Mathlib.Probability.Distributions.Beta
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.MeasureTheory.Measure.Real
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Squaring a centered symmetric Beta variable

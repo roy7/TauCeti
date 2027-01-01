@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.ZeroAction
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Point
-public import TauCeti.Topology.PathSpace.Moore.Homotopy
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.AlgebraicTopology.DGLocalSystem.Point
+import TauCeti.Topology.PathSpace.Moore.Homotopy
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.DerivedTensor
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+public import TauCeti.Algebra.Homology.DG.Bimodule.OfHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Brown model of a point

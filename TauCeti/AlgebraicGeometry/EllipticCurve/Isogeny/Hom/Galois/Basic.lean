@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Galois
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
 -- Proof-only: the dual commutes with base change.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois conjugation of morphisms of elliptic curves

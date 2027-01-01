@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
 public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Analysis.Normed.Operator.Compact.Compression
 import TauCeti.Analysis.SpecialFunctions.Pow.Summable
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Approximation numbers, rank, and compactness

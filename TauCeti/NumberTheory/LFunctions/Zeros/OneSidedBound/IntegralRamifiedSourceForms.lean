@@ -8,8 +8,11 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RamifiedSourceForms
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.IntegralSourceForms
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
-public import TauCeti.Algebra.Module.Lattice.ValuationRing
-public import TauCeti.Analysis.Normed.Ring.IntegralScalars
+import TauCeti.Algebra.Module.Lattice.ValuationRing
+import TauCeti.Analysis.Normed.Ring.IntegralScalars
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.RingTheory.SimpleModule.Basic
 
 /-!
 # The integral ramified source forms of an admissible datum

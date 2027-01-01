@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
 import TauCeti.Geometry.Manifold.Immersion.Interior
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regular levels in the interior of a manifold with corners

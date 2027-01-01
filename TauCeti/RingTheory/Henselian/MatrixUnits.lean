@@ -7,8 +7,10 @@ module
 
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
-public import TauCeti.RingTheory.Idempotents.Lifting.MatrixUnits
+import TauCeti.RingTheory.Idempotents.Lifting.MatrixUnits
 import TauCeti.RingTheory.Henselian.Integral
+public import TauCeti.Data.Matrix.Lift
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # Lifting matrix units over a Henselian local ring

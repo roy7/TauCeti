@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.LiftingProperties.Leibniz.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.Products.Copower
-public import TauCeti.CategoryTheory.Types.WeakFactorizationSystem
+import TauCeti.CategoryTheory.Limits.Shapes.Products.Copower
+import TauCeti.CategoryTheory.Types.WeakFactorizationSystem
 
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 

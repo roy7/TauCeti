@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Manifold
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Exchange
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capping
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Reflection
+import TauCeti.Geometry.Symplectic.Cayley.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost complex structures along the input-exchange family in a manifold

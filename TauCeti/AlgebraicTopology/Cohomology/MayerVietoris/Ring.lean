@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
-public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Module
+import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Module
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gluing classes of the cohomology ring over an open cover

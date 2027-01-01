@@ -8,6 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Instances.Real
 public import TauCeti.Topology.ImplicitAtlas.Subthickening
 import TauCeti.Geometry.Manifold.Boundary.HalfSpaceChart
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Implicit atlases with boundary

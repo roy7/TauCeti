@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.TreeAverage.Basic
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.SeparatedHulls
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.SeparatedHulls
 import Mathlib.Analysis.Normed.Affine.AddTorsor
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Bounded binary martingales from separated convex hulls

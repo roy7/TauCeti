@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Henselian.Approximation.LocalizationTopology
-public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.RingTheory.Huber.Basic
 public import TauCeti.RingTheory.Huber.Uniform
 public import TauCeti.RingTheory.IntegralClosure.PRootClosure
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Tate ring `A₀[1/π]` of an element `π`

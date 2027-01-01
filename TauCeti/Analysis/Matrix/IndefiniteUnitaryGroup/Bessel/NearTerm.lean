@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.DeterminantBound.CrossGram
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cross Gram bounds for nearby Bessel frames

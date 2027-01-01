@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Ideals
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Scale and norm ideals of a localized lattice

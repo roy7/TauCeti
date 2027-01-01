@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cholesky.Jacobian
-public import TauCeti.LinearAlgebra.Matrix.Cholesky.Topology
+import TauCeti.LinearAlgebra.Matrix.Cholesky.Topology
 public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Lebesgue
 public import Mathlib.MeasureTheory.Function.Jacobian
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Cholesky change of variables on the symmetric matrices

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Measure.AE
-public import TauCeti.Geometry.Manifold.Measure.Differentiable
+import TauCeti.Geometry.Manifold.Measure.Differentiable
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Measure.PartialEquiv
+import Mathlib.Geometry.Manifold.Algebra.Monoid
 
 /-!
 # Null sets and almost everywhere in charts of the maximal atlas

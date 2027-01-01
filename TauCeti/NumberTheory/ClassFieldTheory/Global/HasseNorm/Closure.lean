@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Criteria
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Criteria
 import TauCeti.NumberTheory.ClassFieldTheory.Global.HasseNorm.Basic
+public import TauCeti.NumberTheory.NumberField.TotallyPositive
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RingTheory.Norm.Units
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Hasse norm theorem for totally positive elements in the closure of the norms

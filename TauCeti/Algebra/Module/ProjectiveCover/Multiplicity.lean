@@ -7,9 +7,14 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.Algebra.Module.ProjectiveCover.Length
+import TauCeti.Algebra.Module.ProjectiveCover.Length
 import TauCeti.RingTheory.Length.Free
 import TauCeti.RingTheory.Semisimple.Schur
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Hom out of a projective cover counts composition factors

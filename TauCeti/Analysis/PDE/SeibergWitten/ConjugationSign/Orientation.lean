@@ -12,6 +12,8 @@ import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Analysis.Fredholm.Prod
 import TauCeti.Analysis.PDE.SeibergWitten.ConjugationSign.Transport
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import TauCeti.LinearAlgebra.Ray
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orientation from the split end, and its conjugation sign

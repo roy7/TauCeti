@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Isotopy
-public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Motion
+import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Isotopy
+import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Motion
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.Lift
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
+public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
+public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Fibre forms of mapping tori along a Hamiltonian isotopy of the monodromy

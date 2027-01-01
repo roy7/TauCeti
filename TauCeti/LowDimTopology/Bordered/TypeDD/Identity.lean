@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Chord
 public import TauCeti.LowDimTopology.Bordered.TypeDD
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The identity type `DD` bimodule of a pointed matched circle

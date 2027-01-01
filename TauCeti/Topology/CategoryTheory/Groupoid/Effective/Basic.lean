@@ -7,12 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Quotient
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.CategoryTheory.Etale
+import TauCeti.Topology.CategoryTheory.Etale
 public import TauCeti.Topology.CategoryTheory.FullSubcategory
-public import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
+import TauCeti.Topology.CategoryTheory.Functor.IsomorphismClasses
 public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
 import Mathlib.GroupTheory.Coset.Card
 import TauCeti.CategoryTheory.Groupoid.Basic
+import TauCeti.CategoryTheory.IsomorphismClasses
+public import Mathlib.CategoryTheory.Endomorphism
+public import Mathlib.CategoryTheory.IsomorphismClasses
+public import Mathlib.GroupTheory.QuotientGroup.Defs
 
 /-!
 # The ineffective kernel and effective quotient of an étale groupoid

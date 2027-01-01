@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.Indicator
+import TauCeti.MeasureTheory.Integral.MaximalFunction.Indicator
 public import TauCeti.MeasureTheory.Integral.UncenteredMaximalFunction
 -- The following are imported privately: they supply `ENNReal.le_mul_two_of_le_add_div_two`,
 -- `TauCeti.setLAverage_enorm_indicator_one`,

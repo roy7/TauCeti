@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Calculus.Morse.Gluing.Compactification
 import TauCeti.Analysis.Calculus.Morse.Gluing.Bott
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import TauCeti.Analysis.Calculus.Morse.Gluing.Basic
 
 /-!
 # Smooth gluing through a split hyperbolic box

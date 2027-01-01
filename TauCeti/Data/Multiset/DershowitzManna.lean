@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Multiset.DershowitzManna
 public import Mathlib.Logic.Hydra
-public import TauCeti.Logic.Relation
+import TauCeti.Logic.Relation
 
 /-!
 # The Dershowitz–Manna extension of an arbitrary relation

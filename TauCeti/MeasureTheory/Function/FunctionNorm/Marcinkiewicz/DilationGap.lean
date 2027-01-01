@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Convex.DilationGap
 public import TauCeti.Analysis.Normed.Module.Dual.Grothendieck.Basic
-public import TauCeti.MeasureTheory.Function.FunctionNorm.Marcinkiewicz.GaugeLimits
+import TauCeti.MeasureTheory.Function.FunctionNorm.Marcinkiewicz.GaugeLimits
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.Analysis.Convex.Monotone
 import TauCeti.Analysis.LocallyConvex.Mazur
@@ -18,6 +18,8 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Tsum
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import Mathlib.Data.Int.Log
 import Mathlib.Order.SuccPred.IntervalSucc
+public import TauCeti.MeasureTheory.Function.FunctionNorm.Marcinkiewicz.Basic
+public import TauCeti.Analysis.Normed.Order.DualOrderContinuity
 
 /-!
 # The uniform dilation gap forced by order continuity of the dual norm

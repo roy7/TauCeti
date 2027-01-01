@@ -18,6 +18,8 @@ import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The archimedean Weil groups

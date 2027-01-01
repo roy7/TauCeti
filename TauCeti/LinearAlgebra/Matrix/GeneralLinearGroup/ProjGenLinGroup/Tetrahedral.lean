@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.KleinFour
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.KleinFour
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.GeomSum
 import TauCeti.GroupTheory.TriangleGroup.Polyhedral
@@ -14,6 +14,9 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NormalForm
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.RingTheory.RootsOfUnity.PrimeOrder
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InvariantLine
+public import Mathlib.GroupTheory.SpecificGroups.KleinFour
 
 /-!
 # Determinant kernels with a line, and the tetrahedral exception

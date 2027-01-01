@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.LinearAlgebra.Quotient.Defs
 
 /-!
 # Exact sequences of quotient modules

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisGroups.Certificate.Evidence
-public import TauCeti.FieldTheory.GaloisGroups.Quintic
+import TauCeti.FieldTheory.GaloisGroups.Quintic
+public import TauCeti.FieldTheory.GaloisGroups.Label
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A generic symmetric quintic from two factorizations

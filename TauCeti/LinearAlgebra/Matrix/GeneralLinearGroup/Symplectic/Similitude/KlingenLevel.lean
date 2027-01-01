@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LineHyperplane.Transfer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LineHyperplane.Transfer
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.CongruenceLevel
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.LineCongruence
 public import Mathlib.GroupTheory.Index
@@ -18,6 +18,7 @@ import TauCeti.NumberTheory.Padics.RingHoms
 -- embedding of the diagonal matrices used to lift a unit of `K` to an element of the Klingen level.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Levi
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.LineHyperplane
 
 /-!
 # The Klingen level subgroups `Π(f) ⊇ Π⁺(f)` of the symplectic similitude group

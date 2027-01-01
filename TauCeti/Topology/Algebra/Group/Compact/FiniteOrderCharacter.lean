@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Units
-public import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Topology.Algebra.Group.LocallyConstant
 public import Mathlib.Topology.Algebra.Group.CompactOpen
 public import Mathlib.Topology.ContinuousMap.Algebra
 public import Mathlib.Topology.ContinuousMap.LocallyConstant
@@ -14,6 +14,8 @@ public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.ContinuousMap.LocallyConstant
 import TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
+import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Finite-order characters of compact abelian groups

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Probability.Concentration.Poincare.Herbst
+import TauCeti.Probability.Concentration.Poincare.Herbst
 public import TauCeti.Probability.RandomMatrix.Wigner.Basic
 import TauCeti.Analysis.Matrix.HoffmanWielandt
 import TauCeti.Probability.Concentration.Poincare.Tensorization
 import TauCeti.Probability.Concentration.SubgaussianTail
+public import TauCeti.Probability.Concentration.Poincare.LogSobolev
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Concentration of Wigner linear spectral statistics

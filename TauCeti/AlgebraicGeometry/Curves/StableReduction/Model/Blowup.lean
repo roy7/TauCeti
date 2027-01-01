@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.Blowup.Flat
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Isomorphism
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
+public import TauCeti.AlgebraicGeometry.Blowup.UniversalProperty
+import TauCeti.AlgebraicGeometry.Blowup.Restriction
+public import TauCeti.AlgebraicGeometry.RelativeProj.Proper
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Blowing up a model in a centre of its special fibre

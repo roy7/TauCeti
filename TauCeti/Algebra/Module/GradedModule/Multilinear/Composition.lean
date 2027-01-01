@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
 public import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.LinearAlgebra.Graded.Multilinear
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Signed substitution of dependent graded multilinear maps

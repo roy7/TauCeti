@@ -6,6 +6,26 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Uniform
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Huber.Completion.Uniform
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.UniformSpace.Completion.Basic
+import TauCeti.Topology.UniformSpace.Separation
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Topology.Algebra.Group.DenseRange
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Checks for the uniform completed tensor product

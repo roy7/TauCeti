@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.GaussGreen
-public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Ball
+import TauCeti.Analysis.BoundedVariation.GaussGreen
+import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Ball
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.BoundedVariation.Ball
 import TauCeti.Analysis.BoundedVariation.Convex
@@ -15,6 +15,10 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.NormRpow
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Checks for the Gauss–Green formula on the reduced boundary

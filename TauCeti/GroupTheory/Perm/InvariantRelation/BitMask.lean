@@ -8,9 +8,11 @@ module
 public import TauCeti.Data.Nat.Bit.DeltaSwap
 public import TauCeti.Data.Nat.Bit.Indices.Below
 public import TauCeti.Data.Nat.Bit.Planes
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
 import Mathlib.Data.Set.Card
 import TauCeti.GroupTheory.GroupAction.Closure
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Group.Subgroup.Lattice
 
 /-!
 # Relations on `Fin n` kept as bit masks

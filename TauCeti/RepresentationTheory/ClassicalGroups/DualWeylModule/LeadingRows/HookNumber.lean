@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LeadingRows.Poly
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.JetInverse
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.LeadingRows.Poly
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Poly
 
 /-!
 # Hook numbers of leading-row fillings

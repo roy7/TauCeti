@@ -10,6 +10,11 @@ public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 import TauCeti.RingTheory.Derivation.BaseChange
 import TauCeti.RingTheory.Derivation.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # A connection as a derivation of the coordinate ring of the trivial torsor

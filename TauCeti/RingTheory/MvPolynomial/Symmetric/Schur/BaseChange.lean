@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
 public import Mathlib.LinearAlgebra.TensorProduct.Basis
 public import Mathlib.RingTheory.TensorProduct.MvPolynomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Scalar extension of homogeneous symmetric polynomials

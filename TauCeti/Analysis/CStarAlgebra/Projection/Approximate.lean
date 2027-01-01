@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RoundProjection
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RoundProjection
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import Mathlib.Analysis.CStarAlgebra.Unitization
 import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Algebra.Star.PartialIsometry
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.InvSqrtOneSub
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Projections from approximate data

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.PrincipalParts.Basic
-public import TauCeti.NumberTheory.ModularForms.VectorValued.Slash
+import TauCeti.NumberTheory.ModularForms.VectorValued.Slash
 public import TauCeti.NumberTheory.ModularForms.WeakForm.LevelOne
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Polynomial action on vector-valued weak modular forms

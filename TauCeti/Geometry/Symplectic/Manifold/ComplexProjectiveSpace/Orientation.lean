@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic orientation of the Fubini–Study form

@@ -20,6 +20,7 @@ import TauCeti.Analysis.MellinTransform.Continued
 import TauCeti.Analysis.MellinTransform.Series
 import TauCeti.Analysis.PSeries.Shifted
 import TauCeti.Analysis.SpecialFunctions.Exp.LatticeSum
+import TauCeti.Analysis.MellinTransform
 
 /-!
 # Müntz's formula

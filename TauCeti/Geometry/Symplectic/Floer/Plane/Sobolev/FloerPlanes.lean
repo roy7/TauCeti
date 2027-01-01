@@ -9,7 +9,7 @@ public import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.LocalEstimate
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.PrescribedAction
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Sobolev.Conformal.CauchyRiemann.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.SobolevConvergence
@@ -17,6 +17,7 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.End.Data
 import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Height
 import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 
 /-!
 # The linearized operator along a Floer plane

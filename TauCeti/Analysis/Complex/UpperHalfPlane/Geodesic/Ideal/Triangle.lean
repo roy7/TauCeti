@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.InfDist
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.InfDist
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.ImaginaryAxisProjection
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 
 /-!
 # A sharp ideal triangle bound

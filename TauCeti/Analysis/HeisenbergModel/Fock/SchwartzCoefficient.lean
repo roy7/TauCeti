@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.STFT.Schwartz
+import TauCeti.Analysis.Fourier.STFT.Schwartz
 public import TauCeti.Analysis.HeisenbergModel.Fock.SegalBargmann
 import TauCeti.Analysis.Fourier.FourierCharDeriv
 import TauCeti.Analysis.Fourier.STFT.SchroedingerSchwartz
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coefficients of Schwartz functions in the Schrödinger model of the Fock datum

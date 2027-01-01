@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.LogDeriv
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import TauCeti.Analysis.Calculus.LogDeriv
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # The regular part of the principal logarithmic derivative

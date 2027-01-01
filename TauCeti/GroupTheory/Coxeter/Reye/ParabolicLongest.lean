@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Geometric.ParabolicLongest
+import TauCeti.GroupTheory.Coxeter.Geometric.ParabolicLongest
 public import TauCeti.GroupTheory.Coxeter.Reye.ModTwo
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The longest elements of the E₈ and E₇ parabolic subgroups of T246

@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.Lie.Abelian
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.OfEnd
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.PDeriv
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.RingTheory.Derivation.Basic
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The symmetric algebra of a Lie module and its invariants

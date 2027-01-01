@@ -11,6 +11,11 @@ import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Topology of the flag-lowering and position subgroups

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Topology
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # The point topology on the upper triangular subgroup of `GLₙ`

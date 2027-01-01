@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Pseudostandard
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Kernel
+import TauCeti.Order.OfLT
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Pseudostandards and simple quotients of standard kernels

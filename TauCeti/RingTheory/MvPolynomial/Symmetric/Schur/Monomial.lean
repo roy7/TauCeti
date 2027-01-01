@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Choose.Multinomial
-public import TauCeti.Algebra.MvPolynomial.Monomial
-public import TauCeti.Algebra.MvPolynomial.Rename
-public import TauCeti.Data.Finsupp.Multiset
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
+import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.Algebra.MvPolynomial.Rename
+import TauCeti.Data.Finsupp.Multiset
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Symmetric
 import TauCeti.Algebra.BigOperators.Finset.Erase
 import TauCeti.Data.Finsupp.Values
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.Data.Nat.Choose.Multinomial
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 
 /-!
 # The monomial expansion of a Schur polynomial

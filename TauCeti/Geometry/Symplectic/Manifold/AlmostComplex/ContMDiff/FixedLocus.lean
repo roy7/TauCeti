@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.FixedLocus
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.Topology
 import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Baire.CompleteMetrizable
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Almost complex structures with prescribed values on a set

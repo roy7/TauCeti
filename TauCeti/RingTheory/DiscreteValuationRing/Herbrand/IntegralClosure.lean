@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.Basic
-public import TauCeti.RingTheory.LocalRing.Herbrand.IntegralClosure
+import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.Basic
+import TauCeti.RingTheory.LocalRing.Herbrand.IntegralClosure
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.RingTheory.IntegralClosure.Action.Basic
 import TauCeti.RingTheory.IntegralClosure.Action.EmbeddingSubgroup
+public import TauCeti.RingTheory.LocalRing.Herbrand.Jump
+public import TauCeti.RingTheory.IntegralClosure.FixedField
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Herbrand functions and upper numbering in Galois field towers of DVRs

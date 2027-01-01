@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Pairing
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
 import TauCeti.AlgebraicGeometry.Modules.Tensor.Multiplication

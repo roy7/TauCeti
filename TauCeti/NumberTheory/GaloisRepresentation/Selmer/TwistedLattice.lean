@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Cyclotomic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Cyclotomic
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.CoeffRing
 public import TauCeti.RepresentationTheory.Matrix.Lattice.Basic
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
+public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Twisted lattices

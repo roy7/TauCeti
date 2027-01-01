@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 -- `commutatorSet`, `upperLeftSection` and the local-ring commutator width are applied below.
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Commutator
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Commutator
 -- `TauCeti.firstCongruenceSubgroup` occurs in a statement below.
 public import TauCeti.NumberTheory.Padics.SpecialLinearGroup.FirstCongruence
 -- Non-public: `Matrix.SpecialLinearGroup.toGL_map`, in one proof only.
@@ -17,6 +17,9 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.FieldCardTwo
 -- Non-public: `TauCeti.commutatorSet_pow_subset_commutator`, in one proof only.
 import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The commutator subgroup of `GL₂(ℤ_ℓ)`

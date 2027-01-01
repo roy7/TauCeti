@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.Basic
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The standard representation of the generated short-root type-G2 subgroup

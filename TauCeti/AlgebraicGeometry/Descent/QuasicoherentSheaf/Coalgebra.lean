@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monad.Adjunction
-public import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+public import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Descent data of quasi-coherent modules as coalgebras

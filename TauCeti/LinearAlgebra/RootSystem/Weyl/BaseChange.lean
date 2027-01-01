@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Pi
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Comparison
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Comparison
 
 /-!
 # Weyl groups under entrywise base change

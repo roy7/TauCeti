@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.PartitionEntropy.Code
-public import TauCeti.MeasureTheory.MeasurableSpace.Sigma
+import TauCeti.InformationTheory.PartitionEntropy.Code
+import TauCeti.MeasureTheory.MeasurableSpace.Sigma
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Algebra.Order.Floor.Ring
+public import TauCeti.InformationTheory.PartitionEntropy
 
 /-!
 # Finite labels at each mesh depth

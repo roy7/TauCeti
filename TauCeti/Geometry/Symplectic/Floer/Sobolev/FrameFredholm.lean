@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
 import TauCeti.Analysis.Sobolev.Cylinder.Frame
 import TauCeti.Analysis.Sobolev.Cylinder.Parametrix
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.UnitaryFrame
@@ -16,6 +16,10 @@ import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 
 /-!
 # The linearized Floer operator in unitary frames: every compatible structure

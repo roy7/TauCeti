@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.LinearAlgebra.FixedSubmodule
-public import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Semigroups.Orbit.Continuity
+public import TauCeti.Analysis.Semigroups.Generator.Basic
 
 /-!
 # The fixed vectors of a semigroup and the kernel of its generator

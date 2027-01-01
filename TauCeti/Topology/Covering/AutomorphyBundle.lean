@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.AutomorphyFactor.Basic
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 public import TauCeti.Topology.Covering.DeckChange
-public import TauCeti.Topology.FiberBundle.Trivialization
-public import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.Homeomorph.Quotient
 public import TauCeti.Topology.VectorBundle.FiniteRank.Basic
 import TauCeti.Topology.VectorBundle.Core.Basic
 import TauCeti.Topology.VectorBundle.Core.Congr
 import TauCeti.Algebra.Module.ZLattice.Family.LinearAction
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # Topological vector bundles attached to automorphy factors

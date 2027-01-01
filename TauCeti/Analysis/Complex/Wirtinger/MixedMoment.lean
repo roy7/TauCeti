@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.NewtonIdentities
-public import TauCeti.MeasureTheory.Measure.NewtonMoments
-public import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+import TauCeti.Analysis.Complex.Wirtinger.NewtonIdentities
+import TauCeti.MeasureTheory.Measure.NewtonMoments
+import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The remainder of the equation of the Newton coefficients in `Lᵖ`

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.Local.FirstOrder
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Sobolev.Local.Examples
 import TauCeti.Analysis.Sobolev.Local.W1p
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The logarithm of the norm in two dimensions

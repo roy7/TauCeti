@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
 import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.Topology.Algebra.ValuativeRel.ContinuousRingHom
 import Mathlib.Topology.Homeomorph.Lemmas
 import TauCeti.RingTheory.AdicCompletion.Principal
+public import TauCeti.NumberTheory.LocalField.Padic
 
 /-!
 # p-adic completeness and coordinates on integer-ring ideals

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Complex.Sector.RealPart
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Two-sided complex exponential decay

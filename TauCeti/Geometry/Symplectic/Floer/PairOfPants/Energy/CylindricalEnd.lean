@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
 import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Pairs of pants with convergent end actions have finite energy

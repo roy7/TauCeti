@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.ExactStructure
+import TauCeti.CategoryTheory.Limits.Shapes.Kernels
 
 /-!
 # Conflations along admissible base change, and the Noether conflation

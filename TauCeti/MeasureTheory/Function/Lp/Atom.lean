@@ -8,9 +8,9 @@ module
 public import Mathlib.MeasureTheory.Function.Holder
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import TauCeti.MeasureTheory.Function.Holder
-public import TauCeti.MeasureTheory.Function.Lp.Indicator
+import TauCeti.MeasureTheory.Function.Lp.Indicator
 public import TauCeti.MeasureTheory.Function.Lp.VanishingOn
-public import TauCeti.MeasureTheory.Measure.Atom
+import TauCeti.MeasureTheory.Measure.Atom
 import Mathlib.MeasureTheory.Function.LpSpace.CompleteOfCompleteLp
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import TauCeti.MeasureTheory.Function.Lp.BochnerDual
@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Function.Lp.InfiniteSum
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteSupport
 import TauCeti.MeasureTheory.Integral.Lebesgue.Indicator
 import TauCeti.Topology.Algebra.InfiniteSum.Basic
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Bochner spaces over atoms

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.DirectSum
-public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Lift
+import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Lift
+public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Functor
 
 /-!
 # Tensor products distribute over direct sums of DG bimodules

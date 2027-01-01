@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.GroupWithZero.Action.Regular
 public import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
-public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
 import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Maximal isotropic subspaces of a quadratic space

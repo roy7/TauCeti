@@ -5,7 +5,7 @@ Authors: Jon Crall, Claude Fable 5
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.QuadraticForm.TwoVector
+import TauCeti.Analysis.InnerProductSpace.QuadraticForm.TwoVector
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 import Mathlib.Analysis.InnerProductSpace.Semisimple

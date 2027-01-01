@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Roth.IndexEstimate
+import TauCeti.NumberTheory.DiophantineApproximation.Roth.IndexEstimate
 public import TauCeti.NumberTheory.Height.Block.Dehomogenize
-public import TauCeti.RingTheory.MvPolynomial.FormIndex.Dehomogenize
-public import TauCeti.RingTheory.MvPolynomial.FormIndex.Specialization
+import TauCeti.RingTheory.MvPolynomial.FormIndex.Dehomogenize
+import TauCeti.RingTheory.MvPolynomial.FormIndex.Specialization
 
 import TauCeti.NumberTheory.Height.Basic
+public import TauCeti.RingTheory.MvPolynomial.FormIndex.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The generalized Roth lemma for the index along linear forms

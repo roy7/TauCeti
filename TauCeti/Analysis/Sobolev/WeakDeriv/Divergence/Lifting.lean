@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.D1p0.Basic
 import TauCeti.Analysis.InnerProductSpace.WeakSolution
 import TauCeti.Analysis.Sobolev.FiniteMeasure
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Lifting the weak divergence in L²

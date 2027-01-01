@@ -9,7 +9,7 @@ public import Mathlib.Data.ZMod.Basic
 public import TauCeti.AlgebraicTopology.CyclicCategory.Factorization
 public import TauCeti.AlgebraicTopology.CyclicObject.Basic
 import Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty
-import TauCeti.AlgebraicTopology.CyclicCategory.Relations
+public import TauCeti.AlgebraicTopology.CyclicCategory.Relations
 
 /-!
 # The operator presentation of cyclic objects

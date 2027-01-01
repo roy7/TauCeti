@@ -17,6 +17,7 @@ import TauCeti.Analysis.BoundedVariation.SmoothApproximation
 import TauCeti.MeasureTheory.Measure.InterBall
 import TauCeti.MeasureTheory.OuterMeasure.SymmDiff
 import TauCeti.Order.Monotone.Splice
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Convergence of successive Steiner symmetrizations to a ball

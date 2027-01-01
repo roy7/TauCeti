@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
 public import TauCeti.Geometry.Symplectic.ConleyZehnder
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.Manifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.Manifold
 import TauCeti.Analysis.ODE.DysonSeries
 import TauCeti.Analysis.SpecialFunctions.Exponential.BilinForm
+import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Analysis.Normed.Algebra.Basic
 
 /-!
 # The Conley–Zehnder index of the constant orbits of a small Hamiltonian on a manifold

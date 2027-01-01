@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.ExtendCoefficients.Basic
-public import TauCeti.NumberTheory.Padics.Measure.MahlerDuality
+import TauCeti.NumberTheory.Padics.Measure.MahlerDuality
 public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 import TauCeti.NumberTheory.Padics.Measure.Dirac
 import TauCeti.Topology.Algebra.Module.AutomaticContinuity
+import TauCeti.NumberTheory.Padics.Measure.CoefficientRestriction
+public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
+public import TauCeti.NumberTheory.Padics.Basic
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integral measures on `ℤ_p` and the dual unit ball

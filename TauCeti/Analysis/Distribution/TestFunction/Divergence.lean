@@ -7,14 +7,15 @@ module
 
 public import TauCeti.Analysis.Distribution.TestFunction.Translation
 public import TauCeti.Topology.Algebra.Module.Trace
-public import TauCeti.Analysis.Calculus.FDeriv.Smul
+import TauCeti.Analysis.Calculus.FDeriv.Smul
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.InnerProductSpace.Trace
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 public import TauCeti.Analysis.Distribution.TestFunction.Prod
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+public import TauCeti.Analysis.Distribution.TestFunction.Basic
 
 /-!
 # The divergence of a test vector field

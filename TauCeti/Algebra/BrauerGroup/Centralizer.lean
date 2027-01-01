@@ -9,6 +9,8 @@ public import TauCeti.Algebra.BrauerGroup.BaseChange
 import TauCeti.Algebra.CentralSimple.Centralizer.Basic
 import TauCeti.Algebra.CentralSimple.Subfield
 import TauCeti.RingTheory.Semisimple.EndAlgebra
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The centralizer of a subfield represents the base change

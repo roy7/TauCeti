@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cohomology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.FinCochain
 
 import TauCeti.Data.Fin.PartialProd
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous inhomogeneous cochains with discrete coefficients in low degrees

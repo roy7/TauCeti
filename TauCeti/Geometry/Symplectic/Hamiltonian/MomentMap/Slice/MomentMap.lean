@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice
 import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Analysis.Calculus.Bilinear
+import TauCeti.Geometry.Symplectic.Manifold.Invariants
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The isotropy algebra on the symplectic slice and the slice moment map

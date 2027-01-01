@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Basic
 public import TauCeti.Topology.Algebra.Group.SmoothCharacter
 import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 
 /-!
 # The module of Haar measures with values in a ring

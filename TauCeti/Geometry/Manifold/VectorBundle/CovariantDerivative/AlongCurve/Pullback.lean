@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # The along-curve derivative of a pulled-back vector field

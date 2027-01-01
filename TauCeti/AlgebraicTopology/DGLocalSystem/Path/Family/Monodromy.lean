@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Monodromy
-public import TauCeti.AlgebraicTopology.DGLocalSystem.PullbackHomology
+import TauCeti.AlgebraicTopology.DGLocalSystem.PullbackHomology
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The monodromy of the pullback of a DG local system along a map moving the basepoint

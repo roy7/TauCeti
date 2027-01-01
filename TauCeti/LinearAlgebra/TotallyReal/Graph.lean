@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 public import TauCeti.LinearAlgebra.TotallyReal.Basic
 import Mathlib.Tactic.Module
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The conjugate graph of a real-linear map

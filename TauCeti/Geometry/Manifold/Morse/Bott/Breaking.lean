@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Flow
 import Mathlib.Topology.Sequences
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Breaking of Morse–Bott trajectories at a critical point

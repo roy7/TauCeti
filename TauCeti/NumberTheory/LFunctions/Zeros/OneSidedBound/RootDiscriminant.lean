@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Parameters
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootDiscriminant
+import TauCeti.NumberTheory.NumberField.Cyclotomic.RootDiscriminant
 public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 import TauCeti.NumberTheory.NumberField.Cyclotomic.RootDiscr
 import TauCeti.NumberTheory.NumberField.Discriminant.RootDiscr
 import TauCeti.NumberTheory.NumberField.Quadratic.Model
+public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+public import TauCeti.Algebra.Order.Ring.Square
 
 /-!
 # The root discriminant bound for the cyclotomic tower

@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Caccioppoli.Power
-public import TauCeti.Analysis.Sobolev.W1p.ChainRule
-public import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
+import TauCeti.Analysis.PDE.Caccioppoli.Power
+import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
 import Mathlib.Analysis.Convex.Integral
 import Mathlib.Analysis.Convex.Mul
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The logarithm of a positive weak supersolution

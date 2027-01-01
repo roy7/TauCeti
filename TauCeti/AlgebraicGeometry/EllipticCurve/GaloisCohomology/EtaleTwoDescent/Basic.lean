@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Restriction
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Restriction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.TwoDescent
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.LocalCondition
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.XSubT
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.XSubT
 public import TauCeti.RingTheory.AdjoinRoot.Factors
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.EmbeddingIndependence
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Extension
@@ -16,6 +16,9 @@ import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.GroupTheory.FiniteAbelian.ElementProduct
 import TauCeti.RepresentationTheory.Homological.ContCohomology.ProjectionFormula
+import TauCeti.Algebra.Algebra.NatCast
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The cohomological and étale-algebra `2`-descent maps

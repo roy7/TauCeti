@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.SolutionGradientBound
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.RefinedAntiSelfDual
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.SolutionGradientBound
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.RefinedAntiSelfDual
 public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Basic
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Curvature
@@ -15,6 +15,14 @@ import TauCeti.Geometry.Manifold.Riemannian.Codifferential.AlmostKahler
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Lipschitz
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.ClosedManifold
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.TwoFormEquations
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's Hermitian curvature theorem for solutions on a closed symplectic four-manifold

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.Orientation.Basis
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # Moving the last basis vector to the front with a sign flip

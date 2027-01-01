@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.FixingSubgroup
-public import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import TauCeti.Geometry.Manifold.Instances.OnePoint.FixingSubgroup
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Complex.RemovableSingularity
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import TauCeti.Analysis.Calculus.Deriv.Inverse
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Biholomorphisms of the Riemann sphere are Möbius transformations

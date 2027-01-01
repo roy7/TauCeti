@@ -6,14 +6,17 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.ChiSquared.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
-public import TauCeti.Probability.Moments.Pi
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Moments.Pi
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.PolynomialMemLp
 import TauCeti.Probability.Distributions.Gaussian.Transforms
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import TauCeti.Probability.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Squares of Gaussian variables

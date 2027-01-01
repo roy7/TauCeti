@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.ModifiedForm.Basic
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.DividedPowerCommutation
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Weight.DividedPower
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of divided powers in the modified form

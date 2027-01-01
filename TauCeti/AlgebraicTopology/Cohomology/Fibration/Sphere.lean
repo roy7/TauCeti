@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
+import TauCeti.AlgebraicTopology.Singular.Fibration.Cohomology
 public import TauCeti.AlgebraicTopology.Singular.Fibration.Sphere.Basic
+import TauCeti.Algebra.Homology.SpectralObject.Edge
 
 /-!
 # The cohomological Serre spectral sequence of a fibration over a sphere

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
-public import TauCeti.RingTheory.DeltaRing.Log.MonoidFrobenius
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import TauCeti.RingTheory.DeltaRing.Log.MonoidFrobenius
 import TauCeti.RingTheory.WittVector.Truncated.Units
+public import TauCeti.RingTheory.DeltaRing.Log.Basic
+public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 
 /-!
 # Extending `δ_log` to the group completion

@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.CauchyRiemann
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.CauchyRiemann
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The zero count for the kernel of a real Cauchy–Riemann operator on a line bundle

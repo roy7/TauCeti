@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DeRham.ComplexCoefficients
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative
 public import TauCeti.Topology.Algebra.Module.Alternating.Complex
+import TauCeti.Geometry.Manifold.DifferentialForm.Complexification
 
 /-!
 # Complex-valued forms as sections of the complexified form bundles

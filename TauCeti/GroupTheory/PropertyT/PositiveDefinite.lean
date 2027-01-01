@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.PropertyT.KazhdanPair
-public import TauCeti.RepresentationTheory.Continuous.Unitary.PositiveDefinite
+import TauCeti.GroupTheory.PropertyT.KazhdanPair
+import TauCeti.RepresentationTheory.Continuous.Unitary.PositiveDefinite
 import TauCeti.Analysis.InnerProductSpace.UnitVector
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.RepresentationTheory.Continuous.Unitary.OrbitConvexHull
+public import TauCeti.GroupTheory.PropertyT.Basic
+import TauCeti.RepresentationTheory.Continuous.Invariants
 
 /-!
 # Relative property (T) through positive-definite functions

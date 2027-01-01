@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Order.Ring.Defs
 public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basis
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
 public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 import Mathlib.Data.Nat.Factorial.BigOperators

@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.MvPolynomial.Basic
 
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.RingTheory.FiniteType.ULift
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # The topology on points of a scheme locally of finite type

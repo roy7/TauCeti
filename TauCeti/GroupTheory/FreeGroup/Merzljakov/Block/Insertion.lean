@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.FreeGroup.Merzljakov.Word
 import TauCeti.GroupTheory.FreeGroup.Basic
+import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.Data.List.Infix
 
 /-!
 # Inserting a letter into the blocks of a word

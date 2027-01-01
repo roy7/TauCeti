@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Cohomology.Map
+import TauCeti.GroupTheory.GroupExtension.Cohomology.Map
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.CentralIsogeny
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.SchurMultiplier
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.SchurMultiplier
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Basic
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.SchurMultiplier
 
 /-!
 # The lifting obstruction through `G_D` in the Schur multiplier

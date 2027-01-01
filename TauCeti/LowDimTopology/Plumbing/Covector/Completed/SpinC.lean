@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.SquareZero
 public import TauCeti.LowDimTopology.Plumbing.Covector.Completed
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The completed lattice complex splits over the spin^c structures

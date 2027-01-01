@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Basic
 public import TauCeti.LinearAlgebra.Matrix.Triangular
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Upper-unitriangular automorphisms of the type-G₂ cross product

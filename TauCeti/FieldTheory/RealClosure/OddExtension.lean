@@ -5,13 +5,14 @@ Authors: Kim Morrison
 -/
 module
 
-public import TauCeti.FieldTheory.RealClosure.PolynomialCone
-public import TauCeti.Algebra.Polynomial.OddDegreeFactor
+import TauCeti.FieldTheory.RealClosure.PolynomialCone
+import TauCeti.Algebra.Polynomial.OddDegreeFactor
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.RingTheory.AdjoinRoot
 import Mathlib.Algebra.Group.Subgroup.Even
 import Mathlib.FieldTheory.PrimitiveElement
 import TauCeti.RingTheory.CompositionSeries.Finrank
+public import TauCeti.FieldTheory.RealClosure.OrderExtension
 
 /-! # Extending an ordering across odd-degree algebraic adjunctions
 

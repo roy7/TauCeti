@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.LevyProcesses.Generator
-public import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation
+import TauCeti.Probability.Process.SkorokhodSpace.MartingaleApproximation
 import TauCeti.Analysis.Calculus.MeanValue.SecondDerivative
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
@@ -15,6 +15,8 @@ import TauCeti.Probability.LevyProcesses.CadlagLaw
 import TauCeti.Probability.LevyProcesses.Dynkin
 import TauCeti.Probability.Martingale.LpLimit
 import TauCeti.Probability.Process.Progressive
+public import TauCeti.Probability.Process.MartingaleApproximation
+public import TauCeti.Probability.Process.SkorokhodSpace.Basic
 
 /-!
 # Examples for Dynkin's martingales of a Lévy process

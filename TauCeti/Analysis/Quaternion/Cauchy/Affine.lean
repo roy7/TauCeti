@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Quaternion.AffineFace
 public import TauCeti.Analysis.Quaternion.Fueter
 import Mathlib.Analysis.Calculus.FDeriv.Mul
+import TauCeti.Analysis.Normed.Operator.Mul
 
 /-!
 # Quaternionic Cauchy theorems on affine parallelepipeds

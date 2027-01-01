@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
-public import TauCeti.Analysis.Matrix.Rpow
+import TauCeti.Analysis.Matrix.Rpow
 public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
 

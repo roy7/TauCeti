@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.Current.Mass
 import TauCeti.AlgebraicTopology.Singular.Lipschitz.ManifoldChartCurrent.Area
 import TauCeti.AlgebraicTopology.Singular.Lipschitz.Volume.Subdivision
 import TauCeti.Data.Finsupp.Order
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Mass of the current of a Lipschitz chain

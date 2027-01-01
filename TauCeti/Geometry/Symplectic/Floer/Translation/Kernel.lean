@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation
+import TauCeti.Geometry.Symplectic.Floer.UniqueContinuation
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Infinitesimal translations of Floer solutions and the zeros of `∂ₛu`

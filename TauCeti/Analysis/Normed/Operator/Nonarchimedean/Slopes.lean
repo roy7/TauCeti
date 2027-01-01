@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.PrModule
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Splitting
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.PrModule
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Splitting
 public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
-public import TauCeti.NumberTheory.NewtonPolygon.Zeros
+import TauCeti.NumberTheory.NewtonPolygon.Zeros
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
 import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+import TauCeti.NumberTheory.NewtonPolygon.Entire
+import TauCeti.NumberTheory.NewtonPolygon.GaussNorm
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Slopes of the Fredholm series of a compact operator

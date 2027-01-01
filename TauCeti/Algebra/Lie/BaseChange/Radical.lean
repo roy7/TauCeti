@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Algebra.CharP.Algebra
 public import Mathlib.Algebra.Lie.CartanCriterion
-public import TauCeti.Algebra.Lie.Killing.BaseChange
-public import TauCeti.Algebra.Lie.BaseChange.Quotient
-public import TauCeti.Algebra.Lie.BaseChange.Range
+import TauCeti.Algebra.Lie.Killing.BaseChange
+import TauCeti.Algebra.Lie.BaseChange.Quotient
+import TauCeti.Algebra.Lie.BaseChange.Range
 public import TauCeti.Algebra.Lie.Nilradical
-public import TauCeti.Algebra.Lie.Solvable.Basic
+import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.Algebra.Lie.BaseChange.Span
 import TauCeti.Algebra.TensorProduct.BaseChange
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Solvability, nilpotency and semisimplicity under extension of scalars

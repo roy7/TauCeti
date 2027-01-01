@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 
 /-!
 # Base change of faithful comodules

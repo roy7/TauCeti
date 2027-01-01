@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Hierarchy.NormalForm.Boolean
+import TauCeti.Computability.Hierarchy.NormalForm.Boolean
 public import TauCeti.Computability.Hierarchy.NormalForm.Prefix.BoundedQuantifier
-public import TauCeti.Computability.Hierarchy.NormalForm.Substitution
+import TauCeti.Computability.Hierarchy.NormalForm.Substitution
 import Mathlib.Computability.Primrec.List
 import TauCeti.Data.List.OfFn
 import TauCeti.Data.PFun.Basic
+public import TauCeti.Computability.Hierarchy.NormalForm.Basic
+import Mathlib.Order.SuccPred.Nat
 
 /-!
 # Effective bounded quantifiers on arithmetical normal-form codes

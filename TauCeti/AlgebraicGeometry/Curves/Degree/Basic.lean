@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
-public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Pullback.FieldValued
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree on smooth proper curves

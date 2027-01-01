@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Excess.CountBound
-public import TauCeti.Probability.Renewal.InfiniteMean
+import TauCeti.Probability.Renewal.Excess.CountBound
+import TauCeti.Probability.Renewal.InfiniteMean
 import TauCeti.Analysis.SpecificLimits.LatticeIncrements
 import TauCeti.MeasureTheory.Integral.Lebesgue.Support
 import TauCeti.Probability.Independence.Basic
+public import TauCeti.Probability.Renewal.Excess.Basic
 
 /-!
 # Excess escape from vanishing renewal increments and infinite mean

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.Process.SkorokhodSpace.FiniteDimensional
-public import TauCeti.Probability.Process.SkorokhodSpace.Extrema
+import TauCeti.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.Probability.Process.SkorokhodSpace.Concat
+public import TauCeti.Probability.Process.SkorokhodSpace.MaxJump
+public import TauCeti.Probability.Process.SkorokhodSpace.RunningSup
 
 /-!
 # Checks: running suprema and largest jumps of càdlàg paths

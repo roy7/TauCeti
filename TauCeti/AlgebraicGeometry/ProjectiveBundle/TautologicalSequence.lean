@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.ProjectiveBundle.TautologicalLine
 import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.RankTwo
 import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.ShortExact
 import TauCeti.AlgebraicGeometry.VectorBundle.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The tautological sequences of a projective bundle

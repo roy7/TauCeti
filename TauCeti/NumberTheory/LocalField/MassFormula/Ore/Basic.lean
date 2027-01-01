@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
+import TauCeti.NumberTheory.LocalField.MassFormula.Eisenstein.Basic
 public import TauCeti.RingTheory.Polynomial.Eisenstein.Ore
 import Mathlib.FieldTheory.IsSepClosed
 import TauCeti.NumberTheory.LocalField.NatCastValuation
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
 
 /-!
 # Ore's realizability theorem for totally ramified extensions of local fields

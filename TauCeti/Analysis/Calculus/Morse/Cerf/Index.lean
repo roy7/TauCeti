@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Cerf
+import TauCeti.Analysis.Calculus.Morse.Cerf
 public import TauCeti.Analysis.Calculus.Morse.Index
-public import TauCeti.Analysis.Matrix.Hermitian.Signature.Crossing
+import TauCeti.Analysis.Matrix.Hermitian.Signature.Crossing
 -- Private: used only inside proofs.
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Morse indices near a birth–death point

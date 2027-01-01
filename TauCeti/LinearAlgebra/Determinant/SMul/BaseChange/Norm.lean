@@ -9,6 +9,7 @@ public import Mathlib.RingTheory.Norm.Transitivity
 public import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange
 public import TauCeti.RingTheory.TensorProduct.BaseChange.Algebra
 import TauCeti.RingTheory.TensorProduct.BaseChange.Norm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The determinant of a scalar action after base change, through a relative norm

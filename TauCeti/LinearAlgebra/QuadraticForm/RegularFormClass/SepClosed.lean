@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
 public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.Basic
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regular quadratic forms over separably closed fields

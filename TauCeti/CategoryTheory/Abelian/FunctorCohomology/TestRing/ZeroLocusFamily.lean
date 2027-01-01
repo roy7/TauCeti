@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.ZeroLocusFamily
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.TestRing.MayerVietoris
-public import TauCeti.CategoryTheory.ConcreteCategory.ChainInduction
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.TestRing.MayerVietoris
+import TauCeti.CategoryTheory.ConcreteCategory.ChainInduction
 public import Mathlib.CategoryTheory.Limits.Preorder
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.TestRing
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
 
 /-!
 # Cohomology of functors on rings over a family of zero loci

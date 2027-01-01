@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Induced
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Transpose
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Induced
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Transpose
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.LeadingMinor
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Character
+public import TauCeti.RepresentationTheory.ClassicalGroups.WeylDimension.Basic
 
 /-!
 # The modules induced to `GLₙ` from the lower triangular Borel subgroup

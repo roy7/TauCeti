@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
-public import TauCeti.LinearAlgebra.RootSystem.RootLength
+import TauCeti.LinearAlgebra.RootSystem.RootLength
 import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Classical
 import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.NonSimplyLaced
 

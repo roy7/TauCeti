@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.FiberFunctor
 public import TauCeti.CategoryTheory.Monoidal.CartanFamily
-public import TauCeti.RingTheory.Flat.Semisimple
+import TauCeti.RingTheory.Flat.Semisimple
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Simple
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Tensor.Generator
 import TauCeti.CategoryTheory.Tannaka.Connected
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finite type and connectedness from the irreducible comodules

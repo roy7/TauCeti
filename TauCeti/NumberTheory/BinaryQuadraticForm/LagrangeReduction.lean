@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Int.Interval
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
+import TauCeti.NumberTheory.BinaryQuadraticForm.Content
 import TauCeti.Algebra.Ring.Parity
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
 
 /-!
 # Lagrange reduction of binary quadratic forms of nonsquare discriminant

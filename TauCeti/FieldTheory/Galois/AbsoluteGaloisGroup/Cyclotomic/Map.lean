@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.FiniteExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.FiniteExtension
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
-public import TauCeti.FieldTheory.Galois.FixingSubgroupModel
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import TauCeti.FieldTheory.Galois.FixingSubgroupModel
 import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
 import TauCeti.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 
 /-!
 # Naturality of the cyclotomic character and of the cyclotomic orientation

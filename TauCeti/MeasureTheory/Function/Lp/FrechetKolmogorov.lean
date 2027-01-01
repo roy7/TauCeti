@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.BallAverage
+import TauCeti.MeasureTheory.Function.Lp.BallAverage
 public import Mathlib.MeasureTheory.Function.UnifTight
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 import Mathlib.MeasureTheory.Measure.TightNormed
 import TauCeti.Topology.ContinuousMap.Ascoli
 import TauCeti.MeasureTheory.Function.Lp.Translation
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Fréchet--Kolmogorov compactness criterion in `Lᵖ`

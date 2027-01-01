@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Supp
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.DeterminantCharacter
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.PrincipalLevel
 import TauCeti.NumberTheory.NumberField.FinitePlace.AbsNorm
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Hecke eigenforms on the definite unitary group of rank one

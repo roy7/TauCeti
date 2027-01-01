@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.ModelShell
+import TauCeti.Algebra.Module.ZLattice.ModelShell
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Eisenstein
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Eisenstein
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Basic
+public import TauCeti.Algebra.Module.ZLattice.RealModel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The theta series of E₈

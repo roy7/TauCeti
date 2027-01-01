@@ -5,14 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Energy
-public import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
-public import TauCeti.Analysis.Fredholm.LevelSet.Basic
-public import TauCeti.Analysis.ODE.EnergyEstimate.Index
+import TauCeti.Analysis.Calculus.Morse.Energy
+import TauCeti.Analysis.Calculus.Morse.SpectralSplitting
+import TauCeti.Analysis.Fredholm.LevelSet.Basic
+import TauCeti.Analysis.ODE.EnergyEstimate.Index
 public import TauCeti.Analysis.ODE.TrajectoryOperator.HalfLine
 public import TauCeti.Analysis.ODE.TrajectoryOperator.Section
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.Analysis.Calculus.Morse.MetricGradient.Fredholm
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.Calculus.Morse.Index
+public import TauCeti.Analysis.Calculus.Gradient
+public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The linearized operator along a gradient trajectory

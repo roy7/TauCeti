@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.GroupExtension.Pullback
-public import TauCeti.Topology.Algebra.GroupExtension.Profinite
+import TauCeti.Topology.Algebra.GroupExtension.Profinite
 import TauCeti.Topology.Algebra.GroupExtension.Splitting
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.ContinuousMonoidHom
+public import Mathlib.Topology.Separation.Hausdorff
 
 /-!
 # Comparing a compact group extension with a pullback

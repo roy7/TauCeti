@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Basic.Real.Basic
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
@@ -13,6 +13,11 @@ import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 import TauCeti.LinearAlgebra.ExteriorPower.Plucker.Determinantal
 import TauCeti.LinearAlgebra.Matrix.Gram.Determinant
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.LinearAlgebra.Matrix.Gram.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The determinantal measure on the bases of a real matrix

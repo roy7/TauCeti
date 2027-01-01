@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Descending invariant forms to quotient manifolds

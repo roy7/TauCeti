@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.CStarAlgebra.Hom
 
 /-!
 # Kadison's transitivity theorem

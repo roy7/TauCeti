@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.NatCastValuation
+import TauCeti.NumberTheory.LocalField.NatCastValuation
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Roots of unity in the algebraic closure of a local field

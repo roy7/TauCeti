@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import Mathlib.Analysis.ODE.Basic
-public import TauCeti.Analysis.Calculus.ContDiff.DifferentialEquation
+import TauCeti.Analysis.Calculus.ContDiff.DifferentialEquation
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.Deriv.Shift

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Division
+import TauCeti.NumberTheory.Padics.Division
 public import TauCeti.NumberTheory.Padics.Measure.Weight
 import TauCeti.NumberTheory.Padics.Measure.FiniteProjection
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Measures restricted to multiples of `p` and to the units

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 import TauCeti.QuantumGroups.QuantumInteger.Absorption
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Higher-order quantum Serre relations

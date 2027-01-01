@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Taylor
+import TauCeti.RingTheory.Polynomial.Cyclotomic.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Taylor
 
 import TauCeti.Algebra.Polynomial.Coeff.List
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Root values and Taylor coefficients of factorial series: reference values

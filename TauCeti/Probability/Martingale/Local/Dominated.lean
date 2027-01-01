@@ -10,6 +10,8 @@ public import Mathlib.Probability.Process.LocalProperty
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Probability.Martingale.ContinuousStopping
 import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.StoppedValue.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Dominated local martingales

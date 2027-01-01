@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.Data.SetLike.Fintype
 public import Mathlib.GroupTheory.Index
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 import Mathlib.Order.Atoms
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.WindingWeight.FiniteSum
+import TauCeti.Analysis.Green.WindingWeight.FiniteSum
 public import TauCeti.Analysis.Green.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Localization of planar Green fields

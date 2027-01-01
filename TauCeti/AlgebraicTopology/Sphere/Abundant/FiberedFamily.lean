@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology
 public import TauCeti.AlgebraicTopology.Sphere.Abundant.Basic
-public import TauCeti.AlgebraicTopology.Sphere.DoubleTangentCircle
+import TauCeti.AlgebraicTopology.Sphere.DoubleTangentCircle
 import TauCeti.AlgebraicTopology.Singular.Fibration.FiberInclusion
 import TauCeti.AlgebraicTopology.Singular.Sphere
 import TauCeti.AlgebraicTopology.Sphere.Puncture
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Quaternion.Basic
 import TauCeti.Geometry.Sphere.Quaternion
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 import TauCeti.Topology.MappingSpace.Fibration
+public import Mathlib.Analysis.Quaternion
 
 /-!
 # Fibered families of two-spheres

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Triangle.Convex
+import TauCeti.Analysis.Complex.UpperHalfPlane.Triangle.Convex
 
 import TauCeti.Data.Fin.Basic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Triangle
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Orientation
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Compact convex hyperbolic polygons

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
 public import Mathlib.FieldTheory.Perfect
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Frobenius automorphisms of perfect-valued Chevalley points

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomotopyEquiv
+import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomotopyEquiv
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BaseChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.PathComponent
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Additivity
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.PathComponent
+import TauCeti.AlgebraicTopology.Singular.Cubical.Additivity
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
 
 /-!
 # Brown's theorem with pulled-back coefficients

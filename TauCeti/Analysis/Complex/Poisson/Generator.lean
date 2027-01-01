@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.Fourier
+import TauCeti.Analysis.Complex.Poisson.Fourier
 import Mathlib.Analysis.Complex.ReImTopology
 import Mathlib.Analysis.Normed.Group.Tannery
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Fourier.AddCircle.RealPart
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import TauCeti.Analysis.Complex.Poisson.Dilation
 
 /-!
 # The Poisson generator on absolutely convergent Fourier series

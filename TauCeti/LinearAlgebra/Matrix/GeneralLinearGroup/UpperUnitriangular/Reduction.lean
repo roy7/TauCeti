@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Subgroup.TriangularCoordinates
+import TauCeti.GroupTheory.Subgroup.TriangularCoordinates
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Transvection
 
 /-!

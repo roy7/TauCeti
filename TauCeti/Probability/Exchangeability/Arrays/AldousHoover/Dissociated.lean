@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Basic
 public import TauCeti.Probability.Exchangeability.Arrays.Dissociated
 import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
 import TauCeti.Probability.Process.Array.AldousHoover.Frozen
+public import TauCeti.Probability.Process.Array.AldousHoover.Basic
 
 /-!
 # Global-free Aldous--Hoover codings are dissociated

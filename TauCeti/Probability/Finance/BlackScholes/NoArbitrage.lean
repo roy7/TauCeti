@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Probability.Finance.Arbitrage
 public import TauCeti.Probability.BrownianMotion.Geometric.Basic
-public import TauCeti.Probability.BrownianMotion.Girsanov
+import TauCeti.Probability.BrownianMotion.Girsanov
 
 /-!
 # No arbitrage with simple strategies in the Black–Scholes market

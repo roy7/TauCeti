@@ -7,6 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A1TwentyFour
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Table
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The table rows `A₁²⁴` and `A₂¹²` and their Golay glue words

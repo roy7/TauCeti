@@ -26,6 +26,7 @@ import TauCeti.NumberTheory.Padics.DyadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.SerreSigns -- for `TauCeti.isUnit_five_padicInt`
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # Dyadic forms without adjacent Jordan constituents of type I

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Norm
+import TauCeti.NumberTheory.Cyclotomic.PadicTower.Norm
 public import TauCeti.RingTheory.PowerSeries.Frobenius.Basis
 public import Mathlib.RingTheory.PowerSeries.Evaluation
 import Mathlib.Analysis.SpecificLimits.Normed
@@ -13,6 +13,9 @@ import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.MvPowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Weierstrass.AlgHom.Zeros
+public import TauCeti.NumberTheory.Cyclotomic.PadicTower.Reduction
+import TauCeti.NumberTheory.Padics.IntegralClosure
+import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Power series evaluation in the local cyclotomic tower

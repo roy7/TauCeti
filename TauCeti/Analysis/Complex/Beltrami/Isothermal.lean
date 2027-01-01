@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Beltrami.Chart
-public import TauCeti.Analysis.Holder.Rescaling
+import TauCeti.Analysis.Complex.Beltrami.Chart
+import TauCeti.Analysis.Holder.Rescaling
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import TauCeti.Topology.Algebra.Module.FiniteDimension
@@ -24,6 +24,11 @@ import TauCeti.Analysis.Complex.Beltrami.Transition
 import TauCeti.Analysis.Complex.Conformal.Moebius
 import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Complex.Beltrami.Linear
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isothermal charts for planar almost complex structures

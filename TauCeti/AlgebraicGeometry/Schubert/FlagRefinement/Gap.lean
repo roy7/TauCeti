@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Blocks
 public import TauCeti.AlgebraicGeometry.Schubert.FlagRefinement.Family
 public import TauCeti.Order.Shuffle
-import TauCeti.Logic.Equiv.Pi
+public import TauCeti.Logic.Equiv.Pi
 
 /-!
 # Filling a gap in an affine flag

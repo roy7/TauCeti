@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.TensorProduct.DirectLimit
-public import TauCeti.RingTheory.IntegralClosure.FilteredColimits
+import TauCeti.RingTheory.TensorProduct.DirectLimit
+import TauCeti.RingTheory.IntegralClosure.FilteredColimits
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
+public import Mathlib.Algebra.Colimit.DirectLimit
 
 /-!
 # Integrality of tensor products of algebra morphisms

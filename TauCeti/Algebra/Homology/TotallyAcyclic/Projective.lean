@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
 public import Mathlib.RingTheory.Finiteness.Projective
 import TauCeti.Algebra.Module.Projective.Complement
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Projective coefficients for complete resolutions

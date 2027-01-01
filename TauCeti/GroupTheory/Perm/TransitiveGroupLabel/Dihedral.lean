@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+public import Mathlib.GroupTheory.SpecificGroups.Dihedral
 
 /-!
 # The dihedral reference permutation groups in degrees four and five

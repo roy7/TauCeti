@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Statistics.Semiparametric.ScoreSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Least favourable submodels

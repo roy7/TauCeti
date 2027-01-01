@@ -5,12 +5,14 @@ Authors: Claude Code
 -/
 module
 
-public import TauCeti.Probability.Kernel.Matrix.Invariance
-public import TauCeti.Probability.MarkovChain.PoissonEquation.MeanSquareError
+import TauCeti.Probability.Kernel.Matrix.Invariance
+import TauCeti.Probability.MarkovChain.PoissonEquation.MeanSquareError
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 import TauCeti.Probability.MarkovChain.MarkovProperty
 import TauCeti.Probability.MarkovChain.PoissonEquation.Mixing
+public import TauCeti.Probability.Kernel.Matrix.Transition
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples: the mean-square error of ergodic averages after a burn-in

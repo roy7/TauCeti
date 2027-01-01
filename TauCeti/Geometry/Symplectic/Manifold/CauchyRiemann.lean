@@ -9,14 +9,15 @@ public import TauCeti.Analysis.Complex.Wirtinger.Basic
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Measure.AE
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
 public import TauCeti.Geometry.Symplectic.Manifold.Energy
-public import TauCeti.LinearAlgebra.Complex.LinearPart
+import TauCeti.LinearAlgebra.Complex.LinearPart
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Symplectic.JHolomorphic.Naturality
 import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann section of a map between almost complex manifolds

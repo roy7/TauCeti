@@ -9,7 +9,7 @@ public import TauCeti.GroupTheory.NormalSubgroup.Lattice
 public import Mathlib.Data.SetLike.Fintype
 public import Mathlib.GroupTheory.IsSubnormal
 public import Mathlib.Order.RelSeries
-public import TauCeti.GroupTheory.QuotientGroup.Subquotient
+import TauCeti.GroupTheory.QuotientGroup.Subquotient
 import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!

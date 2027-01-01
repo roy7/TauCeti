@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Module.Equiv.Basic
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RepresentationTheory.Rep.Basic
 public import TauCeti.Algebra.Group.Prod
-public import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Data.ZMod.MonoidHomEquiv
 import Mathlib.Tactic.Abel
 
 /-!

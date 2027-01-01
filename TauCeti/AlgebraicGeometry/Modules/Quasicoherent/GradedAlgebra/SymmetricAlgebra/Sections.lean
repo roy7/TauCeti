@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Sections
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Sections
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.DegreeOne
 public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Sections
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Sections
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
 -- Identify the homogeneous components and their multiplication in the comparison proofs.
 import all TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Basic
 import all TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Sections
@@ -21,6 +21,8 @@ import all TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import all TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Basic
 import all TauCeti.Algebra.Category.ModuleCat.Presheaf.SymmetricPower.Basic
 import all TauCeti.Algebra.Category.ModuleCat.SymmetricPower.Mul
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Maps
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Affine sections of graded symmetric algebras

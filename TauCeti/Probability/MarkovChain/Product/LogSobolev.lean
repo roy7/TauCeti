@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Entropy.Pi
+import TauCeti.MeasureTheory.Integral.Entropy.Pi
 public import TauCeti.Probability.MarkovChain.LogSobolev.Basic
 public import TauCeti.Probability.MarkovChain.Product.Coordinate.Kernel
+import TauCeti.MeasureTheory.Integral.Entropy.Finite.Basic
 
 /-!
 # Logarithmic Sobolev tensorization for coordinate updates

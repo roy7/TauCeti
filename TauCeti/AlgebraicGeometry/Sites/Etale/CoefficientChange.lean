@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
-public import TauCeti.CategoryTheory.Sites.ComposeAndSheafify
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.CategoryTheory.Sites.ComposeAndSheafify
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
 
 /-!
 # Change of coefficients for finite lisse étale sheaves

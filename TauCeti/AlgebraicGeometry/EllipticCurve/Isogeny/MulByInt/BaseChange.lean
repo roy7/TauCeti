@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
 -- Proof-only: `ωₙ` commutes with change of coefficients.
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Omega
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Multiplication by `n` under base change

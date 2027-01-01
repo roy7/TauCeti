@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import TauCeti.RingTheory.DedekindDomain.Circle
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.Topology.Homotopy.HomotopyClassGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Evaluating the coordinate ring of the real circle on the unit circle

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.BasisChange
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.BasisChange
 import TauCeti.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Complete
 import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Closed
 import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Orbit
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology
 
 /-!
 # The smooth vectors are complete

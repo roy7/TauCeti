@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.GenericTuple
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.GenericTuple
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InvariantWord.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InvariantWord.Points
 import TauCeti.Algebra.Algebra.Subalgebra.Matrix
@@ -17,6 +17,9 @@ import TauCeti.GroupTheory.SemidirectProduct.Coordinates
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MonoidHomConj
 import TauCeti.RepresentationTheory.Symmetric.TensorAction.TraceInvariants
 import TauCeti.RingTheory.PiTensorProduct.FiniteType
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Traces of words generate the invariant word algebra of the general linear group

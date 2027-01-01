@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.BlockSucc
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Weight
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Branching of weight representations of definite unitary groups

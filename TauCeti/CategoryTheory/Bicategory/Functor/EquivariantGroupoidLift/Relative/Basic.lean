@@ -9,8 +9,9 @@ public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Relative.Index
 public import TauCeti.CategoryTheory.Bicategory.Functor.Grothendieck
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete.Transport
-public import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomp
-public import TauCeti.CategoryTheory.Functor.TwoSquare
+import TauCeti.CategoryTheory.Bicategory.FunctorBicategory.Precomp
+import TauCeti.CategoryTheory.Functor.TwoSquare
+public import Mathlib.CategoryTheory.GuitartExact.VerticalComposition
 
 /-!
 # Relative equivariant lifts over a category of coefficients

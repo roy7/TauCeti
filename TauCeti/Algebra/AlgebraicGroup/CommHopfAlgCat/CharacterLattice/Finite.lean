@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Torsion
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Torsion
 import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Injective
 import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 import TauCeti.GroupTheory.FiniteAbelian.TorsionFree
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
+import TauCeti.Algebra.Bialgebra.GroupLike.Torsion
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 
 /-!
 # Finite generation of characters; the character lattice

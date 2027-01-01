@@ -5,8 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.IndependentSeries.LevyEquivalence
-public import TauCeti.Probability.IndependentSeries.TightConvergence
+import TauCeti.Probability.IndependentSeries.LevyEquivalence
+import TauCeti.Probability.IndependentSeries.TightConvergence
+public import TauCeti.Probability.IndependentSeries.PartialSum
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.Probability.IdentDistrib
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Itô–Nisio theorem for independent symmetric series

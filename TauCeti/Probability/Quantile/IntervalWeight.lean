@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Quantile
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Interval weights and windows of levels

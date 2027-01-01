@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Abelian.Subcategory
 public import Mathlib.CategoryTheory.Limits.WeakLimits.WeakKernels
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The Freyd-Auslander criterion

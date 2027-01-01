@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Constructions.Baire.Haar
 import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Product measures on groups: skew translations, factorization and strong measurability

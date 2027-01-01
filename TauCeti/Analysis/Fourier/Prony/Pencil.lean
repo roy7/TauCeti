@@ -5,7 +5,7 @@ Authors: Mfweb
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Prony
+import TauCeti.Analysis.Fourier.Prony
 public import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion
 
 /-!

@@ -8,13 +8,14 @@ module
 public import TauCeti.Algebra.MonoidAlgebra.Face
 public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.AffineChart
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
+import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
 import TauCeti.Algebra.Group.UniqueProds.Submonoid
 import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 import TauCeti.Algebra.Module.Torsion.Hom
 import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
 import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
 import TauCeti.RingTheory.Ideal.Height
+import TauCeti.Algebra.MonoidAlgebra.Ideal
 
 /-!
 # The ideal of a ray in an affine toric chart

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Basic
-public import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
+import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
 
 /-!
 # Adjacent-root nested commutators for minuscule weight tables

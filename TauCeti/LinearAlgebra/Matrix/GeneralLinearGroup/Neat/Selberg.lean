@@ -14,6 +14,10 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.TwoPrimes
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
 import TauCeti.RingTheory.Jacobson.Int
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Ring.Hom.InjSurj
 
 /-!
 # Selberg's lemma

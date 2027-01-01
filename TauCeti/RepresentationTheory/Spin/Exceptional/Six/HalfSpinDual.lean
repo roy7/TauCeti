@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Structure
+import TauCeti.RepresentationTheory.Spin.Structure
 public import Mathlib.Algebra.Field.Defs
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 import TauCeti.Algebra.Algebra.Prod
@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Six.GeneralLinear
 import TauCeti.LinearAlgebra.Dual.End
 import TauCeti.RepresentationTheory.Intertwining
 import Mathlib.LinearAlgebra.GeneralLinearGroup.AlgEquiv
+public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Duality of the half-spin representations in dimension six

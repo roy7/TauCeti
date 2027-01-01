@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Map
+import TauCeti.RingTheory.MvPolynomial.Groebner.Map
 import TauCeti.RingTheory.MvPolynomial.Groebner.Buchberger
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Reducing the Gröbner basis `{x + y}` modulo `2`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.AnalyticSubst
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Rescale
+import TauCeti.RingTheory.MvPowerSeries.Rescale
 
 /-!
 # Affine changes of coordinates on restricted power series

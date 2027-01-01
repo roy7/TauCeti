@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
-public import TauCeti.Analysis.Calculus.ParametricFDeriv
-public import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
+import TauCeti.Analysis.Calculus.ParametricFDeriv
+import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Symbol
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local-coordinate Cauchy–Riemann linearization

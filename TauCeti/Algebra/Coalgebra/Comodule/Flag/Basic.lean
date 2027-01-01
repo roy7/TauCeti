@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.Flag
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
+import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.LinearAlgebra.Basis.Flag

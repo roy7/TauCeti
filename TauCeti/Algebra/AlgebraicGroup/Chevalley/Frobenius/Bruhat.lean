@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.FixedPoints
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.FixedPoints
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Borel
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Bruhat decomposition of the Frobenius fixed points of a Chevalley datum

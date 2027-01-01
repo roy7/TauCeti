@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.TangentialLinearization
-public import TauCeti.Analysis.Analytic.Order
+import TauCeti.Geometry.Symplectic.JHolomorphic.TangentialLinearization
+import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
 import TauCeti.Analysis.Complex.CauchyRiemann.HolomorphicGauge.Kernel
 import TauCeti.Analysis.Complex.CauchyRiemann.StandardFrame
@@ -15,6 +15,12 @@ import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.Geometry.Symplectic.JHolomorphic.CriticalPoint
 import TauCeti.Geometry.Symplectic.JHolomorphic.Naturality
 import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Linearization
+public import Mathlib.Analysis.Analytic.Order
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.Complex.CauchyIntegral
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Holomorphic coordinates for the derivative of a pseudoholomorphic curve

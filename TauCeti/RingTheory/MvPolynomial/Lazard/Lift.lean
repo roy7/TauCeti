@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Polynomial.Taylor
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Lazard valuations at points over a base point

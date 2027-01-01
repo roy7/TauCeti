@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Basic
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Newton
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Sobolev.Cylinder.Regularity
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Regularity
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.MeasureTheory.Function.LpSeminorm.Tendsto
 import TauCeti.Topology.UniformSpace.UniformConvergence.Rate
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gluing a Floer cylinder to domain-dependent Floer data

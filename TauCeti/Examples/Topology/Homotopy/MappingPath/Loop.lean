@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Topology.Homotopy.MappingPath.Loop
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
+import TauCeti.Topology.Homotopy.MappingPath.Loop
+import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
 
 /-!
 # Concatenation of loops on the path fibration of the circle is not an action

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Formal reversion series and rational coefficients for Airy zero expansions

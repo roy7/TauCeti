@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UnitDisc.Retraction
-public import TauCeti.Analysis.Complex.UnitDisc.Subdisc
+import TauCeti.Analysis.Complex.UnitDisc.Retraction
+import TauCeti.Analysis.Complex.UnitDisc.Subdisc
 public import TauCeti.Geometry.Symplectic.Manifold.SectionZeroCharge
-public import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
+import TauCeti.Geometry.Symplectic.Manifold.ZeroCharge
 import TauCeti.Topology.UnitInterval.Contractible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Limits of zero charges along a family of functions or sections

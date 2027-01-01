@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Lie.InvariantVectorField.Deriv
 public import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 import TauCeti.Geometry.Manifold.VectorField.ComplexDerivation
+import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
+import TauCeti.Geometry.Lie.InvariantVectorField.Commutation
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.Basic
 
 /-!
 # Invariant derivatives as operators on complex smooth functions

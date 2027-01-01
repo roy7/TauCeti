@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 
 /-!
 # Rank perturbation bound for the empirical spectral measure

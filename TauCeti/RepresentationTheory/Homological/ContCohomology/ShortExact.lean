@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupAction.QuotientAddGroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicalShortExact
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Basic
 import TauCeti.Topology.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Short exact sequences of discrete modules, and the low-degree connecting maps

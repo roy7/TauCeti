@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal.FiniteRank
-public import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Equiv
+import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Equiv
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary.CommutatorFormula
 import TauCeti.RingTheory.StableRange.Commutative
+public import TauCeti.RingTheory.MennickeSymbol.RelativeK1.Basic
 
 /-!
 # The finite-rank defects of the relative elementary subgroups

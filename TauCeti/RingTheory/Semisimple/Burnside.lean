@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.AlgebraRepresentation.Basic
-public import TauCeti.RingTheory.Semisimple.DoubleCentralizer
-public import TauCeti.RingTheory.Semisimple.Schur
-public import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RingTheory.Semisimple.DoubleCentralizer
+import TauCeti.RingTheory.Semisimple.Schur
+import TauCeti.RingTheory.SimpleModule.Isotypic
+import TauCeti.RingTheory.SimpleModule.Basic
 
 /-!
 # Burnside's theorem for several simple modules

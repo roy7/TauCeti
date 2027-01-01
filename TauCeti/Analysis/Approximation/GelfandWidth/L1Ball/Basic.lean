@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Approximation.GelfandWidth.Operator
+import TauCeti.Analysis.Approximation.GelfandWidth.Operator
 public import TauCeti.Analysis.Normed.Lp.PiLp.L1.Ball
+public import TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand
+public import TauCeti.Analysis.Approximation.GelfandWidth.Basic
 
 /-!
 # Widths of the ℓ¹ ball in ℓᵖ

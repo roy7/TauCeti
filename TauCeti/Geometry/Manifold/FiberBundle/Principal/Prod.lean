@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
-public import TauCeti.Geometry.Manifold.FiberBundle.Prod
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.Prod
 public import TauCeti.Topology.FiberBundle.Principal.Prod
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Smooth fibre products of principal bundles

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Computability.ContextFreeGrammar
-public import TauCeti.Computability.Language
+import TauCeti.Computability.Language
 
 /-!
 # Families of languages and context-free grammars

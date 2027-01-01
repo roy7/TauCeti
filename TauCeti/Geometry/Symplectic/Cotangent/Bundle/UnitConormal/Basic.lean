@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Isotropic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Conormal
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ContactType
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Conormal
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ContactType
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import Mathlib.Analysis.Normed.Module.Normalize
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Conormal.Subbundle
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Codisc
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # The unit conormal bundle is Legendrian

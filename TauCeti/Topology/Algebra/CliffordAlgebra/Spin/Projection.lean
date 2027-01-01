@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Pin.Action
+import TauCeti.Topology.Algebra.CliffordAlgebra.Pin.Action
+import TauCeti.Topology.Algebra.CliffordAlgebra.Pin.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 
 /-!
 # Continuity of the Spin projection

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Basic
-public import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
+import TauCeti.RepresentationTheory.Rep.CoinvariantsTensor
 public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact

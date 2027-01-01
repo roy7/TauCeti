@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Graph.Serre.Collapse
 public import TauCeti.GroupTheory.GTree.Basic
+import TauCeti.GroupTheory.GroupAction.Hom
 
 /-!
 # Collapses of group actions on trees

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.End
 public import TauCeti.RingTheory.Deformation.Framed.Lift
 public import TauCeti.RingTheory.Deformation.Restriction
 public import TauCeti.RingTheory.Deformation.Twist
-public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
+import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-!

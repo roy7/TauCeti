@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.Term.Substitution
 import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Monadic second-order syntax over first-order languages

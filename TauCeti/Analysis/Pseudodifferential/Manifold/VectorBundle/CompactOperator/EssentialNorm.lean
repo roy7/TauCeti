@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Continuous
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Continuous
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.EssentialNorm
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.OrderReduction
@@ -15,6 +15,12 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Reading
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The principal symbol and the distance to the compact operators on Sobolev spaces

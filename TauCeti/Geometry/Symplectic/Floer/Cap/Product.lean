@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.SquareZero.Graded
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
 public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
-public import TauCeti.RingTheory.NovikovModule.Bilinear
-public import TauCeti.RingTheory.NovikovModule.Grading
+import TauCeti.RingTheory.NovikovModule.Bilinear
+import TauCeti.RingTheory.NovikovModule.Grading
 public import TauCeti.RingTheory.NovikovModule.Topology
 public import TauCeti.RingTheory.NovikovModule.Trilinear
 import TauCeti.Geometry.Symplectic.Floer.Grading
@@ -17,6 +17,9 @@ import TauCeti.RingTheory.NovikovModule.Associativity
 import TauCeti.RingTheory.NovikovModule.Commutativity
 import TauCeti.RingTheory.NovikovModule.Continuation
 import TauCeti.RingTheory.NovikovModule.Leibniz
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The pair-of-pants product of class-indexed counts on capped generators

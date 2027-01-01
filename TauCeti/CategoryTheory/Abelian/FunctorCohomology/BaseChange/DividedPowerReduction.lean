@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.CompleteTorsionFree.Basic
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.CechDescent
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.CechDescent
 
 import Mathlib.Algebra.MvPolynomial.CommRing
 -- Needed for `ObjectProperty.IsClosedClass (P.inverseImage W)` in the final theorem.
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import TauCeti.Algebra.Category.CommAlgCat.BaseChange
 import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Envelope
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.ShortExact
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Flat base change for functors of points modulo divided powers

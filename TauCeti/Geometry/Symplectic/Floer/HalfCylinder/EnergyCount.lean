@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylinderAction.WeaklyExact
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Level
+import TauCeti.Geometry.Symplectic.Floer.CylinderAction.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Level
 import TauCeti.Geometry.Manifold.ContMDiff.HalfCylinder
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Germ
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # No energy is lost along the end of Floer half-cylinders in a weakly exact manifold

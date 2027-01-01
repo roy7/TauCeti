@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Atlas
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Graphs of weak pseudoholomorphic maps

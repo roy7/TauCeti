@@ -8,6 +8,7 @@ module
 import TauCeti.Probability.DeFinetti.CondExpConvergence
 public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
 public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The directing measure is the conditional law of every coordinate

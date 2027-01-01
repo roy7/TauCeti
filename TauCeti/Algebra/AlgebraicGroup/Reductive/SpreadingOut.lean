@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.TraceDatum
+import TauCeti.Algebra.AlgebraicGroup.Reductive.TraceDatum
 import Mathlib.RingTheory.Smooth.Flat
 import TauCeti.Algebra.AlgebraicGroup.Connected.Irreducible
 import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
@@ -14,6 +14,11 @@ import TauCeti.RingTheory.FiniteType.GenericPointLifting
 import TauCeti.RingTheory.Smooth.Generic
 import TauCeti.RingTheory.Smooth.GeometricallyIntegral
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Reductivity spreads out from the generic fibre

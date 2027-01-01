@@ -7,10 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.IsValuedIn
 public import TauCeti.LinearAlgebra.RootSystem.Basic
-public import TauCeti.RepresentationTheory.Coinvariants.Orbit
-public import TauCeti.RepresentationTheory.Coinvariants.Quotient
+import TauCeti.RepresentationTheory.Coinvariants.Orbit
+import TauCeti.RepresentationTheory.Coinvariants.Quotient
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
+public import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+public import Mathlib.RepresentationTheory.Coinvariants
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The coroot lattice in cocharacter coinvariants

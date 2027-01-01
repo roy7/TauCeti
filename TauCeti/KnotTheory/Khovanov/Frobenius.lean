@@ -12,6 +12,8 @@ public import Mathlib.RingTheory.Coalgebra.TensorProduct
 public import TauCeti.Algebra.Algebra.Frobenius.Coalgebra.Transport
 public import TauCeti.Algebra.DualNumber.TensorProduct
 public import TauCeti.Algebra.DualNumber.Trace
+public import TauCeti.Algebra.TrivSqZeroExt.Finite
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Khovanov Frobenius algebra

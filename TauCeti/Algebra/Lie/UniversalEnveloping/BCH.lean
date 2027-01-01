@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.GradedComul
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Primitive
-public import TauCeti.RingTheory.Nilpotent.Exp.Ideal
-public import TauCeti.RingTheory.Nilpotent.Log
+import TauCeti.Algebra.Lie.UniversalEnveloping.GradedComul
+import TauCeti.Algebra.Lie.UniversalEnveloping.Primitive
+import TauCeti.RingTheory.Nilpotent.Exp.Ideal
+import TauCeti.RingTheory.Nilpotent.Log
+public import TauCeti.Algebra.Lie.UniversalEnveloping.DegreeFiltration
+public import TauCeti.RingTheory.FilteredAlgebra.TensorProduct.Basic
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Baker–Campbell–Hausdorff products in truncated enveloping algebras

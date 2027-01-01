@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Cone
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Cone
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Neighborhood
 import TauCeti.Topology.FiberBundle.Trivialization
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+public import TauCeti.Geometry.Manifold.Riemannian.Section
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The metric cone on a noncompact base

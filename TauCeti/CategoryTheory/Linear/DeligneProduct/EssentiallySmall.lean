@@ -7,6 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.EssentiallySmall
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Smallness of the linear tensor product of categories

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.HalfBall
-public import TauCeti.Analysis.InnerProductSpace.Hemisphere
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.HalfBall
+import TauCeti.Analysis.InnerProductSpace.Hemisphere
 public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 public import Mathlib.Geometry.Manifold.Instances.Real
 import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 
 /-!
 # Boundary vertex charts from combinatorial ball links

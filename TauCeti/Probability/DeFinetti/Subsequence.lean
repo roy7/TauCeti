@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.Theorem
+import TauCeti.Probability.DeFinetti.Theorem
 import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Implications
 import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+import Mathlib.Probability.IdentDistrib
 
 /-!
 # Recovering a directing measure from an infinite subsequence

@@ -11,6 +11,8 @@ import TauCeti.Algebra.Module.ZLattice.Scaling
 import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.LatticeSeries
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Topology.Algebra.Module.Conic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pullback to `E × {0}` in the normal topology

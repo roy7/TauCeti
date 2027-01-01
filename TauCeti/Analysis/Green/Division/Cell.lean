@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.BoundaryChain.Cell
-public import TauCeti.Analysis.Calculus.FDeriv.FiniteExceptions
+import TauCeti.Analysis.Calculus.FDeriv.FiniteExceptions
+import Mathlib.Analysis.Calculus.ContDiff.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Graph cells for finite directional divisions

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Expansion
 public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Basic.Complex.OfRealSub
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Real
 import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The resolvent transform of the Marchenko–Pastur law

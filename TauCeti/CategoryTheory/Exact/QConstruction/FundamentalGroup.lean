@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.PiZero
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.PiZero
 public import TauCeti.CategoryTheory.Exact.QConstruction.KGroup
 public import TauCeti.CategoryTheory.GrothendieckGroup.Exact
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.FundamentalGroupoid
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Loop classes in the fundamental group of the Q-construction

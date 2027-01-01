@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Sobolev.BesselPotential.RealInterpolation
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Besov
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Real interpolation of the Bessel-potential spaces of a vector bundle

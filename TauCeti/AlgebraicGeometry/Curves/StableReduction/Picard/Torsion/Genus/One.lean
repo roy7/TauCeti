@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Classification
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Division
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Contraction
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Torsion.Bound
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Genus.One.Classification
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Division
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Contraction
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Torsion.Bound
 import Mathlib.RingTheory.Int.Basic
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Picard.Torsion.Basic
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Topology
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Minimal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Prime torsion of genus-one numerical types

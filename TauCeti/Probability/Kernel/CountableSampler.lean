@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Quantile
 public import Mathlib.MeasureTheory.Measure.GiryMonad
 import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Probability.Cdf
 
 /-!
 # Cumulative-weight sampling on countable spaces

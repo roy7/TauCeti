@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Derivative
+import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Derivative
 import TauCeti.Examples.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.ThreeCells
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.InterfaceOperator
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.MeasureMap.Basic
+public import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.Area
 
 /-!
 # Checks: the derivative of the measure map for three cells at the origin

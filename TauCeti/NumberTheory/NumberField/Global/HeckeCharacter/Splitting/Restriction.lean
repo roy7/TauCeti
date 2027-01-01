@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Splitting.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
 import TauCeti.Algebra.Ring.Units
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Index
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
-import TauCeti.NumberTheory.LocalField.Unramified.Character
+public import TauCeti.NumberTheory.LocalField.Unramified.Character
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
 import TauCeti.NumberTheory.NumberField.Global.Ideles.CM
 import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisDescent
@@ -20,6 +20,7 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
 import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Splitting characters on the maximal real subfield

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
 import TauCeti.Analysis.Distribution.SchwartzSpace.LinearEquiv
 import TauCeti.Analysis.Distribution.SchwartzSpace.TensorDensity
@@ -14,6 +14,10 @@ import TauCeti.Topology.Algebra.Module.Span
 import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
 import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
 import Mathlib.Analysis.Normed.Operator.Extend
+public import TauCeti.Geometry.Manifold.Instances.EuclideanProd
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density of external tensor products in the Sobolev spaces of a product

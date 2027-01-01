@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Basic
-public import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
+import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.LinearAlgebra.Dimension.Submodule
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
 
 /-!
 # The image of an embedding is an embedded submanifold near each point

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Tilde
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Finite presentation of relative spectra of symmetric algebras

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticFunction.Moebius
+import TauCeti.NumberTheory.ArithmeticFunction.Moebius
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Checks for the Dirichlet inverse of the divisor count

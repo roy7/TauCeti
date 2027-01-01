@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PELDatum.Rational
+import TauCeti.LinearAlgebra.PELDatum.Rational
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Plane
 import TauCeti.Geometry.Symplectic.Rescale
 import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.LinearAlgebra.TensorProduct.Prod
+public import TauCeti.LinearAlgebra.PELDatum.Basic
 
 /-!
 # Siegel data in genus one

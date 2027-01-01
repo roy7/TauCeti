@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.Tree
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Affine.D.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Affine.E
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Affine.Tree
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Affine.D.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Affine.E
+import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.NonFormal
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.AInfinity.Deformation
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.AffineSubgraph
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Higher Hochschild classes and non-formality of non-Dynkin trees

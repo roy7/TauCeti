@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
 public import TauCeti.Data.ZMod.TrivialAction
 public import TauCeti.Topology.Algebra.ContinuousZModDual
@@ -16,6 +16,10 @@ public import TauCeti.Topology.Algebra.GroupAction.TypeTags
 -- explicit model of `H²(G, 𝔽_p)` by its dimension.
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.Algebra.Field.ZMod
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The explicit models of `H¹(G, 𝔽_p)` and `H²(G, 𝔽_p)`

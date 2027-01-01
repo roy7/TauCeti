@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.HopfAlgebra.WeilRestriction
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
-public import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.RestrictScalars
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension.Lid

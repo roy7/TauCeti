@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal
 import TauCeti.Analysis.InnerProductSpace.Variational.MinMax
 import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
+import TauCeti.Analysis.Normed.Operator.Coercive
 
 /-!
 # The energy space in an eigenbasis

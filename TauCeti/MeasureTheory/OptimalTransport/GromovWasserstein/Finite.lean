@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
+import TauCeti.MeasureTheory.OptimalTransport.Finite.Duality
 public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
 public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Basic
 import Mathlib.Topology.MetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 
 /-!
 # Finite Gromov–Wasserstein objectives

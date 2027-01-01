@@ -5,10 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.CartanMap
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Idempotents
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Head
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.CartanMap
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Idempotents
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Projective
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Dimension
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveBasis
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.LocallyFinite
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Coordinate
+import TauCeti.Algebra.Category.GradedModuleCat.LocallyFinite
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Class bases and the graded Cartan map of the componentwise zigzag algebra

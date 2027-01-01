@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
 import Mathlib.AlgebraicGeometry.OpenImmersion
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The block big cell as an open subscheme of the general linear group

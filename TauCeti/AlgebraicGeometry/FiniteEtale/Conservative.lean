@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
+import TauCeti.AlgebraicGeometry.FiniteEtale.Exactness
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
+public import TauCeti.AlgebraicGeometry.FiniteEtale.Fiber
+import TauCeti.AlgebraicGeometry.FiniteEtale.Limits
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Conservativity of geometric fibre functors over a connected base

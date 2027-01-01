@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.IdealDivisibility
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.NumberTheory.QuadraticOrder.Frobenius
 import TauCeti.NumberTheory.QuadraticOrder.Gram
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Green's Gram determinant for jet evaluations in `ℤ[√d]`

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.ContravariantDual
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.ContravariantDual
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Transpose
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ContravariantDual
-public import TauCeti.Algebra.Coalgebra.Subcomodule.ContravariantDual
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ContravariantDual
+import TauCeti.Algebra.Coalgebra.Subcomodule.ContravariantDual
 import TauCeti.Algebra.Coalgebra.Subcomodule.Dual
 import TauCeti.LinearAlgebra.BilinearForm.BasisToDual
+public import TauCeti.Algebra.Coalgebra.Comodule.ContravariantDual
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Cyclic
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 
 /-!
 # The contravariant dual of a representation of `GLₙ`

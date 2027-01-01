@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
-import Mathlib.LinearAlgebra.Reflection
+public import Mathlib.LinearAlgebra.Reflection
 import Mathlib.Tactic.FieldSimp
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 

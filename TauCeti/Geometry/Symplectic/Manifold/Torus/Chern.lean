@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Euclidean.Finrank
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Refl
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.AlmostComplex
+import TauCeti.Analysis.Complex.Euclidean.Finrank
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Refl
+import TauCeti.Geometry.Symplectic.Manifold.Torus.AlmostComplex
 import Mathlib.Topology.Homotopy.Lifting
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
 import TauCeti.Topology.Homotopy.Cube.Basic
 import TauCeti.Topology.UnitInterval.PathConnected
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Transgression
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.PicardGroup
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern number of the standard symplectic torus vanishes on tori

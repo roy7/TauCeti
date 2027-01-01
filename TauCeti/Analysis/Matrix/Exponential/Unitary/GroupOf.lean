@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Normed.Algebra.Logarithm
 public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 public import TauCeti.Algebra.Lie.Unitary.Form
-public import TauCeti.Geometry.Lie.Exponential.Units.Basic
+import TauCeti.Geometry.Lie.Exponential.Units.Basic
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 
@@ -22,6 +22,11 @@ import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Unitary.GroupOf
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Topology.UniformSpace.Matrix
 
 /-!
 # The exponential and local logarithm of the unitary Lie algebra of a Hermitian form

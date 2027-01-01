@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.ElementaryDivisors
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Index
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The dual index and the polarization type of a symplectic lattice

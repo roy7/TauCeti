@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PowerSeries.Log.Deriv
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Eval
+import TauCeti.Analysis.Complex.PowerSeries.Log.Deriv
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Eval
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Coeff
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Data
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Convergence of logarithmic-derivative series

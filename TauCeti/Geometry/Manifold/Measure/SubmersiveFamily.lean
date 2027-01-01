@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Measure.Differentiable
+import TauCeti.Geometry.Manifold.Measure.Differentiable
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+public import TauCeti.Geometry.Manifold.Measure
+import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Generic members of families that are submersive for small parameters

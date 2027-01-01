@@ -7,7 +7,10 @@ module
 
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Arrow
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.OrthogonalSum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Integral
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 
 /-!
 # The seesaw identity for a theta kernel that factors on an orthogonal sum

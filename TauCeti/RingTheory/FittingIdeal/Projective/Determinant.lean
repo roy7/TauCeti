@@ -5,10 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.RingTheory.FittingIdeal.Determinant
 public import TauCeti.RingTheory.Norm.Projective
 import TauCeti.LinearAlgebra.Determinant.Projective.Operations
 import TauCeti.RingTheory.FittingIdeal.Prod
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.LinearAlgebra.End.Split
 
 /-!
 # The Fitting ideal of a projective endomorphism

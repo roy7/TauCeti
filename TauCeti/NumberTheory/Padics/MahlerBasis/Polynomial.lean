@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
+import TauCeti.NumberTheory.Padics.MahlerBasis.Basic
 public import TauCeti.Topology.ContinuousMap.Polynomial
 public import Mathlib.Combinatorics.Enumerative.Stirling
+public import Mathlib.NumberTheory.Padics.MahlerBasis
 
 /-!
 # Polynomial functions in Mahler coordinates

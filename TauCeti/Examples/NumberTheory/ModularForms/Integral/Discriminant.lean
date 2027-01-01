@@ -9,6 +9,7 @@ public import TauCeti.Examples.NumberTheory.ModularForms.Integral.EtaTwentyThree
 public import TauCeti.NumberTheory.ModularForms.MulDiscriminant
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Checks for multiplication by the discriminant

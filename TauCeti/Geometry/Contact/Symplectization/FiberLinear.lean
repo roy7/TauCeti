@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Symplectization.Annihilator
-public import TauCeti.Geometry.Contact.Symplectization.Hamiltonian
+import TauCeti.Geometry.Contact.Symplectization.Hamiltonian
 public import TauCeti.Geometry.Contact.VectorField.ContactLine
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fibre-linear functions on the symplectization

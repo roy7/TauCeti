@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.Diffeomorph.OpenSubset
 public import TauCeti.Geometry.Manifold.Diffeomorph.Prod
 
 /-!

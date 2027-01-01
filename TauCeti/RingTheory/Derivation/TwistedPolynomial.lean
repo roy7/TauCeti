@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.OreExtension.CyclicModule
+import TauCeti.Algebra.OreExtension.CyclicModule
 public import TauCeti.Algebra.OreExtension.Derivation
-public import TauCeti.Algebra.OreExtension.Opposite
+import TauCeti.Algebra.OreExtension.Opposite
 public import TauCeti.LinearAlgebra.CyclicVector
 public import TauCeti.RingTheory.Derivation.CyclicVector
+public import TauCeti.Algebra.OreExtension.RightCoeff
 
 /-!
 # Twisted polynomials and cyclic presentations of differential modules

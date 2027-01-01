@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Algebra.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # The diagonal action on the fibre of a finite power

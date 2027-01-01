@@ -7,13 +7,23 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.ClosureOrder
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Eigenspace
 public import TauCeti.Algebra.Lie.Sl2.WeightedDiagram.Finite
 import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Corestrict
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finrank
+import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
+import Mathlib.RingTheory.Smooth.Flat
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Openness of the grade-two centralizer orbit and conjugacy of `sl₂` triples sharing `h`

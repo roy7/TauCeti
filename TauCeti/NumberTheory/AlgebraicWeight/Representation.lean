@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.MvPolynomial.Rename
 public import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SplitPoints
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 public import TauCeti.NumberTheory.AlgebraicWeight.Embedding
 public import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rational
 public import TauCeti.RepresentationTheory.Tensor.Pi.External
@@ -16,6 +16,8 @@ public import TauCeti.RingTheory.Etale.Field
 import TauCeti.LinearAlgebra.PiTensorProduct.Dual
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Weight.HighestWeight
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Algebraic coefficient representations for embedding-indexed weights

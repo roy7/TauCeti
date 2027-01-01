@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EllipticPoints
+import TauCeti.NumberTheory.ModularForms.EllipticPoints
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Forced elliptic zeros for weak modular forms

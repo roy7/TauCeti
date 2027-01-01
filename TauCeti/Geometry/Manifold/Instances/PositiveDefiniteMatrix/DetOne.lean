@@ -18,6 +18,12 @@ import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.LinearAlgebra.FiniteDimensional.SelfAdjoint
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # The positive-definite matrices of determinant one

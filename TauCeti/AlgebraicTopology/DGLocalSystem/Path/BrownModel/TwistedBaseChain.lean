@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Pushforward
 public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Support
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
 import TauCeti.Topology.PathSpace.Moore.Comparison.Basic
+import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Assoc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Twisted base chains of a Brown model

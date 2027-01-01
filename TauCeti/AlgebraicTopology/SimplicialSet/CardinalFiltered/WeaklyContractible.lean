@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.SimplicialSet.CardinalFiltered
 public import TauCeti.AlgebraicTopology.SimplicialSet.WeaklyContractible
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.FiniteFactorization
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Join
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Filtered simplicial sets are weakly contractible

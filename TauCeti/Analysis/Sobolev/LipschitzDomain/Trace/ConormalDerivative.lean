@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.HHalf
-public import TauCeti.Analysis.Sobolev.W1p.Harmonic
+import TauCeti.Analysis.Sobolev.W1p.Harmonic
+public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The weak conormal derivative

@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Concentration.LaplaceTransform
+import TauCeti.Probability.RandomMatrix.Concentration.LaplaceTransform
 
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Order
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.Matrix.Exponential.Order
 import TauCeti.Analysis.Matrix.Exponential.Trace
+import TauCeti.Analysis.Matrix.Exponential.Log
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.L2OpNorm
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.LinearAlgebra.AffineSpace.Slope
 
 /-!
 # The matrix Chernoff inequality

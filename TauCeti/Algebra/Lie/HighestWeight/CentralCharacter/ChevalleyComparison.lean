@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isomorphism
 public import TauCeti.Algebra.Lie.HighestWeight.ChevalleyRestriction
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Map
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Center.LeadingTerm
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Center.LeadingTerm
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Center.Algebra
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Injective
 
 /-!
 # The centre of the enveloping algebra and the invariant polynomials

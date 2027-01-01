@@ -14,6 +14,7 @@ import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Isomorphisms
 import TauCeti.Analysis.Convex.Caratheodory
+public import Mathlib.LinearAlgebra.Dual.Basis
 
 /-!
 # Convex hulls of compact families of linear functionals

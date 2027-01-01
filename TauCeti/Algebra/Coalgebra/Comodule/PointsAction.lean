@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
-public import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.EvalBaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.Fixed.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
 import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.RepresentationTheory.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # The points action of a comodule

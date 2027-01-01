@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.W1p
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
 public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
@@ -16,6 +16,8 @@ import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.FrameIndex
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.ConleyZehnder
 import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.Linearization.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.Plane.UnitaryFrame
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the linearized Floer operator along a PSS plane in a symplectic manifold

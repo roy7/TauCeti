@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
-public import TauCeti.Analysis.CStarAlgebra.Trace.Basic
+import TauCeti.Analysis.CStarAlgebra.Trace.Basic
 public import TauCeti.Analysis.CStarAlgebra.Trace.LowerSemicontinuous
 import TauCeti.Algebra.Star.Polarization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The domain ideal of a trace on a C⋆-algebra and the linear extension

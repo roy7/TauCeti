@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
 public import TauCeti.Analysis.SpecialFunctions.MultiplicativeTheta
 import Mathlib.Analysis.Complex.UpperHalfPlane.Exp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The theta functions of the torsion points of `E_z`

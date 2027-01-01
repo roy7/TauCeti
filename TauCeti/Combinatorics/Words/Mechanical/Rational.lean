@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Words.Mechanical.Complexity
-public import TauCeti.Combinatorics.Words.Mechanical.Frequency
-public import TauCeti.Combinatorics.Words.Periodic
+import TauCeti.Combinatorics.Words.Mechanical.Complexity
+import TauCeti.Combinatorics.Words.Mechanical.Frequency
+import TauCeti.Combinatorics.Words.Periodic
+public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
+public import TauCeti.Combinatorics.Words.Mechanical.Basic
+public import TauCeti.Combinatorics.Words.Occurrence
+public import TauCeti.Combinatorics.Words.FactorComplexity
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Exact factor counts for mechanical words of rational slope

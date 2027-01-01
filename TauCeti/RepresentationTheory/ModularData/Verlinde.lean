@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
-public import TauCeti.LinearAlgebra.Matrix.RowOrthogonal
+import TauCeti.LinearAlgebra.Matrix.RowOrthogonal
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.LinearAlgebra.Matrix.DotProduct
 

@@ -5,8 +5,13 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.ChainRule
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # Radial functions on a normal ball

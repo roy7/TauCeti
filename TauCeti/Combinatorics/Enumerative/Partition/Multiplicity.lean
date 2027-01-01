@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Finsupp.Multiset
-public import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import TauCeti.Data.Finsupp.Multiset
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
 import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.Combinatorics.Enumerative.Partition.Basic
+public import Mathlib.Data.Finsupp.Multiset
 
 /-!
 # Partitions as multiplicity vectors

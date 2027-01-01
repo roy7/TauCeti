@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.UniversalEnveloping
 public import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
-public import TauCeti.Algebra.Lie.OfAssociative
+import TauCeti.Algebra.Lie.OfAssociative
 
 /-!
 # Finite associative targets for Lie representations

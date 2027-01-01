@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Descent
+import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Descent
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.Finite
 import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.ClassFunction.Basic
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.FiniteStability
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Finiteness of restriction of class functions

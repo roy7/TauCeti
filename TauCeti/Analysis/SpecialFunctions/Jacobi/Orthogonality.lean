@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Polynomial.Derivative
 public import TauCeti.Analysis.SpecialFunctions.Jacobi.Measure
-public import TauCeti.Analysis.SpecialFunctions.Jacobi.Rodrigues
+import TauCeti.Analysis.SpecialFunctions.Jacobi.Rodrigues
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.Topology.Algebra.Polynomial
@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Affine
 import TauCeti.RingTheory.Polynomial.Pochhammer
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # The orthogonality relation of the Jacobi polynomials

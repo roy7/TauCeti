@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Differential
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.ReverseMap
-public import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Contraction
+import TauCeti.RepresentationTheory.KLR.ResolutionIntertwiner.Contraction
 public import TauCeti.RepresentationTheory.KLR.Scalars
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The composite of the two maps of the cyclotomic induction resolution

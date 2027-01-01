@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.LeviProjection
-public import TauCeti.NumberTheory.LocalField.Haar.ParabolicModulus
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.LeviProjection
+import TauCeti.NumberTheory.LocalField.Haar.ParabolicModulus
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.LeviProjection
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.StrictlyTriangular
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Extension
-import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UnipotentRadical
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Basic
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+public import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 
 /-!
 # The modulus of parabolic subgroups of a standard Levi subgroup of `GL m F`

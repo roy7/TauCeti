@@ -9,6 +9,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
 import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Etale
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Étale torsion of elliptic curves where the coefficient is invertible

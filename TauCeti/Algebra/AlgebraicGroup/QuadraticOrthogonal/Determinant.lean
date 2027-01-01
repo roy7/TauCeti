@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 public import TauCeti.Algebra.AlgebraicGroup.Product
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel
 public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Basic
-public import TauCeti.Algebra.Group.Prod
-public import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
+import TauCeti.Algebra.Group.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
 import TauCeti.Algebra.Group.Pow
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
+public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The determinant on an orthogonal group scheme, and `O(q) = μ₂ × SO(q)` in odd rank

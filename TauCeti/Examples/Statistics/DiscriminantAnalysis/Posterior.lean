@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Statistics.DiscriminantAnalysis.Gaussian
-public import TauCeti.Statistics.DiscriminantAnalysis.NaiveBayes
+import TauCeti.Statistics.DiscriminantAnalysis.NaiveBayes
+import TauCeti.Statistics.DiscriminantAnalysis.Posterior
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
+public import Mathlib.Probability.Distributions.Bernoulli
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: posteriors of two-class models

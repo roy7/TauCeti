@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.InductiveLimit.Basic
-public import TauCeti.Analysis.CStarAlgebra.Quotient
+import TauCeti.Analysis.CStarAlgebra.Quotient
 
 /-!
 # Closed ideals of C⋆-inductive limits

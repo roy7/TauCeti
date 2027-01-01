@@ -18,6 +18,7 @@ import TauCeti.Analysis.Polynomial.SymmetricPower
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Topology.DiscreteSeparation
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # Smoothness and analyticity through `ofComplex`

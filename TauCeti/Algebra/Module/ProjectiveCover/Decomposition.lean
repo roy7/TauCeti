@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.LabelledCovers
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Decomposing finite projectives by their simple quotients

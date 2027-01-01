@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Nef
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Nef
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Boundary
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisors of fiber type and of canonical type on a surface

@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Gibbs.Dimer.Lozenge.Slope.Basic
 public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.Measure
 import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The slopes of the torus measures

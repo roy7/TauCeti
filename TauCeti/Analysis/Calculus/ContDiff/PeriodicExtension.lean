@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Order.Interval.Set.Defs
 import TauCeti.Analysis.Calculus.ContDiff.Periodization
 import TauCeti.Analysis.Sobolev.Trace.Reflection.Seeley
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Periodic extension of smooth functions from a strip

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.ModulusChar
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.ModulusChar
 public import TauCeti.NumberTheory.LocalField.AdjointModulus.Basic
-public import TauCeti.NumberTheory.LocalField.Haar.ParabolicModulus
+import TauCeti.NumberTheory.LocalField.Haar.ParabolicModulus
 public import Mathlib.MeasureTheory.Group.ModularCharacter
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Adjoint
@@ -16,6 +16,14 @@ import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.SmoothConnec
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Topology
 import TauCeti.MeasureTheory.Group.ModularCharacter
 import TauCeti.NumberTheory.LocalField.AdjointModulus.ModularCharacter
+public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.UnipotentRadical
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Modulus.Basic
+public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+public import TauCeti.Topology.Instances.Matrix
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+public import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # The modular character of the upper triangular subgroup of `GLₙ` over a local field

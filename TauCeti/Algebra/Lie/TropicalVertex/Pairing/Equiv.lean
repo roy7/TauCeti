@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.TropicalVertex.Pairing.Composition
+import TauCeti.Algebra.Lie.TropicalVertex.Pairing.Composition
 public import TauCeti.Algebra.Group.Submonoid.Operations
-public import TauCeti.Algebra.Lie.Hom
+import TauCeti.Algebra.Lie.Hom
+public import TauCeti.Algebra.Lie.TropicalVertex.Pairing.Map
+public import TauCeti.Algebra.Lie.Graded.CompletedBCHGroup
 
 /-!
 # Tropical pairings from coordinate isomorphisms

@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Reduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Reduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint
 -- Proof-only: the tautological point is the generic point pushed along the pullback.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
 -- Proof-only: the `q`-power map is additive.
 import TauCeti.FieldTheory.Finite.Frobenius
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.DegreeOneReduction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Frobenius acts on points as the `q`-power map

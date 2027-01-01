@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Transvection.Conjugation
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Transvection.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Transvection.Conjugation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Transvection.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transvection
 
 /-! # Two-coordinate projective transvection conjugation
 

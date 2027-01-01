@@ -11,6 +11,7 @@ import TauCeti.Analysis.Asymptotics.Integration
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Continuous-time Cesàro means

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.SemiFredholm
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 import TauCeti.Analysis.Calculus.ContDiff.Prod
@@ -16,6 +16,7 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
 import TauCeti.Topology.Separation.Basic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Integral
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
 
 /-!
 # The linearized Floer operator on spheres with moving input ends on `W^{1,2}`

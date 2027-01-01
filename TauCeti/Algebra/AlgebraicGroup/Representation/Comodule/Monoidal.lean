@@ -9,6 +9,11 @@ public import Mathlib.CategoryTheory.Monoidal.Braided.Transport
 public import Mathlib.CategoryTheory.Monoidal.Rigid.OfEquivalence
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Equivalence
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Rigid
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The monoidal point-representation--comodule equivalence

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Prod
+import TauCeti.NumberTheory.NumberField.HermitianBundle.ExteriorPower.Prod
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Prod
 
 /-!
 # The degree of an orthogonal sum

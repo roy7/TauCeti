@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.Root.Differential
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 
 /-!
 # Adjoint characters of the integral tripled type-D4 root vectors

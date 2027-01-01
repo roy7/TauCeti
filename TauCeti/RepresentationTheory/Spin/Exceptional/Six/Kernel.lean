@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Spin.Exceptional.Six.ExteriorSquare
-public import TauCeti.LinearAlgebra.ExteriorPower.Kernel
+import TauCeti.LinearAlgebra.ExteriorPower.Kernel
 import Mathlib.Data.Set.Card
 
 /-!

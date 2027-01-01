@@ -12,6 +12,10 @@ import TauCeti.RingTheory.Huber.WeightedEval.Quotient
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 /-!
 # A rational localisation as a quotient of `A⟨X₁, …, Xₖ⟩`

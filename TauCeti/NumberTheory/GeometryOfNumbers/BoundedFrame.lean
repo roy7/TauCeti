@@ -10,6 +10,7 @@ import Mathlib.LinearAlgebra.Matrix.Gershgorin
 import TauCeti.Algebra.BigOperators.Finset.Erase
 import TauCeti.NumberTheory.DiophantineApproximation.Dirichlet
 import TauCeti.NumberTheory.GeometryOfNumbers.LinearForms
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Independent integer vectors for a system of linear forms

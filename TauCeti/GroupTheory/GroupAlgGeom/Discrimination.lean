@@ -9,6 +9,8 @@ public import Mathlib.Data.ZMod.Basic
 public import TauCeti.GroupTheory.CSA
 public import TauCeti.GroupTheory.GroupAlgGeom.Basic
 import TauCeti.GroupTheory.FreeGroup.CSA
+import Mathlib.GroupTheory.FreeGroup.Reduce
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Separation and discrimination of groups with coefficients

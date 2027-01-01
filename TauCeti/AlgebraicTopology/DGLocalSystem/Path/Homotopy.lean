@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Prism
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Prism
 public import TauCeti.Topology.PathSpace.Moore.Between.Append
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Bimodule
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Prism
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Module-linear inverse homotopies for path chains

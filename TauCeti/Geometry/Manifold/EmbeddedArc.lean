@@ -12,6 +12,8 @@ public import TauCeti.Topology.Homotopy.Extension.Basic
 import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Configuration
 import TauCeti.Topology.Homotopy.Extension.Segment
 import TauCeti.Topology.UnitInterval.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # An embedded arc through finitely many points of a manifold

@@ -13,6 +13,7 @@ public import TauCeti.RingTheory.Valuation.Integers
 import TauCeti.Algebra.BigOperators.Finsupp.Pow
 import TauCeti.Order.Filter.Cofinite.Basic
 import TauCeti.LinearAlgebra.FreeModule.LinearOrder
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Deformations of completed enveloping algebras

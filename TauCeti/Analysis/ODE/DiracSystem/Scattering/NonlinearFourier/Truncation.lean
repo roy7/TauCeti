@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Equality
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Equality
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
@@ -14,6 +14,15 @@ import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Translation
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Defect
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Limit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Concatenation.Boundary
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NonlinearFourier.Basic
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Plancherel.Basic
+public import TauCeti.Analysis.ODE.DiracSystem.Scattering.BoundaryTransmission
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Convergence of truncations of the non-linear Fourier transform

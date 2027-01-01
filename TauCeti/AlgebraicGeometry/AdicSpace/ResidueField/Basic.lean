@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.RingTheory.Valuation.ResidueField
+import TauCeti.RingTheory.Valuation.ResidueField
 
 /-!
 # The residue field of a point of the valuation spectrum

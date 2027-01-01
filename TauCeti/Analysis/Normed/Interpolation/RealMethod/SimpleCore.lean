@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
 import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.SimpleFunc
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.Density
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # A simple core for real interpolation of Bochner spaces

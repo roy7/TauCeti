@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.Smooth.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 import TauCeti.RingTheory.Smooth.Retract
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 
 /-!
 # Smoothness of symmetric algebras

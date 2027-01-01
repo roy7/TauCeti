@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.HyperbolicBasis
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The free orthonormal vectors of a hyperbolic basis

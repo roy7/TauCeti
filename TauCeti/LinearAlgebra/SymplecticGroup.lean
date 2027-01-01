@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.LinearAlgebra.SymplecticGroup
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
 
 -- Non-public: `noncomm_ring` normalises the conjugation identities below, `Nondegenerate` proves
 -- `nondegenerate_toBilin'_J`, `Reindex` supplies `reindexAlgEquiv` for

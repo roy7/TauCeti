@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.PosDef
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Existence
+import TauCeti.RepresentationTheory.Quiver.Reflection.Existence
 
 /-!
 # The Gabriel correspondence for positive definite quivers

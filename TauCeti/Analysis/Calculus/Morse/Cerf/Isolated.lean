@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Cerf
+import TauCeti.Analysis.Calculus.Morse.Cerf
 -- Private: used only inside proofs.
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Normed.Operator.Splitting.Bordered
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.Calculus.Morse.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Birth–death points of a one-parameter family are isolated degeneracies

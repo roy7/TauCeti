@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.RegularLocalRing.RegularAlgebraMap.Basic
-public import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.RingTheory.RegularLocalRing.Basic
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 
 /-!
 # Geometric reducedness of regular maps

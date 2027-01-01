@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Calculus.Morse.Linearization
 public import TauCeti.Analysis.InnerProductSpace.Hemisphere
-public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 public import TauCeti.Geometry.Sphere.LinearIsometry
 import Mathlib.Analysis.Calculus.Deriv.Inv
@@ -18,6 +18,8 @@ import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Normed.Module.Sphere
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Sphere.Connected
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The height function on the unit sphere is a Morse function

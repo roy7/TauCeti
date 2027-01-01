@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Invertibility and lattice transport for unit-diagonal period matrices

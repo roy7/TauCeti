@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.Basic
-public import TauCeti.Topology.CWComplex.Classical.Countable
+import TauCeti.Topology.CWComplex.Classical.Countable
 import TauCeti.Topology.Coherent
 import TauCeti.Topology.Separation.Quotient
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # The James reduced product of a CW complex with countably many cells is a topological monoid

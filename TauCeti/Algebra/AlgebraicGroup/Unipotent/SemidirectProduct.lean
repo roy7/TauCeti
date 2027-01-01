@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SemidirectProduct
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Product
-public import TauCeti.GroupTheory.SemidirectProduct
-public import TauCeti.RepresentationTheory.Unipotent.NormalJoin
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Product
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.RepresentationTheory.Unipotent.NormalJoin
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Smooth unipotence of semidirect products

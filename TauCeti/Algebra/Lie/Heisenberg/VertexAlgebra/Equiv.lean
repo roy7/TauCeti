@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-! # Isometric equivalences of Heisenberg vertex algebras
 

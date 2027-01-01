@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Generator.Basic
-public import TauCeti.CategoryTheory.Abelian.ImageSubobject
+import TauCeti.CategoryTheory.Abelian.ImageSubobject
 
 import TauCeti.CategoryTheory.Subobject.Image
+public import Mathlib.CategoryTheory.Subobject.Limits
+public import Mathlib.CategoryTheory.Abelian.Basic
 
 /-!
 # Epimorphisms out of coproducts of a separator

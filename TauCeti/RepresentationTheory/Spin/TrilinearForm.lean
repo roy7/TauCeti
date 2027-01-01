@@ -7,12 +7,17 @@ module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Basic
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
-public import TauCeti.RepresentationTheory.Spin.Equivariance
+import TauCeti.RepresentationTheory.Spin.Equivariance
 public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
-public import TauCeti.RepresentationTheory.Spin.ReversalPairing
+import TauCeti.RepresentationTheory.Spin.ReversalPairing
 import Mathlib.Algebra.Lie.OfAssociative
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 import TauCeti.RepresentationTheory.Spin.HalfSpin.Weight
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.ReversalPairing
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Clifford-multiplication trilinear form on vectors and spinors

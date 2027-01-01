@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Nonvanishing
+import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Nonvanishing
 import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.DoubleCoset
 import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.BaseChange
 import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Distinguished
 import TauCeti.GroupTheory.Perm.Parabolic.Intersection
 import TauCeti.Algebra.Polynomial.Laurent.Units
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
+import TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy
+public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+public import TauCeti.GroupTheory.Perm.Parabolic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The equal-shape row-column sandwich

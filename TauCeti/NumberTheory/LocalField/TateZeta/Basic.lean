@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 public import Mathlib.MeasureTheory.Group.Integral
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The local Tate zeta integral

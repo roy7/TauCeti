@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Module.Torsion
+import TauCeti.Algebra.Polynomial.Module.Torsion
 public import TauCeti.LinearAlgebra.End.JordanChain.Partition
 public import Mathlib.Data.Multiset.Fintype
 import TauCeti.Algebra.Order.BigOperators.Sum.Min
 import TauCeti.Algebra.Polynomial.Module.AEval
 import TauCeti.Data.Multiset.Count.LE
 import TauCeti.LinearAlgebra.End.Prod
+public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
+public import Mathlib.Algebra.Polynomial.Module.AEval
 
 /-!
 # The orbit type of an endomorphism

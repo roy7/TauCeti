@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.BaseChangeMap
 public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Coroot
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Restriction of generated E₇ tangent vectors under arbitrary base change

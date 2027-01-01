@@ -16,6 +16,7 @@ import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Module.Compact
 import TauCeti.Topology.Algebra.Ring.Ideal
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The topology of a compact Hausdorff noetherian ring is adic

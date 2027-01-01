@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Invertible
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.NonsplitCenter
-public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.NonsplitCenter
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 
 import Mathlib.Data.Nat.Prime.Int
 import TauCeti.Algebra.Squarefree
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Center
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Quaternion
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # A rational quaternary Spin group with nonsplit center

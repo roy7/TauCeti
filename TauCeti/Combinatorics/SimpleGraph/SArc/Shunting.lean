@@ -11,6 +11,9 @@ public import TauCeti.Combinatorics.SimpleGraph.SArc
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.Ihara.Irreducible
+public import TauCeti.Combinatorics.SimpleGraph.Backtracking
+import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The shunting digraph of `s`-arcs

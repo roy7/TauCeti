@@ -12,6 +12,10 @@ public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Semisimple
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Maschke's theorem for intertwining maps

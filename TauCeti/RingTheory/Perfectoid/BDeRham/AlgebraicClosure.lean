@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
-public import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+import TauCeti.RingTheory.Perfectoid.Padic
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.FormallyEtale
 import TauCeti.RingTheory.Perfectoid.BDeRham.Section
 import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
+public import TauCeti.RingTheory.Perfectoid.BDeRham.Action
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The algebraic closure of `ℚ_p` inside `B_dR⁺`

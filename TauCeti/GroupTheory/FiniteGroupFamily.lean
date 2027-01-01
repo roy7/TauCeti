@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.Grp.FiniteGrp
-public import TauCeti.Algebra.Group.FiniteStructure
+import TauCeti.Algebra.Group.FiniteStructure
 public import Mathlib.Basic.Finite.Sigma
 public import Mathlib.Data.Fintype.EquivFin
 public import Mathlib.Data.Fintype.Sigma

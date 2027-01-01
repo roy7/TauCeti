@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
 import TauCeti.Algebra.AlgebraicGroup.Representation.Normal.ShortExact
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Extensions of unipotent groups are unipotent

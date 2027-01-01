@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.CharP.LocalRing
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Reduction.ResidueAction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Basic
 public import TauCeti.RingTheory.Henselian.IntegrallyClosed
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.Reduction

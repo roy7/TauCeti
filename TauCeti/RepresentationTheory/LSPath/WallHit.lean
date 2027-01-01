@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.LSPath.Concatenation
+import TauCeti.RepresentationTheory.LSPath.Concatenation
+public import TauCeti.RepresentationTheory.LSPath.RootOperator
 
 /-!
 # The first wall hit of a path

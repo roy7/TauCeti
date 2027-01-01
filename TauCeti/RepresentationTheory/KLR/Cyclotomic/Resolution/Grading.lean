@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Modules
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Grading
 public import TauCeti.Algebra.Category.GradedModuleCat.Basic
 public import TauCeti.Algebra.Module.GradedModule.Quotient
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Ideal
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded partial cyclotomic quotients

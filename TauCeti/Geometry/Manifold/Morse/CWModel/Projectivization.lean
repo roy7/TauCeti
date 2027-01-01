@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
-public import TauCeti.Geometry.Manifold.Morse.Projectivization
+import TauCeti.Geometry.Manifold.Morse.CWModel.Lacunary
+import TauCeti.Geometry.Manifold.Morse.Projectivization
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Geometry.Manifold.Morse.CWModel
+public import Mathlib.Topology.Algebra.Projectivization
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.CWComplex.Classical.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Equiv
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Morse CW model of projective space

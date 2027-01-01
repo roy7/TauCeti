@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection.Associated
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection.Associated
 import TauCeti.Geometry.Lie.FundamentalVectorField.Orthogonal
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
 
 /-!
 # The curvature of the connection form of a metric connection

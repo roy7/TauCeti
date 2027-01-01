@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.ContinuousDual
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.ContinuousZModDual
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Surjectivity detected by the Frattini quotient

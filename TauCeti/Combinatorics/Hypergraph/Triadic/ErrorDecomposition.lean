@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Colored.Stability
+import TauCeti.Combinatorics.Hypergraph.Colored.Stability
 public import TauCeti.Combinatorics.Hypergraph.Triadic.ExceptionalPrediction
 public import TauCeti.Combinatorics.Hypergraph.Triadic.Nontransversal
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset

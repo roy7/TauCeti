@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
 public import TauCeti.Topology.Homotopy.CylinderLoops
+import Mathlib.Topology.UniformSpace.CompactConvergence
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The loops of a map of the plane along the end of a PSS plane

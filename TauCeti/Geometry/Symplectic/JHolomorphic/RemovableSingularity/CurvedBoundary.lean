@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.TotallyReal.FlatChart
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity.Boundary
-public import TauCeti.LinearAlgebra.TotallyReal.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity.Boundary
+import TauCeti.LinearAlgebra.TotallyReal.Basic
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Geometry.Symplectic.CompatibleMetric
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Removal of a boundary puncture at a curved totally real boundary, in one chart

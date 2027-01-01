@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Double.Quotient
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ScalarExtension
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Borel double over an extension of the field of parameters

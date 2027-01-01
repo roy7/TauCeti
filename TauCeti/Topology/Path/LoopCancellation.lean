@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Path
-public import TauCeti.Topology.Order.LoopCancellation
+import TauCeti.Topology.Order.LoopCancellation
 import TauCeti.Topology.Path.Basic
 import TauCeti.Topology.UnitInterval.Collapse
 

@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.RingedSpace.LocallyRingedSpace
 public import Mathlib.Topology.Category.TopCat.ULift
 public import TauCeti.Algebra.Category.Ring.ULift
-public import TauCeti.Topology.Sheaves.Homeomorph
+import TauCeti.Topology.Sheaves.Homeomorph
 public import Mathlib.Geometry.RingedSpace.OpenImmersion
 public import Mathlib.AlgebraicGeometry.GammaSpecAdjunction
 import Mathlib.CategoryTheory.Filtered.Final

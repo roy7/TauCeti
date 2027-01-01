@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Geometry.Manifold.Riemannian.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Coordinates
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ClosedNeighborhood
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ClosedNeighborhood
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Neighborhood
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Closed normal discs over closed submanifolds

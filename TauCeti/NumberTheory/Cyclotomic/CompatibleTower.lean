@@ -8,12 +8,14 @@ module
 public import Mathlib.FieldTheory.Galois.Abelian
 public import Mathlib.RingTheory.Norm.Defs
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.NumberTheory.Cyclotomic.Adjoin
+import TauCeti.NumberTheory.Cyclotomic.Adjoin
 public import TauCeti.RingTheory.Cyclotomic.Basic
-public import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.RingTheory.RootsOfUnity.TateModule.Complex
+import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.RingTheory.RootsOfUnity.TateModule.Complex
 import Mathlib.RingTheory.Norm.Transitivity
 import TauCeti.FieldTheory.IntermediateField.Adjoin.AddInv
+public import TauCeti.RingTheory.RootsOfUnity.TateModule
+public import Mathlib.Data.ZMod.Units
 
 /-!
 # Compatible cyclotomic towers

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Charted
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Fppf
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Fppf
 
 import TauCeti.AlgebraicGeometry.Limits.Coproduct.KernelPair
+public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Galois coverings of schemes

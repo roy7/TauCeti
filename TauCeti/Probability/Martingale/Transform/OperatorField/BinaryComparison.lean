@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.Maximal.PredictableJumps
+import TauCeti.Probability.Martingale.Transform.Maximal.PredictableJumps
 public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
 import TauCeti.Analysis.Normed.Module.Dual.Functoriality
 import TauCeti.Probability.Martingale.Transform.Maximal.ConjugateFactor
@@ -14,6 +14,7 @@ import TauCeti.Probability.Martingale.Transform.OperatorField.DualBound
 import TauCeti.Probability.Martingale.Transform.OperatorField.Duality
 import TauCeti.Probability.Martingale.Transform.OperatorField.FiniteLevels
 import TauCeti.Probability.Martingale.Transform.WeakOne.TwoSided
+public import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
 
 /-!
 # Comparison of strong transform bounds on finite binary filtrations

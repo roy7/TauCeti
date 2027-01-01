@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Symmetric
 public import TauCeti.Algebra.HopfAlgebra.Antipode
-public import TauCeti.Algebra.HopfAlgebra.Integral.Modular
+import TauCeti.Algebra.HopfAlgebra.Integral.Modular
+import TauCeti.Algebra.HopfAlgebra.HopfModule.Dual
+public import TauCeti.Algebra.HopfAlgebra.Integral.Basic
 
 /-!
 # Symmetric finite-dimensional Hopf algebras

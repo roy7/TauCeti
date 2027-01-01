@@ -8,6 +8,10 @@ module
 public import TauCeti.KnotTheory.PDCode.Jones.Basic
 public import TauCeti.KnotTheory.PDCode.Oriented.CrossingInsertion
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The oriented Jones skein relation

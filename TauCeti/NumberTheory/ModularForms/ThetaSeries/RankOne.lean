@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Functoriality
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Functoriality
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.QExpansion
 public import Mathlib.NumberTheory.ModularForms.JacobiTheta.OneVariable
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.OneVariable
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The theta series of the integers

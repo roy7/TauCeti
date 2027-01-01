@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Cdf
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Cdf
+import TauCeti.Probability.Distributions.Geometric.Basic
 
 import TauCeti.Probability.Distributions.Dirac
+public import Mathlib.Probability.Distributions.Geometric
+public import Mathlib.Probability.CDF
 
 /-!
 # The geometric cumulative distribution function

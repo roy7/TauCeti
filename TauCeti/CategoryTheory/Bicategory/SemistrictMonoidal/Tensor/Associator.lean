@@ -6,6 +6,8 @@ Authors: Jincheng Guu
 module
 
 public import TauCeti.CategoryTheory.Bicategory.SemistrictMonoidal.Tensor.Basic
+import TauCeti.CategoryTheory.Bicategory.Basic
+import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
 
 /-!
 # Associator coherence of the binary tensor comparison

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
 public import Mathlib.CategoryTheory.IsoCat
+public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 
 /-!
 # Transport of fibrations through isomorphisms of categories

@@ -10,6 +10,8 @@ import TauCeti.Algebra.Lie.Killing.JordanDecomposition.Cartan
 import TauCeti.Algebra.Lie.Subalgebra.Normalizer
 import TauCeti.Algebra.Lie.Symplectic.Killing
 import TauCeti.LinearAlgebra.JordanChevalley.AdjointPair
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Nondegenerate families of quadratic forms are commuting and semisimple

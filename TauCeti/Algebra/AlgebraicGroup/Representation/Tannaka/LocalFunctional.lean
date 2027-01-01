@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Monoidal
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
-public import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.LinearAlgebra.Dual.BaseChange
 import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Local functionals from tensor automorphisms

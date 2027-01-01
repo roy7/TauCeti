@@ -13,6 +13,8 @@ public import TauCeti.NumberTheory.NumberField.AddChar.Basic
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.NumberTheory.GaussSum.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gauss sums of Grossencharacters

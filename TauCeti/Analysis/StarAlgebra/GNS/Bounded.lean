@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Star.Subalgebra
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.Analysis.InnerProductSpace.StarOrder
-public import TauCeti.Analysis.InnerProductSpace.Positive.VectorFunctional
+import TauCeti.Analysis.InnerProductSpace.Positive.VectorFunctional
 public import TauCeti.Analysis.StarAlgebra.GNS.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.Normed.Operator.Completion

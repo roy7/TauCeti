@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
-public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.Hom
+import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.Hom
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Pullback.Sections
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 
 /-!
 # Sections of the pullback of a tensor product of modules

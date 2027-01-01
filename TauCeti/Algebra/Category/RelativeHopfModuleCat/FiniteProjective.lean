@@ -8,10 +8,10 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
 public import TauCeti.Algebra.Category.RelativeHopfModuleCat.Monoidal
-public import TauCeti.Algebra.Category.RelativeHopfModuleCat.Idempotents
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.Algebra.Category.RelativeHopfModuleCat.Idempotents
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Finite projective relative Hopf modules

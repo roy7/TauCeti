@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Clutching
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.DualGraph
-public import TauCeti.Geometry.Manifold.Diffeomorph.Sigma
+import TauCeti.Geometry.Manifold.Diffeomorph.Sigma
+import TauCeti.Logic.Equiv.Sum
 
 /-!
 # Clutching glued nodal curves

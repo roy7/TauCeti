@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Normality
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Normality
 
 import TauCeti.Algebra.Algebra.Hom.Translation
+public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Coinvariants
 
 /-!
 # Corestriction of braided coactions and split homomorphisms of braided bialgebras

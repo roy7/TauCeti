@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Tail.ShiftInvariant
+import TauCeti.Probability.Process.Tail.ShiftInvariant
 public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
 public import TauCeti.Probability.Process.Cylinder
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Data.Fin.StrictMono
+public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Moving a block through a reindexing, over an invariant event

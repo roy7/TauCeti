@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Elementary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Elementary
 
 import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm.Normalizer
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.StandardForm
+public import TauCeti.GroupTheory.LeftMultipliers
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Transpose
 
 /-!
 # The last interchange preserves the standard-form value

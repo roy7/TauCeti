@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.GraphEpigraph.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Geodesic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Geodesic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Geodesics of the region above a graph are straight segments

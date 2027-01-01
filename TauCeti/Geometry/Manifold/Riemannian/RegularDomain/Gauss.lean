@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Immersion
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Immersion
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Gauss.Manifold
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.VectorSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
+import TauCeti.Geometry.Manifold.Boundary.SmoothMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Gauss equation for the boundary of a regular domain

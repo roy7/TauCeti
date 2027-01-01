@@ -15,6 +15,9 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Planar.BallPotential
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Average.ChangeOfVariables
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The fundamental solution is superharmonic

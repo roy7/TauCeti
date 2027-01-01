@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.PrevertexUniqueness
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.PrevertexUniqueness
 import TauCeti.Analysis.Complex.UpperHalfPlane.Affine
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.Analysis.Contour.PolarPart.PartialFraction
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of Schwarz--Christoffel parameters

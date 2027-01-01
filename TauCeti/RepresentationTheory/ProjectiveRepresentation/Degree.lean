@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Degree.Center
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.CommonExtension
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Center
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.CommonExtension
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # The degree of an irreducible projective representation divides the order of the group

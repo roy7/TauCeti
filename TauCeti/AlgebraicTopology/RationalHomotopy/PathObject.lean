@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Homotopy
 
 import TauCeti.Algebra.Homology.Contraction.Linear.TensorProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The inclusion into and the evaluations out of `A ⊗ Λ(t, dt)` are quasi-isomorphisms

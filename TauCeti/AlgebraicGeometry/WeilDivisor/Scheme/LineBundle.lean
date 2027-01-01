@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LinearEquivalence
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LocalTriviality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LinearEquivalence
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LocalTriviality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Invertible
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Line-bundle classes attached to Weil divisors

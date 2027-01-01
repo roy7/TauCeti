@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Norm
 public import Mathlib.Topology.MetricSpace.Cover
-public import TauCeti.Analysis.Normed.Group.Cover
+import TauCeti.Analysis.Normed.Group.Cover
 import Mathlib.Algebra.Order.Round
 import Mathlib.Data.Int.Interval
 

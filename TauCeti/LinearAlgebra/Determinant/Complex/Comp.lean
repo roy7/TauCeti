@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Determinant.Comp.Basic
 public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
+import TauCeti.RingTheory.Finiteness.Finsupp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex orientations and the determinant line of a composition

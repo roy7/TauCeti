@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Schur
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite

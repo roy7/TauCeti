@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
-public import TauCeti.Analysis.Complex.PlaneSeparation.Segment
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.ClosingSide
+import TauCeti.Analysis.Complex.PlaneSeparation.Segment
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
 
 /-!
 # Separating nonconvex Schwarz--Christoffel sides from the closing sides

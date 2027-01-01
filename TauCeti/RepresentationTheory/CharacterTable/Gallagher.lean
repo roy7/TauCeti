@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SemidirectProduct
-public import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
+import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 import TauCeti.RepresentationTheory.CharacterTable.Automorphism
 import TauCeti.RepresentationTheory.LinHom.SubgroupSum
+public import TauCeti.RepresentationTheory.CharacterTable.Table
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.Character.Basic
 
 /-!
 # Gallagher's correspondence

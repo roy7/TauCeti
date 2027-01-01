@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Gray.Stationary
-public import TauCeti.Geometry.Contact.Hamiltonian.PrescribedLinearization
+import TauCeti.Geometry.Contact.Gray.Stationary
+import TauCeti.Geometry.Contact.Hamiltonian.PrescribedLinearization
 import TauCeti.Geometry.Contact.Flat
 import TauCeti.Geometry.Contact.Reeb
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
@@ -20,6 +20,12 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.RestPoint
+public import TauCeti.Geometry.Contact.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Flat
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gray's isotopy corrected to the identity on the contact hyperplanes

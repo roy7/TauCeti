@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Cusps
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Holomorphic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Cusps
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Holomorphic
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Independence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Invariance
 
 /-!
 # The twisted slash sum descends to the nebentypus character spaces

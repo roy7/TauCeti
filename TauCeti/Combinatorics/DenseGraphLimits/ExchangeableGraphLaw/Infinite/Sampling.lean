@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Basic
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Mixture
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Infinite
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # The infinite graphon sampler as an exchangeable law

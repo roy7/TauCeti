@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.RingedSpace.OpenImmersion
-public import TauCeti.Topology.Sheaves.Functors
+import TauCeti.Topology.Sheaves.Functors
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 
 /-!

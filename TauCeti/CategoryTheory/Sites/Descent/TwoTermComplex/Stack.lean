@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Basic
+public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Map
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The stack `h¹/h⁰` of a presheaf of two-term complexes

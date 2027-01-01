@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
 public import TauCeti.Algebra.AlgebraicGroup.RelativePosition.Basic
 public import TauCeti.GroupTheory.FixedSubgroup.Coset
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell.LocalRing
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Descent
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Galois-fixed points of Schubert cells

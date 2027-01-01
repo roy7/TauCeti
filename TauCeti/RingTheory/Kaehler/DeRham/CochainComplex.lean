@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.GradedCochainComplex
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
+import TauCeti.RingTheory.GradedAlgebra.AlgHom
 
 /-!
 # The algebraic de Rham complex as a cochain complex of modules

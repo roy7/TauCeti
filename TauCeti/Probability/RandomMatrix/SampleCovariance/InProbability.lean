@@ -5,13 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.SampleCovariance.MarchenkoPastur
+import TauCeti.Probability.RandomMatrix.SampleCovariance.MarchenkoPastur
 
 import Mathlib.MeasureTheory.Integral.Indicator
 import Mathlib.Probability.HasLawExists
 import Mathlib.Probability.IdentDistribIndep
 import TauCeti.Analysis.Matrix.SampleCovariance.Measurable
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Separable
+public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Marchenko–Pastur law in probability

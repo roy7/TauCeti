@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
-public import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Data.Finset.Card
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Basic
 
 /-!
 # Star discrepancy of finite samples

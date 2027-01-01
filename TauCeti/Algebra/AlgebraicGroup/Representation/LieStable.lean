@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.LieAlgebra
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.LieAlgebra
+import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 import TauCeti.Algebra.AlgebraicGroup.Connected.AlgebraicallyClosed
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Lie-stable subspaces in characteristic zero

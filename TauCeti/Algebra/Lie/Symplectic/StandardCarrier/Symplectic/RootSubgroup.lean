@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Integral
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Base
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
+import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Generation
 
 /-!
 # Numbered Kostant root subgroups in the symplectic group

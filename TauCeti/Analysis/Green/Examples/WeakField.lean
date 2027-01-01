@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.RectangleComparison
+import TauCeti.Analysis.Green.RectangleComparison
 public import Mathlib.Analysis.Calculus.Deriv.Abs
+public import TauCeti.Analysis.Green.Division.Rectangle
+import TauCeti.Analysis.Green.Division.Green
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # A continuous field beyond the full `C¹` hypothesis

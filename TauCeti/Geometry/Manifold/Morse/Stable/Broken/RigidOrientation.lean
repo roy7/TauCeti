@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.ZeroDim.Cubical
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.ZeroDim.Cubical
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Collar
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral fundamental classes of the spaces of rigid trajectories

@@ -9,7 +9,7 @@ public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 public import Mathlib.RingTheory.Discriminant
 public import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.FieldTheory.Trace
+import TauCeti.FieldTheory.Trace
 import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 import Mathlib.RingTheory.Localization.NumDen
 import TauCeti.FieldTheory.Minpoly

@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import Mathlib.RingTheory.MvPowerSeries.Inverse
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.WExpansion
-public import TauCeti.RingTheory.MvPowerSeries.Equiv
-public import TauCeti.RingTheory.MvPowerSeries.Inverse
-public import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
+import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Inverse
+import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
 import TauCeti.RingTheory.MvPowerSeries.Derivative
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # The chord through two points of a Weierstrass curve near the origin

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
-public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
+import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Sobolev.Conformal.Compact
 import TauCeti.MeasureTheory.Function.Lp.Linfty.Basic
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart
 
 /-!
 # Changing the asymptotics of a first-order operator at an end changes the index by a cylinder

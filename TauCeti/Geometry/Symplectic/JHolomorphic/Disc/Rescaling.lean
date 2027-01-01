@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Existence
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Existence
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Analysis.RCLike.Lemmas
@@ -18,6 +18,10 @@ import TauCeti.Analysis.Normed.Algebra.CayleyChart
 import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Pseudoholomorphic discs for structures of class `C²`

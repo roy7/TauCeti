@@ -10,6 +10,7 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvarianc
 public import Mathlib.Topology.Homotopy.TopCat.ToSSet
 import TauCeti.Topology.EMetricSpace.Lipschitz.Compact
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Homotopies of Lipschitz singular chains

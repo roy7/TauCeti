@@ -6,19 +6,20 @@ Authors: Chris Birkbeck
 module
 
 public import Mathlib.NumberTheory.Modular
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
-public import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.GroupTheory.Index.Basic
 import TauCeti.GroupTheory.QuotientGroup.ThirdIso
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.MeasureTheory.Group.FundamentalDomain
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
 import TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Measure theory of the standard fundamental domain

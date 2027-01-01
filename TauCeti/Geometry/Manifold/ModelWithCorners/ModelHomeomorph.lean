@@ -8,6 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Topology.OpenPartialHomeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Homeomorphisms of model spaces induced by linear equivalences

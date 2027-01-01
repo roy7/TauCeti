@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.IntegralVertex
+import TauCeti.Analysis.Convex.Polyhedron.IntegralVertex
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.NonnegSolution
 import TauCeti.Logic.Function.Extend
+public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
+public import Mathlib.Analysis.Convex.Extreme
+public import Mathlib.Basic.Real.Basic
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # The Hoffman–Kruskal theorem

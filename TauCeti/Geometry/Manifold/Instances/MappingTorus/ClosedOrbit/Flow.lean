@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Flow.ClosedOrbit
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
+import TauCeti.Geometry.Diffeomorphism.Action
 
 /-!
 # The closed orbits of the suspension flow are the periodic orbits of the monodromy

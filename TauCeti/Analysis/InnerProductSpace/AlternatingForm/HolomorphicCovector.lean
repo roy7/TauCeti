@@ -7,8 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Complex
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.ComplexContraction.Basic
-public import TauCeti.Analysis.InnerProductSpace.Gram.DualMetric
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.ComplexContraction.Basic
+import TauCeti.Analysis.InnerProductSpace.Gram.DualMetric
+import TauCeti.Geometry.Symplectic.Complex.HermitianForm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gram products of `(1,0)`-covectors

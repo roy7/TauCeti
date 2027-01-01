@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere.Torus.Basic
 public import TauCeti.Topology.ConnectedComponents
-public import TauCeti.Topology.Order.RegionBetween
+import TauCeti.Topology.Order.RegionBetween
 import TauCeti.Algebra.AddCircle
 import TauCeti.Topology.Homeomorph.RegionBetween
 import TauCeti.Topology.Homeomorph.SetCongr

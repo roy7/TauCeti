@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.GroupAction.ConjAct
 public import TauCeti.GroupTheory.SemidirectProduct.Lift
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Determinant
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Conjugacy
+import TauCeti.GroupTheory.GroupAction.ConjAct.NormalSubgroup
 
 /-!
 # The standard embeddings of symplectic and orthogonal parameters

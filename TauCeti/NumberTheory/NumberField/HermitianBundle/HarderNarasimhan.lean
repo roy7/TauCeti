@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Supermodular
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Supermodular
 public import TauCeti.Order.HarderNarasimhan.Basic
 
 import Mathlib.Tactic.Linarith
 import TauCeti.Algebra.Module.LocalizedModule.Saturation
 import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Quotient
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Map
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Det.Basic
+public import TauCeti.NumberTheory.NumberField.HermitianBundle.Submodule
 
 /-!
 # The Harder–Narasimhan filtration of a hermitian vector bundle

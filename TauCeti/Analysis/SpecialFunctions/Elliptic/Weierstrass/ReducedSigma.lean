@@ -12,6 +12,8 @@ public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Sigma.Basic
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.LogDeriv
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Addition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reduced sigma functions of complex lattices

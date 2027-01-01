@@ -17,6 +17,7 @@ import TauCeti.Analysis.Complex.Laurent.Basic
 import TauCeti.Analysis.Complex.Taylor.GeometricRemainder
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Fourier.FourierCoeffOn
+public import TauCeti.Analysis.Calculus.FormalMultilinearSeries
 
 /-!
 # Cauchy coefficients as Fourier coefficients of boundary values

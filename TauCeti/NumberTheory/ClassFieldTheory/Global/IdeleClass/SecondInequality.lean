@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FirstInequality
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Index
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FirstInequality
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Index
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.NumberTheory.ClassFieldTheory.ClassField
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.CoprimeNorm
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.PrimeDegree
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.GaloisModule
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Formation
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The second fundamental inequality

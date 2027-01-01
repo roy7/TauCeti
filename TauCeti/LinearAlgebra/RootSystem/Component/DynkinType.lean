@@ -22,6 +22,7 @@ import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CartanType
+import TauCeti.LinearAlgebra.RootSystem.Classification
 
 /-!
 # Dynkin types of the irreducible components of an integral root datum

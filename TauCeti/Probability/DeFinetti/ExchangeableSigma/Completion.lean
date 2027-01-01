@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.ExchangeableSigma.Basic
+import TauCeti.Probability.DeFinetti.ExchangeableSigma.Basic
+public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Null augmentation of the exchangeable σ-algebra

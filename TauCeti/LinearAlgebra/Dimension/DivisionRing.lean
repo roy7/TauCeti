@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.Free
-public import TauCeti.Algebra.Algebra.Tower
+import TauCeti.Algebra.Algebra.Tower
 public import Mathlib.Algebra.Module.Submodule.Invariant
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.LinearAlgebra.End.Restrict

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Open
+import TauCeti.Geometry.Manifold.RegularValue.Open
 public import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Sard.Fredholm
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Meagreness of critical values on manifolds

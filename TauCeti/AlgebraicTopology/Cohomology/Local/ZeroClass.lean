@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Local.LocalIndex
-public import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Local.LocalIndex
+import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Relative
 public import Mathlib.LinearAlgebra.Complex.Orientation
 import TauCeti.AlgebraicTopology.Cohomology.Excision
 import TauCeti.Analysis.Complex.Conformal.LocalIndex
 import TauCeti.Topology.Homotopy.Affine
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+public import TauCeti.AlgebraicTopology.Cohomology.Local.Orientation
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The zero class of a complex function and its multiplicity law

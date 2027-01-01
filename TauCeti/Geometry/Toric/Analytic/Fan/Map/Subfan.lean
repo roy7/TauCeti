@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Preimage
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
-public import TauCeti.Geometry.Toric.Analytic.Fan.Subfan.Orbit
-public import TauCeti.Topology.Category.TopCat.Pullback
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Orbit
+import TauCeti.Geometry.Toric.Analytic.Fan.Subfan.Orbit
+import TauCeti.Topology.Category.TopCat.Pullback
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
 
 /-!
 # Restricting analytic toric maps to open subfans

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Pow.PositiveRootLift.Basic
-public import TauCeti.Analysis.SpecialFunctions.Pow.Real.Algebraicity
+import TauCeti.Analysis.SpecialFunctions.Pow.Real.Algebraicity
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 
 /-!
 # Algebraicity of root lifts

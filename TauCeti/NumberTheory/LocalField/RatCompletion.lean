@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.LocalField.Henselian
 public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 public import TauCeti.RingTheory.Valuation.ValuativeRel.Henselian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The completions of `ℚ` at its finite places are `p`-adic fields

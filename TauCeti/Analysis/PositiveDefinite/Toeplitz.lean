@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
 import TauCeti.LinearAlgebra.Matrix.PosDef.Sylvester
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Toeplitz sections of positive-definite sequences

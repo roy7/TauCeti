@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Meridian
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Stabilizer
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Elliptic
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Orbit
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 
 /-!
 # Elliptic orbits extracted from a fundamental polygon

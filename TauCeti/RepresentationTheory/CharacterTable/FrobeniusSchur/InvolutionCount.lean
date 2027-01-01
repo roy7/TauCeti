@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.SquareRoot
+import TauCeti.Algebra.Group.SquareRoot
 public import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.Table
 import TauCeti.RepresentationTheory.CharacterTable.FrobeniusSchur.Trichotomy
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
 
 /-!
 # The Frobenius-Schur involution count

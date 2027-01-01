@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Topology.MetricSpace.AsymptoticDimension.Union
 import Mathlib.Topology.Instances.Rat
+import Mathlib.Analysis.Complex.Trigonometric
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.MetricSpace.Isometry
+import TauCeti.Topology.MetricSpace.AsymptoticDimension.CoarseEmbedding
+import TauCeti.Logic.ChainConnected
 
 /-!
 # Examples for the permanence of asymptotic dimension

@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
+import TauCeti.Topology.Instances.AddCircle.UnitAddTorus
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.Topology.Algebra.Module.LocallyConvex
 import TauCeti.Topology.Instances.AddCircle.Lift
+public import Mathlib.Topology.Instances.AddCircle.Real
 
 /-!
 # Lifts of maps into the unit torus

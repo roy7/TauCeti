@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Different
-public import TauCeti.RingTheory.DedekindDomain.RamificationLocus
+import TauCeti.RingTheory.DedekindDomain.RamificationLocus
 import TauCeti.NumberTheory.RamificationInertia.Tower
 import TauCeti.NumberTheory.RamificationInertia.Galois
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove

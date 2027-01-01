@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 public import Mathlib.CategoryTheory.Bicategory.FunctorBicategory.Pseudo
-public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Comparison
-public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Equivariance
+import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Comparison
+import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Equivariance
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.NormalizedTransport.Functor
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.NormalizedTransport.Reconstruction
 

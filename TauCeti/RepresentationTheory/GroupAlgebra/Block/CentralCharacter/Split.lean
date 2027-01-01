@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.ScalarExtension
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split
-public import TauCeti.RingTheory.Idempotents.Jacobson
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.CentralCharacter.ScalarExtension
+import TauCeti.RepresentationTheory.GroupAlgebra.Split
+import TauCeti.RingTheory.Idempotents.Jacobson
 import TauCeti.RingTheory.Semisimple.CentralCharacter
+import TauCeti.RingTheory.Idempotents.Primitive.AlgHom
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Basic
+public import TauCeti.Algebra.MonoidAlgebra.Center
+import TauCeti.Algebra.Subalgebra.Center.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Central characters of blocks over a splitting field

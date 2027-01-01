@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Dual.Norming
-public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.Analysis.Normed.Module.Dual.Norming
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 public import Mathlib.MeasureTheory.Measure.Tight
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 /-!
 # Scalar tests for convergence in measure under tightness

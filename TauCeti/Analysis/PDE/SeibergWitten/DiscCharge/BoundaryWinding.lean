@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.CurvatureComparison
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.TransverseFlux
+import TauCeti.Analysis.PDE.SeibergWitten.CurvatureComparison
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.TransverseFlux
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Support.Prod
 import TauCeti.Topology.Discrete
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The boundary winding of fields whose currents converge to a multiple of a curve

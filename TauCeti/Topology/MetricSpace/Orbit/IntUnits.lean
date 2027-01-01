@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.GroupWithZero.Units.Fintype
-public import TauCeti.Topology.Algebra.MulAction.Discrete
-public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.MetricSpace.IsometricSMul
 public import TauCeti.Topology.MetricSpace.Orbit.Quotient
 import TauCeti.GroupTheory.GroupAction.Orbit.IntUnits
 

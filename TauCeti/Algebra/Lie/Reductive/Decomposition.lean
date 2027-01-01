@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.Prod
 public import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Transport
 import TauCeti.LinearAlgebra.End.Prod
+public import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Automorphism decomposition on `Z(L) ⊕ [L, L]`

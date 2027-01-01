@@ -7,7 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Basic
 public import TauCeti.AlgebraicGeometry.Stack.Gerbe.Over
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Base
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Base
+public import TauCeti.CategoryTheory.Sites.Descent.Discrete.Moduli
+public import TauCeti.CategoryTheory.Sites.Descent.Moduli
+public import TauCeti.AlgebraicGeometry.Stack.OfSheaf
 
 /-!
 # Gerbes over algebraic spaces and their base

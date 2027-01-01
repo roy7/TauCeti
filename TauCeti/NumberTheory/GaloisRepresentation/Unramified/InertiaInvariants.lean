@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.NumberTheory.GaloisRepresentation.Unramified.Basic
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Hom
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Hom
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
 import TauCeti.RepresentationTheory.BaseChange.Invariants
 import TauCeti.RepresentationTheory.Intertwining

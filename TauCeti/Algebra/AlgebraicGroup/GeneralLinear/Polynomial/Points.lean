@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.StandardComodule
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
+import TauCeti.Algebra.Coalgebra.Comodule.Descent
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Polynomial representations of `GLₙ` as actions of matrices

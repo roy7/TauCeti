@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.Exact
+import TauCeti.Topology.Homotopy.SerreFibration.Exact
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 
 /-!
 # Connectivity of a Serre fibration and of its fibres

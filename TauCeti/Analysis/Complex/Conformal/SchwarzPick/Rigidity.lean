@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Hyperbolic.Distance
-public import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Classification
+import TauCeti.Analysis.Complex.Conformal.UnitDisc.Automorphism.Classification
 import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Isometry
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Basic
+import Mathlib.Analysis.Complex.Schwarz
 
 /-!
 # Rigidity in the Schwarz--Pick theorem

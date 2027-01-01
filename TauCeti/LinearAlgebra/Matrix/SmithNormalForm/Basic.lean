@@ -12,6 +12,7 @@ import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.Reindex
 import TauCeti.LinearAlgebra.Matrix.CornerBlockSucc
 import TauCeti.RingTheory.Valuation.FinsetDvd
+import TauCeti.LinearAlgebra.Matrix.Defs
 
 /-!
 # Existence of Smith normal forms

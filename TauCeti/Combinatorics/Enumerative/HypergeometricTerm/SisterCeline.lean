@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.Enumerative.HypergeometricTerm.Proper
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Algebra.MvPolynomial.Fin.Two
 import TauCeti.RingTheory.Polynomial.Pochhammer
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Sister Celine's theorem

@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.Enumerative.Foata.Basic
 import TauCeti.Data.List.Pairwise
 import TauCeti.GroupTheory.Perm.List
 import TauCeti.GroupTheory.Perm.Poincare
+import TauCeti.Combinatorics.Enumerative.ListStatistics
 
 /-!
 # Foata's bijection of the symmetric group

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bialgebra.BaseChange
+import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
+public import Mathlib.RingTheory.Bialgebra.TensorProduct
+import TauCeti.Algebra.Coalgebra.BaseChange
+public import TauCeti.Algebra.TensorProduct.BaseChange
 
 /-!
 # Scalar conjugation of bialgebra morphisms

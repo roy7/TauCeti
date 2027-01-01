@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 import Mathlib.Analysis.Complex.UpperHalfPlane.FixedPoints
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rho
-import TauCeti.Topology.MetricSpace.IsometricSMul
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The isometry group of the upper half-plane is `PGL(2, ℝ)`

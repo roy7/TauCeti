@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.MeasureTheory.Function.L2Space
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
-public import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
+import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.Deriv.Mul
@@ -26,6 +26,10 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Caratheodory
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Pettis
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+import TauCeti.Analysis.Normed.Module.Dual.Separable
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Existence for linear parabolic equations

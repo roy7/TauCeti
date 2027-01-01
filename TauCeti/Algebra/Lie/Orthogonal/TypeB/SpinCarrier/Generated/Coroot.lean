@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.StandardComodule
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Root.Coordinates
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Root.Coordinates
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
 
 /-!
 # Simple-coroot differentials in the generated type-B spin group

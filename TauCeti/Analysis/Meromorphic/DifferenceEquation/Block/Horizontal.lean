@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Iteration
-public import TauCeti.Analysis.Meromorphic.LaurentSeries.Matrix
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.Iteration
+import TauCeti.Analysis.Meromorphic.LaurentSeries.Matrix
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.BirkhoffGuenther
-public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Block.Horizontal
+import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Block.Horizontal
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Analytic and formal horizontal maps between integral-slope blocks

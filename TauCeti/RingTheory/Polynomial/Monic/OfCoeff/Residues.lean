@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 public import Mathlib.RingTheory.AdjoinRoot
 import TauCeti.RingTheory.AdjoinRoot.ChineseRemainder
 import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.DegreeLT
 
 /-!
 # Residues of monic polynomials of fixed degree

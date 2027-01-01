@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Group.WordMetric.Quasiconvex.Basic
 import Mathlib.LinearAlgebra.Basis.Fin
 import TauCeti.Analysis.Normed.Group.Int
 import TauCeti.Geometry.Group.WordMetric.Quasiconvex.Basis
+import TauCeti.Geometry.Group.WordMetric.Basic
 
 /-!
 # Quasiconvexity of subgroups of `ℤ` and `ℤ²`

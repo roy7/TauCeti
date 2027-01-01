@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Jacobson.Semiprimary
 public import TauCeti.RingTheory.Jacobson.Module.Filtration
 public import TauCeti.RingTheory.Jacobson.Semilocal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The radical quotient of a module

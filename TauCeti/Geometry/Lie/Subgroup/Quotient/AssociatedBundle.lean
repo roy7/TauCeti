@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.GroupAction.DiagonalOrbits
-public import TauCeti.Geometry.Lie.Subgroup.Quotient.OrbitProjection
-public import TauCeti.Geometry.Manifold.GroupAction.BalancedProduct
+import TauCeti.Geometry.Lie.Subgroup.Quotient.OrbitProjection
+import TauCeti.Geometry.Manifold.GroupAction.BalancedProduct
+public import TauCeti.Geometry.Lie.Subgroup.Quotient
+import TauCeti.Geometry.Manifold.Submersion.Split
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+public import TauCeti.Topology.Covering.BalancedProduct.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # The associated bundle `M ×_G (G ⧸ K)` is the orbit space `M ⧸ K`

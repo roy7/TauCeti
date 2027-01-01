@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.KacMoody.Irreducible
-public import TauCeti.Algebra.Lie.Submodule.LocallyFinite
+import TauCeti.Algebra.Lie.Submodule.LocallyFinite
 import TauCeti.Algebra.Lie.Sl2.WeightString
+import TauCeti.Algebra.Lie.Submodule.Atom
 
 /-!
 # Integrability of simple highest-weight Kac–Moody modules

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Levi
+import TauCeti.Geometry.Contact.Levi
 import Mathlib.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 import TauCeti.Geometry.Manifold.Distribution.Annihilator
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+public import TauCeti.Geometry.Contact.Basic
+public import TauCeti.Geometry.Manifold.Distribution.Levi
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 
 /-!
 # Contact distributions

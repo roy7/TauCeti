@@ -11,6 +11,9 @@ public import TauCeti.GroupTheory.Amenable.Basic
 import TauCeti.GroupTheory.Amenable.Abelian
 import TauCeti.GroupTheory.Amenable.Extension
 import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.GroupTheory.Amenable.Subgroup
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Amenability of the affine group of a line

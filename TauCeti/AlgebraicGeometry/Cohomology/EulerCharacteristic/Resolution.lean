@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.Cohomology.QuasiSeparated
 import TauCeti.CategoryTheory.Exact.Resolution.AdditiveFunction
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.RingTheory.Length.Free
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Euler characteristic of a sheaf along a finite resolution

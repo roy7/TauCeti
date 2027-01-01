@@ -5,18 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ChangeOfVariables
-public import TauCeti.Analysis.PDE.Regularity.Hessian.ContinuousCoefficient.Regularity
-public import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary
-public import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.Regularity
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
-public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+import TauCeti.Analysis.PDE.Regularity.Hessian.ChangeOfVariables
+import TauCeti.Analysis.PDE.Regularity.Hessian.ContinuousCoefficient.Regularity
+import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary
+import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.Regularity
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Embedding
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.Analysis.Sobolev.Wkp.Gluing
 import TauCeti.Data.ENNReal.Induction
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `W^{2,q}` regularity up to a `C^{1,1}` boundary for continuous principal coefficients

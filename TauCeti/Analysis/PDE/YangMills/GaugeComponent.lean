@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Matrix
 import TauCeti.Analysis.Sobolev.WeakDeriv.Connected
 import TauCeti.Topology.ConnectedComponents
+public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Weakly differentiable gauge transformations stay in one component of `G`

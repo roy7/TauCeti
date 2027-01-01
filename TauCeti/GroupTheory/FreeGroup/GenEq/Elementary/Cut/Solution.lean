@@ -9,6 +9,7 @@ public import TauCeti.GroupTheory.FreeGroup.GenEq.Constraint
 public import TauCeti.GroupTheory.FreeGroup.GenEq.Elementary.Cut.Basic
 public import TauCeti.GroupTheory.FreeGroup.GenEq.Transformation
 import Mathlib.Data.Fin.VecNotation
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Cutting a base at a boundary connection: solutions, coordinate groups, and transformation

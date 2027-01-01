@@ -14,6 +14,7 @@ import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Connectio
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Contiguous
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Tricomi.Wronskian
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.ExpForm
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # Wronskians and connection of Whittaker's functions

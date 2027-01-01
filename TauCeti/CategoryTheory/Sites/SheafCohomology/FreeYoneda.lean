@@ -11,8 +11,8 @@ public import Mathlib.CategoryTheory.Adjunction.Additive
 public import Mathlib.CategoryTheory.Sites.Abelian
 public import Mathlib.CategoryTheory.Sites.Pullback
 public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeSheafSections
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeSheafSections
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
 
 import TauCeti.CategoryTheory.Preadditive.FunctorCategory

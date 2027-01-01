@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
+import TauCeti.Analysis.PDE.Schrodinger.MixedNorm
 public import TauCeti.Analysis.PDE.Schrodinger.TemperedDistribution
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.PDE.Schrodinger.Uniqueness
 import TauCeti.Analysis.PDE.Schrodinger.WeakSolution
+public import TauCeti.Analysis.PDE.Schrodinger.Duhamel
 
 /-!
 # Strichartz estimates for Fourier derivatives of Schrödinger solutions

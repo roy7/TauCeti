@@ -9,7 +9,7 @@ public import TauCeti.Analysis.Matrix.GeneralLinearGroup.ContinuousLinearEquiv
 public import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.Topology.FiberBundle.MapFiber
 public import TauCeti.Topology.FiberBundle.Trivial
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 public import Mathlib.Analysis.Normed.Ring.Units
 public import Mathlib.Topology.VectorBundle.Constructions
 public import Mathlib.Topology.VectorBundle.Hom

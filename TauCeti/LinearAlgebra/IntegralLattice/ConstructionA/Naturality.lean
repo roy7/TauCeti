@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.ConstructionA.Basic
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Basic
 public import TauCeti.InformationTheory.Coding.Additive.Equivalence
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Coordinate changes in Construction A

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Duals in the matrix category

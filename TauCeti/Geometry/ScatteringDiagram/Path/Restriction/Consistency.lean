@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Consistency
-public import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
+import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Perturbation
 import TauCeti.Geometry.ScatteringDiagram.Path.Perturbation
 

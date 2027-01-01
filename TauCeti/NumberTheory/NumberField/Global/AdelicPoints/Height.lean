@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.EntryFamily
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.EntryFamily
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Basic
 public import TauCeti.NumberTheory.Height.Adelic.GeneralLinear
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 
 /-!
 # Heights on the adelic points of an affine group

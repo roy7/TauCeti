@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Abstract.Classical
-public import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
-public import TauCeti.Topology.CWComplex.Classical.Image
-public import TauCeti.Topology.CWComplex.Classical.Trans
+import TauCeti.Topology.CWComplex.Abstract.Classical
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.Trans
 
 import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+public import Mathlib.Topology.CWComplex.Abstract.Basic
+public import TauCeti.AlgebraicTopology.Disk
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Attaching cells to a CW complex gives a CW complex

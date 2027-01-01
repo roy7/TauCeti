@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MilnorK.PolynomialFiltration.GradedPiece
-public import TauCeti.RingTheory.MilnorK.Grading
+import TauCeti.RingTheory.MilnorK.PolynomialFiltration.GradedPiece
+import TauCeti.RingTheory.MilnorK.Grading
 import Mathlib.FieldTheory.RatFunc.AsPolynomial
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.Data.DFinsupp.Basic
+public import TauCeti.RingTheory.MilnorK.RatFunc
 
 /-!
 # The Bass–Tate exact sequence for a rational function field

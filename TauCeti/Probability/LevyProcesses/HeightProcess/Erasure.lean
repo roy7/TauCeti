@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.LevyProcesses.HeightProcess.Exploration
-public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Quantile
 
 /-!
 # Erasure and concatenation of measures on heights

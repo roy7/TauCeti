@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 public import Mathlib.MeasureTheory.Measure.SeparableMeasure
-public import TauCeti.Probability.Distributions.Stable.RandomMeasure
+import TauCeti.Probability.Distributions.Stable.RandomMeasure
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
@@ -16,6 +16,8 @@ import TauCeti.Probability.Distributions.Gaussian.HilbertEmbedding
 import TauCeti.Probability.Distributions.Stable.Moments
 import TauCeti.Probability.Distributions.Stable.Operations
 import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isometric copies of `L^q` inside `Lᵖ` through stable random measures

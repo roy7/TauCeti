@@ -13,6 +13,8 @@ import Mathlib.Topology.Algebra.Group.Basic
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Topology of Mackey subgroups

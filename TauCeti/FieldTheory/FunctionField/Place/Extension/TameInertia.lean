@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.WildInertia
-public import TauCeti.RingTheory.LocalRing.RamificationGroup.Graded
+import TauCeti.FieldTheory.FunctionField.Place.Extension.WildInertia
+import TauCeti.RingTheory.LocalRing.RamificationGroup.Graded
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.RamificationGroup
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tame quotient of a place

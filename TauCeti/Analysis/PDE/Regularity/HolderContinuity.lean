@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Oscillation
-public import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
+import TauCeti.Analysis.PDE.Regularity.Oscillation
+import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.PDE.Regularity.LocalBoundedness.LowerOrder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Hölder continuity of weak solutions (De Giorgi)

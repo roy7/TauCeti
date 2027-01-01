@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Category.AlgCat.FilteredColimits
 public import Mathlib.Algebra.Category.Ring.FilteredColimits
-public import TauCeti.Algebra.Category.CommAlgCat.Basic
+import TauCeti.Algebra.Category.CommAlgCat.Basic
+public import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-!
 # Filtered colimits in commutative algebras

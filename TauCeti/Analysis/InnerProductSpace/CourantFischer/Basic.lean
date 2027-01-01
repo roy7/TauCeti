@@ -9,8 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import TauCeti.Analysis.InnerProductSpace.BasisSpan
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
-public import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.LinearAlgebra.Dimension.Submodule
 
 /-!
 # Courant–Fischer min–max theorem and Weyl's inequality

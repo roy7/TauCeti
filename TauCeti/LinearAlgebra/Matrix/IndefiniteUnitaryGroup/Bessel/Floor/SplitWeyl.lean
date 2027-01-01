@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.B
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
 import TauCeti.Data.Matrix.Basic
 import TauCeti.Data.Matrix.Commute
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weyl elements of the split unitary group

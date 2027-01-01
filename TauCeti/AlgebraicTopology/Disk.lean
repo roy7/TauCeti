@@ -10,17 +10,20 @@ public import Mathlib.Analysis.Normed.Module.Connected
 public import Mathlib.Topology.Category.TopCat.Sphere
 public import Mathlib.Topology.Category.TopPair
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Topology.Category.TopPair
-public import TauCeti.Topology.Homotopy.Cube.Radius
-public import TauCeti.Topology.Homotopy.Extension.Ball
+import TauCeti.Topology.Category.TopPair
+import TauCeti.Topology.Homotopy.Cube.Radius
+import TauCeti.Topology.Homotopy.Extension.Ball
 import TauCeti.Topology.ContinuousMap.CodRestrict
 
 import TauCeti.AlgebraicTopology.Sphere.Puncture
 import TauCeti.Analysis.InnerProductSpace.PiL2
-import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
+public import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
 import TauCeti.Analysis.Convex.Contractible
 import TauCeti.Topology.Homotopy.Contractible
 import TauCeti.Topology.UnitInterval.OpenSquare
+public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import TauCeti.Topology.UnitInterval
 
 /-!
 # Euclidean disks and their boundaries

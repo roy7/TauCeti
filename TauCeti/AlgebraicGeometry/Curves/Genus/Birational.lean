@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Genus.Normalization
-public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
 import TauCeti.AlgebraicGeometry.Birational.AlgHom
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.FunctionField
@@ -15,6 +15,10 @@ import TauCeti.AlgebraicGeometry.Normalization.Modification
 import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
 import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Birational invariance of the genus of a regular curve and of the normalization genus

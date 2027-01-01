@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.CircleFamily
-public import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
 import Mathlib.Topology.Instances.ZMultiples
 import TauCeti.Geometry.Manifold.Submersion.Diffeomorph
 import TauCeti.Geometry.Manifold.Submersion.LocalDiffeomorph
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The circle family as the orbit space of its deck action

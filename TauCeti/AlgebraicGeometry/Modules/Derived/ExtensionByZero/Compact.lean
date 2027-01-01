@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Modules.Derived.ExtensionByZero.Basic
 public import TauCeti.CategoryTheory.Triangulated.Compact.Basic
 import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
 import TauCeti.CategoryTheory.Adjunction.Additive
+import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
 
 /-!
 # Extension by zero of objects compact relative to `D_QCoh`

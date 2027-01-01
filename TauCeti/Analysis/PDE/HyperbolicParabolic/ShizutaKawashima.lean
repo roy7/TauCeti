@@ -11,7 +11,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import TauCeti.Analysis.PDE.EllipticSystem.Legendre
-public import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
+import TauCeti.Analysis.PDE.Ellipticity.SymmetricPart
 public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Symbol
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Geometry.Manifold.PartitionOfUnity

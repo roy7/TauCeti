@@ -8,7 +8,7 @@ module
 public import Mathlib.FieldTheory.SeparableClosure
 public import Mathlib.RingTheory.RamificationInertia.Basic
 public import Mathlib.RingTheory.Trace.Defs
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Approximation
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Approximation
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
 public import TauCeti.RingTheory.Ideal.PrimesOver
 import Mathlib.LinearAlgebra.Dimension.Localization
@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Localization.FiniteDimensional
 import TauCeti.RingTheory.NormTrace.BaseChange
 import TauCeti.RingTheory.NormTrace.Pi
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The semilocal decomposition of a finite extension of Dedekind domains

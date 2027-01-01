@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
 public import TauCeti.LinearAlgebra.RootSystem.Finite.SimpleSystem
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.GroupTheory.Coxeter.Inversion
 
 /-!
 # The Coxeter presentation of a finite reflection group by a simple system

@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Normed.Group.Quotient
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Analysis.Normed.Module.Quotient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Deny–Lions lemma from compactness

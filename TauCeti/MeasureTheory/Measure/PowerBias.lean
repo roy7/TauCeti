@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.MeasureTheory.Measure.Tilted
-public import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.MeasureTheory.Measure.Weighted
 
 /-!

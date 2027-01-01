@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Invariance
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Invariance
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Terminal
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Valuation
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reduction symbol and the algorithmic Ogg exponent of an elliptic curve

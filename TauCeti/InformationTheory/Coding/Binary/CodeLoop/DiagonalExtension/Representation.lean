@@ -9,11 +9,15 @@ public import Mathlib.Data.ZMod.IntUnitsPower
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.InformationTheory.Coding.Binary.CodeLoop.DiagonalExtension.Basic
 public import TauCeti.RepresentationTheory.InvariantForm
-public import TauCeti.RepresentationTheory.Irreducible.Absolute
+import TauCeti.RepresentationTheory.Irreducible.Absolute
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.Data.ZMod.IntUnitsPower
 import TauCeti.Data.ZMod.Two
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The monomial representation of the diagonal extension of a code loop

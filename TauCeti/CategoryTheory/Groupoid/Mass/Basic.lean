@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Algebra.Field.Rat
 public import Mathlib.CategoryTheory.Discrete.Basic
 public import Mathlib.CategoryTheory.Sums.Basic
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
 
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.GroupTheory.GroupAction.Quotient
@@ -19,6 +19,8 @@ import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.CategoryTheory.IsomorphismClasses
 import TauCeti.CategoryTheory.Products.Basic
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
+import TauCeti.CategoryTheory.Sums.Basic
+public import Mathlib.CategoryTheory.Action
 
 /-!
 # The mass of a groupoid

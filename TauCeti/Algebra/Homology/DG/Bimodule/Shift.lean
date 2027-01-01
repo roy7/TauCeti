@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.Homology.DG.Bimodule.Category
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Shift
 public import TauCeti.Algebra.Module.GradedModule.KoszulTwist.Algebra
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # Cohomological shifts of DG bimodules

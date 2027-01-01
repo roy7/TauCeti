@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.Basic
-public import TauCeti.Analysis.Sobolev.Wkp.Leibniz
+import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.Basic
+import TauCeti.Analysis.Sobolev.Wkp.Leibniz
 import TauCeti.Analysis.Sobolev.Wkp.Extension
 import TauCeti.MeasureTheory.Function.Lp.Trace
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+public import TauCeti.Analysis.Normed.Lp.GraphDomain
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The localized Calderón–Zygmund estimate near a flat boundary

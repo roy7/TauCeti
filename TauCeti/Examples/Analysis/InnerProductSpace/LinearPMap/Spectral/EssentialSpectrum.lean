@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.EssentialSpectrum
 import Mathlib.Analysis.SpecificLimits.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Diagonal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.EssentialSpectrum
 
 /-!
 # Essential spectra of some diagonal operators

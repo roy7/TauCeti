@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Probability.Distributions.MatrixNormal.Basic
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 
@@ -14,6 +14,9 @@ import TauCeti.LinearAlgebra.Matrix.Vec
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Support of matrix normal laws

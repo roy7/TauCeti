@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange.Continuous
+import TauCeti.LinearAlgebra.Determinant.SMul.BaseChange.Continuous
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
 public import TauCeti.RingTheory.TensorProduct.Maps
 

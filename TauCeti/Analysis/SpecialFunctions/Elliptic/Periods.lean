@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.Periods
+import TauCeti.Analysis.Meromorphic.Periods
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Function
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+public import TauCeti.Algebra.Group.Periods
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Periods of elliptic functions

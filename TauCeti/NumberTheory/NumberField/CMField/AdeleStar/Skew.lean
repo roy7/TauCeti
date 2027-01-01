@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
+import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
 import TauCeti.NumberTheory.NumberField.CMField.Basic

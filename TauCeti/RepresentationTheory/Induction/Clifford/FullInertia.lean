@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Inertia
 import TauCeti.RepresentationTheory.Induction.Clifford.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Constituents with full inertia

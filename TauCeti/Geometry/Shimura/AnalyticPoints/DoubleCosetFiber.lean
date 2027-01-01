@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Shimura.AnalyticPoints.Basic
 public import TauCeti.GroupTheory.DoubleCoset.Map
-public import TauCeti.Topology.Covering.BalancedProduct.OrbitDecomposition
+import TauCeti.Topology.Covering.BalancedProduct.OrbitDecomposition
 import TauCeti.Topology.Constructions.SumProd
 import TauCeti.Topology.Homeomorph.Quotient
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The decomposition of the analytic points by double cosets

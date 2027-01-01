@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Pullbacks
-public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Comparison of geometric fibres under an extension of the ground field

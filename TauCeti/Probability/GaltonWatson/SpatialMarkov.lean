@@ -18,6 +18,8 @@ import TauCeti.Probability.ConditionalProbability.Fiber
 import TauCeti.Probability.GaltonWatson.GenerationSize
 import TauCeti.Probability.GaltonWatson.OffspringSum.Conditioning
 import TauCeti.Probability.GaltonWatson.SubtreeIndependence
+import TauCeti.Probability.GaltonWatson.VertexCount
+public import TauCeti.Topology.Instances.CantorSpace
 
 /-!
 # The spatial Markov property of size-conditioned Bienaymé–Galton–Watson trees

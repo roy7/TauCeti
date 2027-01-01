@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Scalar
-public import TauCeti.NumberTheory.ModularForms.Parity
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Scalar
+import TauCeti.NumberTheory.ModularForms.Parity
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.PrimePower
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
 
 /-!
 # The prime-power recurrence of the Hecke ring on the character spaces

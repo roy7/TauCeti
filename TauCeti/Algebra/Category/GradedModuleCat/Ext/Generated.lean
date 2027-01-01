@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
-public import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
+public import TauCeti.Algebra.Module.GradedModule.Generated
+import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-!
 # Projective Euler values from a single generating degree

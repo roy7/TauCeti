@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.CutoffPushforward
+import TauCeti.Analysis.Distribution.CutoffPushforward
 public import TauCeti.Analysis.Distribution.TestFunction.BoxCurrent
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.CoordProj
 public import TauCeti.Geometry.Euclidean.CubicalGrid.Basic
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Ring.NegOnePow
 import Mathlib.Analysis.Calculus.FDeriv.Affine
 import TauCeti.Analysis.Normed.Module.Alternating.TopDegree
 import TauCeti.Data.Finset.Card
+import TauCeti.Analysis.Distribution.Support
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # Coordinate boxes and the cubes of a cubical grid as currents in `ℝⁿ`

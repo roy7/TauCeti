@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
 import Mathlib.Data.Multiset.Bind
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Local ramification data and weighted partitions

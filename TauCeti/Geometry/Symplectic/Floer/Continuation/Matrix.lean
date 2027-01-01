@@ -10,13 +10,14 @@ public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Connecting
 public import TauCeti.Geometry.Symplectic.Floer.OrbitDegree
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.Data.ZMod.Defs
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Rigid.Index
 import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Finite
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 
 /-!
 # The matrix of the mod-two continuation map

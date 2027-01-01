@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Prescrib
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling.Family
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of Floer pairs of pants for families of data with fixed ends

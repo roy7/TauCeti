@@ -12,6 +12,10 @@ public import Mathlib.Topology.ContinuousMap.Algebra
 import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.NormNum
+public import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Trivialization
+public import Mathlib.Geometry.Manifold.Algebra.Monoid
+import Mathlib.CategoryTheory.Category.Init
 
 /-! # Examples of complexification of native density-Hom bundles -/
 public section

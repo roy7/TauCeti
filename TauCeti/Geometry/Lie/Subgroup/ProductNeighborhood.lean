@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 import TauCeti.Analysis.Normed.Algebra.BCH.Local
 import TauCeti.Geometry.Lie.Subgroup.LogProduct
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of two subgroups whose Lie algebras span

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.DirectSum.Module
 public import TauCeti.LowDimTopology.Heegaard.HopfLink.Tower
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A polynomial model of the surgery hypercube of the Hopf link on homology

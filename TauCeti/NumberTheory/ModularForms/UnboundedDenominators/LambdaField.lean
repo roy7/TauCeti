@@ -7,10 +7,10 @@ module
 
 public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 public import Mathlib.FieldTheory.Relrank
-public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
+import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
 public import TauCeti.NumberTheory.ModularForms.ModularLambda.Kummer
-public import TauCeti.NumberTheory.ModularForms.ModularLambda.QExpansion
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.ModularLambda.QExpansion
+import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 public import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
 import Mathlib.FieldTheory.PrimeField
 import TauCeti.Algebra.Field.Subfield.Basic
@@ -20,6 +20,10 @@ import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.FieldTheory.RatFunc.Degree
 import TauCeti.NumberTheory.ModularForms.ModularLambda.WeakForm
 import TauCeti.RingTheory.LaurentSeries.Transcendence
+public import TauCeti.NumberTheory.ModularForms.ModularLambda.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The field `ℚ(λ)` inside the Laurent series in `exp (2 π i τ / (2 N))`

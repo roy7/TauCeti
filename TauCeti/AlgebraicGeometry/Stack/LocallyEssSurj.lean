@@ -13,6 +13,8 @@ public import TauCeti.CategoryTheory.Sites.Descent.LocallyEssSurj
 public import TauCeti.CategoryTheory.Sites.Descent.Yoneda
 
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.Stack.Algebraic
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
 
 /-!
 # Fppf-local essential surjectivity and surjectivity on points

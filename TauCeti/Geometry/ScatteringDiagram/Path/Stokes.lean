@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Endpoint
-public import TauCeti.Geometry.ScatteringDiagram.Path.Pairing
+import TauCeti.Geometry.Convex.PolyhedralCochain.Stokes.Endpoint
+import TauCeti.Geometry.ScatteringDiagram.Path.Pairing
 public import Mathlib.Combinatorics.Quiver.Path.Weight
 import TauCeti.Combinatorics.Quiver.Path.Weight
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.Basic
+public import TauCeti.Geometry.Convex.PolyhedralCochain.Boundary
+public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
 
 /-!
 # Endpoint Stokes along admissible polygonal paths

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.Values
+import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.Values
 public import TauCeti.RingTheory.LaurentSeries.PrincipalPart
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Values
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The adjoint action of `t^λ` on tangent vectors with values in principal parts

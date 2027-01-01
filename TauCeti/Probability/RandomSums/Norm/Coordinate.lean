@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.PiLp
-public import TauCeti.Probability.RandomSums.Norm.Sign
+import TauCeti.Probability.RandomSums.Norm.Sign
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 import TauCeti.MeasureTheory.Integral.Pi
+public import TauCeti.Probability.RandomSums.Norm
 
 /-!
 # Random sums in finite supremum spaces

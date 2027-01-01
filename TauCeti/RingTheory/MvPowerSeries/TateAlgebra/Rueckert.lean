@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Polynomial
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Distinguished
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Polynomial
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
 public import TauCeti.RingTheory.Polynomial.Rueckert
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+public import TauCeti.RingTheory.PowerSeries.Restricted
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Tate algebras satisfy the Rückert hypotheses

@@ -9,6 +9,8 @@ public import TauCeti.CategoryTheory.Sites.ContinuousMap
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Connecting
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.Topology.Algebra.Group.Quotient.RightRel
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Exact sequences of sheaves of continuous maps to topological groups

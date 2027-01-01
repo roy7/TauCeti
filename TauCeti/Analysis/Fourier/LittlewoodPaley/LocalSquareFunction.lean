@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Dilation
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Regularization
+import TauCeti.Analysis.Distribution.TemperedDistribution.Regularization
 import TauCeti.Analysis.Distribution.SchwartzSpace.Convolution.Sum
 import TauCeti.Analysis.Distribution.SchwartzSpace.DyadicSum
 import TauCeti.Analysis.Distribution.SchwartzSpace.NormalizedDilation
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import Mathlib.Analysis.Distribution.TemperedDistribution
 
 /-!
 # Local square functions of tempered distributions

@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
-public import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+public import TauCeti.Geometry.Manifold.Instances.Sigma
 
 /-!
 # Derivatives on disjoint unions of manifolds

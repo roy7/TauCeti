@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Centralizer.Basic
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
@@ -19,6 +19,15 @@ import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Connected
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Rigidity
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
 import TauCeti.GroupTheory.OrderOfElement.InfiniteOrder
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Dynamic Levi subgroups and centralizers of cocharacter differentials

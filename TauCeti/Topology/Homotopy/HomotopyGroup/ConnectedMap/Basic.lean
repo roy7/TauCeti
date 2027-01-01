@@ -9,6 +9,9 @@ public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # `n`-connected maps

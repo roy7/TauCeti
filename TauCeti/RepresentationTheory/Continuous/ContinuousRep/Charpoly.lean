@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.Charpoly
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 import TauCeti.RepresentationTheory.BaseChange.Charpoly
 import TauCeti.Topology.Instances.Matrix

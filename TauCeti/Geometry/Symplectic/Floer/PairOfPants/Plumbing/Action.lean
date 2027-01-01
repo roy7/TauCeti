@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Action
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Action
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+import Mathlib.MeasureTheory.Function.Jacobian
 
 /-!
 # The energy identity on the plumbed four-punctured sphere

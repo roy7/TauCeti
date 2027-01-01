@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.TensorModels
 public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Complex
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.CrossProduct
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cubical cross product and the simplicial cross product

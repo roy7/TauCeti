@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Ideal.Point
+import TauCeti.RingTheory.MvPolynomial.Ideal.Point
 public import TauCeti.RingTheory.MvPolynomial.JetInterpolation.UniversalMinor
+public import Mathlib.RingTheory.Nullstellensatz
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The principal open set of a selected minor

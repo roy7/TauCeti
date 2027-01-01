@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.LadderValley
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Grading
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Grading
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
 
 /-!

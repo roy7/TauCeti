@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.SubspaceEmbedding
-public import TauCeti.Probability.RandomMatrices.Ginibre.RestrictedSingularValues
+import TauCeti.Probability.RandomMatrices.Ginibre.RestrictedSingularValues
 import Mathlib.Data.Nat.Choose.Cast
 import Mathlib.Data.Sym.Card
 import TauCeti.Analysis.InnerProductSpace.PiL2
+public import TauCeti.Analysis.Matrix.RowMajor
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 
 /-!
 # Gaussian subspace embeddings and the Johnson–Lindenstrauss embedding

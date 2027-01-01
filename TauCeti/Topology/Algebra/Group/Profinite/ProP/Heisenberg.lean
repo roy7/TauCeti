@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.MahlerBasis
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
 public import TauCeti.Topology.Algebra.Group.Heisenberg.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Extension
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
-public import TauCeti.Topology.Separation.TypeTags
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Extension
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Product
+import TauCeti.Topology.Separation.TypeTags
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
+public import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # The Heisenberg group over a pro-`p` ring is pro-`p`

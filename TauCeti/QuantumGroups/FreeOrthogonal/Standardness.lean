@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.FreeOrthogonal.Cup
-public import TauCeti.CategoryTheory.Dagger.Standard
+import TauCeti.CategoryTheory.Dagger.Standard
 
-public import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Analysis.Real.Sqrt
+public import Mathlib.Basic.Real.Sign
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-! # Standardness of the signed SUq(2) fundamental pairing
 

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
-public import TauCeti.Algebra.Ring.Action.End
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.Algebra.Ring.Action.End
+import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.Invariant.Basic
 
 /-!
 # The orbit polynomial of an algebra generator

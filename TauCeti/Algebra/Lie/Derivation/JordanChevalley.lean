@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Lie.Derivation.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 public import Mathlib.LinearAlgebra.JordanChevalley
-public import TauCeti.LinearAlgebra.Eigenspace.Minpoly
+import TauCeti.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.RingTheory.Derivation.Leibniz
 
 /-!

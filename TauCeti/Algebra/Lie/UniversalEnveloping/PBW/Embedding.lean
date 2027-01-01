@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.AssociatedGraded
 
 /-!
 # The canonical embedding into an enveloping algebra

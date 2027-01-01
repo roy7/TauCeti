@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.CWModel
+import TauCeti.Geometry.Manifold.Complex.CWModel
 import Mathlib.Algebra.Field.ULift
 import TauCeti.AlgebraicTopology.Cellular.Dimension
 import TauCeti.AlgebraicTopology.Singular.Sphere
@@ -13,6 +13,15 @@ import TauCeti.Geometry.Manifold.Complex.SquaredDistance
 import TauCeti.Geometry.Manifold.MFDeriv.Inner
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
 import TauCeti.Topology.Maps.Proper.Metric
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Examples: squared distance on a punctured complex space

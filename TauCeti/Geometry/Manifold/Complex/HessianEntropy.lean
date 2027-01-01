@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.SpecialFunctions.Pow.Exp.Mul
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Entropy for complex Hessian equations

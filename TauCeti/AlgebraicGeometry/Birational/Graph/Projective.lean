@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.Graph.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Products
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Products
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 
 /-!
 # Projectivity of the graph of a rational map

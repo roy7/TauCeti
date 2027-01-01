@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
+import TauCeti.Geometry.Manifold.Morse.Bott.Adjunction
 public import TauCeti.Geometry.Manifold.Morse.Bott.Count
-public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
-public import TauCeti.Topology.CWComplex.Classical.CoproductPushout
-public import TauCeti.Topology.CWComplex.Classical.DiscBundle
-public import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
+import TauCeti.Topology.CWComplex.Classical.CoproductPushout
+import TauCeti.Topology.CWComplex.Classical.DiscBundle
+import TauCeti.Topology.CWComplex.Classical.Image
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Metric
+public import TauCeti.Geometry.Manifold.Morse.Bott.DiscBundle
+public import TauCeti.Topology.VectorBundle.Subbundle
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The cells of a Morse–Bott critical level form a relative CW complex

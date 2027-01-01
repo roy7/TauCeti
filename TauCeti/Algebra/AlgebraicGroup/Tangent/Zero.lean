@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Dimension
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Connected
 import TauCeti.RingTheory.Ideal.Cotangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 
 /-!
 # Connected affine groups with zero tangent space

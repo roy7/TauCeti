@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import Mathlib.RingTheory.DedekindDomain.Factorization
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.Topology.Algebra.ValuationSubring
+public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Simultaneous approximation in finitely many adic completions

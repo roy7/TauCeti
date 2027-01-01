@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.Manifold.Descent
 
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced symplectic form of a level of a moment map

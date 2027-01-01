@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Jet
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.CompTime
 import TauCeti.Analysis.Calculus.ContDiff.Bilinear.Jet
 import TauCeti.Geometry.Manifold.ExtChartAt
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 
 /-!
 # Scalar curvature of a metric composed with a map of the time coordinate

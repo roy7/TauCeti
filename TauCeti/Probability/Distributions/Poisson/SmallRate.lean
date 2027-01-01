@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Mixed.Basic
+import TauCeti.Probability.Distributions.Poisson.Mixed.Basic
 public import Mathlib.Analysis.Asymptotics.Lemmas
 public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Small-rate estimates for Poisson counts

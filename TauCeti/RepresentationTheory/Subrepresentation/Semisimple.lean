@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Semisimple
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.Triangular
 import TauCeti.RepresentationTheory.AsModule
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # Subrepresentations of a semisimple representation

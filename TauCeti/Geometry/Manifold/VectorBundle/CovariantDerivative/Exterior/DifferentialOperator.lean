@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeTwo
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.One
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FormalAdjoint.DifferentialOperator
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 public import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The exterior covariant derivative of one-forms as a differential operator

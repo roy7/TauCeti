@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import TauCeti.Geometry.Manifold.Boundary.Collar.Global
 public import TauCeti.Geometry.Manifold.Corners.CornerChart
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
 import TauCeti.Data.Fin.Basic
@@ -20,6 +20,11 @@ import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
 import TauCeti.Geometry.Manifold.TangentCone.Parametrization
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Geometry.Manifold.Morse.Stable.Stratum
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Latour cells are manifolds with corners

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 public import Mathlib.Topology.UnitInterval
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Angle
-public import TauCeti.Topology.Instances.AddCircle.UnitInterval
+import TauCeti.Topology.Instances.AddCircle.UnitInterval
 
 /-!
 # Trigonometric functions on the unit interval

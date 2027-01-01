@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.NonproperSupport.Composition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.NonproperSupport.Distribution
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.NonproperSupport.Distribution
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ContMDiffSection
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.TestTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.WaveFrontSet.BundleDistribution
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CharacteristicSet
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Locally smoothing operators regularize compactly supported distributional sections

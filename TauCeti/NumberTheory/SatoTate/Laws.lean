@@ -8,13 +8,15 @@ module
 public import TauCeti.NumberTheory.SatoTate.Coefficients
 public import TauCeti.RepresentationTheory.Compact.ConjClasses
 -- For second countability of the conjugacy-class space of a closed unitary subgroup.
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 
 import TauCeti.Data.Fin.Extend
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.NumberTheory.SatoTate.Torus
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Algebra.Group.Conj
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Coefficient and trace laws of closed unitary subgroups

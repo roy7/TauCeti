@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Zeta
-public import TauCeti.Geometry.Symplectic.Manifold.FixedPoint
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Zeta
+import TauCeti.Geometry.Symplectic.Manifold.FixedPoint
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+public import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 
 /-!
 # The orbit-torus series of the closed orbits of a mapping torus

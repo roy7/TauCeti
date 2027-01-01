@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Module.DoubleDual
 public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Constructions
-public import TauCeti.Analysis.InnerProductSpace.Variational.Rayleigh
+import TauCeti.Analysis.InnerProductSpace.Variational.Rayleigh
 import TauCeti.Analysis.Convex.Uniform.Basic
 import TauCeti.Analysis.Normed.Module.WeakSpace.SeqCompact
 import TauCeti.Analysis.Normed.Operator.DunfordPettis.Basic
 import TauCeti.Order.Filter.Extr
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+public import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 
 /-!
 # Constrained Rayleigh minima and compactness of minimizers

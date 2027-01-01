@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.DistanceCut
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.DistanceCut
 public import TauCeti.Topology.MetricSpace.CyclicDistanceCut
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Examples: Kragh's non-generic cut-offs of the distance cut in the plane

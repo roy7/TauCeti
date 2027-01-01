@@ -7,13 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Fredholm.LevelSet.Parametric
+import TauCeti.Analysis.Fredholm.LevelSet.Parametric
 public import TauCeti.Analysis.Normed.Group.Lipschitz
 public import TauCeti.Analysis.ODE.TrajectoryOperator.Section
 import TauCeti.Analysis.Calculus.FDeriv.ParametricSum
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.Topology.Algebra.Equicontinuity
 import TauCeti.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The parametric trajectory section over finitely many vector-field variations

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Dirac
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
-public import TauCeti.Probability.Distributions.Gaussian.Smooth
-public import TauCeti.Probability.Distributions.Gaussian.Transforms
+import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Gaussian.Smooth
+import TauCeti.Probability.Distributions.Gaussian.Transforms
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Analysis.SpecialFunctions.Erf.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import TauCeti.Probability.Quantile
 
 /-!
 # The quantile function of a real Gaussian law

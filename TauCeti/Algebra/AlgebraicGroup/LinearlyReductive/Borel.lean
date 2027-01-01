@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Torus
+import TauCeti.Algebra.AlgebraicGroup.Borel.Torus
 public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 import TauCeti.Algebra.AlgebraicGroup.Borel.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.SemisimplePoints
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Borel subgroups of linearly reductive groups in positive characteristic

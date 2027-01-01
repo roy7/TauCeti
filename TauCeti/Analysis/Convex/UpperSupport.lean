@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DerivativeTest
+import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Topology.Order.Compact
+import TauCeti.Analysis.Calculus.Taylor.Integral
+import TauCeti.Analysis.Calculus.Deriv.Second
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Concavity from second-order upper supports

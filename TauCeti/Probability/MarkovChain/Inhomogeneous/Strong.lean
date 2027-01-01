@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.MarkovChain.Inhomogeneous.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Limit
+import TauCeti.Probability.Kernel.Composition.TotalVariation
 
 /-!
 # Strong ergodicity of time-inhomogeneous Markov chains

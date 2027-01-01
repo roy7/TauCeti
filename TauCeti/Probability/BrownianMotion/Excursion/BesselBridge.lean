@@ -14,6 +14,8 @@ import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import TauCeti.Probability.Kernel.Composition.WithDensity
 import TauCeti.Topology.UnitInterval.NNReal
+import TauCeti.MeasureTheory.Measure.WithDensity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The normalized Brownian excursion is a three-dimensional Bessel bridge

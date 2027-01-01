@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Length
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Length
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regular sublevels as Riemannian manifolds with boundary

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
-public import TauCeti.Topology.VectorBundle.TensorProduct.Line
-public import TauCeti.Topology.VectorBundle.TensorProduct.Pullback
+import TauCeti.Topology.VectorBundle.TensorProduct.Line
+import TauCeti.Topology.VectorBundle.TensorProduct.Pullback
 import TauCeti.Topology.VectorBundle.Orientation.Complex.DisjointZeros
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a tensor product

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.Gluing
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Exhaustion
+import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Exhaustion
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Gluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # The glued PSS planes with a continuation neck are transversal, locally unique and exhaustive

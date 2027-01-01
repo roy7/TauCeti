@@ -9,11 +9,12 @@ public import Mathlib.Basic.Complex.Basic
 public import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
-public import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Bianchi groups and their principal congruence subgroups

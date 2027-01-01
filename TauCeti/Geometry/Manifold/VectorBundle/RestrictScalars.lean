@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 public import TauCeti.Topology.VectorBundle.RestrictScalars
 import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
+import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
 
 /-!
 # Restricting scalars of smooth vector bundles

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Finite
-public import TauCeti.AlgebraicTopology.RelativeCellComplex.Map
+import TauCeti.AlgebraicTopology.RelativeCellComplex.Map
 public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Boundary
-public import TauCeti.AlgebraicTopology.SimplicialSet.Skeleton
-public import TauCeti.Topology.CWComplex.Abstract.Classical
-public import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import TauCeti.AlgebraicTopology.SimplicialSet.Skeleton
+import TauCeti.Topology.CWComplex.Abstract.Classical
+import TauCeti.Topology.CWComplex.Classical.CompactSupport
 public import TauCeti.Topology.CWComplex.Classical.Map
 public import TauCeti.Topology.Homotopy.Extension.Basic
 import Mathlib.Data.Set.PowersetCard
@@ -18,6 +18,12 @@ import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Preorder
 import TauCeti.Topology.CWComplex.Classical.Subcomplex
 import TauCeti.Topology.Homotopy.Extension.CWComplex
+public import TauCeti.Topology.CWComplex.Classical.CWType
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+public import Mathlib.Topology.CWComplex.Abstract.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+public import Mathlib.AlgebraicTopology.SimplicialSet.Skeleton
+import Mathlib.CategoryTheory.Extensive
 
 /-!
 # The CW structure on geometric realizations of simplicial sets

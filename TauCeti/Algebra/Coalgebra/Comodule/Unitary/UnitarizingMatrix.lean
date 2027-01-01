@@ -14,6 +14,11 @@ import TauCeti.Algebra.Coalgebra.Subcomodule.Dual
 import TauCeti.Analysis.Matrix.PosDef.UnitaryDiagonal
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Basic
+import Mathlib.Algebra.Order.Star.Real
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The normalized unitarizing matrix

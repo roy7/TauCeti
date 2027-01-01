@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.ArbitraryBase
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients.TensorRight
+import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients.TensorRight
 public import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem.TrivialMonodromy
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Flat
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Trivialization
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Trivialization
 
 /-!
 # The second page of the Serre spectral sequence under trivial monodromy

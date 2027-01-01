@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
 public import TauCeti.Geometry.RicciFlow.Equation
 import TauCeti.Analysis.Calculus.UpperSupport
 import TauCeti.Geometry.Manifold.Riemannian.Distance.Length
@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.Riemannian.RicciFlow.MetricComparison
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
 import TauCeti.Geometry.RicciFlow.Curve.Length
 import TauCeti.Geometry.RicciFlow.MetricComparison.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curve
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Additive distance distortion under Ricci flow

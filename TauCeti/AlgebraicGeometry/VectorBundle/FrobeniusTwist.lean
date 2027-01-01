@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Partial.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Frobenius twists of vector bundles on `S × X`

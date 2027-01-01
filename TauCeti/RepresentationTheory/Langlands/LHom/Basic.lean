@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
 public import TauCeti.GroupTheory.CrossedCocycle.Continuous
-public import TauCeti.GroupTheory.CrossedCocycle.Twist
+import TauCeti.GroupTheory.CrossedCocycle.Twist
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Separation
+import TauCeti.Topology.Algebra.PointTopology.Separation
 import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.Bialgebra.Hom.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # L-homomorphisms

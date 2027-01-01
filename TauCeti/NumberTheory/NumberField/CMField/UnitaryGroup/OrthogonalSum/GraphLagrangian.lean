@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum.Doubling
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Signature
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Doubling
 
 /-!
 # Lagrangians of a doubled space that are graphs

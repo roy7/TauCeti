@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Fredholm.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Constructions
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Atlas
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Fredholm
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a direct sum of real Cauchy–Riemann operators

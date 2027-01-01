@@ -6,11 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FormalGroup.Hazewinkel.Integral
-public import TauCeti.RingTheory.FormalGroup.Height.Classification
+import TauCeti.RingTheory.FormalGroup.Height.Classification
 public import TauCeti.RingTheory.FormalGroup.Height.Ideal
 import TauCeti.RingTheory.FormalGroup.Hazewinkel.HeightIdeal
 import TauCeti.RingTheory.FormalGroup.Hazewinkel.NSMul
 import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.FormalGroup.Frobenius.Basic
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Honda's formal group law of height `h`

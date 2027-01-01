@@ -7,6 +7,7 @@ module
 
 public import Mathlib.ModelTheory.Complexity
 public import TauCeti.ModelTheory.Encoding.Substitution
+import TauCeti.Logic.Equiv.List
 
 /-!
 # Prenex normal forms on codes of formulas

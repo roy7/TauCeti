@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.HarmonicCoefficient
+import TauCeti.Analysis.HeisenbergModel.Fock.HarmonicCoefficient
 public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
 public import TauCeti.RepresentationTheory.DiscreteSeries.HolomorphicWeight

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Map
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.FiniteChart
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.FiniteChart
 import TauCeti.RingTheory.Algebraic.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite chart maps induced by an extension of function fields

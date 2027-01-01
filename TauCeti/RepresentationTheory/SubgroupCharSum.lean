@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RepresentationTheory.Character
 public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.RepresentationTheory.AsAlgebraHom
 
 /-!
 # Character sums over a subgroup as operators

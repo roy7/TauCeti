@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.LocalBound
+import TauCeti.Probability.Renewal.LocalBound
 public import TauCeti.Probability.Renewal.Translate.Basic
-public import TauCeti.MeasureTheory.Measure.Tight.ExponentialWeight
+import TauCeti.MeasureTheory.Measure.Tight.ExponentialWeight
+public import Mathlib.MeasureTheory.Measure.Tight
 
 /-!
 # Bounds on translated renewal measures

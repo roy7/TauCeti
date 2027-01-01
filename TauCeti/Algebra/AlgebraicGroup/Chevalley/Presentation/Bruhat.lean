@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Borel
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.SimpleWeyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.SimpleWeyl
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The Bruhat decomposition of Steinberg's presented group

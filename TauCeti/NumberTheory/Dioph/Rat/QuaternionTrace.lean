@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Pointwise.Set.Basic
-public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.NormForm
 public import TauCeti.Algebra.Quaternion.ReducedTrace
 public import TauCeti.LinearAlgebra.QuadraticForm.Representation
 public import TauCeti.NumberTheory.HilbertSymbol.Basic

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Naturality
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Naturality
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.MulBy
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Eval
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Points
 
 /-!
 # Sections of an elliptic curve given by affine coordinates

@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.ModularForms.Newforms.Label.Newspace
 public import TauCeti.NumberTheory.ModularForms.Newforms.TraceForm
 import Std.Data.String.ToInt
 import Std.Data.String.ToNat
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The labels `N.k.a.x` of newforms

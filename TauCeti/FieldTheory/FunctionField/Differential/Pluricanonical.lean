@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Automorphism
+import TauCeti.FieldTheory.FunctionField.Differential.Automorphism
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Automorphism
-public import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+import TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
 public import Mathlib.RepresentationTheory.Intertwining
+public import TauCeti.FieldTheory.FunctionField.Repartition.Automorphism
+public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import TauCeti.FieldTheory.FunctionField.Differential.Dimension
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms on pluricanonical sections

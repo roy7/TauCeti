@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Holder.Basic
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CoordinateChange
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CoordinateChange
 import Mathlib.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.Holder.FaaDiBruno
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Independence of the Hölder spaces `C^{k,α}(M)` from the atlas

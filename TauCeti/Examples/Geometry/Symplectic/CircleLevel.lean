@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Circle
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Circle
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 
 import TauCeti.Geometry.Lie.Subgroup.Commutative
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the level data of the circle acting on `ℂ`

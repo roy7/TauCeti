@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Charts
 import TauCeti.Geometry.Manifold.Boundary.Derivative
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth maps with values in the intrinsic boundary

@@ -19,6 +19,7 @@ import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.MeasureTheory.Integral.ComapSubtype
 import TauCeti.Topology.OpenPartialHomeomorph.Basic
 import TauCeti.Topology.OpenPartialHomeomorph.Support
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
 
 /-!
 # Measures with a smooth positive density on a manifold

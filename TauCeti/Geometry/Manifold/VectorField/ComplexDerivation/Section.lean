@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Distribution.Complex
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Restrict.Complex
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex derivations as smooth sections of the complexified tangent bundle

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Cap
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Cap
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.FibreClass
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.BaseCircle
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 
 /-!
 # The Wang connecting morphism on the fundamental class of a mapping torus

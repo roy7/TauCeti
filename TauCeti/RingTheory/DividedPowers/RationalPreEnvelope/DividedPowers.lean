@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Basic
 import TauCeti.RingTheory.DividedPowers.FactorialDvdPowIdeal.DividedPowers
 import TauCeti.RingTheory.DividedPowers.RegularFactorial
 import TauCeti.RingTheory.DividedPowers.SubDPIdeal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The divided powers of the rational divided power pre-envelope

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdjoinRoot.Factors
+import TauCeti.RingTheory.AdjoinRoot.Factors
 import TauCeti.FieldTheory.Finite.Card
 import TauCeti.FieldTheory.Finite.EulerCriterion
 import TauCeti.FieldTheory.Finite.Irreducible
@@ -13,6 +13,9 @@ import TauCeti.FieldTheory.Finite.RootsOfUnity
 import TauCeti.RingTheory.AdjoinRoot.Card
 import TauCeti.RingTheory.Polynomial.DegreeLT
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import Mathlib.Algebra.Squarefree.Basic
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Equal-degree splitting for odd `q`

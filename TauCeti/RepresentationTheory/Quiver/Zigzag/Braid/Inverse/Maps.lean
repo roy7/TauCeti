@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.SelfTensor
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Unit
-public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Shift
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Unit
+import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Shift
 
 /-!
 # Shifted self-tensor maps for graded inverse braid complexes

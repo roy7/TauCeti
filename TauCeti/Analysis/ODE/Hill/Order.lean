@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.GrowthOrder
-public import TauCeti.Analysis.ODE.Hill.Discriminant
+import TauCeti.Analysis.ODE.Hill.Discriminant
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import TauCeti.Analysis.ODE.Hill.Floquet
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # The discriminant of Hill's equation has order `½`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.Fredholm.Spectral.FractionalLinear
+import TauCeti.Analysis.Fredholm.Spectral.FractionalLinear
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Tactic.Module
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Fredholm.Basic
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Fredholm.Spectral.Flow
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Shifted resolvent transforms of self-adjoint operators on a common domain

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Spectrum
-public import TauCeti.Algebra.Lie.Sl2.WeightMultiplicity
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import TauCeti.Algebra.Lie.Sl2.WeightMultiplicity
 public import TauCeti.Algebra.Lie.Submodule.LocallyFinite
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.LinearAlgebra.Eigenspace.Separation
 public import Mathlib.Algebra.Lie.Weights.Killing
 
 /-!

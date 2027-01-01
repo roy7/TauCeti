@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.LevyProcesses.Moments
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Moments
+import TauCeti.Probability.LevyProcesses.Triplet
 import Mathlib.Probability.ConditionalExpectation
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Martingale.Basic
 import TauCeti.Probability.Martingale.SecondMoment
+import TauCeti.Probability.LevyProcesses.CharFun
+public import TauCeti.Probability.LevyProcesses.Basic
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
 
 /-!
 # Martingales of a Lévy process

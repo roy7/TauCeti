@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Mixed
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.Gluing
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.Gluing
 public import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.BotOrdinal
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 
 /-!
 # Negative paths act by gluing intervals

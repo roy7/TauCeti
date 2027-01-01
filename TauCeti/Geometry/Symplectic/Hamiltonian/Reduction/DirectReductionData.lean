@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Bundled data for the direct Marsden–Weinstein–Meyer reduction

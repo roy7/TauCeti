@@ -14,6 +14,8 @@ import TauCeti.Data.Rat.BoundedDen
 import TauCeti.Data.Rat.Cast.Order
 import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.LinearAlgebra.RootSystem.Weyl.IntervalBondGcd
+import TauCeti.GroupTheory.Coxeter.ChainProperty
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Lakshmibai–Seshadri paths

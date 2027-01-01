@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.CWComplex.Abstract.FiberwiseCell.Reattachment.Basic
 import TauCeti.Topology.Circle.Degree
 import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.AlgebraicTopology.Disk
 
 /-!
 # Reattachment maps depend on the boundary homotopy

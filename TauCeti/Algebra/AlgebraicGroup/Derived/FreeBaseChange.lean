@@ -5,8 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Derived.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Derived.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The derived subgroup commutes with free base change

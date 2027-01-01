@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Injective
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Injective
 public import TauCeti.Algebra.HopfAlgebra.Subalgebra
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FiniteType
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Morphism
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Descent
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Pro-unipotent groups are unipotent

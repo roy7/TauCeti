@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Cone
+import TauCeti.Algebra.Homology.SquareZero.Cone
 public import TauCeti.LowDimTopology.Bordered.TypeA.Homology
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The exact triangle of the box tensor product with a mapping cone

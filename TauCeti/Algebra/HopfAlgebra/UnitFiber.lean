@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Cofree
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.Coalgebra.Convolution
 
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic

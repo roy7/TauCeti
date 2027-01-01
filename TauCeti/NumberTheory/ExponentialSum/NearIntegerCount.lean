@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ExponentialSum.Interval
+import TauCeti.NumberTheory.ExponentialSum.Interval
 import Mathlib.Data.Rat.Floor
 import TauCeti.Algebra.Order.Floor.Ring
+public import TauCeti.NumberTheory.CircleMethod.AdditiveCharacter
 
 /-!
 # The near-integer count

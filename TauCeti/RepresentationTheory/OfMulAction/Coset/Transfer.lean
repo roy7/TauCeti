@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.QuotientGroup.Map
-public import TauCeti.RepresentationTheory.Intertwining.Center
+import TauCeti.RepresentationTheory.Intertwining.Center
 public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 public import TauCeti.RepresentationTheory.RelativeNorm
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.OfMulAction
 
 /-!
 # Inclusion and trace of invariants through permutation representations

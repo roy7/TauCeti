@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Finrank
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Finrank
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.InducedClasses
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Necessary multipliers for induction from prime-to-`p` subgroups

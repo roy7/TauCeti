@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.ConditionalProbability
-public import TauCeti.Dynamics.Ergodic.InducedMap.Kac
+import TauCeti.Dynamics.Ergodic.InducedMap.Kac
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
@@ -16,6 +16,8 @@ import TauCeti.InformationTheory.PartitionEntropy.Code
 import TauCeti.MeasureTheory.Function.ConditionalLExpectation
 import TauCeti.MeasureTheory.MeasurableSpace.Sigma
 import TauCeti.Probability.Ergodic.PointwiseErgodic
+public import TauCeti.Dynamics.Ergodic.InducedMap
+public import Mathlib.Dynamics.Ergodic.Ergodic
 
 /-!
 # Abramov's formula for induced maps

@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass.Slant
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass.Slant
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
 public import TauCeti.Topology.FiberBundle.Pullback
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
+public import TauCeti.AlgebraicTopology.Cohomology.Slant
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.CategoryTheory.Linear.Int
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Point and loop slants of a first Chern class as incidence counts

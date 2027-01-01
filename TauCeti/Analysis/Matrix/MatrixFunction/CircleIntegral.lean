@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Integral.CircleIntegral
 public import Mathlib.Analysis.Calculus.DiffContOnCl
 public import TauCeti.Analysis.Matrix.MatrixFunction
-public import TauCeti.LinearAlgebra.Matrix.JordanBlock.Resolvent
+import TauCeti.LinearAlgebra.Matrix.JordanBlock.Resolvent
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula

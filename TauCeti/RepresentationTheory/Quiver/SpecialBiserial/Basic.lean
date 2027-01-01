@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Monomial.Basis
 import TauCeti.Combinatorics.Quiver.Star
+import TauCeti.Combinatorics.Quiver.BoundedPaths
 
 /-!
 # Special biserial, string and gentle presentations

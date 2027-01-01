@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Contour.Cycle.Winding
-public import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
+import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
 import TauCeti.Analysis.Contour.Cycle.Trace
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Circle
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.Analysis.Contour.Curve.Circle.Basic
+public import Mathlib.MeasureTheory.Integral.CircleIntegral
 
 /-!
 # Circles as contour cycles

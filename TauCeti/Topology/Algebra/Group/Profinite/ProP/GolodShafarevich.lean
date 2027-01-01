@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.GolodShafarevich
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Cocycle
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.RingTheory.Ideal.GolodShafarevich
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Cocycle
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import Mathlib.Topology.MetricSpace.Polish
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # The Golod–Shafarevich inequality for finite `p`-groups

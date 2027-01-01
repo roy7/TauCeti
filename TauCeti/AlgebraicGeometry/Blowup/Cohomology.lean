@@ -9,10 +9,10 @@ public import Mathlib.AlgebraicGeometry.ResidueField
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
 public import TauCeti.AlgebraicGeometry.Morphisms.Contraction.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
-public import TauCeti.RingTheory.ReesAlgebra.Cech
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.RingTheory.ReesAlgebra.Cech
 import Mathlib.RingTheory.LocalProperties.Exactness
 import Mathlib.RingTheory.Localization.BaseChange
 import TauCeti.AlgebraicGeometry.Blowup.AwayFromCenter
@@ -27,6 +27,13 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ReesAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.Sections.BaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The structure sheaf of a blowup at a regular point of a surface

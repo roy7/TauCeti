@@ -10,6 +10,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Unipotent
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.SemidirectProduct
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Unipotence of normal products

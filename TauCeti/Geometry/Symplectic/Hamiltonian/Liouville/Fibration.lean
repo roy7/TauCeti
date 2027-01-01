@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Torus
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Torus
 public import TauCeti.Geometry.Symplectic.Lagrangian.Fibration
 import TauCeti.Geometry.Manifold.ContMDiffMap.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.Submersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.AddCircle.Real
 
 /-!
 # The fibres of a regular Lagrangian torus fibration are tori

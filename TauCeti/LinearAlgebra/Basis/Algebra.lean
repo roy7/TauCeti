@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Basic
-public import TauCeti.LinearAlgebra.Basis.RangeSpan
+import TauCeti.LinearAlgebra.Basis.RangeSpan
 import Mathlib.Algebra.Algebra.Operations
+public import Mathlib.RingTheory.IsTensorProduct
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Algebra models from coordinates of a basis

@@ -12,10 +12,11 @@ public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 public import TauCeti.Algebra.Category.ModuleCat.Smooth.Basic
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
-public import TauCeti.CategoryTheory.Monoidal.Action.Exact
-public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import TauCeti.CategoryTheory.Monoidal.Action.Exact
+import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
 public import TauCeti.CategoryTheory.Monoidal.Action.StrongTrans
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import TauCeti.CategoryTheory.Monoidal.Action.FullSubcategory
 
 /-!
 # Twisting modules by ring automorphisms

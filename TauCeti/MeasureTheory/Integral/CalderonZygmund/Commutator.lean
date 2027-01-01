@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.JohnNirenberg.HigherOscillation
+import TauCeti.MeasureTheory.Integral.JohnNirenberg.HigherOscillation
 public import TauCeti.MeasureTheory.Integral.MaximalFunction
-public import TauCeti.MeasureTheory.Integral.SharpMaximalFunction
+import TauCeti.MeasureTheory.Integral.SharpMaximalFunction
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.DistRpow
@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.SpanningSets
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+import TauCeti.Algebra.Order.Group.MinMax
 
 /-!
 # Commutators of singular integral operators with functions of bounded mean oscillation

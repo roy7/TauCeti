@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.Coupling
-public import TauCeti.Probability.Kernel.ProbabilityMeasure
+import TauCeti.Probability.Kernel.ProbabilityMeasure
 import Mathlib.Probability.Kernel.Composition.Prod
 import TauCeti.MeasureTheory.MeasurableSpace.Uniformization
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.StandardBorel
+public import Mathlib.Probability.Kernel.Defs
 
 /-!
 # Selecting conditional couplings

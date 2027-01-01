@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Sum
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Disjoint unions of Riemannian manifolds

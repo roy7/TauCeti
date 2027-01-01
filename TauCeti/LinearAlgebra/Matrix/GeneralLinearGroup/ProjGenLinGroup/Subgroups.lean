@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Determinant
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subgroups
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Determinant
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subgroups
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.GroupTheory.IndexNormal
+import TauCeti.LinearAlgebra.Projectivization.PSL.Simple
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normal subgroups of projective linear groups

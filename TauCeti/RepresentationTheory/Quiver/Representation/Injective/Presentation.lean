@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
 import TauCeti.Algebra.Category.ModuleCat.Injective.FiniteDimensional
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Injective presentations of finite-dimensional quiver representations

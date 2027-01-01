@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
-public import TauCeti.NumberTheory.LocalField.SquareClass
+import TauCeti.NumberTheory.LocalField.SquareClass
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Isotropy
+import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.NumberTheory.LocalField.NatCastValuation
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Surjectivity of local spinor norms in dimension at least three

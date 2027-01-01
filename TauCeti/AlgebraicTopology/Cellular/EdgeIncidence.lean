@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalDegree
-public import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
+import TauCeti.AlgebraicTopology.Cellular.LocalDegree
+import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
 
 /-!
 # Incidence numbers of `1`-cells

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Examples.ProjectiveLine.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Point
-public import TauCeti.Geometry.Toric.Analytic.Fan.Compact
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Proper
+import TauCeti.Geometry.Toric.Analytic.Fan.Compact
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Proper
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
 
 /-!
 # Compactness and properness of the projective-line fan realization

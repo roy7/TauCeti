@@ -13,6 +13,8 @@ import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Pair
 import TauCeti.Geometry.Symplectic.Complex.ImInner.Maslov
 import TauCeti.LinearAlgebra.Dimension.Intersection
 import TauCeti.Topology.Homotopy.Path
+import TauCeti.Analysis.Matrix.SymplecticGroup.UnitaryFrame
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Changing the symplectic trivialization of a pair of Lagrangian paths

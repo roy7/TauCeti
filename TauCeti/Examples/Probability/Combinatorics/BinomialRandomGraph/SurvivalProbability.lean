@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.SurvivalProbability
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.SurvivalProbability
 
 /-!
 # Regression examples: large components and survival probabilities

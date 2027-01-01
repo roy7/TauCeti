@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.CupProduct
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.DirectSum.Finsupp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Broken Y-flow lines with signs and the Leibniz rule of the integral Morse cup product

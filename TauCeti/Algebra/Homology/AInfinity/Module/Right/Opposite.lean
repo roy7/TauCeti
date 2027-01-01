@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded
 import TauCeti.Data.Fin.Rev
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.LinearAlgebra.Multilinear.Family
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Left `A∞` modules as right `A∞` modules over the opposite algebra

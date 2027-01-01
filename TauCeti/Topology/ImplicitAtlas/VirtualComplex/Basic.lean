@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import Mathlib.Algebra.Homology.Embedding.StupidTrunc
-public import TauCeti.Algebra.Homology.Embedding.Extend
-public import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
+import TauCeti.Algebra.Homology.Embedding.Extend
+import TauCeti.Topology.ImplicitAtlas.PartialComplex.HomotopyKSheaf
 public import TauCeti.Topology.Sheaves.KSheaf.IntervalDiagram
 import Mathlib.Data.Finset.Interval
+public import TauCeti.Topology.ImplicitAtlas.PartialComplex.Basic
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # The virtual cochain complex of an implicit atlas

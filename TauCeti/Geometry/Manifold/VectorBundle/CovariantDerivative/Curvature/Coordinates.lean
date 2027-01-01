@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Frame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Frame
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
-public import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
+import TauCeti.Geometry.Manifold.VectorField.CoordinateFrame
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 
 /-!
 # Curvature in a coordinate frame

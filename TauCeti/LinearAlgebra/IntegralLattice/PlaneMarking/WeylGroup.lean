@@ -10,6 +10,8 @@ import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.GroupTheory.Perm.Sign
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The Weyl group of the plane-marking lattice

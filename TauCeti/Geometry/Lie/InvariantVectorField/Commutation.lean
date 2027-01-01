@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Prod
 import TauCeti.Geometry.Manifold.VectorField.Related
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Commutation of left- and right-invariant vector fields

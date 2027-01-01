@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Sites.Point.Comap
 public import TauCeti.CategoryTheory.Limits.FinallySmall
 public import TauCeti.CategoryTheory.Sites.Point.DirectImage
 import TauCeti.CategoryTheory.Functor.ReflectsIso.Limits
+public import TauCeti.CategoryTheory.Sites.Point.Category
 
 /-!
 # Fibres of pullback and direct-image sheaves, and left exactness of pullback

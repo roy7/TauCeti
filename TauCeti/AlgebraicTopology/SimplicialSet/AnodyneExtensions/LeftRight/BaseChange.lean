@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
 import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
 import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 import TauCeti.CategoryTheory.Comma.Over.LiftingProperty
 import TauCeti.CategoryTheory.Comma.Presheaf.Pullback
+public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
 
 /-!
 # Base change of anodyne maps along fibrations

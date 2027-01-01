@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Basepoint change for the subgroup recovered by a cover

@@ -7,11 +7,15 @@ module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.RingTheory.Dagger.DaggerAlgebra.IntSubring
+import TauCeti.RingTheory.Dagger.DaggerAlgebra.IntSubring
 public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.IntSubring
 import TauCeti.RingTheory.Dagger.Regular
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
 import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Dagger.DaggerAlgebra.Map
+public import TauCeti.Analysis.Normed.Ring.UnitBall
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Dagger algebras of Monsky–Washnitzer type

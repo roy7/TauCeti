@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
 import TauCeti.LinearAlgebra.Complex.Module
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.Projection.SplittingEquiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex orientation of a determinant line read through a complement of the range

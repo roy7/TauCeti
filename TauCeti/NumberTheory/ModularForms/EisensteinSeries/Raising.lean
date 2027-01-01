@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.Degeneracy
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Character
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.Algebra.GroupWithZero.Divisibility
 
 /-!
 # Raising Eisenstein series with character

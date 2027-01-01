@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Sum
 import TauCeti.Data.Nat.ExactDivisor
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.UpperTriFactorization
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 
 /-!
 # The descent slash sum does not see the level away from `p`

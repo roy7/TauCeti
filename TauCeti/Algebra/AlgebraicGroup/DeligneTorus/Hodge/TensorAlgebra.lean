@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.Basic
 public import TauCeti.LinearAlgebra.TensorAlgebra.BaseChange
 public import TauCeti.LinearAlgebra.TensorAlgebra.Grading
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hodge components of the tensor algebra of a representation of the Deligne torus

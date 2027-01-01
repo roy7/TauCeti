@@ -8,13 +8,15 @@ module
 public import TauCeti.Dynamics.Ergodic.Action.Normalizes
 import TauCeti.Dynamics.Ergodic.Action.DenseSubgroup
 import TauCeti.Topology.Algebra.Group.Subgroup
-public import TauCeti.Dynamics.Ergodic.Action.UniversalComponents
+import TauCeti.Dynamics.Ergodic.Action.UniversalComponents
 public import Mathlib.Topology.MetricSpace.Polish
 import TauCeti.Probability.Kernel.ProbabilityMeasure
 import Mathlib.MeasureTheory.Measure.RegularityCompacts
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.StandardBorel
+import TauCeti.Dynamics.Ergodic.Action.Decomposition
+public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel
 
 /-!
 # Exact equivariance on a conull set

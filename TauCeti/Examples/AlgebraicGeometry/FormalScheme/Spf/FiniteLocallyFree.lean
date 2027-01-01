@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.FiniteLocallyFree
 public import TauCeti.RingTheory.AdicRing.Padic
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.CompletedTilde.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Modules on `Spf ℤ_p` which are not locally free

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Augmentation.Basic
 import TauCeti.LinearAlgebra.Projection
+import TauCeti.Algebra.MonoidAlgebra.Basis
 
 /-!
 # A module splitting of augmentation

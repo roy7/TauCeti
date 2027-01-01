@@ -10,6 +10,21 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Contraction
+import TauCeti.Analysis.Sobolev.Wkp.Classical
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+import TauCeti.MeasureTheory.Function.Lp.Precomposition
+import TauCeti.Analysis.Calculus.SegmentIncrement
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.Topology.Instances.ENNReal
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.Topology.Algebra.Support
+import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Worked examples for Sobolev directional contractions

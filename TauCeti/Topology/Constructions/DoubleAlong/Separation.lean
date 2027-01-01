@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Constructions.DoubleAlong.Basic
-public import TauCeti.Topology.Category.TopCat.OpenEmbedding
-public import TauCeti.Topology.Maps.Proper.SecondCountable
+import TauCeti.Topology.Category.TopCat.OpenEmbedding
+import TauCeti.Topology.Maps.Proper.SecondCountable
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Maps.Proper.Basic
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Separation and countability of a double along a closed subset

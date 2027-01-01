@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Neron.BaseChange
 import TauCeti.AlgebraicGeometry.Scheme.LocalSpectrum
 import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Lift
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Néron models over the local rings of the base

@@ -12,6 +12,10 @@ import TauCeti.LinearAlgebra.Matrix.ConfluentVandermonde
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Vandermonde
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Jacobian of the elementary symmetric polynomials

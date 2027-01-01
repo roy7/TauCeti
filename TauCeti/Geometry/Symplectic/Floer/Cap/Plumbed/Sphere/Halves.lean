@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The two halves of a map of the plumbed sphere, away from the neck and along their ends

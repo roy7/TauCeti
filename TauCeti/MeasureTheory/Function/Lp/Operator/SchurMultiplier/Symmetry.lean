@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Adjoint
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Adjoint
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.CompletelyBounded
-public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Transpose
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Transpose
 import TauCeti.Analysis.CStarAlgebra.Unitary.ENorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Transposed and conjugated symbols of Schur multipliers

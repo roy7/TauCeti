@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Scalars
+import TauCeti.RepresentationTheory.KLR.Scalars
 public import Mathlib.Algebra.Polynomial.AlgebraMap
+public import TauCeti.RepresentationTheory.KLR.Presentation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Affine dots in the quiver Hecke algebra

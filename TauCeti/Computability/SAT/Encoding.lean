@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.BinaryNumeral
+import TauCeti.Computability.BinaryNumeral
 public import TauCeti.Computability.BitString.Pairing
-public import TauCeti.Computability.BitString.ListEncoding
+import TauCeti.Computability.BitString.ListEncoding
 public import TauCeti.Logic.Propositional.Clause
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.Tactic.DeriveFintype
+public import Mathlib.Computability.Encoding
 
 /-!
 # Binary encodings of conjunctive normal forms

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Connected
+import TauCeti.Geometry.Manifold.DeRham.Integration.Connected
 import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 
 /-!
 # Top compactly supported cohomology of a connected oriented manifold

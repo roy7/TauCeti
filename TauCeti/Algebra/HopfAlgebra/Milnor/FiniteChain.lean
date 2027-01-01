@@ -10,6 +10,7 @@ public import TauCeti.Algebra.HopfAlgebra.FiniteDual.DualAnnihilator
 public import TauCeti.Algebra.HopfAlgebra.Milnor.Profile
 import Mathlib.Algebra.BigOperators.Intervals
 import TauCeti.Algebra.CharP.Lemmas
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The exhaustive chain of finite quotients of the Milnor Hopf algebra

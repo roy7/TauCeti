@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Empirical
-public import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Compact
+import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Empirical
+import TauCeti.Combinatorics.DenseGraphLimits.GraphonSpace.Compact
+public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Mixture
 
 /-!
 # Every exchangeable graph law is a graphon mixture

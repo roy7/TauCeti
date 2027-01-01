@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.ContinuousW1p
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Chart
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Tautological
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Chart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Tautological
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.CoordChange
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.EndomorphismField
+public import TauCeti.Geometry.Manifold.Instances.CayleySlice
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The universal Cauchy–Riemann section over a manifold of almost complex structures

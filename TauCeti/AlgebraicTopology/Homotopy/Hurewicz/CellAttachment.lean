@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.CellAttachment
-public import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Cellular.CellAttachment
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+public import TauCeti.AlgebraicTopology.Sphere.CubeQuotient
+public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.CategoryTheory.Limits.Lattice
 
 /-!
 # The bottom homotopy group after attaching cells along spheres

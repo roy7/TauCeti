@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.NovikovSeries.Convolution
 public import Mathlib.LinearAlgebra.TensorProduct.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Cauchy product of vector-valued Novikov series

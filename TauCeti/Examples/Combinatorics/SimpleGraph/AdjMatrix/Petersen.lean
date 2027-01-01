@@ -9,6 +9,14 @@ import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.HoffmanColoring
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Spectral
 import TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Petersen
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Moore
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Multiplicity
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.RestrictedEigenvalues
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
+import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 
 /-!
 # The spectral bounds on the Petersen graph

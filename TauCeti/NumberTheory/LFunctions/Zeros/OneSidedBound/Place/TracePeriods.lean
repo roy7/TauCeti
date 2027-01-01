@@ -8,8 +8,9 @@ module
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
 public import TauCeti.Algebra.Module.Torsion.Int
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Host
-public import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Hermitian
+import TauCeti.NumberTheory.NumberField.Discriminant.TraceDual.Hermitian
 import TauCeti.NumberTheory.NumberField.TorsionPoints
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Periods of cyclotomic frame forms

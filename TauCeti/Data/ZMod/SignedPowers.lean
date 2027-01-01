@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.OrderOf
+import TauCeti.Data.ZMod.OrderOf
 import TauCeti.GroupTheory.OrderOfElement.SignedPowers
+public import Mathlib.Data.ZMod.Basic
 
 /-!
 # Avoiding pairs of short signed powers

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Points
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Points
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Every character of the centre of a reductive enveloping algebra is a central character

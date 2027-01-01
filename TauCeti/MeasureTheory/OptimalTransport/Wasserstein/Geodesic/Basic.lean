@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.CurveAction.Geodesic
+import TauCeti.MeasureTheory.Function.CurveAction.Geodesic
 public import TauCeti.MeasureTheory.OptimalTransport.DynamicPlan
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Space
 import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Infinity.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Superposition
+public import TauCeti.MeasureTheory.Function.CurveAction.Basic
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Wasserstein geodesics from optimal dynamic plans

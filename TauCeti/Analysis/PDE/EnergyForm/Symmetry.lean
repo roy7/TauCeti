@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Antisymmetric
+import TauCeti.Analysis.PDE.EnergyForm.Antisymmetric
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Symmetry of the energy form

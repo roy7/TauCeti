@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Bordered.Periodic
-public import TauCeti.LowDimTopology.Heegaard.Winding
+import TauCeti.LowDimTopology.Heegaard.Winding
 
 /-!
 # Admissibility of bordered Heegaard diagrams by winding

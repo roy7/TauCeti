@@ -6,10 +6,11 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Analysis.Contour.Residue.Basic
-public import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.Analysis.MellinInversion
 import TauCeti.Analysis.MellinTransform.LineShift
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.MellinTransform
 
 /-!
 # The Handelsman–Lew method (DLMF 2.5.29–2.5.36)

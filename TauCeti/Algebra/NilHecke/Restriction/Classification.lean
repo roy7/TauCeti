@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Restriction.GradedSimple
-public import TauCeti.Algebra.NilHecke.Restriction.OuterTensor
+import TauCeti.Algebra.NilHecke.Restriction.OuterTensor
 public import TauCeti.Algebra.NilHecke.Coinvariant.Dimension
+public import TauCeti.Algebra.TensorProduct.External.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded simple modules over two nilHecke blocks

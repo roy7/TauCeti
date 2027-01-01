@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.UpwardClosure
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Index
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Layer
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Norm
+import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.UpwardClosure
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Index
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Layer
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Norm
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.OpenSubgroup
 import TauCeti.NumberTheory.NumberField.Kummer.Unramified
 import TauCeti.RingTheory.ClassGroup.HeightOneSpectrum
+public import TauCeti.NumberTheory.ClassFieldTheory.KummerLayer
+public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.NormSubgroup
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Kummer.Ideles
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.LocalDegree
+import TauCeti.NumberTheory.NumberField.Units.SUnit.Basic
+public import Mathlib.NumberTheory.NumberField.ClassNumber
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
 
 /-!
 # The Kummer case of global existence

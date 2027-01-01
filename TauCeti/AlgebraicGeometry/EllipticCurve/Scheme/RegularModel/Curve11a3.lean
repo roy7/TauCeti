@@ -12,6 +12,11 @@ public import TauCeti.AlgebraicGeometry.MarkedModel.IntegralCertificate
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.RegularModel.Order
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Worked example: an integral certificate on the curve 11.a3

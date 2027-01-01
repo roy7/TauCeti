@@ -15,6 +15,7 @@ import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Units
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The Artin–Schreier–Witt solution pairing

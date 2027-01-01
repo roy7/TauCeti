@@ -12,6 +12,7 @@ import TauCeti.Algebra.Ring.Semireal
 import TauCeti.Algebra.Ring.SumsOfSquares
 import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
 import TauCeti.RingTheory.Localization.IsSumSq
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks for Artin's theorem on nonnegative polynomials

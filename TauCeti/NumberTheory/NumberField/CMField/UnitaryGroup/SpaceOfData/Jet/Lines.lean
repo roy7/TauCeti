@@ -11,6 +11,7 @@ public import TauCeti.Analysis.Analytic.TaylorSeries
 public import TauCeti.RingTheory.MvPowerSeries.LineRestriction
 import TauCeti.Analysis.HeisenbergModel.Fock.LineTaylor
 import TauCeti.RingTheory.MvPolynomial.JetPairing.LineRestriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Jet series along lines

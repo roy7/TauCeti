@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.Morse.Lemma
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 import TauCeti.Analysis.Normed.Module.Ball.UnivUnitBall
 import TauCeti.Geometry.Diffeomorphism.Sphere
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Explicit Morse charts of the height function on the sphere

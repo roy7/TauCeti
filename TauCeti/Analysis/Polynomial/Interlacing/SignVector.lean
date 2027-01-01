@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.GroupWithZero.Units.Fintype
-public import TauCeti.Analysis.Polynomial.Interlacing.Family
+import TauCeti.Analysis.Polynomial.Interlacing.Family
 import TauCeti.Analysis.Polynomial.Interlacing.ConvexCombination
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Algebra.Polynomial.Splits
 
 /-!
 # Polynomials indexed by random sign vectors

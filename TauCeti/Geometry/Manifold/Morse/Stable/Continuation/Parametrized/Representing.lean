@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FundamentalChainSystem
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Dense
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FundamentalChainSystem
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Dense
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical.Prod
 import TauCeti.Data.Set.Image
 import TauCeti.Data.Set.Prod
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized.Corner
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Face
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.ContinuousMap.CodRestrict
 
 /-!
 # Representing parametrized chain systems of the Morse parametrized spaces

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Equiv
-public import TauCeti.RingTheory.MvPolynomial.Kronecker
+import TauCeti.RingTheory.MvPolynomial.Kronecker
 public import TauCeti.RingTheory.MvPolynomial.PowerSubstitution
 
 import TauCeti.Data.Finsupp.Weight
+import TauCeti.RingTheory.MvPolynomial.Lazard.Valuation
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The base-`B` Kronecker substitution

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.Radial.Basic
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.WholeBundle.Noncompact
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Radial.Basic
+import TauCeti.Geometry.Manifold.TubularNeighborhood.WholeBundle.Noncompact
+import TauCeti.Geometry.Manifold.TubularNeighborhood.SmoothMap
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.VectorBundle
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth embeddings of whole Euclidean normal bundles

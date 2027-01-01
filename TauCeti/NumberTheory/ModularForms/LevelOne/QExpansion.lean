@@ -10,10 +10,10 @@ public import Mathlib.NumberTheory.ModularForms.NormTrace
 public import Mathlib.RingTheory.PowerSeries.Expand
 public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Eisenstein
 public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Evaluation
-public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Series
+import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Series
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Gauge
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 public import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
 
 import Mathlib.NumberTheory.ModularForms.QExpansionInjective
@@ -26,6 +26,7 @@ import TauCeti.RingTheory.HahnSeries.Multiplication
 import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Low-order `q`-expansion coefficients at level one

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.SelfAdjointFiniteAdele.Embedding
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
 import TauCeti.Algebra.Group.AddChar.Star
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Standard additive characters of the adeles of a CM field

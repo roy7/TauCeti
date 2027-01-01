@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Topology.Algebra.Group.Subgroup
 import Mathlib.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Derivatives of convolutions on the unitary group of a form

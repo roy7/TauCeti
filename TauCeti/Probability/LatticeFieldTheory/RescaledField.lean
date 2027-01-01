@@ -11,6 +11,7 @@ import TauCeti.Algebra.Order.Interval.Finset.Group
 import TauCeti.Combinatorics.SimpleGraph.LatticeGraph.SignedPerm
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.Data.Pi.Interval
 
 /-!
 # The rescaled lattice field and the block second moment

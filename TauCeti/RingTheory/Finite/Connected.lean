@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.RingTheory.Spectrum.Prime.Topology
 import Mathlib.RingTheory.KrullDimension.Zero
 import TauCeti.Algebra.Algebra.Hom
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Maps from connected reduced affine schemes to finite schemes

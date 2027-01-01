@@ -7,10 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Balanced
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Braided
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Nondegenerate
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Braided
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Nondegenerate
 public import TauCeti.CategoryTheory.Preadditive.Schur
 public import TauCeti.CategoryTheory.Simple.Rigid
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The S-matrix of a braided pivotal category

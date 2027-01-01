@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Degree
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Degree
 public import TauCeti.GroupTheory.Coxeter.Hecke.Basis
 public import Mathlib.Algebra.Polynomial.Expand
 public import Mathlib.Algebra.Polynomial.Laurent
+public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RConditions
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 
 /-!
 # Existence of the R-polynomials

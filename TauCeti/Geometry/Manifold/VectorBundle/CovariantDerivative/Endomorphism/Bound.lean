@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism.ScalarOneForm
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative.Hom
 import TauCeti.Topology.VectorBundle.ContinuousSection
 import TauCeti.Topology.VectorBundle.Riemannian.OperatorNorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Uniform bounds for the derivatives of an endomorphism field

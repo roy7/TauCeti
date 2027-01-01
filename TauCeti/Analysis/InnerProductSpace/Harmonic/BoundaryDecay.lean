@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Reflection
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Reflection
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Deriv
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Integral.Average.InnerProduct
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl
+public import TauCeti.Analysis.Sobolev.Trace.Reflection.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Decay estimates for harmonic functions on half-balls

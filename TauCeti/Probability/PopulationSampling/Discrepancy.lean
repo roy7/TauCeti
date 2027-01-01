@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 public import TauCeti.Probability.PopulationSampling.Finite
+import TauCeti.Probability.UniformSampling
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Total-variation and excess bounds for finite population sampling

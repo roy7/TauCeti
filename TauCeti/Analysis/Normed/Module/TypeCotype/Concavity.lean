@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Lattice.Basic
-public import TauCeti.Analysis.Normed.Order.Lattice.Power.SimpleFunc
+import TauCeti.Analysis.Normed.Module.TypeCotype.Lattice.Basic
+import TauCeti.Analysis.Normed.Order.Lattice.Power.SimpleFunc
 import TauCeti.Analysis.Normed.Order.Lattice.Basic
+public import TauCeti.Analysis.Normed.Order.Lattice.Power.Basic
+public import TauCeti.MeasureTheory.Function.Lorentz.Embedding
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.MeasureTheory.Function.Lp.Indicator
 
 /-!
 # Lattice concavity for simple functions

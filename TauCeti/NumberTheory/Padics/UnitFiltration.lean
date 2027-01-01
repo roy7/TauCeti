@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-adic unit filtration in terms of the norm

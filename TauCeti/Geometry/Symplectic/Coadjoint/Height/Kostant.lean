@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.DualHull
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Weyl
+import TauCeti.Analysis.Convex.DualHull
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Weyl
 -- Proof-only: root-plane decompositions over a maximal torus, and density of the regular
 -- elements of `t` by the Baire property of locally compact spaces.
 import Mathlib.Topology.Baire.LocallyCompactRegular
@@ -16,6 +16,23 @@ import TauCeti.Topology.Algebra.Module.Baire
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RankTwo
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+import TauCeti.Geometry.Lie.Subgroup.Weyl.Finite
+public import TauCeti.RepresentationTheory.OrbitSpace
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+public import TauCeti.Geometry.Lie.Subgroup.Torus
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RepresentationTheory.InvariantForm
+public import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Projected coadjoint orbits and the convex hull of a projected Weyl orbit

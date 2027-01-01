@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.InfiniteCyclic
-public import TauCeti.GroupTheory.Perm.OrbitPrimitive
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.InfiniteCyclic
+import TauCeti.GroupTheory.Perm.OrbitPrimitive
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.Analysis.Normed.Group.Ultra
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # First cohomology of a height shift

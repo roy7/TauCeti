@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Analysis.Normed.MulAction
 public import TauCeti.Analysis.Normed.Group.CompatibleNorm
-public import TauCeti.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-!
 # Rounding norms up to the powers of a constant

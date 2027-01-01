@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Sobolev
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
+import TauCeti.Analysis.Pseudodifferential.Symbol.Topology
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.AsymptoticSum
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Deriv
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Resolvent
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv

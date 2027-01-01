@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Regular.RegularSequence
 public import TauCeti.RingTheory.FormalGroup.Height.Basic
-public import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
 import TauCeti.LinearAlgebra.Span.NatIndexed
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Ideal.Quotient.Coprime

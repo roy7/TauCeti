@@ -8,9 +8,10 @@ module
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import TauCeti.Algebra.Star.StarLinearSelf
 public import TauCeti.LinearAlgebra.Complex.Conjugation
-public import TauCeti.NumberTheory.NumberField.CMField.Trace
+import TauCeti.NumberTheory.NumberField.CMField.Trace
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.Complexification
+public import TauCeti.NumberTheory.NumberField.CMField.Basic
 
 /-!
 # The standard quadratic line of a CM field

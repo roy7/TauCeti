@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Continuous.TopRep.Subquotients
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStructure.Continuous.Unramified
 
 /-!

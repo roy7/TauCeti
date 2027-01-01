@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Scheme.DominantPart
 public import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
 public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.CategoryTheory.Adjunction.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coreflection into reduced maximally dominating finite-type schemes

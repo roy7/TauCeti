@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
-public import TauCeti.Geometry.Manifold.Riemannian.Scaling
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
 import TauCeti.LinearAlgebra.ExteriorPower.Square
 
 /-!

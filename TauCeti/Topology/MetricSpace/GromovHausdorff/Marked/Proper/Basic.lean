@@ -5,9 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.ClosedBall
-public import TauCeti.Topology.MetricSpace.Length.Dyadic
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.ClosedBall
+import TauCeti.Topology.MetricSpace.Length.Dyadic
 import Mathlib.Tactic.Linarith
+public import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.Basic
+public import TauCeti.Topology.MetricSpace.Length
 
 /-!
 # Proper marked Gromov–Hausdorff limits

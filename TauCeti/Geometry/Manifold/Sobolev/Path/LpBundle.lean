@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.Sobolev.Path.Manifold
 import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Banach bundle of `Lᵖ` vector fields along Sobolev paths

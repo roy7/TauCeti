@@ -7,14 +7,16 @@ module
 
 public import Mathlib.RingTheory.LocalProperties.Projective
 public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
-public import TauCeti.RingTheory.FittingIdeal.LocalRing
-public import TauCeti.RingTheory.FittingIdeal.Matrix
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
-public import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.FittingIdeal.LocalRing
+import TauCeti.RingTheory.FittingIdeal.Matrix
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.LocalRing.Module
 
 import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.RingTheory.FittingIdeal.Span
+import TauCeti.RingTheory.FittingIdeal.Content
+public import TauCeti.RingTheory.FittingIdeal.Basic
 
 /-!
 # Fitting ideals of projective modules

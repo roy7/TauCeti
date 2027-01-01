@@ -5,12 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Attachment
+import TauCeti.Geometry.Manifold.Morse.Bott.Attachment
 public import TauCeti.Geometry.Manifold.Morse.Bott.Family
-public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
-public import TauCeti.Geometry.Manifold.Morse.Bott.Tubular
+import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Geometry.Manifold.Morse.Bott.Tubular
 import TauCeti.Topology.Compactness.LocallyCompact
 import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.Morse.Bott.Coordinates
+public import TauCeti.Geometry.Manifold.Morse.Bott.Splitting
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
+import TauCeti.Topology.FiberBundle.LocallyCompact
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Attaching the negative disc bundle of a compact Morse–Bott submanifold

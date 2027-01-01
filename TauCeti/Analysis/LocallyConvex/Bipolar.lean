@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.Polar.Basic
+import TauCeti.Analysis.LocallyConvex.Polar.Basic
 public import Mathlib.Analysis.LocallyConvex.Bipolar
 public import Mathlib.Analysis.LocallyConvex.WeakDual
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
-public import TauCeti.Topology.Algebra.Module.IsWeak
-public import TauCeti.Topology.Algebra.Module.Orthogonal
+import TauCeti.Topology.Algebra.Module.IsWeak
+import TauCeti.Topology.Algebra.Module.Orthogonal
 
 /-!
 # The bipolar theorem

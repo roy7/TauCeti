@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
-public import TauCeti.Analysis.Fredholm.Restriction
-public import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.Fredholm.Restriction
+import TauCeti.Analysis.Normed.Operator.Banach
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The transverse-subspace lemma

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertSum
+import TauCeti.Analysis.InnerProductSpace.HilbertSum
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion
+public import TauCeti.Analysis.Normed.Lp.MapCLM
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Vector-valued `ℓ²` coordinates on completed Hilbert tensor products

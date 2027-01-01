@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.GroupTheory.PresentedGroup
 public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 public import TauCeti.ModelTheory.Algebra.Group.ExistentialUniversal
 import TauCeti.GroupTheory.FreeGroup.Basic
+public import Mathlib.GroupTheory.PresentedGroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Triviality of words in a presented residually free group

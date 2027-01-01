@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nakayama
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
 public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
 public import TauCeti.RepresentationTheory.GroupAlgebra.OrbitSum
+public import TauCeti.Algebra.MonoidAlgebra.Center
+public import Mathlib.RingTheory.Henselian
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Defect groups and reduction of coefficients

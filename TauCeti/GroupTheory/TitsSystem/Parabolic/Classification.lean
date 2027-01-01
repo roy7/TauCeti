@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Exchange
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Exchange
 import Mathlib.Algebra.Group.Subgroup.Finite
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+public import TauCeti.GroupTheory.TitsSystem.Length
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Uniqueness
 
 /-!
 # Classification of subgroups containing the Borel subgroup of a BN-pair

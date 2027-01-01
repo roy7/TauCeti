@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Annulus.Projection
+import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Annulus.Projection
 public import TauCeti.Geometry.RicciFlow.Width.Filling.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Annulus.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Projected filling width from product annuli

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
 public import Mathlib.Data.ZMod.QuotientRing
-public import TauCeti.RepresentationTheory.Coinvariants.Torsion
+import TauCeti.RepresentationTheory.Coinvariants.Torsion
 import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Low-degree Tate cohomology

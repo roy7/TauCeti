@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
+import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
 public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.RotationGroup
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Incident pairs of ruling spheres in `S² × S²` for the product structure

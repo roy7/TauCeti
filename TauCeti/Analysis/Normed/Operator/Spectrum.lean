@@ -10,6 +10,7 @@ public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spectrum and large shifts of bounded operators

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Comap
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ChartLocally
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyTate
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
-public import TauCeti.Topology.Spectral.LocallySpectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
+import TauCeti.Topology.Spectral.LocallySpectral
 
 import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Open
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Affinoid.Complete.Basic
+import TauCeti.Topology.Spectral.SpectralMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Adic morphisms of adic spaces

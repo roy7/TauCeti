@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.LinearAlgebra.Matrix.Block
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.EmbRowStabilizer
 
 /-!

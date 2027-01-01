@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Matrix points of a Chevalley group as points of its base change

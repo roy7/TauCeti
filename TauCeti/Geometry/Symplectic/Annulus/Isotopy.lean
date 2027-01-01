@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Geometry.Symplectic.Annulus.Block.AreaPreserving
-public import TauCeti.Geometry.Symplectic.Annulus.TwistFactorization
+import TauCeti.Geometry.Symplectic.Annulus.Block.AreaPreserving
+import TauCeti.Geometry.Symplectic.Annulus.TwistFactorization
 import Mathlib.Algebra.AddConstMap.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.FDeriv.Add
@@ -26,6 +26,13 @@ import TauCeti.Data.ZMod.Two
 import TauCeti.Logic.Equiv.Set
 import TauCeti.Topology.Instances.AddCircle.Annulus
 import TauCeti.Topology.MetricSpace.Thickening
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # Two fixed points of the endpoint of an area-preserving isotopy of the annulus

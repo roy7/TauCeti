@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
+import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Norm
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.Ideal.PrimesOver
 
 /-!
 # Local labels for homomorphisms from a number field algebra

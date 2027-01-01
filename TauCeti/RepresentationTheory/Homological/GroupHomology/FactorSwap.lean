@@ -7,8 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.TensorProduct.AntisymSquare
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Kunneth
-public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
-import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.RepresentationTheory.Homological.GroupHomology.ExteriorSquare
 
 /-!
 # The exchange of the factors of `G × G` on homology

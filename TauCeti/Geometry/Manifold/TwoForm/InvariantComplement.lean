@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.GroupAction.CompactLinearization
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
 import TauCeti.Geometry.Manifold.TwoForm.Pullback
 import TauCeti.RepresentationTheory.Compact.Semisimple
+import TauCeti.Geometry.Lie.Interior
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Invariant complements of the null space of a two-form

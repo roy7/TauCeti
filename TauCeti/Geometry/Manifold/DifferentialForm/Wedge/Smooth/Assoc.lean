@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Assoc
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Assoc
 public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Bundle
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Associativity of smooth differential-form wedges

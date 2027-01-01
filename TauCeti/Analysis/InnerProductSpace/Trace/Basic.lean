@@ -13,6 +13,7 @@ public import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 public import TauCeti.LinearAlgebra.BilinearForm.Trace.Basic
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Analysis.InnerProductSpace.Dual
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # Metric trace of a bilinear map

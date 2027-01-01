@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Basic
 public import TauCeti.Topology.MetricSpace.RayCutTime
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # The inward radial cut radius of a normed sphere

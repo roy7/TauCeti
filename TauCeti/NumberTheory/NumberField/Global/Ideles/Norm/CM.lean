@@ -8,12 +8,12 @@ module
 public import Mathlib.Algebra.Star.Unitary
 public import Mathlib.NumberTheory.NumberField.CMField
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisAction
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Congruence.Basic
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compatibility
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compatibility
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Algebra.Algebra.Equiv
@@ -32,6 +32,11 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Basic
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Invariance
 import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.GaloisAction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Galois
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # The norm-one ideles of a CM field

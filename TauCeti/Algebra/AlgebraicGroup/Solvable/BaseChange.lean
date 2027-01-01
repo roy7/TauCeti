@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Reduced
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Reduced
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 
 /-!
 # Geometric solvability under field extension

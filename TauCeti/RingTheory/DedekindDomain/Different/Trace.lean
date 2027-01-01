@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
 import TauCeti.RingTheory.IntegralClosure.IntegralRestrict
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # The trace of the powers of a prime, through the different

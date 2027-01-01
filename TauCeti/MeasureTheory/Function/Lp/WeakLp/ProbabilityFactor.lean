@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Function.Lp.WeakLp.Basic
 public import TauCeti.Analysis.Normed.Module.Dual.Grothendieck.Basic
 import TauCeti.MeasureTheory.Function.Lp.AverageProduct
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Averaging over a probability factor in weak Lebesgue spaces

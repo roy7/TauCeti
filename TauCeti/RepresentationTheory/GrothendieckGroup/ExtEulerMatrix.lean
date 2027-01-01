@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Matrix
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.ModuleResolution
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.ProjectiveCover
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.ProjectiveCover
 public import TauCeti.RepresentationTheory.GrothendieckGroup.UnimodularCartanMatrix
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
 
 /-!
 # The Ext-Euler matrix of a finite-dimensional algebra

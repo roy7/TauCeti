@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
 public import TauCeti.RingTheory.QCalculus.Series
 import TauCeti.RingTheory.PowerSeries.DilationEquation
 import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.PiTopology
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Euler products of reciprocal q-Pochhammer series

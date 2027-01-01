@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Comap
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # Images of Hopf ideals

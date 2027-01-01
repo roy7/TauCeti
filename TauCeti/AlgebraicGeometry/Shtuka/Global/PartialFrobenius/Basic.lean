@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Snoc
+import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Snoc
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
 import TauCeti.CategoryTheory.CommSq
 

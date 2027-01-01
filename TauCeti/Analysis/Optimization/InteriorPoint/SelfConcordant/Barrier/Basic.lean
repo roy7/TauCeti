@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Optimization.InteriorPoint.SelfConcordant.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.ODE.Gronwall.Power
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Self-concordant barriers

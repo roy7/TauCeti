@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift
-public import TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular
-public import TauCeti.FieldTheory.FunctionField.Place.ConstantField
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+import TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular
+import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
 import TauCeti.FieldTheory.IntermediateField.Map
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+public import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Function fields presented by a Weierstrass equation

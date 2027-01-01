@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Basic
 public import TauCeti.Topology.Circle.Degree
 public import TauCeti.Topology.Circle.Loop
 import Mathlib.Geometry.Manifold.SmoothApprox
@@ -17,6 +17,7 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Analysis.Contour.Winding.Number.Degree
 import TauCeti.Topology.Circle.Degree.Disc
 import TauCeti.Topology.Circle.Normalize
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
 
 /-!
 # Framed charges of continuous discs

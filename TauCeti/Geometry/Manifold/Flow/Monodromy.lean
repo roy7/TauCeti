@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.Flow.Locality
 import TauCeti.LinearAlgebra.Charpoly.Eigenline
 import TauCeti.LinearAlgebra.Charpoly.Quotient
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+import TauCeti.Geometry.Manifold.Flow.Transition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The normal return derivative and the monodromy of a periodic orbit

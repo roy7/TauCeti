@@ -5,9 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Variation
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.BilinearTensor.Variation
 public import TauCeti.Geometry.RicciFlow.Harnack.ThreeTensor
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 
 /-!

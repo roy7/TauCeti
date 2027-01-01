@@ -8,7 +8,11 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.Presentation
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.KostantLattice
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Serre.Relations
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Comparing the matrix and Clifford type-D Serre realizations

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Order.Filter.TendstoCofinite
+import TauCeti.Order.Filter.TendstoCofinite
+public import Mathlib.Order.Filter.TendstoCofinite
 
 /-!
 # Pullback and pushforward along maps with finite fibres

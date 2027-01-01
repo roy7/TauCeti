@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Fredholm
+import TauCeti.Analysis.Calculus.Morse.Fredholm
 import TauCeti.Analysis.Calculus.BumpFunction.Path
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.Morse.GradientFlow
@@ -13,6 +13,14 @@ import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.MeasureTheory.Function.L2Space
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Potential variations make the linearized gradient trajectory equation onto

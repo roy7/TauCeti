@@ -5,13 +5,18 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Prod.Volume
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.BallVolume
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Intrinsic ball volumes for Riemannian products

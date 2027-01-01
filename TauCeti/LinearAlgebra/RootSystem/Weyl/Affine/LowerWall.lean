@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Alcove
+public import TauCeti.LinearAlgebra.RootSystem.Alcove
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
 
 /-!
 # Lower walls of alcoves

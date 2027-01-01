@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Ball.Radial.Push
-public import TauCeti.Topology.CWComplex.Classical.Quotient
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellDeformation
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
+import TauCeti.Topology.CWComplex.Classical.Quotient
+import TauCeti.Topology.CWComplex.Classical.Skeleton.CellDeformation
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 public import TauCeti.Topology.CWComplex.Classical.Subcomplex
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import TauCeti.Topology.Homotopy.DeformationRetract
 import Mathlib.Analysis.Normed.Module.RCLike.Basic
+import TauCeti.Topology.CWComplex.Classical.OpenCells.Basic
+import TauCeti.Topology.UnitInterval
+import Mathlib.Topology.Algebra.Module.ModuleTopology
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Radial neighborhoods of subcomplexes

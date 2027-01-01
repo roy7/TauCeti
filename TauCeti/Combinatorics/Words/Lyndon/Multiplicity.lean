@@ -7,6 +7,11 @@ module
 
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Combinatorics.Words.Lyndon.CFLFactorization
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Counting Lyndon multisets containing prescribed factors

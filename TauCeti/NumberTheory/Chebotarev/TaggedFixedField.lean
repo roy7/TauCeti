@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
-public import TauCeti.NumberTheory.Cyclotomic.FixedField
-public import TauCeti.NumberTheory.Cyclotomic.FixingSubgroup
+import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.NumberTheory.Cyclotomic.FixedField
+import TauCeti.NumberTheory.Cyclotomic.FixingSubgroup
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Compositum
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.Galois.FixedField
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The tagged fixed fields are cyclotomic

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Module.ProjectiveLattice.Determinant
 import TauCeti.Algebra.Module.Projective.Pi
 import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
 
 /-!
 # Lattices over a finite product of rings

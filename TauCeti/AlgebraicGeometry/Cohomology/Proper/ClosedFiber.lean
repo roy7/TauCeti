@@ -24,6 +24,12 @@ import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
 import Mathlib.RingTheory.Nakayama
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Ampleness is detected on the closed fibre

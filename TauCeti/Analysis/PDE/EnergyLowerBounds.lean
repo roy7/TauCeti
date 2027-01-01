@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Prod
+import TauCeti.Analysis.Normed.Group.Prod
 public import TauCeti.Analysis.PDE.EnergyForm.Basic
 
 /-!

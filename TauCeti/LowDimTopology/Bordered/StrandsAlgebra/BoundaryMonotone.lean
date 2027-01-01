@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Matched
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Matched
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Reverse
 import TauCeti.Order.Disjoint
+public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Generators
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Strong boundary monotonicity of sequences of Reeb chords

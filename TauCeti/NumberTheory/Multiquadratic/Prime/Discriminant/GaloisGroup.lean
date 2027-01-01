@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.Galois.Group
-public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Independence
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Galois groups from prime-discriminant radicands

@@ -13,6 +13,9 @@ import TauCeti.Topology.Category.TopCat.ClosedEmbedding
 import TauCeti.Topology.Category.TopCat.DisjointOpens
 import TauCeti.Topology.Category.TopCat.OpenEmbedding
 import TauCeti.Topology.Sets.Clopens
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-!
 # Gluing two manifolds along unions of boundary components

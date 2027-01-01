@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
-public import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.Int
 import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Group
+public import TauCeti.LinearAlgebra.IntegralLattice.Gram
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Tactic.Continuity
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smith decomposition of an integral lattice's discriminant group

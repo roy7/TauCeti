@@ -8,7 +8,10 @@ module
 public import TauCeti.RepresentationTheory.OfMulAction.Coset.Translation
 public import TauCeti.RepresentationTheory.Smooth.Category
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport.ConvIndicator
-public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
+import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Test functions as the colimit of the tower of levels

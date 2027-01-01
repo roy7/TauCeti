@@ -9,6 +9,7 @@ public import TauCeti.Probability.Renewal.Excess.Basic
 public import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Probability.Independence.InfinitePi
+import TauCeti.MeasureTheory.MeasurableSpace.Eval
 
 /-!
 # Unused increments at a renewal observation time

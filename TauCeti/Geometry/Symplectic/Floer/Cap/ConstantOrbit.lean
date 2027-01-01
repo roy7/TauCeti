@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.ConleyZehnder.Manifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.ConleyZehnder.Manifold
 import TauCeti.Geometry.Symplectic.ExistsCompatible
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The grading of constant capped orbits

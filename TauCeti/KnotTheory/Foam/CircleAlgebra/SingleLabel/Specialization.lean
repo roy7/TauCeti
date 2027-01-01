@@ -11,6 +11,10 @@ public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import TauCeti.RingTheory.Polynomial.Vieta
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Specializations of the equivariant coefficient ring

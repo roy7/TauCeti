@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.AffineProd
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Theorem
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Theorem
+import TauCeti.NumberTheory.Height.Primitive
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # The Subspace Theorem for S-integral points

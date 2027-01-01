@@ -8,13 +8,16 @@ module
 public import Mathlib.Algebra.Ring.Semireal.Defs
 public import TauCeti.Algebra.BrauerGroup.Group
 public import TauCeti.Algebra.Quaternion.CentralSimple
-public import TauCeti.Algebra.Quaternion.SplittingCriterion
+import TauCeti.Algebra.Quaternion.SplittingCriterion
 public import TauCeti.FieldTheory.SquareClassGroup.Basic
 import TauCeti.Algebra.BrauerGroup.Splitting
 import TauCeti.Algebra.BrauerGroup.Division
 import TauCeti.Algebra.Quaternion.TensorProduct
 import TauCeti.Algebra.Quaternion.Steinberg
 import TauCeti.Algebra.Quaternion.Binary
+import TauCeti.Algebra.Quaternion.Split
+import TauCeti.Algebra.Quaternion.SymbolEquiv
+public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 
 /-!
 # Brauer classes of quaternion symbols

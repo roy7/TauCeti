@@ -7,8 +7,15 @@ module
 
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialLinear
-public import TauCeti.Geometry.Lie.Exponential.Unitary
+import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialLinear
+import TauCeti.Geometry.Lie.Exponential.Unitary
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
+public import Mathlib.Algebra.Lie.OfAssociative
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Matrix exponential lines in the special unitary group

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Thickening.Basic
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Twist
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Twist
+import TauCeti.RingTheory.Perfectoid.BDeRham.Twist
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The inclusion `ι : T → B_S` under twists of `p`-adic tests

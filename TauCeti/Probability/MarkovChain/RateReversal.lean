@@ -13,6 +13,8 @@ import TauCeti.Analysis.Matrix.Exponential.DetailedBalance
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Prod
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Time reversal of the forward equation

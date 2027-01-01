@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Diagonal
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Diagonal
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.NumberTheory.NewtonPolygon.Roots
 import TauCeti.RingTheory.Valuation.NormNormalization
+public import TauCeti.RingTheory.PowerSeries.Entire.Preparation
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite-slope and pure-slope summands of diagonal operators

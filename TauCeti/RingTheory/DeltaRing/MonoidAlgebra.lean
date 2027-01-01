@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Lift
-public import TauCeti.Algebra.MonoidAlgebra.Basic
+import TauCeti.Algebra.MonoidAlgebra.Basic
 public import TauCeti.RingTheory.DeltaRing.Basic
 
 /-!

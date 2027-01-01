@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.RootAveraging.Integral
+import TauCeti.NumberTheory.Padics.Measure.RootAveraging.Integral
 public import TauCeti.NumberTheory.Padics.PadicInt.Basic
-public import TauCeti.RingTheory.PowerSeries.Frobenius.Trace
+import TauCeti.RingTheory.PowerSeries.Frobenius.Trace
 import Mathlib.Algebra.Polynomial.Taylor
 import TauCeti.NumberTheory.Padics.Measure.Topology.Amice
 import TauCeti.RingTheory.PowerSeries.Basic
+public import TauCeti.NumberTheory.Padics.Measure.RootTranslation
+public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+public import TauCeti.RingTheory.PowerSeries.Frobenius.Basis
+import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
+public import Mathlib.RingTheory.Trace.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Frobenius trace and bounded averaging

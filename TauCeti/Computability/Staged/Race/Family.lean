@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.RecursiveIn
 import TauCeti.Computability.Primrec.List
+public import Mathlib.Computability.RecursiveIn
 
 /-!
 # Earliest-discovery races of finite families

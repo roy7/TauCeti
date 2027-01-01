@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.EMetricSpace.RVariation.Complete
+import TauCeti.Topology.EMetricSpace.RVariation.Complete
 public import Mathlib.Topology.ContinuousMap.Algebra
+public import TauCeti.Topology.EMetricSpace.RVariation.Basic
 
 /-!
 # The Banach space of continuous paths of finite `p`-variation

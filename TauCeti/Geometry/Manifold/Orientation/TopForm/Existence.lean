@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.TopForm
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
+import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Top forms of an orientation

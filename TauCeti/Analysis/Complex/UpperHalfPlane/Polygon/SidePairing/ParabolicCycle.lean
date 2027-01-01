@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Topology.LocallyFinite
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.VertexSector
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Ideal
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Ideal
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.IdealVertex.Stabilizer
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
 import Mathlib.Algebra.Order.ToIntervalMod
 import Mathlib.Order.Interval.Set.Union
 import Mathlib.Order.SuccPred.IntervalSucc
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # The local tiling at a parabolic ideal vertex cycle

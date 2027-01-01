@@ -8,10 +8,11 @@ module
 public import Mathlib.RingTheory.RegularLocalRing.Polynomial
 public import Mathlib.RingTheory.Smooth.Flat
 public import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
-public import TauCeti.RingTheory.Kaehler.FormallyEtale
-public import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.Kaehler.FormallyEtale
+import TauCeti.RingTheory.RegularLocalRing.Flat
 public import TauCeti.RingTheory.RegularLocalRing.Locus
 import TauCeti.RingTheory.EssentialFiniteness
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Smooth algebras over regular rings are regular

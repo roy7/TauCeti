@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Geometric principal symbols under complexification

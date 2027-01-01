@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.Quotient.Basic
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Semimodular
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.Semimodular
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
@@ -15,6 +15,8 @@ import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.LinearAlgebra.Submodule.CardFinrank
 import TauCeti.Order.Interval.Finset.Basic
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
 
 /-!
 # The Möbius function of the lattice of subspaces

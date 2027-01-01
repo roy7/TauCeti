@@ -19,6 +19,7 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
 import TauCeti.Analysis.Normed.Group.CompactSupport.ClosedBall
 import TauCeti.Analysis.ODE.KatoInequality
 import TauCeti.MeasureTheory.Integral.Average.Rpow.ClosedBall
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Kato's blow-up theorem for `waveOp u ≥ A |u|^q`

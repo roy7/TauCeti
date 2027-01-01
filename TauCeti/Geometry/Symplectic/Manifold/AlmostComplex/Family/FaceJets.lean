@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiff.FaceJets
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Extension
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Extension
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import TauCeti.Analysis.Calculus.IteratedDeriv.CompCongr
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.FaceJets
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Retraction
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Families of compatible almost complex structures with prescribed corner jets

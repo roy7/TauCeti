@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.CrossedProduct.CentralSimple
 public import TauCeti.Algebra.CrossedProduct.Cohomologous
-public import TauCeti.Algebra.CrossedProduct.Congr
+import TauCeti.Algebra.CrossedProduct.Congr
 public import TauCeti.Algebra.BrauerGroup.Group
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
 

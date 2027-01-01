@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
-public import TauCeti.Analysis.InnerProductSpace.Multiplicity
+import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Complex
+import TauCeti.Analysis.InnerProductSpace.Multiplicity
 public import TauCeti.RingTheory.Morita.ModuleEnd
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Hermitian forms on Clifford multiplicity spaces

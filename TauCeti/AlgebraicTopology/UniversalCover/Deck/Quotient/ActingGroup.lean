@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Connected.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Connected.Basic
+public import Mathlib.Topology.Covering.Deck
 
 /-!
 # The acting group of a quotient covering map is its deck group

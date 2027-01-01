@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NumberField.Global.Orders.IdealClassMonoid
 import Mathlib.RingTheory.FractionalIdeal.Operations
 import TauCeti.Data.Rat.PrimitiveDenominator
 import TauCeti.NumberTheory.NumberField.Global.Orders.Lattice
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Proper ideals of quadratic orders are invertible

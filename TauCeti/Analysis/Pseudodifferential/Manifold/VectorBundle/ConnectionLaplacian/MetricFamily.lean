@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SmoothFamily
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ConnectionLaplacian.RiemannianMetric
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily.HermitianMetric
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.ComplexInnerProductSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Complex
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Powers of connection Laplacians when the metrics and the connection vary

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Module.WeakDual
 public import Mathlib.Topology.Instances.EReal.Lemmas
 public import Mathlib.Topology.Semicontinuity.Basic
-public import TauCeti.Topology.Algebra.Module.NhdsProdNhdsGT
+import TauCeti.Topology.Algebra.Module.NhdsProdNhdsGT
 import TauCeti.Analysis.Convex.Cone.Extension
 
 /-!

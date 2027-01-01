@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Support
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.MetricSpace.BallCutoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Compactness of families with a common VMO modulus

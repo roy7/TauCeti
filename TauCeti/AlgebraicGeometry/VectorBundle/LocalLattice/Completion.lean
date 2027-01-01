@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Completion
-public import TauCeti.RingTheory.AdicCompletion.Finite
-public import TauCeti.RingTheory.AdicCompletion.Flat.Basic
-public import TauCeti.RingTheory.AdicCompletion.Submodule
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Flat.Basic
+import TauCeti.RingTheory.AdicCompletion.Submodule
 
 /-!
 # Completed local lattices of vector bundles

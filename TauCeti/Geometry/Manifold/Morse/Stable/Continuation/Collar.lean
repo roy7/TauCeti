@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import TauCeti.Geometry.Manifold.Boundary.Collar.Global
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.ChainMap
 public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.DimensionOne
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Parametrized
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.DimensionOne
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Corner
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
 import TauCeti.Topology.Homeomorph.Closure
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The boundary of the continuation spaces, and of the parametrized spaces in dimension one

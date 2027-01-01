@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.NumDenom
+import TauCeti.FieldTheory.RatFunc.NumDenom
 import Mathlib.RingTheory.UniqueFactorizationDomain.Finite
 import TauCeti.RingTheory.Localization.IntegerMultiple
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Rational functions with infinitely many integer values

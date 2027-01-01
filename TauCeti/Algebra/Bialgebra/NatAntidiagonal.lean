@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.Algebra.BigOperators.NatAntidiagonal
+import TauCeti.Algebra.BigOperators.NatAntidiagonal
+public import Mathlib.Data.Finset.NatAntidiagonal
 
 /-!
 # Coalgebra laws on a family with antidiagonal coproduct

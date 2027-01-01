@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Volume comparison under a change of metric

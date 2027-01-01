@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.PDE.Parabolic.Holder.UniformlyContinuousData
 import Mathlib.Algebra.Order.Interval.Set.Group
 import TauCeti.Topology.ContinuousOn.ConstSub
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Terminal-value problems with uniformly continuous data: rate and classical solutions

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.PointwiseQuotient
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.PointwiseQuotient
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Filtration.Representability
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Presheaf
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The pointwise quotient of a split filtered tensor group

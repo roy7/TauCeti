@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Pullback
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Homotopy equivalences over a base and their restrictions to fibres

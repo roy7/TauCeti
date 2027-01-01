@@ -5,9 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Basis
+import TauCeti.RepresentationTheory.KLR.Basis
 public import TauCeti.RepresentationTheory.KLR.Content.Spanning
 public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Scalars
+import TauCeti.RingTheory.MvPolynomial.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Bases of fixed-content quiver Hecke algebras

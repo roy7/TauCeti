@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.RicciFlow.Width.Filling.Basic
 import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.MetricComparison
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Metric comparison for filling widths

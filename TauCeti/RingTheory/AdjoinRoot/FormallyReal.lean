@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsRealClosed.Basic
-public import TauCeti.RingTheory.AdjoinRoot.Factors
-public import TauCeti.Algebra.Ring.IsFormallyReal
+import TauCeti.RingTheory.AdjoinRoot.Factors
+import TauCeti.Algebra.Ring.IsFormallyReal
 import TauCeti.Algebra.Polynomial.RealClosed.Map
 import TauCeti.Algebra.Ring.Pi
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Formally real polynomial quotients over real closed fields

@@ -12,11 +12,12 @@ import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.Calculus.FDeriv.BoundedContinuousFunction
 import TauCeti.Analysis.Sobolev.GraphStep.ContDiff
 import TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule
-import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
 import TauCeti.MeasureTheory.Function.Lp.Curry
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Superposition operators on Sobolev paths

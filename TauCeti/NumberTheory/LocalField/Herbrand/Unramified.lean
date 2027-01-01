@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
-public import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
+import TauCeti.NumberTheory.LocalField.ResidueCorrespondence
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 
 /-!
 # Herbrand numbering for an unramified extension

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Discrimination
+public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Iterated extensions of centralizers

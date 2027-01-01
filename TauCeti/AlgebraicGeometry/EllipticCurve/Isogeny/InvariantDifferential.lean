@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.InvariantDifferential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Divisor.InvariantDifferential
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential.Basic
 -- Proof-only: base change commutes with the pullback of the invariant differential.
@@ -16,6 +16,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Unramified
 -- Proof-only: the Kähler pullback is the cotrace of Weil differentials.
 import TauCeti.FieldTheory.FunctionField.Differential.Pullback
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # An isogeny pulls the invariant differential back to a constant multiple

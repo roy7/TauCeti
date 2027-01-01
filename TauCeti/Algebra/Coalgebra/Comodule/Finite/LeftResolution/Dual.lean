@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Free
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Free
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Dual
 import Mathlib.Basic.Finite.Sigma
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftResolution.Basic
+import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # Left resolutions by duals of finite subcoalgebras of a Hopf algebra

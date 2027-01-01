@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Finite.GaloisField
-public import TauCeti.GroupTheory.SemidirectProduct.TwistedRoot
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.GroupTheory.SemidirectProduct.TwistedRoot
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.TwistedRoot
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Adjunction
 
 import TauCeti.GroupTheory.GroupAction.Effective
 import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Frobenius
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shintani coset pairing in prime degree

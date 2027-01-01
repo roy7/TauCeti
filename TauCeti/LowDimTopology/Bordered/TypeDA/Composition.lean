@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Morphism
 import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Composites of morphisms on box tensor products with a type `DA` bimodule

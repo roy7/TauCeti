@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.HeatKernel.GaussWeierstrass
 import TauCeti.Probability.Moments.LaplaceDeterminacy.InnerProduct
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Determinacy from a single heat slice

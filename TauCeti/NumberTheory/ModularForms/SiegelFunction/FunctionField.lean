@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.Diagonal
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
 public import TauCeti.NumberTheory.ModularForms.SiegelFunction.ModularUnit
 import Mathlib.NumberTheory.ZetaValues
 import TauCeti.Data.Int.MulPred
@@ -16,6 +16,11 @@ import TauCeti.NumberTheory.ModularForms.QExpansion.Product
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.Order
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Congruence
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+import TauCeti.RingTheory.LaurentSeries.CoeffSubfield
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
 
 /-!
 # Siegel functions as modular functions with cyclotomic Fourier coefficients

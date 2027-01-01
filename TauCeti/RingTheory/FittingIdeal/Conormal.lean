@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.Kaehler.Section
 public import Mathlib.Algebra.Polynomial.Splits
 public import Mathlib.RingTheory.AdjoinRoot
 import TauCeti.RingTheory.Kaehler.Hypersurface
+import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Fitting ideals and degrees of conormal modules at sections

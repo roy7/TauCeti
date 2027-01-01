@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Solvable
-public import TauCeti.Geometry.Lie.Subgroup.Image
+import TauCeti.Geometry.Lie.Subgroup.Image
 
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Geometry.Lie.AutomaticSmoothness
 import TauCeti.Geometry.Lie.Subgroup.Commutative
 import TauCeti.Geometry.Manifold.Algebra.TypeTags
+public import Mathlib.Geometry.Manifold.Algebra.LeftInvariantDerivation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Connected Lie groups with perfect Lie algebra

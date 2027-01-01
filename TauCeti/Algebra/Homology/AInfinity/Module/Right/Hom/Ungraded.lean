@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Block
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Block
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.Matrix
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.LinearAlgebra.Multilinear.Comp.Split
+import TauCeti.Algebra.CharP.Two
+public import TauCeti.Data.Nat.SeqBlock
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morphisms of ungraded `A∞` right modules

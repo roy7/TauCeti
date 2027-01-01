@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.FiberBundle.Principal.Extension
+import TauCeti.Topology.FiberBundle.Principal.Equivariant
 
 /-!
 # Extension of the structure group along a family of homomorphisms

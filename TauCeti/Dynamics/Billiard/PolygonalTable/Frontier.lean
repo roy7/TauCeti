@@ -10,6 +10,8 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Analysis.ConstantSpeed
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The frontier of a polygonal table is a null set

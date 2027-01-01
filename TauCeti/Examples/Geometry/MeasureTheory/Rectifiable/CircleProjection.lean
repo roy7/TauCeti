@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialFDeriv
-public import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+import TauCeti.MeasureTheory.Function.AreaFormula.Circle
 import Mathlib.Analysis.Complex.OperatorNorm
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 import Mathlib.Analysis.Analytic.IsolatedZeros
@@ -15,6 +15,12 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Analysis.SpecialFunctions.Integrals.AbsSin.Basic
 import TauCeti.Geometry.Euclidean.Volume.Density
 import TauCeti.Topology.Circle.Metric
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Check: the tangential area formula for the projection of the circle onto a line

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.IsCone
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Restriction
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Indexed joins of abstract simplicial complexes

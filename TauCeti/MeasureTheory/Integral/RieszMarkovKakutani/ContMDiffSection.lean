@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Support
-public import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Section
+import TauCeti.MeasureTheory.Integral.RieszMarkovKakutani.Section
 import TauCeti.Geometry.Manifold.ModelTransport.Homeomorph
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Continuous
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Extension
 import TauCeti.MeasureTheory.Integral.InnerSection
 import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import TauCeti.MeasureTheory.Function.LpSection.Measurable.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Riesz representation theorem for functionals on `C^n` sections

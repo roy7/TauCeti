@@ -8,13 +8,22 @@ module
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.RingTheory.Smooth.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.GeometricallyReduced
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.Algebra.AlgebraicGroup.Connected.Irreducible
 import TauCeti.Algebra.AlgebraicGroup.Smooth.IdentityComponent
 import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import TauCeti.AlgebraicGeometry.Geometrically.Irreducible
+import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.PerfectField
+public import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.CommHopfAlgCat
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Geometric irreducibility and integrality of affine group schemes

@@ -9,6 +9,8 @@ public import TauCeti.LowDimTopology.Heegaard.Triple.MaslovIndex
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Group.AddSubgroup.PositiveWeights
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
 
 /-!
 # Admissibility of Heegaard triples for a fixed spin^c structure

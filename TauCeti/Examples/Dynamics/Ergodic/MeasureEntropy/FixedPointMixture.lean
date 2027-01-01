@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.TopologicalEntropy.Basic
-public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Generator
+import TauCeti.Dynamics.TopologicalEntropy.Basic
+import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Generator
 import TauCeti.Dynamics.Ergodic.InvariantProbabilities.Extreme
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Mixture
+public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
+public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked example: the positive-set covering bound needs ergodicity

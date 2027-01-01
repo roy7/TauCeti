@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.Prime.Subfield.Lattice
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Degree
+public import TauCeti.NumberTheory.Multiquadratic.Subfield.Lattice
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Radicands
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Prime-radicand multiquadratic subfield degrees

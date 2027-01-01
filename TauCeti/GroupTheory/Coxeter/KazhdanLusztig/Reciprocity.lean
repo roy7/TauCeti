@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.RPolynomial
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Degree
+import TauCeti.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Reciprocal symmetry of R-polynomials

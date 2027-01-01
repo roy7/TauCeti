@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
+import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Nullstellensatz
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Nullstellensatz
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residue fields of algebras topologically of finite type over a field

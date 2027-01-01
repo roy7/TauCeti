@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.Enumerative.PPartition.GeneratingFunction
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Basic
 import Mathlib.Algebra.Polynomial.Coeff
 import TauCeti.RingTheory.MvPolynomial.PrincipalSpecialization
+import TauCeti.Algebra.MvPolynomial.Rename
 
 /-!
 # The P-partition enumerator

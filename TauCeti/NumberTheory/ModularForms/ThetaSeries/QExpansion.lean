@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
 public import TauCeti.NumberTheory.ModularForms.ThetaSeries.DiscriminantGroup
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+import TauCeti.Analysis.Complex.Periodic.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The `q`-expansions of theta series

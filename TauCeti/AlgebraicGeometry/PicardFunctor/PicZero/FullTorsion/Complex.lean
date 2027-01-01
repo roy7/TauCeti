@@ -7,9 +7,15 @@ module
 
 public import Mathlib.Basic.Complex.Basic
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.FullTorsion
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.FullTorsion
 import TauCeti.AlgebraicGeometry.AbelianVariety.Torsion.Complex
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Torsion
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
+public import TauCeti.AlgebraicGeometry.GroupScheme.Torsion.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Full `ℓ`-torsion of the Picard group of a curve over a subfield of `ℂ`

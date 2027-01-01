@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
-public import TauCeti.Analysis.Real.OfDigits
-public import TauCeti.MeasureTheory.Measure.Lebesgue.CantorSet
-public import TauCeti.MeasureTheory.Measure.Stieltjes.Basic
+import TauCeti.Analysis.Real.OfDigits
+import TauCeti.MeasureTheory.Measure.Lebesgue.CantorSet
+import TauCeti.MeasureTheory.Measure.Stieltjes.Basic
 
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.Analysis.Calculus.Monotone.Series
+public import Mathlib.Topology.Instances.CantorSet
 
 /-!
 # The Cantor–Lebesgue function

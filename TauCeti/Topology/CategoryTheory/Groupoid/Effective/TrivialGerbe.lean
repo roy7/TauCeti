@@ -9,7 +9,13 @@ public import Mathlib.CategoryTheory.Groupoid.Discrete
 public import TauCeti.Topology.CategoryTheory.Groupoid.Constructions
 public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Topology
 public import TauCeti.Topology.CategoryTheory.Groupoid.Examples
-public import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Topology.Homeomorph.Quotient
+public import Mathlib.Topology.Homeomorph.Quotient
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # The trivial gerbe and its effective reduction

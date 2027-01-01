@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.Finiteness.Prod
 public import TauCeti.Algebra.Homology.Involution.Poincare.Basic
 public import TauCeti.Algebra.Homology.Involution.WuClass
 import TauCeti.Algebra.Category.ModuleCat.Biproducts
-import TauCeti.Algebra.Homology.ModuleCat.Single
+public import TauCeti.Algebra.Homology.ModuleCat.Single
 import TauCeti.Algebra.Homology.Single.Basic
 
 /-!

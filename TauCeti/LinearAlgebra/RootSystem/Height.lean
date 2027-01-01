@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+public import Mathlib.LinearAlgebra.RootSystem.Base
 
 /-!
 # Height and integral relations among roots

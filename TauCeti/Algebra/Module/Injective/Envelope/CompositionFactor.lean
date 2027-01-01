@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Injective.Envelope.Basic
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.RingTheory.CompositionSeries.Additivity
 import TauCeti.Algebra.Module.Injective.Hom
 import TauCeti.Algebra.Module.LinearMap.Defs
 import TauCeti.RingTheory.SimpleModule.Essential
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
 
 /-!
 # Detecting composition factors by injective envelopes

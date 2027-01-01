@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ConfinedLimit
-public import TauCeti.Analysis.PDE.SeibergWitten.Rescaling.Compactness
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.UniformLocalization
+import TauCeti.Analysis.PDE.SeibergWitten.ConfinedLimit
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling.Compactness
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.UniformLocalization
 import TauCeti.Analysis.Calculus.ContDiff.TendstoAt
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
 import TauCeti.Topology.Order.Squeeze
+public import TauCeti.Analysis.PDE.SeibergWitten.RadialGauge.Connection
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Confined blow-ups of large-parameter solutions are pulled-back plane vortices

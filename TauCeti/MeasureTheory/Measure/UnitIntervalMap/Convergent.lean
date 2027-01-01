@@ -5,8 +5,9 @@ Authors: Kimi
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.UnitIntervalMap
+import TauCeti.MeasureTheory.Measure.UnitIntervalMap
 import Mathlib.Probability.IdentDistrib
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Transporting a convergent joint law to the unit interval

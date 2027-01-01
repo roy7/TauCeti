@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Cochain
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2.Character
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inhomogeneous.F2
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The index-two graph class of the Evens norm

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Gibbs.Potential.Specification
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Integrals against Gibbs distributions and kernels

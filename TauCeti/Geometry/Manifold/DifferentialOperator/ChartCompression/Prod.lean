@@ -8,7 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 public import TauCeti.Geometry.Manifold.Instances.EuclideanProd
 public import TauCeti.Analysis.Distribution.SchwartzSpace.Prod
-import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
+public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Distribution.TestFunction.Prod
 

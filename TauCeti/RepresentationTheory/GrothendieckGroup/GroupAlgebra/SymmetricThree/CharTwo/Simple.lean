@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SimpleBasis
-public import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SimpleBasis
+import TauCeti.RepresentationTheory.Symmetric.Modular.Three.CharTwo
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+public import TauCeti.RepresentationTheory.GrothendieckGroup.SimpleBasis
+import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.AsModule
 
 /-!
 # The simple-class basis for S₃ in characteristic two

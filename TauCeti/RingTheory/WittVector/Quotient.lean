@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.RingTheory.WittVector.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Reduction modulo `p` of quotients of Witt vectors

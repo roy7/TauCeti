@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Dual
+import TauCeti.Analysis.InnerProductSpace.Dual
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Complex
 public import TauCeti.Analysis.Normed.Module.Dual.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The conjugate Hodge star of forms with values in a Hermitian vector space

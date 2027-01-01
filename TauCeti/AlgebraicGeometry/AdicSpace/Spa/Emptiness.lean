@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
 public import TauCeti.RingTheory.Huber.Pair
 public import Mathlib.Topology.Algebra.UniformRing
 
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.Topology.UniformSpace.Completion.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
 
 /-!
 # Emptiness of the adic spectrum

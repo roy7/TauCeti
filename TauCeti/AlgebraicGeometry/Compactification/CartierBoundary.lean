@@ -7,13 +7,15 @@ module
 
 public import Mathlib.CategoryTheory.Filtered.Final
 public import TauCeti.AlgebraicGeometry.Blowup.Pullback
-public import TauCeti.AlgebraicGeometry.Compactification.Cofiltered
+import TauCeti.AlgebraicGeometry.Compactification.Cofiltered
 public import TauCeti.AlgebraicGeometry.Compactification.Strict
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.SchematicDensity
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.SchematicDensity
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.FinitePresentation
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+public import TauCeti.AlgebraicGeometry.RelativeProj.Proper
 
 /-!
 # Compactifications with effective Cartier boundary

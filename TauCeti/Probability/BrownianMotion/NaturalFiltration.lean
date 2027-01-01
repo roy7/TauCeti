@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Probability.BrownianMotion.Basic
 public import Mathlib.MeasureTheory.Measure.Tilted
-public import TauCeti.Probability.Process.Filtration.Natural
+import TauCeti.Probability.Process.Filtration.Natural
 import TauCeti.Probability.BrownianMotion.ExponentialMartingale
+public import TauCeti.Probability.Process.Filtration.NullAugmentation
 
 /-!
 # The augmented natural filtration under a constant Brownian tilt

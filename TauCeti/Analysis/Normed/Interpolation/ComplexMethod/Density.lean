@@ -12,6 +12,8 @@ import Mathlib.Analysis.Normed.Group.Submodule
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # Bounded boundary traces and Calderón's density lemma in the complex method

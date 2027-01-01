@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.RibbonGraph.Basic
-public import TauCeti.GroupTheory.Perm.Basic
+import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bipartite ribbon graph of a permutation triple

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ConnectedSum.Map
+import TauCeti.Geometry.Manifold.ConnectedSum.Map
 
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.ConnectedSum.Smooth
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 /-!
 # Associativity of the connected sum

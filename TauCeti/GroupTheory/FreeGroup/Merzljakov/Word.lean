@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Data.List.Sort
 public import Mathlib.Data.Set.Finite.Lattice
-public import TauCeti.Data.List.Infix
-public import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.Data.List.Infix
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+public import TauCeti.Data.List.Unsplit
+public import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
 
 /-!
 # Merzljakov words

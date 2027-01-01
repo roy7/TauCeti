@@ -8,7 +8,10 @@ module
 import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.Algebra.CharP.Two
 public import TauCeti.KnotTheory.Grid.Differential.Square.Count
-public import TauCeti.KnotTheory.Grid.Differential.Square.SideOverlap
+import TauCeti.KnotTheory.Grid.Differential.Square.SideOverlap
+public import TauCeti.KnotTheory.Grid.Differential.Square.Disjoint
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Disjoint double-transposition terms vanish

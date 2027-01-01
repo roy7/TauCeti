@@ -12,6 +12,12 @@ import TauCeti.LinearAlgebra.Eigenspace.Smul
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.RingTheory.Derivation.LogDeriv
+import TauCeti.Algebra.Lie.Derivation.Gauge.Slice
+import TauCeti.Algebra.Lie.Sl2.Principal
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Miura opers and the Miura transformation

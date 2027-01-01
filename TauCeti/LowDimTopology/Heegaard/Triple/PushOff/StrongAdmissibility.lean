@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
+import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
 public import TauCeti.LowDimTopology.Heegaard.Triple.PushOff.Admissibility
 public import TauCeti.LowDimTopology.Heegaard.Triple.SpincAdmissibility
 import Mathlib.Algebra.BigOperators.Field

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Automorphism.Outer.Basic
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Non-descent of the based action of automorphisms on homomorphisms

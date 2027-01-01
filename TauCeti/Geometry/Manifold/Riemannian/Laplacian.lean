@@ -10,10 +10,10 @@ public import Mathlib.Analysis.InnerProductSpace.Laplacian
 public import Mathlib.Analysis.InnerProductSpace.Trace
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
-public import TauCeti.Analysis.InnerProductSpace.Trace.Basic
+import TauCeti.Analysis.InnerProductSpace.Trace.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Topology.Algebra.Module.Trace
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
 public import TauCeti.Geometry.Manifold.VectorField.Constant
@@ -37,6 +37,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Divergence, Hessian, and Laplace–Beltrami operators

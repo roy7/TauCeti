@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Basic
-public import TauCeti.Analysis.Distribution.SchwartzKernel.Operations
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
-public import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.SchwartzKernel.Operations
+import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+import TauCeti.Analysis.Distribution.Support
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+public import TauCeti.Analysis.Distribution.SchwartzKernel.Basic
 
 /-!
 # Checks for quantization and its kernels

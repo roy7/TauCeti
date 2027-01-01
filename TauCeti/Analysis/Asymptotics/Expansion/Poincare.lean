@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Asymptotics.Expansion.Basic
 
 import Mathlib.Analysis.Analytic.Within
 import TauCeti.Analysis.Normed.Field.AtInfinity
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Poincaré asymptotic expansions and scales

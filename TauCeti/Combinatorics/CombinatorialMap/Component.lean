@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.CombinatorialMap.EulerCharacteristic
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.GroupTheory.GroupAction.Closure
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The connected components of a combinatorial map

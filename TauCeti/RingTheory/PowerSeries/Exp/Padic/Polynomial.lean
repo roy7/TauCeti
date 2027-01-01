@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.Exponential
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
-public import TauCeti.RingTheory.PowerSeries.Exp.Eval
+import TauCeti.RingTheory.PowerSeries.Exp.Eval
 import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.RingTheory.PowerSeries.Exp.HasseDeriv
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.RingTheory.PowerSeries.Rescale
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.RingTheory.PowerSeries.Exp
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Exponential polynomials `Q (X) exp (ψ X)` over a normed field over `ℚ_p`

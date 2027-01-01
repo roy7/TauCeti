@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 public import Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Proper action of `PSL(2, ℝ)` on the upper half-plane

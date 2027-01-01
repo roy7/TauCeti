@@ -14,6 +14,7 @@ import TauCeti.Algebra.Group.Pow
 import TauCeti.Data.Nat.Prime.Basic
 import TauCeti.FieldTheory.Finite.Minpoly.Orbit
 import TauCeti.RingTheory.RootsOfUnity.MinimalPeriod
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Minimal polynomial degree of prime-power roots of unity over finite fields

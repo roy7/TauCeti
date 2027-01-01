@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.IntervalDomain
-public import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
 import TauCeti.Analysis.PDE.DirichletProblem.Poincare
 import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Pow
 
 /-!
 # The Dirichlet problem for `-u'' = 1` on the unit interval

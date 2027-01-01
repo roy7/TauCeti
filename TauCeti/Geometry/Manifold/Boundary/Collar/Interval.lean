@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Smooth
-public import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.Boundary.Charts
 public import Mathlib.Geometry.Manifold.Instances.Icc
-public import TauCeti.Geometry.Manifold.Orientation.Interval
+import TauCeti.Geometry.Manifold.Orientation.Interval
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Geometry.Manifold.Instances.Icc.Boundary
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The interval collar of `[0, 1]`

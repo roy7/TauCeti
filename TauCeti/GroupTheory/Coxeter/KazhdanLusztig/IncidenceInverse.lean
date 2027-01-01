@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.PPolynomial
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.GeometricInverse
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.GeometricInverse
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.StrictChain
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The incidence inverse of the Kazhdan–Lusztig polynomials

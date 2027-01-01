@@ -12,7 +12,7 @@ import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 public import TauCeti.AlgebraicTopology.CyclicObject.Precyclic
 public import TauCeti.Logic.Equiv.Fin.Rotate
 public import TauCeti.RingTheory.CyclicCohomology.ConnesOperator
-import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
+public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 
 /-!
 # The cyclic bar construction of a nonunital algebra

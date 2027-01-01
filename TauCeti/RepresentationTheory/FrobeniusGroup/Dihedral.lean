@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Frobenius
 public import TauCeti.RepresentationTheory.FrobeniusGroup.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Frobenius kernel of an odd dihedral group is its rotation subgroup

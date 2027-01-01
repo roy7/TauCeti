@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.EMetricSpace.CurveLength
-public import TauCeti.Topology.JordanCurve.Interval
+import TauCeti.Topology.EMetricSpace.CurveLength
+import TauCeti.Topology.JordanCurve.Interval
 import TauCeti.Topology.JordanCurve.Separation
 import TauCeti.Topology.MetricSpace.Arclength.SimpleClosed
+public import TauCeti.Topology.JordanCurve.Basic
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The length of a Jordan curve

@@ -10,6 +10,10 @@ import Mathlib.Topology.VectorBundle.FiniteDimensional
 import TauCeti.Algebra.Module.LinearMap.UnitSMul
 import TauCeti.Analysis.InnerProductSpace.FoldedComplex
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.PrincipalSymbol
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.Normed.Operator.Banach
 
 /-!
 # Laplacians of complexes of differential operators

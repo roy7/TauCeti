@@ -7,10 +7,16 @@ module
 
 public import Mathlib.Analysis.Convex.Star
 public import Mathlib.Topology.Homotopy.Equiv
-public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
+import TauCeti.CategoryTheory.Groupoid.ActionCategory.Map
 public import TauCeti.GroupTheory.GroupAction.Hom
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Nerve
-public import TauCeti.Topology.Homotopy.Equivariant
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Nerve
+import TauCeti.Topology.Homotopy.Equivariant
+public import TauCeti.Topology.CategoryTheory.Nerve
+public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Basic
+public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Nerve
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Equivariant homotopies and the classifying space of an action groupoid

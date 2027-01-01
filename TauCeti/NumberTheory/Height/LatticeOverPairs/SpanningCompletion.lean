@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.CompletionBound
+import TauCeti.NumberTheory.Height.LatticeOverPairs.CompletionBound
 import TauCeti.LinearAlgebra.Basis.SumExtend
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.Covolume
+public import TauCeti.NumberTheory.Height.IndexOverPairs
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Covolume bounds from a spanning set of auxiliary vectors

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
-public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+import TauCeti.Algebra.Group.PowerClassGroup.Basic
 import TauCeti.FieldTheory.Kummer.Degree
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The Artin-defined norm-residue symbol

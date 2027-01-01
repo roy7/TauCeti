@@ -10,6 +10,7 @@ public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.LimitFormula
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
 import TauCeti.NumberTheory.ModularForms.DedekindEta.LogPeriod.Lattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Kronecker's first limit formula for a lattice

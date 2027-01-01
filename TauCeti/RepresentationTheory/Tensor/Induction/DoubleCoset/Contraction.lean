@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.Complex
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Transport
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Transport
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Contracting the Mackey-decomposed tensor resolution

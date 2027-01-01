@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.WeylGroup
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.ExtendedAffine
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.ExtendedAffine
 public import TauCeti.Algebra.Group.Hom.TwistedNorm.Straight
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Monomial
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
@@ -25,6 +25,8 @@ import TauCeti.LinearAlgebra.Matrix.Determinant.OffsetSign
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Character
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.IwasawaBruhat
 import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Straight.Classes
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Straight.Basic
+import TauCeti.Algebra.Group.Action.End
 
 /-!
 # Coordinates on the extended affine Weyl group of GL

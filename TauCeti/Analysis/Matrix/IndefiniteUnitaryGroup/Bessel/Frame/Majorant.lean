@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Triangular
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.SubframeBlock
-public import TauCeti.Analysis.Matrix.HuaIntegral.Rectangular
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.SubframeBlock
+import TauCeti.Analysis.Matrix.HuaIntegral.Rectangular
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.NearTerm
 import TauCeti.LinearAlgebra.Matrix.CornerMinor
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Inverse
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # An integrable majorant of the weight of Schur's test at one real place

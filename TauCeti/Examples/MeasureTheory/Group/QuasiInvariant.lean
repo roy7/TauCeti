@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.MeasureTheory.Group.Measure
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Analysis.Complex.NormSq
+public import TauCeti.MeasureTheory.Group.QuasiInvariant
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Checks for quasi-invariant measures

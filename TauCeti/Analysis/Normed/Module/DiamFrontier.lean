@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.Topology.Frontier
+import TauCeti.Topology.Frontier
 import TauCeti.Analysis.Normed.Module.Ball
 
 /-!

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.RationalEndpoint
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.RationalEndpoint
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Rescale
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.InvChart
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
@@ -13,6 +13,12 @@ import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.Analysis.Meromorphic.AtInfty
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Algebra.Order.AddGroupWithTop
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Meromorphic functions on the two standard charts of the Riemann sphere

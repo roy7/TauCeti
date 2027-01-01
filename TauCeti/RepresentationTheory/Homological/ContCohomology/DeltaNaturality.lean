@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
+import TauCeti.Topology.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Naturality of the low-degree connecting maps, and their compatibility with corestriction

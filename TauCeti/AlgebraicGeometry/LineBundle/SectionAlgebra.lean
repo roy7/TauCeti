@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 public import TauCeti.AlgebraicGeometry.LineBundle.SymmetricPower
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.FlatBaseChange
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.GradedPullback
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.GradedPullback
 import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The section algebra of an invertible sheaf

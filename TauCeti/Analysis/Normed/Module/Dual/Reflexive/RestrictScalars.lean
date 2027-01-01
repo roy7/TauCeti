@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.RestrictScalars
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.WeakCompact
+import TauCeti.Analysis.LocallyConvex.WeakSpace.RestrictScalars
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.WeakCompact
+public import Mathlib.Analysis.Normed.Module.DoubleDual
 
 /-!
 # Reflexivity under real scalar restriction

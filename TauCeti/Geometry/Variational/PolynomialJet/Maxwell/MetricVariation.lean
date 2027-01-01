@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Variational.PolynomialJet.Maxwell.Stress
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Rpow
+import TauCeti.Analysis.Calculus.FDeriv.Det.Rpow
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Matrix
 import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+import TauCeti.Analysis.Calculus.Deriv.Matrix
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The Hilbert stress of the Maxwell Lagrangian

@@ -12,6 +12,12 @@ import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Concat
 import TauCeti.Analysis.Contour.Winding.Number.Circle.Basic
 import TauCeti.Analysis.Contour.Winding.Number.Reparam
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Circle
+import TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.UnboundedComponent
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Winding numbers and orientations of closed-up disk crosscuts

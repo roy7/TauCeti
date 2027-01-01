@@ -10,6 +10,8 @@ public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import Mathlib.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
 import TauCeti.Dynamics.HadamardPerron.Rates
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # The action of a perturbed split linear map on slopes

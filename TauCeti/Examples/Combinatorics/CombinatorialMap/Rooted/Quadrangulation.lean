@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Examples.Combinatorics.CombinatorialMap.Rooted.Basic
-public import TauCeti.Combinatorics.CombinatorialMap.Rooted.Quadrangulation
+import TauCeti.Combinatorics.CombinatorialMap.Rooted.Quadrangulation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of rooted planar quadrangulations

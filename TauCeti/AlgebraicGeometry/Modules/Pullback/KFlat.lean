@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.KFlat
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 
 /-!
 # Pullback of K-flat complexes of scheme modules

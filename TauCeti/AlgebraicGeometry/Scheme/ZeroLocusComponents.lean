@@ -10,9 +10,10 @@ public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.AlgebraicGeometry.ResidueField
 public import Mathlib.AlgebraicGeometry.Stalk
 public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Irreducible components of the zero locus of a global function

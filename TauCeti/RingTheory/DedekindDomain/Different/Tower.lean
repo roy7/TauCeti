@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.RamificationInertia.Ramification
-public import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Coefficients of the different ideal in a tower

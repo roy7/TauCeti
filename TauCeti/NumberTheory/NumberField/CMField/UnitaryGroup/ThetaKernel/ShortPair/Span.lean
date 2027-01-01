@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.ShortPair
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.SubspaceMean.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Linear combinations with a common short pair

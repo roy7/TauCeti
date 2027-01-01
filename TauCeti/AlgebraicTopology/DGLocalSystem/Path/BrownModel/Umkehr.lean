@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Pullback
-public import TauCeti.CategoryTheory.Shift.ShiftMap
+import TauCeti.CategoryTheory.Shift.ShiftMap
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
 
 /-!
 # Umkehr maps on the homology of total spaces, through Brown models

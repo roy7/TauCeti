@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Quotient.Basic
+import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 import TauCeti.Algebra.Algebra.IsUnit
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.Expansion
 import TauCeti.RingTheory.Localization.Module.Basis
+public import Mathlib.LinearAlgebra.Basis.Defs
+public import Mathlib.Algebra.Algebra.Defs
 
 /-!
 # Intersecting submodules in diagonal bases

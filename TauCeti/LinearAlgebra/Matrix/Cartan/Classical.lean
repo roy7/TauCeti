@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
-public import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
+import TauCeti.LinearAlgebra.Matrix.Triangular
+public import Mathlib.LinearAlgebra.Matrix.Cartan.Basic
 
 /-!
 # The determinants of the classical Cartan matrices of types `A`, `B` and `C`

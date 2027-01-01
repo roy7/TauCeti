@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Smooth.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+public import Mathlib.Algebra.Category.CommHopfAlgCat
 
 /-!
 # Smoothness of commutative Hopf algebras

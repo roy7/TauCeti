@@ -9,7 +9,7 @@ public import Mathlib.Analysis.PSeries
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 public import Mathlib.Analysis.SpecificLimits.Normed
-public import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
+import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
 import TauCeti.Analysis.Polynomial.EvalRpow
 import TauCeti.Analysis.Polynomial.Integral
 import TauCeti.Analysis.Polynomial.OneSidedApproximation

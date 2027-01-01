@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.UniversalCoverBranch
-public import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Holomorphy
+import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Holomorphy
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Complex.HasPrimitives
@@ -15,6 +15,7 @@ import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import TauCeti.Analysis.Complex.BranchLogRoot
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+public import TauCeti.Analysis.SpecialFunctions.Polylogarithm.Basic
 
 /-!
 # The polylogarithm tower and its differential analytic continuation

@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.PuncturedSpectrum
-public import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
+import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Sections
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.NonZeroDivisors
 import TauCeti.RingTheory.Etale.PuncturedFiniteness
 
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.RamificationLocus
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Extending finite étale covers from their sections

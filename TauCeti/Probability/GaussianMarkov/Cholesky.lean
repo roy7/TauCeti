@@ -12,6 +12,7 @@ public import TauCeti.Probability.Distributions.Gaussian.Coordinate.Basic
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Independence
 import TauCeti.Probability.Independence.Conditional
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conditioning a Gaussian vector on its future through a factor of the precision

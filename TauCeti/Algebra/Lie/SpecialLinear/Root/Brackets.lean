@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SpecialLinear.Root.Basis
+import TauCeti.Algebra.Lie.Matrix.Single
 
 /-!
 # Brackets of signed special linear root vectors

@@ -8,12 +8,19 @@ module
 public import Mathlib.CategoryTheory.Localization.Monoidal.Basic
 public import Mathlib.Order.Closure
 public import Mathlib.Order.Filter.AtTopBot.Basic
-public import TauCeti.CategoryTheory.Monoidal.TensorIdeal
-public import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
-public import TauCeti.CategoryTheory.Triangulated.ThickPower
-public import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+import TauCeti.CategoryTheory.Triangulated.ExtensionClosed
+import TauCeti.CategoryTheory.Triangulated.ThickPower
+import TauCeti.CategoryTheory.Triangulated.VerdierLocalization
 import TauCeti.CategoryTheory.Localization.Monoidal.Basic
 import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
+public import Mathlib.CategoryTheory.Triangulated.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Thick tensor ideals

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Diffeomorph.RestrictScalars
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pullback
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Diffeomorphisms preserving the canonical almost complex structures

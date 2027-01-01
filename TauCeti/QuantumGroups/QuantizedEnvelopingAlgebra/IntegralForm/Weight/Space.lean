@@ -9,6 +9,7 @@ import TauCeti.LinearAlgebra.Submodule.EqOn
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.SpecializedGrading
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Character
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Specialization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Vectors of weight `μ` in modules over the specialized integral form

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
-public import TauCeti.Analysis.Calculus.Morse.LocalNormalForm
+import TauCeti.Analysis.Calculus.Morse.LocalNormalForm
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.MeanValue
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.Lojasiewicz.Comparison
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Morse–Bott lemma in product coordinates

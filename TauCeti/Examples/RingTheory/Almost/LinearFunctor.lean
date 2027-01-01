@@ -12,6 +12,9 @@ import Mathlib.CategoryTheory.Linear.Yoneda
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.CategoryTheory.Monoidal.Tor.Basic
 import TauCeti.RingTheory.Almost.TowerLimit
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Examples of linear functors applied to almost-pro-zero towers

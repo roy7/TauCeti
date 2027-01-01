@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Annulus
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Annulus
+public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The diagonal coefficient of the commutation homotopy anticommutator

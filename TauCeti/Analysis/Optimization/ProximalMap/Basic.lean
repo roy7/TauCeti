@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.ClosedProperConvex
+import TauCeti.Analysis.Convex.ClosedProperConvex
 public import TauCeti.Analysis.Convex.NormalCone.Basic
 public import TauCeti.Analysis.GradientFlow.MoreauYosida.Basic
 public import TauCeti.Analysis.InnerProductSpace.Projection.MetricProj

@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Trim
 public import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
-public import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
+import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 

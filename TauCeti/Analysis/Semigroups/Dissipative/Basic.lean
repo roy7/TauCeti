@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
-public import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
 import TauCeti.Analysis.Semigroups.Resolvent.HalfPlane
+import TauCeti.Analysis.Normed.Operator.Resolvent.Unbounded
+import TauCeti.Analysis.Normed.Operator.LinearPMap.SmulSub
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+public import TauCeti.Analysis.Semigroups.GrowthBound
 
 /-!
 # Dissipative operators

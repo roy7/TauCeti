@@ -5,9 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Holder
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
+import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
@@ -17,6 +17,7 @@ import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
+public import Mathlib.Topology.MetricSpace.Holder
 
 /-!
 # Hölder bounds for local derivative fields

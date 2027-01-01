@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Cone.Exact
 public import TauCeti.CategoryTheory.Exact.Frobenius
+import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Frobenius structure on curved right modules

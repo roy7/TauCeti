@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Stack.Root.Cells
+import TauCeti.Geometry.RealAlgebraic.Stack.Root.Cells
+public import TauCeti.Geometry.RealAlgebraic.Stack.Root.Index
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cell of a point

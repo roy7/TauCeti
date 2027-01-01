@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Group.Indicator
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Algebra.Order.Group.Indicator
+import TauCeti.Probability.Distributions.Gaussian.Quantile
 public import TauCeti.Probability.RandomizedSmoothing.Basic
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Lipschitz bounds for Gaussian smoothing

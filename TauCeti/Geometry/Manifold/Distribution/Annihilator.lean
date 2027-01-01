@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution
-public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 import TauCeti.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
-import Mathlib.Geometry.Manifold.BumpFunction
+public import Mathlib.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Annihilator
 import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 
 /-!
 # Annihilating covectors of distributions and the involutivity criterion

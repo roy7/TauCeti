@@ -13,6 +13,7 @@ import TauCeti.RepresentationTheory.Smooth.Character
 import TauCeti.RepresentationTheory.Smooth.Schur
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The central character of an irreducible smooth representation

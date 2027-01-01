@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Groupoid.ProperEtale
+import TauCeti.Geometry.Manifold.Groupoid.ProperEtale
 public import TauCeti.Geometry.Manifold.InducedCategory
 public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
+import TauCeti.Geometry.Manifold.Etale.Proper.Constructions
+public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pullbacks of proper étale groupoids along local diffeomorphisms

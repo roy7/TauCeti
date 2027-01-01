@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.GroupLike
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.GroupLike
 import Mathlib.Tactic.Module
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The stabilizer of the line through a sum of two weight vectors

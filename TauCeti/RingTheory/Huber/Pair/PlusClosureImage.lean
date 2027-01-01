@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Pair.Reduction
+import TauCeti.RingTheory.Huber.Pair.Reduction
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+public import TauCeti.RingTheory.Huber.Reduction
+public import TauCeti.RingTheory.Huber.Pair
 
 /-!
 # Plus closure of the image of a ring of integral elements

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Basic
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.ModelTransport
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 public import TauCeti.Topology.Order.Sublevel
@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.Morse.Deformation
 import TauCeti.Geometry.Manifold.VectorField.Normalized
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Deformation of sublevels along a normalized descending field

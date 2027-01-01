@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Parameters.Specialization
+import TauCeti.RepresentationTheory.KLR.Parameters.Specialization
 public import Mathlib.Algebra.MvPolynomial.Equiv
 public import Mathlib.Algebra.Polynomial.Monic
 public import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
+public import TauCeti.RepresentationTheory.KLR.Parameters.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Regular factors for the polynomial representation

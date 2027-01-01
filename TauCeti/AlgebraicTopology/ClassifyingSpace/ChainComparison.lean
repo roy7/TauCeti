@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Resolution
 public import TauCeti.RepresentationTheory.Rep.HomologicalComplex
-public import TauCeti.AlgebraicTopology.Cellular.Permutation
+import TauCeti.AlgebraicTopology.Cellular.Permutation
 public import TauCeti.AlgebraicTopology.Cellular.Augmentation
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.OrderedChainComplex
 

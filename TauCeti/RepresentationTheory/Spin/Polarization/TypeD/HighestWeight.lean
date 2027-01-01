@@ -6,10 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Basis.Cartan
-public import TauCeti.Algebra.Lie.HighestWeight.Basis
+import TauCeti.Algebra.Lie.HighestWeight.Basis
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Killing
 public import TauCeti.RepresentationTheory.Spin.HalfSpin.Weight
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Borel
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Borel
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.CartanWeights
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basis
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.SpinWeight
+public import TauCeti.Algebra.Lie.Basis.Root
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Highest weights of the type-D half-spin representations

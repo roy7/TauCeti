@@ -8,11 +8,12 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.ModPAbelian.Coweight
 public import TauCeti.LinearAlgebra.RootSystem.SaturatedSet.StringLength
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Minuscule.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.DominantRepresentative
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.DominantRepresentative
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.RootSpan
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.ConvexHull
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # The root bound of the minuscule test weights

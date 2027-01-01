@@ -11,6 +11,9 @@ import TauCeti.Algebra.Quaternion.MatrixSplitting
 import TauCeti.Algebra.Quaternion.RestrictedProduct
 import TauCeti.NumberTheory.Quaternion.Ramification.Classification
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.Algebra.Quaternion.BaseChange
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Quaternion algebras over the finite adeles away from a set of places

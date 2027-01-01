@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Comparison
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Comparison
 public import TauCeti.AlgebraicGeometry.Cohomology.Cech.Ordered
 public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
 import TauCeti.Algebra.Homology.ModuleCat.FlatQuotient
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Comparison
+public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.Canonical
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Base change for ordered Čech complexes

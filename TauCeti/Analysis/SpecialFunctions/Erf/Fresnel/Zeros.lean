@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Erf.Fresnel.Basic
-public import TauCeti.Analysis.Calculus.Deriv.MeanValue
+import TauCeti.Analysis.Calculus.Deriv.MeanValue
 public import Mathlib.Analysis.Analytic.Order
 public import Mathlib.Analysis.Complex.CauchyIntegral
 public import Mathlib.Analysis.Real.Pi.Bounds

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.AssociationScheme.Basic
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 import Mathlib.Algebra.Algebra.Operations
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Module
+public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 
 /-!
 # Strongly regular graphs are the association schemes with two classes

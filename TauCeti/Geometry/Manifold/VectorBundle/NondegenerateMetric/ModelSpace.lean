@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Signature
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.OpensModelSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nondegenerate metrics on the model space of a model with corners

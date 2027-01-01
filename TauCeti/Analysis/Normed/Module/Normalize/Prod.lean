@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.Analysis.Normed.Module.Normalize
+import TauCeti.Analysis.Normed.Module.Normalize
+public import Mathlib.Analysis.Normed.Module.Normalize
 
 /-!
 # Mixed directions on a product sphere

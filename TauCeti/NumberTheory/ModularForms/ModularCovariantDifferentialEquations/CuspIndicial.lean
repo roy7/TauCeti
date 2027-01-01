@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cusp.Coordinate
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.Complex.Basic
-public import TauCeti.NumberTheory.ModularForms.Derivative.Basic
+import TauCeti.NumberTheory.ModularForms.Derivative.Basic
 public import TauCeti.NumberTheory.ModularForms.Derivative.Serre.Iterate
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.CuspFunction
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.E2.CuspFunction
+import TauCeti.Analysis.Complex.Periodic.Basic
 
 /-!
 # The indicial test for monic modular differential equations

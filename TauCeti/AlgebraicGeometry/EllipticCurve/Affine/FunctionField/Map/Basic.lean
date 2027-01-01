@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.RatFunc.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
 -- Proof-only: `CoordinateRing.map` keeps `F`-linearly independent elements `K`-linearly
 -- independent.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.ScalarExtension
 -- Proof-only: clearing the denominators of finitely many fractions.
 import Mathlib.RingTheory.Localization.Integer
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The function field along a homomorphism of the base field

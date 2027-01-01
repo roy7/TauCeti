@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.PowerSeries.Entire.Majorant
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.GroupTheory.Perm.GapCrossing
 import TauCeti.RingTheory.PowerSeries.TateAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coefficient bounds for Coleman's transform

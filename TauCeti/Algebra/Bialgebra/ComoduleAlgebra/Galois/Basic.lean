@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
-public import TauCeti.Algebra.HopfAlgebra.TensorShear
+import TauCeti.Algebra.HopfAlgebra.TensorShear
 
 import Mathlib.RingTheory.TensorProduct.IncludeLeftSubRight
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Galois maps and faithfully flat descent for comodule algebras

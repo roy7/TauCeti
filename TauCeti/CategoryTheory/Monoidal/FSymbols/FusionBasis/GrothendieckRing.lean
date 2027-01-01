@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily.GrothendieckGroup
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The split Grothendieck ring of a category with a fusion basis

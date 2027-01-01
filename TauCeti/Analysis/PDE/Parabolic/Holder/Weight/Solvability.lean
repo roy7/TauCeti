@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Solvability
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Backward
+import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Backward
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Weight.Basic
+public import TauCeti.Analysis.Holder.Algebra
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weighted Cauchy and terminal-value problems for parabolic operators with Hölder coefficients

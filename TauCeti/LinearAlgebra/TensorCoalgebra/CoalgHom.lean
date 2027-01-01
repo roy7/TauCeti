@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
+import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
 
 /-!
 # Coalgebra morphisms of reduced tensor coalgebras

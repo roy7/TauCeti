@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.PoincarePolynomial
+import TauCeti.LinearAlgebra.RootSystem.Weyl.PoincarePolynomial
 import Mathlib.Algebra.Ring.GeomSum
 import TauCeti.Algebra.Polynomial.XPow.Regular
 import TauCeti.Data.Multiset.Count.LE
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+public import TauCeti.GroupTheory.Coxeter.Poincare
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 
 /-!
 # Heights of roots and factorizations of the Poincaré polynomial

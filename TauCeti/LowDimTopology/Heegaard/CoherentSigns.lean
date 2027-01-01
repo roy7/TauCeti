@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Group.AddChar
 public import Mathlib.GroupTheory.QuotientGroup.Basic
-public import TauCeti.Algebra.CharP.Two
+import TauCeti.Algebra.CharP.Two
 public import TauCeti.LinearAlgebra.Finsupp.SignReversal
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Data.ZMod.IntUnitsPower
 
 /-!
 # Coherent sign systems on the domains of a Heegaard diagram

@@ -5,8 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion.Integral
-public import TauCeti.Analysis.PDE.Parabolic.Eigenmode
+import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion.Integral
+import TauCeti.Analysis.PDE.Parabolic.Eigenmode
+public import TauCeti.Analysis.ODE.ScalarLinear.Forcing
+import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Forced parabolic solutions in an eigenbasis

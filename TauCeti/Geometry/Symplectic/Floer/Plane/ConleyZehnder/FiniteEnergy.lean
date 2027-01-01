@@ -21,6 +21,10 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Kernel
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.NondegenerateOrbit
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Topology.UniformSpace.UniformConvergence.Rate
+import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a finite-energy PSS plane, for arbitrary structures on its end

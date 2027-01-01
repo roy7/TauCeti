@@ -9,6 +9,12 @@ public import TauCeti.RingTheory.Conductor
 import Mathlib.LinearAlgebra.Unimodular
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.RingTheory.IntegralOrder.Quadratic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of conductors in rank two

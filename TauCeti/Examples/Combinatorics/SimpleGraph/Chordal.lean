@@ -9,6 +9,12 @@ public import TauCeti.Combinatorics.SimpleGraph.Chordal.Elimination.Order
 
 import Mathlib.Order.SuccPred.Int
 import TauCeti.Combinatorics.SimpleGraph.Hasse
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Separator
+import TauCeti.Combinatorics.SimpleGraph.Chordal.Separator
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
+import TauCeti.Combinatorics.Quiver.Vertices
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # Examples of chordal graphs

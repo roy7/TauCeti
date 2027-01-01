@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.KTheory.Pullback
 public import TauCeti.Topology.KTheory.Relative.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Pullback of relative topological `K⁰` classes along maps of pairs

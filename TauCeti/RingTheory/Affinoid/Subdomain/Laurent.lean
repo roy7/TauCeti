@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.Affinoid.PowerBounded
 public import TauCeti.RingTheory.Affinoid.LaurentFraction.Basic
 public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
 
 import TauCeti.RingTheory.Affinoid.QuotientNorm
 
 import TauCeti.RingTheory.Affinoid.Restricted.PointNorm
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Laurent domains of affinoid algebras

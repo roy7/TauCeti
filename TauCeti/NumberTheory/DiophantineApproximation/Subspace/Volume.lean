@@ -19,6 +19,7 @@ import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.ModuleCovolume
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MulVolume
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
 
 /-!
 # Volume and covolume of approximation domains

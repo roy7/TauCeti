@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Derivative.Basic
+import TauCeti.NumberTheory.ModularForms.Derivative.Basic
 public import TauCeti.NumberTheory.ModularForms.WeakForm.PrincipalPart
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Serre derivative on weak forms

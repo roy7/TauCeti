@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
 
 /-!
 # The largest Hopf ideal in a family of kernels

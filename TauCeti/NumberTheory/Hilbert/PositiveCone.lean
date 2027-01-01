@@ -9,7 +9,7 @@ public import Mathlib.Algebra.TotalMonoidAlgebra.Defs
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.RingTheory.Finiteness.Basic
 public import TauCeti.Algebra.Order.Antidiag.FiniteSublevels
-public import TauCeti.Algebra.TotalMonoidAlgebra.NovikovSeries
+import TauCeti.Algebra.TotalMonoidAlgebra.NovikovSeries
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
 import Mathlib.Algebra.AffineMonoid.Irreducible
 import Mathlib.Algebra.Group.UniqueProds.VectorSpace
@@ -17,6 +17,8 @@ import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 import TauCeti.NumberTheory.NumberField.FractionalIdeal.Basic
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.BoundedConjugates
 import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+public import TauCeti.RingTheory.NovikovSeries.Grading
+public import TauCeti.Algebra.TotalMonoidAlgebra.Basic
 
 /-!
 # The totally positive cone of a lattice in a totally real field

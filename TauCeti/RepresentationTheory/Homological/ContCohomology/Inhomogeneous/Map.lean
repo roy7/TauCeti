@@ -10,6 +10,7 @@ public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functorial
 
 import TauCeti.Data.Fin.PartialProd
 import TauCeti.Topology.Discrete
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Functoriality of continuous inhomogeneous cochains

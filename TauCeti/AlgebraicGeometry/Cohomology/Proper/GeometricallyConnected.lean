@@ -12,7 +12,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
-public import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
+import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.Semicontinuity
 import TauCeti.AlgebraicGeometry.Cohomology.Fiber.StructureSheaf
@@ -31,6 +31,7 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Fiber
 import TauCeti.AlgebraicGeometry.Morphisms.Thickening
 import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The locus of geometrically connected fibres is open

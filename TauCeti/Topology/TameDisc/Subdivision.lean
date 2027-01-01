@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.Arc.Subdivision
 public import TauCeti.Topology.TameDisc.Basic
 import TauCeti.Topology.Frontier
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Subdividing a tame disc along arcs

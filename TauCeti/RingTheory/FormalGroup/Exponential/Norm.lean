@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Exponential.Basic
+import TauCeti.RingTheory.FormalGroup.Exponential.Basic
 public import Mathlib.Analysis.Normed.Field.Basic
+public import TauCeti.RingTheory.FormalGroup.Logarithm.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Norm bounds for integral formal exponentials

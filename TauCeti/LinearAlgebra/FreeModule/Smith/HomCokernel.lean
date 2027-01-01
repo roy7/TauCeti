@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Group.Subgroup.Map
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import Mathlib.Algebra.Group.Hom.Instances
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
+import TauCeti.LinearAlgebra.FreeModule.Smith.Subquotient
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Pi.Map

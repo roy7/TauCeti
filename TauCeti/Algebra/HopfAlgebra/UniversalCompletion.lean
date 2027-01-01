@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Star
+import TauCeti.Algebra.HopfAlgebra.Star
 public import TauCeti.Analysis.CStarAlgebra.UniversalSeminorm.Completion
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.TensorMap
 import TauCeti.Algebra.HopfAlgebra.CStarCompletion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Algebra.Coalgebra.Star
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Coalgebra operations on the universal C*-completion

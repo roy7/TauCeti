@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
-public import TauCeti.Probability.Approximation.Poisson.Basic
+import TauCeti.Probability.Approximation.Poisson.Basic
 public import TauCeti.Probability.Distributions.PoissonBinomial.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Coupling
 import TauCeti.MeasureTheory.Measure.TotalVariation.Map
 import TauCeti.Probability.Distributions.Poisson.SmallRate
 import TauCeti.Probability.Distributions.Poisson.Sum
 import TauCeti.Probability.Distributions.Poisson.TotalVariation
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Le Cam's inequality

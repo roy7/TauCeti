@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Units
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.RingTheory.Valuation.Integers
 import TauCeti.Topology.Algebra.RestrictedProduct.LocalValues
 import TauCeti.Topology.Algebra.RestrictedProduct.ProductLevel
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
 /-!
 # The finite ideles at a single place

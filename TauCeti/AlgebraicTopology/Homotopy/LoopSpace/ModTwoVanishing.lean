@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Acyclic
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
-public import TauCeti.AlgebraicTopology.Homotopy.ModTwoVanishing
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Acyclic
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
+import TauCeti.AlgebraicTopology.Homotopy.ModTwoVanishing
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Contractible
+public import TauCeti.Topology.PathSpace.Moore
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+public import TauCeti.AlgebraicTopology.Singular.Reduced
+public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mod-two vanishing for the contractible loops of a space

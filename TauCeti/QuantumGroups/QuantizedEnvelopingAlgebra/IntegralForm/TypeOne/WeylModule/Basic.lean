@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Primitive
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeylLattice.BaseChange
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeylLattice.BaseChange
 import TauCeti.Algebra.Module.GradedModule.BaseChange
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeylLattice.Rank
 import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Cyclic
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeylLattice.Basic
+public import TauCeti.RingTheory.TensorProduct.CentralBaseChange.Basic
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Weyl modules `Δ(λ) = k ⊗_A V_A(λ)`

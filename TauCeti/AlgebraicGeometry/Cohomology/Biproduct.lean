@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.RingTheory.Finiteness.Prod
 public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Free
 
 /-!
 # Cohomology of finite direct sums of sheaves of modules

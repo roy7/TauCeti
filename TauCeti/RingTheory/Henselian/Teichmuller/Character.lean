@@ -8,7 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import TauCeti.RingTheory.Henselian.Teichmuller.Basic
 public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Topology.Algebra.ContinuousMonoidHom
+public import Mathlib.Topology.Algebra.ConstMulAction
 
 /-!
 # Teichmüller lifts of residual characters

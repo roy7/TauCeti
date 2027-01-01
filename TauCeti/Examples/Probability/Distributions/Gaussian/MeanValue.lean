@@ -8,6 +8,14 @@ module
 public import TauCeti.Probability.Distributions.Gaussian.Quantile
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
 import TauCeti.Probability.Distributions.Gaussian.DecimalBounds
+import TauCeti.Probability.Distributions.Gaussian.Smooth
+import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Gaussian.Transforms
+import TauCeti.MeasureTheory.Function.Monotone
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+import TauCeti.Order.Interval.Set.UnorderedInterval
+import TauCeti.Probability.Cdf
 
 /-!
 # Checks for the mean-value bounds on the Gaussian cdf and quantile

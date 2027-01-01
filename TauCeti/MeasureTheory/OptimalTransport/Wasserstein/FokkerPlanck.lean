@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.FirstVariation
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.FirstVariation
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Calculus.MeanValue.PolynomialGrowth
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
@@ -15,6 +15,11 @@ import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.BoltzmannEntropy
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.WeakConvergence
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.EulerLagrange
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Moment
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Limits of the Jordan–Kinderlehrer–Otto scheme are weak solutions of the Fokker–Planck equation

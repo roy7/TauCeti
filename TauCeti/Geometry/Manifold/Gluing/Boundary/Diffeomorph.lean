@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 import TauCeti.Topology.Category.TopCat.Pushout
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Diffeomorphisms between manifolds glued along their boundaries

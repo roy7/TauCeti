@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.Gompertz.Basic
 public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.WithDensity
 import Mathlib.Probability.HasLaw
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Gompertz densities and support

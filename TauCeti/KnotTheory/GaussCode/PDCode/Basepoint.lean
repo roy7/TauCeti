@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.GaussCode.PDCode.Basic
 public import TauCeti.KnotTheory.GaussCode.Unbased
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Equivalence
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The PD-code of a Gauss code does not depend on the base point

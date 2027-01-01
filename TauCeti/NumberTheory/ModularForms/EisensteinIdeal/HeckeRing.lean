@@ -9,6 +9,12 @@ public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Composite
 public import TauCeti.NumberTheory.ModularForms.EisensteinIdeal.CuspidalIndex
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Action
 import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Gamma0Dimension
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Eisenstein ideal of the integral `Γ₀(P)` Hecke ring

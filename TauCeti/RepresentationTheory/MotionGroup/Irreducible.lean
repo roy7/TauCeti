@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.MotionGroup.Translation
-public import TauCeti.Analysis.Fourier.Translation
+import TauCeti.RepresentationTheory.MotionGroup.Translation
+import TauCeti.Analysis.Fourier.Translation
 import TauCeti.Analysis.Calculus.FDeriv.Submodule
+public import TauCeti.RepresentationTheory.MotionGroup.Realization
+public import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # Irreducibility of the plane motion group circle model

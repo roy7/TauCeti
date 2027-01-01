@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Smash.Power
-public import TauCeti.CategoryTheory.Category.Pointed.Smash.Iterated
+import TauCeti.CategoryTheory.Category.Pointed.Smash.Iterated
 
 -- The degreewise bijectivity proof compares the transported simplicial smash power
 -- with the smash power of pointed types.

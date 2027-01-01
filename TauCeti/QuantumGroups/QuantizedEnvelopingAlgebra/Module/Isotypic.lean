@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Simple
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Simple
 public import TauCeti.LinearAlgebra.Quotient.Subquotient
 public import TauCeti.RingTheory.Semisimple.IsotypicTensor
 
 import TauCeti.Algebra.Group.Action.List
 import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Vector
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable
+import TauCeti.RingTheory.SimpleModule.Isotypic
 
 /-!
 # Isotypic decomposition of modules in `O_int`

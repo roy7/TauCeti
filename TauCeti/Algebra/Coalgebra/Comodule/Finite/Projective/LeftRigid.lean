@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.LeftRigid
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Rigid
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rigidity of finite projective comodules

@@ -15,6 +15,11 @@ import TauCeti.AlgebraicGeometry.EnriquesSurface.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
 import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Families of Enriques surfaces

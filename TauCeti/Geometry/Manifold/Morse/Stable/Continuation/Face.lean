@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Space
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Face.Basic
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Boundary.Basic
+import TauCeti.Topology.Maps.IsEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Set.Prod
 
 /-!
 # The faces of the continuation spaces

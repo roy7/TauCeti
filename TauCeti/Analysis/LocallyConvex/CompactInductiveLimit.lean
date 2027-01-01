@@ -11,6 +11,9 @@ import Mathlib.Analysis.LocallyConvex.StrongTopology
 import TauCeti.Analysis.LocallyConvex.Bounded
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Precomp
 import TauCeti.Topology.Algebra.Module.Spaces.StrongDual
+import TauCeti.Analysis.LocallyConvex.Bipolar
+import TauCeti.Analysis.LocallyConvex.Polar.Basic
+public import TauCeti.Analysis.LocallyConvex.Separation
 
 /-!
 # Inductive limits of normed spaces with compact bonding maps

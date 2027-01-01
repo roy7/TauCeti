@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.SelfDual.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The quotient of a tensor power by the cups, and the Jones–Wenzl projection

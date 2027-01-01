@@ -5,10 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Graded
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
-public import TauCeti.Topology.Algebra.Monoid
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Graded
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.Topology.Algebra.Monoid
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.MinimalPresentation
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.NormalGeneration
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+import TauCeti.Topology.Algebra.Group.Profinite.DualRank
+public import TauCeti.Topology.Algebra.ContinuousZModDual
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import Mathlib.Topology.MetricSpace.Polish
 
 /-!
 # Generator rank and relation rank of an elementary abelian pro-`p` group

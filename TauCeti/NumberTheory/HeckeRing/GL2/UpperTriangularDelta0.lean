@@ -5,8 +5,14 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Coset
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.Coset
 public import TauCeti.NumberTheory.HeckeRing.GLn.CosetDecomposition
+import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Delta0
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Upper-triangular coset representatives at level `N`

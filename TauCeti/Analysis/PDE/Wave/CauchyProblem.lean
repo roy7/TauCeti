@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousLittlewoodPaley
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Schwartz
+import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousLittlewoodPaley
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Schwartz
 public import TauCeti.Analysis.PDE.Wave.Classical.Basic
-public import TauCeti.Analysis.PDE.Wave.Duhamel.Strichartz
+import TauCeti.Analysis.PDE.Wave.Duhamel.Strichartz
 import Mathlib.MeasureTheory.Function.LpSeminorm.Count
 import Mathlib.Order.Filter.AtTopBot.Interval
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
@@ -18,6 +18,8 @@ import TauCeti.Analysis.PDE.Wave.WeakSolution
 import TauCeti.Analysis.SpecificLimits.DyadicSum
 import TauCeti.MeasureTheory.Function.Lp.InfiniteSum
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Series
+public import TauCeti.Analysis.PDE.Wave.Duhamel.Basic
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Realization
 
 /-!
 # The dyadic Duhamel series for the wave equation with Besov data and dyadic forcing

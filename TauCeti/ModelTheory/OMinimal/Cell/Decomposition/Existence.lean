@@ -20,6 +20,7 @@ import TauCeti.Order.Filter.Cofinite.Basic
 import TauCeti.Topology.Frontier
 import TauCeti.Topology.LocallyClosed
 import TauCeti.Topology.Order.Monotone.JointContinuity
+import TauCeti.ModelTheory.OMinimal.OneVariable
 
 /-!
 # The cell decomposition theorem

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Parametric
+import TauCeti.Analysis.Fredholm.LevelSet.Parametric
 import TauCeti.Analysis.Fredholm.Constraint
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Local parametric transversality with finitely many constraints

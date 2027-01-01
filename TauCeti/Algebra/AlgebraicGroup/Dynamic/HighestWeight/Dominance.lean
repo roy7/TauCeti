@@ -17,6 +17,10 @@ import TauCeti.Algebra.BigOperators.Finset.LayerCake
 import TauCeti.Algebra.Group.Hom.Rational
 import TauCeti.Algebra.Group.Subgroup.Closure
 import TauCeti.LinearAlgebra.RootSystem.Dominance.TraceForm
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Highest weights detect the dominance order of rational cocharacters

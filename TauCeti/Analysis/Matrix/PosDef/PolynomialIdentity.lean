@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.PosDef
-public import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
 import TauCeti.Analysis.Matrix.PosDef
 
 /-!

@@ -8,6 +8,7 @@ module
 public import TauCeti.Examples.Probability.Process.SkorokhodSpace.FiniteDimensional
 public import TauCeti.Probability.Process.SkorokhodSpace.Concat
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Checks: shift, stopping and concatenation of càdlàg paths

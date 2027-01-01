@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.Exponential.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Torus
 
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Kronecker
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Closed one-parameter subgroups

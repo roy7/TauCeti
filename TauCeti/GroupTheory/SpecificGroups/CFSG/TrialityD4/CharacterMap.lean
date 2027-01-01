@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Assembly
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TrialityD4.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The character pullback of the triality Steinberg map

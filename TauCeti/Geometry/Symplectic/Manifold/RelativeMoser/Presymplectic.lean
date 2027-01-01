@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
@@ -14,6 +14,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Topology.Algebra.Module.BilinearForm.Regularize
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moser's theorem for degenerate two-forms

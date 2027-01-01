@@ -12,6 +12,8 @@ import TauCeti.Algebra.MvPolynomial.Monomial.Quadratic
 import TauCeti.RingTheory.MvPolynomial.Ideal
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The normal form of the Case 3 Artin algebra

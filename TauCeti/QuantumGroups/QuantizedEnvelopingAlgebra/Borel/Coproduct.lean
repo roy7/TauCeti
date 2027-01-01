@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Braiding
+import TauCeti.QuantumGroups.HalfAlgebra.Braiding
 public import TauCeti.QuantumGroups.HalfAlgebra.Hopf
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
 
 /-!

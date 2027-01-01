@@ -7,15 +7,21 @@ module
 
 public import TauCeti.Algebra.Group.AddChar.MonoidAlgebra
 public import TauCeti.Algebra.HopfAlgebra.SkewHopfPairing
-public import TauCeti.QuantumGroups.HalfAlgebra.Hopf.InverseBraiding
-public import TauCeti.QuantumGroups.HalfAlgebra.Hopf.Pairing
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.NegativeCoproduct
+import TauCeti.QuantumGroups.HalfAlgebra.Hopf.InverseBraiding
+import TauCeti.QuantumGroups.HalfAlgebra.Hopf.Pairing
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.NegativeCoproduct
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Triangular
 
-import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 import TauCeti.Algebra.HopfAlgebra.Subalgebra.Comul
 import TauCeti.Algebra.MonoidAlgebra.TensorProduct.Induction
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.ToralForm
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Borel.Coproduct
+import TauCeti.QuantumGroups.HalfAlgebra.Braiding
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Grading
+public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import TauCeti.Algebra.Group.AddChar.Nat
 
 /-!
 # The pairing of the Borel subalgebras

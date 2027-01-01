@@ -7,6 +7,11 @@ module
 
 public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.AdicCompletion.Principal
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complete absolutely integrally closed domains are integral perfectoid

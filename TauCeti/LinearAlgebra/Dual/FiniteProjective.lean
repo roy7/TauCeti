@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Finiteness.Projective
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
-public import TauCeti.LinearAlgebra.Dual.Basis
+import TauCeti.LinearAlgebra.Dual.Basis
 import TauCeti.Algebra.Module.Projective.Complement
 
 /-!

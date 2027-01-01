@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Weyl
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Diagonal
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
 import TauCeti.NumberTheory.SatoTate.Coefficients
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The diagonal torus of `USp(2g)` and the conjugacy classes of `USp(2g)`

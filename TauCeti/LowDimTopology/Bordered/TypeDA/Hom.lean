@@ -10,6 +10,9 @@ public import Mathlib.Data.Matrix.ColumnRowPartitioned
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Multilinear.Comp.Split
 import TauCeti.LinearAlgebra.Multilinear.Family
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morphisms of type `DA` bimodules and the morphisms they induce on box tensor products

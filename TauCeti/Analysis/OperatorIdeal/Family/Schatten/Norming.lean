@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
 import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
 import TauCeti.Analysis.InnerProductSpace.RankOne
@@ -16,6 +16,9 @@ import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.RankOneSum
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Data.ENNReal.Holder
+import TauCeti.Analysis.Normed.Operator.Compact.Finite.Rank
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Norming the Schatten gauges by finite-rank operators

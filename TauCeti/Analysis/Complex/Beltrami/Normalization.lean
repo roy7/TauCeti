@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Coefficients
 import TauCeti.Analysis.Complex.Beltrami.Linear
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Normalized real-linear Beltrami maps

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Etale.Basic
-public import TauCeti.Geometry.Manifold.GroupAction.GermKernel
-public import TauCeti.Topology.CategoryTheory.Groupoid.IneffectiveCovering
+import TauCeti.Geometry.Manifold.Etale.Basic
+import TauCeti.Geometry.Manifold.GroupAction.GermKernel
+import TauCeti.Topology.CategoryTheory.Groupoid.IneffectiveCovering
+public import TauCeti.Topology.CategoryTheory.Groupoid.Effective.Basic
+import TauCeti.Topology.CategoryTheory.Etale
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Locally constant ineffective isotropy

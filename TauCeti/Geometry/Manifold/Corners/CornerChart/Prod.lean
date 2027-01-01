@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 public import TauCeti.Geometry.Manifold.Corners.CornerChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of corner charts

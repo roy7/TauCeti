@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Nil.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
+import TauCeti.Geometry.Manifold.Riemannian.Nil.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
 -- Nil uses the model-space atlas; read vector-field regularity in that atlas.
 import all TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Nil.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Nil.Connection
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The full isometry group of Nil

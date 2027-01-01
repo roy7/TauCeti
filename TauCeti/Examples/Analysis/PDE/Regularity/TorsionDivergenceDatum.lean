@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
 public import TauCeti.Analysis.PDE.TorsionFunction.Ball
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
 import TauCeti.Analysis.PDE.TorsionFunction.WeakSolution
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # A divergence datum for the torsion function of the ball

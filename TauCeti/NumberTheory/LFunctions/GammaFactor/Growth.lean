@@ -5,9 +5,11 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Order
+import TauCeti.Analysis.SpecialFunctions.Gamma.Reciprocal.Order
 public import TauCeti.NumberTheory.LFunctions.Data.RiemannZeta
 public import TauCeti.NumberTheory.LFunctions.GammaFactor.Basic
+public import TauCeti.Analysis.Complex.GrowthOrder
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The order of the reciprocal gamma factor

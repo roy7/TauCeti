@@ -16,6 +16,8 @@ import TauCeti.Topology.Order.Cadlag.UniformLimit
 import TauCeti.Topology.UnitInterval.NNReal
 import TauCeti.Topology.UnitInterval.OrderIso
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Probability.Process.SkorokhodSpace.Convergence
+import TauCeti.Probability.Process.SkorokhodSpace.LogSlope.Limit
 
 /-!
 # Billingsley's complete metric on càdlàg paths of the unit interval

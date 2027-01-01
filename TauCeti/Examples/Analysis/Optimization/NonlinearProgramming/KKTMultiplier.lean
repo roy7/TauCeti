@@ -8,6 +8,11 @@ module
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Optimization.NonlinearProgramming.KKTMultiplier
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples of Karush–Kuhn–Tucker multipliers

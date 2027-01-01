@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 
 /-!
 # Effective resistances in series

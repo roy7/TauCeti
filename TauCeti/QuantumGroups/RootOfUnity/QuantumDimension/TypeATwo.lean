@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Weyl.TypeA.RankTwo
 public import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension
 
 import Mathlib.Tactic
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The quantum Weyl dimension in type A₂

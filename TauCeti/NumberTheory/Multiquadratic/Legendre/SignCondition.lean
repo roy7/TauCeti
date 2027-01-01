@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.SquareClassGroup.Basic
-public import TauCeti.NumberTheory.Multiquadratic.Legendre.Density
-public import TauCeti.NumberTheory.Multiquadratic.Galois.SignCondition
+import TauCeti.NumberTheory.Multiquadratic.Legendre.Density
+import TauCeti.NumberTheory.Multiquadratic.Galois.SignCondition
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.LinearAlgebra.LinearIndependent.Extend
@@ -15,6 +15,10 @@ import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.Negligibl
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol
 import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.AbsNorm
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.NumberTheory.Multiquadratic.Galois.Basic
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Prescribed quadratic residue symbols for dependent integers

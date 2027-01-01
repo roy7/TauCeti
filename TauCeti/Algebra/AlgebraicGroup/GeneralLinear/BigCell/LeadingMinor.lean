@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.InducedSocle
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.InducedSocle
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.GeometricPoints
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.LeadingMinor
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Character
+import TauCeti.Algebra.AlgebraicGroup.Representation.InducedSocle
+import TauCeti.Algebra.Coalgebra.Comodule.Induced.BigCell
+public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Leading minors as highest weight vectors of the modules induced to `GLₙ`

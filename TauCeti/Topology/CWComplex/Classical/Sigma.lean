@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.Image
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Disjoint unions of CW complexes

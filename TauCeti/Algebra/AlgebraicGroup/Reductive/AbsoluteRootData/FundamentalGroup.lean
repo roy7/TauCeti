@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Comparison
 public import TauCeti.LinearAlgebra.RootSystem.DualAction.FundamentalGroup
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The algebraic fundamental group of a reductive group

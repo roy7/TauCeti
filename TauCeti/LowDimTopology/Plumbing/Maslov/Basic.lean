@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Monomial.Finsupp
+import TauCeti.Algebra.Module.GradedModule.Monomial.Finsupp
 public import TauCeti.LowDimTopology.Plumbing.Differential
+import TauCeti.LowDimTopology.Plumbing.Cube.Face.Exponent
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Relative Maslov grading of plumbing chains

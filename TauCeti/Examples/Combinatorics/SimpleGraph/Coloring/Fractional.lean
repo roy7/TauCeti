@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 public import TauCeti.Combinatorics.SimpleGraph.Coloring.Fractional.Clique
-public import TauCeti.Combinatorics.SimpleGraph.StrongProduct
+import TauCeti.Combinatorics.SimpleGraph.StrongProduct
 
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Fractional.Bounds
 import TauCeti.Combinatorics.SimpleGraph.Coloring.Fractional.Operations
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Uniqueness
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Fractional clique covers of the pentagon

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Binomial.Basis
+import TauCeti.RingTheory.Polynomial.Binomial.Basis
 public import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import Mathlib.Algebra.CharP.Algebra
+public import TauCeti.RingTheory.Binomial
+public import TauCeti.Algebra.Module.Rat
 
 /-!
 # The integral degree filtration of the binomial polynomials

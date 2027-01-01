@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Snake
+import TauCeti.Algebra.Module.Torsion.Snake
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 import TauCeti.GroupTheory.Index.Exact
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.LinearMap.Cardinality
 import TauCeti.RingTheory.QuotSMulTop
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.RingTheory.QuotSMulTop
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.FreeModule.Basic
 
 /-!
 # Orders of the kernel and cokernel of multiplication by a scalar

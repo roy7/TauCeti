@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.ExtendScalars.Basic
+public import TauCeti.RingTheory.GradedAlgebra.Trivial
 
 /-!
 # Extension of scalars of graded modules in stages

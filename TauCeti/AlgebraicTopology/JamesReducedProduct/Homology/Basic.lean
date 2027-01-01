@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.Filtration
-public import TauCeti.AlgebraicTopology.JamesReducedProduct.Homotopy
+import TauCeti.AlgebraicTopology.JamesReducedProduct.Homotopy
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Excisive
 public import TauCeti.AlgebraicTopology.Singular.GeneratedBy
 public import TauCeti.AlgebraicTopology.Singular.Graded
-public import TauCeti.AlgebraicTopology.Singular.RelativeHomeomorphism
+import TauCeti.AlgebraicTopology.Singular.RelativeHomeomorphism
 public import TauCeti.CategoryTheory.GradedObject.Module
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+public import TauCeti.Topology.Homotopy.Extension.NeighborhoodDeformation
+public import TauCeti.Topology.Homotopy.Homotopic.Rel
+public import TauCeti.Topology.Convenient.CompactlyGenerated
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The relative homology of the word-length filtration of the James reduced product

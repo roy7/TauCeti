@@ -7,14 +7,17 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Def
-public import TauCeti.Probability.Distributions.Gaussian.Moments
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fourth mixed moments of Gaussian laws

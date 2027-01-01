@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Basic
 public import TauCeti.Analysis.InnerProductSpace.Complexification
-public import TauCeti.Analysis.PDE.Incompressible.HelmholtzWeyl
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.Analysis.PDE.Incompressible.HelmholtzWeyl
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import TauCeti.Analysis.Distribution.TemperedDistribution.Deriv
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Distribution.TestFunction.Lp
 import TauCeti.Analysis.Fourier.Postcomposition
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Complexification
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # The Helmholtz–Weyl decomposition and the Leray projection on the Fourier side

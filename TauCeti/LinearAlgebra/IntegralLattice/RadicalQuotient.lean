@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Even
+import TauCeti.LinearAlgebra.IntegralLattice.Even
 public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
-public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quotienting an integral lattice by its radical

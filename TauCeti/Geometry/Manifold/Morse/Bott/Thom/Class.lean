@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.DiscSpherePair
-public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Thom.Homology
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.DiscSpherePair
+import TauCeti.Topology.VectorBundle.Orientation.ThomClass
+import TauCeti.Topology.VectorBundle.Thom.Homology
 import TauCeti.Geometry.Manifold.Topology
 import TauCeti.Topology.VectorBundle.Orientation.Cover.FundamentalGroup
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
+import TauCeti.Topology.VectorBundle.MayerVietoris.DirectedUnion
+public import TauCeti.Topology.VectorBundle.Orientation.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The homology across a Morse–Bott level from a Thom class of the negative normal bundle

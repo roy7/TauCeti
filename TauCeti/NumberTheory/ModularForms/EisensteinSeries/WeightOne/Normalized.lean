@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.QExpansion
 import TauCeti.NumberTheory.DirichletCharacter.GaussSum
 import TauCeti.NumberTheory.ModularForms.QExpansion.Positive
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightOne.Character
+public import TauCeti.NumberTheory.ArithmeticFunction.TwistedDivisorSum
+public import Mathlib.NumberTheory.GaussSum
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Normalized weight-one Eisenstein series and character exchange

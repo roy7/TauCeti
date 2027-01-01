@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.BoundaryLayer.OuterExpansion
-public import TauCeti.Analysis.ODE.SecondOrder.Comparison
+import TauCeti.Analysis.ODE.SecondOrder.Comparison
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Calculus.IteratedDeriv.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Topology.Order.OpenInterval
+public import TauCeti.Analysis.ODE.SecondOrder.Operator
 
 /-!
 # The first-order composite approximation of a boundary layer problem

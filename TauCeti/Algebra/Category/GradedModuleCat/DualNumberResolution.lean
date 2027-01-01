@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Category.GradedModuleCat.Free
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
 public import TauCeti.Algebra.Category.GradedModuleCat.Resolution
 public import TauCeti.Algebra.DualNumber.Basic
 public import TauCeti.Algebra.TrivSqZeroExt.Grading
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The periodic graded resolution of the residue field of the dual numbers

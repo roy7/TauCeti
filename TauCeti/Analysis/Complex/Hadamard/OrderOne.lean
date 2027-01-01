@@ -19,6 +19,8 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Exp.LogDeriv
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.Convex.SimplyConnected
+import TauCeti.Analysis.Meromorphic.Divisor
+import Mathlib.Analysis.Convex.Contractible
 
 /-!
 # Hadamard factorization at order at most one

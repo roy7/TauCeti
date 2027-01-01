@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Convex.Body
 public import Mathlib.Analysis.Convex.Deriv
-public import TauCeti.Analysis.Convex.Parallel
-public import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Basic
+import TauCeti.Analysis.Convex.Parallel
+import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Basic
 -- Proof-only: the equality cases of Brunn–Minkowski for convex bodies.
 import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Homothety
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Concavity of parallel volume and its extremal bodies

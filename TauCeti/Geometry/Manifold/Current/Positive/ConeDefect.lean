@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.ComplexLineCone
-public import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
+import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
 public import TauCeti.Geometry.Manifold.Current.Positive.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
 import TauCeti.Analysis.InnerProductSpace.Comass
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.Current.Mass.Compactness
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Symplectic.Manifold.Taming
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Geometry.Manifold.Current.FormCurrent
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Approximately positive currents on an almost complex four-manifold

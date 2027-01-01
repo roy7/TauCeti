@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Basic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.EigenFromPrimes
-public import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.EigenFromPrimes
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # Full Hecke eigenforms

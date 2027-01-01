@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Quadratic.ComplexEmbedding
 public import TauCeti.NumberTheory.QuadraticOrder.Embedding
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The distinguished complex embedding of a presented imaginary quadratic field

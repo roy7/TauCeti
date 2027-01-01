@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Periodic.Cone
+import TauCeti.Algebra.Homology.Periodic.Cone
+import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import Mathlib.Algebra.Homology.HomotopyCofiber
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.Data.ZMod.Defs
 
 /-!
 # Quasi-isomorphisms of periodic complexes

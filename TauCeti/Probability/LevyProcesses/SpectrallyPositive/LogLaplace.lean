@@ -9,6 +9,7 @@ public import TauCeti.Probability.InfinitelyDivisible.LogLaplace.RightInverse
 public import TauCeti.Probability.LevyProcesses.SpectrallyPositive.Basic
 import TauCeti.Probability.LevyProcesses.LogLaplace
 import TauCeti.Probability.LevyProcesses.SpectrallyPositive.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 
 /-!
 # The Laplace exponent of a spectrally positive Lévy process

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Circle.FreeLoop
-public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
-public import TauCeti.Topology.PathComponent
+import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Circle.FreeLoop
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.PathComponent
+public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Circle.Cut
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The path components of the distance cuts of the flat circle are circles

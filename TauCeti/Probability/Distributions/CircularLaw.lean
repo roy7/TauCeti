@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.Complex.Isometry
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.MeasureTheory.Integral.NormRpow
 public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
 public import TauCeti.Probability.Distributions.Uniform.Ball.Basic
 import TauCeti.Probability.Distributions.Uniform.Ball.LogarithmicPotential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The circular law

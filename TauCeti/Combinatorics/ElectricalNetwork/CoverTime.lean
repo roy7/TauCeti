@@ -17,6 +17,9 @@ import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
 import TauCeti.NumberTheory.Harmonic.Basic
 import TauCeti.Probability.MarkovChain.MatthewsBound
 import TauCeti.Probability.MarkovChain.SpanningTreeBound
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cover times of networks through effective resistance

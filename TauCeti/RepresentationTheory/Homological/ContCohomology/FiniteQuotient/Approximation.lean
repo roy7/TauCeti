@@ -17,6 +17,7 @@ import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.De
 import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Norm
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Compactness.Normed
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
 
 /-!
 # Finite-quotient approximation of continuous 1-cochains

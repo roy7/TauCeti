@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.WeilPairing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.WeilPairing
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Torsion
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Torsion
@@ -13,6 +13,10 @@ import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Range
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Weil pairing on the kernels of dual isogenies

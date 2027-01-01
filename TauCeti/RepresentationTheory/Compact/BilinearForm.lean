@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.Averaging
-public import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.RepresentationTheory.Compact.Averaging
+import TauCeti.RepresentationTheory.Continuous.Basic
 public import TauCeti.RepresentationTheory.InvariantForm
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
@@ -14,6 +14,11 @@ import Mathlib.Analysis.Normed.Operator.Completeness
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.RepresentationTheory.Continuous.LinHom
 import TauCeti.RepresentationTheory.Compact.Invariants
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import Mathlib.RepresentationTheory.Continuous.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Haar averaging of real bilinear forms

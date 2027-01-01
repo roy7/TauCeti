@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
 import TauCeti.Algebra.Polynomial.Semiconj
 import TauCeti.LinearAlgebra.Matrix.Transpose
 import TauCeti.RingTheory.Nilpotent.Sqrt
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
 
 /-!
 # Matrices preserving a block diagonal Gram matrix with a nilpotent block

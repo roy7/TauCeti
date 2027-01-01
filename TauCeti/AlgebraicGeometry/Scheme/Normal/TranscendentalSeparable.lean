@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.RingTheory.Normal.TranscendentalSeparable
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normal schemes under separable base field extension

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Finite.Frobenius
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.SpecialLinearFrobenius
-public import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
+import TauCeti.FieldTheory.Finite.Frobenius
+import TauCeti.GroupTheory.SpecificGroups.CFSG.SpecialLinearFrobenius
+import TauCeti.LinearAlgebra.Matrix.SesquilinearForm
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.GraphAutomorphism
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Elementary
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Primitive
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Primitive
 import TauCeti.FieldTheory.Finite.PowAddSelf
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.IsotropicPoints
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The finite-field descent of the graph-twisted Frobenius of the special linear group

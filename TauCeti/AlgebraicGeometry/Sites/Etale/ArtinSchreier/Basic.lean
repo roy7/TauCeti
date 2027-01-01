@@ -16,6 +16,7 @@ import TauCeti.RingTheory.LocalRing.ArtinSchreier
 import TauCeti.RingTheory.Etale.ArtinSchreier
 import TauCeti.CategoryTheory.Sites.Sieves.Basic
 import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.AlgebraicGeometry.Frobenius.Basic
 
 /-!
 # The Artin–Schreier sequence

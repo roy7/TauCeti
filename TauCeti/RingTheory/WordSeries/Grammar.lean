@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.ContextFreeGrammar
+import TauCeti.Computability.ContextFreeGrammar
 public import TauCeti.RingTheory.WordSeries.ProperSystem
+public import TauCeti.RingTheory.WordSeries.Support
+public import Mathlib.Computability.ContextFreeGrammar
+import TauCeti.Computability.Language
 
 /-!
 # The context-free grammar of an algebraic system

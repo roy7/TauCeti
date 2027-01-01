@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
-public import TauCeti.FieldTheory.RatFunc.Automorphism
-public import TauCeti.FieldTheory.RatFunc.Basic
+import TauCeti.FieldTheory.RatFunc.Automorphism
+import TauCeti.FieldTheory.RatFunc.Basic
 public import TauCeti.FieldTheory.RatFunc.Degree
 public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
 -- Non-public: the nonzero determinant of a generator of `k(X)`, in the proofs only.
@@ -21,6 +21,9 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Center.FinTwo
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.Card
 -- Non-public: `TauCeti.GL2WeylElement`, the matrix of `t ↦ 1 / t`, in the proofs only.
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Bruhat
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Linear fractional transformations of the rational function field

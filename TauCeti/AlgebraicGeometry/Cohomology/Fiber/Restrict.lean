@@ -12,6 +12,7 @@ public import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Cohomology.FiberVanishing
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 
 /-!
 # Fibre cohomology on affine charts

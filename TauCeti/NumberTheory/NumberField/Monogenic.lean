@@ -8,9 +8,9 @@ module
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.Ideal.KummerDedekind
-public import TauCeti.NumberTheory.NumberField.Index.Basic
+import TauCeti.NumberTheory.NumberField.Index.Basic
 public import TauCeti.NumberTheory.NumberField.Index.CommonIndexDivisor
-public import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
 
 /-!
 # Monogenic number fields

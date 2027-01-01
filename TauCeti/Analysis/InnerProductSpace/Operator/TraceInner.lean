@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Trace
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Trace
+import TauCeti.Analysis.InnerProductSpace.Trace.Free
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The real trace pairing on linear maps

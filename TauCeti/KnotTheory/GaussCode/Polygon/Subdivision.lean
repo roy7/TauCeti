@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Polygon.Subdivision
+import TauCeti.Geometry.Polygon.Subdivision
 public import TauCeti.KnotTheory.GaussCode.Polygon.Basic
 
 /-!

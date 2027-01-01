@@ -8,9 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.BaseChange
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
 import TauCeti.CategoryTheory.Adjunction.Representable
 import TauCeti.CategoryTheory.Yoneda
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 
 /-!
 # The Picard scheme

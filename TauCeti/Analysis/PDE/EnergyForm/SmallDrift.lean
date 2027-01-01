@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 import TauCeti.Analysis.PDE.EnergyForm.Garding
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy form under a small drift, and splitting off the mass term

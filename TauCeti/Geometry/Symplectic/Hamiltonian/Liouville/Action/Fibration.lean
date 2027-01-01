@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Action.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
 import Mathlib.Algebra.Group.Subgroup.Finsupp
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.Geometry.Manifold.RegularValue.Section
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Fibration
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Action coordinates on the base of a regular Lagrangian torus fibration

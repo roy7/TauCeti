@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Coherence of the restriction comparisons

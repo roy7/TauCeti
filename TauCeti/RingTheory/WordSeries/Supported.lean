@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WordSeries.Inverse
-public import TauCeti.RingTheory.WordSeries.Support
+import TauCeti.RingTheory.WordSeries.Inverse
+import TauCeti.RingTheory.WordSeries.Support
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
+public import TauCeti.RingTheory.WordSeries.Basic
+import TauCeti.Computability.Language
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Word series in a subset of the letters

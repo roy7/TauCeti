@@ -10,6 +10,7 @@ public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
 
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Analysis.Analytic.Binomial
 
 /-!
 # Transforms and moments of the negative-binomial distribution

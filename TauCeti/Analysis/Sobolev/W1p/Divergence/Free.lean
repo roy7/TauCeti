@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Sobolev.W1p.Multiplication
 import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pairing `H¹` functions with a divergence-free field

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.MulAction
-public import TauCeti.RepresentationTheory.PeriodRing.Cocycle.Comparison
+import TauCeti.RepresentationTheory.PeriodRing.Cocycle.Comparison
 import Mathlib.Topology.Algebra.Algebra
+public import TauCeti.RepresentationTheory.PeriodRing.Cocycle.Basic
 
 /-!
 # Continuity of period-trivialized cocycles

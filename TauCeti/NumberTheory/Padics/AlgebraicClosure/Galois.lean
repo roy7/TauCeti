@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.InertiaDegree
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.InertiaDegree
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
 public import TauCeti.NumberTheory.Padics.Complex.Basic
@@ -20,6 +20,12 @@ import TauCeti.FieldTheory.Galois.IsometricAction
 import TauCeti.FieldTheory.Galois.Quotient
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.RootsOfUnity
+public import Mathlib.NumberTheory.Padics.LocalField
+import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Frobenius elements and inertia density in `Gal(PadicAlgCl p / K)`

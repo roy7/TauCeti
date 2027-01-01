@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Exponent
 import Mathlib.Data.Nat.GCD.Prime
 import TauCeti.RingTheory.IntegralClosure.Transfer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Valuation.Ramification.Group
 
 /-!
 # Transporting a tame exponent along an unramified step

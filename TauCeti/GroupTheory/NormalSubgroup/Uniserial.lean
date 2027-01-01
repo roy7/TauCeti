@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.GroupTheory.NormalSubgroup.Lattice
+import TauCeti.GroupTheory.NormalSubgroup.Lattice
+public import Mathlib.GroupTheory.Subgroup.Simple
 
 /-!
 # Groups whose normal subgroups form a chain of length three

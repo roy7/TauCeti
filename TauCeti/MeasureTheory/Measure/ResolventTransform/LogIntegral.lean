@@ -5,11 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Atoms
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Atoms
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.MeasureTheory.Integral.Bochner.Fatou
 import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Kernel
 import Mathlib.Analysis.Calculus.ParametricIntegral
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # Logarithmic integrals on the imaginary axis

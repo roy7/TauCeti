@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Products
+import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Products
 public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
-public import TauCeti.CategoryTheory.Triangulated.HomologyShortExactSequence
+import TauCeti.CategoryTheory.Triangulated.HomologyShortExactSequence
 import TauCeti.CategoryTheory.Limits.IsLimit
+public import Mathlib.CategoryTheory.Triangulated.HomologicalFunctor
 
 /-!
 # The Milnor sequence for a homological functor

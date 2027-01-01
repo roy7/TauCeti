@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Green
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Green
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.Basic
 public import TauCeti.LinearAlgebra.End.GroupInverse
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Complex
 import TauCeti.LinearAlgebra.LinearMap.HodgeDecomposition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CompactResolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Green operator of an elliptic complex on smooth sections

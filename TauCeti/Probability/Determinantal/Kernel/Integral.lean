@@ -11,6 +11,7 @@ import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.Matrix.MeasurableSpace
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.MeasureTheory.Integral.Pi
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Integrals of kernel determinants

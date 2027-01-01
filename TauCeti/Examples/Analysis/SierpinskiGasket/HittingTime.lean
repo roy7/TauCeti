@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.RandomWalk.HittingTime
+import TauCeti.Analysis.SierpinskiGasket.RandomWalk.HittingTime
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mean hitting times on the first level graphs of the Sierpiński gasket

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Germ
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Germ
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.MeromorphicMul
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.PrincipalParts
-public import TauCeti.Analysis.Meromorphic.ResiduePairing
+import TauCeti.Analysis.Meromorphic.ResiduePairing
 import TauCeti.Analysis.Meromorphic.PointTwist
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Theorem
+public import TauCeti.Analysis.Contour.Residue.Germ
 
 /-!
 # The residue pairing of principal parts with differentials

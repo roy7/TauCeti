@@ -10,6 +10,7 @@ import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Probability.PointProcess.Finite.PointMeasure
 import TauCeti.Probability.PointProcess.Poisson.Laplace
+import TauCeti.MeasureTheory.Measure.IntegerValued.Atomic
 
 /-!
 # The Poisson Boolean model on the line does not percolate

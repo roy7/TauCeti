@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Moments.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Chord
 import TauCeti.Analysis.SpecialFunctions.Exp.Taylor
+public import Mathlib.Probability.Moments.Basic
 
 /-!
 # Moment-generating-function bounds for bounded variables

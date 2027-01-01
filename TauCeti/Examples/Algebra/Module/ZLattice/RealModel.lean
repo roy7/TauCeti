@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.RealModel
-public import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Discriminant
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+import TauCeti.Algebra.Module.ZLattice.RealModel
+import TauCeti.LinearAlgebra.IntegralLattice.RankOne.Discriminant
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+public import Mathlib.Data.Int.Notation
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Discriminant forms of real models: rank one and type A

@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.ComplexStructure
 public import TauCeti.Geometry.Shimura.ShimuraData.Siegel.Basic
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Coordinate
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The points of the Siegel datum

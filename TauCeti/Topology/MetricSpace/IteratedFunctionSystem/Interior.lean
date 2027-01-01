@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Measure.DisjointUnion
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.OpenSetCondition
 import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.VolumeCount
 import TauCeti.Topology.MetricSpace.NowhereDense
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The interior of a self-similar set

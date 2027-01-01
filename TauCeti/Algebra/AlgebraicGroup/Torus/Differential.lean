@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Differential
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # Differentiated torus actions

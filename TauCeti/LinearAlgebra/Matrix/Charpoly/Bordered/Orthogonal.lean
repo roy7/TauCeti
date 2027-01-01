@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Bordered.Basic
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.SkewSymmetric
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Bordered.Basic
+import TauCeti.LinearAlgebra.Matrix.Charpoly.SkewSymmetric
 import TauCeti.Data.Matrix.Block
 import TauCeti.Data.Matrix.DotProduct
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Common eigenvalues of a skew-symmetric bordered matrix and its leading block

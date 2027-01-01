@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Embedding
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Embedding
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Ideal.Basic
 public import TauCeti.NumberTheory.NumberField.Embeddings
 import TauCeti.NumberTheory.ClassGroup.Equiv

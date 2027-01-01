@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.IntervalCases
 
 /-!
 # Checks: hyperbolic polynomials and the cones `Γ_k`

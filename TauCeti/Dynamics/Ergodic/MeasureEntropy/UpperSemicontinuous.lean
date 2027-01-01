@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Topology.Semicontinuity.Basic
 public import TauCeti.Dynamics.Ergodic.InvariantProbabilities
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Expansive
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Expansive
 import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.WeakConvergence
 import TauCeti.InformationTheory.LabelEntropy.WeakConvergence
 import TauCeti.InformationTheory.PartitionEntropy.Finite
 import TauCeti.MeasureTheory.Measure.SmallPartition
 import TauCeti.Topology.MetricSpace.Bounded
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+public import TauCeti.Dynamics.Expansive
 
 /-!
 # Upper semicontinuity of the entropy map for expansive maps

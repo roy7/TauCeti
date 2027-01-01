@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.UnitaryLift
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinC.Basic
 import TauCeti.Analysis.CStarAlgebra.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Four
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Neg
 import TauCeti.Topology.Algebra.Quaternion.Unitary
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Continuity of the `Spinᶜ` lifts of unitary groups

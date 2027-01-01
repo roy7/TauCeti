@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex under diffeomorphisms

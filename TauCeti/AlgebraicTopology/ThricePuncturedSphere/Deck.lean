@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Classification
 public import TauCeti.Combinatorics.PermutationTriple.Examples
+import TauCeti.GroupTheory.GroupAction.FinRotate
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
 
 /-!
 # Deck transformations of covers of the thrice-punctured sphere

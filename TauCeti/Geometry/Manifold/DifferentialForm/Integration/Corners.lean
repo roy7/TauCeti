@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import TauCeti.Geometry.Manifold.Corners.CornerChart
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integrability of forms over embedded cells with corners

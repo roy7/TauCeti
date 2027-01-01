@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.ModelShell
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.RankTwentyFour
+import TauCeti.Algebra.Module.ZLattice.ModelShell
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Minimum
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.RankTwentyFour
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import Mathlib.NumberTheory.ModularForms.Discriminant
+public import TauCeti.Algebra.Module.ZLattice.RealModel
+public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The theta series of the Leech lattice

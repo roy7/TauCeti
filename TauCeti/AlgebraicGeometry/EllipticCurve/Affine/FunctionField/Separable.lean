@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
 public import Mathlib.FieldTheory.Separable
 -- Proof-only: `polynomialY_ne_zero`, and the intermediate-field separability lemmas.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Derivative
 import Mathlib.FieldTheory.SeparableDegree
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The function field of a Weierstrass curve is a separable extension

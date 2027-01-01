@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Products
-public import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Linear.Biproduct
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
-public import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 /-!
 # Coproducts and small colimits of internally graded modules

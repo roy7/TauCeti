@@ -7,7 +7,9 @@ module
 
 import TauCeti.Data.ZMod.FinEquiv
 public import TauCeti.NumberTheory.HeckeRing.GL2.CosetDecomposition
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The upper-triangular coset factorisation at `Γ₀`

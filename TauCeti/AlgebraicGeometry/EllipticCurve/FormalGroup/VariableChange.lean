@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
 import TauCeti.RingTheory.Derivation.Localization
 import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
 import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.MvPowerSeries.Inverse
 
 /-!
 # Weierstrass changes of variables on the formal parameter

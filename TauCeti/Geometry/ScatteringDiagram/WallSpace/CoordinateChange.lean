@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.RestrictScalars
+import TauCeti.Algebra.Lie.RestrictScalars
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.RestrictScalars
 
 /-!

@@ -18,6 +18,8 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 import Mathlib.Topology.Bornology.BoundedOperation
 import TauCeti.Analysis.Polynomial.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Norm bounds for Pochhammer polynomials

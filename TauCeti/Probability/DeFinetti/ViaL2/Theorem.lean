@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.ViaL2.ConditionallyIID
+import TauCeti.Probability.DeFinetti.ViaL2.ConditionallyIID
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Implications
 import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # De Finetti's theorem via `L²` averaging

@@ -11,7 +11,7 @@ public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
 public import Mathlib.Topology.Algebra.ConstMulAction
 public import Mathlib.Topology.Constructions
 public import Mathlib.Topology.Metrizable.Basic
-public import TauCeti.Data.Finset.Update
+import TauCeti.Data.Finset.Update
 
 /-!
 # Subshifts over a group action on an index set

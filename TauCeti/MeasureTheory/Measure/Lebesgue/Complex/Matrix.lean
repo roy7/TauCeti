@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.Complex.Orientation
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Basis
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Lebesgue measure on complex matrices in real coordinates

@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
-public import TauCeti.Analysis.Complex.Conformal.Reflection.Arc
+import TauCeti.Analysis.Complex.Conformal.Reflection.Arc
+import Mathlib.Topology.OpenPartialHomeomorph.IsImage
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 
 /-!
 # Conformal continuation across an analytic boundary arc

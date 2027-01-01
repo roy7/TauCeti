@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.HsymmPart
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Cauchy identities for Schur polynomials

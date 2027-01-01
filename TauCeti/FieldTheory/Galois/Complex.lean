@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
-public import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.FieldTheory.Galois.Basic
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Congr
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Congr
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Complex conjugation generates the real Galois group

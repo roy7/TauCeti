@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
 public import TauCeti.AlgebraicGeometry.Modules.GenericRank
-public import TauCeti.AlgebraicGeometry.Modules.Unit
+import TauCeti.AlgebraicGeometry.Modules.Unit
 public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Unit

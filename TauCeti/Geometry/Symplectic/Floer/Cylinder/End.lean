@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
 public import TauCeti.Geometry.Symplectic.Floer.Cylinder.Frame
-public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Frame
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization.Frame
 public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
 import TauCeti.Topology.VectorBundle.Tendsto
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.FrameCoeff
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Linearized
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ends of cylinders converging to Hamiltonian orbits, in unitary frames

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving
-public import TauCeti.AlgebraicTopology.SimplexCategory.MorphismProperty
-public import TauCeti.CategoryTheory.Functor.EpiMono
-public import TauCeti.CategoryTheory.Limits.Shapes.Images
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.AlgebraicTopology.SimplexCategory.MorphismProperty
+import TauCeti.CategoryTheory.Functor.EpiMono
+import TauCeti.CategoryTheory.Limits.Shapes.Images
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # Epi-mono factorizations in endpoint-preserving simplex categories

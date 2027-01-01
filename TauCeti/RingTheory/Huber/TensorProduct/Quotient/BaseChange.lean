@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Pair
+import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Pair
 
 import TauCeti.RingTheory.Huber.TensorProduct.Unit
 import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.Huber.TensorProduct.Quotient.Basic
+public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+public import TauCeti.RingTheory.Huber.QuotientMapping
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Completed base change of quotient mappings

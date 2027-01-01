@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Kernel
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Finiteness
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
 
 /-!
 # Fppf quotients by kernels of isogenies

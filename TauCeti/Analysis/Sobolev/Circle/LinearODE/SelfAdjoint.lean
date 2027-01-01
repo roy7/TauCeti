@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
-public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
+import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Perturbation
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import TauCeti.Analysis.Fredholm.Basic
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # The asymptotic operator of a loop as a self-adjoint operator

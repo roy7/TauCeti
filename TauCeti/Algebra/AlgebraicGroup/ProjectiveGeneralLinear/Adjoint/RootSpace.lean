@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.RootSubgroup.Differential
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.DiagonalTorus.RootDatum
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 
 /-!
 # Adjoint root spaces of the projective general linear group

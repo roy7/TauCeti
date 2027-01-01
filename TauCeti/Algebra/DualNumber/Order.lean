@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.DualNumber.Basic
 public import TauCeti.RingTheory.Ideal.Order.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
 
 /-!
 # Ideal order on the dual numbers

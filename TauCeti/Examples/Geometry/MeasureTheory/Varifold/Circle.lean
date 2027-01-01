@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Measure
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
-public import TauCeti.MeasureTheory.Function.AreaFormula.Circle
+import TauCeti.MeasureTheory.Function.AreaFormula.Circle
 import TauCeti.Analysis.Complex.Inner
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 import Mathlib.Analysis.Analytic.IsolatedZeros
@@ -15,6 +15,11 @@ import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The first variation of the unit circle

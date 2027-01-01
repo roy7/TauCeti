@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.StepHalving
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.StepHalving
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.MeasureTheory.Integral.IntervalIntegral.MidpointRule
+public import TauCeti.MeasureTheory.Integral.IntervalIntegral.SimpsonRule
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule
 
 /-!
 # Convergence of composite quadrature rules

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 
 /-!
 # Frobenius elements fixing roots of units

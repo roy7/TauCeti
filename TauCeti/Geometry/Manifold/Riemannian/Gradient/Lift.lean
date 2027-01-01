@@ -12,6 +12,8 @@ import TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Basic
 import TauCeti.Topology.Algebra.Module.Matrix
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Minimal lifts of vectors along vector-valued maps

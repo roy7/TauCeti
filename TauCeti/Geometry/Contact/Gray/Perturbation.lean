@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Gray.Diffeotopy
+import TauCeti.Geometry.Contact.Gray.Diffeotopy
+import TauCeti.Geometry.Contact.Family
+public import TauCeti.Geometry.Contact.Basic
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gray stability for small perturbations of a contact form

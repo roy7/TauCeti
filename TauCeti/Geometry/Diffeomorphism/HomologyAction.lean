@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.HomeomorphAction
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
-public import TauCeti.Geometry.Diffeomorphism.Evaluation
-public import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+import TauCeti.Geometry.Diffeomorphism.Evaluation
+import TauCeti.Geometry.Manifold.Diffeomorph.Prod
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 public import Mathlib.Topology.LocallyConstant.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Homological
+public import TauCeti.Geometry.Diffeomorphism.Topology
 
 /-!
 # The action of diffeomorphisms on singular homology

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Groebner
 public import Mathlib.RingTheory.MvPolynomial.Ideal
-public import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 import Mathlib.Algebra.MvPolynomial.Division
 import Mathlib.Algebra.MvPolynomial.Nilpotent
 

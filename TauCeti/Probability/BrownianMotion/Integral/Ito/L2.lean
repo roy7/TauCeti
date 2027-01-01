@@ -17,6 +17,8 @@ import TauCeti.Probability.Martingale.LpLimit
 import TauCeti.Probability.Martingale.MaximalInequality.Basic
 import TauCeti.Probability.Martingale.SecondMoment
 import TauCeti.Probability.Process.AccumulatedEnergy
+import TauCeti.Probability.BrownianMotion.Martingale
+import TauCeti.MeasureTheory.Function.Lp.Iterated
 
 /-!
 # L² theory of the Itô stochastic integral

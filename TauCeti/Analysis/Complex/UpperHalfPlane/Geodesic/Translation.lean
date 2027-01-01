@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
 
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
+public import TauCeti.Topology.MetricSpace.TranslationLength
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Dilation
 
 /-!
 # Positive translation frames for hyperbolic elements

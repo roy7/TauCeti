@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.CrossedProduct.Cyclic.Basic
 import TauCeti.Algebra.Algebra.Units.Action
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The cocycle of a quadratic extension

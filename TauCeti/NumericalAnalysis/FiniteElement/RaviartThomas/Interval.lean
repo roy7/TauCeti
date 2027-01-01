@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.OneDimensional
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interval
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.OneDimensional
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Interval
 public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.CommutingProjection
 import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Lifting
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.MomentProjection
+public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Commuting Raviart–Thomas projections on interval meshes

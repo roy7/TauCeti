@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Product
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the mixed levels of `GL₂` over the finite adeles

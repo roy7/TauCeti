@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
+import TauCeti.NumberTheory.Padics.GeneratedClosedSubgroups
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.RingTheory.ZMod.UnitsCyclic
 import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.TwistedUnits
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Procyclic closed subgroups of `p`-adic units

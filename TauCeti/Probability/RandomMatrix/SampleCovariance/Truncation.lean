@@ -17,6 +17,7 @@ import TauCeti.MeasureTheory.Integral.Bochner.Markov
 import TauCeti.MeasureTheory.OuterMeasure.BorelCantelli
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Independence.Basic
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 
 /-!
 # Operator-norm truncation of rectangular data matrices

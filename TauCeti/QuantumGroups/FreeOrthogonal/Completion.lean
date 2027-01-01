@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.FreeOrthogonal.CompactType
-public import TauCeti.Algebra.HopfAlgebra.Integral.Universal.Completion
+import TauCeti.QuantumGroups.FreeOrthogonal.CompactType
+import TauCeti.Algebra.HopfAlgebra.Integral.Universal.Completion
 import TauCeti.Algebra.Star.Subalgebra
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose.Map
 import TauCeti.Topology.Algebra.StarSubalgebra
+public import TauCeti.QuantumGroups.FreeOrthogonal.Star
+public import TauCeti.Algebra.HopfAlgebra.UniversalCompletion
 
 /-!
 # The universal C*-algebra of the free orthogonal quantum group

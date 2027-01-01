@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Division
+import TauCeti.Algebra.MvPolynomial.Division
 public import TauCeti.Algebra.MvPolynomial.Laurent.Order
-public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
+import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
 public import TauCeti.Algebra.MvPolynomial.Laurent.Sum
 
 import Mathlib.Algebra.MonoidAlgebra.Support
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Denominator vectors and reduced numerators of Laurent polynomials

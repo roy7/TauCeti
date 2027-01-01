@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Rank
+import TauCeti.Geometry.Manifold.RegularValue.Rank
 import TauCeti.Analysis.Normed.Operator.Surjective
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Regular points form an open set

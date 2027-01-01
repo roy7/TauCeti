@@ -8,6 +8,36 @@ module
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.PlaneTree.Limit
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Continuity
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Continuity
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Separation
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Realization
+import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovProkhorov
+import TauCeti.Topology.MetricSpace.RealTree.CodedTree
+import TauCeti.Topology.MetricSpace.RealTree.FourPoint
+import TauCeti.Topology.MetricSpace.Isometry.Path
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
+import TauCeti.MeasureTheory.Function.LpSeminorm.EDist
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
+import TauCeti.Topology.EMetricSpace.Rpow
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.MeasureTheory.Measure.LowerSemicontinuousLintegral
+import TauCeti.MeasureTheory.Function.Lusin
+import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
+import TauCeti.Data.List.Commutation
+import TauCeti.Topology.MetricSpace.Thickening
+import TauCeti.Algebra.FreeMonoid.Basic
+import TauCeti.Combinatorics.Quiver.UnderlyingGraph
+import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.Topology.MetricSpace.Kuratowski
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Cdf
+import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Algebra.Group.Hom.Defs
 
 /-!
 # Examples: scaling limits of plane trees

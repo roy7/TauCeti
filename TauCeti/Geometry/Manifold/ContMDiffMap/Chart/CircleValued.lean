@@ -10,7 +10,7 @@ public import Mathlib.Geometry.Manifold.Instances.Icc
 public import Mathlib.Topology.Homotopy.Contractible
 public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
-public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import TauCeti.Geometry.Manifold.Instances.AddCircle
 public import TauCeti.Geometry.Manifold.Instances.AddCircle.Lift
 import Mathlib.Analysis.Convex.Contractible
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
@@ -19,6 +19,7 @@ import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Opens
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Prod
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
 import TauCeti.Geometry.Manifold.Instances.Icc.Boundary
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Circle-valued maps vanishing near a connected set form a contractible space

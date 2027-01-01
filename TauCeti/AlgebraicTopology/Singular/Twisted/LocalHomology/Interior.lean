@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Detection
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.OpenEmbedding
-public import TauCeti.Geometry.Manifold.Boundary.Interior
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Detection
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.OpenEmbedding
+import TauCeti.Geometry.Manifold.Boundary.Interior
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Compact
+public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Restriction
 
 /-!
 # Local homology with local coefficients along compact subsets of the interior

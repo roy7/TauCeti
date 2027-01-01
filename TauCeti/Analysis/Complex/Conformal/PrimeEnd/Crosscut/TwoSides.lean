@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.SimplyConnected
+import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.SimplyConnected
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Topology.Compactification.OnePoint.Sphere
 import TauCeti.AlgebraicTopology.Singular.PuncturedSphereCover
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.Basic
+public import TauCeti.Topology.Path.Separation
+import TauCeti.AlgebraicTopology.Singular.CubeComplement
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # A crosscut has at most two sides

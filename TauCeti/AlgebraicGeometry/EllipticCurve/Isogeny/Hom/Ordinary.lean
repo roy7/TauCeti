@@ -11,6 +11,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular
 -- Proof-only: a cyclic `p`-torsion makes every `p ^ (k + 1)`-torsion cyclic.
 import TauCeti.Algebra.Module.Torsion.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The endomorphism ring of an ordinary elliptic curve is commutative

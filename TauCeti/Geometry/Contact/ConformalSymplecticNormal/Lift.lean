@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal.Bundle
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Riemannian
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # Normal representatives of conformal symplectic normal classes

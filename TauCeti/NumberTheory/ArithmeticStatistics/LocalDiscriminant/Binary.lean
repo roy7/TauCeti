@@ -14,6 +14,9 @@ import TauCeti.Data.ZMod.AddMulEquiv
 import TauCeti.FieldTheory.Finite.BinaryFormDiscriminant
 import TauCeti.RingTheory.Polynomial.Resultant.Stickelberger
 import TauCeti.SetTheory.Cardinal.Finite
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Field.ZMod
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The local proportion of binary forms with squarefree discriminant

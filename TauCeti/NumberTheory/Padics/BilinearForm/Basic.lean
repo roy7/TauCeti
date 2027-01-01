@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Characteristic
 import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Dyadic counterexamples for bilinear forms

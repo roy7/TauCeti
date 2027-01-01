@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedOrbit
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedPoints
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Dimension
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedOrbit
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedPoints
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Dimension
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
 import TauCeti.Topology.KrullDimension.Irreducible
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projective orbits of maximal dimension

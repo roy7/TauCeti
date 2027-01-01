@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Regular
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Regular
 public import TauCeti.Geometry.Toric.Analytic.Fan.DenseTorus
-public import TauCeti.Geometry.Toric.Analytic.Fan.Topology
+import TauCeti.Geometry.Toric.Analytic.Fan.Topology
 
 /-!
 # Compactness of the analytic realization of a regular fan

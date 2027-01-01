@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Module.LinearMap.End
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.GroupTheory.Coxeter.Matsumoto
-public import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.StrongExchange
 import TauCeti.Algebra.Group.Semiconj
+public import Mathlib.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.GroupTheory.GroupAction.Ring
 
 /-!
 # The regular operators of an Iwahori–Hecke algebra

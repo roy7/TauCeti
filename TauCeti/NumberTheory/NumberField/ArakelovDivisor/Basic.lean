@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.FractionalIdeal.Norm
 public import TauCeti.NumberTheory.NumberField.Units.Log.Hyperplane
-public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.ClassGroup.Basic
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Arakelov divisors on the ring of integers of a number field

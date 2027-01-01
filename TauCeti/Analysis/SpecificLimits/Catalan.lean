@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Ring.InfiniteSum
-public import TauCeti.Combinatorics.Enumerative.Catalan.Basic
+import TauCeti.Combinatorics.Enumerative.Catalan.Basic
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # The Catalan generating function as a convergent series

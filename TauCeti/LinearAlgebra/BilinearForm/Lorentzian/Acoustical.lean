@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
+import TauCeti.LinearAlgebra.BilinearForm.CausalCharacter
 public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
-public import TauCeti.Analysis.InnerProductSpace.Gram.Basic
+import TauCeti.Analysis.InnerProductSpace.Gram.Basic
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.LinearAlgebra.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Acoustical forms

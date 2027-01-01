@@ -10,6 +10,7 @@ public import Mathlib.SetTheory.Cardinal.Finite
 
 import Mathlib.SetTheory.Cardinal.NatCard
 import TauCeti.Algebra.Group.Subgroup.Ker
+public import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-!
 # Counting injective group homomorphisms

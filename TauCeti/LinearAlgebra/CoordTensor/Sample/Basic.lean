@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CoordTensor.CutDivisorPrice
-public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
+import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 public import TauCeti.NumberTheory.Height.Arakelov.Arch
 import Mathlib.Analysis.Normed.Field.Ultra
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean

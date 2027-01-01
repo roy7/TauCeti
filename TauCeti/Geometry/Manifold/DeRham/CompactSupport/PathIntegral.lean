@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.DegreeZero
-public import TauCeti.Geometry.Manifold.DeRham.PathIntegral
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import TauCeti.Geometry.Manifold.DeRham.PathIntegral
 
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.FiniteDimensional
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.LinearAlgebra.Dual.Lemmas
+public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 
 /-!
 # Line integrals detect compactly supported primitives of one-forms

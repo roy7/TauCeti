@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
-public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Symplectic.Manifold.Flat
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Polar
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Symplectic distributions

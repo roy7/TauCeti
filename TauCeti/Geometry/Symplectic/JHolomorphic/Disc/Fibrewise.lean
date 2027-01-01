@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Ring.CayleyChart
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Naturality
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Naturality
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
 import all TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Rescaling
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv.Conj
 import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Existence
 
 /-!
 # The pseudoholomorphic discs of a complex structure on a complex vector space

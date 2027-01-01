@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.CartanMatrix
+public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Graded Cartan matrices of the named ADE zigzag algebras

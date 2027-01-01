@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ComplexShape.Signs
-public import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Summand
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The Koszul braiding on cochain complexes

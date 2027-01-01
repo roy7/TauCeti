@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.SpecialLinear.Root.Basis
-public import TauCeti.Algebra.Lie.Weights.Basis
+import TauCeti.Algebra.Lie.Weights.Basis
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 
 /-!
 # Weights and formal characters of `sl (Fin (r + 1))`

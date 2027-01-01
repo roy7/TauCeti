@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Cholesky.Equiv
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Basic
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Continuity and measurability of the Cholesky equivalence

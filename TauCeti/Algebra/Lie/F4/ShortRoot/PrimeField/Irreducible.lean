@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.StandardComodule
 import TauCeti.Data.List.Involutive
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Irreducibility of the short-root F₄ standard representation

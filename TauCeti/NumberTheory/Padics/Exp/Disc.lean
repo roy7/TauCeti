@@ -22,6 +22,9 @@ import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.UltrametricSubst
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponential and the logarithm on the `p`-adic disc

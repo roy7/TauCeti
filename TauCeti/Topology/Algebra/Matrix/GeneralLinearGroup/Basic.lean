@@ -13,7 +13,7 @@ public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.EntriesAndInv
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Equivalence
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
-public import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Group.Units
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map

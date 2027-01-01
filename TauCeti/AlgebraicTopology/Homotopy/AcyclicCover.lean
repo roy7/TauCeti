@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 import TauCeti.AlgebraicTopology.EilenbergMacLane.PathFibration
 import TauCeti.AlgebraicTopology.Homotopy.WhiteheadTower
 import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Homotopy groups of acyclic spaces along the Whitehead tower

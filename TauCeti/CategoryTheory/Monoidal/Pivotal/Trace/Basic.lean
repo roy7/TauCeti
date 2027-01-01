@@ -7,8 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Linear
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
-public import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Monoidal.Scalar
 import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Left and right traces in a pivotal category

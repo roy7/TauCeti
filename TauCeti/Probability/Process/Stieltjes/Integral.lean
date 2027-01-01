@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Stieltjes.Basic
-public import TauCeti.Probability.Process.Predictable.Basic
-public import TauCeti.Probability.Process.TimeIntegral
+import TauCeti.Probability.Process.Stieltjes.Basic
+import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.TimeIntegral
+import TauCeti.Probability.Kernel.Finite
+import TauCeti.MeasureTheory.Measure.Stieltjes.Basic
+public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
+public import Mathlib.Probability.Process.Predictable
+public import Mathlib.Probability.Process.Indistinguishable
 
 /-!
 # Progressive signed Stieltjes integrals

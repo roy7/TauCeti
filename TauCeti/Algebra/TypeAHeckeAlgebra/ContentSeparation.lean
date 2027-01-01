@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.GeomSum
+import TauCeti.Algebra.Ring.GeomSum
 public import TauCeti.Combinatorics.Young.Addable
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Split semisimplicity separates the Jucys–Murphy eigenvalues

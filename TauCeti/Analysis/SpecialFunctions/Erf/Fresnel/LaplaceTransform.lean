@@ -12,6 +12,7 @@ import TauCeti.Analysis.Complex.Sqrt.Sector
 import TauCeti.Analysis.SpecialFunctions.Erf.Fresnel.Relations
 import TauCeti.Analysis.SpecialFunctions.Erf.LaplaceTransform
 import TauCeti.MeasureTheory.Integral.Exp.Complex
+import TauCeti.Analysis.Complex.Sqrt
 
 /-!
 # Laplace transforms of the Fresnel integrals

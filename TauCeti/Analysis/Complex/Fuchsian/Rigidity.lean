@@ -11,6 +11,9 @@ public import TauCeti.Topology.MetricSpace.Orbit.Quotient
 import TauCeti.Analysis.Complex.Fuchsian.Centralizer
 import TauCeti.Analysis.Complex.Fuchsian.LimitSet.Cocompact
 import TauCeti.Analysis.Complex.UpperHalfPlane.Isometry.Quotient.Homotopy
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homotopy rigidity of Fuchsian quotients

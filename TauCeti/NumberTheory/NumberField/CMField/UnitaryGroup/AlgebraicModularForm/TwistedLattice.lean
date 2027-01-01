@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.InnerProduct
-public import TauCeti.NumberTheory.Height.LatticeOverPairs.IntegralGram
+import TauCeti.NumberTheory.Height.LatticeOverPairs.IntegralGram
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.LinearAlgebra.Matrix.PosDef.Kronecker
+public import TauCeti.NumberTheory.Height.LatticeOverPairs.Basic
 
 /-!
 # Twisted lattices of algebraic modular forms

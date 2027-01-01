@@ -5,12 +5,22 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.SolvableSubgroup
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.SolvableSubgroup
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
-public import TauCeti.Algebra.AlgebraicGroup.Representation.TriangularEmbedding
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
+import TauCeti.Algebra.AlgebraicGroup.Representation.TriangularEmbedding
+import TauCeti.Algebra.AlgebraicGroup.Solvable.UpperTriangular
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.ClosedOrbit
 import TauCeti.Algebra.Coalgebra.Subcomodule.PointSeparation
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.FixedPoint.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
+import TauCeti.LinearAlgebra.Unimodular
+public import Mathlib.GroupTheory.Solvable
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Solvability detected by closed projective orbits

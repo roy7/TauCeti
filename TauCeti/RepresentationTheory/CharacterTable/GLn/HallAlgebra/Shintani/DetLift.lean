@@ -7,8 +7,8 @@ module
 
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.GroupTheory.SemidirectProduct
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
-public import TauCeti.NumberTheory.MulChar.LiftNorm
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.NumberTheory.MulChar.LiftNorm
 public import TauCeti.NumberTheory.MulChar.ThetaChar.MulEquiv
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.DetTwist.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Shintani.Lift
@@ -18,6 +18,9 @@ import Mathlib.FieldTheory.Finite.GaloisField
 import Mathlib.RingTheory.Norm.Transitivity
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.GroupTheory.SemidirectProduct.NormHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shintani lifting of determinant characters `χ ∘ det`

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Moments
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Moments
 -- Non-public: fixed-set evaluations in the `.toReal` form and a.e. extensionality of random
 -- probability measures.
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Ext
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
 
 /-!
 # Almost sure uniqueness of the directing measure

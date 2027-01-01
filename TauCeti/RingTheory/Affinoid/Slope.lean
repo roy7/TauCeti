@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Affinoid.MaximalSpectrum
+import TauCeti.RingTheory.Affinoid.MaximalSpectrum
 public import TauCeti.Analysis.Normed.Unbundled.Slope
+public import TauCeti.RingTheory.Affinoid.Basic
 
 /-!
 # Numerical slopes over affinoid algebras

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.ContMDiff
-public import TauCeti.Algebra.Module.ZLattice.Family.Isotrivial
+import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.ContMDiff
+import TauCeti.Algebra.Module.ZLattice.Family.Isotrivial
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.ContinuousLinearEquiv
+public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Restriction and local triviality of a family of tori

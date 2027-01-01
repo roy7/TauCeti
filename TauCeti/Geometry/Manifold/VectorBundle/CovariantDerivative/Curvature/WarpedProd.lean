@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvatu
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Nondegenerate
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Curvature.WarpedProd
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.WarpedProd
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Mixed curvature of warped products

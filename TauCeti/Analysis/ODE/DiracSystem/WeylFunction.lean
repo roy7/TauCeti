@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
-public import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
+import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
 public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Basic
+import TauCeti.Analysis.ODE.DiracSystem.ChristoffelDarboux
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Weyl discs and the Weyl function of the Dirac system

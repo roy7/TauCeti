@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.CompoundPoisson.Basic
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Independence.ConvolutionPower
+public import Mathlib.Probability.ProductMeasure
 
 /-!
 # Compound Poisson laws as random sums

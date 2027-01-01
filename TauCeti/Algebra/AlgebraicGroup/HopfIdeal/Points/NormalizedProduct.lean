@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SectionProduct
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Representability
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 import TauCeti.Algebra.Group.Subgroup.Pointwise
 import TauCeti.RingTheory.Ideal.Quotient.KerEquiv
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
 
 /-!
 # The product of a closed subgroup with a homomorphism normalizing it

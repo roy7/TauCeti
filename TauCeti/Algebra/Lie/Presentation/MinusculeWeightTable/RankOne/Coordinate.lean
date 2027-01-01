@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.RankOne.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Scheme
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 
 /-!
 # Algebraic rank-one block representations

@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Filtration.Reconstruction
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
 import TauCeti.Algebra.Category.Grp.Ulift
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Representability of the split filtered tensor automorphism groups

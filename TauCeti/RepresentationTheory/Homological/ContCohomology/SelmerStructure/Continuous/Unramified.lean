@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Restriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Restriction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 
 /-!
 # The unramified local condition on continuous cohomology

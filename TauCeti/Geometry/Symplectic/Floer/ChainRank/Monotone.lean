@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Map
-public import TauCeti.Geometry.Symplectic.Floer.ChainRank
+import TauCeti.Geometry.Symplectic.Floer.Cap.Map
+import TauCeti.Geometry.Symplectic.Floer.ChainRank
 public import TauCeti.RingTheory.NovikovModule.Laurent.KernelOfMatrix
 
 import TauCeti.RingTheory.NovikovModule.InjectiveGrading
 import TauCeti.RingTheory.NovikovModule.LiftChange
+public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
+public import TauCeti.Geometry.Symplectic.Floer.NovikovRing
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cyclic and completed PSS comparisons on a positively monotone target

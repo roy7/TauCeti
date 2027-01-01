@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Formula
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Perron.Basic
 
 /-!
 # Endpoint corrections for Perron sums

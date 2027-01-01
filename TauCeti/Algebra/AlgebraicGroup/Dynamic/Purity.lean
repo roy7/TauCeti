@@ -8,12 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.EigenvalueGroup
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Weight.Filtration
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.LinearAlgebra.Eigenspace.Weight.Filtration
 public import TauCeti.NumberTheory.WeilNumber.GradedPure
-public import TauCeti.NumberTheory.WeilNumber.IotaWeight
+import TauCeti.NumberTheory.WeilNumber.IotaWeight
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Subcomodule
@@ -23,6 +23,8 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.NeatPoint.CyclicClosure
 import TauCeti.Algebra.Group.Hom.Sign
 import TauCeti.LinearAlgebra.Eigenspace.Decomposition
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Purity for points of affine groups preserving a weight filtration

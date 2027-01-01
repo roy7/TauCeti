@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Topology.CWComplex.Classical.RealProjective.Basic
 
 /-!

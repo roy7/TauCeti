@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.ProP
+import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.ProP
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.RootsOfUnity.Congruence
+public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The deep principal units of `O_p` are uniform

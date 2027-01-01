@@ -8,7 +8,10 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
 public import TauCeti.Geometry.Symplectic.Floer.Cap.PantsGlue
 public import TauCeti.Geometry.Symplectic.Floer.Plane.End.HeightChart.Basic
-public import TauCeti.Topology.Homotopy.AsymptoticCylinder
+import TauCeti.Topology.Homotopy.AsymptoticCylinder
+import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cap class of a PSS plane

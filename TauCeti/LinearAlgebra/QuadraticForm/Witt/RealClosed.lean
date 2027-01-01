@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BrauerGroup.Quaternion
+import TauCeti.Algebra.BrauerGroup.Quaternion
 public import TauCeti.LinearAlgebra.QuadraticForm.Real
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Clifford
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
 import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.Data.Nat.Choose.Lucas
+public import TauCeti.Algebra.Central.Quaternion
 
 /-!
 # The Clifford invariant over ordered real closed fields and `ℝ`

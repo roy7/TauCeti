@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Group.AddCircle
 public import Mathlib.Dynamics.Flow
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 public import TauCeti.Dynamics.Flow.Basic
-public import TauCeti.Dynamics.Flow.Conjugacy
+import TauCeti.Dynamics.Flow.Conjugacy
 import Mathlib.Topology.Separation.Connected
 import Mathlib.Topology.UniformSpace.HeineCantor
 import TauCeti.Algebra.AddCircle

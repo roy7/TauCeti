@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Henselization.DirectLimit
+import TauCeti.RingTheory.Henselization.DirectLimit
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.Order.DirectedInverseSystem
+public import Mathlib.Algebra.Polynomial.Basic
+public import Mathlib.RingTheory.Ideal.Maps
 
 /-!
 # Checks for henselization and directed colimits

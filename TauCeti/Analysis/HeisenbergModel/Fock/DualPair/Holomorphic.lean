@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Matrix.NegTranspose
-public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Highest
+import TauCeti.Algebra.Lie.Matrix.NegTranspose
+import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Highest
 public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.PlaceProduct
-public import TauCeti.RepresentationTheory.DiscreteSeries.HighestVectorExtension
+import TauCeti.RepresentationTheory.DiscreteSeries.HighestVectorExtension
 public import TauCeti.RepresentationTheory.DiscreteSeries.JointHarmonic.Basic
+public import TauCeti.RepresentationTheory.DiscreteSeries.HolomorphicWeight
+public import TauCeti.RepresentationTheory.DiscreteSeries.Unitary.Representation
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 /-!
 # Holomorphic coefficients of highest vectors of a unitary dual pair

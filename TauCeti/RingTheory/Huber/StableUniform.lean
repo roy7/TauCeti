@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.CompleteSeparated.Basic
-public import TauCeti.RingTheory.Huber.LocalizationTopology.Trivial
+import TauCeti.RingTheory.Huber.LocalizationTopology.Trivial
 public import TauCeti.RingTheory.Huber.Uniform
 import TauCeti.RingTheory.Huber.LocalizationTopology.Retraction
+import TauCeti.RingTheory.Huber.OpenIdeal
 
 /-!
 # Stably uniform Tate rings

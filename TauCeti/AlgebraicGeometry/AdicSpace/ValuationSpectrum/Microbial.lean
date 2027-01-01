@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 public import TauCeti.RingTheory.Valuation.Microbial
 
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.RestrictToConvex
+public import TauCeti.RingTheory.Valuation.Coarsen
+public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Basic
 
 /-!
 # Microbial points and their vertical generizations of rank at most one

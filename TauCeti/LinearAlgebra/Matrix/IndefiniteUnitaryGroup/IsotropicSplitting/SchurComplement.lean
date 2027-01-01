@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A Schur complement for the Levi element of an isotropic splitting

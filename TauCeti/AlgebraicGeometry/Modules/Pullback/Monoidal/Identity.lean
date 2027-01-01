@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Monoidal.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
 
 import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 

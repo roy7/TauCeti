@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Convex.PolyhedralCochain.Pairing.Basic
-public import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
+import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
 import TauCeti.Analysis.Convex.OpenSimplex
 import TauCeti.Analysis.Normed.Affine.TransverseSimplex
 import TauCeti.Geometry.Convex.PolyhedralCochain.Complex
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Basic
 
 /-!
 # Detecting polyhedral cochains on a finite complex

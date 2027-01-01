@@ -10,8 +10,11 @@ public import TauCeti.NumberTheory.ModularForms.Norm.Cusps
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.GroupTheory.GroupAction.Period
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
-public import TauCeti.NumberTheory.Modular.Stabilizer
+import TauCeti.NumberTheory.Modular.Stabilizer
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.Norm.Trace
+import Mathlib.NumberTheory.ModularForms.OrderAtInfty
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The projective valence formula

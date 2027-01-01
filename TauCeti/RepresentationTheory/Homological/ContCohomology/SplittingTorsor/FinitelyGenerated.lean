@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SplittingTorsor.ConnectingMap
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The splitting class of a finitely generated quotient is a discrete class

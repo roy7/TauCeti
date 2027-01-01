@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.InformationTheory.Coding.Equivalence
-public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semilinear equivalence of codes

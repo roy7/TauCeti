@@ -8,12 +8,15 @@ module
 public import Mathlib.Algebra.Category.Grp.CartesianMonoidal
 public import Mathlib.Algebra.Group.Pi.Units
 public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
-public import TauCeti.Algebra.Category.Grp.Functor
+import TauCeti.Algebra.Category.Grp.Functor
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Functor
 public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.RingTheory.TensorProduct.BaseChange.ScalarTower
 public import TauCeti.RingTheory.TensorProduct.Pi
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Products and base change of unit groups

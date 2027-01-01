@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.End.BaseChange
+import TauCeti.AlgebraicGeometry.AbelianVariety.End.BaseChange
 public import TauCeti.AlgebraicGeometry.Quotient.Affine
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Rigidity
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Tower
@@ -15,6 +15,10 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.AlgebraicGeometry.Rigidity.NormalExtension
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.GroupTheory.GroupAction.Orbit.Card
+public import TauCeti.AlgebraicGeometry.AbelianVariety.End.Basic
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The Galois action on homomorphisms of abelian varieties

@@ -6,8 +6,10 @@ Authors: Claude
 module
 
 public import TauCeti.Probability.Distributions.Chi.Basic
-public import TauCeti.Probability.Distributions.NoncentralChiSquared.Cdf
+import TauCeti.Probability.Distributions.NoncentralChiSquared.Cdf
 import TauCeti.MeasureTheory.Measure.Measurability
+public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # Noncentral chi distributions

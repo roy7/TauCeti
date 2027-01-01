@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.BaseChange.Monoidal
+import TauCeti.Algebra.Category.CommAlgCat.BaseChange.Monoidal
 public import TauCeti.Algebra.Category.CommAlgCat.Localization
-public import TauCeti.Algebra.Category.ModuleCat.Localization
+import TauCeti.Algebra.Category.ModuleCat.Localization
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
 public import TauCeti.CategoryTheory.Localization.Monoidal.Functor
 public import TauCeti.RingTheory.Almost.Algebra
-public import TauCeti.RingTheory.Localization.Module
+import TauCeti.RingTheory.Localization.Module
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Localization
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Inverting an element of `m` on almost modules and almost algebras

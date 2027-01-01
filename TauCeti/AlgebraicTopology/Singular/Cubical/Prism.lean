@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
 public import Mathlib.Topology.Homotopy.Basic
 import TauCeti.Algebra.Ring.Parity
+import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Cubical prisms

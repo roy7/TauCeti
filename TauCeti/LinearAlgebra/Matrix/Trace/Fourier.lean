@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.LinearAlgebra.Matrix.Bilinear
 public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
-public import TauCeti.Analysis.Fourier.FiniteAbelian.ModuleDual
+import TauCeti.Analysis.Fourier.FiniteAbelian.ModuleDual
 import TauCeti.Data.Matrix.Block
 
 /-!

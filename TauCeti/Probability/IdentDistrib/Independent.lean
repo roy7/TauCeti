@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.IdentDistrib.CondExp
+import TauCeti.Probability.IdentDistrib.CondExp
 public import Mathlib.Probability.Independence.Conditional
 import TauCeti.Probability.Independence.Conditional
+public import TauCeti.Probability.IdentDistrib.Conditional
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Indicator
 
 /-!
 # Joint conditional laws of conditionally independent variables

@@ -16,6 +16,7 @@ import TauCeti.Probability.Martingale.Local.Bounded
 import TauCeti.Probability.Martingale.Local.Exponential
 import TauCeti.Probability.Martingale.Local.InitialMultiplier
 import TauCeti.Probability.Martingale.Local.Version
+import TauCeti.Probability.Martingale.Local.Congruence
 
 /-!
 # Lévy's characterization of Brownian motion

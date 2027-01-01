@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.GradedMaps
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.GradedMaps
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.TensorProduct.Basic
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 

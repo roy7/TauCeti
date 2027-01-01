@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
 import TauCeti.Geometry.Manifold.Sobolev.ChartReading
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rellich compactness for pseudodifferential operators between vector bundles

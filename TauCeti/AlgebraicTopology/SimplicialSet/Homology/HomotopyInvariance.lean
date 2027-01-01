@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
-public import TauCeti.Algebra.Homology.Homotopy
-public import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
+import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Relative.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative
 
 /-!
 # Homotopy invariance of relative simplicial homology

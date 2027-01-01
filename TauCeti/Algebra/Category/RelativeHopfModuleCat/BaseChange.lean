@@ -11,7 +11,7 @@ import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
 import TauCeti.CategoryTheory.Monoidal.Functor.LiftFaithful
 import TauCeti.LinearAlgebra.TensorProduct.Basic
-import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Base change of relative Hopf modules as a symmetric monoidal functor

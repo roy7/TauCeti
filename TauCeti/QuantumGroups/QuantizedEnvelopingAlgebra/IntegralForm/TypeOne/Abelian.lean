@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Abelian
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.Algebra.Category.FiniteHopfModuleCat.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Category
 import TauCeti.CategoryTheory.Subobject.FullSubcategory
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
+public import Mathlib.CategoryTheory.Simple
 
 /-!
 # The category of finite-dimensional type-1 modules is abelian

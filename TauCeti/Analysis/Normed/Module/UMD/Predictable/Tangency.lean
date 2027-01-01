@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.MarginalTangency
-public import TauCeti.Analysis.Normed.Module.UMD.Predictable.TwoSided
+import TauCeti.Analysis.Normed.Module.UMD.MarginalTangency
+import TauCeti.Analysis.Normed.Module.UMD.Predictable.TwoSided
 import TauCeti.Algebra.BigOperators.Intervals
 import TauCeti.MeasureTheory.Function.Lp.Complete
 import TauCeti.MeasureTheory.Function.LpSeminorm.Cauchy
 import TauCeti.Probability.Martingale.Convergence.Generated
 import TauCeti.Probability.Martingale.Convergence.Relative
+import TauCeti.Analysis.Normed.Module.UMD.Tangent
+public import TauCeti.Probability.IdentDistrib.Conditional
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Path
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Topology.Instances.RealVectorSpace
 
 /-!
 # Two-sided transforms of tangent martingales

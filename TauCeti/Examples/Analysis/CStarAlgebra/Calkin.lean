@@ -10,6 +10,16 @@ public import TauCeti.Analysis.CStarAlgebra.Calkin
 import Mathlib.RingTheory.SimpleRing.Congr
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.RingTheory.Semisimple.EndAlgebra
+public import Mathlib.Basic.Complex.Basic
+import TauCeti.Analysis.Normed.Operator.Compact.Ideal
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+import TauCeti.Analysis.CStarAlgebra.Spectrum.Basic
+import TauCeti.Analysis.Normed.Algebra.Spectrum
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.Analysis.Normed.Group.Star
+import TauCeti.Analysis.InnerProductSpace.RankOne
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.Algebra.Module.SpanRank
 
 /-!
 # Sanity checks for compact-operator ideals and the Calkin algebra

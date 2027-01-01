@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 public import TauCeti.KnotTheory.Grid.BasicCycles
-public import TauCeti.KnotTheory.Grid.Differential.Symmetry
+import TauCeti.KnotTheory.Grid.Differential.Symmetry
+public import Mathlib.Algebra.Module.Submodule.Equiv
 
 /-!
 # Symmetries of the fully blocked grid complex act on cycles and boundaries

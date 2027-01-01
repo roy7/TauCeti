@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.LongestWeyl
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Torus
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # The Weyl representative in the Ree G₂ fixed-point group

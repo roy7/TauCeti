@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.MetricSpace.Bounded
 public import Mathlib.Topology.MetricSpace.Lipschitz
-public import TauCeti.Topology.EMetricSpace.Bounded
+import TauCeti.Topology.EMetricSpace.Bounded
 
 /-!
 # Bounded sets in metric spaces: diameters and balls far away

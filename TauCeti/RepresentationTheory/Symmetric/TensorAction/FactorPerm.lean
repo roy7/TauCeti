@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
 public import Mathlib.RepresentationTheory.Rep.Basic
-public import TauCeti.RepresentationTheory.Rep.MonomialBasis
+import TauCeti.RepresentationTheory.Rep.MonomialBasis
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Basic
 import TauCeti.Algebra.Group.Action.End
 

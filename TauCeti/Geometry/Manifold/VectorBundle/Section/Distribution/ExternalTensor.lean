@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
+import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExternalTensor
 
 /-!
 # External tensor products of functionals on bundle tests

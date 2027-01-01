@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Subgroup.Simple
-public import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.GroupTheory.Torsion.Basic
 import TauCeti.GroupTheory.OrderOfElement.Basic
+public import Mathlib.GroupTheory.Torsion
 
 /-!
 # Simple groups: normal generation and maximal subgroups

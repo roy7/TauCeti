@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.Pairing
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.SimplicialSpace.Bicomplex
 public import TauCeti.AlgebraicTopology.CosimplicialObject.Bicomplex
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cup products on the bicomplex of singular cochains of a simplicial space

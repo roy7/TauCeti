@@ -16,6 +16,10 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.TrajectoryIndex
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Finite
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Finiteness of the continuation cylinders of index zero

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LinearMap
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LinearMap
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Points
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.LinearMap
 
 /-!
 # Kostant toral closures along injective maps of character lattices

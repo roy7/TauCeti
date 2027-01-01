@@ -8,7 +8,15 @@ module
 import TauCeti.Algebra.Module.Submodule.Quotient.Basic
 
 public import TauCeti.Algebra.NilHecke.Restriction.Grading
-public import TauCeti.Algebra.NilHecke.Restriction.GradedHead
+import TauCeti.Algebra.NilHecke.Restriction.GradedHead
+import TauCeti.Algebra.NilHecke.Restriction.Socle
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Blocks
+public import TauCeti.Algebra.NilHecke.Coinvariant.Dimension
+public import TauCeti.Algebra.TensorProduct.External.Basic
+public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
+import TauCeti.Data.Nat.Choose.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The composition factors of last-strand nilHecke restriction

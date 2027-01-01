@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.Basic
 import TauCeti.Algebra.BigOperators.NatAntidiagonal
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.NegativePower
 
 /-!
 # The truncated parametrices of an expansion in the weakly parametric calculus

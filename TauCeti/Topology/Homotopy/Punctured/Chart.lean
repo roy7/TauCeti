@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.MetricSpace.ProperSpace
 public import Mathlib.Topology.Homotopy.Basic
 public import Mathlib.Topology.OpenPartialHomeomorph.Continuity
-public import TauCeti.Analysis.Normed.Module.Ball.Radial.PuncturedBall
+import TauCeti.Analysis.Normed.Module.Ball.Radial.PuncturedBall
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Pushing a space off a point through a chart ball

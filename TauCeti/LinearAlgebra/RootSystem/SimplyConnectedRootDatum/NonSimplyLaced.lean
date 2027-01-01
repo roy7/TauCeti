@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.Reduced
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.Datum
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.C.Datum
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Basic
 
 /-!
 # Reducedness of the non-simply-laced pinned root data

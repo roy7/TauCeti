@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Flat
 public import TauCeti.AlgebraicTopology.Singular.Kunneth.Pair
-public import TauCeti.AlgebraicTopology.Singular.Kunneth.Relative
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
+import TauCeti.AlgebraicTopology.Singular.Kunneth.Relative
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Basic
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Topology.OpenPartialHomeomorph.Defs
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Cross products with a generator of local homology

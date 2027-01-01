@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Distributions.Poisson.Quantile
-public import TauCeti.Probability.Distributions.Zero.Inflation
+import TauCeti.Probability.Distributions.Poisson.Quantile
+import TauCeti.Probability.Distributions.Zero.Inflation
+import TauCeti.Probability.Distributions.AtomMixture
+import TauCeti.Probability.Distributions.Poisson.Tail
+public import TauCeti.MeasureTheory.Measure.AtomMixture
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Cdf
 
 /-!
 # The zero-inflated Poisson distribution

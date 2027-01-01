@@ -9,13 +9,16 @@ module
 -- exported statements.
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import Mathlib.Topology.Covering.Basic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
 -- Non-public: the inverse function theorem and the covering-space criteria are used only in
 -- proofs.
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 import TauCeti.Topology.Covering.Proper
 import TauCeti.Topology.Homotopy.Covering
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Topology
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # The Schwarz--Christoffel primitive as a covering map

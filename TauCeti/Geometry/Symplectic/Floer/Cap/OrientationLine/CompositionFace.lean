@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.LinearHomComplex.StableSplitting
 public import TauCeti.Geometry.Symplectic.Floer.Cap.OrientationLine.PlaneReadout
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The composition face of a positive and a negative plane through the Morse complex

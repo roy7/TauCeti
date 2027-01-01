@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import TauCeti.AlgebraicGeometry.Scheme.FixedStalkMap
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Rational points over residue fields

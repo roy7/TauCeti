@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.LinearAlgebra.BilinearForm.Flip
+import TauCeti.LinearAlgebra.BilinearForm.Flip
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # Central exponents for a bilinear twist

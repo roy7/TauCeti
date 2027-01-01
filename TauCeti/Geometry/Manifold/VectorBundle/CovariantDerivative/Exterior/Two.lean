@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeTwo
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Form
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Torsion
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Connection
@@ -17,6 +17,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.ContMDiff.ContinuousAlternatingMap
 import TauCeti.LinearAlgebra.Alternating.OfCyclic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 
 /-!
 # Exterior covariant differentiation of two-forms

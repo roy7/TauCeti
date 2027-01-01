@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Derivative
+import TauCeti.RingTheory.LaurentSeries.Derivative
 import Mathlib.RingTheory.PowerSeries.Exp
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.RingTheory.LaurentSeries
 
 /-!
 # Formal meromorphic classification of diagonal normal forms

@@ -6,20 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bianchi
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bianchi
 public import Mathlib.Analysis.InnerProductSpace.Trace
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import Mathlib.LinearAlgebra.Basis.Prod
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
 import TauCeti.LinearAlgebra.Charpoly.Trace
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
-import Mathlib.Geometry.Manifold.BumpFunction
+public import Mathlib.Geometry.Manifold.BumpFunction
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
 
 /-!
 # Ricci curvature of a smooth connection

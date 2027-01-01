@@ -5,10 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
+import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.StableSubmodule
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.SemilinearEquiv
+import TauCeti.Algebra.Category.FrobeniusModuleCat.SemilinearEquiv
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
@@ -16,6 +16,7 @@ import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.RepresentationTheory.GaloisDescent.Finite
 import TauCeti.RepresentationTheory.GaloisDescent.Span
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Galois descent of difference modules

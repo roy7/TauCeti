@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Isomorphism
+import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Isomorphism
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+public import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Functors detecting isomorphisms of finite-length modules

@@ -11,6 +11,8 @@ public import TauCeti.Analysis.Complex.UnitDisc.Subdisc
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Analysis.Normed.Module.Ball.Radial.ProperExtension
 import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local indices of self-maps of the open unit disc

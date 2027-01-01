@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Amitsur
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Amitsur
 public import TauCeti.RingTheory.MatrixPolynomialAlgebra
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Amitsur's theorem for polynomial extensions

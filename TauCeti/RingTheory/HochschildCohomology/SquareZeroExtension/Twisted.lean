@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
-public import TauCeti.RingTheory.HochschildCohomology.Bimodule
+import TauCeti.RingTheory.HochschildCohomology.Bimodule
 import Mathlib.Tactic.Abel
-import TauCeti.LinearAlgebra.BilinearMap.Multilinear
-import TauCeti.RingTheory.HochschildCohomology.Normalized.Basic
+public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+public import TauCeti.RingTheory.HochschildCohomology.Normalized.Basic
 
 /-!
 # Square-zero extensions twisted by a Hochschild `2`-cochain

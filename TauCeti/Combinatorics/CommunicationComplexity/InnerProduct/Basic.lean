@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Bool.Sign
-public import TauCeti.LinearAlgebra.Matrix.HadamardMatrix
+import TauCeti.LinearAlgebra.Matrix.HadamardMatrix
+public import Mathlib.LinearAlgebra.Matrix.HadamardMatrix
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # The inner product function and Lindsey's lemma

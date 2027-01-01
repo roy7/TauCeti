@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Open
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.ClassQuotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Norm functoriality of the global Artin map in the ground field

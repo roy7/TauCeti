@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Adjunction
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Adjunction
 public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Boundary
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Nef
 import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProperIntersection
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Forms.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Curves on a surface with an anticanonical divisor

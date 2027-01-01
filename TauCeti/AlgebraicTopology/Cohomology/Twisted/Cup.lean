@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Homology.Monoidal.Cup
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.AlexanderWhitney.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cup products with dual local coefficients

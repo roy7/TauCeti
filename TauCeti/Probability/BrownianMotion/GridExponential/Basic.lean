@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Filtered
-public import TauCeti.Probability.Distributions.Gaussian.Conditional.Exponential
+import TauCeti.Probability.Distributions.Gaussian.Conditional.Exponential
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.Probability.Process.Filtration.Comp
 public import Mathlib.MeasureTheory.Function.L2Space
 
 /-!

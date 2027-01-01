@@ -7,11 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Chain
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Hom
-public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Periodicity
+import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Periodicity
 import TauCeti.Algebra.Module.Projective.Regular
 import TauCeti.Algebra.Module.ProjectiveCover.Semiperfect
 import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Nakayama
 import TauCeti.RingTheory.Henselian.Semiperfect
+public import TauCeti.RingTheory.IntegralOrder.Uniformizer
+import Mathlib.RingTheory.Nakayama
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projective generators of the standard chain

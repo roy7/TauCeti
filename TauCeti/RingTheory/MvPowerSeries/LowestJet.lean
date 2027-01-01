@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Equiv
-public import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Order
 public import TauCeti.RingTheory.PowerSeries.ScaledIntegral
+public import Mathlib.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # The lowest jet of a power series under a separate-variable substitution

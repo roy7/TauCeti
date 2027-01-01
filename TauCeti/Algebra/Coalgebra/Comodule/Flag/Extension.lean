@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExtensionBasis
-public import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
+import TauCeti.LinearAlgebra.ExtensionBasis
+import TauCeti.Algebra.Coalgebra.Comodule.Flag.Basic
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Submodule
+public import TauCeti.LinearAlgebra.Matrix.Triangular
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Upper-triangular comodule structures and extensions

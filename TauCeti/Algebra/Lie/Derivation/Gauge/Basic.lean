@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Derivation.BaseChange
-public import TauCeti.Algebra.Lie.Derivation.BaseChange
+import TauCeti.Algebra.Lie.Derivation.BaseChange
 public import TauCeti.Algebra.Lie.InnerAutomorphism
 public import TauCeti.RingTheory.Derivation.Matrix.Basic
 public import TauCeti.RingTheory.Nilpotent.Exp.Basic
 public import TauCeti.RingTheory.PowerSeries.Exp.Basic
-public import TauCeti.RingTheory.PowerSeries.Jet.Basic
+import TauCeti.RingTheory.PowerSeries.Jet.Basic
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Gauge transformations by exponentials in a Lie algebra with derivation

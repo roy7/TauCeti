@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.NatAntidiagonal
+import TauCeti.Algebra.BigOperators.NatAntidiagonal
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Prepend
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Taylor
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Taylor
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Extension
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Inserting letters into tensor words

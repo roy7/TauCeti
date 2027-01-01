@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Length
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
 import TauCeti.Analysis.Matrix.DeterminantBound.Cramer
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coefficients of a combination of the moved Bessel frame

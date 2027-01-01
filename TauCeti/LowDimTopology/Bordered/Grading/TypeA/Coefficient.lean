@@ -9,6 +9,7 @@ public import TauCeti.LowDimTopology.Bordered.Grading.EmbeddedIndex
 public import TauCeti.LowDimTopology.Bordered.Grading.Refined
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.BoundaryMonotone
 import TauCeti.Algebra.BigOperators.Group.List
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The grading law of the type `A` module of a bordered Heegaard diagram

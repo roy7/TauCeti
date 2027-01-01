@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Garnir.Basic
-public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.RowStandardTableau
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.RowStandardTableau
+public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Parabolic
+public import TauCeti.RepresentationTheory.Symmetric.TableauSubgroupConjugacy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The row Garnir belt as a standard parabolic subgroup

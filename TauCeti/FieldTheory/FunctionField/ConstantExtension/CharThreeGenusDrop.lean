@@ -7,11 +7,17 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import TauCeti.FieldTheory.FunctionField.GeometricDegree
-public import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
+import TauCeti.FieldTheory.FunctionField.Hyperelliptic.Genus.Basic
 public import TauCeti.FieldTheory.RatFunc.Map
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.RatFunc
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.XPowSubCX
 import TauCeti.FieldTheory.RatFunc.Polynomial.Separated
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # A genus-two function field whose geometric genus is one

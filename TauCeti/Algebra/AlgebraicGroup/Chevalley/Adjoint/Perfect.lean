@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Cotangent
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Cotangent
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.AdjointWeight
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ConjugationWeight
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
@@ -16,6 +16,8 @@ import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.Differential
 import TauCeti.Algebra.Lie.BaseChange.Perfect
 import TauCeti.Algebra.Lie.Perfect
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Tangent
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
 
 /-!
 # The Lie algebra of a Chevalley group in characteristic zero is perfect

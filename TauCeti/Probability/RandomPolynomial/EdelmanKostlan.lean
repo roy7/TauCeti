@@ -10,6 +10,8 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import TauCeti.Probability.RandomPolynomial.ZeroGram
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Probability.RandomPolynomial.CommonZeros
+import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Edelman–Kostlan formula

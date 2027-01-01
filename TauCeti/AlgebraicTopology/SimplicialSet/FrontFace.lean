@@ -7,6 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Basic
 public import TauCeti.AlgebraicTopology.SimplexCategory.RestrictFront
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
 
 /-!
 # Front faces of simplices

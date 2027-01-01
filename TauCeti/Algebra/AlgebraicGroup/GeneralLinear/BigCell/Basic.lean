@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.LDU
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.Algebra.MvPolynomial.CommRing
 import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
+public import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Coordinates of the block big cell

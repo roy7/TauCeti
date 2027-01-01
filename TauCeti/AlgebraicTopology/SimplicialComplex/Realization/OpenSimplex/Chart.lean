@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
 public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 public import TauCeti.Analysis.Convex.CoordinateSimplex
 import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.Basic
 
 /-!
 # The affine chart of an open simplex of a polyhedron

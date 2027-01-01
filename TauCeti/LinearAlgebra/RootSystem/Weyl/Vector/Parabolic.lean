@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.LongestElement
+import TauCeti.LinearAlgebra.RootSystem.LongestElement
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Levi.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import TauCeti.GroupTheory.Coxeter.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
 
 /-!
 # The Weyl vector of a standard parabolic subgroup

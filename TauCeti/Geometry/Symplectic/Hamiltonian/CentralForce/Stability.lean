@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Stability
-public import TauCeti.Analysis.Calculus.DerivativeTest
+import TauCeti.Geometry.Symplectic.Hamiltonian.Stability
+import TauCeti.Analysis.Calculus.DerivativeTest
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stability of the circular orbits of a central force

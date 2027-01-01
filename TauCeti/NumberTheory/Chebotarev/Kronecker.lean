@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-public import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.NumberField.SplittingField
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import Mathlib.RingTheory.Ideal.Int
+public import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 
 /-!
 # Kronecker's criterion for rationality

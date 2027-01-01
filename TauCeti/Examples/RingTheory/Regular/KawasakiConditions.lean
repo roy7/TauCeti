@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Regular.KawasakiConditions
+import TauCeti.RingTheory.Regular.KawasakiConditions
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.PowerSeries.Inverse
 

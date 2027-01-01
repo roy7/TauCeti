@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Schauder
-public import TauCeti.Analysis.Calculus.BumpFunction.HolderApproximation
+import TauCeti.Analysis.Complex.Pompeiu.Schauder
+import TauCeti.Analysis.Calculus.BumpFunction.HolderApproximation
 import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
 import Mathlib.Topology.ContinuousMap.Bounded.Normed
 import Mathlib.Topology.MetricSpace.Equicontinuity
@@ -16,6 +16,13 @@ import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Analysis.SpecialFunctions.Pow.Holder
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Complex.Pompeiu.Holder.Basic
+public import TauCeti.Analysis.Complex.Pompeiu.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Cauchy transform gains one Hölder derivative

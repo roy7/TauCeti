@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Manifold
 public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
 import TauCeti.Geometry.Symplectic.JHolomorphic.Conj
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Folding seamed Floer cylinders into strips

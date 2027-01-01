@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
-public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure.FiniteIndex
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
+import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure.FiniteIndex
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lattice-normalized measures under an isogeny of tori

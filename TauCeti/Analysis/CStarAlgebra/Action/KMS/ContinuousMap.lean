@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Basic
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
+import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `0`-KMS states on algebras of continuous functions

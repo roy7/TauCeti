@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Cut.Pair
 import Mathlib.Topology.Algebra.Group.Subgroup
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.OrbitalMajorant
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # Cut pairs from Bessel functions with a decaying kernel

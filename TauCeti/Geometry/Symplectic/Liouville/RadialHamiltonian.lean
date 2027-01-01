@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
-public import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
-public import TauCeti.Geometry.Symplectic.Liouville.RadialFunction
+import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
+import TauCeti.Geometry.Symplectic.Liouville.RadialFunction
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.Geometry.Symplectic.Manifold.Rescale
 import TauCeti.Geometry.Symplectic.Manifold.StronglyNondegenerate
+public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Radial Hamiltonians on the cylindrical end of a Liouville completion

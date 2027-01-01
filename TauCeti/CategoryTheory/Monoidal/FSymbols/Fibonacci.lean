@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Tactic.DeriveFintype
 public import TauCeti.Algebra.QuadraticAlgebra.GoldenRatio
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Classification
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Classification
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Reach
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Duality
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Transport
 import Mathlib.Tactic.LinearCombination
 import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.SelfDual
 import TauCeti.CategoryTheory.Monoidal.FSymbols.GeneratorReduction
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Gauge.Basic
 
 /-!
 # The Fibonacci and Yang–Lee F-symbols

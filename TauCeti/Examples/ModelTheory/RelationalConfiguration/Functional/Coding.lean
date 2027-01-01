@@ -7,6 +7,10 @@ module
 
 import TauCeti.ModelTheory.RelationalConfiguration.Functional.Coding
 import Mathlib.ModelTheory.Graph
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The functional coding space for a constant symbol

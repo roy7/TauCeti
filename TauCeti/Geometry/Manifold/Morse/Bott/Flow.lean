@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.PseudoGradient
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 public import TauCeti.Dynamics.Flow.Stable
-public import TauCeti.Geometry.Manifold.LinearSlice
+import TauCeti.Geometry.Manifold.LinearSlice
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.PullbackGroupoid
+public import TauCeti.Geometry.Manifold.Flow.Complete
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Geometry.Manifold.IntegralCurve.Transform
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flow of a Morse–Bott pseudo-gradient and its local stable sets

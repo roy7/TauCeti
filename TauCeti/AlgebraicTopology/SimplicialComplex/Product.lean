@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.Preorder.Chain
 public import Mathlib.Order.Fin.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.IsCone
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Maps
 import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic

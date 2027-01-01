@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Equivalence
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Adjunction
 public import Mathlib.CategoryTheory.Adjunction.Restrict
 
 import all TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Equivalence
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Morphism
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 
 /-!
 # Restriction and induction of point representations

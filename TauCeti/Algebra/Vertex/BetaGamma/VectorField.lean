@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Vertex.BetaGamma.Basic
 import TauCeti.Algebra.Vertex.Borcherds.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Polynomial vector fields in the beta-gamma system

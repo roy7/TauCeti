@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Comp
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Product
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
-public import TauCeti.Topology.Sets.Opens.Prod
+import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Comp
+import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Product
+import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
+import TauCeti.Topology.Sets.Opens.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Product
+public import TauCeti.Analysis.Distribution.Submersion
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of distributions under pullback along submersions

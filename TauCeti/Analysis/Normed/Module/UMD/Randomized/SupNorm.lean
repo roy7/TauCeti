@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Growth
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Growth
 public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 import TauCeti.Analysis.RCLike.Pi
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Constants
 
 /-!
 # One-sided randomized UMD constants of supremum spaces

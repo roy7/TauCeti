@@ -10,6 +10,7 @@ public import TauCeti.Probability.Finance.SimpleStrategy.Basic
 public import TauCeti.Probability.Process.TimeMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Simple-value approximation on a fixed trading grid

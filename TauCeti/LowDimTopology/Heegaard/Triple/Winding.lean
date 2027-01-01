@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.Triple.SpincAdmissibility
-public import TauCeti.LowDimTopology.Heegaard.Winding
+import TauCeti.LowDimTopology.Heegaard.Winding
 
 /-!
 # Admissibility of Heegaard triples by winding

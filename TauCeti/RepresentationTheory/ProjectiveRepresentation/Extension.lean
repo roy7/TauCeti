@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.RootsOfUnity.Basic
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # A projective representation lifts to a linear representation of a central extension

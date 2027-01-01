@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Convex.Combination
 public import Mathlib.Data.Fin.Tuple.NatAntidiagonal
 public import Mathlib.LinearAlgebra.AffineSpace.Simplex.Basic
 public import TauCeti.LinearAlgebra.AffineSpace.Simplex.AffineBasis
-public import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
 import Mathlib.Algebra.Order.Antidiag.FinsuppEquiv
 
 /-!

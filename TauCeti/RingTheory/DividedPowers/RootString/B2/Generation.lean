@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowers.RootString.B2.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Simple divided powers generate the positive type-B₂ integral algebra

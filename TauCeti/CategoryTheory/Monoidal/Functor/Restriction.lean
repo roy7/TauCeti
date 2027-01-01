@@ -10,7 +10,9 @@ public import TauCeti.CategoryTheory.Monoidal.Functor
 -- transformations by whiskering. Its file states this only as heterogeneous equalities.
 import all TauCeti.CategoryTheory.Monoidal.Functor
 public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
-public import TauCeti.CategoryTheory.Retract.Whiskering
+import TauCeti.CategoryTheory.Retract.Whiskering
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Restriction of monoidal functors along a full monoidal functor

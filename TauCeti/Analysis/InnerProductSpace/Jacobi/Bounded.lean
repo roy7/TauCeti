@@ -9,6 +9,8 @@ public import TauCeti.Analysis.InnerProductSpace.Jacobi.Operator
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 import TauCeti.Analysis.Normed.Lp.Shift
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # Jacobi operators with bounded coefficients

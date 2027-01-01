@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Grading
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Coarsen
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Coarsen
 public import TauCeti.RingTheory.GradedAlgebra.Coarsen
 
 /-!

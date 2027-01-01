@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Integration
-public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
-public import TauCeti.Geometry.Manifold.Boundary.Derivative
-public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
+import TauCeti.Geometry.Manifold.Boundary.Derivative
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Chart
+public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary restriction in coordinates

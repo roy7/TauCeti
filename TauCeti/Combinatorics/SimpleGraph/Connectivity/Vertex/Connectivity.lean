@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.EdgeConnectivity
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.CutVertex
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Boundary
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Boundary
 public import TauCeti.Combinatorics.SimpleGraph.Finite
-public import TauCeti.Data.ENat.Lattice
+import TauCeti.Data.ENat.Lattice
 import Mathlib.SetTheory.Cardinal.NatCard
 import TauCeti.Combinatorics.SimpleGraph.Sum
+import Mathlib.Algebra.CharP.Defs
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Vertex reachability and vertex connectivity of simple graphs

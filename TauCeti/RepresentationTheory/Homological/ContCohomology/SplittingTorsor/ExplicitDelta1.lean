@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SplittingTorsor.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+import TauCeti.Algebra.Module.ZMod.Dual
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Surjectivity of the explicit degree-one connecting map from duality

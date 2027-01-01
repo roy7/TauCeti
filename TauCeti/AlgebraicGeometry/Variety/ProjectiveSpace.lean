@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.TwistingSheaf
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.ProjectiveSpace
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.TwistingSheaf
+import TauCeti.AlgebraicGeometry.Modules.Differentials.ProjectiveSpace
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
 public import TauCeti.AlgebraicGeometry.Variety.Invariants
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Plurigenera of projective space

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Parabolic
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.TwistedReduction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.TwistedReduction
 import TauCeti.LinearAlgebra.AffineSpace.Displacement
+public import TauCeti.GroupTheory.TwistedReduction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Reduction to a straight element times an element of a finite parabolic subgroup

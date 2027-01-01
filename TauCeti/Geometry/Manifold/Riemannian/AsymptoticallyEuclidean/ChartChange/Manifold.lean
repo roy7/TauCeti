@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.ChartChange
-public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Exhaustion
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.ChartChange
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Exhaustion
 import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Decay
 import TauCeti.Topology.MetricSpace.Bounded
+import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.AsymptoticallyEuclidean.Basic
+public import TauCeti.Analysis.Calculus.ContDiff.SymbolClass.Infinity
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Rigidity of coordinate changes between asymptotically Euclidean ends

@@ -9,6 +9,8 @@ public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
 public import TauCeti.Topology.Connected.Adjacency
 
 import TauCeti.Data.Set.Lattice
+import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.LinearAlgebra.AffineSpace.Codimension
 
 /-!
 # Chamber adjacency for wall families

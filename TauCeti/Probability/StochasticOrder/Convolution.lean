@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Group.Convolution
 public import TauCeti.Analysis.Convex.LogConcave
 public import TauCeti.MeasureTheory.Group.Convolution.Power
-public import TauCeti.Probability.StochasticOrder.Map
+import TauCeti.Probability.StochasticOrder.Map
 public import TauCeti.Probability.StochasticOrder.UpperSets
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 import TauCeti.Algebra.Order.Rearrangement
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Convolution.Density
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Group.Convolution.LIntegral
 import TauCeti.Probability.StochasticOrder.LikelihoodRatio
+public import TauCeti.Probability.StochasticOrder.HazardRate
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Convolution and the usual stochastic, likelihood ratio and hazard rate orders

@@ -7,9 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.UnitaryGroup
-public import TauCeti.Data.ZMod.Pow
+import TauCeti.Data.ZMod.Pow
 public import TauCeti.GroupTheory.GroupExtension.DihedralSixteen
-public import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import TauCeti.GroupTheory.SpecificGroups.Dihedral.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # The `Pin⁺` model of the plane and the lift of `C₂ ≀ C₂` to `D₁₆`

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.CartanProduct
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Dual.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MixedCartan
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Multiplication.Gram
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MixedCartan
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Multiplication.Gram
 import TauCeti.LinearAlgebra.Matrix.Kronecker.Basic
 import TauCeti.LinearAlgebra.Matrix.Kronecker.LeftInverse
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Multiplication.Basic
 
 /-!
 # The mixed Cartan embedding and the Cartan product of mixed weights

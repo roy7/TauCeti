@@ -9,12 +9,14 @@ public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 public import TauCeti.Probability.Process.Tail.Basic
 public import TauCeti.Probability.Process.Cylinder
-public import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.Contractability
 -- `PrefixDeletion` (the canonical dependency) `public import`s both
 -- `Mathlib.Probability.Independence.Conditional` (`CondIndep`/`condIndep_iff`, proof-only here) and
 -- `…PathLaw.ProcessShift`, so both transit through this non-public import and are not repeated.
 import TauCeti.Probability.DeFinetti.PrefixDeletion
 import TauCeti.Probability.DeFinetti.CondExpConvergence
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Future-level factorization for the de Finetti martingale route

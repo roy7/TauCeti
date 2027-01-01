@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Dense
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Dense
 public import Mathlib.RingTheory.DualNumber
 public import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
-public import TauCeti.Topology.PureDimension
+import TauCeti.Topology.PureDimension
 import TauCeti.RingTheory.Smooth.SeparablePoint
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Checks for the setting of Nash blowups

@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 public import TauCeti.GroupTheory.CrossedCocycle.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Base change of group-valued point presheaves

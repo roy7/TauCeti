@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.GKModule.Compatible
 public import Mathlib.RepresentationTheory.Semisimple
 import TauCeti.RepresentationTheory.Compact.Semisimple
 import TauCeti.RepresentationTheory.GKModule.Subquotient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Compatible modules for a compact group

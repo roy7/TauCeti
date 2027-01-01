@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
-public import TauCeti.CategoryTheory.FiberedCategory.Cartesian.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
+import TauCeti.CategoryTheory.FiberedCategory.Cartesian.Basic
+import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
+public import TauCeti.CategoryTheory.FiberedCategory.HomLift
+public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 
 /-!
 # Opposite duality for fibered categories and opfibrations

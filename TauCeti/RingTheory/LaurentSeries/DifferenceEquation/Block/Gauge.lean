@@ -8,7 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.RowScaling
 import TauCeti.Data.Int.Bounds
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
-public import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Formal
+import TauCeti.RingTheory.LaurentSeries.DifferenceEquation.Formal
 import TauCeti.Data.Matrix.Basic
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.Data.Matrix.Mul
@@ -16,6 +16,10 @@ public import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart.Triangular
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
+public import TauCeti.RingTheory.LaurentSeries.Rescale
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Formal upper block unipotent gauges for integral-slope q-difference systems

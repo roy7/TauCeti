@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.MeasureTheory.Integral.MeanValue
 import TauCeti.Analysis.Calculus.ContDiff.ClosedInterval
 import TauCeti.Analysis.Calculus.IteratedDeriv.Within
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.TrapezoidalRule.EulerMaclaurin
 
 /-!
 # The error of Romberg integration

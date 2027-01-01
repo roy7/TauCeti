@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Invertible
+import TauCeti.Algebra.Homology.DG.Twisted.Invertible
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ChainSystem.Homotopy
 public import TauCeti.Geometry.Manifold.Morse.DG.BarraudCornea
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex

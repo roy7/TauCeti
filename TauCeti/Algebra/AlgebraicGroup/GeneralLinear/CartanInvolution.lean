@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InverseTranspose
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Star.Unitary
 
 /-!
 # The Cartan involution of the real general linear group

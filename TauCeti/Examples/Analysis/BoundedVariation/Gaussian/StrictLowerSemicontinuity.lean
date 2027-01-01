@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.Weighted
+import TauCeti.Analysis.BoundedVariation.OneDimensional.Weighted
 public import Mathlib.Probability.Distributions.Gaussian.Real
 import TauCeti.Analysis.BoundedVariation.Weighted.Interval
 import TauCeti.MeasureTheory.Covering.EssentialBoundary.Real
@@ -13,6 +13,9 @@ import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.DecimalBounds
 import TauCeti.Probability.Distributions.Gaussian.SmallBall
 import TauCeti.Probability.Distributions.Gaussian.Smooth
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The lower semicontinuity of the Gaussian perimeter can be strict

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.ComplexStructure
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The exact sequence `0 → T_u → u*TN → N_u → 0`

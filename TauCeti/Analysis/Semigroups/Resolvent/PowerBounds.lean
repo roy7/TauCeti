@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Resolvent.Deriv
+import TauCeti.Analysis.Semigroups.Resolvent.Deriv
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import Mathlib.Analysis.Calculus.ParametricIntegral
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Integral formulas and power bounds for semigroup resolvents

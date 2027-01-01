@@ -7,11 +7,12 @@ module
 
 public import Mathlib.NumberTheory.Chebyshev
 public import Mathlib.NumberTheory.LSeries.Dirichlet
-public import TauCeti.Analysis.MellinInversion
+import TauCeti.Analysis.MellinInversion
 public import TauCeti.Analysis.MellinTransform.SmoothCutoff
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Basic
 import TauCeti.Algebra.Order.Floor.Semiring
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import TauCeti.Analysis.MellinTransform.Basic
 
 /-!
 # Smoothed coefficient sums as Mellin inverses

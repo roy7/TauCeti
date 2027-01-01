@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Even.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Real
 import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Timelike, null, causal and spacelike vectors

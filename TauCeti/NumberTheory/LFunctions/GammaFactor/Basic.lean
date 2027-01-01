@@ -7,8 +7,8 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Data.Basic
 public import Mathlib.Analysis.Complex.CauchyIntegral
-public import TauCeti.Analysis.Calculus.FDeriv.Multiset
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.Analysis.Calculus.FDeriv.Multiset
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
 
 /-!
 # Analytic reciprocals of archimedean factors

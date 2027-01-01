@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.Transporter.Stabilizer
+import TauCeti.AlgebraicGeometry.GroupAction.Transporter.Stabilizer
 public import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Stabilizer.ClosedSet
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
 import TauCeti.Topology.NoetherianSpace.Iterate
+public import TauCeti.AlgebraicGeometry.GroupAction.Transporter
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The translation stabilizer of a set of points of a group scheme

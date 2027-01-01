@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Approach
+import TauCeti.Analysis.Complex.Conformal.Jordan.Approach
 public import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Transport
 public import TauCeti.Analysis.Complex.Conformal.PrimeEnd.UnitDisc
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The prime ends of a Jordan domain are the points of the circle

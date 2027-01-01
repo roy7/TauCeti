@@ -8,13 +8,14 @@ module
 public import TauCeti.Geometry.Manifold.DeRham.HomologyPeriod
 public import TauCeti.Geometry.Manifold.DifferentialForm.AddCircle
 public import Mathlib.Topology.Covering.FundamentalGroupCircle
-public import TauCeti.AlgebraicTopology.Singular.AddCircle
+import TauCeti.AlgebraicTopology.Singular.AddCircle
 public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Primitive
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The time form of a circle in de Rham cohomology

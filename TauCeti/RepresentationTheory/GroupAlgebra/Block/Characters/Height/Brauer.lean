@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Height
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Height
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Heights and defects of characters after Brauer's theorem on heights

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.Basic
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.HalfPlane.Green
 import TauCeti.Analysis.Sobolev.Local.ChainRule.HalfDisc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The nonlinear Cauchy–Riemann equation at a totally real boundary is linear in its solution

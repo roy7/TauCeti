@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.Amplification
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart.Amplification
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
 public import TauCeti.Geometry.Manifold.Measure.SmoothDensity.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
 public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
-public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
+import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.ContMDiff
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Truncation in a product eigenbasis on the Sobolev spaces of `M × N`

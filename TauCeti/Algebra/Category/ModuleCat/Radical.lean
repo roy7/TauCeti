@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
-public import TauCeti.CategoryTheory.Preadditive.Radical.Multiplicity
+import TauCeti.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Category.ModuleCat.KrullSchmidt
+import TauCeti.CategoryTheory.Preadditive.Radical.Multiplicity
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The radical of the category of finitely generated modules

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.LieGeneration
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.LieGeneration
 public import TauCeti.Algebra.Lie.Presentation.Serre
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Basis
@@ -14,6 +14,9 @@ import TauCeti.Algebra.Lie.Sl2.WeightString
 import TauCeti.Algebra.Lie.SpecialLinear.Diagonal
 import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Dimension
+public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Basic
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import TauCeti.Algebra.Lie.Matrix.Single
 
 /-!
 # Equivalence between the pinned type-A Lie algebra and the special linear Lie algebra

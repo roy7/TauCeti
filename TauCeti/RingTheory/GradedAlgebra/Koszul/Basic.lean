@@ -5,10 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
-public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.DegreeZero
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.DegreeZero
 public import TauCeti.Algebra.Module.GradedModule.Opposite
 import Mathlib.RingTheory.SimpleModule.WedderburnArtin
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.Concentrated
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Koszulity of an internally graded algebra using right modules

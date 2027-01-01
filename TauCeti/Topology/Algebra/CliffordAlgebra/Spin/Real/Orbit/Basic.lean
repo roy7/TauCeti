@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Orbit
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 import TauCeti.GroupTheory.GroupAction.Transitive
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # Continuous orbits of compact real Spin groups

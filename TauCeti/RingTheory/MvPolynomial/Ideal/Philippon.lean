@@ -11,6 +11,7 @@ import Mathlib.RingTheory.RegularLocalRing.Polynomial
 import TauCeti.RingTheory.CohenMacaulay.Codimension
 import TauCeti.RingTheory.CohenMacaulay.Unmixed
 import TauCeti.RingTheory.KrullDimension.FiniteType
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Philippon's upper bound in terms of dimension

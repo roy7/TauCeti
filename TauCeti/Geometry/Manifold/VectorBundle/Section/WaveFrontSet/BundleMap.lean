@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalRegularity.BundleMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
 public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM.PrecompSMul
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth bundle maps do not enlarge wave front sets

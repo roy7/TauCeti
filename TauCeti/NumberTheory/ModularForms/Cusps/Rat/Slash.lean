@@ -5,9 +5,12 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
-public import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Basic
+import TauCeti.NumberTheory.ModularForms.BoundedAtCusp
+import TauCeti.NumberTheory.ModularForms.Cusps.Rat.Basic
 public import TauCeti.NumberTheory.ModularForms.SlashActionRat
+public import Mathlib.NumberTheory.ModularForms.BoundedAtCusp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite sums of rational slashes at the cusps

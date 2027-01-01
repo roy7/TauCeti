@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Weak
 
 import TauCeti.CategoryTheory.Abelian.SerreClass.Noetherian
 import TauCeti.CategoryTheory.Preadditive.ModCat.GlobalDimension.Cyclic
+import TauCeti.CategoryTheory.Preadditive.ModCat.Noetherian
 
 /-!
 # Auslander's theorem: global and weak global dimension under Noetherian hypotheses

@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.MongeAmpere.Interpolation
+import TauCeti.Analysis.Convex.MongeAmpere.Interpolation
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.Basic
 import TauCeti.Analysis.Convex.McCannCondition
 import TauCeti.Analysis.InnerProductSpace.Positive.Determinant
 import TauCeti.MeasureTheory.Measure.Decomposition.Lebesgue
 import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Geodesic.Basic
+import TauCeti.Analysis.Convex.MongeAmpere.Decomposition
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Data.EReal.Operations
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # McCann's displacement convexity of internal energies

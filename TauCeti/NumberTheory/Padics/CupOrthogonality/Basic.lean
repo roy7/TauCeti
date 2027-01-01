@@ -8,9 +8,9 @@ module
 public import TauCeti.RingTheory.Perfectoid.AMax.GaloisAdmissible.LinearFrobenius
 public import TauCeti.RepresentationTheory.PeriodRing.Cocycle.Basic
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
-public import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.NumberTheory.Padics.Complex.Basic
 public import Mathlib.RingTheory.Length
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.RootsOfUnity
 
 import TauCeti.RepresentationTheory.PeriodRing.Cocycle.Comparison

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.KTheory.TateFiltration.Basic
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.Insert
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.Insert
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.Residue
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.StarProduct
+public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 
 /-!
 # The graded steps of Tate's filtration

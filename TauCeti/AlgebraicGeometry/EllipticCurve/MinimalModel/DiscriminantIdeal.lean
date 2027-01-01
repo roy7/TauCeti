@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 import TauCeti.NumberTheory.NumberField.Ideal.Norm
 import TauCeti.RingTheory.DedekindDomain.Factorization
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 
 /-!
 # The minimal discriminant ideal of an elliptic curve over a Dedekind domain

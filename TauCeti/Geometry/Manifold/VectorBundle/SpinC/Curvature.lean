@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.SpinC
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Basic
+public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Projection
 
 /-!
 # The curvature of a `Spinᶜ` connection on spinors

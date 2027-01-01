@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Plumbing.Cube.Weight.Basic
-public import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
+import TauCeti.LowDimTopology.Plumbing.Weight.Polarization
 
 /-!
 # The coordinate weight of a plumbing-lattice cube vertex

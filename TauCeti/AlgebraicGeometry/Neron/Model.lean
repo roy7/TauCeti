@@ -7,6 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import TauCeti.AlgebraicGeometry.Neron.MappingProperty
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Marked Néron models

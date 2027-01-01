@@ -7,7 +7,9 @@ module
 
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Hodge
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm character and the Tate comodules of the Deligne torus

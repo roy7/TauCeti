@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Graded
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Factorial.Graded
 
 /-!
 # The graded pieces of the factorial filtration: reference values

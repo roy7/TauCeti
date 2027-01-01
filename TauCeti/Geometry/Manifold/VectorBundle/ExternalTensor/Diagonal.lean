@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.ModelWithCorners.ProdWithLp
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology

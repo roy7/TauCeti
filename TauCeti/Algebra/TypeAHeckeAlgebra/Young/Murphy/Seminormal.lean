@@ -9,6 +9,8 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.Young.Murphy.Cellular
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.YoungParabolic
 import TauCeti.Order.WellFounded.Injective
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Murphy's Specht modules are the seminormal modules

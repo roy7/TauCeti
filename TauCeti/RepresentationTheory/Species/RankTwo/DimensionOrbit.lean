@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Periodic
-public import TauCeti.RepresentationTheory.Species.Necessity.Periodicity
-public import TauCeti.RepresentationTheory.Species.RankTwo.Classification
-public import TauCeti.RepresentationTheory.Species.RankTwo.FiniteType
+import TauCeti.RepresentationTheory.Species.Necessity.Periodicity
+import TauCeti.RepresentationTheory.Species.RankTwo.Classification
+import TauCeti.RepresentationTheory.Species.RankTwo.FiniteType
+public import TauCeti.RepresentationTheory.Species.RankTwo.Classes
+public import TauCeti.RepresentationTheory.Species.RankTwo.Certificate
+import TauCeti.RepresentationTheory.Species.Necessity.Basic
+public import TauCeti.RepresentationTheory.Species.Necessity.Vectors
+public import TauCeti.RepresentationTheory.Species.Reconstruction
 
 /-!
 # Dimension sequences along a right-dual orbit

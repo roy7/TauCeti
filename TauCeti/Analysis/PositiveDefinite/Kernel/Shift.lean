@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Bounded positive-definite kernels decrease along a symmetric shift

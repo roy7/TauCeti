@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.NoncommCoprod
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Smooth monoid morphisms

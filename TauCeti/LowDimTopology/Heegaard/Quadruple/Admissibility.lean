@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
-public import TauCeti.Algebra.Group.AddSubgroup.PositiveWeights
+import TauCeti.Algebra.Group.AddSubgroup.NonnegativeCoset
+import TauCeti.Algebra.Group.AddSubgroup.PositiveWeights
 public import TauCeti.LowDimTopology.Heegaard.Quadruple.Basic
 import TauCeti.Algebra.Group.AddSubgroup.ZMultiplesOne
 

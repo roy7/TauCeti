@@ -11,6 +11,8 @@ import TauCeti.Analysis.Calculus.ContDiff.LocalBound
 import TauCeti.Analysis.Sobolev.WeakDeriv.ChainRule
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Deriv
 import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform convergence in the exponential chart

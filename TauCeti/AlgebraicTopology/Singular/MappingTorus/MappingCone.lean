@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
+import TauCeti.Algebra.Homology.HomotopyCofiber
 import Mathlib.RingTheory.Nilpotent.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
+public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Basic
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Algebra.Homology.Homotopy
+import TauCeti.CategoryTheory.Linear.Endomorphism
+public import Mathlib.Algebra.Homology.QuasiIso
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The mapping cone of `id - φ_*` is a model of the chains of a mapping torus

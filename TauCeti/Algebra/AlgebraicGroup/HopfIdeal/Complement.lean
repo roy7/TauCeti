@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Centralizer
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Coinvariants
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Coinvariants
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 
 /-!
 # Complements of a normal closed subgroup

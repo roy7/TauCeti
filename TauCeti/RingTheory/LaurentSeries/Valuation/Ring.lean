@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LaurentSeries
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 
 /-!
 # The valuation ring of formal Laurent series

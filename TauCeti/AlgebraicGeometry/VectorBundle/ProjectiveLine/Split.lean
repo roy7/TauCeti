@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Split rank-two bundles on the projective line

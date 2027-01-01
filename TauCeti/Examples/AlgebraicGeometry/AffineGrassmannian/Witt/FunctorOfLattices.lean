@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.FunctorOfLattice
 
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.Nilpotent.Defs
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for the functor of Witt vector lattices

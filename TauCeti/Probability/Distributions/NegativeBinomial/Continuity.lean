@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Discrete
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Discrete
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Topology.Algebra.Polynomial
 

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Flat.Basic
-public import TauCeti.RingTheory.Dagger.WeakCompletion.Completion
-public import TauCeti.RingTheory.Dagger.WeakCompletion.Noetherian
+import TauCeti.RingTheory.AdicCompletion.Flat.Basic
+import TauCeti.RingTheory.Dagger.WeakCompletion.Completion
+import TauCeti.RingTheory.Dagger.WeakCompletion.Noetherian
 import TauCeti.RingTheory.Dagger.WeakCompletion.Jacobson
+public import TauCeti.RingTheory.Dagger.WeakCompletion.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.RingTheory.Flat.Tower
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Faithful flatness of the adic completion over the weak completion

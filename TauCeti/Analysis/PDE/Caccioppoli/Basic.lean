@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.W1p.CompactSupport
-public import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Caccioppoli inequality for weak solutions

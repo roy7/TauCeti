@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.GaussNorm
-public import TauCeti.Analysis.Normed.Algebra.Completion
+import TauCeti.Analysis.Normed.Algebra.Completion
+public import Mathlib.Analysis.Normed.Group.Completion
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Completion of the Monsky–Washnitzer algebra

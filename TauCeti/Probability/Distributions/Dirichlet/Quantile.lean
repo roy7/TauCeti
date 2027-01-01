@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Order.BigOperators.Sum.Filter
-public import TauCeti.Probability.Distributions.Beta.Quantile
-public import TauCeti.Probability.Distributions.Dirichlet.Marginal
-public import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Algebra.Order.BigOperators.Sum.Filter
+import TauCeti.Probability.Distributions.Beta.Quantile
+import TauCeti.Probability.Distributions.Dirichlet.Marginal
+import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of Dirichlet coordinates

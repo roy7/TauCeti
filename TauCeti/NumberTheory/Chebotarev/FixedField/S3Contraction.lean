@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.FixedField.ExceptionalPrimes
+import TauCeti.NumberTheory.Chebotarev.FixedField.ExceptionalPrimes
 public import TauCeti.NumberTheory.NumberField.SplittingField
 import TauCeti.FieldTheory.GaloisGroups.Cubic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Ramification
@@ -15,6 +15,10 @@ import TauCeti.NumberTheory.NumberField.Index.RootField
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
 import TauCeti.NumberTheory.NumberField.Minpoly
 import TauCeti.RingTheory.RootsOfUnity.Adjoin
+public import TauCeti.NumberTheory.Chebotarev.Primes.AboveRamifiedPrimes
+import TauCeti.NumberTheory.NumberField.Index.Exponent
+import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # The exceptional prime in the S₃ contraction example

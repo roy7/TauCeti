@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Sphere
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Topology.Homotopy.GenLoop.Map
-public import TauCeti.Geometry.Convex.ConvexSpace.Defs
-public import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+import TauCeti.Topology.Homotopy.GenLoop.Map
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+import TauCeti.Geometry.Convex.ConvexSpace.PathConnectedSpaceStdSimplex
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 
 /-!
 # Hurewicz classes of squares as triangulated cycles

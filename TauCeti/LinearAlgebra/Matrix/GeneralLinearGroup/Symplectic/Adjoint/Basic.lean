@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Symplectic.Killing
+import TauCeti.Algebra.Lie.Symplectic.Killing
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Cartan
-public import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
-public import TauCeti.LinearAlgebra.SymplecticGroup
+import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
+import TauCeti.LinearAlgebra.SymplecticGroup
+public import TauCeti.Algebra.Lie.CartanInvolution.Decomposition
+public import TauCeti.Algebra.Lie.Symplectic.Cartan.Basic
 
 /-!
 # The adjoint action of the symplectic group and its compact part

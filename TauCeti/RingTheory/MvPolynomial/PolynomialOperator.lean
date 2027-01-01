@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Transvection
-public import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.Algebra.MvPolynomial.Monomial
 public import TauCeti.Algebra.MvPolynomial.PolynomialOperator
 public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
 import TauCeti.Algebra.Module.Rat

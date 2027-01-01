@@ -8,11 +8,15 @@ module
 public import TauCeti.Algebra.TypeAHeckeAlgebra.CanonicalTrace
 import TauCeti.Algebra.TypeAHeckeAlgebra.CosetSpanning
 public import TauCeti.Algebra.TypeAHeckeAlgebra.GroupAlgebra
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
-public import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
+import TauCeti.Combinatorics.Young.StandardTableau.Reading
 import TauCeti.Algebra.MonoidAlgebra.Trace
 import TauCeti.LinearAlgebra.Matrix.Trace.Pi
 import TauCeti.LinearAlgebra.Trace.Idempotent
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Schur elements and the character expansion of the central Young idempotents

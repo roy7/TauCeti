@@ -12,6 +12,7 @@ public import Mathlib.Topology.Defs.Basic
 public import TauCeti.Data.Nat.Prime.Basic
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.NumberTheory.NumberField.Global.Approximation.Weak
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Weak approximation over `ℚ` in `p`-adic and real coordinates

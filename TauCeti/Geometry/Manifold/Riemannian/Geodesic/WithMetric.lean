@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # A metric dominating a complete metric is geodesically complete

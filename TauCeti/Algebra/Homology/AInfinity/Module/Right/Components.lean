@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Suspension
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Suspension
+public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Basic
 
 /-!
 # Right A-infinity modules: arity components and component equations

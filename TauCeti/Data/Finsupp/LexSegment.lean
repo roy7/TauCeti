@@ -8,8 +8,11 @@ module
 public import Mathlib.Data.ENat.Basic
 public import Mathlib.Data.Finset.Max
 public import Mathlib.Data.Finsupp.Order
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Weight
 import TauCeti.Data.Finsupp.Multiset
+public import Mathlib.Data.Finsupp.Lex
+public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.Data.Set.Card
 
 /-!
 # Lex segments of monomials and their upper shadows

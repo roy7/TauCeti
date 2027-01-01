@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.GraphCutoff
+import TauCeti.Geometry.Manifold.Diffeomorph.GraphCutoff
 import TauCeti.Analysis.Calculus.Incidence.GraphTranslate
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Making a piece of a graph transverse to a linear subspace by a small diffeomorphism

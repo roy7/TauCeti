@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The codifferential of complex-valued forms

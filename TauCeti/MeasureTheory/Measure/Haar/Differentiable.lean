@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.Jacobian
-public import TauCeti.Analysis.Calculus.Sard.LowDimension
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.Analysis.Calculus.Sard.LowDimension
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import TauCeti.MeasureTheory.Function.LusinN.Basic
 
 /-!
 # Differentiable images of Haar-null sets

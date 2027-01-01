@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Infin
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Basic
 -- `natDegree_Φ` and `natDegree_ΨSq` are used only inside the proofs below, so private.
 import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
 
 /-!
 # The place at infinity on the coordinates of `[n]`

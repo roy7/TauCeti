@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.PrescribedSlices
+import TauCeti.Analysis.HeisenbergModel.Fock.PrescribedSlices
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Hom.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.MixedModel
 import TauCeti.Analysis.HeisenbergModel.Fock.GaussianGrowth
@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Rationa
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Integrable
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Prescribed real slices and the zero term of the exchanged splitting

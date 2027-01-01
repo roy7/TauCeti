@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
-public import TauCeti.Geometry.Symplectic.Liouville.Flow.Out
+import TauCeti.Geometry.Symplectic.Liouville.Collar.Basic
+import TauCeti.Geometry.Symplectic.Liouville.Flow.Out
+public import TauCeti.Geometry.Symplectic.Liouville.Domain
+public import TauCeti.Geometry.Contact.Symplectization.Basic
+public import TauCeti.Geometry.Manifold.Flow.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary collar of a Liouville domain

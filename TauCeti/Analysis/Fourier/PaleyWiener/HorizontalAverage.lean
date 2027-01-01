@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.PaleyWiener
+import TauCeti.Analysis.Fourier.PaleyWiener
 import TauCeti.Analysis.Complex.HasPrimitives.Basic
 import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Horizontal averaging of entire functions

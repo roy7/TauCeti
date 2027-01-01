@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.RingTheory.GradedAlgebra.DirectSum
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Scaling the power sums of the symmetric functions

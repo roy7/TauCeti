@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Connection
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
 import Mathlib.Geometry.Manifold.Notation
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Real Cauchy–Riemann operators read in a local frame

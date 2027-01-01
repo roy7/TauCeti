@@ -16,6 +16,7 @@ import TauCeti.Data.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.MeasureTheory.Integral.Bochner.Finset
 import TauCeti.Topology.Algebra.Support
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Gårding's inequality for systems

@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Projection
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Clifford
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+public import TauCeti.Topology.VectorBundle.Riemannian.WithFiberMetric
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The spinor bundle of a `Spinᶜ` structure with its Riemannian metric

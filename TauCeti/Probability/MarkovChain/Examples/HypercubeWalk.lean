@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Probability.UniformOn
 public import TauCeti.Logic.Equiv.BitFlip
-public import TauCeti.Probability.Kernel.Matrix.Transition
+import TauCeti.Probability.Kernel.Matrix.Transition
 public import TauCeti.Probability.MarkovChain.Product.Coordinate.Refresh
 import TauCeti.Algebra.BigOperators.Field
 import TauCeti.MeasureTheory.MeasurableSpace.Sigma
@@ -15,6 +15,9 @@ import TauCeti.Probability.BallsIntoBins.Covering
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 import TauCeti.Probability.Independence.IdenticallyDistributed
 import TauCeti.Probability.MarkovChain.Separation.CouponCollector
+import TauCeti.Probability.Kernel.Invariance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lazy random walk on the hypercube

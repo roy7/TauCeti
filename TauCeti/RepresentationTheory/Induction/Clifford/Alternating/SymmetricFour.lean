@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Classification
-public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.FixedConstituents
-public import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Restriction
+import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Classification
+import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.FixedConstituents
+import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Restriction
 import TauCeti.RepresentationTheory.Irreducible
 import Mathlib.Algebra.Group.Hom.Instances
+import TauCeti.RepresentationTheory.Induction.Clifford.Alternating.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.RepresentationTheory.Symmetric.SignCharacter
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+public import TauCeti.RepresentationTheory.Character.Twist
+import TauCeti.RepresentationTheory.Simple.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The five irreducible representations of `S₄` via `A₄`

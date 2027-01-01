@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
+import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
 public import TauCeti.Topology.VectorBundle.Core.Trivial
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # Smooth global trivialization of a core with identity transitions

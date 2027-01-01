@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Orientation
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.Quotient.Basic
 public import TauCeti.LinearAlgebra.Alternating.PairedWedge
-public import TauCeti.LinearAlgebra.Multilinear.Quotient
+import TauCeti.LinearAlgebra.Multilinear.Quotient
 
 /-!
 # Conormal alternating forms

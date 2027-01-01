@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
-public import TauCeti.Analysis.Semigroups.Generator.Closed
+import TauCeti.Analysis.Semigroups.Generator.Closed
 import TauCeti.Analysis.Normed.Operator.LinearPMap.ClosedGraph
 
 /-!

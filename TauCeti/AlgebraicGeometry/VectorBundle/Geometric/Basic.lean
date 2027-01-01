@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.LinearScheme
 public import TauCeti.AlgebraicGeometry.VectorBundle.TotalSpace
+import TauCeti.CategoryTheory.Equivalence.Trans
 
 /-!
 # Geometric vector bundles

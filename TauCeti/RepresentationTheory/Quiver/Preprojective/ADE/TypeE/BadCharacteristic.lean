@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.InducedSubgraph
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.InducedSubgraph
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeE.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Characteristic two in the exceptional preprojective cyclic quotients

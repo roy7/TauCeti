@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Rescale
+import TauCeti.Algebra.Polynomial.Laurent.Rescale
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Binomial
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Laurent quantum integers under `v ↦ -v`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.MeasureTheory.Measure.WithDensity
-public import TauCeti.Probability.Distributions.Cauchy.PDF
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Probability.Distributions.Cauchy.PDF
+public import Mathlib.Probability.Distributions.Cauchy
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of the Cauchy distribution

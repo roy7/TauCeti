@@ -17,7 +17,7 @@ import Mathlib.Algebra.Group.Fin.Basic
 import Mathlib.RingTheory.Finiteness.Finsupp
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.End.Adjoin
-import TauCeti.NumberTheory.HeckeStacks.ADLV.LeadingIndex
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.LeadingIndex
 
 /-!
 # Presentations of cyclic algebras and of their standard orders

@@ -11,14 +11,15 @@ public import Mathlib.Basic.Complex.BigOperators
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.LinearAlgebra.Trace
 public import Mathlib.RingTheory.TensorProduct.Free
-public import TauCeti.Algebra.Lie.BaseChange.Hom
+import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Algebra.Lie.Hom
 public import TauCeti.LinearAlgebra.Basis.Semilinear
-public import TauCeti.LinearAlgebra.Complex.RealForm
+import TauCeti.LinearAlgebra.Complex.RealForm
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.LinearAlgebra.Trace.Semilinear
+public import TauCeti.LinearAlgebra.Complex.Conjugation
 
 /-!
 # Real forms of a complex Lie algebra fixed by a conjugation, and compact real forms

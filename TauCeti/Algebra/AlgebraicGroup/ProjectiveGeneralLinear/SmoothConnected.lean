@@ -5,9 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Reduced
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Reduced
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Smoothness and geometric connectedness of the projective general linear group

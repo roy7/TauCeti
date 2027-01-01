@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.ClassNumber
-public import TauCeti.NumberTheory.NumberField.Quadratic.Model
+import TauCeti.NumberTheory.NumberField.Quadratic.Model
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Tactic.NormNum.RealSqrt
 import TauCeti.NumberTheory.EffectiveBounds.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.ClassNumber.Minkowski
 import TauCeti.NumberTheory.NumberField.Quadratic.DedekindZeta
+import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
+public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Minkowski's bound for the class number of a quadratic field

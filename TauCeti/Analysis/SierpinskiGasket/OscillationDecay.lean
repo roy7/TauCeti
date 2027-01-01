@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 public import Mathlib.Topology.MetricSpace.Pseudo.Real
-public import TauCeti.Analysis.SierpinskiGasket.CellSeparation
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
 public import TauCeti.Analysis.SierpinskiGasket.LevelGraph
 import TauCeti.Analysis.SierpinskiGasket.Holder
 

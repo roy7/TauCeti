@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.Exact
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module.Exact
 public import TauCeti.RingTheory.Polynomial.FamilyLimit.Module.TensorProduct
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Module
 
 /-!
 # The tensor comparison for the cyclotomic completion of polynomial modules

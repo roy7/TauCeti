@@ -10,7 +10,10 @@ import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.ScalarFactorLift
 import TauCeti.RingTheory.PowerSeries.Jacobson
 public import TauCeti.RingTheory.PowerSeries.Jet.Rescale
-public import TauCeti.RingTheory.PowerSeries.Matrix.Basic
+import TauCeti.RingTheory.PowerSeries.Matrix.Basic
+import TauCeti.LinearAlgebra.Matrix.Defs
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Jets of power series matrices

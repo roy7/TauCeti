@@ -6,11 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ConstantSpeed
-public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.LocallyConstant
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.LocallyConstant
 public import TauCeti.Topology.FilledHull
 import TauCeti.Analysis.Contour.Winding.UnboundedComponent
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Winding numbers of absolutely continuous curves on unbounded components

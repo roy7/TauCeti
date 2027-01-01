@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.FullSimplex
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Subcomplex
+import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Affine restrictions of Lipschitz singular simplices

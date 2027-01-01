@@ -10,6 +10,7 @@ public import TauCeti.Probability.PolyaUrn.Basic
 public import TauCeti.Probability.Process.Filtration.Draw
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.Probability.Process.SuccessorArray
+import TauCeti.Probability.Process.Cylinder
 
 /-!
 # Pólya urns: the predictive rule and the martingale of proportions

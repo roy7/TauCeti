@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.Projectivization.CrossRatio
 public import TauCeti.RingTheory.PolylogLieCoalgebra.Relations
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight-four presentation `L₄(F)`

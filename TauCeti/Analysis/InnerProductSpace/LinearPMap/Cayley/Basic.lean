@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Cayley
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Intertwining
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Intertwining
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # The Cayley transform of a self-adjoint partial linear map

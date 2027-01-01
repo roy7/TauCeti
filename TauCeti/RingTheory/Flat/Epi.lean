@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.Jacobson.Ideal
-public import TauCeti.Algebra.Algebra.Epi
+import TauCeti.Algebra.Algebra.Epi
 public import TauCeti.RingTheory.Localization.DenIdeal
 import Mathlib.LinearAlgebra.TensorProduct.Vanishing
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Descent
@@ -18,6 +18,7 @@ import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.LocalProperties.Submodule
 import TauCeti.RingTheory.Flat.Jacobson
+public import Mathlib.Algebra.Algebra.Epi
 
 /-!
 # Flat epimorphisms of commutative rings

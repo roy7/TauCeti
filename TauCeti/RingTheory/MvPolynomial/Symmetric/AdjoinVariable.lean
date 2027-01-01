@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Discriminant
 public import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 public import Mathlib.RingTheory.IsAdjoinRoot
 public import Mathlib.RingTheory.Polynomial.Vieta
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Adjoining a variable to the symmetric polynomials

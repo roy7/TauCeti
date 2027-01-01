@@ -8,6 +8,12 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Cap.OrientationLine.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Cap.OrientationLine.PlaneReadout
 import TauCeti.Algebra.Homology.Monoidal.Preadditive
+import TauCeti.Algebra.Homology.LinearHomComplex.Dimension
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The readout of the stationary nodal functional

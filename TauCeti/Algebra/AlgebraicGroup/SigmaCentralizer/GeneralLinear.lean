@@ -8,9 +8,17 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.Representable
 public import TauCeti.LinearAlgebra.Matrix.TwistedCommutant
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.SplitTorus
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Geometry
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.SplitTorus
 import TauCeti.Algebra.TensorProduct.MapLinear
+public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Group
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.FiniteType
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The twisted centralizer of a point of the general linear group

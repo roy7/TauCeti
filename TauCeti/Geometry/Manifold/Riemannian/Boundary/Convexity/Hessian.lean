@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hessian characterisation of the convexity of the boundary

@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.ConcreteCategory
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
-public import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The long exact sequence of continuous cohomology for topological coefficients

@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
 import TauCeti.GroupTheory.Perm.Inversion
 import TauCeti.Logic.Equiv.Fin.Basic
 import Mathlib.LinearAlgebra.Matrix.Permutation
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Orientation signs of real Clifford coordinate permutations

@@ -5,14 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Regularity
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.ModelSpace
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.Order.Interval.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.RCLike.Lemmas
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Exponential maps of connections: a flat example and an incomplete one

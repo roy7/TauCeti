@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.BaseChange.Unramified
+import TauCeti.RingTheory.DiscreteValuationRing.BaseChange.Unramified
 public import TauCeti.FieldTheory.IntermediateField.Adjoin.BaseChange
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.RingTheory.DiscreteValuationRing.Kummer.Basic
 import TauCeti.RingTheory.Localization.Integral
+public import TauCeti.RingTheory.DiscreteValuationRing.TamelyRamified
 
 /-!
 # Unramified Kummer witnesses at every multiple

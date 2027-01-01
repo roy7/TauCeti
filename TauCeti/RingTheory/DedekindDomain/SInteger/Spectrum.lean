@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Ramification
 public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # The height one spectrum of a ring of `S`-integers

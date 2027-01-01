@@ -9,6 +9,9 @@ public import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Ball
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.Normed.Module.Ball.Rescale.Basic
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Poisson integral of a Euclidean ball of any centre and radius

@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.MeasureTheory.Measure.Domination
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Map
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Total variation distance and event excess on countable spaces

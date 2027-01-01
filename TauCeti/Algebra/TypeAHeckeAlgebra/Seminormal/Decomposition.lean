@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.PathIdeal
 public import Mathlib.Algebra.DirectSum.Module
 import TauCeti.RingTheory.Idempotents.Module
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Multiplicity-free modules of a split type-A Hecke algebra

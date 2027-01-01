@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Measure.RootAveraging.Polynomial
+import TauCeti.NumberTheory.Padics.Measure.RootAveraging.Polynomial
 public import TauCeti.NumberTheory.Padics.Measure.RootTranslation
 import TauCeti.NumberTheory.Padics.Measure.Topology.Amice
+public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
 
 /-!
 # Integral root averaging and descent

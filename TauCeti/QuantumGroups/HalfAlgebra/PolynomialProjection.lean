@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Polynomial.QDerivative
 public import TauCeti.QuantumGroups.HalfAlgebra.Basic
 
 import TauCeti.Algebra.FreeAlgebra
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The projection of Lusztig's half algebra to the polynomials in one generator

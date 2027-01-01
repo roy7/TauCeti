@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BacktrackRelator
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.BacktrackRelator
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Preprojective algebras of quivers without sinks

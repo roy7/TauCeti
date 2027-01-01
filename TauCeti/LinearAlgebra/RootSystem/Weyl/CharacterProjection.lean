@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.TensorMultiplicity
+import TauCeti.LinearAlgebra.RootSystem.Weyl.TensorMultiplicity
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Projecting characters to a set of weights

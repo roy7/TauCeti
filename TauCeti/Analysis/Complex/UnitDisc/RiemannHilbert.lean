@@ -24,6 +24,7 @@ import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
 import TauCeti.MeasureTheory.Integral.Circle.Haar
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 
 /-!
 # The Riemann–Hilbert problem on the disc with boundary values on a rotating line

@@ -10,13 +10,14 @@ public import Mathlib.Analysis.InnerProductSpace.Convex
 public import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 public import Mathlib.Analysis.Normed.Module.Convex
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.Compactness.Compact
-public import TauCeti.Topology.Connected.Basic
-public import TauCeti.Topology.Frontier
+import TauCeti.Topology.Compactness.Compact
+import TauCeti.Topology.Connected.Basic
+import TauCeti.Topology.Frontier
 
 import TauCeti.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Maps.Proper.Metric
 import TauCeti.Topology.Semicontinuity.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The local-to-global principle for convexity

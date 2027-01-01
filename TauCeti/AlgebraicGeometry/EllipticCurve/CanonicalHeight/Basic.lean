@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.NaiveHeight
+import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.NaiveHeight
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import TauCeti.LinearAlgebra.End.InvertibleTwo
 import TauCeti.LinearAlgebra.QuadraticForm.OfParallelogram
 import TauCeti.Order.Northcott.Comparison
+public import Mathlib.NumberTheory.Height.EllipticCurve
 
 /-!
 # The canonical (Néron–Tate) height

@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Sobolev.W1p.SupercriticalMultiplication
 public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import TauCeti.Analysis.Sobolev.Wkp.BilinOfAeMul
 import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Multiplication in supercritical Sobolev spaces of every order

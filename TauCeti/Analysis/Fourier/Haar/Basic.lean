@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Convolution
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-public import TauCeti.MeasureTheory.Integral.Bochner.Set
+import TauCeti.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 

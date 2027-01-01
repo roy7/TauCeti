@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Sublattice
 public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.IntegralHom
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
 
 /-!
 # The lattice criterion for integral homomorphisms from a free monoid

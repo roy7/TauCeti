@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Terminal
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Terminal
 import TauCeti.Analysis.Calculus.IteratedFDeriv.PointwiseConvergence
 
 /-!

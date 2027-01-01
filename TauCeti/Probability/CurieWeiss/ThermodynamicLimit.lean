@@ -10,6 +10,7 @@ public import TauCeti.Probability.CurieWeiss.Law
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.Limits
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The thermodynamic limit of the Curie–Weiss model

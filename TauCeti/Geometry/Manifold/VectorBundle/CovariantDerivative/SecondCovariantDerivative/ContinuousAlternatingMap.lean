@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondC
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import Mathlib.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 
 /-!
 # The second covariant derivative of a two-form on three vector fields

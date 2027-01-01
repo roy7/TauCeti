@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.CharacteristicCube
+import TauCeti.AlgebraicTopology.Cellular.CharacteristicCube
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.SemifreeModel
 
 /-!

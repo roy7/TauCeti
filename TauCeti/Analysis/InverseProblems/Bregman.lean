@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Adjoint.Functional
 public import TauCeti.Analysis.Convex.Bregman
-public import TauCeti.Analysis.Convex.Subdifferential.Quadratic
+import TauCeti.Analysis.Convex.Subdifferential.Quadratic
 public import TauCeti.Analysis.InverseProblems.Tikhonov.Basic
 
 import TauCeti.Analysis.Convex.EffectiveDomain.Basic
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
 import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
 import TauCeti.Analysis.Real.Inequalities
+import TauCeti.Data.EReal.Operations
 
 /-!
 # Bregman distances and the Bregman error estimate of variational regularization

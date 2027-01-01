@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.MarkedEvaluation
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.MarkedEvaluation
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
 import TauCeti.Analysis.Complex.RiemannSurface.Genus
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Evaluation
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Adjunction
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
+public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MarkedEvaluation
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.AutomaticRegularity
+public import TauCeti.Geometry.Symplectic.Manifold.Orientation
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntersectionForm
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.Basic
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Automatic regularity of embedded pseudoholomorphic spheres from their self-intersection

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Manifold.VectorBundle.PreferredChartReading
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
 public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
 import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.AntiCauchyRiemann
 import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Holomorphic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The degree of a section with complex zeros

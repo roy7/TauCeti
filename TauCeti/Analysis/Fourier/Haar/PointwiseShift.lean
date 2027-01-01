@@ -10,6 +10,7 @@ import TauCeti.Analysis.Normed.Module.UMD.Randomized.Reflexive
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Reflexive
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Trim
 import TauCeti.Probability.Martingale.Convergence.RadonNikodym
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Almost everywhere convergence of Haar block shifts

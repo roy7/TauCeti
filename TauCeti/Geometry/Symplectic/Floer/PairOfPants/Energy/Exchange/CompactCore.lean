@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.CompactCore
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.CapClass
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CompactCore
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Identity.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of the input-exchange family with core perturbations at cap classes

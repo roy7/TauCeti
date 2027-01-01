@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Basic
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.Signs
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Signs
 public import TauCeti.LinearAlgebra.Projectivization.Signs
 import TauCeti.LinearAlgebra.LinearEquiv.Range
+public import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
 
 /-!
 # The double cover of the real projectivization by the sphere

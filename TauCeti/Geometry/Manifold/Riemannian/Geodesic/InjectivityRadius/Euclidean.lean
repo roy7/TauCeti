@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Injectivity radius of real inner-product spaces

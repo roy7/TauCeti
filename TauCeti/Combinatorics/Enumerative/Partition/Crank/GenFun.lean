@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.Enumerative.Partition.VectorPartition
 import Mathlib.Combinatorics.Enumerative.Partition.GenFun
 import TauCeti.RingTheory.PowerSeries.PiTopology
 import TauCeti.RingTheory.QCalculus.FormalBinomial
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 
 /-!
 # The crank generating function

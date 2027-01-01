@@ -7,6 +7,9 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Fischer.TwentyTwo.Basic
 import TauCeti.GroupTheory.Perm.InvariantRelation.BitMask
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # An invariant graph of the permutation model of `Fi₂₂`

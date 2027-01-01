@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.FormsLerayHirsch
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.CrossProduct
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Corepresentable
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.ExternalProduct
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.FormsLerayHirsch
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.CrossProduct
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Corepresentable
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.ExternalProduct
 public import TauCeti.Algebra.Homology.Ext.FiniteLerayHirsch
 import Mathlib.LinearAlgebra.DFinsupp
 import Mathlib.Data.Finsupp.ToDFinsupp
+public import TauCeti.Algebra.Homology.DerivedCategory.Ext.WithAction
+public import TauCeti.Algebra.Category.Grp.FunctorTensor.ModuleCoeff
+public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.MulPairing
+public import Mathlib.Algebra.Category.Grp.Adjunctions
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-!
 # Leray–Hirsch for the products with Hodge classes

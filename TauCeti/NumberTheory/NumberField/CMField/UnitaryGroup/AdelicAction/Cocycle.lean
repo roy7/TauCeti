@@ -9,6 +9,9 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicAction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.Matrix
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FiniteCocycle
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.FockUnitary
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVacuum.Haar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The cocycle of the adelic multiplier

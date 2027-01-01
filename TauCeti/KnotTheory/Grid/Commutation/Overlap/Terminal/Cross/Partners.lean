@@ -8,6 +8,10 @@ module
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Terminal.Cross.Sum
 
 import TauCeti.Data.Finset.Basic
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Right
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Geometric characterization of terminal cross-overlap partners

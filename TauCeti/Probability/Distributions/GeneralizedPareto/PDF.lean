@@ -10,6 +10,7 @@ public import Mathlib.Probability.HasLaw
 public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.WithDensity
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Generalized Pareto densities

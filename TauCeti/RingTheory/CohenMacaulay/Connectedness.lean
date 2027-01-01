@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.CohenMacaulay.Ring
 public import TauCeti.RingTheory.KrullDimension.Connectedness
 import TauCeti.AlgebraicGeometry.PuncturedSpectrum.Connected
 import TauCeti.RingTheory.CohenMacaulay.Height
+import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-!
 # Hartshorne's connectedness theorem

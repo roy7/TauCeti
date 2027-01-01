@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Poisson.Basic
-public import TauCeti.Probability.Distributions.Binomial.Basic
+import TauCeti.Probability.Distributions.Binomial.Basic
 public import TauCeti.Probability.GaltonWatson.Extinction
 import TauCeti.Analysis.SpecialFunctions.Exp.Chord
 import TauCeti.Analysis.SpecialFunctions.Log.NegLogOneSub
 import TauCeti.Probability.Distributions.Poisson.SizeBias
+public import Mathlib.Probability.Distributions.Binomial
 
 /-!
 # Extinction and survival of a Galton–Watson process with Poisson offspring

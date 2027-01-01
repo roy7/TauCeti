@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Neuromanifold.Dense
+import TauCeti.Geometry.Neuromanifold.Dense
 public import TauCeti.Geometry.Neuromanifold.Neurovariety
-public import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+import TauCeti.LinearAlgebra.Matrix.Rank.Closed
+public import TauCeti.Geometry.Neuromanifold.Composition
+import TauCeti.LinearAlgebra.Matrix.Rank
+public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Linear autoencoders and the determinantal variety

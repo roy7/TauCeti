@@ -5,7 +5,7 @@ Authors: Jin-Cheng Guu
 -/
 module
 public import Mathlib.Analysis.Complex.Order
-public import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.Complex.Basic
 /-!
 # Certificates for integer-indexed complex coefficient families
 

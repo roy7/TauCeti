@@ -9,6 +9,7 @@ public import TauCeti.Data.Multiset.DershowitzManna
 public import TauCeti.ModelTheory.Term.Rewriting
 import Mathlib.Data.DFinsupp.WellFounded
 import TauCeti.Data.Finset.Update
+import TauCeti.Logic.Relation
 
 /-!
 # Path orders on first-order terms

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Incidence
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Incidence
 public import TauCeti.RingTheory.AffineGrassmannian.Lattice.RelativePosition
 public import TauCeti.RingTheory.WittVector.TypeLocus
 import TauCeti.Algebra.Module.DiscreteValuationRing.ElementaryDivisors
@@ -16,6 +16,8 @@ import TauCeti.RingTheory.Spectrum.Prime.RingHom
 import TauCeti.RingTheory.WittVector.FractionRing
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.MapEquiv
+public import TauCeti.RingTheory.WittVector.Units
+import Mathlib.RingTheory.KrullDimension.PID
 
 /-!
 # The relative position of Witt vector lattices in families

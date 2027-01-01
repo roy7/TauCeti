@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Character.Basic
-public import TauCeti.Analysis.Normed.Algebra.Derivation.Exponential
+import TauCeti.Analysis.Normed.Algebra.Character.Basic
+import TauCeti.Analysis.Normed.Algebra.Derivation.Exponential
 import Mathlib.Analysis.Complex.Liouville
 import TauCeti.Analysis.Normed.Algebra.SeparatingIdeal.Derivation
+public import TauCeti.RingTheory.Jacobson.NonUnital
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # The Singer–Wermer theorem for bounded derivations

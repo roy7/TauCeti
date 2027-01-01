@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.ZMod.LocalRing
-public import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Basic
+import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Basic
 import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 import TauCeti.Data.ZMod.LocalRing
+public import TauCeti.CategoryTheory.AlmostSplit.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The sink map of `ℤ/p²ℤ`

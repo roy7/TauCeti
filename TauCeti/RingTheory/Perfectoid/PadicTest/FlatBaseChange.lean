@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.AffineDescent
-public import TauCeti.RingTheory.Perfectoid.PadicTest.Covering
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.AffineDescent
+import TauCeti.RingTheory.Perfectoid.PadicTest.Covering
+public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Flat base change for represented functors on `p`-adic tests

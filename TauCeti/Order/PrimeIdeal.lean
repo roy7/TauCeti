@@ -9,7 +9,7 @@ public import Mathlib.Data.Set.Countable
 public import Mathlib.Order.Atoms
 public import Mathlib.Order.CompleteBooleanAlgebra
 public import Mathlib.Order.PrimeIdeal
-public import TauCeti.Order.PFilter
+import TauCeti.Order.PFilter
 
 /-!
 # Prime filters

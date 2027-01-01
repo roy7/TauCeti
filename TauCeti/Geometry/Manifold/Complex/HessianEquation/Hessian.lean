@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
-public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.MixedPower
+import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.MixedPower
 public import TauCeti.Geometry.Manifold.Complex.HessianEquation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The complex `σ_k`-Hessian equation in terms of mixed wedge powers

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Finiteness
-public import TauCeti.GroupTheory.Transfer.Basic
+import TauCeti.GroupTheory.Transfer.Basic
 import Mathlib.GroupTheory.Commutator.Basic
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.GroupTheory.Abelianization.Conjugation
 import TauCeti.RepresentationTheory.Homological.Augmentation.Norm
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.SplittingModule
+public import Mathlib.GroupTheory.Transfer
 
 /-!
 # The transfer into the commutator subgroup is trivial

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The negative gradient as an adapted pseudo-gradient

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Hopf
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Hopf
 public import TauCeti.Geometry.Manifold.FixedPointIndex.Basic
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
 
 /-!
 # The Lefschetz fixed-point formula on a compact manifold

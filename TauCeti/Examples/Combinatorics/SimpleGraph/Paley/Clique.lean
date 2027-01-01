@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Paley.Clique
-public import TauCeti.Examples.Combinatorics.SimpleGraph.Paley.Basic
+import TauCeti.Combinatorics.SimpleGraph.Paley.Clique
+import TauCeti.Examples.Combinatorics.SimpleGraph.Paley.Basic
 import Mathlib.Data.Fintype.Parity
 import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Examples of cliques in Paley graphs

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ComplexShape.ZMod
-public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
-public import TauCeti.Algebra.Homology.Periodic.Acyclic
-public import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
-public import TauCeti.Algebra.Homology.TotalComplex.Additive
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
+import TauCeti.Algebra.Homology.Periodic.Acyclic
+import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
+import TauCeti.Algebra.Homology.TotalComplex.Additive
 import TauCeti.Algebra.Homology.TotalComplex.Basic
+public import TauCeti.Algebra.Homology.Periodic.Shift
+public import Mathlib.Algebra.Homology.TotalComplex
+public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
 
 /-!
 # Totalization of periodic double complexes

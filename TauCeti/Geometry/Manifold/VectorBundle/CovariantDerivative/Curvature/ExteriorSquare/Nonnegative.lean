@@ -6,9 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Pinching
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Pinching
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Regularity
 import TauCeti.LinearAlgebra.BilinearMap.Sum
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.ExteriorSquare.Basic
 
 /-!
 # Quadratic consequences of nonnegative curvature operator

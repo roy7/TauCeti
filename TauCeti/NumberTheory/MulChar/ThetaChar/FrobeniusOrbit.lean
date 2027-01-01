@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.MulChar.FrobeniusOrbit
+import TauCeti.NumberTheory.MulChar.FrobeniusOrbit
 public import TauCeti.NumberTheory.MulChar.ThetaChar.MulEquiv
+public import TauCeti.FieldTheory.Finite.RegularFrobeniusOrbit
 
 /-!
 # Regular theta-characters and monic irreducible polynomials over finite fields

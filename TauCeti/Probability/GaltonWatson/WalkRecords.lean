@@ -19,6 +19,7 @@ import TauCeti.Probability.Independence.Regeneration
 import TauCeti.Probability.Process.PathLaw.Filtration
 import TauCeti.Probability.ProductMeasure
 import TauCeti.Probability.StrongLaw
+import TauCeti.Probability.Independence.DrawShift
 
 /-!
 # Weak records of the walk of a Bienaymé–Galton–Watson forest

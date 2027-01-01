@@ -19,6 +19,7 @@ import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.MeasureTheory.Measure.Tail
 import TauCeti.Probability.Distributions.Gaussian.PDF
 import TauCeti.Probability.Cdf.Density
+import TauCeti.Probability.Cdf
 
 /-!
 # The cumulative distribution function of a real Gaussian law

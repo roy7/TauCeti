@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.IndexTwo.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Normal
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Normal
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.TrivialF2
+import TauCeti.GroupTheory.Index.Two
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The conjugate class at index two, in every degree

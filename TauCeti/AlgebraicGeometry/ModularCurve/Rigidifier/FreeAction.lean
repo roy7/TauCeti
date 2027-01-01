@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.NaiveLevel
-public import TauCeti.CategoryTheory.Aut.Representable
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import TauCeti.CategoryTheory.Aut.Representable
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Free actions on simultaneous moduli schemes

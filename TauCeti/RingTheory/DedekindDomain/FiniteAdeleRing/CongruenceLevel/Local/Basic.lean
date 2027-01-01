@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubringCongruence
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubringCongruence
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Local principal congruence levels cut out by a finite adele

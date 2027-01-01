@@ -5,10 +5,13 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Borcherds.Basic
-public import TauCeti.Algebra.Vertex.SkewSymmetry
+import TauCeti.Algebra.Vertex.Borcherds.Basic
+import TauCeti.Algebra.Vertex.SkewSymmetry
 public import Mathlib.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.Semisimple.CentralCharacter
+public import TauCeti.Algebra.Vertex.Axioms
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The center of a formal vertex algebra

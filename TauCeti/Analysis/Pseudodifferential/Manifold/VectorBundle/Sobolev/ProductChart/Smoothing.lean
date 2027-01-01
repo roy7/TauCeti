@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank.ExternalTensor
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.ProductChart
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank.ExternalTensor
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.FiniteRank.Approximation
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.ExternalTensor.Norm
+public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Amplified operators of negative order are norm limits of operators of order `-∞`

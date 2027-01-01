@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Probability.GaussianMarkov.Whittle.Basic
 public import TauCeti.Probability.RandomField.Matern.Spectral
-public import TauCeti.Probability.RandomField.Spectral.Measure
+import TauCeti.Probability.RandomField.Spectral.Measure
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+public import TauCeti.Probability.RandomField.MeanSquareContinuity
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stationary solutions of Whittle's equation are Matérn fields

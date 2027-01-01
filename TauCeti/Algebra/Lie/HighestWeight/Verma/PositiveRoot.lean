@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Verma.SimpleRoot
+import TauCeti.Algebra.Lie.HighestWeight.Verma.SimpleRoot
 -- Non-public: the remaining imports are used only in proofs.
 import TauCeti.Algebra.Lie.HighestWeight.Integrability
 import TauCeti.Algebra.Lie.Submodule.LocallyFinite
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
+public import TauCeti.Algebra.Lie.HighestWeight.Verma
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.RingTheory.Finiteness.Nilpotent
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Verma's theorem for integral weights

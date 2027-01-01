@@ -11,6 +11,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Slice
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Local sections through regular points

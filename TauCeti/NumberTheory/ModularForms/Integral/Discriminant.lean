@@ -13,6 +13,9 @@ import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.NumberTheory.ModularForms.QExpansion.MulDiscriminant
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Integral forms and division by the discriminant

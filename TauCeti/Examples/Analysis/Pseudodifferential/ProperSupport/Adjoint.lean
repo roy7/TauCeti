@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.ProperSupport.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Frequency.Basic
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
-public import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+import TauCeti.Analysis.Pseudodifferential.Symbol.Differential
+import TauCeti.Analysis.Pseudodifferential.Symbol.Frequency.Basic
+import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.Topology.ContinuousMap.Compact
 public import TauCeti.Analysis.Pseudodifferential.Kernel

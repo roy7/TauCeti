@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Polynomial.Degree.Lemmas
 public import TauCeti.AlgebraicGeometry.Sites.Big.Frobenius
+public import TauCeti.AlgebraicGeometry.Frobenius.Basic
 
 /-!
 # Example: the Frobenius of `𝔾_a` over `𝔽_p` is not linear

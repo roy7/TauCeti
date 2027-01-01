@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Algebra.Unitization
 public import TauCeti.RingTheory.Almost.Algebra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The unitisation `B_!!` of an almost algebra

@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Weak homotopy equivalences out of disjoint unions over path components

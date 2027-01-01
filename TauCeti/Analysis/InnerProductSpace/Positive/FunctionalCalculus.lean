@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
-public import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.Matrix.Exponential.Log
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.ContDiff.Comp
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth functional calculus for positive operators in finite dimension

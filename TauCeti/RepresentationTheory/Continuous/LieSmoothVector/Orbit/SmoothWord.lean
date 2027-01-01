@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Action
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Action
 import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Seminorm
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of translated derived words

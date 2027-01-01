@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Map
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.PrincipalParts
-public import TauCeti.Topology.Sheaves.Cech.Flasque
+import TauCeti.Topology.Sheaves.Cech.Flasque
 public import Mathlib.Topology.Sheaves.LocallySurjective
 import Mathlib.Topology.Sheaves.SheafOfFunctions
 

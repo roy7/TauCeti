@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Flip
+import TauCeti.LinearAlgebra.RootSystem.Flip
+public import Mathlib.LinearAlgebra.RootSystem.Hom
 
 /-!
 # The coordinate root datum is self-dual

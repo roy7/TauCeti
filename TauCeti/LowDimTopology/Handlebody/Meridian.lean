@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
-public import TauCeti.LowDimTopology.Handlebody.FirstHomology
+import TauCeti.LowDimTopology.Handlebody.FirstHomology
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Basic
@@ -16,6 +16,9 @@ import Mathlib.Analysis.Convex.Contractible
 import TauCeti.AlgebraicTopology.Singular.Circle
 import TauCeti.AlgebraicTopology.Singular.Contractible
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.LowDimTopology.Handlebody.HomotopyType
+public import TauCeti.LowDimTopology.Handlebody.Basic
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # The meridians of a handlebody

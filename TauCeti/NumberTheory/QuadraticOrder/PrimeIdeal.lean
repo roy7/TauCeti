@@ -9,8 +9,8 @@ public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.Data.ZMod.QuotientRing
 public import Mathlib.RingTheory.Ideal.Operations
-public import TauCeti.NumberTheory.QuadraticOrder.CyclicQuotient
-public import TauCeti.NumberTheory.QuadraticOrder.Reduction
+import TauCeti.NumberTheory.QuadraticOrder.CyclicQuotient
+import TauCeti.NumberTheory.QuadraticOrder.Reduction
 import Mathlib.Tactic.LinearCombination
 
 /-!

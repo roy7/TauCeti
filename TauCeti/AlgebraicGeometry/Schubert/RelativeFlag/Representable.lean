@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Classified
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Product
 public import TauCeti.CategoryTheory.Limits.Shapes.FunctorToTypes
 import TauCeti.CategoryTheory.Subfunctor.Representable
+import TauCeti.CategoryTheory.Subobject.Basic
 
 /-!
 # The flag functor and its representability

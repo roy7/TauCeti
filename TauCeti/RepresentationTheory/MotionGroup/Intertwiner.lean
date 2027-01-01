@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.MotionGroup.Translation
+import TauCeti.RepresentationTheory.MotionGroup.Translation
 import TauCeti.Analysis.Fourier.Monomial
 import TauCeti.Analysis.Fourier.Translation
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+public import TauCeti.RepresentationTheory.MotionGroup.Realization
+public import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # Intertwiners between the circle models

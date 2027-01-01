@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Dual
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # Transference to a subspace containing an additive subgroup

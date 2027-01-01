@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.RepresentationTheory.Smooth.Averaging.BaseChange
+import TauCeti.RepresentationTheory.Smooth.Averaging.BaseChange
 public import TauCeti.RepresentationTheory.Smooth.CoefficientChange
 public import TauCeti.RepresentationTheory.Smooth.Invariants
+public import TauCeti.RepresentationTheory.Smooth.Averaging
 
 /-!
 # Natural scalar extension of subgroup invariants

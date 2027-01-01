@@ -13,7 +13,7 @@ public import Mathlib.Algebra.Ring.ULift
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 public import Mathlib.CategoryTheory.Sites.LeftExact
 public import Mathlib.Topology.Sheaves.Abelian
-public import TauCeti.CategoryTheory.Sites.CoefficientEquivalence
+import TauCeti.CategoryTheory.Sites.CoefficientEquivalence
 
 /-!
 # Large-universe sheaves of modules over a small ring

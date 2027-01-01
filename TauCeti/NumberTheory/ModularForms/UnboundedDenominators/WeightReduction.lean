@@ -13,6 +13,9 @@ import TauCeti.NumberTheory.ModularForms.DedekindEta.QExpansion
 import TauCeti.NumberTheory.ModularForms.DedekindEta.WeakForm
 import TauCeti.NumberTheory.ModularForms.ModularLambda.WeakForm
 import TauCeti.RingTheory.PowerSeries.Trunc
+import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Integral reduction to weight zero

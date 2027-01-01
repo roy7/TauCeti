@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CartanThreeForm
+import TauCeti.Geometry.Lie.CartanThreeForm
 public import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary.Block
 public import TauCeti.RepresentationTheory.SU2.LieGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the root homomorphism `SU(2) → SU(3)` of the root `ε₁ - ε₂`

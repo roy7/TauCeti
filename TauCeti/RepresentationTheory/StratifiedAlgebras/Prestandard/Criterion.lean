@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Ext
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Adapted
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Ext
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Adapted
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The adapted projective flag criterion

@@ -10,6 +10,9 @@ import TauCeti.Geometry.Manifold.PartitionOfUnity.MVFDeriv
 public import TauCeti.Geometry.Manifold.Boundary.TangentSpace
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Geometry.Manifold.MFDeriv.Slice
+import TauCeti.Geometry.Manifold.Boundary.SmoothMap
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary defining functions

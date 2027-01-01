@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.PDE.EnergyForm.Measurability
 import TauCeti.Analysis.Sobolev.W1p.Exponent
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The weak equation of a cutoff

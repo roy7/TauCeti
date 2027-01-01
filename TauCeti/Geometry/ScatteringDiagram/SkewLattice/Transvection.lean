@@ -7,6 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Transvection.Basic
 public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Transvections of a skew lattice datum

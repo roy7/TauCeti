@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Block
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Vertex blocks of multigraphs

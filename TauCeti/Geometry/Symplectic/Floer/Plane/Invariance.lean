@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Geometry.Symplectic.ExistsCompatible
-import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
 
 /-!
 # The index of a PSS plane does not depend on the data over the disc

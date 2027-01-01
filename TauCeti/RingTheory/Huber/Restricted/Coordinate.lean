@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Restricted.TateAlgebra
+import TauCeti.RingTheory.Huber.Restricted.TateAlgebra
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
 import TauCeti.Algebra.Squarefree
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.CoordinateIdeal
+public import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coordinate products in the completed Tate algebra

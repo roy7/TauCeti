@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Adjugate
 import Mathlib.LinearAlgebra.Matrix.Block
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Graded
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Remainder
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The determinant of the Taylor matrix

@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import TauCeti.AlgebraicTopology.FundamentalGroup.RepresentationAction
-public import TauCeti.AlgebraicTopology.UniversalCover.Torus.OuterAction
-public import TauCeti.GroupTheory.GroupAction.ConjugacyClassHom
+import TauCeti.AlgebraicTopology.UniversalCover.Torus.OuterAction
+import TauCeti.GroupTheory.GroupAction.ConjugacyClassHom
+public import TauCeti.Topology.Circle.MatrixAction
+public import TauCeti.AlgebraicTopology.UniversalCover.Torus.FundamentalGroup
+public import TauCeti.NumberTheory.Modular.Relations
 
 /-!
 # Linear homeomorphisms of the torus acting on characters of its fundamental group

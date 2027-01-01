@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.RelativeIndex
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.RelativeIndex
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Centralizer
 import TauCeti.Algebra.Ring.Card

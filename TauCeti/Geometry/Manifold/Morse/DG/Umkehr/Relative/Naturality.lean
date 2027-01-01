@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftedConjugate
-public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Pullback.Naturality
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftedConjugate
+import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Pullback.Naturality
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Naturality and invariance of the Umkehr maps of sublevel pairs

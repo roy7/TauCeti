@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Topology.Homotopy.Equiv
 public import TauCeti.Topology.CWComplex.Classical.Disk
-public import TauCeti.Topology.CWComplex.Classical.Image
-public import TauCeti.Topology.CWComplex.Classical.Trans
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.Trans
 import TauCeti.Topology.CWComplex.Classical.Sphere.CellularApproximation
 import TauCeti.Topology.Homotopy.Extension.Pushout
 

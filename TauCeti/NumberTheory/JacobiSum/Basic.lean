@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.JacobiSum.Basic
-public import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Jacobi sums: transport, shifts and scaling

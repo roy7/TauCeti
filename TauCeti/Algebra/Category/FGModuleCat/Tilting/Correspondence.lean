@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Perpendicular
+import TauCeti.Algebra.Category.FGModuleCat.Tilting.Perpendicular
 import TauCeti.Algebra.Category.FGModuleCat.Approximation.AdditiveClosure
 import TauCeti.Algebra.Category.FGModuleCat.Approximation.Tilting
 import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Injective
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.CategoryTheory.Exact.ExtOrthogonal.AdditiveClosure
 import TauCeti.RingTheory.Artinian.Subalgebra
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.OrthogonalDimension
+public import TauCeti.Algebra.Category.FGModuleCat.Tilting.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.ExtOrthogonal
+public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
 
 /-!
 # The bounded Auslander–Reiten correspondence

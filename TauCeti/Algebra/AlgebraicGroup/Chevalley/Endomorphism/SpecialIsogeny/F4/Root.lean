@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Speci
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.CharacterMap
 import TauCeti.Algebra.CharP.Two
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.Weyl.SpecialMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The exceptional isogeny on all root subgroups of F₄

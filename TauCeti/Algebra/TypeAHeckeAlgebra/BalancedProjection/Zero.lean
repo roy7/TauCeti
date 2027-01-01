@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.BalancedProjection.Basic
-public import TauCeti.Algebra.Star.Projection.Commute
+import TauCeti.Algebra.Star.Projection.Commute
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Star.StarProjection
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Balanced projections at the endpoint `τ = 0`

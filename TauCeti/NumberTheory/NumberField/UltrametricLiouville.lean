@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.NumberTheory.NumberField.House
+import TauCeti.NumberTheory.NumberField.House
 
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import Mathlib.Analysis.Normed.Ring.Ultra
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Norm
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import Mathlib.NumberTheory.NumberField.House
 
 /-!
 # Liouville's inequality at an ultrametric place

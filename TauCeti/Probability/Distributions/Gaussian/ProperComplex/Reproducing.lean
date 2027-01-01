@@ -11,6 +11,9 @@ import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 import TauCeti.Analysis.SpecialFunctions.Gaussian.HolomorphicReproducing
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Product
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reproducing formula for standard complex Gaussian vectors

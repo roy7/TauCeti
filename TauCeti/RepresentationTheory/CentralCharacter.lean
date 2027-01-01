@@ -11,6 +11,7 @@ import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.ScalarAction
 import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
 
 /-!
 # The central character of a representation with scalar endomorphisms

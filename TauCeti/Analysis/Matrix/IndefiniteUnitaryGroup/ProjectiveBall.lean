@@ -8,13 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Projectivization.Action
 public import TauCeti.Algebra.Group.Pi.Sum
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Ball
-public import TauCeti.Data.Fin.Sum
+import TauCeti.Data.Fin.Sum
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Form
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
+import TauCeti.Topology.Algebra.Projectivization
 import TauCeti.Analysis.Normed.Lp.PiLp.Topology
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # The projective model of the complex ball

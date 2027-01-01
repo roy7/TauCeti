@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.FiberBundle.GapTrivialization
 public import Mathlib.Topology.VectorBundle.Basic
+import TauCeti.Topology.PartitionOfUnity.Basic
 
 /-!
 # Countable locally finite trivializing families of vector bundles

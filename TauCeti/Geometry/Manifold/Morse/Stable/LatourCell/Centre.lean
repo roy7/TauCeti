@@ -5,13 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.HalfBall
-public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Collar
-public import TauCeti.Geometry.Manifold.Morse.Gluing.EntranceGraph
+import TauCeti.Geometry.Manifold.Boundary.Collar.HalfBall
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Collar
+import TauCeti.Geometry.Manifold.Morse.Gluing.EntranceGraph
 import TauCeti.Data.Set.Function
 import TauCeti.Order.Interval.Set.Basic
 import TauCeti.Topology.Order.OrderClosed
 import TauCeti.Topology.Separation.InvFunOn
+import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Face
+public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Basic
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Passage
+import TauCeti.Geometry.Manifold.Morse.Stable.Gluing
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local collars of the Latour cells at half-trajectories stopping at a critical point

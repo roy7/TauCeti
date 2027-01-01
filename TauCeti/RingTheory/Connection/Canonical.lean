@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Connection.Integrable.Basic
+import TauCeti.RingTheory.Connection.Integrable.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+public import TauCeti.RingTheory.Connection.DeRham
+public import TauCeti.RingTheory.Connection.Flat
 
 /-!
 # The canonical connection on an extended module

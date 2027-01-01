@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import TauCeti.Probability.RandomSums.Norm.Orthogonal
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.Probability.RandomSums.Norm.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Coordinate functionals on finite supremum spaces

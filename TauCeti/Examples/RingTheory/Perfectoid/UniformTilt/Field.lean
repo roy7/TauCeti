@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.Basic
-public import TauCeti.RingTheory.Perfectoid.Padic
-public import TauCeti.RingTheory.Perfectoid.UniformTilt.Field
+import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.UniformTilt.Field
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the tilt of a perfectoid field

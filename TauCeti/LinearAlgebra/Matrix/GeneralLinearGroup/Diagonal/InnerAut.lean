@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import Mathlib.Data.Set.Finite.Basic
+public import Mathlib.LinearAlgebra.Matrix.IsDiag
 
 /-!
 # Diagonal conjugations of matrix algebras

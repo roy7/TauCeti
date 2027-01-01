@@ -20,6 +20,8 @@ import TauCeti.Probability.Process.Indistinguishable
 import TauCeti.Probability.Process.MonotoneAE
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.Instances.NNReal.UniformGrid
+import TauCeti.Probability.BrownianMotion.Integral.Energy.Localization
+import TauCeti.Order.Fin.Clamp
 
 /-!
 # The quadratic variation of an Itô integral

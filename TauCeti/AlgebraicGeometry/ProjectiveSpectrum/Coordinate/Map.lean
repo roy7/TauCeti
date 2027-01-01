@@ -5,7 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
+public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Graded changes of global projective coordinates

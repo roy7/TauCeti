@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
-public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Interior
+import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Interior
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Section
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
+import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Deformation
 import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Relative
 import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Compact

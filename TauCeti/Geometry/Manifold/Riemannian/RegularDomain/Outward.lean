@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.RegularValue
-public import TauCeti.Geometry.Manifold.Riemannian.InwardUnitNormal
+import TauCeti.Geometry.Manifold.RegularValue.Scalar.Outward
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.RegularValue
+import TauCeti.Geometry.Manifold.Riemannian.InwardUnitNormal
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.OutwardUnitNormal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gradient represents the co-orientation of regular faces

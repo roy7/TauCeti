@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Lie.Adjoint.Basic
 public import TauCeti.Geometry.Lie.LeftInvariantForm
-public import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # The left and right Maurer–Cartan forms of a Lie group

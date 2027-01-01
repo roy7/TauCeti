@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Dilation
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Dilation
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Scalar
 
 /-!
 # Compact chart seminorms of quadratics and exponentials on `ℝ`

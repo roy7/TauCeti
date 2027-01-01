@@ -8,13 +8,18 @@ module
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import Mathlib.Geometry.Manifold.Submersion
 public import TauCeti.Algebra.Module.ZLattice.Family.Fiber
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.RegularValue
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # The manifold structure of a family of tori

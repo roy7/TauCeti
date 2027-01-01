@@ -9,12 +9,15 @@ public import Mathlib.RingTheory.Length
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
 public import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.PathAlgebra
+import TauCeti.RepresentationTheory.Quiver.Kronecker.PathAlgebra
 import TauCeti.Algebra.Category.FGModuleCat.HaradaSai
 import TauCeti.Algebra.Category.FGModuleCat.InfiniteRadical
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
 import TauCeti.RepresentationTheory.Quiver.FiniteRepType.PathAlgebra
 import TauCeti.RepresentationTheory.Quiver.Kronecker.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Unbounded length and infinite radical for Kronecker algebras

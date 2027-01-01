@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.SmoothMap
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sum
+import TauCeti.Geometry.Manifold.Boundary.SmoothMap
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sum
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary of a disjoint union

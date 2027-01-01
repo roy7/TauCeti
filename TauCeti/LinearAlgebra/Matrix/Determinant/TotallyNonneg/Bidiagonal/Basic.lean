@@ -7,12 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Transvection
 public import TauCeti.LinearAlgebra.Matrix.CornerBlockSucc
-public import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
+import TauCeti.LinearAlgebra.Matrix.Determinant.TotallyNonneg.Basic
 public import TauCeti.LinearAlgebra.Matrix.LDU
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Fin.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
+public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg
 
 /-!
 # Products of elementary bidiagonal matrices

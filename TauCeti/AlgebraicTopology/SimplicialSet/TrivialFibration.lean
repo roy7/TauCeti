@@ -9,11 +9,17 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
 public import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.PullbackObjObj
 public import Mathlib.CategoryTheory.Monoidal.Closed.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
-public import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.Op
-public import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.PushoutProduct
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Basic
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
+public import Mathlib.AlgebraicTopology.SimplicialSet.PiZero
+public import Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes
 
 /-!
 # Trivial fibrations of simplicial sets are shrinkable

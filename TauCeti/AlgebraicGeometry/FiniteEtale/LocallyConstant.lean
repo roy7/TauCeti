@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Field.Lemmas
-public import TauCeti.AlgebraicGeometry.FiniteEtale.GroupScheme
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.AlgebraicGeometry.FiniteEtale.GroupScheme
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
 public import TauCeti.Topology.Algebra.Ring.ConvergentFunction
 import TauCeti.AlgebraicGeometry.FiniteEtale.Henselian
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.Limits.GrpObj
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
 import TauCeti.RingTheory.Henselian.ConvergentFunction
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Finite étale group schemes are locally constant in the analytic topology

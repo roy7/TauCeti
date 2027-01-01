@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Finite sums of independent gamma variables

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.SMul
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.LinearAlgebra.Span.UnitsSMul
+import TauCeti.LinearAlgebra.Span.UnitsSMul
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.Semilinear
 

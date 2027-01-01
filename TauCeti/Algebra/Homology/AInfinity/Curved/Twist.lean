@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.AInfinity.Algebra.MaurerCartan.Twist
 public import TauCeti.Algebra.Homology.AInfinity.Curved.Bar
 public import TauCeti.Algebra.Homology.AInfinity.Curved.DG
 public import TauCeti.Algebra.Homology.Curved.Algebra.ConnectionChange.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.OddSquare
 
 /-!
 # Deforming a curved `A∞` algebra by an element of degree one

@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Dynamic parabolics under closed immersions

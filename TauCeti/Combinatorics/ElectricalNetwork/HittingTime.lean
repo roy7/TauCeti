@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
-public import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Combinatorics.ElectricalNetwork.ResistanceMetric
+public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The hitting time identity

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Map
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.MaximalProPExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Map
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.MaximalProPExtension
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 
 /-!
 # Presentations of maximal pro-`p` Galois groups along finite extensions

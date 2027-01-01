@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.ForgetGrading
 import TauCeti.Algebra.CharP.NegOnePow
 import TauCeti.LinearAlgebra.Multilinear.Flip
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer gradings of ungraded `A∞` modules in characteristic two

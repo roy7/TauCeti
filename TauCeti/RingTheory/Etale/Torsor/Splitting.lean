@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.ConstantRank
-public import TauCeti.RingTheory.Etale.Torsor.Frame
+import TauCeti.RingTheory.Etale.FiniteEtaleSplit.ConstantRank
+import TauCeti.RingTheory.Etale.Torsor.Frame
 
 import Mathlib.Algebra.Algebra.Shrink
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Finiteness.Prod
 import Mathlib.RingTheory.Finiteness.Small
+public import TauCeti.RingTheory.Etale.Torsor.Basic
+public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
 
 /-!
 # Splitting a finite étale algebra by a finite étale torsor

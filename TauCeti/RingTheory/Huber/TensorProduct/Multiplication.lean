@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Huber.QuotientMapping
 public import TauCeti.RingTheory.Huber.TensorProduct.Pair
+import TauCeti.Topology.Algebra.Ring.Ideal
 
 /-!
 # The multiplication morphism of a completed tensor square of Huber pairs

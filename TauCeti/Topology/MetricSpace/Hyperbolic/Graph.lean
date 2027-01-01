@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Metric
+import TauCeti.Combinatorics.SimpleGraph.Metric
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Basic
+import TauCeti.Topology.MetricSpace.GromovProduct
 
 /-!
 # Slim triangles in graphs

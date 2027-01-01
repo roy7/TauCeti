@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
+import TauCeti.Analysis.Normed.Algebra.Spectrum
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Spectral projections of self-adjoint Fredholm operators

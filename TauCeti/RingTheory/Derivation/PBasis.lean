@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Frobenius.PBasis
-public import TauCeti.RingTheory.Derivation.Frobenius.Basic
+import TauCeti.RingTheory.Derivation.Frobenius.Basic
 import TauCeti.Data.Fin.Basic
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # Derivations and `p`-bases

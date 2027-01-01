@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Equivariance
-public import TauCeti.GroupTheory.Subgroup.NormalizedJoin
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Equivariance
+import TauCeti.GroupTheory.Subgroup.NormalizedJoin
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Comparison
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Extending elementary Chevalley comparisons by the actual torus

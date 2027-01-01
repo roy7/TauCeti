@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Fourier.STFT.Weyl.Kernel
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Basic
 import TauCeti.Analysis.InnerProductSpace.L2.Star
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weyl quantization and Hilbert–Schmidt Plancherel

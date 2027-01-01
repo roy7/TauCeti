@@ -9,6 +9,9 @@ public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification
 public import TauCeti.LinearAlgebra.LinearPMap.Conj
 public import TauCeti.MeasureTheory.Function.Lp.Complexification
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+public import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complexification of partially defined operators on Lebesgue spaces

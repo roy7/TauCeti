@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HalfIntegral.MulModularForm
+import TauCeti.NumberTheory.ModularForms.HalfIntegral.MulModularForm
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.LevelFour
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.Fricke
 public import TauCeti.NumberTheory.ModularForms.HalfIntegral.SturmBound
@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.ModularForms.HalfIntegral.CuspForm.Criterion
 import TauCeti.NumberTheory.ModularForms.HalfIntegral.Product
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
 import Mathlib.LinearAlgebra.Matrix.Block
+public import TauCeti.NumberTheory.ModularForms.HalfIntegral.DiamondOperators
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Forms of half-integral weight on `Γ₀(4)`: Cohen's basis and the cusp forms

@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Schwartz
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
+import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Schwartz
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Distribution.SchwartzSpace.Lp
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.SmoothMultiplication
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Cutoff
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The `W^{k,p}` norm of smooth sections through cut-off chart readings

@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
-public import TauCeti.Analysis.PDE.FundamentalSolution.Sobolev
+import TauCeti.Analysis.PDE.FundamentalSolution.Sobolev
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import Mathlib.Analysis.Convolution
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 /-!
 # The planar Newtonian potential of `Lᵖ` data lies in `W^{2,p}_loc`

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Finite.Basic
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 public import TauCeti.Algebra.AlgebraicGroup.Frobenius.FiniteField
 public import TauCeti.AlgebraicGeometry.Frobenius.GroupScheme
 import TauCeti.AlgebraicGeometry.RationalPoint.FixedField
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Frobenius on field-valued points

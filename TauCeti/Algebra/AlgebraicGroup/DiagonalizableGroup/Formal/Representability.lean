@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Category.Grp.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Formal.Basic
 public import TauCeti.RingTheory.Deformation.Completion
 import Mathlib.RingTheory.FiniteType
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The formal diagonalizable group and its representing algebra

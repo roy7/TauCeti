@@ -15,6 +15,11 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.Moser.Surface
+import TauCeti.Geometry.Manifold.DifferentialForm.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Area forms on tori and flat tori of the same area

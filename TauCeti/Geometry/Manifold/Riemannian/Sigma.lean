@@ -6,9 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Sigma
+public import TauCeti.Geometry.Manifold.Instances.Sigma
 
 /-!
 # Riemannian metrics on disjoint unions

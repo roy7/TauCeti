@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LinearMultistep.Order
+import TauCeti.Analysis.ODE.LinearMultistep.Order
 public import TauCeti.Analysis.ODE.LinearMultistep.ZeroStability
 import TauCeti.Algebra.Polynomial.Homogenize.Substitution
 import TauCeti.Algebra.Polynomial.RealClosed.Complex
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.Analysis.SpecialFunctions.Artanh.Series
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Dahlquist's first barrier

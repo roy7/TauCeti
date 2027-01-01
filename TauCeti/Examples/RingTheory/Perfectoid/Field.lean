@@ -8,6 +8,7 @@ module
 import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.NumberTheory.Padics.FermatLittle
 import TauCeti.RingTheory.Perfectoid.Padic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for perfectoid fields

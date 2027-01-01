@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.WithMap.Stack
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The objects of a quotient stack as torsors

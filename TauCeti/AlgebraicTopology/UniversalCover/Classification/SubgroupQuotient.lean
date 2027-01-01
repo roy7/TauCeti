@@ -7,6 +7,7 @@ module
 
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Quotients of the universal cover by subgroups

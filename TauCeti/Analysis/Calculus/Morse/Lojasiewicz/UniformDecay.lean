@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Lojasiewicz
+import TauCeti.Analysis.Calculus.Morse.Lojasiewicz
 public import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Analysis.Calculus.Lojasiewicz
 import TauCeti.Analysis.Calculus.Morse.Linearization
 import TauCeti.Analysis.ODE.Gronwall
 import TauCeti.Topology.Algebra.Order.Field
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Analysis.Calculus.Morse.GradientFlow
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # A uniform rate of exponential convergence near a compact critical set

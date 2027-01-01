@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Center
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.TensorPowInt
+import TauCeti.LinearAlgebra.Trace.Basic
 
 /-!
 # Generalized Frobenius–Schur indicators for all integers

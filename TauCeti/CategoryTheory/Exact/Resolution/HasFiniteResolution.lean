@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Exact.Resolution.Basic
 public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Projective
 

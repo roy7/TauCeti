@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Broken
-public import TauCeti.Topology.PathSpace.Moore.Sampling
+import TauCeti.Topology.PathSpace.Moore.Sampling
 import TauCeti.Topology.Algebra.Monoid
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Sliding the sampled vertices along a broken geodesic

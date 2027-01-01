@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Point
+import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Point
 import TauCeti.MeasureTheory.Function.Lp.Complete
 import TauCeti.MeasureTheory.OptimalTransport.Chain
 import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Size
+public import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Space
+import TauCeti.MeasureTheory.OptimalTransport.GromovWasserstein.Attainment
 
 /-!
 # Common-parametrization convergence and completeness of the Gromov–Wasserstein space

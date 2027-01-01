@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovSeries.BaseChange
-public import TauCeti.RingTheory.NovikovSeries.Functoriality
-public import TauCeti.RingTheory.NovikovSeries.Multiplication
+import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.RingTheory.NovikovSeries.Multiplication
 public import Mathlib.Algebra.Algebra.Bilinear
 public import Mathlib.Algebra.BigOperators.GroupWithZero.Action
 public import Mathlib.LinearAlgebra.BilinearMap

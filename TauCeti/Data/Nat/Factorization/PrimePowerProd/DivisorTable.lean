@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Factorization.GcdSplit
+import TauCeti.Data.Nat.Factorization.GcdSplit
 public import TauCeti.Data.Nat.Factorization.PrimePowerProd.Basic
 public import Mathlib.Data.Finset.NatDivisors
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
+import TauCeti.Data.Nat.Factorization.Basic
 
 /-!
 # The divisor multiplication table of a prime-power-multiplicative family

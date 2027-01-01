@@ -8,7 +8,7 @@ module
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Basic
-public import TauCeti.Algebra.Lie.SpecialLinear.Character
+import TauCeti.Algebra.Lie.SpecialLinear.Character
 public import TauCeti.Algebra.Lie.SpecialLinear.Root.Base
 
 /-!

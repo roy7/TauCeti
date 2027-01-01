@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.NegativeHypergeometric.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.NegativeHypergeometric.Cdf
+import TauCeti.Probability.Quantile.Discrete
+public import TauCeti.Probability.Distributions.NegativeHypergeometric.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of negative hypergeometric laws

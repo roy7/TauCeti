@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Geometric.Component
+import TauCeti.GroupTheory.Coxeter.Geometric.Component
 
 /-!
 # The canonical form over the components of the Coxeter graph in small cases

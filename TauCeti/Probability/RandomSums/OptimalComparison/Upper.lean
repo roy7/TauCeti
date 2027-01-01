@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Norm.SupremumComparison
+import TauCeti.Probability.RandomSums.Norm.SupremumComparison
 public import TauCeti.Probability.RandomSums.Symmetry
 import TauCeti.Analysis.Normed.Module.RademacherSum.ComplexSignHull
 import TauCeti.Probability.RandomSums.Norm.EssentialSupremum
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Necessary upper multipliers for circular coefficients versus signs

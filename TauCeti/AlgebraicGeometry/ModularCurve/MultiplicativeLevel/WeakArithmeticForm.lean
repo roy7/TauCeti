@@ -9,8 +9,10 @@ public import Mathlib.Algebra.Category.CommAlgCat.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Weight
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Weierstrass
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.HopfAlgebroid
+public import Mathlib.RingTheory.LaurentSeries
+public import TauCeti.RingTheory.HahnSeries.Map
 
 /-!
 # Weak arithmetic modular forms on `Γ₁(N)`

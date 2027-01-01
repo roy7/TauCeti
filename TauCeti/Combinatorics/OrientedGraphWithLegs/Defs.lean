@@ -8,8 +8,9 @@ module
 public import Mathlib.Basic.Finite.Defs
 public import Mathlib.Data.Set.Operations
 public import Mathlib.Order.Filter.TendstoCofinite
-public import TauCeti.Combinatorics.Graph.OfEndpoints
+import TauCeti.Combinatorics.Graph.OfEndpoints
 import Mathlib.Data.Set.Finite.Lattice
+public import Mathlib.Combinatorics.Graph.Basic
 
 /-!
 # Oriented graphs with legs

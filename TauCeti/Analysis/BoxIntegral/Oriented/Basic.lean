@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoxIntegral.Basic
+import TauCeti.Analysis.BoxIntegral.Basic
 public import TauCeti.Analysis.BoxIntegral.IntervalIntegral
-public import TauCeti.Analysis.BoxIntegral.HenstockPartition
+import TauCeti.Analysis.BoxIntegral.HenstockPartition
 public import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Analysis.Normed.Module.Completion
 

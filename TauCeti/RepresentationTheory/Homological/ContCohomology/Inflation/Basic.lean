@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
 public import TauCeti.Topology.Algebra.Group.Basic
 public import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
 import TauCeti.Topology.Algebra.Group.Quotient.Section
+public import TauCeti.Topology.Algebra.GroupAction.FixedPoints
 
 /-!
 # Inflation and the inflation-restriction sequence

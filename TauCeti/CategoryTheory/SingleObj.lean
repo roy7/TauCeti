@@ -9,7 +9,8 @@ public import Mathlib.Algebra.BigOperators.Group.List.Basic
 public import Mathlib.CategoryTheory.EssentialImage
 public import Mathlib.CategoryTheory.EssentiallySmall
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Functor.OfSequence
+public import Mathlib.CategoryTheory.Functor.OfSequence
 
 /-!
 # One-object categories of opposite monoids

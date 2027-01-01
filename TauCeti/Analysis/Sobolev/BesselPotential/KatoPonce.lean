@@ -14,6 +14,8 @@ import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Commutator
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Endpoint
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Product
 import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Paraproduct.Basic
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.FourierMultiplier
 
 /-!
 # The Kato–Ponce commutator estimate

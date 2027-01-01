@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.OrderQuotient.Arc
-public import TauCeti.Algebra.Lie.Current.Vacuum.Center
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Symbol
+import TauCeti.Algebra.Lie.Current.Vacuum.Center
+import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Symbol
 public import TauCeti.RingTheory.DifferentialPolynomial.Basic
+public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
+public import TauCeti.Algebra.Vertex.Center
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symbol
 
 /-!
 # Symbols of states of the vacuum module and the center of the affine vertex algebra

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Edge
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cpow
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # The Schwarz--Christoffel integrand at a prevertex

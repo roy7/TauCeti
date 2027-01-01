@@ -7,10 +7,14 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.IdentDistribIndep
-public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Probability.IdentDistrib.Dual
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+import TauCeti.Probability.IdentDistrib.Dual
 public import TauCeti.Probability.IndependentSeries.PartialSum
 import TauCeti.Probability.Independence.Sign
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
 
 /-!
 # Reflected limits of independent symmetric series

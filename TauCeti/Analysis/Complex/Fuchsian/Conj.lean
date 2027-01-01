@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Descent
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.Complex.Fuchsian.Descent
+import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Analysis.Complex.Fuchsian.CoarseQuotient
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
+public import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # Coarse quotients of conjugate Fuchsian groups

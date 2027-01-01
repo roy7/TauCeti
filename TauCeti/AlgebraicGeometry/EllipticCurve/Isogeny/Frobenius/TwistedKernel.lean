@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Frobenius.TwistedKernel
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Trace
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Trace
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
 import TauCeti.Algebra.CharP.Lemmas
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Torsion
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The order of the twisted Frobenius kernel

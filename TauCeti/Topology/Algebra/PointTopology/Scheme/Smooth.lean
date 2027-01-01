@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 import Mathlib.Analysis.Normed.Field.Lemmas
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Basic
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 
 /-!
 # Smooth morphisms are open on field-valued points

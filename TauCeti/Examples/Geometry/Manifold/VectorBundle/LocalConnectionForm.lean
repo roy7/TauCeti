@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.ConnectionCurvature
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Connection forms on trivial bundles

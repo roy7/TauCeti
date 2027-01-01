@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.Perfectoid.PreTilt.Map
 
 import TauCeti.RingTheory.AdicCompletion.Idempotent
 import TauCeti.RingTheory.Localization.Away.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Near-zero ideals in tilts and kernel transfer to the generic fibre

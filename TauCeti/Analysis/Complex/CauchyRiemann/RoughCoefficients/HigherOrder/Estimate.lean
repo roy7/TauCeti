@@ -13,6 +13,7 @@ import TauCeti.Analysis.Sobolev.Local.Multiplication.Bound.Higher
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.Topology.Sets.Opens
+import TauCeti.Analysis.Sobolev.Local.Multiplication.Higher
 
 /-!
 # Interior estimates of every order for real Cauchy–Riemann equations

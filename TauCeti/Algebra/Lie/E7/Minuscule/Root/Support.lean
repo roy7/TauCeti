@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Integral support of the numbered E₇ root matrices

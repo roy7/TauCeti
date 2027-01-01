@@ -11,6 +11,10 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.GenericPoint
 import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Defs
 import TauCeti.Topology.Sober
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The exceptional locus of a line-bundle class

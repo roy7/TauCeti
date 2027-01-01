@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DefectBound
-public import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DefectBound
+import TauCeti.Geometry.Manifold.Riemannian.HodgeStar.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.CliffordTwoForm
 import TauCeti.Analysis.InnerProductSpace.Comass
@@ -14,6 +14,16 @@ import TauCeti.Analysis.InnerProductSpace.Covector
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.CoarseAntiSelfDual
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Bounds
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Weitzenbock
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.InnerProductSpace.Complex.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The coarse bounds for solutions of the Seiberg–Witten equations of two-forms

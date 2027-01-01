@@ -7,12 +7,15 @@ module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Cyclic
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.KleinFour
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
 public import TauCeti.LinearAlgebra.IntegralLattice.Unit
 
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import TauCeti.Algebra.AddCircle
 
 /-!
 # The checkerboard lattice and the type `Dₙ` discriminant form

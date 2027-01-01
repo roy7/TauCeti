@@ -7,8 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Dual
 public import TauCeti.RepresentationTheory.Rep.Dual
-public import TauCeti.Algebra.Module.Injective.Bidual
+import TauCeti.Algebra.Module.Injective.Bidual
 import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # Duality between invariants and coinvariants

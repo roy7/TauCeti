@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory.SingleFunctors
 public import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
+public import TauCeti.Algebra.Homology.Bifunctor.Single
 
 /-!
 # Bifunctor totalization of two stalks

@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.VectorBundle.Orientation.Basic
 public import TauCeti.Topology.VectorBundle.Subbundle
 import TauCeti.LinearAlgebra.Orientation.Basis
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Orientations read in the trivialization of a local frame

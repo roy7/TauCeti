@@ -14,6 +14,7 @@ import TauCeti.Analysis.Pseudodifferential.Sobolev
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Bounds
 import TauCeti.Analysis.SpecificLimits.DyadicSum
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Kernel
 
 /-!
 # Zygmund estimates for pseudodifferential operators with compact spatial support

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
+import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
 import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
 
 /-!
 # The energy of a perturbation supported in the zero region of a one-form

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Connection
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Connection
 public import TauCeti.Geometry.Manifold.Riemannian.Killing.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Integration by parts along a Killing field for Clifford multiplication

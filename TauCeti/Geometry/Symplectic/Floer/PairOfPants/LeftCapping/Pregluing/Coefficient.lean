@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Gluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Pregluing.InputEnd
 import TauCeti.MeasureTheory.Function.Holder
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The coefficient field on the capped surface pre-glued at its input end

@@ -14,6 +14,7 @@ import TauCeti.Algebra.Algebra.Operations
 import TauCeti.Algebra.Group.Units.Hom
 import TauCeti.LinearAlgebra.Basis.Filtration
 import TauCeti.LinearAlgebra.Dual.Lattice
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lattice `Fil⁰ (B ⊗ D)` of a filtered vector space

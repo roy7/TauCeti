@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
 import Mathlib.Algebra.BigOperators.NatAntidiagonal
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.LinearAlgebra.Multilinear.Comp.Split
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Twisted differentials of matrix modules of mapping cones of composites

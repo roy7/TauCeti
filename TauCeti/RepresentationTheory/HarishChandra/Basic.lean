@@ -8,6 +8,8 @@ module
 public import Mathlib.RepresentationTheory.FiniteIndex
 public import TauCeti.RepresentationTheory.Inflation
 import TauCeti.RepresentationTheory.Induction.Transitivity
+import TauCeti.RepresentationTheory.Induction.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Harish-Chandra induction and restriction

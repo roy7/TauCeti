@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.GroupExtension.DiscreteKernel
 public import TauCeti.Topology.Algebra.GroupExtension.TopologicalExtension
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Existence of local split charts

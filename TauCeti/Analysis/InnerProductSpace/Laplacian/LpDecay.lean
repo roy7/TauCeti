@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.MeanValueInequality
+import TauCeti.Analysis.InnerProductSpace.Laplacian.MeanValueInequality
 import TauCeti.MeasureTheory.Function.Lp.BallAverage
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.Topology.MetricSpace.Bounded
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Function.L2Space
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Decay at infinity of `Lᵖ` functions with bounded Laplacian

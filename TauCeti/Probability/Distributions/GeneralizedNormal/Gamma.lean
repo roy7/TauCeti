@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedGamma.PDF
-public import TauCeti.Probability.Distributions.GeneralizedNormal.Affine
+import TauCeti.Probability.Distributions.GeneralizedGamma.PDF
+import TauCeti.Probability.Distributions.GeneralizedNormal.Affine
 public import TauCeti.Probability.Distributions.Rademacher.Basic
+public import TauCeti.Probability.Distributions.GeneralizedGamma.Basic
+public import TauCeti.Probability.Distributions.GeneralizedNormal.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # The Rademacher–Gamma construction of a generalized normal law

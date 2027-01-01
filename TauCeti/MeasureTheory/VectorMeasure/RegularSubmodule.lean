@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Analysis.RCLike.Lemmas
 public import Mathlib.Topology.ContinuousMap.Compact
-public import TauCeti.MeasureTheory.Measure.Regular
-public import TauCeti.MeasureTheory.VectorMeasure.BoundedContinuousFunction
-public import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
-public import TauCeti.MeasureTheory.VectorMeasure.Variation.Regular
+import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.VectorMeasure.BoundedContinuousFunction
+import TauCeti.MeasureTheory.VectorMeasure.Uniqueness
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Regular
+import TauCeti.MeasureTheory.VectorMeasure.ScalarIntegral
+public import Mathlib.MeasureTheory.VectorMeasure.Integral
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The normed space of scalar measures of regular variation

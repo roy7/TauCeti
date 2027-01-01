@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.Basic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.CechClass
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Monodromy
 public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
 import TauCeti.Algebra.AddCircle
@@ -16,6 +16,12 @@ import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Descent
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.PeriodLattice
 import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Compact
 import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Naturality
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The standard symplectic torus as a cotangent lattice quotient

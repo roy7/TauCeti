@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Faithful
+import TauCeti.Algebra.TypeAHeckeAlgebra.Faithful
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Extension
 import TauCeti.Algebra.MvPolynomial.Laurent.IndependentRenaming
 import TauCeti.RingTheory.OrzechProperty
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Polynomial
+public import TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
+public import TauCeti.GroupTheory.Perm.Coxeter
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Bernstein basis of the affine Hecke operators, with coefficients on the right

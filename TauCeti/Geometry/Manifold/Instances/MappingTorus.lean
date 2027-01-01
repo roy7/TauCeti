@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Flow
-public import TauCeti.Dynamics.Flow.Diffeomorph
-public import TauCeti.Geometry.Diffeomorphism.Action
+import TauCeti.Dynamics.Flow.Diffeomorph
+import TauCeti.Geometry.Diffeomorphism.Action
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Manifold.Quotient.Descent
+import TauCeti.Geometry.Manifold.Quotient.Descent
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 public import TauCeti.Topology.MappingTorus.Basic
 import TauCeti.Topology.MappingTorus.LocalProduct
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The smooth mapping torus of a diffeomorphism

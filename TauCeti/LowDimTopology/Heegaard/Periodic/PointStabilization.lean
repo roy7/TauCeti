@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dimension.Localization
 import Mathlib.LinearAlgebra.Dimension.Torsion.Finite
 import TauCeti.Algebra.Group.AddSubgroup.ToIntSubmodule
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # When the point-stabilization domains span the periodic domains

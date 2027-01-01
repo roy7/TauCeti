@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.CircleMethod.Arcs
-public import TauCeti.NumberTheory.CircleMethod.MajorArc
+import TauCeti.NumberTheory.CircleMethod.MajorArc
 public import TauCeti.NumberTheory.CircleMethod.SingularSeries
 public import TauCeti.NumberTheory.CircleMethod.ThreePrimeCount
 import TauCeti.Analysis.Normed.Ring.Basic
@@ -15,6 +15,7 @@ import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.NumberTheory.Chebyshev.Basic
 import TauCeti.NumberTheory.CircleMethod.CubicMoment
 import TauCeti.NumberTheory.CircleMethod.SingularIntegral
+public import TauCeti.NumberTheory.Chebyshev.SiegelWalfisz
 
 /-!
 # The asymptotic formula for the weighted number of representations by three primes

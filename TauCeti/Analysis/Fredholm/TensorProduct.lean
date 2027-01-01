@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.TensorProduct
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.FiniteRange
+import TauCeti.LinearAlgebra.TensorProduct.FiniteRange
 
 /-!
 # Tensoring a Fredholm operator with a finite-dimensional space

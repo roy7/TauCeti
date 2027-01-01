@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.LinearMap.Polynomial
-public import TauCeti.RingTheory.Semisimple.Charpoly
+import TauCeti.RingTheory.Semisimple.Charpoly
 import TauCeti.Algebra.Algebra.Tower
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Determinant polynomials classify semisimple modules

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.Hurewicz
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Compression.Relative
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
+import TauCeti.AlgebraicTopology.Singular.Cubical.Compression.Relative
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
 
 /-!
 # Surjectivity of the relative Hurewicz map, and the isomorphism for highly connected spaces

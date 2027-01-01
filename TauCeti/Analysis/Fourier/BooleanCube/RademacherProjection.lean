@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
-public import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.Data.ZMod.IntUnitsPower
 
 /-!
 # The vector-valued Rademacher projection

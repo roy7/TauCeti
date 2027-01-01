@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar.Torsion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The self-dual character and the semicharacter take roots of unity as values

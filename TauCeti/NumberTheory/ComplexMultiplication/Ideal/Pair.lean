@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Subgroup.ZPowers
+import TauCeti.Algebra.Group.Subgroup.ZPowers
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.ArrowEnd
 public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Endomorphism
 public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Homothety
 public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Isogeny
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Kernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Fiber
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Isogeny diagrams of CM ideals

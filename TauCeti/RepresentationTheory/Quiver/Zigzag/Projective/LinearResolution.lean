@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.Algebra.Category.GradedModuleCat.Resolution
-public import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.Algebra.Category.GradedModuleCat.Resolution
+import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
+import TauCeti.LinearAlgebra.Exact
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.CartanMap
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Radical
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Linear resolutions over a zigzag algebra

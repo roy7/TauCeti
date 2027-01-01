@@ -5,13 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.Poisson.NormDerivative
+import TauCeti.Analysis.Complex.Poisson.NormDerivative
 import TauCeti.Analysis.Complex.Poisson.MarkovForm
 import TauCeti.Analysis.Complex.Poisson.Regularity
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
+import TauCeti.Analysis.Complex.Poisson.Generator
+import TauCeti.Analysis.Complex.Poisson.Fourier
+public import TauCeti.Analysis.Complex.Poisson.Dilation
 
 /-!
 # Entropy and Fourier energy along the Poisson semigroup

@@ -8,9 +8,10 @@ module
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 public import Mathlib.MeasureTheory.Function.LpOrder
 public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
-public import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
-public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
-public import TauCeti.MeasureTheory.Integral.ComapSubtype
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
+import TauCeti.MeasureTheory.Integral.ComapSubtype
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # `Lᵖ` spaces of subtype pullback measures and extension by zero

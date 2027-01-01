@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Multiplication.Lp.Basic
+import TauCeti.Analysis.Semigroups.Multiplication.Lp.Basic
 import TauCeti.Analysis.Semigroups.Generator.ExponentialShift
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Analysis.Normed.Lp.lpSpace
 
 /-!
 # Multiplication semigroups with multipliers bounded below

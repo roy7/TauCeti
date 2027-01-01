@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic.Derivative
 import TauCeti.Algebra.Ring.Divisibility
 import TauCeti.Order.Filter.Cofinite.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Primitives of locally analytic functions

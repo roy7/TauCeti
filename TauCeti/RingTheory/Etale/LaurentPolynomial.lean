@@ -20,6 +20,11 @@ import TauCeti.RingTheory.Idempotents.Connected.Components
 import TauCeti.RingTheory.RamificationInertia.Unramified
 import TauCeti.RingTheory.Smooth.IntegralClosure
 import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite étale algebras over Laurent polynomial rings

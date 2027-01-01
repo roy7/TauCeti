@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.Algebra.Module.GradedModule.HomogeneousPart
+import TauCeti.Algebra.Module.GradedModule.HomogeneousPart
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Homogeneous splittings of surjective linear maps

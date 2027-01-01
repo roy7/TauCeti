@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Module.Alternating.HermitianForm
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Trace
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Trace
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import TauCeti.LinearAlgebra.Complex.Orientation
+public import TauCeti.LinearAlgebra.Complex.Orientation
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The trace identity for a Hermitian reference form

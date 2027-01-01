@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Block.Horizontal
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Iterate
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.Block.Horizontal
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Iterate
+public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Laurent comparison for pure rational-slope normal forms

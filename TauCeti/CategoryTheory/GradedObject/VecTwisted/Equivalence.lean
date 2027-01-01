@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.GradedObject.VecTwisted
+import TauCeti.CategoryTheory.GradedObject.VecTwisted
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.Gauge
 public import TauCeti.CategoryTheory.GradedObject.Twisted.Comap
-public import TauCeti.CategoryTheory.GradedObject.Twisted.Equivalence
+import TauCeti.CategoryTheory.GradedObject.Twisted.Equivalence
 public import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!

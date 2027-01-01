@@ -9,7 +9,10 @@ public import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 public import Mathlib.Analysis.Convex.Contractible
 public import TauCeti.Analysis.InnerProductSpace.Indefinite
 public import TauCeti.Analysis.Normed.Module.NegativeSubspace
-public import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Prod.Graph
+public import Mathlib.LinearAlgebra.Orientation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Negative subspaces of the split form `-‖u‖² + ‖v‖²`

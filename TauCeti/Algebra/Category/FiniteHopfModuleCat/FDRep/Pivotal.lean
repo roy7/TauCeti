@@ -10,7 +10,9 @@ public import TauCeti.Algebra.Category.FiniteHopfModuleCat.FDRep
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Pivotal
 public import TauCeti.Algebra.MonoidAlgebra.Antipode
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Functor.Basic
-public import TauCeti.RepresentationTheory.FDRep.Pivotal
+import TauCeti.RepresentationTheory.FDRep.Pivotal
+public import TauCeti.Algebra.Category.FGModuleCat.Rigid
+import TauCeti.CategoryTheory.Action.Rigid
 
 /-!
 # Duals and the trivial pivot of finite-dimensional modules over a group algebra

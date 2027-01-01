@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.MatrixFinTwo.Basic
-public import TauCeti.Geometry.Lie.RealReductive.MaximalAbelian
+import TauCeti.Geometry.Lie.RealReductive.MaximalAbelian
 public import TauCeti.Geometry.Lie.RealReductive.SpecialLinear
 import TauCeti.Analysis.Matrix.Exponential.Rotation
+public import TauCeti.Geometry.Lie.Adjoint.Normalizer
+import TauCeti.Algebra.Lie.Sl2.Basic
 
 /-!
 # Maximal abelian subspaces of `𝔭` for `SL(n, ℝ)`

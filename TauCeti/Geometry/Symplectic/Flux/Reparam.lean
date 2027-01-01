@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Reparam
-public import TauCeti.Geometry.Symplectic.Flux.Trans
+import TauCeti.Geometry.Symplectic.Flux.Trans
+public import TauCeti.Geometry.Symplectic.Flux
 
 /-!
 # The flux of concatenated and reversed diffeotopies

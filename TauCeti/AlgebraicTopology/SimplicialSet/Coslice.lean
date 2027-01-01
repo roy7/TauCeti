@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Op
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
 public import TauCeti.AlgebraicTopology.SimplicialSet.Product
 public import TauCeti.AlgebraicTopology.SimplicialSet.Slice.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
 
 /-!
 # Coslices of simplicial sets

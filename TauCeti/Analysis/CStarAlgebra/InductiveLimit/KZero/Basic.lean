@@ -11,6 +11,7 @@ import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.Matrix.EntryNorm
 import TauCeti.Analysis.CStarAlgebra.Projection.Approximate
 import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # Continuity of `V` and `K₀` along C⋆-inductive limits

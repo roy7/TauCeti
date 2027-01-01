@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosSemidef.Determinant
-public import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.Analysis.Matrix.PosSemidef.Determinant
+import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.GeneralizedIndex
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Cauchy–Schwarz and Liouville inequalities for Gram determinants over a CM field

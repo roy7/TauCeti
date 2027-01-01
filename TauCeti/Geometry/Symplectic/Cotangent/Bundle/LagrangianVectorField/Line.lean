@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LagrangianVectorField.Potential
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LagrangianVectorField.Potential
 import TauCeti.Analysis.Calculus.SecondDerivative
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lagrangian vector fields on the line

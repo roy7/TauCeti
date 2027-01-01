@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Transfer.Basic
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Monoidal
 
 /-!
 # The projection formula for the transfer on projective `K₀`

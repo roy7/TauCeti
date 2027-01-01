@@ -15,6 +15,9 @@ import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.GeneratingSeries
 import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
 import TauCeti.RingTheory.PowerSeries.Exp.Subst
 import TauCeti.RingTheory.PowerSeries.Log.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The principal specialization in two parameters

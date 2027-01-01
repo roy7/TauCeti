@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Inversion
+import TauCeti.Analysis.Fourier.Inversion
 import Mathlib.Analysis.SpecialFunctions.Exp
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Finite bilateral Laplace inversion

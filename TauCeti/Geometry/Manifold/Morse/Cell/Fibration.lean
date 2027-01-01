@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.AttachedToBase
-public import TauCeti.Geometry.Manifold.Morse.RelCWComplex
+import TauCeti.AlgebraicTopology.Singular.Fibration.AttachedToBase
+import TauCeti.Geometry.Manifold.Morse.RelCWComplex
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.AlgebraicTopology.Singular.Relative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # The homology of a Serre fibration across a critical level of a Morse function

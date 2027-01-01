@@ -8,15 +8,21 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
 import TauCeti.AlgebraicGeometry.Modules.Biprod
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Unit
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
+public import TauCeti.AlgebraicGeometry.Modules.Unit
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The structure-sheaf sequence of a dominant morphism

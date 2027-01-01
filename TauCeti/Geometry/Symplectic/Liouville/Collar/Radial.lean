@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Liouville.Collar.Domain
 import TauCeti.Geometry.Manifold.Flow.Basic
+public import TauCeti.Geometry.Symplectic.Liouville.Domain
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The radial function on the boundary collar of a Liouville domain

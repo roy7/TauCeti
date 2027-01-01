@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.Semigroup
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
@@ -14,6 +14,10 @@ import TauCeti.Analysis.PDE.HeatKernel.Generator
 import TauCeti.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # The resolvent of the heat semigroup

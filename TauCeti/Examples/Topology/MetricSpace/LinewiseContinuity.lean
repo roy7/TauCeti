@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 public import TauCeti.Topology.MetricSpace.Graph
 import Mathlib.Tactic
 

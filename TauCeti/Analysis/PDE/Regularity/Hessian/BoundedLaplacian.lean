@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.PlaneWave
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Projection
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # A bounded Laplacian does not bound the Hessian

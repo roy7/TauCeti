@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Complex.Fuchsian
+import TauCeti.Analysis.ODE.Complex.Fuchsian
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.QuadraticDiscriminant
 import TauCeti.Analysis.ODE.Complex.Fuchsian.ThreePoints
+public import Mathlib.Analysis.Meromorphic.Order
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Recovering Fuchsian coefficients from exponents

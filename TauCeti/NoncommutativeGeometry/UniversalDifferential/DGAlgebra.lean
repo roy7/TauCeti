@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Homology.DG.Algebra.Defs
 public import TauCeti.LinearAlgebra.Graded.ExtendByZero
 public import TauCeti.NoncommutativeGeometry.UniversalDifferential.Product
-public import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
+public import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # The differential graded algebra of universal forms

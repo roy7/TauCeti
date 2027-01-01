@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Semigroups.Dissipative.Basic
 public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The inner-product characterization of dissipativity

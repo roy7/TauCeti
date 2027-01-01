@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Varifold.Bundle.FirstVariation.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Projection
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Projection
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Pullback
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Volume
+public import TauCeti.Geometry.Manifold.MFDeriv.FamilyVariation
+import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The tangent-plane measure of an immersed sheet

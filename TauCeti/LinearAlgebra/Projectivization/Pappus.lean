@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projectivization.Collinear
+import TauCeti.LinearAlgebra.Projectivization.Collinear
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.Tactic.FinCases
 import TauCeti.LinearAlgebra.LinearIndependent.Triple
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.NoncommRing
+public import Mathlib.LinearAlgebra.Projectivization.Collinear
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pappus' theorem and commutativity

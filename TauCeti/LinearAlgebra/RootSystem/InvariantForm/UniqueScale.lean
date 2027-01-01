@@ -8,8 +8,8 @@ module
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 public import Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate
 public import Mathlib.LinearAlgebra.RootSystem.Irreducible
-public import TauCeti.LinearAlgebra.RootSystem.Basic
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
+import TauCeti.LinearAlgebra.RootSystem.Basic
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
 
 /-!
 # Invariant forms on an irreducible root pairing differ by a scalar

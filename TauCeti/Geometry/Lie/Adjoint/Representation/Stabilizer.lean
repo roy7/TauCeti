@@ -9,12 +9,14 @@ public import Mathlib.RepresentationTheory.Stabilizer
 public import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Subgroup.Commutative
 public import TauCeti.Geometry.Lie.Subgroup.OneParameter
 import TauCeti.Geometry.Lie.Adjoint.Derivation
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # The adjoint stabilizer

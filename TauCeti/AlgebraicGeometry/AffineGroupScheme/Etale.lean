@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Etale
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Étale affine group schemes

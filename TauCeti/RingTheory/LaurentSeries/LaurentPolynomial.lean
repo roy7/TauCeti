@@ -10,11 +10,13 @@ public import Mathlib.Topology.Algebra.Algebra
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import TauCeti.Algebra.Polynomial.Laurent.Derivative
-public import TauCeti.RingTheory.LaurentSeries.Convergence
+import TauCeti.RingTheory.LaurentSeries.Convergence
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
 import TauCeti.RingTheory.HahnSeries.Addition
 import TauCeti.RingTheory.LaurentSeries.Basic
+public import Mathlib.RingTheory.LaurentSeries
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Laurent polynomials as Laurent series

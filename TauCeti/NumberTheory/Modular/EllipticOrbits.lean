@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
 public import TauCeti.NumberTheory.Modular.Invariants
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Zero
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Elliptic.Gamma.Zero
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Projective.Basic
+import TauCeti.NumberTheory.Modular.Stabilizer
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The elliptic points of a subgroup of `PSL(2, ℤ)` are fixed cosets

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Interval
 public import TauCeti.Geometry.Manifold.Instances.Icc.Product
-public import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import TauCeti.Geometry.Manifold.Diffeomorph.Prod
+import TauCeti.Geometry.Manifold.Orientation.Interval
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The product collar of a cylinder

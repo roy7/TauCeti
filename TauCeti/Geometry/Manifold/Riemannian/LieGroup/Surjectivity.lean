@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.LieGroup.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.LieGroup.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
 import TauCeti.Geometry.Manifold.Riemannian.LieGroup.LeftInvariant
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+public import TauCeti.Geometry.Lie.Exponential.Basic
+public import TauCeti.Geometry.Lie.Interior
+public import Mathlib.Algebra.Lie.InvariantForm
 
 /-!
 # Surjectivity of the exponential for an invariant metric

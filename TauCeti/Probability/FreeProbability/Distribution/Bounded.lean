@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Star.StarPolynomial
-public import TauCeti.Analysis.StarAlgebra.CauchySchwarz
+import TauCeti.Analysis.StarAlgebra.CauchySchwarz
+public import Mathlib.Analysis.Complex.Order
 
 /-!
 # Exponential word bounds for star distributions

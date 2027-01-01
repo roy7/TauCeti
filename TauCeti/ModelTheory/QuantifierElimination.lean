@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Basic.Finite.Sum
 public import Mathlib.ModelTheory.Complexity
-public import TauCeti.ModelTheory.Complexity
-public import TauCeti.ModelTheory.Equivalence
-public import TauCeti.ModelTheory.Syntax
+import TauCeti.ModelTheory.Complexity
+import TauCeti.ModelTheory.Equivalence
+import TauCeti.ModelTheory.Syntax
 
 /-!
 # Quantifier elimination

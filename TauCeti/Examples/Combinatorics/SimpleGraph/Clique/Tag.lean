@@ -7,6 +7,8 @@ module
 
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.Combinatorics.SimpleGraph.Clique.Tag
+import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Examples of clique-tagged graphs

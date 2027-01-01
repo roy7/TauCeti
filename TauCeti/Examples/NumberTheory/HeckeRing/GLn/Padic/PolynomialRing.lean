@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.NumberTheory.HeckeRing.GLn.Padic.Comparison
+import TauCeti.Examples.NumberTheory.HeckeRing.GLn.Padic.Comparison
 public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.PolynomialRing
 
 /-!

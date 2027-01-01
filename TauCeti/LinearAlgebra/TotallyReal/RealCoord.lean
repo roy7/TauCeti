@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Euclidean.Matrix
+import TauCeti.Analysis.Complex.Euclidean.Matrix
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
 public import TauCeti.LinearAlgebra.TotallyReal.Euclidean
 import TauCeti.LinearAlgebra.TotallyReal.Finrank
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Real matrices acting on frames of real subspaces of `ℂⁿ`

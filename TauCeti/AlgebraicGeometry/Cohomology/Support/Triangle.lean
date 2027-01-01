@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.Adjunction
+import TauCeti.AlgebraicGeometry.Cohomology.Support.Adjunction
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.DerivedGlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Derived.GlobalSections.OpenImmersion
-public import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
-public import TauCeti.CategoryTheory.Adjunction.IsZero
+import TauCeti.AlgebraicGeometry.Modules.Derived.OpenImmersion
+import TauCeti.CategoryTheory.Adjunction.IsZero
 
 /-!
 # The localization triangle of cohomology with supports

@@ -17,10 +17,11 @@ import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.VectorBundle.Tensoriality
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
-import TauCeti.LinearAlgebra.Alternating.RestrictScalars
+public import TauCeti.LinearAlgebra.Alternating.RestrictScalars
 import TauCeti.Topology.Algebra.Module.Alternating.Curry
 import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Sections of bundles of continuous alternating maps

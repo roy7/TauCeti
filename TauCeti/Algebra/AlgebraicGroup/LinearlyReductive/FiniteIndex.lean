@@ -11,6 +11,8 @@ public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 import Mathlib.LinearAlgebra.Projection
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
 import TauCeti.RepresentationTheory.RelativeNorm
+import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import TauCeti.Algebra.Coalgebra.Subcomodule.Projection
 
 /-!
 # Lifting linear reductivity from finite-index subgroups

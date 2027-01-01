@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
-public import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegralClosure
+import TauCeti.RingTheory.DiscreteValuationRing.Monogenic
 import Mathlib.FieldTheory.Perfect
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.IntegersExtension
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 
 /-!
 # Monogenicity of completed integer rings

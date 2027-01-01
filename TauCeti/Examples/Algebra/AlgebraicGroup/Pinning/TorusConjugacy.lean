@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InverseTranspose
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.InverseTranspose
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Pinning.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Pinning.TorusConjugacy
-public import TauCeti.Examples.Algebra.AlgebraicGroup.Pinning.PointConjugation
+import TauCeti.Algebra.AlgebraicGroup.Pinning.TorusConjugacy
+import TauCeti.Examples.Algebra.AlgebraicGroup.Pinning.PointConjugation
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Commutative
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ContravariantDual
 import TauCeti.Data.Rat.Lemmas
 import TauCeti.FieldTheory.IsAlgClosed.Units
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Pinning.Basic
+import TauCeti.Algebra.AlgebraicGroup.Pinning.PointConjugation
+public import TauCeti.Algebra.AlgebraicGroup.Pinning.Rescale
+import TauCeti.Algebra.HopfAlgebra.Basic
 
 /-!
 # Pinnings that are, and that are not, conjugate by a point of the torus

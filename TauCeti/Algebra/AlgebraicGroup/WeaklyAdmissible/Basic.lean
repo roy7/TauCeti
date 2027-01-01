@@ -5,16 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Tower
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Semilinear.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.RingTheory.Isocrystal.WeaklyAdmissible.Basic
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.GroupLike
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Tower
 import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weakly admissible pairs of a point and a cocharacter

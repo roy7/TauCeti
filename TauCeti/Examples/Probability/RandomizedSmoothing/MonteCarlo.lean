@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomizedSmoothing.MonteCarlo
+import TauCeti.Probability.RandomizedSmoothing.MonteCarlo
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for Monte Carlo certification

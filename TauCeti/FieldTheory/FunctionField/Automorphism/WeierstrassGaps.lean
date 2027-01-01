@@ -7,6 +7,9 @@ module
 
 public import TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Automorphisms preserve Weierstrass gaps

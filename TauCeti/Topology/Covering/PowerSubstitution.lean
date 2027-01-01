@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
+import TauCeti.Topology.Homotopy.Monodromy.Basic
 
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 import TauCeti.Analysis.Normed.Module.Connected
+public import Mathlib.Topology.Covering.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.Topology.Connected.LocallyPathConnected
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Lifting a power substitution through a finite covering of a punctured disc

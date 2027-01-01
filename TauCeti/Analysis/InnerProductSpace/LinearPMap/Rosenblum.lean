@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Cayley.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Cayley.Basic
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Sylvester
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Rosenblum's theorem for self-adjoint partial linear maps

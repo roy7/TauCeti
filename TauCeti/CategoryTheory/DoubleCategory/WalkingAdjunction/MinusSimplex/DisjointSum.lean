@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Simplex.Top
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.DisjointSum
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.DisjointSum
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.DisjointSum.Duality
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Gluing
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.DisjointSum
+public import TauCeti.AlgebraicTopology.SimplexCategory.CutDuality
 
 /-!
 # Realization of disjoint ordinal sum into negative walking-adjunction cells

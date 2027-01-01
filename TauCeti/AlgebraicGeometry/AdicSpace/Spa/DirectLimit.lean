@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
-public import TauCeti.RingTheory.Huber.Completion.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.DirectLimit
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.DirectLimit
 public import TauCeti.RingTheory.Huber.DirectLimit
-public import TauCeti.RingTheory.Huber.Continuous.OfCofinal
-public import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.RingTheory.Huber.Continuous.OfCofinal
+import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 
-import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Homeomorph
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Homeomorph
 import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Algebra.Colimit.CommonStage
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The adic spectrum of a directed colimit of Huber pairs

@@ -9,10 +9,10 @@ public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.RingTheory.Depth.Basic
 public import Mathlib.RingTheory.KrullDimension.Regular
 public import Mathlib.RingTheory.Regular.Category
-public import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
-public import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
-public import TauCeti.RingTheory.KrullDimension.Quotient
-public import TauCeti.RingTheory.Regular.LinearMap
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Localization
+import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.RingTheory.Regular.LinearMap
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.KrullDimension.Field

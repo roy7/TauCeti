@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.Algebra.MvPolynomial.Equiv
 public import TauCeti.Algebra.Polynomial.HermiteMatrix
 public import TauCeti.Geometry.RealAlgebraic.SignDetermination.FiniteAlgebra
 public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Recursive

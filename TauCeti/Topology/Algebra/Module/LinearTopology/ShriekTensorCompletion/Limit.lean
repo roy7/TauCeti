@@ -11,6 +11,12 @@ import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
 import TauCeti.Topology.Algebra.IsUniformGroup.DiscreteQuotients
 import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import Mathlib.Topology.Algebra.LinearMapCompletion
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The completed tensor product as an inverse limit

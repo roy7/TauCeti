@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.DoldKan.Equivalence
-public import TauCeti.AlgebraicTopology.DoldKan.Retract
+import TauCeti.AlgebraicTopology.DoldKan.Retract
 import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 
 /-!

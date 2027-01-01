@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # Euclidean homotheties of immersions

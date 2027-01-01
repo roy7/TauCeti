@@ -5,10 +5,22 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Nonspecial.DistinctPoints
-public import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
+import TauCeti.AlgebraicGeometry.Curves.Nonspecial.DistinctPoints
+import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
 public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.Genus.GeometricallyConnected
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+public import TauCeti.AlgebraicGeometry.LineBundle.Dual
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # A nonspecial effective divisor of degree equal to the genus

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Map
 public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
-public import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
-public import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.DifferentialForm.Support
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Compactly supported de Rham cohomology

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.CubicSection
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.CubicSection
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree
 import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedCoordinates
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Theta functions as polynomials in the translated coordinates

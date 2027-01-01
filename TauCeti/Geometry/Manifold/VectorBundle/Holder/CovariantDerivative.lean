@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.FDeriv
-public import TauCeti.Analysis.Holder.Product
+import TauCeti.Analysis.Holder.OpenSet.FDeriv
+import TauCeti.Analysis.Holder.Product
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Inclusion
 import TauCeti.Analysis.Holder.OpenSet.Zero
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LowerRegularity

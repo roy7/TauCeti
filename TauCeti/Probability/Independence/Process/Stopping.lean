@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Process.HasIndepIncrements
-public import TauCeti.Probability.Process.Restart
+import TauCeti.Probability.Independence.Process.HasIndepIncrements
+import TauCeti.Probability.Process.Restart
 public import Mathlib.Probability.HasLaw
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import Mathlib.Probability.IdentDistrib
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Restarting stationary count increments at a stopping time

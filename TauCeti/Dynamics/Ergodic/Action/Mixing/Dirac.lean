@@ -7,6 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
 public import TauCeti.Dynamics.Ergodic.Action.Mixing
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Invariant point masses are mixing

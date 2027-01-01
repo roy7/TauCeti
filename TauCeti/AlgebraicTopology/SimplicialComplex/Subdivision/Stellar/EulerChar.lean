@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.EulerPoincare
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Equivalence
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Stellar subdivision preserves the Euler characteristic

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Reduced.SmoothDependence
+import TauCeti.Analysis.PDE.Vortex.Reduced.SmoothDependence
 import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.Polynomial.Sobolev
 import TauCeti.Analysis.Sobolev.BesselPotential.Laplacian.Power
 import TauCeti.Analysis.Sobolev.BesselPotential.SmoothFamily
+public import TauCeti.Analysis.PDE.Vortex.Reduced.EquationMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth dependence of the reduced vortex equation on the divisor in every Sobolev space

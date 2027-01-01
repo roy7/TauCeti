@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Basic
-public import TauCeti.Topology.Order.LeftRight
+import TauCeti.Topology.Order.LeftRight
 
 /-!
 # Complete monotonicity in the finite-difference sense, from rational data

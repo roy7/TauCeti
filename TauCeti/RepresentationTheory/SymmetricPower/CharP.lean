@@ -16,6 +16,8 @@ import TauCeti.LinearAlgebra.Charpoly.TensorProduct
 import TauCeti.LinearAlgebra.SymmetricPower.Charpoly
 import TauCeti.RepresentationTheory.BrauerNesbitt
 import TauCeti.RepresentationTheory.Semisimple
+public import TauCeti.RepresentationTheory.Charpoly
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Symmetric powers of a two-dimensional representation in characteristic `p`

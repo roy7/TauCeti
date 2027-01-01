@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Covering.Quotient
 public import TauCeti.MeasureTheory.Function.Lp.Precomposition
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Invariant functions on a quotient covering

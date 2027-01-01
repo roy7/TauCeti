@@ -8,6 +8,12 @@ module
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.FlatTrace
 public import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
 import TauCeti.Analysis.Calculus.Deriv.InjOn
+import TauCeti.Analysis.Sobolev.LipschitzDomain.HalfDisc.SurfaceMeasure
+import TauCeti.Analysis.Sobolev.LipschitzDomain.GlobalExtension
+import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.Analysis.Normed.Lp.ProdLp
+import TauCeti.MeasureTheory.Function.Lp.Precomposition
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Pullback of the flat trace under a change of source coordinates

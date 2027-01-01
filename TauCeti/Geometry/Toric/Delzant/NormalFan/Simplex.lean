@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Toric.Algebraic.Fan.ProjectiveSpace.Basic
 public import TauCeti.Geometry.Toric.Delzant.NormalFan.Basic
 public import TauCeti.Geometry.Toric.Delzant.Simplex
+import TauCeti.Geometry.Toric.Delzant.Face.Basic
 
 /-!
 # The normal fan of the standard simplex is the fan of projective space

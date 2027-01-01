@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.NaiveLevel
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Neg
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Neg
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Glue
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Automorphisms of an elliptic curve fixing a full level structure

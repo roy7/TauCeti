@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.ThomClass
-public import TauCeti.Topology.VectorBundle.Orientation.PositiveSection
+import TauCeti.Topology.VectorBundle.Orientation.PositiveSection
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # The Euler class of an oriented vector bundle

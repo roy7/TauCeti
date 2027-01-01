@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.Basic
+import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Integral points of norm one in CM number fields

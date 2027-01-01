@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.PeriodicSystem
 public import TauCeti.RepresentationTheory.LocallyIsomorphic
+import TauCeti.Algebra.Module.Lattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Chains of modules of the type of an EL datum

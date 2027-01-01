@@ -10,9 +10,9 @@ public import Mathlib.Analysis.Calculus.Deriv.Inv
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 public import Mathlib.Analysis.InnerProductSpace.Calculus
-public import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.InnerProductSpace.RankOne
+import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.InnerProductSpace.Projection.Asymptotics
 

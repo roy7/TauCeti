@@ -12,6 +12,8 @@ public import TauCeti.AlgebraicGeometry.FormalScheme.Morphisms.RegularImmersion
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.RingTheory.Flat.NonZeroDivisors
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Effective Cartier divisors on formal schemes

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Dilation
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Dilation
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Smoothing
 
 /-!

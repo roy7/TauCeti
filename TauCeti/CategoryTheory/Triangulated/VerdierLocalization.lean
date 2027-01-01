@@ -7,9 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Localization.Equivalence
 public import Mathlib.CategoryTheory.Triangulated.LocalizingSubcategory
-public import TauCeti.CategoryTheory.Localization.Triangulated
+import TauCeti.CategoryTheory.Localization.Triangulated
 public import TauCeti.CategoryTheory.ObjectProperty.FactorsThrough
-public import TauCeti.CategoryTheory.ObjectProperty.Retract
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 import TauCeti.CategoryTheory.Localization.Predicate
 
 /-!

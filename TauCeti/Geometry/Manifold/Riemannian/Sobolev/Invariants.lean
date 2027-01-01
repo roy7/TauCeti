@@ -8,7 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Laplacian
 public import TauCeti.RepresentationTheory.Continuous.Invariants
 public import TauCeti.RepresentationTheory.Continuous.LpKoopman
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Reducing
+import TauCeti.RepresentationTheory.Continuous.Unitary.Reducing
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Reducing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Laplacian on the invariant functions of a finite group of isometries

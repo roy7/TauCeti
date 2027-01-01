@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.CompositionSeries.Prod
+import TauCeti.GroupTheory.CompositionSeries.Prod
 public import TauCeti.GroupTheory.NormalSubgroup.ChiefSeries
+public import TauCeti.GroupTheory.CompositionSeries.JordanHolder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Composition factors through chief factors

@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Int.Finite
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
+import TauCeti.Algebra.Ring.Int.Finite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diamond
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
 public import TauCeti.NumberTheory.ModularForms.Integral.Basic
-public import TauCeti.NumberTheory.ModularForms.Integral.BoundedDenominators
+import TauCeti.NumberTheory.ModularForms.Integral.BoundedDenominators
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GaloisConjugate
 import TauCeti.NumberTheory.ModularForms.QExpansion.Scalar
 import TauCeti.RepresentationTheory.GaloisDescent.Coordinatewise
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.SturmBound
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 
 /-!

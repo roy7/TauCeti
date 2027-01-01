@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 public import Mathlib.CategoryTheory.ObjectProperty.LimitsOfShape
 public import Mathlib.CategoryTheory.Triangulated.Subcategory
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Product
-public import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
+import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
 public import TauCeti.CategoryTheory.Preadditive.FunctorCategory
 import Mathlib.Algebra.Category.ModuleCat.Products

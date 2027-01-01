@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Valuation
 
 import TauCeti.RingTheory.Ideal.Quotient.QuotientMap
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Canonical completion presentation of `BDeRhamPlus`

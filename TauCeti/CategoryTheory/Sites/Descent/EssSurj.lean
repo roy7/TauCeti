@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.EssSurj
-public import TauCeti.CategoryTheory.Sites.Descent.PresheafHomMap
+import TauCeti.CategoryTheory.Sites.Descent.PresheafHomMap
+public import Mathlib.CategoryTheory.Sites.Descent.IsPrestack
 
 /-!
 # Presheaves of morphisms of an extension along essentially surjective functors

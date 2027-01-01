@@ -5,8 +5,10 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Commutator
-public import TauCeti.RingTheory.Binomial.IntegerConvolution
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Commutator
+import TauCeti.RingTheory.Binomial.IntegerConvolution
+public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Leibniz identity at a fixed total depth

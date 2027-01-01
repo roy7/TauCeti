@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.BlockElimination
-public import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
+import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
 public import TauCeti.LowDimTopology.Heegaard.HandleSlide.NewGenerator
-public import TauCeti.LowDimTopology.Heegaard.InlPrecedes
+import TauCeti.LowDimTopology.Heegaard.InlPrecedes
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cancelling the new generators of a handle slide

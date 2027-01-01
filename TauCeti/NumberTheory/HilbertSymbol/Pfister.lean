@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Hyperbolic
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Hyperbolic
 public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Pfister.Basic
 
 /-!
 # Hilbert symbols and two-fold Pfister forms

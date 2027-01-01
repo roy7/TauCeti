@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Dynamics.NBody.Basic
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Basic
 import Mathlib.Analysis.InnerProductSpace.Completion
 import TauCeti.Analysis.InnerProductSpace.ExteriorPower.Trace
 import TauCeti.Analysis.InnerProductSpace.InnerPairings
 import TauCeti.LinearAlgebra.FiniteDimensional.Lift
+public import Mathlib.Analysis.InnerProductSpace.ExteriorPower
 
 /-!
 # Sundman's inequality

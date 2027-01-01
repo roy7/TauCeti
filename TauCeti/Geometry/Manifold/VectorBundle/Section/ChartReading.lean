@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 import TauCeti.Analysis.Distribution.SchwartzSpace.SupportedIn
+public import TauCeti.Analysis.Distribution.TestFunction.Schwartz
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chart readings of chart extensions and chart localizations

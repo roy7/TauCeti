@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
-public import TauCeti.Probability.Distributions.Gamma.Beta
-public import TauCeti.Probability.Distributions.Gamma.Sum
+import TauCeti.Probability.Distributions.Gamma.Beta
+import TauCeti.Probability.Distributions.Gamma.Sum
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Block marginals of the Dirichlet distribution

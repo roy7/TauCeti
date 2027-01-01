@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
-public import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 public import TauCeti.Geometry.Lie.RightInvariantVectorField
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 

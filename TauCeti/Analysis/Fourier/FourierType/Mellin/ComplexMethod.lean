@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.Basic
-public import TauCeti.Analysis.Fourier.FourierType.Mellin.Basic
-public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Comparison
-import TauCeti.Analysis.Fourier.FourierType.ComplexMethod
+import TauCeti.Analysis.Fourier.FourierType.Mellin.Basic
+import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Comparison
+public import TauCeti.Analysis.Fourier.FourierType.ComplexMethod
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.SemicontinuousMajorant
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Fourier type and the complex method: Peetre's embedding of the real method

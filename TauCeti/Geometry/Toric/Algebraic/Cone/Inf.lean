@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Relations
+import TauCeti.Geometry.Convex.Cone.Relations
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
-public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 
 import Mathlib.GroupTheory.Finiteness
+public import Mathlib.LinearAlgebra.TensorProduct.Lift
 
 /-!
 # Intersections of toric cones

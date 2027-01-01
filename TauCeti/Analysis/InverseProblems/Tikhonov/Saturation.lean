@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InverseProblems.Tikhonov.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Topology.MetricSpace.Pseudo.Cauchy
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The rate `O(α)` and saturation of Tikhonov regularization

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Coproduct
+import TauCeti.QuantumGroups.HalfAlgebra.Coproduct
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+public import TauCeti.QuantumGroups.HalfAlgebra.Pairing
 
 /-!
 # The coideal property for the Cartan bicharacter

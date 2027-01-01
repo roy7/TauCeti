@@ -7,11 +7,12 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.Twist
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
-import TauCeti.NumberTheory.FundamentalDiscriminant
+public import TauCeti.NumberTheory.FundamentalDiscriminant
 import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
 import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.CrossLevel
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Primitive quadratic twists of newforms

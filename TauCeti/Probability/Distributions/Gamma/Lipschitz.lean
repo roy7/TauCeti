@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Lipschitz tests of a Gamma law

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Vertex.Module.Ordinary.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restriction of ordinary modules along conformal morphisms

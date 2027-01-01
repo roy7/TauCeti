@@ -9,6 +9,10 @@ public import TauCeti.Combinatorics.PermutationTriple.Basic
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.GroupTheory.FreeGroup.Basic
 import Mathlib.Logic.Equiv.Fin.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Free-group representations of permutation triples

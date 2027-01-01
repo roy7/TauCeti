@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LevyProcesses.Triplet
+import TauCeti.Probability.LevyProcesses.Triplet
 import TauCeti.Probability.BrownianMotion.Regularity
 import TauCeti.Probability.LevyProcesses.Gaussian
 import TauCeti.Probability.LevyProcesses.Jump.Poisson
 import TauCeti.Topology.Order.Cadlag
+public import TauCeti.Probability.LevyProcesses.Basic
+import TauCeti.Probability.InfinitelyDivisible.Gaussian
+public import TauCeti.Probability.InfinitelyDivisible.Exponent
 
 /-!
 # Lévy processes with continuous paths

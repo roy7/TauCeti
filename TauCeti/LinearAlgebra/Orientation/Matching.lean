@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Prod
 import TauCeti.Algebra.Ring.Parity
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Prod
 
 /-!
 # The matching map of two constraints and its sign

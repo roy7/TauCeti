@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.CovariancePseudoInverse
 public import TauCeti.Probability.MDP.PolicyGradient.MultiplicativeWeights
 public import TauCeti.Probability.MDP.PolicyGradient.Softmax
-public import TauCeti.Probability.MDP.PolicyGradient.VisitationSupport
+import TauCeti.Probability.MDP.PolicyGradient.VisitationSupport
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 /-!

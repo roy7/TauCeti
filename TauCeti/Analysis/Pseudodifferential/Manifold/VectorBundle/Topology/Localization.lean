@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Localized pieces of operators between bundles are determined by finitely many symbols

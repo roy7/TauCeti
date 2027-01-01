@@ -9,6 +9,10 @@ public import TauCeti.Dynamics.Billiard.ReflectionGroup
 import Mathlib.NumberTheory.Real.Irrational
 import Mathlib.Tactic.FinCases
 import TauCeti.Analysis.Complex.Circle.Torsion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for reflection groups

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
 import TauCeti.Geometry.Manifold.ContMDiff.HalfCylinder
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
 
 /-!
 # The end annuli of a sphere with moving input ends

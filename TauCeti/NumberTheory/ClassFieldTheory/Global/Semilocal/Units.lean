@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Archimedean
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.HerbrandQuotient
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.Unramified
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.GaloisAction
+import TauCeti.FieldTheory.GaloisCohomology.Archimedean
+import TauCeti.NumberTheory.LocalField.UnitFiltration.HerbrandQuotient
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Unramified
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.GaloisAction
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.InfiniteGaloisAction
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.IntegralUnits
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Shapiro
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Shapiro
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+import TauCeti.FieldTheory.GaloisCohomology.Norm.Index
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RepresentationTheory.Homological.GroupCohomology.Hilbert90
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Tate cohomology of the semi-local units

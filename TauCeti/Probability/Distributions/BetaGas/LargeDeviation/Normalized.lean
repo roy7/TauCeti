@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.LowerBound
-public import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.UpperBound
-public import TauCeti.Probability.Distributions.BetaGas.Semicircle
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.LowerBound
+import TauCeti.Probability.Distributions.BetaGas.LargeDeviation.UpperBound
+import TauCeti.Probability.Distributions.BetaGas.Semicircle
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Analysis.SpecificLimits.Basic
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Borel
 import TauCeti.Probability.Distributions.BetaGas.Normalizability
+public import TauCeti.Probability.Distributions.BetaGas.LogarithmicEnergy
+public import TauCeti.Probability.Distributions.BetaGas.Basic
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
 
 /-!
 # Normalized large deviation bounds for beta-gas empirical measures

@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Module.Submodule.Map
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import TauCeti.InformationTheory.Coding.Basic
 public import TauCeti.InformationTheory.Coding.Equivalence
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Relabelling the coordinates of a linear code

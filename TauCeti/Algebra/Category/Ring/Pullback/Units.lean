@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Ring.Basic
-public import TauCeti.Algebra.Category.MonCat.Pullback
+import TauCeti.Algebra.Category.MonCat.Pullback
 import Mathlib.Algebra.Category.Ring.Adjunctions
 import Mathlib.Algebra.Category.MonCat.Limits
 import Mathlib.CategoryTheory.Adjunction.Limits
+public import TauCeti.Algebra.Group.Units.Prod
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
+public import Mathlib.Algebra.Exact.Basic
 
 /-!
 # Units in pullbacks of commutative rings

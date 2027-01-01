@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
+import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
 import TauCeti.Analysis.Convex.Intrinsic
 import TauCeti.Analysis.Convex.OpenSimplex
 import TauCeti.Analysis.Convex.SimplicialComplex.Carrier
+public import TauCeti.Analysis.Convex.SimplicialComplex.Restrict
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Subdividing a simplicial complex from the centroids of its simplices

@@ -10,6 +10,9 @@ public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
 import Mathlib.Order.UpperLower.Basic
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Data.Finset.Sort
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The factors of mechanical words and their frequencies

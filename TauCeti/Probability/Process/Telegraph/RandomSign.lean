@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Telegraph.Equation
+import TauCeti.Probability.Process.Telegraph.Equation
 import TauCeti.Probability.Independence.Integration
 import TauCeti.Probability.Renewal.Exponential.Basic
+import TauCeti.Probability.Process.Telegraph.KacSystem
+public import TauCeti.Probability.Process.Telegraph.Basic
+public import Mathlib.Probability.Distributions.Exponential
+import Mathlib.Analysis.Calculus.ParametricIntegral
 
 /-!
 # Kac's telegraph equation for a random initial direction

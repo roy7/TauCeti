@@ -7,9 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Submodule
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Multiplication
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Multiplication
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # Multiplication of subcomodules

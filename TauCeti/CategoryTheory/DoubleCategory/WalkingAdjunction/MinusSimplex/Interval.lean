@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Negative
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex.Ordinal
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Horizontal.Negative
 public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Monoidal
 import TauCeti.CategoryTheory.Bicategory.Basic
 import TauCeti.CategoryTheory.EqToHom
-public import TauCeti.Data.Fin.Cast
+import TauCeti.Data.Fin.Cast
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.MinusSimplex
 
 /-!
 # The interval model of the negative endomorphism category

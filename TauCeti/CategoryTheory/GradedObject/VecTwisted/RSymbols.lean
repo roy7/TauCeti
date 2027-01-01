@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.GradedObject.VecTwisted.FSymbols
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.RSymbols.Extraction
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 
 /-!
 # R-symbols of `Vec^ω_G`

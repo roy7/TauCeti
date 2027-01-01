@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.CharTwist
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Conjugation on the cohomology of a sign twist

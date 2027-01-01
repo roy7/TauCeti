@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DeFinetti.ViaKoopman.CylinderMass
-public import TauCeti.Probability.DeFinetti.ConditionalCommonEnding
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
-public import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+import TauCeti.Probability.DeFinetti.ViaKoopman.CylinderMass
+import TauCeti.Probability.DeFinetti.ConditionalCommonEnding
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
+import TauCeti.Probability.Exchangeability.PathSpace.Law.Bridge
+public import TauCeti.Probability.Process.PathLaw.InvariantConditionalLaw
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
+public import TauCeti.Probability.Exchangeability.Basic
 
 /-!
 # de Finetti via Koopman operators and the shift-invariant σ-algebra

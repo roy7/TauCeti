@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Pullback
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Pullback
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Localization
 public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
 
 /-!
 # The étale sheaf of a quasi-coherent module

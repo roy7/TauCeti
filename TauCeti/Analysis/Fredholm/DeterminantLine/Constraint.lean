@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.Constraint
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Basic
+import TauCeti.Analysis.Fredholm.DeterminantLine.Basic
 public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
 public import TauCeti.LinearAlgebra.Determinant.Pi.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The determinant line of an operator extended by finitely many constraints

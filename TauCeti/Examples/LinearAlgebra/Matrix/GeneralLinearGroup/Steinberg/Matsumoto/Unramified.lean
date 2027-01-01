@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumoto.Unramified.DedekindDomain
-public import TauCeti.NumberTheory.KTheory.Rat.AlgebraicK2
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumoto.Unramified.DedekindDomain
+import TauCeti.NumberTheory.KTheory.Rat.AlgebraicK2
 
 import TauCeti.NumberTheory.Padics.PadicNumbers
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Matsumoto.Unramified.Basic
+public import TauCeti.Data.Nat.Prime.Basic
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # Checks for the unramified subgroup of `K₂`

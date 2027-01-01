@@ -7,13 +7,17 @@ module
 
 public import Mathlib.FieldTheory.Separable
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Eisenstein
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import TauCeti.FieldTheory.FunctionField.Different.Radical
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Kummer
 import TauCeti.FieldTheory.Kummer.Extension
 import TauCeti.RingTheory.Polynomial.Monic.Factorization
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The extension `k(t)[Y] / (Y ^ n - t)`

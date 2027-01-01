@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Comodule
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Embedding
 public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Logarithm
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Commutative unipotent groups in characteristic zero are vector groups

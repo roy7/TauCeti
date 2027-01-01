@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.Polynomial.Resultant.FormDiscriminant
 
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
+import Mathlib.Algebra.MvPolynomial.Division
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Covariance of the binary-form discriminant

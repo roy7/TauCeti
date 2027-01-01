@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Category.QuiverTotal
+import TauCeti.CategoryTheory.Category.QuiverTotal
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 public import Mathlib.GroupTheory.GroupAction.SubMulAction
 
 /-!

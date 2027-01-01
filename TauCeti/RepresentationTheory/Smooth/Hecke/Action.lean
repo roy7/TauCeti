@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.RCLike
-public import TauCeti.RepresentationTheory.Smooth.Basic
+import TauCeti.RepresentationTheory.Smooth.Basic
 
 /-!
 # The integrated action of the Hecke algebra on a smooth representation

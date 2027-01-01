@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 public import Mathlib.Topology.FiberBundle.Basic
-public import TauCeti.Geometry.Manifold.ExtChartAt.ExtendTrans
+import TauCeti.Geometry.Manifold.ExtChartAt.ExtendTrans
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Preferred charts restricted to a trivialization domain

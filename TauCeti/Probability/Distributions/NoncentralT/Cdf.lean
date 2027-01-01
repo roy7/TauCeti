@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralT.PDF
+import TauCeti.Probability.Distributions.NoncentralT.PDF
 public import TauCeti.Probability.Quantile
 import TauCeti.MeasureTheory.Measure.Measurability
 import TauCeti.Probability.Cdf.Density
 import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Probability.Distributions.Mixture.Basic
+public import TauCeti.Probability.Distributions.NoncentralT.Basic
+import TauCeti.Probability.Cdf
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Cdfs and quantiles of noncentral t laws

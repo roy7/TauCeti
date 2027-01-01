@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.PathSpace.Moore.ArcStraightening
+import TauCeti.Topology.UnitInterval.NNReal
+public import Mathlib.Analysis.LocallyConvex.WithSeminorms
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Broken Moore paths with prescribed arc durations

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Neck
+import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.Neck
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+public import TauCeti.Analysis.ODE.DysonSeries
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform neck and end bounds along a cylindrical end

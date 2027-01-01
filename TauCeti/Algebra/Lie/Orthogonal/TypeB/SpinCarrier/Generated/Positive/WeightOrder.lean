@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Generated.Positive.StandardComodule
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.Positive
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The weight order on invariant type-B spin subspaces

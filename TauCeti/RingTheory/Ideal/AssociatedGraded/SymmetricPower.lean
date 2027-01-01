@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import TauCeti.RingTheory.Ideal.AssociatedGraded.SymmetricAlgebra
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Symmetric powers of the conormal module and the pieces of the associated graded ring

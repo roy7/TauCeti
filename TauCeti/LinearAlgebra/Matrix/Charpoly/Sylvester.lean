@@ -8,7 +8,7 @@ module
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-public import TauCeti.Algebra.Algebra.Sylvester
+import TauCeti.Algebra.Algebra.Sylvester
 public import TauCeti.LinearAlgebra.Matrix.SylvesterMap.Basic
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import TauCeti.Algebra.Polynomial.AlgebraMap

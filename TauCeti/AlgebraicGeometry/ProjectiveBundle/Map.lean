@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
-public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pullback
+import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Pullback
+public import TauCeti.AlgebraicGeometry.RelativeProj.TwistingSheaf.Map
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+import TauCeti.AlgebraicGeometry.RelativeProj.ClosedImmersion
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Projective bundles of quotient modules

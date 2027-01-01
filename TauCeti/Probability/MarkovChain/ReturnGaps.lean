@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Probability.MarkovChain.Recurrence
 public import TauCeti.Probability.Process.Excursion.MarkovChain
+import TauCeti.Probability.MarkovChain.Visits
+public import TauCeti.Probability.Process.SuccessiveVisits
+import TauCeti.Probability.Process.PathLaw.Filtration
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Independent return gaps of a Markov chain

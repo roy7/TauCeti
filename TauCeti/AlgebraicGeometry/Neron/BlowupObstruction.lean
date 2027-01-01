@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Neron.MappingProperty
-public import TauCeti.AlgebraicGeometry.Blowup.Section.Obstruction
+import TauCeti.AlgebraicGeometry.Blowup.Section.Obstruction
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Over
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # An obstruction to the Néron mapping property for blowups

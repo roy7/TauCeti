@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.RealRotation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polar product law for plane motions

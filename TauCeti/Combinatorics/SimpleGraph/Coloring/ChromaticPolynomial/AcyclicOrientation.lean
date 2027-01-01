@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Tutte
-public import TauCeti.Combinatorics.SimpleGraph.Coloring.Orientation
+import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Tutte
+import TauCeti.Combinatorics.SimpleGraph.Coloring.Orientation
 import Mathlib.Data.SetLike.Fintype
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Add
+public import TauCeti.Combinatorics.Matroid.TuttePolynomial
+public import TauCeti.Combinatorics.Matroid.Graphic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.Combinatorics.SimpleGraph.Coloring.ChromaticPolynomial.Basic
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Polynomial.AlgebraMap
+import Mathlib.Data.Fintype.Lattice
 
 /-!
 # Acyclic orientations and the chromatic polynomial

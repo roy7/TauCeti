@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary.Stabilizer
 import TauCeti.Analysis.CStarAlgebra.Basic
 import TauCeti.Analysis.Matrix.UnitaryGroup.Connected
 import TauCeti.Geometry.Lie.Subgroup.Torus.Stabilizer
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.UnitaryGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the centralizer of `diag(i, i, 0)` in `U(3)`

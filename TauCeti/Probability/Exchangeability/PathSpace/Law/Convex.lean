@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Convex
 
 /-!
 # The convex structure on exchangeable path laws

@@ -5,12 +5,14 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Condensed.Light.InternalHom.Basic
+import TauCeti.Condensed.Light.InternalHom.Basic
 public import TauCeti.Condensed.Light.LocallyConstant
 
 import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
 import TauCeti.Topology.Category.LightProfinite.Cartesian
-import TauCeti.Topology.LocallyConstant.Product
+public import TauCeti.Topology.LocallyConstant.Product
+public import Mathlib.Condensed.Light.Monoidal
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
 
 /-!
 # Internal Hom with discrete coefficients

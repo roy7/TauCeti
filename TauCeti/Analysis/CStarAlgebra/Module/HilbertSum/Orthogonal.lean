@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.CStarAlgebra.Module.HilbertSum
 import TauCeti.Algebra.Star.Projection.Add
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import TauCeti.Analysis.CStarAlgebra.Module.Basic
 
 /-!
 # Internal Hilbert direct sums

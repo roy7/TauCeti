@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LocalFlow
-public import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Analysis.ODE.LocalFlow
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smooth dependence of integral curves on their initial point

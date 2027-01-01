@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.WeaklyExact
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.LongNeck.Bubble
+import TauCeti.Geometry.Symplectic.Floer.Compactness.WeaklyExact
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.LongNeck.Bubble
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The long-neck end of the pair-of-pants continuation family in a closed weakly exact manifold

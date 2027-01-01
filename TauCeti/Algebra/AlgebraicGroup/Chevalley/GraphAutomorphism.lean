@@ -7,9 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.DiagramAutomorphism.Root.Subgroup
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.DiagramAutomorphism.Root.Subgroup
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 import TauCeti.Algebra.Group.End
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.DiagramAutomorphism.ToralClosure
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.DiagramAutomorphism.Root.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!
 # Pinned graph automorphisms of Chevalley points

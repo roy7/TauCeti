@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shapiro's lemma for Tate cohomology

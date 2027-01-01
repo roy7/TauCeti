@@ -8,10 +8,12 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
-public import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.CategoryTheory.EqToHom
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import Mathlib.AlgebraicGeometry.FunctionField
 
 /-!
 # Models with a marked generic fibre over an irreducible base

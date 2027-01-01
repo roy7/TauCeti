@@ -10,9 +10,9 @@ public import Mathlib.GroupTheory.Torsion
 public import Mathlib.RingTheory.KrullDimension.Zero
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 public import TauCeti.RingTheory.Norm.FractionRing
-public import TauCeti.RingTheory.NovikovSeries.Functoriality
-public import TauCeti.RingTheory.NovikovSeries.PeriodKernel
-public import TauCeti.RingTheory.NovikovSeries.TotalQuotient
+import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.RingTheory.NovikovSeries.PeriodKernel
+import TauCeti.RingTheory.NovikovSeries.TotalQuotient
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 import Mathlib.Data.DFinsupp.FiniteInfinite
 import Mathlib.GroupTheory.FiniteAbelian.Basic
@@ -27,6 +27,7 @@ import TauCeti.RingTheory.Ideal.MinimalPrime.Localization
 import TauCeti.RingTheory.Localization.FiniteFree
 import TauCeti.RingTheory.Norm.Projective
 import TauCeti.RingTheory.NovikovSeries.LeadingTerm
+public import TauCeti.RingTheory.NovikovSeries.FiniteIndex
 
 /-!
 # Minimal primes of Novikov rings and norms on field components

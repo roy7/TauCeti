@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Combinatorics.SimpleGraph.Diam
-public import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
+import TauCeti.Combinatorics.SimpleGraph.Cayley.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Cayley
 
 /-!
 # Diameter of abelian Cayley graphs

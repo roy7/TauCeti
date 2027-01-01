@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.BivariatePolynomial
-public import TauCeti.Algebra.Polynomial.Bivariate.Specialization
-public import TauCeti.FieldTheory.RatFunc.Polynomial.Relation
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.BivariatePolynomial
+import TauCeti.Algebra.Polynomial.Bivariate.Specialization
+import TauCeti.FieldTheory.RatFunc.Polynomial.Relation
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Polynomial.Bivariate
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Algebraic values of meromorphic functions

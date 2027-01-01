@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.Convolution.Normed
 public import TauCeti.Analysis.CStarAlgebra.Action.Covariant.Integrated
-public import TauCeti.Analysis.CStarAlgebra.Completion
-public import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Analysis.CStarAlgebra.Completion
+import TauCeti.Analysis.Normed.Ring.Completion
 public import Mathlib.Topology.Algebra.LinearMapCompletion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Topology.Algebra.UniformRing
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contractive integrated representations

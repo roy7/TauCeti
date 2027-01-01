@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Breaking
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.Perturbation
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Breaking
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.Perturbation
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer cylinders breaking off along the ends of the capping family in a closed manifold

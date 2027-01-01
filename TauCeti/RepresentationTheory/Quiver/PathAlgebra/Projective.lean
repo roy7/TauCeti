@@ -12,6 +12,7 @@ import TauCeti.RepresentationTheory.Quiver.Acyclic.PathAlgebra
 import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Grading
 import TauCeti.RepresentationTheory.Quiver.PrimitiveIdempotent
 import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The vertex projectives of a path algebra

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.DenominatorColouring
+import TauCeti.NumberTheory.Padics.DenominatorColouring
+import Mathlib.Data.Nat.PadicValNat
+public import Mathlib.RingTheory.Multiplicity
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
+public import Mathlib.Data.Rat.Init
 
 /-!
 # Checks for the dense colouring of the rationals

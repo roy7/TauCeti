@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 public import TauCeti.Topology.Grassmannian.Map
+public import Mathlib.Topology.Algebra.Projectivization
 
 /-!
 # Rank-one Grassmannians and projective spaces

@@ -8,12 +8,13 @@ module
 public import Mathlib.RingTheory.RootsOfUnity.Complex
 public import TauCeti.AlgebraicTopology.FermatFiber.PhamSkeleton
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Indexed
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Finite
 public import Mathlib.Topology.Homotopy.Equiv
 import Mathlib.Analysis.Complex.Order
 import TauCeti.Data.Finsupp.Sigma
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.RingTheory.RootsOfUnity.Complex.Polar
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # The Pham skeleton of a Fermat fibre is a finite join

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
+import TauCeti.Analysis.Normed.Lp.Diagonal.Positive
 public import TauCeti.Analysis.OperatorIdeal.Family.DixmierTrace.Linear
 import Mathlib.Analysis.PSeries
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Diagonal
 import Mathlib.Data.Nat.Log
 import Mathlib.NumberTheory.Harmonic.Bounds
+import TauCeti.Analysis.SpecialFunctions.Log.NatCastAdd
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
+import TauCeti.Analysis.OperatorIdeal.Family.Modulus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Dixmier measurability, singularity, and diagonal models

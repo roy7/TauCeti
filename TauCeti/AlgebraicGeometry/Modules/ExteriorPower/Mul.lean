@@ -11,6 +11,8 @@ public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Sections
 import TauCeti.AlgebraicGeometry.Modules.LocallyBijective
 import TauCeti.LinearAlgebra.ExteriorPower.OddSquare
 import all TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
 
 /-!
 # Exterior multiplication on sections

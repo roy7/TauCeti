@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PeriodGroup
-public import TauCeti.RingTheory.NovikovSeries.Field
+import TauCeti.RingTheory.NovikovSeries.Field
 public import TauCeti.RingTheory.NovikovSeries.Grading
 public import Mathlib.Algebra.Order.Floor.Ring
 public import Mathlib.Data.Int.Interval
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Floer Novikov ring

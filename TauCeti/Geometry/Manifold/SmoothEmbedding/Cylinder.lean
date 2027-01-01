@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.Instances.Icc
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+public import Mathlib.Geometry.Manifold.Instances.Real
 
 /-!
 # The ends of a cylinder

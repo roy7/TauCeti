@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Covolume
 public import TauCeti.Analysis.InnerProductSpace.Projection.Basis
 import TauCeti.Algebra.Module.ZLattice.AdaptedBasis
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Projection
+import TauCeti.Analysis.InnerProductSpace.Gram.ChangeOfFamily
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Projecting a lattice along a rational subspace

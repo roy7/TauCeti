@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.WeakCompletion.Polynomial
-public import TauCeti.RingTheory.Dagger.WeakCompletion.Surjective
-public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Noetherian
+import TauCeti.RingTheory.Dagger.WeakCompletion.Surjective
+import TauCeti.RingTheory.Dagger.IntegralWashnitzer.Noetherian
+public import TauCeti.RingTheory.Dagger.WeakCompletion.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Noetherianity of weak completions

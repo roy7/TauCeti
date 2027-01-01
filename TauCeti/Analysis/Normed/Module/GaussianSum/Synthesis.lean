@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.Basic
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Gaussian
+import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Gaussian
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Normed.Module.TypeCotype.SecondMoment
 import TauCeti.Data.ENNReal.Mul
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Real Gaussian cotype bounds for scalar synthesis

@@ -9,7 +9,7 @@ public import Mathlib.Topology.ClusterPt
 public import Mathlib.Topology.ExtendFrom
 public import Mathlib.Topology.MetricSpace.Basic
 public import Mathlib.Topology.MetricSpace.Bounded
-public import TauCeti.Topology.MapClusterPt
+import TauCeti.Topology.MapClusterPt
 
 /-!
 # Cluster sets and the continuous extension they produce

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ComplexShape.Signs
-public import TauCeti.Algebra.Homology.Monoidal.Summand
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
-public import TauCeti.CategoryTheory.Monoidal.Linear
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Linear
+import TauCeti.CategoryTheory.Monoidal.Preadditive
+public import Mathlib.CategoryTheory.Monoidal.Linear
 
 /-!
 # The tensor product of cochains

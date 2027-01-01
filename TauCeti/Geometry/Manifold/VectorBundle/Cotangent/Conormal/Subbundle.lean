@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Conormal.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
 import TauCeti.Analysis.Calculus.QuotientRange
@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Topology.FiberBundle.Pullback
+import TauCeti.Analysis.Normed.Operator.QuotientRange
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
 
 /-!
 # The conormal vector subbundle of a map

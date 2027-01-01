@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Convolution
+import TauCeti.Analysis.PDE.Incompressible.Convolution
 public import TauCeti.Analysis.PDE.Incompressible.LinearStokes
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Convolution.Lp
-public import TauCeti.MeasureTheory.Function.Lp.Convolution.SelfAdjoint
+import TauCeti.Analysis.Sobolev.WeakDeriv.Convolution.Lp
+import TauCeti.MeasureTheory.Function.Lp.Convolution.SelfAdjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Convolutions of weak solutions of the linear Stokes system

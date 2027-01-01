@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.AlmostComplex.StructureVariation
-public import TauCeti.Geometry.Symplectic.Duality
-public import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
 import TauCeti.Analysis.Normed.Algebra.Exponential
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import TauCeti.Analysis.Normed.Algebra.Basic
 
 /-!
 # The exponential chart of tame and compatible complex structures

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Manifold
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
-public import TauCeti.Geometry.Symplectic.Floer.Pullback
+import TauCeti.Geometry.Symplectic.Floer.Pullback
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The perturbation datum of a sphere with moving input ends in its end charts

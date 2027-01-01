@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Cone.FaceMorphism
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Convex.Cone.Face.Basic
 
 /-!
 # The barycentre of a toric cone

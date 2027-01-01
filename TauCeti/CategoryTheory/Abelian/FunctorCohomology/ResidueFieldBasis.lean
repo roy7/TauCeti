@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.CommAlgCat.TestRing
 public import TauCeti.Algebra.Homology.Ext.LerayHirsch
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Corepresentable
-public import TauCeti.Topology.LocallyConstant.DirectSum
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Corepresentable
+import TauCeti.Topology.LocallyConstant.DirectSum
+public import Mathlib.CategoryTheory.Abelian.FunctorCategory
+public import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 
 /-!
 # Leray–Hirsch bases from residue fields

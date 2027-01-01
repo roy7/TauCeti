@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Smooth.Center.Distribution
 public import TauCeti.LinearAlgebra.End.Preserving
 public import Mathlib.LinearAlgebra.Dual.Defs
+import TauCeti.CategoryTheory.Center.Linear
 
 /-!
 # Annihilators of test functions in the smooth centre

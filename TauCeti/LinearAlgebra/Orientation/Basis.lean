@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 import TauCeti.LinearAlgebra.Alternating.ConsCons
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import Mathlib.LinearAlgebra.Orientation
 
 /-!
 # The sign of a basis relative to an orientation

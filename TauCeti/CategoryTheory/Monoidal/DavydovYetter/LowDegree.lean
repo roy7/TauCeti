@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.CategoryTheory.Monoidal.DavydovYetter.Basic
 public import TauCeti.CategoryTheory.Monoidal.Derivation
 import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 
 /-!
 # Davydov–Yetter cohomology in low degrees

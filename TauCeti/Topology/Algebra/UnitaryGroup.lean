@@ -14,10 +14,11 @@ public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
 public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.Star.Unitary
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 import TauCeti.Analysis.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Block
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The unitary and special unitary matrix groups are compact

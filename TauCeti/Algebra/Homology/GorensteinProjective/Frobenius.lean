@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.GorensteinProjective.Extension
-public import TauCeti.CategoryTheory.Exact.FullSubcategory
+import TauCeti.Algebra.Homology.GorensteinProjective.Extension
+import TauCeti.CategoryTheory.Exact.FullSubcategory
 public import TauCeti.CategoryTheory.Exact.Frobenius
+import TauCeti.Algebra.Homology.GorensteinProjective.Projective
+import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
+public import TauCeti.Algebra.Homology.GorensteinProjective.Basic
 
 /-!
 # The Frobenius category of Gorenstein-projective modules

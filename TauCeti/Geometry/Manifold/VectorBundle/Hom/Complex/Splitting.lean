@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Splitting
 import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Complex.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # Smooth complex linear splittings of short exact sequences of complex vector bundles

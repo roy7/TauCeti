@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.GroupTheory.CrossedCocycle.Continuous
+import TauCeti.GroupTheory.CrossedCocycle.Continuous
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Semisimple
 import TauCeti.Analysis.Normed.Group.Int
 import TauCeti.GroupTheory.CrossedCocycle.Splitting
 import TauCeti.GroupTheory.OrderOfElement.Cauchy
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.PointTopology.NoSmallSubgroups
+public import TauCeti.GroupTheory.CrossedCocycle.Basic
+import TauCeti.Topology.Algebra.PointTopology.Group
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Analysis.Normed.MulAction
 
 /-!
 # Continuous homomorphisms from profinite groups to a complex L-group

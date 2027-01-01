@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.Instances.Sigma
 
 /-!
 # The inclusions of an indexed disjoint union are local diffeomorphisms

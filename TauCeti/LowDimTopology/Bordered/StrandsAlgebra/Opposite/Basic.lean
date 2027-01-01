@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Reverse
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The algebra of the reversed matched circle is the opposite algebra

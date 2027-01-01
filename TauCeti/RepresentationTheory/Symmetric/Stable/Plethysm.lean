@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Stable.InductionProduct
+import TauCeti.RepresentationTheory.Symmetric.Stable.InductionProduct
 public import TauCeti.RepresentationTheory.Tensor.WreathProduct
-public import TauCeti.RepresentationTheory.Symmetric.Stable.WreathProduct
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Map
+import TauCeti.RepresentationTheory.Symmetric.Stable.WreathProduct
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Map
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.LinearAlgebra.Basis.NonnegRepr.Map
 import TauCeti.RepresentationTheory.Symmetric.Stable.SchurPositive
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Schur
+public import TauCeti.GroupTheory.Perm.WreathProduct.Embedding
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
+public import TauCeti.RepresentationTheory.Induction.ClassFunction
+public import TauCeti.RepresentationTheory.Symmetric.Stable.FrobeniusCharacteristic
+import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Plethysm and characters induced from wreath products

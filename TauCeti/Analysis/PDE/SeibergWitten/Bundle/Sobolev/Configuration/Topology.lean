@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential.Separable
-import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Sobolev topology on smooth Seiberg–Witten configurations

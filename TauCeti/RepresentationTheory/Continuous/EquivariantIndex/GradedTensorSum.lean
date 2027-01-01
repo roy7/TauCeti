@@ -10,14 +10,17 @@ public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.E
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Index
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Kernel
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.EvenToOdd
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.GraphSpace
 public import TauCeti.RepresentationTheory.Continuous.Prod
-public import TauCeti.RepresentationTheory.Continuous.TensorProduct
+import TauCeti.RepresentationTheory.Continuous.TensorProduct
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct.GradedTensorSum
-public import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
+import TauCeti.RepresentationTheory.Continuous.Unitary.HilbertSum
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.External
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
-import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Prod
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.RepresentationTheory.Continuous.HermitianDilation
+import TauCeti.RepresentationTheory.Continuous.Transport
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The equivariant index of the graded tensor sum of two Hermitian dilations

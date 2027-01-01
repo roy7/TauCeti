@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.LocalRegularity
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev.Product
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
+import TauCeti.Geometry.Manifold.DifferentialOperator.LocalRegularity
+import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev.Product
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet.SingularSupport
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev.Embedding
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of solutions of quadratic elliptic equations on four-manifolds

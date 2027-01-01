@@ -15,9 +15,9 @@ module
 -- `IsSimpleRing.of_baseChange`, and the free-module instance that supplies it over a field
 -- is what proves `TauCeti.isSimpleRing_baseChange_iff`.
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-public import TauCeti.Algebra.Central.BaseChange
+import TauCeti.Algebra.Central.BaseChange
 public import TauCeti.Algebra.CentralSimple.Degree
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 -- Non-public: none of these appears in the type of an exported declaration.
 -- `Module.finrank_baseChange` is used only inside the proof of `TauCeti.Algebra.deg_baseChange`;
 -- the quotient algebra `RingCon.mkₐ` only inside the proof of `IsSimpleRing.of_baseChange`;
@@ -28,6 +28,7 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Congruence.Basic
 import TauCeti.Algebra.Central.Quaternion
+import TauCeti.Algebra.CentralSimple.TensorProduct
 
 /-!
 # Base change preserves central simplicity

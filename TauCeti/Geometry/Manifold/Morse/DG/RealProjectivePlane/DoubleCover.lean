@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Reversal
-public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.RealProjectivePlane
-public import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Classical
+import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Reversal
+import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.RealProjectivePlane
+import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Classical
+public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.OrientationTwist
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.Geometry.Manifold.Morse.Boundary.RealProjectivePlane
+public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.SphereCover
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Cohomology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fundamental class of the double cover of the real projective plane

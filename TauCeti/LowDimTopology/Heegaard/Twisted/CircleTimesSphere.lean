@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Exactness
+import TauCeti.Algebra.MonoidAlgebra.Exactness
 public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
 public import TauCeti.LowDimTopology.Heegaard.Twisted.Basic
 public import TauCeti.RingTheory.Regular.Tor
@@ -14,6 +14,8 @@ import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import Mathlib.LinearAlgebra.DirectSum.Finsupp
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
+import TauCeti.RingTheory.QuotSMulTop
 
 /-!
 # The twisted hat complex of the genus-one diagram of `S¹ × S²`

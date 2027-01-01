@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Matrix
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The integral Taylor matrix: reference values

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Character
 public import TauCeti.RepresentationTheory.Langlands.RealInvolution
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Buzzard–Gee involution for split GL₁ over ℝ

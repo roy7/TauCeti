@@ -9,10 +9,11 @@ public import Mathlib.Analysis.Convex.Topology
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Topology.Sets.Compacts
-public import TauCeti.Analysis.Convex.Join
+import TauCeti.Analysis.Convex.Join
 import Mathlib.Analysis.Normed.Affine.AddTorsorBases
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 import TauCeti.Topology.Algebra.Affine.Span
+public import Mathlib.Analysis.Convex.Join
 
 /-!
 # Topological properties of convex sets and segment unions

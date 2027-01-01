@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
-public import TauCeti.RingTheory.IntegralClosure.TensorProduct
+import TauCeti.RingTheory.IntegralClosure.TensorProduct
+public import Mathlib.RingTheory.Algebraic.Defs
 
 /-!
 # Finiteness of integral closures in algebraic algebras

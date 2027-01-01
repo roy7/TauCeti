@@ -8,10 +8,10 @@ module
 public import Mathlib.Algebra.Polynomial.Lifts
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.LinearAlgebra.Charpoly.Degree
+import TauCeti.LinearAlgebra.Charpoly.Degree
 public import TauCeti.NumberTheory.WeilNumber.Basic
 public import TauCeti.NumberTheory.WeilNumber.IotaWeight
-public import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.Charpoly
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 import TauCeti.Algebra.Polynomial.Splits

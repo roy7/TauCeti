@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Group.MinMax
+import TauCeti.Algebra.Order.Group.MinMax
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Cost.CyclicalMonotonicity
 public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
 import TauCeti.Data.Real.Truncation
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Complementary slackness, optimality certificates, and `c`-cyclical monotonicity

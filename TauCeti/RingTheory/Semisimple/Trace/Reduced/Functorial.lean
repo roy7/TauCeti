@@ -13,6 +13,7 @@ import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.RingTheory.Semisimple.Trace.Form
 import TauCeti.RingTheory.Trace.Regular
 import TauCeti.RingTheory.TwoSidedIdeal.Pi
+import TauCeti.RingTheory.Semisimple.CenterDimension
 
 /-!
 # Functoriality of the reduced trace of a semisimple algebra

@@ -18,6 +18,12 @@ import TauCeti.RepresentationTheory.Quotient
 import TauCeti.RepresentationTheory.Rep.Subrepresentation
 import TauCeti.RepresentationTheory.Stabilizer
 import TauCeti.LinearAlgebra.Charpoly.Inverse
+import TauCeti.LinearAlgebra.Charpoly.ExteriorPower
+import TauCeti.LinearAlgebra.Charpoly.TensorProduct
+import TauCeti.LinearAlgebra.SymmetricPower.Charpoly
+import TauCeti.LinearAlgebra.Charpoly.Roots
+public import TauCeti.RepresentationTheory.Charpoly
+import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Purity of representations under the operations of linear algebra

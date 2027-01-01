@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Basic
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.Pullback
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.LocallyConstantRank
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.RingTheory.Kaehler.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
 
 /-!
 # The cotangent sequence of a smooth morphism and its determinant

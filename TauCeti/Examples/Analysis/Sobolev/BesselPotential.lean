@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Gaussian
+import TauCeti.Analysis.Sobolev.BesselPotential.Gaussian
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DerivNorm
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
+public import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The `2π` witness for `H^{1,2}(ℝ)`

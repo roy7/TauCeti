@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.PL.Preimage
+import TauCeti.Topology.PL.Preimage
 public import Mathlib.Topology.OpenPartialHomeomorph.Composition
+public import TauCeti.Topology.PL.Map
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Polyhedral overlaps of compact chart patches

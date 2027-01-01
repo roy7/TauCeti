@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.VectorBundle.Complex.Clutching
 public import TauCeti.Topology.VectorBundle.Complexification
+import TauCeti.Topology.VectorBundle.Contractible
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Clutching numbers of complex vector bundles with a real structure

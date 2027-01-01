@@ -16,6 +16,13 @@ import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.UniversalPropert
 import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rank
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Naive
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The moduli problem `[Γ₀(N)]` where `N` is invertible

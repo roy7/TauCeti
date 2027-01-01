@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.TraceWord.Counting
-public import TauCeti.Data.Fintype.SmallRange
+import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.Data.Fintype.SmallRange
+import TauCeti.Data.Finset.Card
+public import Mathlib.Data.Sym.Sym2
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Logic.Equiv.Fin.Rotate
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
 
 /-!
 # Connected pairs of trace words

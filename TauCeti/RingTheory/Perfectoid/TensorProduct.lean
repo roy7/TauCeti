@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Perfectoid.Basic
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.RingTheory.Huber.TensorProduct.Perfect
 import TauCeti.RingTheory.Perfectoid.PerfectRing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Completed tensor products of perfectoid Tate rings in characteristic `p`

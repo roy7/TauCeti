@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Finrank
+import TauCeti.Geometry.Symplectic.Finrank
 public import TauCeti.Geometry.Symplectic.Restrict
 
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Every symplectic vector space carries a compatible almost complex structure

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Kummer.CoeffProP
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.RootsOfUnity
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ContinuousMulEquiv
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
+import TauCeti.FieldTheory.GaloisCohomology.Kummer.CoeffProP
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension.RootsOfUnity
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ContinuousMulEquiv
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.TrivialFp
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Existence
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The cohomological dimension of the absolute Galois group of a local field

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Character
-public import TauCeti.RepresentationTheory.WeilDeligne.Local.Geometric.Induction
+import TauCeti.RepresentationTheory.WeilDeligne.Local.Geometric.Induction
 
 import TauCeti.NumberTheory.WeilNumber.Twist
 import TauCeti.RepresentationTheory.Smooth.Character
+public import TauCeti.RepresentationTheory.Coinduced.FiniteLevel
+public import TauCeti.RepresentationTheory.WeilDeligne.Geometric.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Transfer
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Geometric characters of the multiplicative group of a local field

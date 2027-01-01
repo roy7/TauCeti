@@ -10,6 +10,10 @@ public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Space
 import TauCeti.Analysis.Normed.Order.ContinuousMap.Integral
 import TauCeti.Analysis.Normed.Order.Lattice.Complexification.PrincipalIdeal
 import TauCeti.Analysis.Normed.Order.Lattice.Power.ContinuousMap
+import TauCeti.Analysis.Normed.Order.PrincipalIdeal.ContinuousMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lower synthesis bounds for lattice power sums

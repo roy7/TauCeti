@@ -9,7 +9,8 @@ public import Mathlib.Analysis.Analytic.OfScalars
 public import Mathlib.Analysis.Analytic.RadiusLiminf
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import TauCeti.RingTheory.PowerSeries.Entire.Basic
-public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.RingTheory.PowerSeries.Restricted
 
 /-!
 # The radius of a power series

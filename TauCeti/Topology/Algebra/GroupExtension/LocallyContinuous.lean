@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LocallyContinuous
 public import TauCeti.Topology.Algebra.GroupExtension.Cohomology
-public import TauCeti.Topology.Constructions.TypeTags
+import TauCeti.Topology.Constructions.TypeTags
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Locally continuous factor sets and their classes

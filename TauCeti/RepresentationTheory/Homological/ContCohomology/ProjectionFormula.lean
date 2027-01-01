@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+import TauCeti.Topology.Algebra.Group.TransversalWord
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The projection formula for the explicit low-degree cup products

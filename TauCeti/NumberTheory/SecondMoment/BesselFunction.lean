@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.PiLp.CoordProd
+import TauCeti.Analysis.Normed.Lp.PiLp.CoordProd
 public import TauCeti.NumberTheory.SecondMoment.Filling
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # The global Bessel function of filling data

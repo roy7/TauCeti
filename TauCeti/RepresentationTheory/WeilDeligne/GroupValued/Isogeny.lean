@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.EssentiallyTempered
-public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Restriction
+import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Restriction
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.Etale
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.Sl2Triple
 import TauCeti.Algebra.AlgebraicGroup.Isogeny.Tangent

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Topology.ContinuousMap.Algebra
 public import TauCeti.Topology.VectorBundle.ContinuousSection
-public import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.Pullback
 import TauCeti.Topology.FiberBundle.Pullback
 
 /-!

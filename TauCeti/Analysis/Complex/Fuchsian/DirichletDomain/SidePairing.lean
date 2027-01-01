@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Polygon
+import TauCeti.Analysis.Complex.Fuchsian.DirichletDomain.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Polygon
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Presentation
 import TauCeti.Analysis.Complex.UpperHalfPlane.DirichletDomain.Faces
 import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
+public import TauCeti.MeasureTheory.Group.DirichletDomain.Faces
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
+import TauCeti.Topology.MetricSpace.IsometricSMul
 
 /-!
 # The side pairing of a Dirichlet polygon

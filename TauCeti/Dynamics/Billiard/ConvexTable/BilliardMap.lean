@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Dynamics.Billiard.GeneratingFunction
 import TauCeti.Dynamics.Billiard.Inverse
 import TauCeti.Topology.Instances.AddCircle.Annulus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard ball map of a convex table in the coordinates `(s, δ)`

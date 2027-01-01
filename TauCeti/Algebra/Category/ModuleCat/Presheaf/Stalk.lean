@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Stalk
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Pushforward
-public import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.Sheaves.Stalks
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import TauCeti.Topology.Sheaves.Stalks.FiniteFamilies
 

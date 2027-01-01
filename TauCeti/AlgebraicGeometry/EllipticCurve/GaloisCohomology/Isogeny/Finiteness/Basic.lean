@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Descent
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicallyFinitelyGenerated
-public import TauCeti.NumberTheory.LocalField.Generation.AbsoluteGaloisGroup
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicallyFinitelyGenerated
+import TauCeti.NumberTheory.LocalField.Generation.AbsoluteGaloisGroup
+import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Generation.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Finiteness of local isogeny cokernels

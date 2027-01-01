@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 /-!
 # The Thom class of a bundle pulled back to its orientation cover

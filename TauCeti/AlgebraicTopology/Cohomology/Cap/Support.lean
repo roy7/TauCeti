@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Relative
-public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Relative
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Relative
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.AlgebraicTopology.Singular.Subspace
+import TauCeti.Topology.Category.TopCat.Opens
 
 /-! # Support-local cap products on native relative chains
 

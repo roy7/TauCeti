@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.AdjointAction.GradingAut
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
-public import TauCeti.LinearAlgebra.Submodule.EqOn
+import TauCeti.LinearAlgebra.Submodule.EqOn
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 import TauCeti.Algebra.Lie.Dual
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Eigenspace

@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic
-public import TauCeti.Algebra.Group.Subgroup.Prod
-public import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
+import TauCeti.Algebra.Group.Subgroup.Prod
+import TauCeti.LinearAlgebra.QuadraticForm.DiscrNondegenerate
 import TauCeti.LinearAlgebra.Matrix.Congruence
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.LinearAlgebra.QuadraticForm.HalfDiscriminant
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The orthogonal similitude group scheme of a quadratic form

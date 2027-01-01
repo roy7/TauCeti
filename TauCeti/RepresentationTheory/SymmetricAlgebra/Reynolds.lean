@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
 import TauCeti.RingTheory.Invariant.Basic
 

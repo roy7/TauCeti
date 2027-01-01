@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
+import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Sigma
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 /-!
 # Countable families of slices of locally free actions

@@ -22,6 +22,8 @@ import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
 import TauCeti.LinearAlgebra.Matrix.LDU
 import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Completing-squares factorization for isotropic unitary transvections

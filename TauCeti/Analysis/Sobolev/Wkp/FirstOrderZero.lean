@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
 import TauCeti.Analysis.Sobolev.Wkp.Compactness
 import TauCeti.Analysis.Sobolev.Wkp.FixedPoint
 import TauCeti.LinearAlgebra.AffineSpace.AffineMap
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The space `W^{k+1,p}(Ω) ∩ W^{1,p}_0(Ω)`

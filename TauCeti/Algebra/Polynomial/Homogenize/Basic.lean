@@ -7,15 +7,16 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Expand
 public import Mathlib.Algebra.Polynomial.Expand
-public import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
+import TauCeti.Algebra.Polynomial.Homogenize.Evaluation
 public import Mathlib.Algebra.Squarefree.Basic
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.RingTheory.Polynomial.IntegralNormalization
-public import TauCeti.Algebra.Polynomial.Degree.Operations
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.Polynomial.Degree.Operations
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 import Mathlib.RingTheory.MvPolynomial.Tower
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Algebra.Polynomial.Homogenize
 
 /-!
 # Binary homogenization of a product of linear factors

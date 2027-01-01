@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of the dual of a morphism

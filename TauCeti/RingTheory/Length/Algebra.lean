@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Finiteness.Nakayama
 public import Mathlib.RingTheory.Length
-public import TauCeti.RingTheory.Artinian.FiniteLength
-public import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Artinian.FiniteLength
+import TauCeti.RingTheory.Length
 
 /-!
 # Length over a finite algebra

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Measure.Units.Basic
-public import TauCeti.NumberTheory.Padics.Measure.Clopen.Topology
+import TauCeti.NumberTheory.Padics.Measure.Clopen.Topology
+import TauCeti.NumberTheory.Padics.Measure.Pushforward
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Topologies on measures on the p-adic units

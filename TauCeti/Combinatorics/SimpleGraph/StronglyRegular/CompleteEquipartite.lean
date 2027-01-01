@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
-public import TauCeti.Combinatorics.SimpleGraph.CompleteMultipartite
+import TauCeti.Combinatorics.SimpleGraph.CompleteMultipartite
 import TauCeti.Data.Set.Card
+public import Mathlib.Combinatorics.SimpleGraph.CompleteMultipartite
 
 /-!
 # Complete equipartite graphs are strongly regular

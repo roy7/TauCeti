@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Primary
+import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Primary
 import Mathlib.RingTheory.Ideal.Int
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Finrank
@@ -14,6 +14,10 @@ import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Cyclotomic
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
 import TauCeti.RingTheory.Ideal.Span.Basic
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.EisensteinPrimary
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Ideal
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # The Eisenstein reciprocity law

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Curve.Circle.PrincipalPart
-public import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Curve.Circle.PrincipalPart
+import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.Analysis.Meromorphic.Basic
+public import TauCeti.Analysis.Contour.Residue.Basic
 
 /-!
 # A circle integral with two simple poles

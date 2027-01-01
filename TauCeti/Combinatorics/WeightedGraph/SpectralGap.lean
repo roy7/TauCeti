@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.WeightedGraph.Cut
 public import TauCeti.Combinatorics.WeightedGraph.Laplacian.Kernel
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The spectral gap of a weighted graph and the normalized cut

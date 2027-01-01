@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Perfect
-public import TauCeti.GroupTheory.Subgroup.NormalGeneration
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Perfect
+import TauCeti.GroupTheory.Subgroup.NormalGeneration
 import TauCeti.Algebra.Group.Subgroup.Closure
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Suzuki.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # An element of order eleven normally generates the permutation model of `Suz`

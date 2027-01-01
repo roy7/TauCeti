@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.IsotropicOscillator
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Action
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Period.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Collision
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: a bound Kepler orbit and the isotropic oscillator of unit frequency

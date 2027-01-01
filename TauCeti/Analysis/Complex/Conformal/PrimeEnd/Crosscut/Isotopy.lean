@@ -16,6 +16,9 @@ import TauCeti.Topology.ContinuousMap.Glue.ClosedEmbeddings
 import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.Homotopy.AmbientIsotopyConj
 import TauCeti.Topology.Homotopy.Isotopy.Alexander
+import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.Analysis.Normed.Module.FilledHull
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary-fixed isotopy of crosscuts in a planar Jordan disc

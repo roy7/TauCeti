@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.HexGraph
 public import TauCeti.Probability.Gibbs.Dimer.Specification
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Lozenge type weights give the uniform dimer specification

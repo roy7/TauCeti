@@ -8,9 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 public import Mathlib.LinearAlgebra.Matrix.DotProduct
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
-public import TauCeti.Geometry.Symplectic.Lagrangian.TotallyReal
-public import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.TotallyReal
+import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
 public import TauCeti.LinearAlgebra.TotallyReal.CompatibleForm
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal primitive of a maximal totally real subspace

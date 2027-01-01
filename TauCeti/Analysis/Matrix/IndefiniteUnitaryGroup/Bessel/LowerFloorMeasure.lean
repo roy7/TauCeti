@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Heisenberg
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Weyl.Basic
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Weyl.Basic
 public import TauCeti.MeasureTheory.Measure.Haar.DistribChar.Units
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The measures of the floors below the top floor

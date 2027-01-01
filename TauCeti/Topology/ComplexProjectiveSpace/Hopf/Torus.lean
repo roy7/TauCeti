@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Basic
 public import TauCeti.Topology.ComplexProjectiveSpace.Inclusion
 public import TauCeti.Topology.FiberBundle.MapFiber
-public import TauCeti.Topology.FiberBundle.Principal.Projection
+import TauCeti.Topology.FiberBundle.Principal.Projection
 import TauCeti.Topology.ContinuousMap.Pi
+import TauCeti.Topology.Homotopy.HomotopyGroup.Product
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The finite models `(S²ⁿ⁺¹)^ι → (CPⁿ)^ι` of the universal torus bundle

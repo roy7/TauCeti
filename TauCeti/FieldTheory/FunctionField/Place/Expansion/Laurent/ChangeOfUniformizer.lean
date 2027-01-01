@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.CoefficientField
+import TauCeti.RingTheory.LaurentSeries.Basic
 
 /-!
 # Residues under a change of uniformizer

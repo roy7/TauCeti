@@ -9,9 +9,9 @@ public import Mathlib.Algebra.Category.Grp.Adjunctions
 public import Mathlib.CategoryTheory.Subfunctor.Image
 public import TauCeti.Algebra.Category.Grp.FunctorTensor
 public import TauCeti.CategoryTheory.Elements.Abelian
-public import TauCeti.CategoryTheory.Elements.Fiber
+import TauCeti.CategoryTheory.Elements.Fiber
 public import TauCeti.CategoryTheory.Elements.TautologicalSection
-public import TauCeti.CategoryTheory.Subfunctor.Basic
+import TauCeti.CategoryTheory.Subfunctor.Basic
 import Mathlib.Algebra.DirectSum.Finsupp
 import TauCeti.GroupTheory.FreeGroup.GeneratorEquiv
 import Mathlib.LinearAlgebra.TensorProduct.Basis

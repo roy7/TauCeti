@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Lattice.Nat
-public import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.GroupTheory.Commutator.Basic
 
 import Mathlib.Algebra.Group.Subgroup.Pointwise
+public import Mathlib.GroupTheory.Commutator.Basic
 
 /-!
 # Uniform commutator length

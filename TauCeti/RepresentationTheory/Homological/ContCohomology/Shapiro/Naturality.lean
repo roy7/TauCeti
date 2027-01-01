@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Pullback
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Naturality and restriction compatibility of explicit Shapiro maps

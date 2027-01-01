@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.CAD.Lazard.Basic
-public import TauCeti.Geometry.RealAlgebraic.Projection.Lazard.Lifting
+import TauCeti.Geometry.RealAlgebraic.CAD.Lazard.Basic
+import TauCeti.Geometry.RealAlgebraic.Projection.Lazard.Lifting
+public import TauCeti.Geometry.RealAlgebraic.Projection.Lazard.Basic
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Reindex
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.Geometry.RealAlgebraic.CAD.Basic
+import TauCeti.Algebra.MvPolynomial.Equiv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lifting a CAD adapted to the Lazard projection

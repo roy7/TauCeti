@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NonlinearEquations.RadialLipschitz
+import TauCeti.Analysis.NonlinearEquations.RadialLipschitz
 import TauCeti.Analysis.SpecialFunctions.Pow.Regularity
+public import TauCeti.Analysis.Calculus.Newton
 
 /-!
 # Examples: the radii of local Newton convergence are sharp

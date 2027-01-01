@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Degree
 public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.FiniteHolomorphicMap
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Cusp.LocalMultiplicity
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Elliptic.LocalMultiplicity
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Tower
+public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Ramification
+import TauCeti.Data.Setoid.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Divisors of finite-index maps of Fuchsian quotients

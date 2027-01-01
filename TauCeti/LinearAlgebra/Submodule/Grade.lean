@@ -9,7 +9,7 @@ public import Mathlib.Data.Set.Card
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.Order.Grade
 public import Mathlib.RingTheory.Length
-import TauCeti.LinearAlgebra.Dimension.CovBy
+public import TauCeti.LinearAlgebra.Dimension.CovBy
 import TauCeti.Order.Grade.Dual
 import TauCeti.Order.Grade.Height
 import TauCeti.Order.Grade.MaxChain

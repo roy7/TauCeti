@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ButcherTree.Finite
+import TauCeti.Combinatorics.ButcherTree.Finite
 public import TauCeti.RingTheory.PowerSeries.ColoredEuler
+public import TauCeti.Combinatorics.ButcherTree.Basic
+import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Counting rooted trees

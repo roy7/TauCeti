@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
-public import TauCeti.Probability.Distributions.MatrixNormal.Transforms
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.MatrixNormal.Transforms
 import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
+public import TauCeti.Probability.Distributions.MatrixNormal.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of matrix normal linear statistics

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
+import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
 public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Classical
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Signed
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.Signed
+public import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Covering
+import TauCeti.Algebra.Homology.DG.Twisted.TwoGenerators
+import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse homology of the circle with coefficients in the fibre chains of a covering

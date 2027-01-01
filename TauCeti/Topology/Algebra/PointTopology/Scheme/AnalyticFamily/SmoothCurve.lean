@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Chart
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 
 /-!
 # The points of a smooth curve as a one-dimensional analytic manifold

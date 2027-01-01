@@ -9,11 +9,16 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.CDF
 public import TauCeti.Probability.Determinantal.JointCountLaw
 public import TauCeti.Probability.Determinantal.TracyWidom
-public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LocalScaling
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.LocalScaling
 import TauCeti.MeasureTheory.Integral.Exp.TailL2
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import TauCeti.Probability.Determinantal.SecondMoment
 import TauCeti.Probability.RandomMatrices.GaussianEnsemble.AiryLimit
+import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Eigenvalues
+public import TauCeti.Probability.RandomMatrices.GaussianEnsemble.Measure
+public import TauCeti.Probability.PointProcess.ParticleCount
+public import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # The Tracy–Widom limit of the largest GUE eigenvalue

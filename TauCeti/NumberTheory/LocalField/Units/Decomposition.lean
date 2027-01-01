@@ -8,12 +8,20 @@ module
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
-public import TauCeti.NumberTheory.LocalField.Teichmuller
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.NumberTheory.LocalField.Teichmuller
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import TauCeti.RingTheory.Valuation.Discrete.UnitPart
 public import TauCeti.Topology.Algebra.Group.Shear
 import TauCeti.Topology.Algebra.ValuativeRel.NormalizedValuation
+public import TauCeti.RingTheory.Henselian.Teichmuller.Basic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.FieldTheory.PurelyInseparable.Basic
 
 /-!
 # The structure of the multiplicative group of a local field

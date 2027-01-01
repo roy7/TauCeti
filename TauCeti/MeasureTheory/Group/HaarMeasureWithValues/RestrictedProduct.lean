@@ -7,12 +7,14 @@ module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.RCLike
 public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
-public import TauCeti.Topology.Algebra.RestrictedProduct.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.Basic
 public import TauCeti.Topology.LocallyConstant.CompactSupport.RestrictedProduct
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.LinearAlgebra.PiTensorProduct.Restricted.Update
 import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.InvariantDistribution
 import TauCeti.RepresentationTheory.Smooth.CompactSupport.RestrictedProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integrals of factorizable test functions on a restricted product

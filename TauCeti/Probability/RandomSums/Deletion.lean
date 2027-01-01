@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.Sign
-public import TauCeti.Probability.RandomSums.Symmetry
-public import TauCeti.Probability.IndependentSeries.Reflection
+import TauCeti.Probability.Independence.Sign
+import TauCeti.Probability.RandomSums.Symmetry
+import TauCeti.Probability.IndependentSeries.Reflection
+public import TauCeti.Probability.IndependentSeries.PartialSum
+import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
+public import Mathlib.Probability.Independence.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Deleting terms from independent symmetric sums

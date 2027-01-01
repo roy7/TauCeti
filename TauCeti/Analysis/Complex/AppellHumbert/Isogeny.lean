@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.ComplexLattice
 public import TauCeti.Analysis.Complex.AppellHumbert.Pullback
+public import TauCeti.Algebra.Module.ZLattice.Complex
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Theta sections under scalar isogenies

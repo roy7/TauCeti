@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.SquareClassGroup.Real
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Hyperbolic
-public import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Hyperbolic
+import TauCeti.FieldTheory.SquareClassGroup.Real
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Hyperbolic
+import TauCeti.Topology.Algebra.QuadraticForm.OrthogonalGroup.Hyperbolic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+public import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The real Spin image of the hyperbolic plane

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.SeparableDescent
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CharacterLattice
-public import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Character.SeparableDescent
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CharacterLattice
+import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Rational characters and split groups of multiplicative type

@@ -9,14 +9,17 @@ public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import TauCeti.Analysis.CStarAlgebra.TracialFunctional
 public import TauCeti.Analysis.VonNeumannAlgebra.Cyclic
 public import TauCeti.Analysis.VonNeumannAlgebra.Finite
-public import TauCeti.Analysis.VonNeumannAlgebra.Lattice
+import TauCeti.Analysis.VonNeumannAlgebra.Lattice
 public import TauCeti.Analysis.VonNeumannAlgebra.NormalFunctional
-public import TauCeti.MeasureTheory.Function.Lp.CountBasis
+import TauCeti.MeasureTheory.Function.Lp.CountBasis
 public import TauCeti.RepresentationTheory.Continuous.RightRegular
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 import TauCeti.Analysis.CStarAlgebra.DedekindFinite
 import TauCeti.Analysis.InnerProductSpace.Positive.VectorFunctional
 import TauCeti.RepresentationTheory.Continuous.Unitary.VonNeumann
+public import TauCeti.Analysis.VonNeumannAlgebra.Adjoin
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Group von Neumann algebras, mutual commutants, Fourier coefficients, and the canonical trace

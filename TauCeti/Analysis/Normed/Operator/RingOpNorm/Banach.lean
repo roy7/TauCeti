@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RingOpNorm
-public import TauCeti.Analysis.Normed.Ring.UnitBall
+import TauCeti.Analysis.Normed.Ring.UnitBall
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Banach module and Banach ring of operators over Tate scalars

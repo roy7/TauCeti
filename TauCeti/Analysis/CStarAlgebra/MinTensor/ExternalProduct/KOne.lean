@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Cone.Bott.Periodicity
+import TauCeti.Analysis.CStarAlgebra.Cone.Bott.Periodicity
 public import TauCeti.Analysis.CStarAlgebra.Cone.KOneSuspension
 public import TauCeti.Analysis.CStarAlgebra.Cone.MinTensor
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.ExternalProduct.Basic
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Unital
+public import TauCeti.Analysis.CStarAlgebra.Cone.Bott.Map
 
 /-!
 # External products with `K₁`

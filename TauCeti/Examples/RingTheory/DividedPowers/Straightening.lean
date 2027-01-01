@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.WordFiltration.Ordered
-public import TauCeti.RingTheory.DividedPowers.Filtration
+import TauCeti.Algebra.WordFiltration.Ordered
+import TauCeti.RingTheory.DividedPowers.Filtration
 
 /-!
 # Straightening a single divided-power coordinate

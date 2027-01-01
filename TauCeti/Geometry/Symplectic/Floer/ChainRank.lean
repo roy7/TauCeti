@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.CoefficientComparison
 public import TauCeti.Geometry.Symplectic.Floer.NovikovRing
-public import TauCeti.RingTheory.NovikovSeries.ChainRank
+import TauCeti.RingTheory.NovikovSeries.ChainRank
+public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The chain-rank bound for Floer counts on a spherically `c₁`-zero target

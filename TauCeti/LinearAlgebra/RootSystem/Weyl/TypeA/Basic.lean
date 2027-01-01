@@ -7,8 +7,10 @@ module
 
 public import Mathlib.GroupTheory.Perm.Sign
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Weyl groups of type A

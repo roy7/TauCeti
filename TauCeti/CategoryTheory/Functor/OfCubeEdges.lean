@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Category.Preorder
 public import Mathlib.Data.Finset.Grade
 public import Mathlib.Order.ModularLattice
 import Mathlib.Data.Finset.Interval
-import TauCeti.CategoryTheory.Category.Preorder
+public import TauCeti.CategoryTheory.Category.Preorder
 
 /-!
 # Commutative cubes from their edge maps

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.RealOrder
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.Multiplicative
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.Multiplicative
 import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol.InvariantWeight
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.DimensionZero
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Equivariant
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Invariant
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 import TauCeti.LinearAlgebra.LinearMap.Segment
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.ExternalProduct.ProductAction
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex.ExternalProduct
+import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
+public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.External
 
 /-!
 # Multiplicativity of the equivariant index for elliptic operators of any real orders

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Basic
+import TauCeti.Probability.Distributions.Gaussian.QuadraticForm.Basic
 public import TauCeti.Probability.Distributions.Wishart.Basic
 public import TauCeti.Probability.Distributions.Wishart.Nonsingular
 
@@ -13,6 +13,11 @@ import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Divergence
 import TauCeti.Analysis.SpecialFunctions.MultivariateGamma.Integral
 import TauCeti.LinearAlgebra.Matrix.InvSub
 import TauCeti.Probability.Moments.Pi
+import TauCeti.Analysis.Matrix.PosDef.Measurable
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.Sqrt
+import TauCeti.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Exponential moments of the Wishart families

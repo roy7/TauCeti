@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Matrix.SpectralMeasure.SingularValues
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Perturbing sample covariance spectral measures

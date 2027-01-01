@@ -9,7 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.Continuous
 public import Mathlib.Analysis.Normed.Group.BallSphere
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
 public import Mathlib.Order.Interval.Set.Defs
-public import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.InnerProductSpace.Reflection
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 /-!
 # The unit ball swept out by chords parallel to a unit vector

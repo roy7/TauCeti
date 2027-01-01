@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Pair
-public import TauCeti.Topology.VectorBundle.Thom.LineBundle
+import TauCeti.Topology.VectorBundle.Thom.LineBundle
 import TauCeti.Geometry.Manifold.Morse.Bott.Thom.DiscSpherePair
+import TauCeti.Geometry.Manifold.Morse.Bott.Homology
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Crossing the level of a Morse–Bott submanifold of index one

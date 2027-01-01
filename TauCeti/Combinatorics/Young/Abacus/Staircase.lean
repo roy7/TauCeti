@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Young.Abacus.Basic
 public import TauCeti.Combinatorics.Young.Staircase
+import TauCeti.Combinatorics.Young.Diagram
 
 /-!
 # The staircases are the `2`-cores

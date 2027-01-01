@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.BoundaryNonvanishing
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.BoundaryNonvanishing
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.OfType
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
 import TauCeti.Analysis.Complex.RealIdentity
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
@@ -19,6 +19,11 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteTateIntegral
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Haar
 import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
 import TauCeti.NumberTheory.NumberField.Global.Ideles.ThetaSum
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.DirichletDensity.PrimeDensity
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Analytic continuation and nonvanishing of partial Hecke `L`-functions at `s = 1`

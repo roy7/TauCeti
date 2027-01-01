@@ -12,6 +12,7 @@ public import TauCeti.GroupTheory.PGroup.Extraspecial
 import Mathlib.Algebra.Module.ZMod
 import TauCeti.GroupTheory.NormalSubgroup.Uniserial
 import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.GroupTheory.NormalSubgroup.Lattice
 
 /-!
 # Normal subgroups of a group with a normal extraspecial subgroup

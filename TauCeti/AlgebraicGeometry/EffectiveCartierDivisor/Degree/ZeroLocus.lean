@@ -5,13 +5,22 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.ZeroLocus
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.ZeroLocus
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
 public import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.Disconnected.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Pullback
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fixed-degree divisors from fibrewise injective functionals

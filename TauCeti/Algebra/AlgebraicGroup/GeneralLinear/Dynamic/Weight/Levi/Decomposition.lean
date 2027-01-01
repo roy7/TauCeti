@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Normal
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 
 /-!
 # The limit morphism from a weight parabolic to its Levi subgroup

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Multiplication
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Map
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Multiplication
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Map
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.SpectralSubspace
+public import TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.Basic
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 
 /-!
 # The spectral types of a multiplication operator

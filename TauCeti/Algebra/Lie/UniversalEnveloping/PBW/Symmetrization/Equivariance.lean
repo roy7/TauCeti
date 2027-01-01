@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Equiv
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Equiv
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Powers
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Injective
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Map
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Adjoint equivariance and filtration of PBW symmetrization

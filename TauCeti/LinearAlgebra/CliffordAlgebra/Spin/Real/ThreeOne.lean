@@ -7,7 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.ThreeOne
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Four
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
 
 /-!
 # The Lorentzian real Spin group in dimension four

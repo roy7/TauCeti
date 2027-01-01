@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Sobolev.Path.LpBundle
 public import TauCeti.Geometry.Manifold.Sobolev.Path.TrajectorySection.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.Immersion
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The trajectory section of the bundle of `Lᵖ` vector fields along Sobolev paths

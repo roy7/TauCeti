@@ -20,6 +20,8 @@ import TauCeti.Probability.Distributions.Gaussian.HeatKernel
 import TauCeti.Probability.Distributions.Gaussian.PrekopaLeindler
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
 import TauCeti.Probability.HasLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Negative moments of Brownian motion and the inverse radius

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Noetherian.Defs
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Core
+import TauCeti.Algebra.Coalgebra.Subcomodule.Core
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Finiteness

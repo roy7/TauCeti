@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 import Mathlib.Algebra.Order.Group.Cyclic
 import Mathlib.Topology.Algebra.Order.ArchimedeanDiscrete
 import TauCeti.Topology.Algebra.Group.ConjPeriods
+public import Mathlib.Topology.Algebra.Group.Matrix
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Normalized cusp data of a Fuchsian group

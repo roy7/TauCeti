@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Cone.Product
+import TauCeti.Geometry.Toric.Analytic.Cone.Product
 public import TauCeti.Geometry.Toric.Analytic.Fan.Product.Basic
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Holomorphic
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Holomorphic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
 
 /-!
 # The biholomorphism of analytic toric products

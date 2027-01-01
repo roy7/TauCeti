@@ -12,6 +12,7 @@ public import TauCeti.Topology.ContinuousMap.Vervaat
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure.Slutsky
 import TauCeti.Probability.GaltonWatson.JointLimit
 import TauCeti.Probability.GaltonWatson.VervaatLimit
+import TauCeti.Combinatorics.Tree.Plane.Interpolated.Limit
 
 /-!
 # Aldous's limit theorem for contours of conditioned trees

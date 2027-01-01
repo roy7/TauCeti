@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.StrictLevel
 import TauCeti.NumberTheory.Modular.Generators
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Gamma.Two
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The normal closures of `T` and `T²` in `SL(2, ℤ)`

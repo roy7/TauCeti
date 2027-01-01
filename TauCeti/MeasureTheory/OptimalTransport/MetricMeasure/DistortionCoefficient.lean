@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 public import Mathlib.Analysis.SpecialFunctions.Sqrt
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.SineRatio
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.SineRatio
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!

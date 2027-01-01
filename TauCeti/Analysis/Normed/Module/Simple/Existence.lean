@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Ring.Units
 public import Mathlib.RingTheory.SimpleModule.Basic
-public import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Analysis.Normed.Module.Quotient
 
 /-!
 # Banach norms on algebraic simple modules

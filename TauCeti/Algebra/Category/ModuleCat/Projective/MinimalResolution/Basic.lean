@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
-public import TauCeti.RingTheory.LocalRing.Module
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Module
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import TauCeti.CategoryTheory.Exact.Resolution.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Minimal finite resolutions over a local ring

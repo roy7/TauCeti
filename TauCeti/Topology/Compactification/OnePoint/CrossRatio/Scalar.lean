@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Field.CrossRatio
 public import TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
 
 /-!
 # Scalar-valued cross-ratio on the projective line

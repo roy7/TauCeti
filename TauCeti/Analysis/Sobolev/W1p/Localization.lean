@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
 public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Sobolev.CompactSupport
+public import TauCeti.Analysis.Sobolev.W1p.Extension
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev localization across a chart boundary

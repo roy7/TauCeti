@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic
 public import TauCeti.Analysis.InnerProductSpace.Harmonic.Superharmonic
-public import TauCeti.MeasureTheory.Integral.EReal.Basic
+import TauCeti.MeasureTheory.Integral.EReal.Basic
 import Mathlib.Topology.TietzeExtension
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Integral.SuperMeanValue
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.Instances.EReal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Upper semicontinuous subharmonic functions

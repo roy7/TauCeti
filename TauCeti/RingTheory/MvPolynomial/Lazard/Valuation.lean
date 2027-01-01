@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
 public import Mathlib.RingTheory.MvPowerSeries.LexOrder
-public import TauCeti.Algebra.MvPolynomial.Equiv
-public import TauCeti.Data.Finsupp.MapDomain
-public import TauCeti.Data.Finsupp.Weight
+import TauCeti.Algebra.MvPolynomial.Equiv
+import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.Data.Finsupp.Weight
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
 import Mathlib.Algebra.MvPolynomial.Polynomial
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Lazard valuation of a multivariate polynomial at a point

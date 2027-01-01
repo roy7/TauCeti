@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.Basic
 public import TauCeti.AlgebraicGeometry.TangentSpace.SplitSquareZero
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
 import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp.Torsion
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Tangent lines of a commutative group scheme with an action of a ring

@@ -14,6 +14,7 @@ import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Prod
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Translation invariance from a vanishing directional derivative

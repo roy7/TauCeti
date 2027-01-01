@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Group.Hom.Instances
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
 public import TauCeti.Topology.Algebra.Group.Hom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Graded commutativity of explicit low-degree cup products

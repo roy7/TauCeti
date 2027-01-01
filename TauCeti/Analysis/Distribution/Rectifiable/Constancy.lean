@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Constancy.Current
+import TauCeti.Analysis.Distribution.Constancy.Current
 public import TauCeti.Analysis.Distribution.Rectifiable.Integral.Basic
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Distribution.TestFunction.TopDegree
 
 /-!
 # Integral constancy in top degree

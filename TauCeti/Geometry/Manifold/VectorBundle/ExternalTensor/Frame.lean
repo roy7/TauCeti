@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Riemannian
 import TauCeti.Analysis.InnerProductSpace.TensorProduct
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ParsevalFrame
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Frames of pure tensors in an external tensor product

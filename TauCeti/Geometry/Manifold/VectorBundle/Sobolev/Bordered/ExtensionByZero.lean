@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.Transfer
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Atlas.Transfer
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extension by zero from one chart over a surface with boundary

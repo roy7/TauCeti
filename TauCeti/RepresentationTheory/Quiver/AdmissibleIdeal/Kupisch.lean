@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Length
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Vertex
-public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Vertex
-public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Nakayama
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Vertex
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Vertex
+import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Nakayama
 import TauCeti.Algebra.Module.Projective.Local
 import TauCeti.Combinatorics.Quiver.Star
 import TauCeti.RingTheory.Idempotents.Projective
 import TauCeti.RingTheory.Uniserial.Radical
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Nakayama
+public import TauCeti.RingTheory.Serial.Basic
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.VertexIdeal
+import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Radical.Basic
+public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Kupisch series of left serial bound quiver algebras

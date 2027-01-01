@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.FDRep.Basic
 import TauCeti.RepresentationTheory.OfModule
+public import Mathlib.RepresentationTheory.FDRep
 
 /-!
 # Simple modules over a group algebra as simple objects of `FDRep k G`

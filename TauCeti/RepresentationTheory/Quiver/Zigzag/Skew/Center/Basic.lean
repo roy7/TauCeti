@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Subalgebra.Center.Basic
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Multiplication
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Multiplication
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Basis
 
 /-!
 # The centre of a skew-zigzag algebra

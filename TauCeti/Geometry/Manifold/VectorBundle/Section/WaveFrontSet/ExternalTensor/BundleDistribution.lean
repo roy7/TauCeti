@@ -9,14 +9,16 @@ public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Covector
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Map
 public import TauCeti.Geometry.Manifold.VectorBundle.ModelChange
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ModelChange
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ModelChange
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.TensorProduct.Cone
 public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap.CutoffFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Gluing
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.ReproducingFamily
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # External tensor products of distributional sections of vector bundles

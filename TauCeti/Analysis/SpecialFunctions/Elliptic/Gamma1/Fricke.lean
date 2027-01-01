@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Moduli
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.ScalarMap
+import TauCeti.Analysis.SpecialFunctions.Elliptic.ScalarMap
 public import TauCeti.NumberTheory.ModularForms.Fricke.OrbitSpace
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.SemidirectProduct
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.NumberTheory.ModularForms.Fricke.Operator
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The Fricke involution of `Γ₁(N) \ ℍ` is the quotient by the marked point

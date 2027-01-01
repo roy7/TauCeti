@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.Stable.SpectrallyPositive
 public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Map
 import TauCeti.Probability.LocalLimit.Stable.NormalAttraction
+import TauCeti.Probability.Distributions.Stable.NormalAttraction
 
 /-!
 # The lattice local limit theorem with a spectrally positive stable limit

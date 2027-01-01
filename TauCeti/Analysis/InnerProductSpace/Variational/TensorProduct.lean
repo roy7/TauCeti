@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Kernel
-public import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Kernel
+import TauCeti.Analysis.InnerProductSpace.Variational.EigenExpansion
 import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 
 /-!

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.Map.Norm
+import TauCeti.Geometry.Manifold.Sobolev.Map.Norm
 import TauCeti.Analysis.Sobolev.Local.FirstOrder.NormRpow
 import TauCeti.Analysis.Sobolev.WeakDeriv.NormRpow
+public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
+public import TauCeti.Geometry.Manifold.MFDeriv.Norm
 
 /-!
 # Examples: the norm of the differential of a Sobolev map

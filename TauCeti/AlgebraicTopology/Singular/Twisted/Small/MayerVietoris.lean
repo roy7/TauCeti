@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # The signed small-chain sequence with local coefficients

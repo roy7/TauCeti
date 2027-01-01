@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Semicontinuity.Defs
-public import TauCeti.Analysis.Normed.Lp.Basic
+import TauCeti.Analysis.Normed.Lp.Basic
 public import TauCeti.MeasureTheory.Integral.OuterIntegral.WeakConvergence
 public import TauCeti.MeasureTheory.Measure.BoundedFn.Basic
 

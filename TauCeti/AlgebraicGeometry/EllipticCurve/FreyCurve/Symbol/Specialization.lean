@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.FreyCurve.Symbol.Certifica
 public import TauCeti.FieldTheory.FunctionField.Place.MilnorK
 -- Proof-only: `{-1, 5} ≠ 0` is read off from the `5`-adic valuation.
 import Mathlib.NumberTheory.Padics.PadicNumbers
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The symbol `{v, w} + {-1, h}` is not a constant

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CohenMacaulay.Flat
-public import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.CohenMacaulay.Flat
+import TauCeti.RingTheory.Smooth.Regular
+public import TauCeti.RingTheory.CohenMacaulay.Ring
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Smooth algebras over Cohen–Macaulay rings

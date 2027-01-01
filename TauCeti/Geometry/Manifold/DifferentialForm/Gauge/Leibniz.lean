@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Derivation
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The graded Leibniz rules of the covariant exterior derivative

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LevyProcesses.StrongMarkov
+import TauCeti.Probability.LevyProcesses.StrongMarkov
 public import TauCeti.Probability.Process.Poisson.Filtered
 import TauCeti.Probability.Independence.Filtration
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
@@ -13,6 +13,8 @@ import TauCeti.Probability.LevyProcesses.Poisson.Basic
 import TauCeti.Probability.Process.Filtration.Natural
 import TauCeti.Probability.Process.Poisson.Existence
 import TauCeti.Probability.Process.Stopping
+public import TauCeti.Probability.LevyProcesses.Basic
+public import Mathlib.Probability.Process.Stopping
 
 /-!
 # Examples: the strong Markov property of Lévy processes

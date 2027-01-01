@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.IsoClass
 public import TauCeti.Combinatorics.PermutationTriple.Orders.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dividing-order conditions on isomorphism classes of permutation triples

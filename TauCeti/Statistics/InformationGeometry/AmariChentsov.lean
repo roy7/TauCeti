@@ -9,6 +9,7 @@ public import TauCeti.Statistics.InformationGeometry.Simplex
 import TauCeti.Statistics.InformationGeometry.Chentsov
 import TauCeti.LinearAlgebra.BilinearForm.Trilinear.Perm
 import Mathlib.Tactic.FieldSimp
+import TauCeti.Analysis.Convex.StdSimplex.Dense
 
 /-!
 # Uniqueness of the Amari–Chentsov tensor

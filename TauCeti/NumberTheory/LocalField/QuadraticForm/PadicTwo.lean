@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HilbertSymbol.Basic
+import TauCeti.NumberTheory.HilbertSymbol.Basic
 public import TauCeti.NumberTheory.Padics.SerreSigns
 public import TauCeti.NumberTheory.Padics.Basic
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
@@ -15,6 +15,8 @@ import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.NumberTheory.LocalField.Padic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Bimultiplicativity
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hilbert symbol over `ℚ_2`

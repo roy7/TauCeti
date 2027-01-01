@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicTopology.GraphOfSpaces.TotalSpace
 public import TauCeti.GroupTheory.GraphOfGroups.Pre.Presentation
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.Topology.Homotopy.Path
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Crossing paths and the van Kampen homomorphism

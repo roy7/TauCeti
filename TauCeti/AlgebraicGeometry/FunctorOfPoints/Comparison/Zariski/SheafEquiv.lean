@@ -7,8 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.Zariski.Basic
-public import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
-public import TauCeti.CategoryTheory.Sites.DenseSubsite.OneHypercoverDense
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
+import TauCeti.CategoryTheory.Sites.DenseSubsite.OneHypercoverDense
 
 /-!
 # Zariski sheaves on LRS-schemes are Zariski sheaves on affines

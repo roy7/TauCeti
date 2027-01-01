@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-!
 # The manifold structure on an open ball

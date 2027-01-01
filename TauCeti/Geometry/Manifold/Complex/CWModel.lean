@@ -6,15 +6,27 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Immersion
-public import TauCeti.Geometry.Manifold.Complex.Analytic
-public import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Morse
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Proper
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Relative
+import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.Complex.Pseudoconvex.Morse
+import TauCeti.Geometry.Manifold.Morse.CWModel.Proper
+import TauCeti.Geometry.Manifold.Morse.CWModel.Relative
 public import TauCeti.Geometry.Manifold.RegularValue.Polynomial
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Manifold.Exhaustion
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Topology.CWComplex.Classical.Finite
+import TauCeti.Geometry.Manifold.Complex.SquaredDistance
+public import TauCeti.Geometry.Manifold.Complex.LeviForm
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+public import Mathlib.Topology.CWComplex.Classical.Subcomplex
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.Algebra.MvPolynomial.ZeroLocus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # CW homotopy models of pseudoconvex complex manifolds and closed holomorphic embeddings

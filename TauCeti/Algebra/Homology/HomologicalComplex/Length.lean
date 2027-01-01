@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
-public import TauCeti.CategoryTheory.Abelian.Length
+import TauCeti.CategoryTheory.Abelian.Length
 import TauCeti.Algebra.Homology.ShortComplex.Length
+public import TauCeti.CategoryTheory.Subobject.Length
 
 /-!
 # The length of the homology of a complex

@@ -8,9 +8,15 @@ module
 public import Mathlib.Algebra.Group.Units.Opposite
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.RingTheory.Bialgebra.Convolution
-public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Basic
-public import TauCeti.Algebra.SkewPolynomial.PPolynomial
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Primitive.Basis
+import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Basic
+import TauCeti.Algebra.SkewPolynomial.PPolynomial
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Primitive.Basis
+public import TauCeti.Algebra.SkewPolynomial.TwistedEval
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+public import Mathlib.RingTheory.Bialgebra.SymmetricAlgebra
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homomorphisms of vector groups are matrices of twisted polynomials

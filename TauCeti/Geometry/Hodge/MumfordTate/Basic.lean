@@ -8,12 +8,12 @@ module
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Coordinate
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
-public import TauCeti.Algebra.Bialgebra.GaloisDescent
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Internal
-public import TauCeti.FieldTheory.Galois.Complex
-public import TauCeti.Geometry.Hodge.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.Coordinate
+import TauCeti.Algebra.Bialgebra.GaloisDescent
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Internal
+import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.Geometry.Hodge.BaseChange
 public import TauCeti.Geometry.Hodge.DeligneTorus
 
 /-!

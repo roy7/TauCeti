@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.VectorField.ContactLine
-public import TauCeti.Geometry.Contact.Hamiltonian.TimeDependent
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Opens
+import TauCeti.Geometry.Contact.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Opens
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.MFDeriv
+public import TauCeti.Geometry.Manifold.Flow.TimeDependent
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flows of time-dependent sections of the contact line

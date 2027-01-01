@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Diffeomorph.StripReparam
 public import TauCeti.Geometry.Symplectic.Manifold.Prod
-public import TauCeti.Geometry.Symplectic.Manifold.Surface
+import TauCeti.Geometry.Symplectic.Manifold.Surface
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The strip reparametrization keeps a product form positive on the coordinate planes

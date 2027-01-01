@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Coeff
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Generator
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Generator
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+public import TauCeti.Algebra.DirectSum.Laurent
+import TauCeti.Algebra.Module.LinearMap.End
+public import Mathlib.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of the free module of rank one as Laurent cocycles

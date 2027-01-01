@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
-public import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice
+import TauCeti.NumberTheory.NumberField.Quadratic.IdealLattice
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.Algebra.Module.ZLattice.Complex
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
+public import Mathlib.RingTheory.FractionalIdeal.Norm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The area of a fractional ideal in period coordinates

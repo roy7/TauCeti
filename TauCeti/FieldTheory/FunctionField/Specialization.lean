@@ -15,6 +15,11 @@ import TauCeti.FieldTheory.FunctionField.Place.Existence
 import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
 import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.RingTheory.LaurentSeries.Transcendence
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Detecting transcendence by a pole on a curve

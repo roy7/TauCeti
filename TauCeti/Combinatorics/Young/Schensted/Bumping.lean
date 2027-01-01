@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.Schensted.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # The row-insertion bumping lemma

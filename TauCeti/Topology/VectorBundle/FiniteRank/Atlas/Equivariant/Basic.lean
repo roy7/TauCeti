@@ -9,6 +9,8 @@ public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Biproduct
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Basic
 public import Mathlib.RepresentationTheory.Basic
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The small category of equivariant variable-rank vector bundles

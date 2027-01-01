@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
+public import TauCeti.Algebra.Category.Grp.FunctorTensor
 
 /-!
 # Coefficient maps supported on the points of a functor

@@ -17,6 +17,7 @@ import TauCeti.Analysis.Normed.Module.Dual.Quotient
 import TauCeti.Analysis.Normed.Module.Dual.Submodule
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.Rank
+import TauCeti.Analysis.Normed.Module.Quotient
 
 /-!
 # Duality between Gelfand and Kolmogorov numbers

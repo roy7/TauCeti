@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses
+import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses
 public import Mathlib.RepresentationTheory.Basic
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PGroup
@@ -13,6 +13,9 @@ import Mathlib.Algebra.MonoidAlgebra.Module
 import Mathlib.Data.ZMod.Basic
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dimension.Free
+public import TauCeti.GroupTheory.OrderOfElement.PPart.Section
+public import TauCeti.Algebra.Algebra.PPowerCommutator.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples for `C_p`: `p`-regular classes, the `p`-power commutator subspace, and simple modules

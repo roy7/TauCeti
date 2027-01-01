@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.NaturalTransformation
 public import TauCeti.CategoryTheory.Core
-public import TauCeti.CategoryTheory.Monoidal.Skeleton
+import TauCeti.CategoryTheory.Monoidal.Skeleton
+public import Mathlib.CategoryTheory.Monoidal.Skeleton
 
 /-!
 # The monoidal structure on the core of a monoidal category

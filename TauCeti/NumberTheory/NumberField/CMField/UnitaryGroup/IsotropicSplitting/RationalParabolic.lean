@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Splitting
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.RationalRadical
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The rational parabolic subgroup of a splitting in the adelic group

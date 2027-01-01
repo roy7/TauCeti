@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Matrix.GeneralLinearGroup.StableComponent.Countab
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
 public import TauCeti.Analysis.Normed.Algebra.Unitization.Separable
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `K`-groups of a separable C⋆-algebra are countable

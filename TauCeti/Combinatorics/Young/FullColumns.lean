@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Kostka
+import TauCeti.Combinatorics.Young.Kostka
+public import TauCeti.Combinatorics.Young.SemistandardTableau
+import TauCeti.Combinatorics.Young.Diagram
+public import Mathlib.Algebra.Group.End
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Deleting full columns of a semistandard tableau

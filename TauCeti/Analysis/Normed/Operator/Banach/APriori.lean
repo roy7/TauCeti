@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Analysis.Normed.Operator.Banach
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # A priori estimates from regularity

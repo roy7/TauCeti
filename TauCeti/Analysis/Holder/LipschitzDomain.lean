@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Product
+import TauCeti.Analysis.Holder.Product
 public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.SegmentChain
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SegmentChain
 import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Holder.Interpolation
@@ -15,6 +15,9 @@ import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Holder.OpenSet.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 
 /-!
 # Hölder spaces `C^{k,α}(Ω)` and interpolation inequalities on a bounded Lipschitz domain

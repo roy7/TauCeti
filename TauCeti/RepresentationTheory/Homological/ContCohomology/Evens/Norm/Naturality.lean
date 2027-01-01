@@ -7,9 +7,14 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.CharTwo
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
-public import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Group
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Group
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+public import TauCeti.GroupTheory.QuotientGroup.ThirdIso
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Naturality of the Evens norm in the group

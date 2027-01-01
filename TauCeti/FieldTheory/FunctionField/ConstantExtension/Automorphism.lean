@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
-public import TauCeti.FieldTheory.Separable.PrimeSpectrum
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.TensorProduct
+import TauCeti.FieldTheory.Separable.PrimeSpectrum
 import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Extending automorphisms through algebraic constants

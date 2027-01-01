@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.SubfieldSplitting
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.InfinitePlace
+import TauCeti.NumberTheory.NumberField.Cyclotomic.SubfieldSplitting
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.InfinitePlace
+public import TauCeti.NumberTheory.RamificationInertia.Galois
 
 /-!
 # Complete splitting of primes congruent to one modulo `q₁(s) d`

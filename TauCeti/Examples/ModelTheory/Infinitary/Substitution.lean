@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.Substitution
+import TauCeti.ModelTheory.Infinitary.Substitution
 
 /-!
 # Substitution and relabelling regression examples

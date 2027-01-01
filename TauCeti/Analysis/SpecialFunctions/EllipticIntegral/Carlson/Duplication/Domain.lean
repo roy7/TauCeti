@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Sqrt
-public import TauCeti.Analysis.Complex.SlitPlane
-public import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.Analysis.Complex.SlitPlane
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+public import Mathlib.Analysis.RCLike.Sqrt
 
 /-!
 # Slit-plane nodes in Carlson duplication

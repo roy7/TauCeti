@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
-public import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
+import TauCeti.Algebra.Lie.Cohomology.ChevalleyEilenberg
 public import TauCeti.Algebra.Lie.Cohomology.FiniteDimensional
 public import TauCeti.Algebra.Lie.InvariantForm.Basic
 

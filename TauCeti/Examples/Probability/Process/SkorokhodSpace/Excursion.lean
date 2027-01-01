@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.Process.SkorokhodSpace.FirstPassage
-public import TauCeti.Probability.Process.SkorokhodSpace.Excursion
+import TauCeti.Probability.Process.SkorokhodSpace.Excursion
 
 import Mathlib.NumberTheory.Real.Irrational
 import TauCeti.Probability.Process.SkorokhodSpace.PathInf
 import TauCeti.Topology.Instances.NNRat
+public import TauCeti.Probability.Process.SkorokhodSpace.Lifetime
+import TauCeti.Probability.Process.SkorokhodSpace.Continuous
+import TauCeti.Probability.Process.SkorokhodSpace.StepPath
 
 /-!
 # Examples: paths in the excursion space and outside it

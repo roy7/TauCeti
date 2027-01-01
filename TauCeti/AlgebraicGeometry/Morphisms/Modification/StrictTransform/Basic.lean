@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
-public import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Restrict
 
 /-!
 # Strict transforms along modifications

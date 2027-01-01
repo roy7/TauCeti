@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.Basic
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.RingTheory.Flat.TorsionFree
 
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import TauCeti.LinearAlgebra.Exact
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Integral models of subrepresentations and quotients

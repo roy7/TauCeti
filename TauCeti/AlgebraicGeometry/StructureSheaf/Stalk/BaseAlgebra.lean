@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import Mathlib.AlgebraicGeometry.Group.Affine
 import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
 import TauCeti.AlgebraicGeometry.ResidueField
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 
 /-!
 # The map from a `k`-algebra to the stalks of its spectrum

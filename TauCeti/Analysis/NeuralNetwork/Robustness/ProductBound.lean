@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.Geometry.Neuromanifold.MLP.Linear
-public import TauCeti.Geometry.Neuromanifold.MLP.Lipschitz
+import TauCeti.Geometry.Neuromanifold.MLP.Lipschitz
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Geometry.Neuromanifold.Activation.Lipschitz

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Geck.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.Frobenius
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The pinned realization of the Geck Chevalley datum

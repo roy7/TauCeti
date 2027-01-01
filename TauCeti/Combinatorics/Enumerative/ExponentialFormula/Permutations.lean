@@ -13,6 +13,7 @@ import TauCeti.Combinatorics.Enumerative.Partition.Basic
 import TauCeti.GroupTheory.Perm.PrescribedCycles
 import TauCeti.Order.Partition.SameCycle
 import TauCeti.Order.Partition.Setoid
+public import TauCeti.GroupTheory.Perm.Partition
 
 /-!
 # Permutations weighted by their cycles

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Coweight.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
 public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+public import TauCeti.Algebra.Coalgebra.Comodule.Dual
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
 
 /-!
 # Loops with bounded poles in a representation

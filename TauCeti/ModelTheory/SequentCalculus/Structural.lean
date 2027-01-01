@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SequentCalculus.Derivation
+import TauCeti.ModelTheory.Substitution
 
 /-!
 # Structural lemmas of the sequent calculus `LK`

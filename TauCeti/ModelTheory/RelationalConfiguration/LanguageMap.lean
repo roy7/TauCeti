@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
-public import TauCeti.ModelTheory.Infinitary.LanguageMap
+import TauCeti.ModelTheory.RelationalConfiguration.Isomorphism
+import TauCeti.ModelTheory.Infinitary.LanguageMap
 public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
 public import TauCeti.ModelTheory.Sublanguage
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Relational configurations along language maps

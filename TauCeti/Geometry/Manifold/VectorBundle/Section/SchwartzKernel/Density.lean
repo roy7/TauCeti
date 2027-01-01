@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Density.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ExternalTensor
 
 /-!
 # The Schwartz kernel theorem for densities

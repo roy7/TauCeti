@@ -22,6 +22,8 @@ import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Immersion
+import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hessian, Laplace–Beltrami operator, and polar Laplacian on the round sphere

@@ -6,7 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.UniversalCover
-public import TauCeti.Geometry.Manifold.Riemannian.Covering.Complete
+import TauCeti.Geometry.Manifold.Riemannian.Covering.Complete
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.HopfRinow
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Riemannian universal cover

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Paths
+import TauCeti.Combinatorics.SimpleGraph.Paths
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Separator
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Intersections of longest cycles

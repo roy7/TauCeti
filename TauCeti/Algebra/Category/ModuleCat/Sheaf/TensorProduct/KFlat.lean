@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
-public import TauCeti.Algebra.Homology.CochainComplex.ProjectiveResolution
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+import TauCeti.Algebra.Homology.CochainComplex.ProjectiveResolution
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivabilityStructure
 import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 import TauCeti.Algebra.Homology.Monoidal.KFlat.Total
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Resolution
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Projective
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Abelian
 
 /-!
 # K-flat resolutions of complexes of sheaves of modules

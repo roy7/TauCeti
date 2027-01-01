@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Stable.LatourCell.Representing
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Corner
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Corner.Chart
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Division
+import TauCeti.Geometry.Manifold.ModelTransport.Finrank
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integral representing chain systems of the trajectory spaces and the Latour cells

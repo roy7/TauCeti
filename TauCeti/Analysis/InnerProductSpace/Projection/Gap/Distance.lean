@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
 public import TauCeti.Analysis.Normed.Module.Submodule.DistanceGap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The distance gap equals the projection gap

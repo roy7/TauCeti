@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Basic
+import TauCeti.GroupTheory.SpecificGroups.CFSG.OddPowerSteinberg
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The split torus in the Ree G₂ fixed-point group

@@ -10,6 +10,14 @@ public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Slice
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.ProjKerAlong
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Geometry.Manifold.Flow.Return.FixedPoint
+import TauCeti.Geometry.Manifold.Flow.Transition
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The closed-orbit equation on a transverse section

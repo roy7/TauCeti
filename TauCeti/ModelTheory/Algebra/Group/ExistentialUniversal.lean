@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.Algebra.Group.QuantifierFree
 public import TauCeti.ModelTheory.Algebra.Group.SystemFormula
+import TauCeti.ModelTheory.Complexity
 
 /-!
 # Existential and universal group formulas as solution statements

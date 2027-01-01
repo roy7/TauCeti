@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 public import TauCeti.Geometry.Manifold.Cone
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
 
 /-!

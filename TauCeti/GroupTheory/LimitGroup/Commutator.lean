@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Commutator
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Commutators in residually free groups

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
-public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ContMDiffMap
 public import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.ManifoldFamily
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Fibre scaling on a vector bundle

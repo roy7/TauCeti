@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Cotangent
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.Quotient
 public import Mathlib.RingTheory.IsTensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.Quotient
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Extension of scalars of an ideal to its quotient ring

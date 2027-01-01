@@ -7,6 +7,7 @@ module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Restriction across a finite extension of fields

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AddChar.Gram
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.Lagrangian.SplitWeil
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.Lagrangian.SplitWeil
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.Transversal
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.FundamentalDomain
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.FundamentalDomain
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
 import TauCeti.Data.Matrix.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.SplitWeil
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.StandardFiniteAdeleHaar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Zero terms along the line Lagrangians of a hyperbolic plane

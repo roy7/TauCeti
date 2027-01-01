@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
 import TauCeti.Analysis.Holder.Interpolation
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The heat semigroup as a time integral

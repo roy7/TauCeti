@@ -10,6 +10,7 @@ public import TauCeti.QuantumGroups.HalfAlgebra.Basic
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # Recognizing the half algebra as a subalgebra

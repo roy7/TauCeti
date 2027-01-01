@@ -5,7 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Comodule
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 
 /-!
 # Entrywise classification of special-linear adjoint weights

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Henselization.Map
 public import TauCeti.RingTheory.Henselian.Radical
+public import TauCeti.RingTheory.Henselization.Henselian
+public import TauCeti.RingTheory.Henselization.Lift
+import TauCeti.RingTheory.Henselization.Jacobson
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Henselization depends only on the radical

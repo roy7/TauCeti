@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
 public import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+public import TauCeti.GroupTheory.Perm.PermCongr
 
 /-!
 # Conjugacy classes of transitive permutation groups

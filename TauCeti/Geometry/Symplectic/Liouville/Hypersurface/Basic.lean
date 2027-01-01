@@ -11,6 +11,11 @@ public import TauCeti.Geometry.Symplectic.Liouville.Domain
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Geometry.Symplectic.Liouville.Subdomain
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Liouville hypersurfaces in contact manifolds

@@ -15,6 +15,8 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Factorization
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A cyclic quintic certificate

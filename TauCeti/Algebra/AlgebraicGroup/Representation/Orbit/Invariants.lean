@@ -11,6 +11,12 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Dual
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Points
 import TauCeti.Algebra.Coalgebra.Comodule.Evaluation
 import TauCeti.Algebra.HopfAlgebra.Antipode
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Algebra.Hom
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Invariant polynomial functions on rational orbits and their closures

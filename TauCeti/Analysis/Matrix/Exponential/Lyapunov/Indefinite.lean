@@ -14,6 +14,7 @@ import TauCeti.Data.Matrix.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.LinearAlgebra.Matrix.Lyapunov
 import TauCeti.LinearAlgebra.Matrix.OfReal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # An indefinite Lyapunov equation

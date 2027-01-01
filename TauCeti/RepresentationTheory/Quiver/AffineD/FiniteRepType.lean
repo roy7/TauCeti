@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.AffineD.Basic
-public import TauCeti.RepresentationTheory.Quiver.Subspace.FiniteRepType
+import TauCeti.RepresentationTheory.Quiver.Subspace.FiniteRepType
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+public import TauCeti.RepresentationTheory.Quiver.Subspace.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The extended Dynkin quiver `D~ₙ` has infinite representation type

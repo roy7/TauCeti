@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.FiniteSupport.Basic
 public import Mathlib.Algebra.Polynomial.Laurent
-public import TauCeti.Algebra.DirectSum.FiniteSupport
+import TauCeti.Algebra.DirectSum.FiniteSupport
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+public import Mathlib.Algebra.DirectSum.Module
 
 /-!
 # Finite Laurent support and graded dimension

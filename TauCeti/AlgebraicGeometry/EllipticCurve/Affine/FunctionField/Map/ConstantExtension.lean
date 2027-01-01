@@ -13,6 +13,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
 import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weierstrass function fields under constant field extension

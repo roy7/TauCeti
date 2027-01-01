@@ -11,6 +11,12 @@ public import TauCeti.NumberTheory.NumberField.Global.Ideles.GaloisAction
 -- Proof-only: unfolding over a discrete subgroup, and discreteness of the principal ideles.
 import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Unfolding a sum over `Kˣ` against the integral over the idele classes

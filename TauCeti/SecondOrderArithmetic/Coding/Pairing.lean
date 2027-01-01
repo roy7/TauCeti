@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
+import TauCeti.SecondOrderArithmetic.Subsystems.Arithmetic
 import TauCeti.ModelTheory.Semantics
+public import TauCeti.SecondOrderArithmetic.Subsystems.Basic
 
 /-!
 # Quadratic pairing in models of `RCA₀`

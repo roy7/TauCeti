@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.Analysis.Normed.Operator.RingOpNorm.Idempotent
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.Idempotent
 public import TauCeti.Analysis.Normed.Operator.RowCompact
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Row-compact idempotents have finite projective range

@@ -9,6 +9,7 @@ public import Mathlib.InformationTheory.KullbackLeibler.Basic
 public import TauCeti.InformationTheory.Hellinger.Integral
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.RenyiEntropy
 import TauCeti.Topology.Algebra.Order.Field
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Hellinger integral and Kullback–Leibler divergence near order one

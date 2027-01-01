@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.PDeriv
-public import TauCeti.RingTheory.AdicCompletion.Newton
+import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.RingTheory.AdicCompletion.Newton
 public import TauCeti.RingTheory.Huber.Basic
 public import TauCeti.RingTheory.Huber.WeightedEval.Map
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PDeriv
-public import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PDeriv
+import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 import TauCeti.LinearAlgebra.Matrix.ScalarFactorLift
 import TauCeti.RingTheory.Subsemiring.SpanSingleton
+public import Mathlib.RingTheory.MvPowerSeries.Derivative
 
 /-!
 # Newton's method for restricted power series with integral coefficients

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.CategoryTheory.FiberedCategory.Isofibration
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Strict
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Base change of isofibrations

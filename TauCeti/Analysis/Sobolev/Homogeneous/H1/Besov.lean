@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Sobolev.Homogeneous.Besov
 public import TauCeti.Analysis.Sobolev.Homogeneous.Fourier
 import TauCeti.Analysis.Sobolev.Homogeneous.Complete
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The energy space `\dot H^1` as a Littlewood–Paley space

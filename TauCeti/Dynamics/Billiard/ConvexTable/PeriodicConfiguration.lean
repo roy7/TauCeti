@@ -9,6 +9,7 @@ public import Mathlib.Dynamics.PeriodicPts.Defs
 public import TauCeti.Dynamics.Billiard.Configuration.Basic
 public import TauCeti.Dynamics.Billiard.ConvexTable.ChordLength
 import TauCeti.Algebra.AddCircle
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Periodic configurations and periodic billiard orbits

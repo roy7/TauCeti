@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent.TimeSlab
 import TauCeti.Geometry.Manifold.Flow.Related
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Related
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Naturality and restriction of time-dependent flows on open time slabs

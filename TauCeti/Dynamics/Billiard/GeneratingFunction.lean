@@ -15,6 +15,8 @@ import Mathlib.Analysis.Calculus.Deriv.Mul
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Dynamics.Billiard.Continuous
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The generating function of the billiard map

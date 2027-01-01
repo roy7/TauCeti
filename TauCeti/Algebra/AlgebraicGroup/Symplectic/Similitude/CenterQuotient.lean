@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.RepresentableQuotient
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.ShortExact
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude.ShortExact
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
 import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.ScalarIsogeny
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Center
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Similitude
+public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Similitude.MultiplierKernel
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 
 /-!
 # The symplectic group covers the center quotient of the symplectic similitude group

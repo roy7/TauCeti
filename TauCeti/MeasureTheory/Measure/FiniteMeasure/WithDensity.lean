@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
-public import TauCeti.MeasureTheory.Integral.Scheffe
+import TauCeti.MeasureTheory.Integral.Scheffe
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 
 /-!

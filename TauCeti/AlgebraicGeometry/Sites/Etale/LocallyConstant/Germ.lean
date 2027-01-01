@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
 import TauCeti.AlgebraicGeometry.Sites.Etale.GermExt
 import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Basic
+public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 
 /-!
 # Recognizing locally constant étale sheaves of modules on germs

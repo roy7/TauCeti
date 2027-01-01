@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.QuantumTorus.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Twisted.Center
+import TauCeti.Algebra.MonoidAlgebra.Twisted.Center
 public import TauCeti.Algebra.QuantumTorus.CentralExponents
-public import TauCeti.Algebra.Group.Submonoid.Operations
+import TauCeti.Algebra.Group.Submonoid.Operations
 public import TauCeti.Algebra.Module.Submodule.Lattice
 
 /-!

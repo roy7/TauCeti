@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.SnakeLemma
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
-public import TauCeti.Algebra.Exact.Pi
+import TauCeti.Algebra.Exact.Pi
 import TauCeti.Algebra.Exact.Ladder
 
 /-!

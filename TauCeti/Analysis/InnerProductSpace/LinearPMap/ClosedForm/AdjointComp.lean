@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.AdjointComp
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedForm.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.CommonDomain
 
 /-!
 # Forms represented by an adjoint composition

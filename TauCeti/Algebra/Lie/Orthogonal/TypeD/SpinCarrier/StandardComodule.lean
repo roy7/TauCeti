@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
-public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Levi
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.Levi
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.BaseChange
 
 /-!
 # The standard representation of the type-D spin carrier and its half-spin summands

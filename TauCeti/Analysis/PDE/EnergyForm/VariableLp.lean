@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricEnergy
-public import TauCeti.MeasureTheory.Function.Holder
-public import TauCeti.MeasureTheory.Function.Lp.BilinearMap
+import TauCeti.Analysis.PDE.SymmetricEnergy
+import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.MeasureTheory.Function.Lp.BilinearMap
+public import TauCeti.Analysis.PDE.EnergyForm.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Variable-coefficient energy forms on `L²` jets

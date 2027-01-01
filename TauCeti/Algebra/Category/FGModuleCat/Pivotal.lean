@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Basic
 public import TauCeti.Algebra.Category.FGModuleCat.Rigid
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Symmetric
-public import TauCeti.LinearAlgebra.Trace.Coevaluation
+import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Symmetric
+import TauCeti.LinearAlgebra.Trace.Coevaluation
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Basic
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 
 /-!
 # The standard spherical structure on finite-dimensional vector spaces

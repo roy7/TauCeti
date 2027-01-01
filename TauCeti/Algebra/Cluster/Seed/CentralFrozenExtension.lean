@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Cluster.Seed.Mutation
-public import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
+import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
 
 /-!
 # Central frozen extensions of seeds

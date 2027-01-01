@@ -9,6 +9,8 @@ public import Mathlib.Geometry.Manifold.Immersion
 public import TauCeti.Geometry.Manifold.LieAlgebroid.AnchorDistribution
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Orbit
 import TauCeti.Geometry.Manifold.Flow.SpanningFamily
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orbit charts of a Lie algebroid

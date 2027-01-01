@@ -5,10 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.FlowDerivative
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.ScalarLift
-public import TauCeti.Geometry.Manifold.Riemannian.PathELength
+import TauCeti.Geometry.Manifold.Riemannian.FlowDerivative
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.ScalarLift
+import TauCeti.Geometry.Manifold.Riemannian.PathELength
 import TauCeti.Geometry.Manifold.MFDeriv.Slice
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import Mathlib.Dynamics.Flow
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Quantitative transport across a compact band of regular levels

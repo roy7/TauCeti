@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Duplication.Basic
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Duplication.Basic
 public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Duplication.Domain
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.JointAnalytic
 import TauCeti.Analysis.Complex.RealIdentity
 import Mathlib.Analysis.Complex.SqrtDeriv
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Deriv
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Basic
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Carlson duplication on the complex slit plane

@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Bicategory.Functor.Cat.Monoidal
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Monoidal.Functor
 public import TauCeti.CategoryTheory.Monoidal.PicardGroupoid
+public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 
 /-!
 # Strictly commutative Picard structures on stacks

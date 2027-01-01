@@ -9,11 +9,14 @@ public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.FiberwiseChart
 public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.FiberwiseDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.FiberwiseDeriv
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.VariableBase
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Topology.VectorBundle.Riemannian.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The exponential map along a smooth map

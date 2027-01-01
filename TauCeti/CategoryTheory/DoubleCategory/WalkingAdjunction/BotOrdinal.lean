@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal
-public import TauCeti.CategoryTheory.Bicategory.Functor.Cat
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Faithful
 import TauCeti.CategoryTheory.EqToHom
 

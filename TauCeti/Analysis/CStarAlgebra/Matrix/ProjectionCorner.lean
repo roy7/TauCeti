@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
-public import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
-import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
+import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
 import TauCeti.LinearAlgebra.Basis.Basic
+public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Full matrix algebras as projection corners

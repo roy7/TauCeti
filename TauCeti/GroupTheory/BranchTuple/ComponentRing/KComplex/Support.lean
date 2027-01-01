@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.KComplex.Grading
-public import TauCeti.GroupTheory.BranchTuple.ComponentRing.KComplex
-public import TauCeti.GroupTheory.BranchTuple.ComponentRing.Stability
+import TauCeti.GroupTheory.BranchTuple.ComponentRing.KComplex
+import TauCeti.GroupTheory.BranchTuple.ComponentRing.Stability
+public import TauCeti.GroupTheory.BranchTuple.ComponentRing.Basic
+public import TauCeti.GroupTheory.Nonsplitting
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Linear support of the regular K-homology of a Hurwitz component ring

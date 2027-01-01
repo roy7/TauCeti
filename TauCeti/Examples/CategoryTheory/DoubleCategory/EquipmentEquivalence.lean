@@ -7,11 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 public import Mathlib.CategoryTheory.CodiscreteCategory
-public import TauCeti.CategoryTheory.Codiscrete
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Instances
+import TauCeti.CategoryTheory.Codiscrete
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Instances
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Terminal
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Flat
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Strict
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.TightTrans.Terminal
+public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
 
 /-!
 # A double category equivalent to the terminal one that is not an equipment

@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Fppf.Basic
 import TauCeti.CategoryTheory.Sites.EpiMono
 import TauCeti.CategoryTheory.Yoneda
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The represented Abel–Jacobi morphism

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Equiv
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Independence of the Sobolev `(0,1)`-forms from the bundle atlas

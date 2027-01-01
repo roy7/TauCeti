@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Two
+import TauCeti.GroupTheory.Index.Two
 public import TauCeti.RepresentationTheory.Continuous.Unitary.Induced
 import TauCeti.GroupTheory.TransversalWord
 

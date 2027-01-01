@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Yoneda
 public import Mathlib.RingTheory.Kaehler.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.TrivSqZeroExt
-public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+import TauCeti.RingTheory.Derivation.TrivSqZeroExt
 
 /-!
 # Tangent spaces of functors of points via dual numbers

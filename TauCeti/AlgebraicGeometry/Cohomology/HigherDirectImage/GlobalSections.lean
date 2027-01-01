@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Scalars
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Scalars
 public import TauCeti.AlgebraicGeometry.Cohomology.Integer
 public import TauCeti.AlgebraicGeometry.Modules.Sections
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Abelian.RightDerived
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Zero
+public import Mathlib.CategoryTheory.Abelian.RightDerived
 
 /-!
 # Right derived functors of global sections over a base ring

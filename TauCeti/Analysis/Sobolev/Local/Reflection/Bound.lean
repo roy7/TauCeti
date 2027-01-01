@@ -12,6 +12,9 @@ import TauCeti.Analysis.Sobolev.Local.Wkp
 import TauCeti.Analysis.Sobolev.WeakDeriv.ImDilation
 import TauCeti.Analysis.Sobolev.Wkp.Chain
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Topology.Sets.Opens
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Bounds for all derivatives of the half-disc reflection

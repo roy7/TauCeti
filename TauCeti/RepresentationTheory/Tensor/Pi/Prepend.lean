@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Tensor.Pi.Cup
+import TauCeti.RepresentationTheory.Tensor.Pi.Cup
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Functoriality
+public import TauCeti.RepresentationTheory.Tensor.Pi.Resolution
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Splitting off the first factor of a class on a tensor product of contracted resolutions

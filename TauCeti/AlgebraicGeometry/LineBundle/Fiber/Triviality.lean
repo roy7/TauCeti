@@ -5,11 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.CohomologyAndBaseChange
-public import TauCeti.AlgebraicGeometry.Cohomology.Semicontinuity
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
-import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.Cohomology.CohomologyAndBaseChange
+import TauCeti.AlgebraicGeometry.Cohomology.Semicontinuity
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+public import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.Canonical
 
 /-!
 # Trivializations of line bundles near a fibre

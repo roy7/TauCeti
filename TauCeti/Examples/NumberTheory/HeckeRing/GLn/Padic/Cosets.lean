@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.HeckeRing.GLn.DiscreteValuationRing.Minuscule
 public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Basic
 public import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks: the `p + 1` left cosets of `GL₂(ℤ_p) diag(p, 1) GL₂(ℤ_p)`

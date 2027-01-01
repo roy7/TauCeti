@@ -15,6 +15,11 @@ import TauCeti.Analysis.Calculus.Morse.SumAddProd
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A proper Morse function on the plane with a saddle connection

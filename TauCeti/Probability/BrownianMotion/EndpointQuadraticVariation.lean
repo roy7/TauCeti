@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
-public import TauCeti.Probability.Process.EndpointQuadraticVariation
+import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+import TauCeti.Probability.Process.EndpointQuadraticVariation
+public import Mathlib.Probability.BrownianMotion.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Endpoint independence for weighted Brownian quadratic sums

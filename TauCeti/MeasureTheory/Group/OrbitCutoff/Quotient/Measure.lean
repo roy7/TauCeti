@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 import TauCeti.MeasureTheory.Group.Action
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Orbit cutoffs and quotient measures

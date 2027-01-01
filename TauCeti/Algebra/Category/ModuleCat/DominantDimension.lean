@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.Algebra.Category.ModuleCat.Projective
-public import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
-public import TauCeti.Algebra.Module.Injective.Envelope.Projective
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+import TauCeti.Algebra.Module.Injective.Envelope.Projective
 public import TauCeti.CategoryTheory.Abelian.DominantDimension
 import TauCeti.Algebra.Category.ModuleCat.Colimits
+import TauCeti.CategoryTheory.Abelian.Injective.Envelope
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # The dominant dimension of modules

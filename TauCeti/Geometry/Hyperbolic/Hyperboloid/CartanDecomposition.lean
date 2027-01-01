@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.WeightedSumSquares
 import TauCeti.Topology.Algebra.Matrix.CornerBlock
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.InverseTranspose
 import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cartan decomposition of `SO₀(n, 1)`

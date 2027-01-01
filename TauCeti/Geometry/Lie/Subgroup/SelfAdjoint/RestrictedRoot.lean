@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MaximalAbelian
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Matrix
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Regular
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Restricted roots of a subgroup of `GL m ℝ`

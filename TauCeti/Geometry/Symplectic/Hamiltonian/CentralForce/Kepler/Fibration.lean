@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Torus
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Kepler.Torus
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Regular
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 import TauCeti.Topology.Connected.Basic
+public import TauCeti.Geometry.Symplectic.Lagrangian.Fibration
+public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Integrable
+public import TauCeti.Geometry.Symplectic.Manifold.Opens
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The bound Kepler problem is a Lagrangian torus fibration

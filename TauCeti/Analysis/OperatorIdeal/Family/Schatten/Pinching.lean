@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
+import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Invariance
 public import Mathlib.Algebra.Star.Orthogonal
 import TauCeti.Algebra.Ring.Idempotent.Basic
 import TauCeti.Analysis.InnerProductSpace.Operator.OrthogonalSum
 import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Density
+public import TauCeti.Analysis.OperatorIdeal.Family.Schatten.Scale
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Pinching by orthogonal projections on Schatten classes

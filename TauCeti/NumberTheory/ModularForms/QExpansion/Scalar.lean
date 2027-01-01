@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import Mathlib.NumberTheory.ModularForms.QExpansion
 
 /-!
 # Scaling Fourier coefficients

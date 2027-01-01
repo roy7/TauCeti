@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Projection
-public import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
+import TauCeti.AlgebraicGeometry.Sites.SmallAffineZariski
 import Mathlib.AlgebraicGeometry.Sites.BigZariski
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Gluing
 import all TauCeti.AlgebraicGeometry.GroupScheme.FiniteFlat.Projection
 import TauCeti.CategoryTheory.Sites.Hypercover.Zero.IsMonHom
+public import Mathlib.AlgebraicGeometry.Sites.SmallAffineZariski
 
 /-!
 # Gluing homomorphisms of finite locally free commutative group schemes

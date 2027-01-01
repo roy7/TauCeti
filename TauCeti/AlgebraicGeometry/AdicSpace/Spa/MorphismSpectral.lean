@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
-public import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Topology.Spectral.SpectralMap
 
 import TauCeti.RingTheory.Huber.OpenIdeal
 

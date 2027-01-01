@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PGroup
-public import TauCeti.Data.Nat.Factorial.Prime
-public import TauCeti.GroupTheory.GroupAction.MultipleTransitivity
-public import TauCeti.GroupTheory.GroupAction.Simple.Stabilizer
-public import TauCeti.GroupTheory.GroupAction.SubMulAction
-public import TauCeti.GroupTheory.GroupAction.Transitive
-public import TauCeti.GroupTheory.Subgroup.Simple
+import TauCeti.Data.Nat.Factorial.Prime
+import TauCeti.GroupTheory.GroupAction.MultipleTransitivity
+import TauCeti.GroupTheory.GroupAction.Simple.Stabilizer
+import TauCeti.GroupTheory.GroupAction.SubMulAction
+import TauCeti.GroupTheory.GroupAction.Transitive
+import TauCeti.GroupTheory.Subgroup.Simple
+import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 
 /-!
 # Simplicity of transitive groups of degree `p + 1`

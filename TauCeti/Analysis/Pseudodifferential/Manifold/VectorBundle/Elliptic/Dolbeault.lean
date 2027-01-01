@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.Dolbeault
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.SmoothHodge.ExactSymbol
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Covector
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Dolbeault complex as an elliptic complex

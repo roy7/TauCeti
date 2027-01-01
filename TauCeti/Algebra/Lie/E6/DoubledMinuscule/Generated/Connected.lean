@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.Generated.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
+import TauCeti.Algebra.AlgebraicGroup.Connected.Generated
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.SmoothConnected
 

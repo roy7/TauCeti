@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature.Cylindrical
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy identity on truncated pairs of pants for perturbations with cylindrical ends

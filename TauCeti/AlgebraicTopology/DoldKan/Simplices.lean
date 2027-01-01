@@ -9,13 +9,15 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 public import TauCeti.Algebra.Homology.Embedding.TruncLE
-public import TauCeti.AlgebraicTopology.DoldKan.Normalized
+import TauCeti.AlgebraicTopology.DoldKan.Normalized
 public import TauCeti.AlgebraicTopology.DoldKan.SimplexChainMap.Functor
 import Mathlib.CategoryTheory.Adjunction.Whiskering
 import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 import TauCeti.Data.Finset.Sort
+public import Mathlib.AlgebraicTopology.DoldKan.EquivalencePseudoabelian
+import TauCeti.Algebra.Homology.Embedding.Boundary
 
 /-!
 # The simplices of the Dold–Kan construction

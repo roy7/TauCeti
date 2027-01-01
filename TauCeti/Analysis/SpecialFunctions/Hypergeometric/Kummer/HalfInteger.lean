@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Kummer function at half-integer lower parameters

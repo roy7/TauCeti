@@ -18,6 +18,7 @@ import TauCeti.FieldTheory.RatFunc.Mobius
 import TauCeti.FieldTheory.Separable.GeometricallyReduced
 import TauCeti.RingTheory.Frobenius.Splitting
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.Analysis.Normed.Field.WithAbs
 
 /-!
 # Geometric reducedness of completions

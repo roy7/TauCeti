@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.CharacterTable.GL2.Linear
 -- functions is the whole proof, and this module re-exports `TauCeti.ClassFunction.mem_iff`, which
 -- supplies the class-function hypothesis that formula takes.
 import TauCeti.RepresentationTheory.Induction.ClassFunction
+import TauCeti.RepresentationTheory.Induction.Character
 
 /-!
 # Twisting the principal series of `GL₂(𝔽_q)` by a determinant character

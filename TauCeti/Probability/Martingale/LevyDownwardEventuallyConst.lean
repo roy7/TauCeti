@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Convergence
+import TauCeti.Probability.Martingale.Convergence
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 /-!
 # Lévy's downward theorem on an eventually constant filtration

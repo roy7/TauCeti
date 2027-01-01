@@ -6,9 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Translate
-public import TauCeti.Algebra.Module.AuslanderReiten.Full
-public import TauCeti.Algebra.Module.AuslanderReiten.Faithful
-public import TauCeti.Algebra.Category.ModuleCat.Projective.Stable
+import TauCeti.Algebra.Module.AuslanderReiten.Full
+import TauCeti.Algebra.Module.AuslanderReiten.Faithful
+import TauCeti.Algebra.Category.ModuleCat.Projective.Stable
+public import TauCeti.Algebra.Module.Projective.FinitePresentation
+import TauCeti.Algebra.Category.ModuleCat.Indecomposable
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transposes and translates detect indecomposable isomorphism classes

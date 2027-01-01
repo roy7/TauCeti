@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.KleinBottle.Trajectory
-public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.ShearedTorus.Gradient
+import TauCeti.Geometry.Manifold.Morse.Bott.Examples.KleinBottle.Trajectory
+import TauCeti.Geometry.Manifold.Morse.Bott.Examples.ShearedTorus.Gradient
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.KleinBottle.Basic
+public import TauCeti.Analysis.Calculus.Morse.ShearedTorus
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Geometry.Manifold.IntegralCurve.ExistUnique
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The product metric on the Klein bottle and the negative gradient flow of `cos θ`

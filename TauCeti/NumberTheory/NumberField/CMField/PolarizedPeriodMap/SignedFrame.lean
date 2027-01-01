@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ModuliPoint
 import Mathlib.Analysis.Matrix.PosDef
 import TauCeti.NumberTheory.NumberField.CMType.PolarizedLattice
+import TauCeti.Algebra.Algebra.Hom.Rat
 
 /-!
 # Polarized period maps give signed frames

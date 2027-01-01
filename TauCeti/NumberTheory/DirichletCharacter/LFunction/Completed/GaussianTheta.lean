@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
 public import TauCeti.NumberTheory.LSeries.GaussianTheta.Basic
 import TauCeti.Analysis.MellinTransform
 import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Even
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Theta
 import TauCeti.NumberTheory.LSeries.HurwitzZeta.Basic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # The Mellin transform of a Dirichlet theta series

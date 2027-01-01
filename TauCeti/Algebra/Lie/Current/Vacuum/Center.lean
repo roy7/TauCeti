@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Current.Vacuum.VertexAlgebra
 public import TauCeti.Algebra.Lie.Current.Center
 public import TauCeti.Algebra.Vertex.Center
 import TauCeti.Algebra.Group.Semiconj
+import TauCeti.Algebra.Vertex.Borcherds.Basic
 
 /-!
 # The affine vertex center and nonnegative-current invariants

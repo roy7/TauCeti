@@ -7,6 +7,9 @@ module
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ModFourBorel
 import Mathlib.Data.ZMod.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples of the selection of the Borel subgroup modulo four

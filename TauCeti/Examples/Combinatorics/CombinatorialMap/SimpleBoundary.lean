@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.CombinatorialMap.SimpleBoundary
 public import TauCeti.Dynamics.Ergodic.InducedMap
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
+import TauCeti.Examples.Combinatorics.CombinatorialMap.ContourMap
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
 import TauCeti.Combinatorics.CombinatorialMap.LocallyFinite
 import TauCeti.Combinatorics.PermutationTriple.Decidable

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Signed
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Signed
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum.Definite
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Short integral bases and effective approximation of adeles

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.RepresentationSpace.GoodLocus.Quotient
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Homeomorph
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.IneffectiveKernel
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Homeomorph
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.IneffectiveKernel
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Finite
 import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge
+public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne.WeakWhitney
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
 
 /-!
 # The smooth moduli space of flat connections over a surface

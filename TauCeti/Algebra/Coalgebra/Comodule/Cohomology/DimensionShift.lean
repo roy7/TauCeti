@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Cosyzygy
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.LongExactSequence
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dimension shifting for the cohomology of comodules

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sum
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.AlmostExistence
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sum
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cosphere.AlmostExistence
 import TauCeti.Topology.Covering.Clopen
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Cogeodesic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
+public import TauCeti.Geometry.Manifold.Riemannian.Sum.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # No contractible closed characteristics on a disjoint union of flat tori

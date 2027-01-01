@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.TopColumn
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Basic
-public import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
+import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The component of the DG Morse complex at the maximum

@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 public import TauCeti.Geometry.Diffeomorphism.Action
-public import TauCeti.Geometry.Diffeomorphism.Inversion
-public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Geometry.Diffeomorphism.Inversion
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
 import TauCeti.Geometry.Manifold.Diffeomorph.PointMotion
+import TauCeti.Geometry.Diffeomorphism.Composition
+public import TauCeti.Geometry.Diffeomorphism.Topology
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Local sections of evaluation on the diffeomorphism group

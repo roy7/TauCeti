@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Int
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
+import TauCeti.Algebra.Module.Torsion.Int
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Classification
+import TauCeti.LinearAlgebra.QuadraticForm.Arf.Classification
+public import TauCeti.LinearAlgebra.IntegralLattice.Quadratic
+public import TauCeti.LinearAlgebra.QuadraticForm.ModTwo
+public import TauCeti.LinearAlgebra.QuadraticForm.Arf.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The Arf invariant of `E₈` modulo two

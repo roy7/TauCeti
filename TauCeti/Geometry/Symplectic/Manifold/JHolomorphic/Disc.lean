@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.IsInvertible
 import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.Pencil
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic discs through the points of a set of finite area

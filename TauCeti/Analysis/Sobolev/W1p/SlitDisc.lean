@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Sobolev.W1p.Basic
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Sobolev.W1p.ContDiff
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # A `W^{1,∞}` function on the slit disc with no Lipschitz representative

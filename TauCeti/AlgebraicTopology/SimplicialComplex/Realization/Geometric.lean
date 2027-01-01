@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
 public import TauCeti.AlgebraicTopology.SimplicialComplex.VertexScheme
 public import TauCeti.Topology.Triangulable.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 
 /-!
 # Realizations of geometric simplicial complexes

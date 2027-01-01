@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.DirichletProblem
-public import TauCeti.Analysis.PDE.Regularity.Boundary.GraphGradientLp
+import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.PDE.Regularity.Boundary.GraphGradientLp
 import TauCeti.Analysis.PDE.EnergyForm.HolderConjugate
-public import TauCeti.Analysis.PDE.Regularity.Boundary.Meyers
+import TauCeti.Analysis.PDE.Regularity.Boundary.Meyers
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
 import TauCeti.Analysis.Sobolev.W1p.Hardy
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Topology.MetricSpace.Bounded
+public import TauCeti.Analysis.PDE.Regularity.HigherIntegrability
+public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Well-posedness of the `W^{1,p}` Dirichlet problem below the exponent `2`

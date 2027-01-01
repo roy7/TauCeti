@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Analysis.Normed.Module.GaussianSum.Cotype.Basic
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Probability.Distributions.Rademacher.Realization
 
 import TauCeti.Data.ENNReal.Mul
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Optimal constants at the second moment and the real predicates

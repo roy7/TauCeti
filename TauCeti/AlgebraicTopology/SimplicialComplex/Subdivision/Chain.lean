@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CarrierHomotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.CarrierHomotopy
 public import TauCeti.AlgebraicTopology.SimplicialComplex.InducedChainMap
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Acyclic
 
 /-!
 # The subdivision chain map and the last-vertex map

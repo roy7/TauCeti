@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Dual.SaturatedSubmodule
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Relations
+import TauCeti.LinearAlgebra.Dual.SaturatedSubmodule
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Relations
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.RelationValue
+import Mathlib.Data.EReal.Inv
+import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
+public import TauCeti.Algebra.Module.Submodule.Saturation
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Reductions of saturated modules of classes, cut out by relations

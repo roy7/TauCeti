@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus
 public import TauCeti.Topology.MappingTorus.Interval
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The closed-interval model of the smooth mapping torus

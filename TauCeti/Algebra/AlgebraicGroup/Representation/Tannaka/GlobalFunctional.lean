@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Unit
-public import TauCeti.Algebra.Coalgebra.Subcomodule.DirectedUnion
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Unit
+import TauCeti.Algebra.Coalgebra.Subcomodule.DirectedUnion
+import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.LocalFunctional
 
 /-!
 # Global functionals from tensor automorphisms

@@ -10,6 +10,9 @@ import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Analysis.Sobolev.BesselPotential.Local
 import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reconstruction and density in the Bessel-potential spaces of a square chart partition

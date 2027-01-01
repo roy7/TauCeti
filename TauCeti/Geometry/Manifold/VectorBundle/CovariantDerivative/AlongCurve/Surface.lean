@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ParametricFDeriv
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
+import TauCeti.Analysis.Calculus.ParametricFDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
+import TauCeti.Analysis.Calculus.SecondDerivative
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # Covariant differentiation on a parametrized surface

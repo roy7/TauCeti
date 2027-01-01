@@ -18,6 +18,9 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Analysis.InnerProductSpace.SquaredDistance
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elementary Gaussian bounds and derivatives

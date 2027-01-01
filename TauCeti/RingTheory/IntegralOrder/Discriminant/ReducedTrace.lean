@@ -16,6 +16,10 @@ import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Index
 import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Lattice
 import TauCeti.RingTheory.Semisimple.Trace.Reduced.Functorial
 import TauCeti.RingTheory.Semisimple.Trace.Reduced.Integral
+import TauCeti.LinearAlgebra.IntegralLattice.Index
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The reduced trace discriminant and the inverse different of an order

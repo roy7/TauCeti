@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Trace
-public import TauCeti.LinearAlgebra.Finsupp.SignReversal
-public import TauCeti.Data.Fin.Tuple.Sort
+import TauCeti.LinearAlgebra.Finsupp.SignReversal
+import TauCeti.Data.Fin.Tuple.Sort
+public import Mathlib.Data.Fin.Tuple.Sort
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The atomic model of positive letters is the Jimbo representation

@@ -13,6 +13,7 @@ import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.Probability.Distributions.Affine
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Probability.Cdf
 
 /-!
 # The logistic distribution

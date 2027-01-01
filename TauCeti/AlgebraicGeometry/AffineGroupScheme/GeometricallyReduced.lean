@@ -7,7 +7,8 @@ module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 public import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.CommHopfAlgCat
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+public import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-!
 # Geometric reducedness of affine group schemes

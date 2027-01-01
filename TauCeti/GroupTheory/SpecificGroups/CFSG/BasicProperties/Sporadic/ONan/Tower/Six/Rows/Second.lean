@@ -7,6 +7,7 @@ module
 
 import Mathlib.Data.Nat.Digits.Defs
 import TauCeti.Data.Nat.Bit.Field
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Rows `3150, …, 5593` of the coset enumeration of `⟨a, b, c, d⟩` in `⟨a, …, f⟩` in `O'N`

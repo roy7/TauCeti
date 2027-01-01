@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LeftTrivialization
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The induced form on `G × N`

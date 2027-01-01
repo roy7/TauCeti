@@ -11,6 +11,10 @@ public import TauCeti.Topology.Sheaves.Functors
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.CategoryTheory.Abelian.DiagramLemmas.Four
 import TauCeti.Topology.Sheaves.ConnectedFibers
+import TauCeti.Topology.Sheaves.Cech.Flasque
+public import TauCeti.Topology.Sheaves.Cohomology.Instances
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-!
 # Čech cohomology of direct and inverse images

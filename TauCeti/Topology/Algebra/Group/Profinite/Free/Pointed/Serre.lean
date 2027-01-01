@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.EmbeddingProblem
+import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.CohomologicalDimension
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.EmbeddingProblem
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Pointed.Presentation
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Projective
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Serre's theorem at arbitrary rank: projective pro-`p` groups are free

@@ -19,8 +19,8 @@ public import Mathlib.LinearAlgebra.BilinearMap
 public import Mathlib.Topology.Algebra.InfiniteSum.Nonarchimedean
 public import Mathlib.Topology.Algebra.InfiniteSum.Module
 public import Mathlib.Topology.Algebra.InfiniteSum.GroupCompletion
-public import TauCeti.Algebra.Order.Antidiag.Prod
-public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.Algebra.Order.Antidiag.Prod
+import TauCeti.Topology.MetricSpace.Ultra.Completion
 import TauCeti.Data.Int.MulPred
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
 

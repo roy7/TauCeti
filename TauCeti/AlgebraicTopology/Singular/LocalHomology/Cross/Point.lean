@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Left
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 public import TauCeti.Topology.ContinuousMap.Basic
 import TauCeti.AlgebraicTopology.Cohomology.Local.Product
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Assoc

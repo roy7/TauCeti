@@ -8,8 +8,9 @@ module
 import Mathlib.RingTheory.Artinian.Module
 import TauCeti.LinearAlgebra.Dimension.Tower
 import TauCeti.RingTheory.Ideal.Operations
-public import TauCeti.RingTheory.PicardGroup.Quotient
-public import TauCeti.RingTheory.Ideal.Quotient.Finite
+import TauCeti.RingTheory.PicardGroup.Quotient
+import TauCeti.RingTheory.Ideal.Quotient.Finite
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Quotients by products with invertible ideals

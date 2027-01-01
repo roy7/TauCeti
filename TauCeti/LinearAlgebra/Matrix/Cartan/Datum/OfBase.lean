@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.BaseEquiv
 public import TauCeti.LinearAlgebra.RootSystem.Symmetrizer
 import TauCeti.LinearAlgebra.RootSystem.Base.SimplePairing
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Cartan datum of a root datum with a base

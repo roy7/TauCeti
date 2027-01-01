@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.NonUnital
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Cutdown
 import TauCeti.Analysis.Real.Sqrt
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 
 /-!
 # Cuntz subequivalence

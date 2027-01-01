@@ -7,10 +7,11 @@ module
 
 import TauCeti.NumberTheory.Cyclotomic.Completion
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.Basic
-public import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Semilocal
+import TauCeti.NumberTheory.NumberField.PadicIntegralAlgebra.Semilocal
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
 import TauCeti.RingTheory.NormTrace.Pi
 import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # The integral algebra of the Gaussian field at five

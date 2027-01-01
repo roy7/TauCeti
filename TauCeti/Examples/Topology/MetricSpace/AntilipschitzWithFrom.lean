@@ -8,6 +8,11 @@ module
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Complex.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Antilipschitz
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
 
 /-!
 # Regression examples: inverse-Lipschitz bounds at a point and the squaring map

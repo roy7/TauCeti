@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.TypeCotype.OnCover
+import TauCeti.Probability.Martingale.TypeCotype.OnCover
 import TauCeti.Probability.Distributions.Geometric.Basic
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+public import TauCeti.Probability.Martingale.TypeCotype
 
 /-!
 # Lower bounds for martingale type and cotype constants

@@ -7,10 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.ContinuousMapGroup
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
-public import TauCeti.AlgebraicGeometry.Stack.LocallyEssSurj
-public import TauCeti.AlgebraicGeometry.Stack.PointSet.FiberProduct
+import TauCeti.AlgebraicGeometry.Stack.LocallyEssSurj
+import TauCeti.AlgebraicGeometry.Stack.PointSet.FiberProduct
 public import TauCeti.AlgebraicGeometry.Stack.PointSet.Topology
-public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Classifying
+import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Classifying
+public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
+public import TauCeti.CategoryTheory.Sites.Precoverage
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Topological spaces of points of stacks: examples

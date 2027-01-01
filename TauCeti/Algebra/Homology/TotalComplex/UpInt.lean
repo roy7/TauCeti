@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-public import TauCeti.Algebra.Homology.TotalComplex.MappingCone
+import TauCeti.Algebra.Homology.TotalComplex.MappingCone
 import TauCeti.Algebra.Homology.ComplexShape.Signs
 import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
 import TauCeti.Algebra.Homology.TotalComplex.Basic
+public import Mathlib.Algebra.Homology.TotalComplex
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # Coaugmentations of integer-indexed total complexes

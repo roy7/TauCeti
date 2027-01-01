@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.CoprimeCosets
 public import TauCeti.NumberTheory.HeckeRing.GL2.Sigma0.Basic
 import TauCeti.GroupTheory.Coset.RightCosetFamily
 import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Diagonal.PrimeCosets
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Vectors fixed by `Γ` under a right action of `Σ₀(N)`

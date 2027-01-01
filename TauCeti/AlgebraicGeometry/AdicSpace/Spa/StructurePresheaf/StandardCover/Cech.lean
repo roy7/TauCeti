@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Cech
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Cech
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Units
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.LaurentCover.Sheaf
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.AddCommGrp
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Laurent.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.OpenEmbedding
+public import TauCeti.RingTheory.Huber.StronglyNoetherian
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Čech complexes of standard rational covers

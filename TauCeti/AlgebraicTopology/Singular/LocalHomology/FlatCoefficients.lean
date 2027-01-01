@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Coefficients.FlatBaseChange
+import TauCeti.AlgebraicTopology.Singular.Coefficients.FlatBaseChange
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
 import TauCeti.CategoryTheory.Preadditive.NSMul
+import TauCeti.AlgebraicTopology.Singular.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Top homology of a closed oriented manifold with flat coefficients

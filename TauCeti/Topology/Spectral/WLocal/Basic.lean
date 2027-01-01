@@ -17,6 +17,14 @@ import TauCeti.Topology.LocallyConstant.Fiber
 import TauCeti.Topology.Spectral.ConnectedComponents
 import TauCeti.Topology.Spectral.PatchCriterion
 import TauCeti.Topology.Spectral.ProConstructible
+import Mathlib.Topology.Connected.Separation
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Topology.AlexandrovDiscrete
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Split open covers and w-local spectral spaces

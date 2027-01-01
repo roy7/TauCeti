@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Associated.Map
+import TauCeti.Geometry.Manifold.FiberBundle.Associated.Map
 public import TauCeti.Topology.VectorBundle.Associated.LinearMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Smooth linear maps of associated bundles

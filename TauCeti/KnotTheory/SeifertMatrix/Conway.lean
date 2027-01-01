@@ -7,7 +7,9 @@ module
 
 public import TauCeti.KnotTheory.Alexander
 public import TauCeti.Algebra.Polynomial.Laurent.SignedInversion
-public import TauCeti.LinearAlgebra.Matrix.CornerMinor
+import TauCeti.LinearAlgebra.Matrix.CornerMinor
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Seifert determinant and its Conway skein calculation

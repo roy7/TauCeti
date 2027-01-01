@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.SplitPrimeProductFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.Cyclotomic.SplitPrimeProductFormula
 public import TauCeti.NumberTheory.DirichletCharacter.GaloisCharacter.CyclotomicPow
 public import TauCeti.NumberTheory.GaloisRepresentation.Selmer.EvenOddCocycles
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 import TauCeti.Data.Nat.ModEq
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.GroupTheory.Commutator.Basic
@@ -19,6 +19,9 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Cyclotom
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Inertia.Subgroup
 import TauCeti.RingTheory.Valuation.ResidueCharacteristic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Reciprocity at auxiliary primes

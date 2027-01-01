@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
-public import TauCeti.CategoryTheory.Monoidal.Center.Basic
+import TauCeti.CategoryTheory.Monoidal.Center.Basic
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Drinfeld
-public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
+import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+public import Mathlib.CategoryTheory.Monoidal.Center
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The Drinfeld centre of a rigid category is rigid

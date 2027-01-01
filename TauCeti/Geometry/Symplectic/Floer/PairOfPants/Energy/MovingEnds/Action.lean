@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Action
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.MovingEnds
 import TauCeti.Geometry.Symplectic.Area.ThricePuncturedSphere
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Topology.Separation.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of a sphere with moving input ends in terms of the actions of its ends

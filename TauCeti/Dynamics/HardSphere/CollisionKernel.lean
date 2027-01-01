@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Basic
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.Analysis.Normed.Group.BallSphere
 
 /-!
 # The hard-sphere collision kernel and particle exchange

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension.Pullback
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Extension.Pullback
 public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # The `Spinᶜ` structure of a Spin structure

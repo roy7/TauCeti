@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.Distribution
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev extension of a pseudodifferential operator acts on distributional sections

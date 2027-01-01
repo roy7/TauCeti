@@ -9,6 +9,8 @@ public import TauCeti.Combinatorics.PermutationTriple.CycleData
 public import TauCeti.Combinatorics.PermutationTriple.Monodromy
 public import TauCeti.GroupTheory.Perm.SumCongr
 import TauCeti.GroupTheory.Perm.SigmaCongr
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Disjoint sums of permutation triples

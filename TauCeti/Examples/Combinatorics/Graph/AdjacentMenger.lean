@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Menger.Adjacent
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger
-public import TauCeti.Combinatorics.Network.Menger.Adjacent
-public import TauCeti.Examples.Combinatorics.Graph.InfiniteEdgeMenger
+import TauCeti.Combinatorics.Graph.Connectivity.Menger.Adjacent
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Menger
+import TauCeti.Combinatorics.Network.Menger.Adjacent
+import TauCeti.Examples.Combinatorics.Graph.InfiniteEdgeMenger
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+public import TauCeti.Combinatorics.Network.Walk
 
 /-!
 # Adjacent-terminal examples for Menger's theorem

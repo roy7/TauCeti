@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.DensityConvolution
+import TauCeti.Probability.Distributions.Stable.DensityConvolution
 public import TauCeti.Probability.InfinitelyDivisible.Stable
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import TauCeti.Analysis.Bochner.CharFun.Support
@@ -15,6 +15,12 @@ import TauCeti.Probability.Distributions.Stable.Approximation.Centering
 import TauCeti.Probability.Distributions.Stable.Classification
 import TauCeti.Probability.Distributions.Stable.Compensation
 import TauCeti.Probability.Distributions.Stable.SmallJump.Limit
+import TauCeti.Probability.Distributions.Stable.Approximation.Support
+import TauCeti.Probability.Distributions.Stable.Decomposition
+public import TauCeti.Probability.Distributions.Stable.PDF
+import TauCeti.Probability.Distributions.Stable.Operations
+import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
+import TauCeti.Probability.Distributions.Affine
 
 /-!
 # Support and density positivity of stable laws

@@ -11,6 +11,7 @@ public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
 public import TauCeti.RepresentationTheory.LevelForms.Basic
 import TauCeti.RepresentationTheory.Continuous.Invariants
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # The supremum norm on level forms

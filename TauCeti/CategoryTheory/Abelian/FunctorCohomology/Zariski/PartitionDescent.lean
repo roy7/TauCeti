@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.CoeffSupport
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.CoeffSupport
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Dense
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.IdealFamily.Basic
-public import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
+import TauCeti.CategoryTheory.Subfunctor.MayerVietoris
 import TauCeti.CategoryTheory.Subfunctor.Image
 import TauCeti.RingTheory.Idempotents.Comparable
 import TauCeti.RingTheory.Idempotents.Product
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # Partitions give Zariski descent

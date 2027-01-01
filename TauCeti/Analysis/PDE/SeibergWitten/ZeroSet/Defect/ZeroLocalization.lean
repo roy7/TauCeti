@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.ClosedManifold
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.DBar
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
 import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.DiscSlicing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Localization of the zeros on a closed symplectic four-manifold

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ProjectionLoss
+import TauCeti.RepresentationTheory.ProjectionLoss
+public import TauCeti.Algebra.MonoidAlgebra.Star
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # Discarded energy from a weighted Bessel compression bound

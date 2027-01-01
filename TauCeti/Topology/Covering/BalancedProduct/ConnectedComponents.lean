@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
 public import TauCeti.Topology.Algebra.GroupAction.ConnectedComponents
-public import TauCeti.Topology.Covering.BalancedProduct.OrbitDecomposition
+import TauCeti.Topology.Covering.BalancedProduct.OrbitDecomposition
 import TauCeti.Data.Setoid.Basic
 import TauCeti.Topology.Homeomorph.Quotient
 import TauCeti.Topology.Homeomorph.Sigma
+public import TauCeti.Topology.Covering.BalancedProduct.Basic
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The connected components of a balanced product

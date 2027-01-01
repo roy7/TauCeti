@@ -11,6 +11,7 @@ import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Analysis.PDE.Vortex.VacuumOperator.Basic
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The vacuum operator and its adjoint on `H¹` are isomorphisms

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.QuotientGroup.Basic
-public import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.RepresentationTheory.Induction.Permutation
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Basic
+public import Mathlib.RepresentationTheory.Induced
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.RepresentationTheory.Character
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Young permutation modules

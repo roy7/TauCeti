@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Convergence
+import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Convergence
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
 import Mathlib.Probability.Kernel.MeasurableIntegral
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Measure.Measurability
+public import TauCeti.MeasureTheory.Measure.LogarithmicPotential.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Random logarithmic potentials

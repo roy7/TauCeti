@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.ZeroSum
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.ZeroSum
 import TauCeti.Data.Int.MulPred
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Weights
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Shortest vectors in the discriminant cosets of `Aₙ`

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 
 /-!
 # Rank of a higher direct image under base change

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Transitivity
-public import TauCeti.Algebra.Homology.DG.Algebra.Pullback
+import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Transitivity
+import TauCeti.Algebra.Homology.DG.Algebra.Pullback
 
 import TauCeti.AlgebraicTopology.RationalHomotopy.Lifting
 import TauCeti.AlgebraicTopology.RationalHomotopy.MappingPath
 import TauCeti.AlgebraicTopology.RationalHomotopy.PathObject
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.TensorProduct
+public import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Homotopy
+public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy classes of maps out of a Sullivan algebra and quasi-isomorphisms

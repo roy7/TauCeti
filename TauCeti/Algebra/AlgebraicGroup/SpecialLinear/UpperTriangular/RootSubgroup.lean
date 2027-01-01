@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.UpperTriangular.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.RootSubgroup.Basic
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Base
 import TauCeti.LinearAlgebra.Matrix.Triangular

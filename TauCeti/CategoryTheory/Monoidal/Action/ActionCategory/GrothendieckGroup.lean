@@ -6,9 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Skeleton
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.PiZero
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.PiZero
 public import TauCeti.CategoryTheory.Monoidal.Action.ActionCategory.KGroup
-public import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+import TauCeti.GroupTheory.MonoidLocalization.GrothendieckGroup
+public import Mathlib.CategoryTheory.ConnectedComponents
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # `π₀` of `S⁻¹S` is the Grothendieck group of the monoid of components

@@ -8,12 +8,14 @@ module
 public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
 public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.Algebra.GroupWithZero.Units.UnitVector
-public import TauCeti.RingTheory.BlochGroup.InversionSymbol
+import TauCeti.RingTheory.BlochGroup.InversionSymbol
 public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
 public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
 import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 import TauCeti.LinearAlgebra.ExteriorPower.Square
 import TauCeti.Algebra.Module.Torsion.Localization
+public import TauCeti.RingTheory.BlochGroup.Basic
+import TauCeti.LinearAlgebra.Alternating.Basic
 
 /-!
 # The rational pre-Bloch group and its differential

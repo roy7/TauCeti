@@ -22,6 +22,8 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integrals over the standard simplex

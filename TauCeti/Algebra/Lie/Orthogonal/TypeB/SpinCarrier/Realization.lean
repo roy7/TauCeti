@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Datum
 public import TauCeti.Algebra.Lie.Orthogonal.TypeB.SpinCarrier.Frobenius
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Realizing the full spin Chevalley datum of type B on the integral carrier

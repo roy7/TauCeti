@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Matrix.Entropy
 import TauCeti.Analysis.Matrix.Spectrum
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 
 /-!
 # Regularization of the relative entropy

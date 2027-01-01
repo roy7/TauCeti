@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
 import TauCeti.Geometry.Manifold.MFDeriv.ContinuousLinearMap
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The Leibniz rule for covariant derivatives induced from a fibre product

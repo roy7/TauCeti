@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Bounds
-public import TauCeti.NumberTheory.WeilNumber.IotaWeight
+import TauCeti.NumberTheory.WeilNumber.IotaWeight
 public import TauCeti.NumberTheory.WeilNumber.Mixed
 public import TauCeti.RepresentationTheory.Langlands.ArthurHom.Basic
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Conjugation
@@ -15,6 +15,8 @@ import TauCeti.Data.Multiset.Replicate
 import TauCeti.LinearAlgebra.Charpoly.Quotient
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
 import TauCeti.NumberTheory.WeilNumber.Twist
+import TauCeti.LinearAlgebra.Charpoly.Roots
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
 
 /-!
 # Weights of the Langlands homomorphism of an Arthur homomorphism

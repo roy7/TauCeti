@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import Mathlib.Tactic.Positivity
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Hermitian matrices with constant upper entries

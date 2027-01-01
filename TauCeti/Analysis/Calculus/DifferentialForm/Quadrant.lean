@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Quadrant
-public import TauCeti.Analysis.Calculus.DifferentialForm.Coordinates
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Quadrant
+import TauCeti.Analysis.Calculus.DifferentialForm.Coordinates
 import TauCeti.Analysis.Calculus.TangentCone.Basic
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Stokes' theorem on the coordinate quadrant

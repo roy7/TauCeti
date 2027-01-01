@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Serre
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Spec
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Serre
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Finite
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Quasicoherent
+public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 
 /-!
 # Coherent higher direct images and asymptotic vanishing for projective schemes

@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.InnerProductSpace.LaxMilgram
+import TauCeti.Analysis.InnerProductSpace.LaxMilgram
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
 import TauCeti.Analysis.PDE.EnergyForm.Garding
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
 import TauCeti.MeasureTheory.Function.L2Space.Pairing
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The pure Neumann problem

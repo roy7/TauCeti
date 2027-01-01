@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.StrongSite.Basic
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Subdomain
 
 import TauCeti.RingTheory.Affinoid.Subdomain.Cover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Zariski open covers and idempotents on the strong affinoid site

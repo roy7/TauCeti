@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.FinThree
+import TauCeti.Combinatorics.CoboundaryExpansion.FinThree
 public import TauCeti.GroupTheory.Perm.FinThree.WeightedWord
 public import Mathlib.Logic.Equiv.Fin.Rotate
 import Mathlib.GroupTheory.Perm.Cycle.Basic
 import Mathlib.Tactic.NormNum
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Basic
+public import TauCeti.GroupTheory.Perm.MovedNorm
 
 /-!
 # Pinning a gauge can increase the minimum cost

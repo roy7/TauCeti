@@ -9,7 +9,9 @@ public import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 public import TauCeti.Analysis.Bochner.BochnerTheorem
 public import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Basic
 public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Difference
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Basic
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.Time.Slice.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The spatial Bochner measures of a Berg--Christensen--Ressel positive-definite function

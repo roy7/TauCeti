@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
+import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
 public import TauCeti.RepresentationTheory.Quiver.EulerForm
 public import TauCeti.RepresentationTheory.Quiver.Representation.Morphism
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Hom differential of quiver representations

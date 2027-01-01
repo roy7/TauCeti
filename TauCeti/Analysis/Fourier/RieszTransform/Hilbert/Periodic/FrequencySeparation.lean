@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Periodic.Basic
-public import TauCeti.Analysis.Fourier.Multiplier.Periodic
+import TauCeti.Analysis.Fourier.Multiplier.Periodic
 import TauCeti.Algebra.Polynomial.Eval.Infinity
 import TauCeti.Algebra.Polynomial.OfFn
 import TauCeti.Algebra.Polynomial.Coeff.Basic
 import Mathlib.Algebra.Polynomial.Roots
+public import TauCeti.Analysis.Fourier.AddCircle
 
 /-!
 # Hilbert transforms of separated frequencies

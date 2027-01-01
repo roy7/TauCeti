@@ -11,6 +11,8 @@ import Mathlib.RingTheory.TensorProduct.Quotient
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Tor.Invertible
 import TauCeti.Algebra.Module.Torsion.QuotientLinearMap
 import TauCeti.RingTheory.Flat.CompletelyFlat.Regular
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat maps of prisms and transversality

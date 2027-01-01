@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Tree
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Prefunctor
 public import Mathlib.Data.Set.Finite.Lattice
 public import Mathlib.Order.Zorn
+public import TauCeti.Combinatorics.Graph.Serre.Reduction
 
 /-!
 # Spanning trees of Serre graphs

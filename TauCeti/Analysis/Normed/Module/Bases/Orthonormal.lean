@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.LinearCombination
 public import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
 import TauCeti.Analysis.Normed.Group.Ultra
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Orthonormal bases of nonarchimedean normed modules

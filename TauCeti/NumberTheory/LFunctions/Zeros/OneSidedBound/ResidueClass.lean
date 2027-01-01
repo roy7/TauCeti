@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Reduction
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Reduction
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Remainder
 public import TauCeti.NumberTheory.LSeries.Quadratic.TwistSelection
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Criterion
 import TauCeti.NumberTheory.LSeries.Quadratic.LegendreTwistSelection
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Parameters
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+import TauCeti.Data.Nat.ModEq
 
 /-!
 # The one-sided prime-sum criterion in a residue class

@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Norm.Basic
-public import TauCeti.RingTheory.Norm.Quadratic
+import TauCeti.NumberTheory.LocalField.Norm.Basic
+import TauCeti.RingTheory.Norm.Quadratic
 import Mathlib.RingTheory.Valuation.Integral
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.RingTheory.Henselian
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.RingTheory.Trace.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Unit norms of a quadratic extension in an integral basis

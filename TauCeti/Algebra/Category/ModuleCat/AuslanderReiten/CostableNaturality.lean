@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Formula
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.StableEquivalence
-public import TauCeti.Algebra.Category.ModuleCat.Ext.FiniteLength
+import TauCeti.Algebra.Category.ModuleCat.Ext.FiniteLength
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+import TauCeti.Algebra.Module.Projective.Schanuel
 
 /-!
 # Naturality of the Auslander–Reiten formula in the presented module

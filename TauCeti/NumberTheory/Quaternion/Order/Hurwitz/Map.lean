@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Quaternion.NormForm
+import TauCeti.Algebra.Quaternion.NormForm
 public import TauCeti.NumberTheory.Quaternion.Order.Hurwitz.Basic
 public import TauCeti.NumberTheory.Quaternion.Order.Units
 import TauCeti.Algebra.Quaternion.Basic

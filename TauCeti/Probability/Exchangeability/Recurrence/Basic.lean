@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Stationary
+import TauCeti.Probability.Exchangeability.Stationary
 public import TauCeti.Probability.Recurrent.Basic
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Exchangeable and contractable processes are recurrent

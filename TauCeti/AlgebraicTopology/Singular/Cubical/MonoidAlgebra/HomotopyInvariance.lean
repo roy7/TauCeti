@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Action
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
 public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
+public import Mathlib.Topology.Homotopy.Equiv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homotopy invariance of the DG modules of chains on spaces with a monoid action

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Coinvariant.Blocks
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Coinvariant
-public import TauCeti.LinearAlgebra.BilinearForm.TensorProduct
+import TauCeti.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Poincaré transpose of coinvariant block splitting

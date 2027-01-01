@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 import TauCeti.LinearAlgebra.Reflection
 import TauCeti.LinearAlgebra.RootSystem.Positive
 public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 
 /-!
 # Fixed vectors of Coxeter elements of a Weyl group

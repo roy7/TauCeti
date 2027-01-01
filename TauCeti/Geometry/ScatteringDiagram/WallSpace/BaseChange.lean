@@ -6,9 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.BaseChange.Hom
-public import TauCeti.Algebra.Lie.Graded.BaseChange
+import TauCeti.Algebra.Lie.Graded.BaseChange
 public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 public import TauCeti.Geometry.ScatteringDiagram.WallSpace.Map
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Scalar extension of directed wall spaces

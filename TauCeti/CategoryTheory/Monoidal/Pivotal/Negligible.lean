@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.CyclicTrace
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
+import TauCeti.CategoryTheory.Monoidal.Envelope.Quotient.Basic
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Ideal
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Ideal
+public import TauCeti.CategoryTheory.Monoidal.Ideal.Basic
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
 
 /-!
 # Negligible morphisms in a pivotal category

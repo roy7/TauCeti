@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DifferentialCharacter.Basic
 public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
 public import Mathlib.Algebra.Exact.Basic
 import TauCeti.GroupTheory.Divisible.Extension
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The curvature exact sequence of differential characters

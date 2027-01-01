@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.PiNat
-public import TauCeti.Computability.SingleOracle.Evaln
+import TauCeti.Computability.SingleOracle.Evaln
+public import TauCeti.Computability.SingleOracle.Code
 
 /-!
 # Finite use on total oracles

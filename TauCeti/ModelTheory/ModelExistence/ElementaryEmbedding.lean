@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.ModelExistence.AElementary
-public import TauCeti.ModelTheory.ModelExistence.DirectLimit
+import TauCeti.ModelTheory.ModelExistence.DirectLimit
 public import TauCeti.ModelTheory.Infinitary.FirstOrderImage
 public import Mathlib.ModelTheory.ElementarySubstructures
 import TauCeti.ModelTheory.ModelExistence.DirectedUnion
+public import Mathlib.ModelTheory.DirectLimit
 
 /-!
 # Elementary embeddings and the first-order image fragment

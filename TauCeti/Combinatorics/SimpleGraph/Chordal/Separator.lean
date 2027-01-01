@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Separator
 public import Mathlib.Combinatorics.SimpleGraph.Clique
 
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Combinatorics.SimpleGraph.Walk.Chord
 
 /-!
 # Dirac's separator theorem

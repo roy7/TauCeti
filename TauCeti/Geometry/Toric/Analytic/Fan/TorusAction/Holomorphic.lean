@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Analytic.Cone.TorusAction.Holomorphic
+import TauCeti.Geometry.Toric.Analytic.Cone.TorusAction.Holomorphic
 public import TauCeti.Geometry.Toric.Analytic.Fan.DenseTorus
 public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
-public import TauCeti.Geometry.Toric.Analytic.Fan.TorusAction.Basic
+import TauCeti.Geometry.Toric.Analytic.Fan.TorusAction.Basic
+public import TauCeti.Geometry.Toric.Analytic.Torus.Manifold
 
 /-!
 # The torus action on a fan realization is holomorphic

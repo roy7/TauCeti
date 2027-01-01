@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.HomologicalComplexLimits
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HomologyFunctorAccessible
-public import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.CategoryTheory.Limits.Shapes.Products
 
 /-!
 # Homology and exact colimits

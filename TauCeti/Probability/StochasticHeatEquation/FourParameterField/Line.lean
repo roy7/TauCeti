@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.StochasticHeatEquation.FourParameterField.Basic
 public import TauCeti.Probability.StochasticHeatEquation.MildSolution.SecondMoment
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The four-parameter field of the stochastic heat equation on the line

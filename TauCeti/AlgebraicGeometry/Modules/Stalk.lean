@@ -10,10 +10,14 @@ public import Mathlib.AlgebraicGeometry.Morphisms.SurjectiveOnStalks
 public import Mathlib.Algebra.Category.ModuleCat.Stalk
 public import Mathlib.Topology.Sheaves.CommRingCat
 public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Stalk
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Stalk
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
+import Mathlib.CategoryTheory.Sites.Abelian
+import Mathlib.CategoryTheory.Sites.EpiMono
+import Mathlib.Algebra.Category.Grp.Abelian
+import Mathlib.Algebra.Category.Grp.EpiMono
 
 /-!
 # Module structures on scheme-module stalks

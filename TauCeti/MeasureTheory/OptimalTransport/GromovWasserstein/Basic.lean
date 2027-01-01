@@ -8,9 +8,9 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 public import Mathlib.MeasureTheory.Function.LpSeminorm.TriangleInequality
 public import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lemmas
-public import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 public import TauCeti.MeasureTheory.OptimalTransport.Coupling
-public import TauCeti.MeasureTheory.OptimalTransport.Gluing
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
 
 /-!
 # The Gromov–Wasserstein distance of measured kernels

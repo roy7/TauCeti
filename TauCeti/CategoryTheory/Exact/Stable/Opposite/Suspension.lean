@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Exact.Stable.Opposite.Basic
 public import TauCeti.CategoryTheory.Exact.Stable.Loop
 public import TauCeti.CategoryTheory.Exact.Stable.Suspension
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # Suspension in the opposite stable category

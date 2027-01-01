@@ -11,6 +11,8 @@ import TauCeti.Analysis.Matrix.DeterminantBound.Hadamard
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Kernel matrices of determinantal point processes

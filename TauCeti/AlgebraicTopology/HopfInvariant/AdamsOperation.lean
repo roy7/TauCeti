@@ -10,6 +10,11 @@ public import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.AlgebraicTopology.HopfInvariant.PowerDivisibility
+import Mathlib.Tactic.Linarith.Frontend
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The Adams-operation divisibility test for Hopf invariant one

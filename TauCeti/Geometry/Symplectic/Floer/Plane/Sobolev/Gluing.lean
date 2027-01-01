@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Transfer
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
 
 /-!
 # Gluing a cylinder operator into the end of a PSS-plane operator

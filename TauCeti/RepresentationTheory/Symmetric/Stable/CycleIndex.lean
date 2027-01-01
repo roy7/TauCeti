@@ -7,13 +7,14 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.DomAct.Basic
 public import TauCeti.Algebra.GroupAction.PermutationRepresentation
-public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
+import TauCeti.RepresentationTheory.Symmetric.PermutationModule.PowerSum
 public import TauCeti.RepresentationTheory.Symmetric.Stable.FrobeniusCharacteristic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
 import TauCeti.GroupTheory.DoubleCoset.Orbits
 import TauCeti.GroupTheory.GroupAction.DomAct
 import TauCeti.GroupTheory.GroupAction.Transitive
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
+import TauCeti.RepresentationTheory.Rep.OfMulAction
 
 /-!
 # The cycle index of a permutation group and of a group action

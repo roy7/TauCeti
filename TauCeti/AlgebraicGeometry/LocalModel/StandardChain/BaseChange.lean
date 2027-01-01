@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Basic
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.BaseChange
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.BaseChange
 import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
+public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
 
 /-!
 # Base change of the standard chain incidence scheme

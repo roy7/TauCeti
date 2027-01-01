@@ -10,6 +10,7 @@ public import Mathlib.SetTheory.Cardinal.Finite
 -- Proof-only: finite fields of the same cardinality are isomorphic.
 import Mathlib.FieldTheory.Finite.GaloisField
 import Mathlib.Tactic.Ring
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Points of a hyperelliptic model

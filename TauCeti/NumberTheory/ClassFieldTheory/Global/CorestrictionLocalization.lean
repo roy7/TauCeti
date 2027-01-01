@@ -7,7 +7,10 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.OpenSubgroup
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LayerInvariant
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Mackey.Pullback
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Mackey.Pullback
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.GroupTheory.DoubleCoset.Finite
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Localization of corestricted idele classes

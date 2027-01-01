@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Field.IsField
 public import Mathlib.Topology.Algebra.GroupWithZero
-public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.RingTheory.NovikovSeries.Functoriality
+public import TauCeti.RingTheory.NovikovSeries.TopologicalRing
 
 /-!
 # When a Novikov ring is a field

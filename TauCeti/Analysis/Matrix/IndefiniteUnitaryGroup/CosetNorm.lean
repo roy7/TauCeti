@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 import Mathlib.Basic.Real.Pointwise
 import Mathlib.Topology.Algebra.Group.Units
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Least operator norm in a right coset

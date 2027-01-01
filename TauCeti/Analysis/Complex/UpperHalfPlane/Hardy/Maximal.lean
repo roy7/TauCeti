@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Bounds
+import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Bounds
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Boundary.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Function
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The nontangential maximal bound for Hardy functions on the upper half-plane

@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Operator.Banach
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # The Bauer–Fike theorem

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.OneParameter.Restriction
+import TauCeti.RepresentationTheory.Continuous.OneParameter.Restriction
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Analysis.Distribution.DixmierMalliavin.Parametrix
 import TauCeti.Analysis.LocallyConvex.SmallProduct
 import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Complete
 import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.JointContinuity
+public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology.Action
+import TauCeti.RepresentationTheory.Continuous.OneParameter.Smooth
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Factorization of smooth vectors along a one-parameter subgroup

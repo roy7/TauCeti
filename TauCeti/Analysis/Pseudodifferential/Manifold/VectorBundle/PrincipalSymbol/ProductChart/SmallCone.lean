@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.ExternalProduct
-public import TauCeti.Geometry.Manifold.MFDeriv.ModelChart.Frequency
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart.Frequency
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # One of the two small-cone cutoffs of a product is uncut

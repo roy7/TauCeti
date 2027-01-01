@@ -8,13 +8,16 @@ module
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.Analysis.Normed.Algebra.Ultra
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.RingTheory.PowerSeries.EvalAt
-public import TauCeti.RingTheory.PowerSeries.Restricted.GoodZero
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.RingTheory.PowerSeries.Restricted.GoodZero
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
 import Mathlib.Analysis.Normed.Field.Instances
 import Mathlib.Analysis.Normed.Module.Completion
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.RingTheory.PowerSeries.RootBound
+public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+public import TauCeti.RingTheory.PowerSeries.GaussNorm
+import TauCeti.Algebra.Order.Ring.IsPowMul
 
 /-!
 # Strassmann's theorem

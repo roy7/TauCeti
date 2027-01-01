@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Basis
-public import TauCeti.Data.Finsupp.Weight
-public import TauCeti.Algebra.Lie.Filtration.AdaptedBasis
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.Algebra.Lie.Filtration.AdaptedBasis
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.Algebra.Lie.Nilpotent
 
 /-!
 # Weighted PBW truncation

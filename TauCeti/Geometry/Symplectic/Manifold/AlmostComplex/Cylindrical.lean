@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.TotallyReal.Basic
 import TauCeti.LinearAlgebra.TotallyReal.Finrank
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Cylindrical almost complex structures on `(ℝ × ℝ) × M`

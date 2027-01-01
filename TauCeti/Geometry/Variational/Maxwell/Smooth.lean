@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorField.Derivation
+import TauCeti.Geometry.Manifold.VectorField.Derivation
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Algebra.BigOperators.Finset.Alternating
+public import Mathlib.Geometry.Manifold.DerivationBundle
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Maxwell term for smooth Abelian connections

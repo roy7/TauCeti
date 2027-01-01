@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Carrier
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Reduced
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CommonKernel.Reduced
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Reduced
 
 /-!
 # Smoothness of the prime-field short-root G₂ carrier

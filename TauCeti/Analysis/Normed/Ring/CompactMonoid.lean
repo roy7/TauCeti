@@ -15,6 +15,11 @@ import Mathlib.Analysis.Normed.Group.Continuity
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.Topology.Algebra.Group.Generation.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuous homomorphisms from a compact monoid into a normed ring

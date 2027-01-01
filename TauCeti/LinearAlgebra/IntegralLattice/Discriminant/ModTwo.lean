@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.AddCircle
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Scaling
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.ModTwo
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The discriminant form of `M(2)` for an even unimodular lattice `M`

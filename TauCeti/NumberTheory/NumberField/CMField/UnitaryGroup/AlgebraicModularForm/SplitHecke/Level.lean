@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Commute
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Commute
 public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Lift
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
 
 /-!
 # Split Hecke operators on the algebraic modular forms of a level with a character

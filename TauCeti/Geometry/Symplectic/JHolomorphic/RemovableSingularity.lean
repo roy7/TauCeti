@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.PointwiseDecay
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.PointwiseDecay
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.PointwiseDecay
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Boundary.PointwiseDecay
 public import Mathlib.Topology.Compactification.OnePoint.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Inv
 import TauCeti.Analysis.Complex.Conformal.Area
 import TauCeti.Analysis.Calculus.FDeriv.Puncture
 import TauCeti.Analysis.Normed.Field.Inversion
 import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Puncture
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.BoundaryPuncture
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Continuous removal of finite-energy punctures

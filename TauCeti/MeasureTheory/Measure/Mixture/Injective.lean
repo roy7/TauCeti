@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProductKernel
+import TauCeti.MeasureTheory.Measure.ProductKernel
 import TauCeti.Probability.Moments.CompactDeterminacy
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Ext
+public import Mathlib.Probability.ProductMeasure
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # The mixing measure is identified by the i.i.d. mixture

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Ring
+import TauCeti.Geometry.Symplectic.Floer.Cap.Product
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Continuation maps of class-indexed counts are algebra isomorphisms

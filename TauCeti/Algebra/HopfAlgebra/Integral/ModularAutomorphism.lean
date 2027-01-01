@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Isotypic
 public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.UnitarizingMatrix
-public import TauCeti.Algebra.Coalgebra.Star
-public import TauCeti.Algebra.HopfAlgebra.Integral.Haar
+import TauCeti.Algebra.Coalgebra.Star
+import TauCeti.Algebra.HopfAlgebra.Integral.Haar
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Coalgebra.Comodule.Conjugate
 import TauCeti.Algebra.Coalgebra.Comodule.Unitary.SchurOrthogonality

@@ -12,6 +12,7 @@ public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Completion.Slice
 public import TauCeti.LinearAlgebra.TensorProduct.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.Flat.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The spatial C*-norm on an algebraic tensor product of operator algebras

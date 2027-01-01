@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Torsion
-public import TauCeti.LinearAlgebra.LinearIndependent.Polynomial
+import TauCeti.Algebra.Module.GradedModule.Torsion
+import TauCeti.LinearAlgebra.LinearIndependent.Polynomial
+import TauCeti.Algebra.Module.GradedModule.Polynomial
+public import TauCeti.Algebra.Module.GradedModule.Internal
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Homogeneous bases of the free part of a graded `k[X]`-module

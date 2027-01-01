@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Edge
+import TauCeti.Geometry.Toric.Delzant.Edge
 public import TauCeti.Geometry.Toric.Delzant.FacetRing.PointClass
 
 /-!

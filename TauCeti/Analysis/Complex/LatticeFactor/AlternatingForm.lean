@@ -14,6 +14,7 @@ import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Analysis.Complex.ContinuousLog.Basic
 import TauCeti.Analysis.Complex.ContinuousLog.SimplyConnected
+import Mathlib.Analysis.Normed.Module.Convex
 
 /-!
 # The alternating form of a factor of automorphy

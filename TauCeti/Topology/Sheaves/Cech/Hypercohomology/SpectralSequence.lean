@@ -8,9 +8,10 @@ module
 public import Mathlib.CategoryTheory.Limits.Lattice
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Concentrated
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.FirstPage
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.QuasiIso
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.QuasiIso
 public import TauCeti.Topology.Sheaves.Cech.Colimit
 import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The internal-degree spectral sequence of Čech hypercohomology

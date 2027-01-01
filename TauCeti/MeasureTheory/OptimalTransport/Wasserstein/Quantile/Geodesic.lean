@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Barycenter.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Quantile.Isometry
 import TauCeti.MeasureTheory.Function.Lp.StrictConvex
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The geodesics of the one-dimensional Wasserstein space

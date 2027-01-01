@@ -11,6 +11,7 @@ import TauCeti.Algebra.Polynomial.IterateComp
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.FormalGroup.LubinTate.Cyclotomic
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+import TauCeti.RingTheory.FormalGroup.LubinTate.DivisionField
 
 /-!
 # The Lubin–Tate character for `ℚ_p` and `p` is the cyclotomic character

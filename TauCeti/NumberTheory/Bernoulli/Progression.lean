@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Bernoulli.Polynomials
+import TauCeti.NumberTheory.Bernoulli.Polynomials
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import Mathlib.NumberTheory.BernoulliPolynomials
 
 /-!
 # Bernoulli approximation of sums of powers in progressions

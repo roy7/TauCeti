@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.LinearAlgebra.Matrix.Minor
+import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.LinearAlgebra.Matrix.Minor
 public import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
 import TauCeti.Analysis.Matrix.Polar
 import TauCeti.Analysis.Matrix.PosSemidef.Determinant
 import TauCeti.Analysis.Matrix.UnitaryGroup.SchurHorn
+public import Mathlib.Analysis.Matrix.Normed
 
 /-!
 # Principal minors of unitary matrices

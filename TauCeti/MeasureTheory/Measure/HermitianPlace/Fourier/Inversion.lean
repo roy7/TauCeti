@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
+import TauCeti.MeasureTheory.Measure.HermitianPlace.Disintegration
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Quadric
 import Mathlib.MeasureTheory.Integral.Bochner.FundThmCalculus
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.MeasureTheory.Integral.AddChar
+import TauCeti.Topology.Algebra.Star.SkewAdjoint
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Fibre integrals of a hermitian form by Fourier inversion

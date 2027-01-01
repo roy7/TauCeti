@@ -7,9 +7,12 @@ module
 
 public import Mathlib.FieldTheory.RatFunc.Basic
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
-public import TauCeti.RepresentationTheory.GroupAlgebra.Split.Center
+import TauCeti.RepresentationTheory.GroupAlgebra.Split.Center
 import TauCeti.FieldTheory.FunctionField.ConstantField
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `𝔽₂(T)` does not split `C₃`

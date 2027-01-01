@@ -13,6 +13,7 @@ public import TauCeti.MeasureTheory.Group.TypeTags
 import TauCeti.Analysis.Complex.Conformal.Area
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Integral.Radial.Plane
+import TauCeti.MeasureTheory.Measure.Glue
 
 /-!
 # The flat area of a translation surface

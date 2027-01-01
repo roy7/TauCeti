@@ -6,12 +6,19 @@ Authors: jcguu95
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
 
-public import TauCeti.Algebra.Vertex.Conformal.SelfProduct
+import TauCeti.Algebra.Vertex.Conformal.SelfProduct
 public import TauCeti.Algebra.Vertex.VertexOperatorAlgebra
-public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.SelfProduct
-public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Degree
-public import TauCeti.Algebra.Lie.Heisenberg.Fock.Quadratic.Gram
-public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Graded
+import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.SelfProduct
+import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Quadratic.Degree
+import TauCeti.Algebra.Lie.Heisenberg.Fock.Quadratic.Gram
+import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Graded
+public import TauCeti.Algebra.Lie.Heisenberg.Fock.Quadratic.Defs
+public import TauCeti.Algebra.Lie.Heisenberg.Fock.Gram
+public import TauCeti.Algebra.Lie.Heisenberg.Fock.Grading
+public import TauCeti.Algebra.Lie.Heisenberg.VertexAlgebra.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The intrinsic conformal Heisenberg Fock vertex algebra

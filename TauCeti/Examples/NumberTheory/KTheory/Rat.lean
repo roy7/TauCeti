@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.KTheory.Rat.AlgebraicK2
+import TauCeti.NumberTheory.KTheory.Rat.AlgebraicK2
 
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Checks for the computation of `K₂(ℚ)`

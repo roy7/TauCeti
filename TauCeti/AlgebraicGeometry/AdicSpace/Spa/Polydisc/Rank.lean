@@ -7,10 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.GaussPoint.Unit
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.NestedDiscPoint
-public import TauCeti.RingTheory.Valuation.ValuativeRel.RankLeOne
+import TauCeti.RingTheory.Valuation.ValuativeRel.RankLeOne
 import Mathlib.Topology.Algebra.Valued.NormedValued
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RankLeOne
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rank of the points of the closed unit disc

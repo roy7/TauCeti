@@ -8,8 +8,9 @@ module
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.RingTheory.Regular.LinearMap
 public import TauCeti.RingTheory.CohenMacaulay.Basic
-public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.RingTheory.Ideal.Quotient.Colon
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Depth of normal local domains

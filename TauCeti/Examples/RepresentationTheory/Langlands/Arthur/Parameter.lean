@@ -11,6 +11,8 @@ public import TauCeti.RepresentationTheory.Langlands.LGroup.BinaryForm
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 import TauCeti.RepresentationTheory.Langlands.Tempered.GeneralLinear
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.RepresentationTheory.Langlands.Arthur.Parameter.Basic
+import TauCeti.Algebra.Group.End
 
 /-!
 # Checks for Arthur parameters

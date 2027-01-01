@@ -9,10 +9,11 @@ public import Mathlib.Algebra.DirectSum.Module
 public import Mathlib.CategoryTheory.Limits.Cones
 public import TauCeti.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.AlgebraicTopology.LocalCoefficient
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Chains
+import TauCeti.AlgebraicTopology.Singular.Cubical.Chains
 public import TauCeti.Topology.Homotopy.Cube.Basic
 import Mathlib.Data.Fin.Parity
 import TauCeti.Data.Fin.FaceSwap
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Basic
 
 /-!
 # Unnormalized cubical chains with local coefficients

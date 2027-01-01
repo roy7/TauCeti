@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Range
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.LowRank
-public import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.LowRank
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Range
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.LowRank
+import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.LowRank
 import TauCeti.Algebra.Group.Units.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.Radical
 
 /-!
 # Spinor norms in dimensions zero and one

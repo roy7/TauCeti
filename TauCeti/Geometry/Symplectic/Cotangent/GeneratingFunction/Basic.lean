@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Symplectic.Cotangent.Liouville
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generating functions of the first kind

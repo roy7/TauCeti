@@ -6,6 +6,7 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Probability.ScoreBasedDiffusion.Denoiser.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Joint continuity of the denoiser

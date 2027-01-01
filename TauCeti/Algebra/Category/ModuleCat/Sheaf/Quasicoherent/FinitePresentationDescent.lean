@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
 
 /-!

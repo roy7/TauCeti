@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Icc
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical points on an interval

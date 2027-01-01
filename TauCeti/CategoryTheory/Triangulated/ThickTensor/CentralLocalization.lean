@@ -14,6 +14,7 @@ import TauCeti.CategoryTheory.Monoidal.Shift
 import TauCeti.CategoryTheory.Monoidal.ZeroMorphisms
 import TauCeti.CategoryTheory.Triangulated.ThickTensor.GradedCentralRing
 import TauCeti.CategoryTheory.Triangulated.ThickTensor.InvertibleCone
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.TensorNilpotent
 
 /-!
 # Central localization of tensor triangulated categories

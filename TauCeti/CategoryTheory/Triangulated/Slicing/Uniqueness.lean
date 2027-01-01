@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Slicing.Phases
+import TauCeti.CategoryTheory.Triangulated.Slicing.Phases
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration
+public import TauCeti.CategoryTheory.Triangulated.Slicing.Basic
 
 /-!
 # Uniqueness of Harder–Narasimhan filtrations

@@ -5,8 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Weyl.Dimension
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.WeylVectorMultiple
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Dimension
+import TauCeti.LinearAlgebra.RootSystem.Weyl.WeylVectorMultiple
+import TauCeti.Algebra.Lie.HighestWeight.Weyl.Character
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.Algebra.CharP.Invertible
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Modules whose highest weight is a multiple of the Weyl vector

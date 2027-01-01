@@ -5,11 +5,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Cut.Time
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Cut.Time
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Geometry.Manifold.MFDeriv.LocalInjectivity
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Domain
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Persistence
+public import TauCeti.Topology.MetricSpace.RayCutTime
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The radial Riemannian cut-point dichotomy

@@ -10,8 +10,8 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.To
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.TorusCharacter
 public import TauCeti.RepresentationTheory.Smooth.Exponent
 public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
@@ -25,6 +25,8 @@ import TauCeti.RepresentationTheory.Smooth.Iwahori.UOperatorBijective
 import TauCeti.RepresentationTheory.Smooth.UOperator.Eigencharacter
 import TauCeti.RepresentationTheory.Smooth.UOperator.Iwahori
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Sorted pro-`p` Iwahori eigenvectors of unitary representations

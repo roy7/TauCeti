@@ -8,10 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.LinearAlgebra.Lagrange
 public import Mathlib.RingTheory.Polynomial.Basic
-public import TauCeti.InformationTheory.Coding.Basic
-public import TauCeti.InformationTheory.Coding.EuclideanDual
+import TauCeti.InformationTheory.Coding.Basic
+import TauCeti.InformationTheory.Coding.EuclideanDual
 public import TauCeti.InformationTheory.Coding.MDS
-public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
 import TauCeti.InformationTheory.Hamming
 import TauCeti.RingTheory.Polynomial.DegreeLT
 

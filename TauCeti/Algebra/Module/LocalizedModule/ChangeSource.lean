@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Module
-public import TauCeti.Algebra.Module.LocalizedModule.Basic
+import TauCeti.Algebra.Module.LocalizedModule.Basic
 import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.Algebra.Module.LocalizedModule.Map
 

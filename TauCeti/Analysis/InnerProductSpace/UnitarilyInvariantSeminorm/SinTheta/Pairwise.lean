@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Projection.PrincipalAngle
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.OpNorm
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Basic
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Sylvester.Pairwise
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.OpNorm
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.SinTheta.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Sylvester.Pairwise
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
+public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # The pairwise `π / 2` Davis–Kahan `sin Θ` theorem

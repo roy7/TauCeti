@@ -9,6 +9,10 @@ public import TauCeti.Examples.ModelTheory.RelationalConfiguration.AnalyticPC
 public import TauCeti.ModelTheory.Counting.OneElement
 public import TauCeti.ModelTheory.Counting.Vaught
 import Mathlib.Analysis.Real.Cardinality
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # More than continuum many one-element models

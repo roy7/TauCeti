@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Basis
+import TauCeti.Algebra.Module.GradedModule.Basis
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.GradedFinite
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.OneStrand.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.OneStrand.Basic
 import TauCeti.RingTheory.AdjoinRoot.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Graded ranks of one-strand cyclotomic blocks

@@ -10,12 +10,14 @@ public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Cap.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.AbsoluteRelative
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Relative
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Relative
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
 public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
-public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
+import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # The Kronecker pairing of singular cap and cup products

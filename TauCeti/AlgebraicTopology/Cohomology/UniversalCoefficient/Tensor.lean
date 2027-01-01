@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.LinearFunctor
+import TauCeti.Algebra.Category.ModuleCat.LinearFunctor
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
 import TauCeti.Algebra.Homology.Linear
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Extension of coefficients in singular cohomology

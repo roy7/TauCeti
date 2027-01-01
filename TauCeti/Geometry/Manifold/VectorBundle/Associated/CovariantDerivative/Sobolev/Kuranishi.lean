@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Cohomology
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Harmonic
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.CoulombSlice
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.SmoothAction
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Kuranishi
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.LieAlgebra
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Level
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.FormalAdjoint
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Kuranishi's local model of connections with prescribed central curvature

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Sequence.Asymptotic
+import TauCeti.Analysis.Convex.Sequence.Asymptotic
 public import TauCeti.Analysis.Convex.Sequence.MinimalSlope
 public import TauCeti.Examples.Analysis.Convex.Sequence.FirstBreak
 

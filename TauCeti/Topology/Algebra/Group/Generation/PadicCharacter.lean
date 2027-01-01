@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.Padics.PrincipalUnits
 public import TauCeti.Topology.Algebra.Group.Generation.ModKer
 
 import TauCeti.NumberTheory.Padics.ProcyclicSubgroups
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Generators modulo the kernel of `ℓ`-adic characters of compact groups

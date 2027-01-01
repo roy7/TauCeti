@@ -13,6 +13,9 @@ import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Communication
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Invariant
 import TauCeti.Probability.MarkovChain.Examples.IntegerWalk.Recurrence
 import TauCeti.Probability.MarkovChain.RatioLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The ratio limit theorem for the symmetric integer walk

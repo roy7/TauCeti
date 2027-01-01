@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Exponential
+import TauCeti.Analysis.Normed.Algebra.Exponential
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 public import TauCeti.Analysis.SpecialFunctions.Exponential
@@ -13,6 +13,7 @@ import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import TauCeti.Analysis.SpecialFunctions.Log.Basic
 import TauCeti.Topology.Order.OrderClosed
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # The logarithm of a product, and smoothness of the logarithm and real powers

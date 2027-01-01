@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.FrobeniusReciprocity
-public import TauCeti.Algebra.Lie.TensorProduct.LieModule
+import TauCeti.Algebra.Lie.TensorProduct.LieModule
 import TauCeti.Algebra.Lie.Basic
 
 /-!

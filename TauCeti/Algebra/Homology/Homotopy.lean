@@ -10,8 +10,9 @@ public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.Homotopy
 public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 public import Mathlib.CategoryTheory.Limits.Shapes.Kernels
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.CategoryTheory.Endomorphism.Power.Basic
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # Constructions on chain homotopies

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Backward
-public import TauCeti.Analysis.PDE.Parabolic.Holder.HeatEquation
+import TauCeti.Analysis.PDE.Parabolic.Holder.HeatEquation
 import TauCeti.Analysis.Holder.Trigonometric
+public import TauCeti.Analysis.InnerProductSpace.Trace.Continuous
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The backward heat equation with initial data is ill-posed in parabolic Hölder spaces

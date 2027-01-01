@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Category.TopCat.Sphere
-public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
 
 /-!
 # Irreducible manifold predicate

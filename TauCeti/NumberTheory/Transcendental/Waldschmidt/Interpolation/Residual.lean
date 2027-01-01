@@ -13,6 +13,8 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Algebra.Group.Pointwise.Set.Finite
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.Quotient.IntPointCard
+import Mathlib.Analysis.Complex.Trigonometric
+import Mathlib.Data.Sym.Sym2.Init
 
 /-!
 # The residual subspace of Waldschmidt's rank argument

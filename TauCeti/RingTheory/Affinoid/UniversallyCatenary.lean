@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Affinoid.Basic
 public import TauCeti.RingTheory.UniversallyCatenary
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Regular
 import TauCeti.RingTheory.RegularLocalRing.Catenary
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Affinoid algebras are universally catenary

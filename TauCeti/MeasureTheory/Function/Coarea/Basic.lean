@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.Jacobian
-public import TauCeti.MeasureTheory.Function.Coarea.Linear
+import TauCeti.MeasureTheory.Function.Coarea.Linear
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic
@@ -16,6 +16,9 @@ import TauCeti.MeasureTheory.Function.LusinN.MeasurableImage
 import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
 import TauCeti.Order.Disjoint
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # The coarea formula for maps with surjective derivative

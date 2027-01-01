@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.Tilde
 public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The relative spectrum of the symmetric algebra of `M~`

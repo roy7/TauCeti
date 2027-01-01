@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Basic
 public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
-public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
+import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
 public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Average
 public import TauCeti.MeasureTheory.Constructions.UnitInterval
 public import Mathlib.Probability.UniformOn
 import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Pullback
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Counting
 
 /-!
 # A finite graph as a graphon

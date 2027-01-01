@@ -8,20 +8,22 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import TauCeti.AlgebraicGeometry.Curves.Category
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Chart.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Nonsingular
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Nonsingular
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Integral
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ProjModel
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
-public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
-public import TauCeti.RingTheory.Smooth.Jacobian
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ProjModel
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.RingTheory.Smooth.Jacobian
 
 import TauCeti.Algebra.MvPolynomial.Eval
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.FormallySmooth
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Chart.Affine
 import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Chart.Pderiv
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Chart
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Smoothness of the projective Weierstrass model

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Charpoly.Nilpotent
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Matrices that contract under conjugation

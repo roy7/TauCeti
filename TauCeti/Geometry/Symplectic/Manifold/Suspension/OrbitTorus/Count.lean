@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Zeta
-public import TauCeti.Geometry.Symplectic.Manifold.AreaHom
-public import TauCeti.Geometry.Symplectic.Manifold.FixedPoint
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Zeta
+import TauCeti.Geometry.Symplectic.Manifold.AreaHom
+import TauCeti.Geometry.Symplectic.Manifold.FixedPoint
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Period
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.EmbeddedTorus
 import TauCeti.Dynamics.PeriodicPts.Finite
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.Geometry.Manifold.SmoothSingular.Area
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The weighted count of the embedded orbit tori of a symplectic suspension

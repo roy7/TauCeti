@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Parity
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Parity
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
 import TauCeti.Data.SignType.Parity
 import TauCeti.LinearAlgebra.Matrix.Determinant.Reindex
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Four-twist labels of orbit tori from Conley–Zehnder indices

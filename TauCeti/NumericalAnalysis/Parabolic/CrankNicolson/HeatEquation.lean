@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.Parabolic.CrankNicolson.Basic
+import TauCeti.NumericalAnalysis.Parabolic.CrankNicolson.Basic
 public import TauCeti.NumericalAnalysis.Parabolic.RitzError
+public import TauCeti.NumericalAnalysis.Parabolic.ThetaScheme
+public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Semidiscrete
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Error of the Crank–Nicolson Galerkin method for the heat equation

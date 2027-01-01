@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.Category.ModuleCat.Quotient
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 import TauCeti.LinearAlgebra.Submodule.Quotient
 public import Mathlib.RingTheory.Jacobson.Semiprimary
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 
 /-!
 # Extensions of projective tops and radical layers

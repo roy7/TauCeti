@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.SymmetricChainDecomposition.ProductOfChains
+import TauCeti.Order.SymmetricChainDecomposition.ProductOfChains
 public import Mathlib.Data.Nat.Choose.Basic
 
 import Mathlib.Algebra.Polynomial.Coeff
@@ -14,6 +14,8 @@ import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Order.Grade.RankGenFun
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # The proportion of the middle level in a product of chains

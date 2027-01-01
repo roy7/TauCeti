@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
-public import TauCeti.MeasureTheory.Integral.Pettis.Uniqueness
+import TauCeti.MeasureTheory.Integral.Pettis.Uniqueness
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Analysis.Normed.Lp.Dual
 import TauCeti.Data.ENNReal.Holder
+public import TauCeti.MeasureTheory.Integral.Pettis.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # A unit vector at every point with vanishing Pettis set integrals

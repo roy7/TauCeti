@@ -12,6 +12,7 @@ public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.AutomorphismGroup
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Torsor.Basic
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Equivalence
 import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.LocallyStandard
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The torsor of a chain of modules

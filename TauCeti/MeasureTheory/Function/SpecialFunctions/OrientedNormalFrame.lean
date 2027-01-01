@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.SpecialFunctions.NormalFrame
-public import TauCeti.Analysis.InnerProductSpace.Orientation
+import TauCeti.MeasureTheory.Function.SpecialFunctions.NormalFrame
+import TauCeti.Analysis.InnerProductSpace.Orientation
 import TauCeti.Analysis.InnerProductSpace.BasisSpan
 import TauCeti.MeasureTheory.Function.SpecialFunctions.FrameSign
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.InnerProductSpace.Orientation
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Measurable oriented frames perpendicular to a normal

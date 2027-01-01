@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Diffeomorph
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Diffeomorph
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Morrey
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Equiv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev sections under maps of sections covering a local diffeomorphism

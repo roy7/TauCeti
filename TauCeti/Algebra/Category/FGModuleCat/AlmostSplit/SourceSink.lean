@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Sequence
-public import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Criterion
+import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Basic
+import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Sequence
+import TauCeti.CategoryTheory.AlmostSplit.Irreducible.Criterion
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
+public import TauCeti.CategoryTheory.AlmostSplit.Basic
+public import TauCeti.CategoryTheory.Minimal
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Source and sink maps over an Artin algebra

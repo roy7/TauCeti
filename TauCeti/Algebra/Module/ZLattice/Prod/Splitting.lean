@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Haar
+import TauCeti.Algebra.Module.ZLattice.Haar
 public import TauCeti.MeasureTheory.Measure.Haar.Prod.Splitting
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Matrix.ToLin
+public import Mathlib.Algebra.Module.ZLattice.Covolume
 
 /-!
 # Covolumes and the determinant of a splitting

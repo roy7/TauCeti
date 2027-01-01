@@ -10,6 +10,11 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.NumberTheory.MaassForms.Automorphic
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Multiplier
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cusp integrals, constant terms and cuspidality at level `N`

@@ -12,7 +12,7 @@ public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 -- `PiTensorProduct.map` and `PiTensorProduct.mapMultilinear`, the diagonal operators.
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Multilinear
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Multilinear
 
 /-!
 # The diagonal operators of the invertible endomorphisms span all of them

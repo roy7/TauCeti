@@ -9,6 +9,7 @@ public import TauCeti.ModelTheory.OMinimal.Dimension.Basic
 import TauCeti.ModelTheory.OMinimal.Cell.Chart
 import TauCeti.ModelTheory.OMinimal.Cell.Fiber
 import TauCeti.ModelTheory.OMinimal.Topology
+import TauCeti.ModelTheory.OMinimal.Cell.Decomposition.Existence
 
 /-!
 # Dimension of the closure of a definable set

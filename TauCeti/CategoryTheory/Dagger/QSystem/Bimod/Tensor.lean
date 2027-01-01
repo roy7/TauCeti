@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Dagger.QSystem.Bimod.Splitting
+import TauCeti.CategoryTheory.Dagger.QSystem.Bimod.Splitting
 import Mathlib.Tactic.CategoryTheory.Monoidal.Basic
+public import TauCeti.CategoryTheory.Monoidal.Bimod.Splitting
+public import TauCeti.CategoryTheory.Dagger.QSystem.Bimod
 
 /-!
 # The relative tensor product of bimodules between Q-systems

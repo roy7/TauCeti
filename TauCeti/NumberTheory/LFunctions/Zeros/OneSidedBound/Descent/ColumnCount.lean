@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Descent.Pair
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LiftWeightCompatibility
-public import TauCeti.Algebra.Order.BigOperators.Antitone
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.LiftWeightCompatibility
+import TauCeti.Algebra.Order.BigOperators.Antitone
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Column counts of the descent pairs

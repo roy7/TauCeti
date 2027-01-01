@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
-public import TauCeti.Analysis.Pseudodifferential.Manifold.PatchedQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.PatchedQuantization
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial.BundleTest
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Distribution.TestFunction.Schwartz

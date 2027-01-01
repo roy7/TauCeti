@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Level
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Level
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
 
 /-!
 # Depth for detecting forms by restriction periods

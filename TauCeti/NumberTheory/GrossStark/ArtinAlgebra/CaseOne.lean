@@ -9,13 +9,14 @@ public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import Mathlib.LinearAlgebra.Dimension.Free
-public import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import TauCeti.Algebra.MvPolynomial.Division
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import Mathlib.RingTheory.Noetherian.Nilpotent
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-!
 # The Artin algebra of Case 1 in the Gross–Stark conjecture

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Cayley
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Polar
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Cayley
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure.Polar
 import TauCeti.Topology.Homotopy.DeformationRetract
+public import TauCeti.Topology.VectorBundle.Complex.Cayley
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+public import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Tame and compatible complex structures on a symplectic vector bundle form contractible spaces

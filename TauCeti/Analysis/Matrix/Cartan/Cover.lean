@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Cartan.Basic
-public import TauCeti.Topology.Algebra.Group.CartanLift
-public import TauCeti.Topology.Algebra.Star.SelfAdjoint.SimplyConnected
-public import TauCeti.Topology.Instances.Matrix.LocallyConvex
+import TauCeti.Topology.Algebra.Group.CartanLift
+import TauCeti.Topology.Algebra.Star.SelfAdjoint.SimplyConnected
+import TauCeti.Topology.Instances.Matrix.LocallyConvex
 import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Topology.Algebra.Group.Covering
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # The Cartan decomposition and Cartan involution of a covering group of `GL(n, 𝕜)`

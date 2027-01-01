@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ContinuousQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.ContinuousQuantization
 import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Spatial
+import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+public import TauCeti.Geometry.Manifold.Sobolev.Completion
 
 /-!
 # Multiplication by smooth families of functions on the Sobolev scale of a manifold

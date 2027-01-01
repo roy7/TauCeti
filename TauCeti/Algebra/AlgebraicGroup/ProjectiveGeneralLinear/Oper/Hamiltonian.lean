@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.HahnSeries.DualNumber
 public import TauCeti.RingTheory.LaurentSeries.ResiduePairing
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Gauge.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hamiltonian operator of `PGL₂`-opers and the KdV vector field

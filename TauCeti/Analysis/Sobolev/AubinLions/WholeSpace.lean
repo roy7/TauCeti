@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.AubinLions.Basic
-public import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
+import TauCeti.Analysis.Sobolev.AubinLions.Basic
+import TauCeti.Analysis.Sobolev.GraphStep.LocalCompactness
 public import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Normed.Group.CompactSupport
 import TauCeti.Order.Filter.AtTopBot
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.GraphStep.Basic
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Aubin–Lions theorem on the whole space

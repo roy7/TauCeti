@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.LocalSite
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Henselian
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Henselian
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Basic
 
 import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # The small Nisnevich site of a henselian local spectrum

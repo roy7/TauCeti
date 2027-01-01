@@ -9,6 +9,8 @@ public import Mathlib.Topology.Covering.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.Branch.Values
 public import TauCeti.Analysis.Complex.RiemannSurface.Multisection.Normalization
 import TauCeti.Geometry.Manifold.ChartedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unbranched multisections of a compact Riemann surface

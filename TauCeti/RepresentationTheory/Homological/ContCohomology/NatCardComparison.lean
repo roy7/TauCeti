@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Cardinalities of the explicit cohomology of a discrete representation

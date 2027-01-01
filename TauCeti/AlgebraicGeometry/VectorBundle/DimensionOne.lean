@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.Modules.Localization
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.AffineOpen
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Vector bundles on Noetherian schemes of dimension at most one

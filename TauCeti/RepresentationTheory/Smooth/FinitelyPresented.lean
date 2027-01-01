@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.FinitelyGenerated
+import TauCeti.RepresentationTheory.Smooth.FinitelyGenerated
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.RingTheory.Artinian.Torsion
+public import TauCeti.RepresentationTheory.Smooth.CompactInduction
+import TauCeti.RepresentationTheory.FinitelyGenerated
 
 /-!
 # Finitely presented smooth representations

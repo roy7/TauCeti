@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.BaseChange
+import TauCeti.QuantumGroups.HalfAlgebra.BaseChange
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Integral.Form
 
 import TauCeti.QuantumGroups.HalfAlgebra.Serre.Integral.Comparison
-import TauCeti.RingTheory.TensorProduct.AlgEquiv
+public import TauCeti.RingTheory.TensorProduct.AlgEquiv
 
 /-!
 # Specialization of the localized half algebra

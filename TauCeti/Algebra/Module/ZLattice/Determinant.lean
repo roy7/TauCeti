@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Data.Int.ModEq
 public import Mathlib.GroupTheory.Rank
-public import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Covolume
 public import TauCeti.Algebra.Module.ZLattice.Integral
-public import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.GroupTheory.Rank
 import TauCeti.LinearAlgebra.Matrix.Determinant.Skew
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
 
 /-!
 # The determinant and the discriminant group of a lattice

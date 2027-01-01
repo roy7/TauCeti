@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
+import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Blowup.ExceptionalDivisor
+public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 
 /-!
 # The universal property of the affine dilatation

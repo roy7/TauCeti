@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Coproducts
-public import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
+import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Module.Coproducts
+import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
+import TauCeti.Algebra.Homology.Bifunctor.Single
+public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+public import Mathlib.Algebra.Homology.Bifunctor
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 
 /-!
 # The two support sequences of the zigzag braid tensor action

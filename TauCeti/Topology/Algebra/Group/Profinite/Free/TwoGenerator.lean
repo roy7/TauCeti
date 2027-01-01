@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.LowerCentralSeries
-public import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.Determinant
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The closed lower central series of the free pro-`p` group on two generators

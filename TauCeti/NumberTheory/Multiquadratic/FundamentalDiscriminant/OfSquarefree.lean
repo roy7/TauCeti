@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Order.Filter.TendstoCofinite
 public import TauCeti.Data.Rat.SquarefreePart
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 import TauCeti.Algebra.Group.Even
+public import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import Mathlib.NumberTheory.FundamentalDiscriminant
+import TauCeti.Algebra.Squarefree
 
 /-!
 # The fundamental discriminant of a squarefree radicand

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Decomposition
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Poisson.Stratum
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Poisson.Stratum
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.SingularPoisson.SmoothFunctions
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Stratum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth functions on a singular reduced space restrict to its strata

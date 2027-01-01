@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
 import Mathlib.Analysis.Complex.Order
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+import Mathlib.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Projection volumes of Bessel frames

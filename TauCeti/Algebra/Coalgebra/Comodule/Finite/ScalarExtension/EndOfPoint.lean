@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.Monoidal
 public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor.Groupoid
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Point actions on the scalar extension of finite comodules

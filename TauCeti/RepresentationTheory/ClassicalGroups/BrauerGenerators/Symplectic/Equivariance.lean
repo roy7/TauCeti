@@ -11,6 +11,9 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symp
 -- `Matrix.reindex_sumCongr_J` transports `Matrix.J` along that equivalence.
 import Mathlib.Data.Fintype.EquivFin
 import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Brauer algebra acts by intertwiners of the symplectic group

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
-public import TauCeti.Algebra.Homology.DG.Twisted.FirstPage
+import TauCeti.Algebra.Homology.DG.Twisted.FirstPage
 public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Continuation
 import Mathlib.Data.Fintype.Order
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
 
 /-!
 # The index spectral sequence is functorial in the DG coefficients

@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The compatible part of a tangent endomorphism

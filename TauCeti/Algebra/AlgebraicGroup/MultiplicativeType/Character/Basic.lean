@@ -8,8 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
 import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 
 /-!
 # Characters and cocharacters over an extension

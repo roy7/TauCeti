@@ -12,7 +12,7 @@ public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 public import Mathlib.RingTheory.DualNumber
 public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Coordinates
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Functoriality
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
@@ -21,6 +21,10 @@ import TauCeti.Algebra.DualNumber.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Chart
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+public import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-!
 # Analytic charts on smooth schemes

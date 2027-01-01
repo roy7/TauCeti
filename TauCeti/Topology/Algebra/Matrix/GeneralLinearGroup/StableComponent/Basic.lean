@@ -8,9 +8,11 @@ module
 public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.BlockSum
-public import TauCeti.Topology.Algebra.Group.Connected
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Scalar
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Stable
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Scalar
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Stable
+import TauCeti.Algebra.Colimit.CommonStage
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The stable component group and the comparison with algebraic `K₁`

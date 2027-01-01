@@ -8,11 +8,13 @@ module
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Ramification
 public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 public import Mathlib.RingTheory.Flat.EquationalCriterion
-public import TauCeti.RingTheory.DedekindDomain.IntegralClosure
+import TauCeti.RingTheory.DedekindDomain.IntegralClosure
 public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
 
 import TauCeti.RingTheory.DedekindDomain.SInteger.Unit.Factor
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # `S`-integers in an extension of Dedekind domains

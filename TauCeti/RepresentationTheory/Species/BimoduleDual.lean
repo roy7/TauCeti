@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Field.Opposite
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import TauCeti.LinearAlgebra.Dual.Opposite.Actions
-public import TauCeti.LinearAlgebra.Dual.Opposite.Finite
+import TauCeti.LinearAlgebra.Dual.Opposite.Finite
 import Mathlib.RingTheory.SimpleModule.Basic
+public import TauCeti.LinearAlgebra.Dual.Opposite.Basic
 
 /-!
 # Duals of arrow bimodules over division rings

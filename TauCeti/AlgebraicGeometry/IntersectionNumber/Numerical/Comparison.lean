@@ -13,6 +13,12 @@ import TauCeti.AlgebraicGeometry.Cohomology.KrullDimension
 import TauCeti.AlgebraicGeometry.Noetherian
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.FinCases
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Numerical intersection numbers on curves and surfaces

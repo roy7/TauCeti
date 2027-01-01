@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
-public import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Immersion.Differential
 public import Mathlib.Geometry.Manifold.WhitneyEmbedding
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Smooth embeddings into Euclidean space

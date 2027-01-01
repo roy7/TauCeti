@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopkinsLevitzki
-public import TauCeti.Algebra.Category.FGModuleCat.Exact
-public import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.Algebra.Category.FGModuleCat.Exact
+import TauCeti.RingTheory.CompositionSeries.Additivity
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Jordan–Hölder multiplicity additivity for finitely generated modules

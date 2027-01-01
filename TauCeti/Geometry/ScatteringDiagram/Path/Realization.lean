@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.ScatteringDiagram.Path.Subdivision
+import TauCeti.Geometry.ScatteringDiagram.Path.Subdivision
+public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
 
 /-!
 # Sampling the continuous realization of an admissible polygonal path

@@ -13,6 +13,11 @@ import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 import TauCeti.Algebra.Ring.SubOnePow
 import TauCeti.Algebra.Ring.TruncatedBinomial
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteGeneration
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.Group.Subgroup
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The first congruence subgroup of `SL_n(ℤ_p)` is uniform

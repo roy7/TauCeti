@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
+import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
 
 import TauCeti.Geometry.Lie.Subgroup.DescendingChain
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
@@ -15,6 +15,11 @@ import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Compactness.Compact
 import TauCeti.Topology.Instances.RealVectorSpace
+import TauCeti.Geometry.Lie.Subgroup.Embedded
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
+public import Mathlib.Geometry.Manifold.Algebra.SMul
+import Mathlib.RepresentationTheory.Invariants
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # A linear action of a compact Lie group has finitely many orbit types

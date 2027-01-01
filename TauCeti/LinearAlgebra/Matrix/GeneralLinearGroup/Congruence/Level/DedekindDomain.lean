@@ -16,6 +16,9 @@ import TauCeti.RingTheory.DedekindDomain.Totient
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 -- Non-public: coprime pairs lift modulo `I` in the proof of the bottom-row lift.
 import TauCeti.RingTheory.Ideal.Quotient.DedekindDomain
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The indices of the congruence levels `K₀(I)` and `K₁(I)` over a Dedekind domain

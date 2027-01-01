@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Pow
 import TauCeti.Geometry.Manifold.DeRham.Wedge
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ByParts
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz

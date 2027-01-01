@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Homeomorph
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
-public import TauCeti.Analysis.Convex.Lipschitz
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Homeomorph
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.Analysis.Convex.Lipschitz
 import TauCeti.Analysis.Convex.StdSimplex.Faces
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Basic
+public import Mathlib.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Topology.EMetricSpace.Lipschitz
+public import Mathlib.Topology.MetricSpace.Basic
 
 /-!
 # Lipschitz bounds across an edgewise subdivision

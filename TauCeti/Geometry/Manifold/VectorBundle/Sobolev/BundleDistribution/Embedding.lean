@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.BesselPotential
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ChartComponent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev embedding of `H^s` sections into continuous sections

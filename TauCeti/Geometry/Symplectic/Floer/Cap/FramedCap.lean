@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder.FrameSpace
 import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
 import TauCeti.Geometry.Symplectic.WittExtension
 import TauCeti.Topology.UnitInterval.Contractible
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index of a cap in a frame over a continuous disc

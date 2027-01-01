@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Int.SmoothPart
+import TauCeti.Data.Int.SmoothPart
 public import TauCeti.NumberTheory.ProgressionPowers.Basic
 import Mathlib.Basic.Sign.Basic
+public import TauCeti.Data.Nat.Factorization.SmoothPart
 
 /-!
 # Signed factorization of a progression with perfect-power product

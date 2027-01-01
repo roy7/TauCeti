@@ -6,10 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Curve.CurvatureVector
-public import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.MovingMetric
+import TauCeti.Geometry.Manifold.Riemannian.FirstVariation.Length.MovingMetric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Surface
 
 /-!
 # Speed and length evolution under curve shortening in Ricci flow

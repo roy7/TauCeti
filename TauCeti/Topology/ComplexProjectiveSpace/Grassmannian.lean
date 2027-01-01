@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Inclusion
-public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
 public import TauCeti.Topology.Grassmannian.Infinite.Projectivization
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Complex projective spaces as the finite stages of `CP∞`

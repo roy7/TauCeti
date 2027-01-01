@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
-public import TauCeti.Geometry.Manifold.Instances.Icc.CollaredSmoothTransition
+import TauCeti.Geometry.Manifold.Instances.Icc.CollaredSmoothTransition
 public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Prod
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
 public import TauCeti.Topology.Homotopy.CollaredTrack
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Track
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Track
+public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
+public import TauCeti.Geometry.Manifold.Instances.Icc
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Smooth concordance of smooth embeddings

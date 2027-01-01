@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Comma.Over.Basic
-public import TauCeti.CategoryTheory.Monoidal.Grp.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.Basic
+import TauCeti.CategoryTheory.Monoidal.Mon
+public import Mathlib.CategoryTheory.Monoidal.Grp
 
 /-!
 # Monomorphisms of group objects over a base

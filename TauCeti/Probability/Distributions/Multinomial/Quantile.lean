@@ -5,8 +5,10 @@ Authors: Codex, Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Quantile
+import TauCeti.Probability.Distributions.Binomial.Quantile
 public import TauCeti.Probability.Distributions.Multinomial.Marginal
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of multinomial coordinates

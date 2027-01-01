@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.Analysis.Calculus.BumpFunction.Basic
-public import TauCeti.MeasureTheory.Measure.Comap
+import TauCeti.MeasureTheory.Measure.Comap
 public import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Normed.Module.FiniteDimension

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Associated.Basic
+import TauCeti.Geometry.Manifold.FiberBundle.Associated.Basic
 public import TauCeti.Topology.FiberBundle.Associated.Map
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
 
 /-!
 # Smooth maps of associated bundles

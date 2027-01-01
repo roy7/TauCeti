@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Conjugation and projection onto conjugation-stable sets of places

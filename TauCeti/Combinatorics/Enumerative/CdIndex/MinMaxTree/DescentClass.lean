@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.CdIndex.MinMaxTree.Equivalence
+import TauCeti.Combinatorics.Enumerative.CdIndex.MinMaxTree.Equivalence
 public import TauCeti.Combinatorics.Enumerative.Descent.Class
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 import TauCeti.Combinatorics.Enumerative.Descent.Andre
+public import TauCeti.Combinatorics.Enumerative.Descent.Alternating
+public import TauCeti.Combinatorics.Enumerative.CdIndex.MinMaxTree.Basic
+public import TauCeti.Combinatorics.Enumerative.Zigzag
 
 /-!
 # Descent classes of permutations compared by their sets `ω(S)`

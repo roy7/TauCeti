@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.Ab
 public import Mathlib.CategoryTheory.ObjectProperty.Extensions
-public import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Extensions of finitely presented functors

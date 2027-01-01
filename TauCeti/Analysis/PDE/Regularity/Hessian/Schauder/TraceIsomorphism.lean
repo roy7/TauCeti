@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.Frontier
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.QuotientRange
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Solvability
+import TauCeti.Analysis.Holder.OpenSet.Frontier
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.QuotientRange
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Solvability
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.GraphPatch
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Operator
+public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
 
 /-!
 # The Dirichlet problem in `C^{2,α}(Ω)` as an isomorphism onto the data

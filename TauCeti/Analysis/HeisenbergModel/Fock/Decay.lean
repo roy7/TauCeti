@@ -11,6 +11,7 @@ import TauCeti.Analysis.SpecialFunctions.Gaussian.Homogeneous
 import TauCeti.Data.Nat.Factorial.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.MeasureTheory.Integral.MeanInequalities
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # Decay of the Fock matrix coefficients of homogeneous polynomial vectors

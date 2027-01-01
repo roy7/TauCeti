@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.FiniteMap
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.FiniteMap
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Regular
-public import TauCeti.AlgebraicGeometry.Normalization.IsIso
+import TauCeti.AlgebraicGeometry.Normalization.IsIso
 import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Map
+public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Separated
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.AlgebraicGeometry.Normalization
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-chart model is a relative normalization

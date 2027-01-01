@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.LinearAlgebra.Submodule.Flag.Card
+import TauCeti.LinearAlgebra.Submodule.Flag.Card
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

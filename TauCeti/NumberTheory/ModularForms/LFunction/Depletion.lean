@@ -8,6 +8,9 @@ module
 import Mathlib.NumberTheory.LSeries.Injectivity
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Depletion
 public import TauCeti.NumberTheory.ModularForms.LFunction.Incomplete
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The L-function of a depleted cusp form

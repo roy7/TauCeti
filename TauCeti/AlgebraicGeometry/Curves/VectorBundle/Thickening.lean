@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.AffineCover
+import TauCeti.AlgebraicGeometry.Curves.AffineCover
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.VectorBundle.Thickening.TwoCharts
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting vector bundles on a family of curves through nilpotent thickenings

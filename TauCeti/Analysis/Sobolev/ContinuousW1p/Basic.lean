@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.GraphStep.Basic
+import TauCeti.Analysis.Sobolev.GraphStep.Basic
 public import TauCeti.Analysis.Sobolev.GraphStep.ScalarProjection
 public import TauCeti.MeasureTheory.Function.Lp.ClosureToLp
 import TauCeti.Analysis.Sobolev.GraphStep.Map
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Topology.ContinuousMap.Algebra
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Banach space of continuous `W^{1,p}` functions on a bounded open set

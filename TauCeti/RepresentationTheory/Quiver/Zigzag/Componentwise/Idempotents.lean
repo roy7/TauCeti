@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
 public import Mathlib.RingTheory.Idempotents
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
 
 /-!
 # Homogeneous vertex idempotents of the componentwise zigzag algebra

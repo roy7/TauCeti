@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
-public import TauCeti.MeasureTheory.Function.AreaFormula.Graph
-public import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
+import TauCeti.MeasureTheory.Function.AreaFormula.Graph
+import TauCeti.MeasureTheory.Function.AreaFormula.Lipschitz
 import TauCeti.Analysis.InnerProductSpace.OfLinearIsometry
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Surface measure in a Lipschitz boundary chart

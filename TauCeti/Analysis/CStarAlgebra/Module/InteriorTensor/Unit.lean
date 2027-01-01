@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
 public import TauCeti.Analysis.CStarAlgebra.Module.InteriorTensor.Basic
-public import TauCeti.Analysis.CStarAlgebra.Module.Unitary
+import TauCeti.Analysis.CStarAlgebra.Module.Unitary
 
 /-!
 # The right unit unitary `E ⊗_B B ≅ E`

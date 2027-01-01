@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import Mathlib.GroupTheory.Solvable
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.Derived.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
 import TauCeti.RingTheory.TensorProduct.PointSeparation
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Derived subgroups of closures of point subgroups

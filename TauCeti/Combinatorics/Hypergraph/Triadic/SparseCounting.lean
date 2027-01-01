@@ -10,6 +10,7 @@ import TauCeti.Combinatorics.Hypergraph.PairColor.Counting
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Tactic.Linarith
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Sparse routes in induced counting

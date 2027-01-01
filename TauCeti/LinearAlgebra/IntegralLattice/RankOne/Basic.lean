@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors, Wentao Li
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Examples
-public import TauCeti.LinearAlgebra.IntegralLattice.Scaling
+import TauCeti.LinearAlgebra.IntegralLattice.Examples
+import TauCeti.LinearAlgebra.IntegralLattice.Scaling
 public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rank-one integral lattices

@@ -6,14 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Comp.Family
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Crossing
-public import TauCeti.Analysis.Fredholm.Pi
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
+import TauCeti.Analysis.Fredholm.DeterminantLine.Comp.Family
+import TauCeti.Analysis.Fredholm.DeterminantLine.Crossing
+import TauCeti.Analysis.Fredholm.Pi
+import TauCeti.Geometry.Symplectic.AlmostComplex.Pi
 public import TauCeti.LinearAlgebra.Determinant.Complex.Augmentation
 import TauCeti.Analysis.Calculus.Deriv.ContinuousLinearMap
 import TauCeti.Analysis.Fredholm.Constraint
 import TauCeti.Analysis.Normed.Operator.Banach
+import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.Pi
 
 /-!
 # Augmented Fredholm operators along families

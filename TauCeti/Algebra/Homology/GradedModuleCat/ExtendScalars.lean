@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.ExtendScalars.Reduction
+import TauCeti.Algebra.Category.GradedModuleCat.ExtendScalars.Reduction
 public import TauCeti.Algebra.Homology.GradedModuleCat.Minimal
+public import TauCeti.Algebra.Category.GradedModuleCat.ExtendScalars.Basic
 
 /-!
 # Scalar extension of minimal graded complexes

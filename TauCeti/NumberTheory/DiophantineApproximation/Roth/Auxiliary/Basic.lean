@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.BoxLargeDeviation
+import TauCeti.Combinatorics.Enumerative.BoxLargeDeviation
 public import TauCeti.NumberTheory.Height.House
-public import TauCeti.NumberTheory.NumberField.SiegelsLemma
-public import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
-public import TauCeti.RingTheory.MvPolynomial.Box
+import TauCeti.NumberTheory.NumberField.SiegelsLemma
+import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.RingTheory.MvPolynomial.Box
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
 import TauCeti.Algebra.MvPolynomial.Degrees
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Roth's auxiliary polynomial

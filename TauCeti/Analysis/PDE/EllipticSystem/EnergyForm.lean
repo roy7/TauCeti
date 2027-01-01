@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.Calculus.Gradient.Matrix
 public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
-public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Sobolev.W1p.Zero
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import TauCeti.Analysis.Distribution.TestFunction.Pi
 import TauCeti.MeasureTheory.Integral.Bochner.Finset
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The energy form of a second-order system

@@ -8,12 +8,15 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.Topology.Algebra.Group.Defs
 public import TauCeti.Combinatorics.Additive.FreeIntegers
-public import TauCeti.Topology.Instances.Matrix.PowMinor
+import TauCeti.Topology.Instances.Matrix.PowMinor
 import Mathlib.Algebra.Ring.Action.ConjAct
 import Mathlib.RingTheory.Polynomial.Tower
 import Mathlib.Topology.Algebra.Group.Neighborhood
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.Rank.DiagonalPowMinor
+public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-!
 # Killing polynomials of degree `n` force rank `n`

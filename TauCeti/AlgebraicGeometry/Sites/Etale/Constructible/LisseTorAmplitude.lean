@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.TorAmplitude
+import TauCeti.Algebra.Homology.ModuleCat.TorAmplitude
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.FiniteTorAmplitude
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import Mathlib.RingTheory.Flat.CategoryTheory
@@ -17,6 +17,9 @@ import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.EtaleNeighborhood
 import TauCeti.AlgebraicGeometry.Sites.Etale.GeometricPoint
 import TauCeti.CategoryTheory.Sites.Point.ConstantSheaf
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.AlgebraicGeometry.Sites.Etale.Derived.TorAmplitude
+public import TauCeti.Algebra.Homology.ModuleCat.Perfect.Basic
+import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Functor
 
 /-!
 # Lisse complexes with stalks of finite Tor amplitude

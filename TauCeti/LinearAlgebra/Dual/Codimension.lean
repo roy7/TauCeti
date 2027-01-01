@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.LinearMap.Index
 public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 public import Mathlib.LinearAlgebra.Dual.Lemmas
-public import TauCeti.LinearAlgebra.Dual.Basic
+import TauCeti.LinearAlgebra.Dual.Basic
 
 /-!
 # Codimension of common kernels of functionals

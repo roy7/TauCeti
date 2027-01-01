@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.TerminalPair
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.InitialPair.Weight
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Pentagon.Pair
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.TerminalPair
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.InitialPair.Weight
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Pentagon.Pair
 import TauCeti.Algebra.BigOperators.Finset.Pairing
 import TauCeti.Algebra.CharP.Two
+public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Recut
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Removing same-side pentagon pairs from the commutation homotopy equation

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Elements
 public import Mathlib.CategoryTheory.FiberedCategory.BasedCategory
 public import Mathlib.CategoryTheory.Comma.Over.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.BasedCategory
+import TauCeti.CategoryTheory.FiberedCategory.BasedCategory
 public import TauCeti.CategoryTheory.FiberedCategory.Fibered.InGroupoids
 
 /-!

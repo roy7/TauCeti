@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.BaseChange
+import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.BaseChange
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 
 /-!

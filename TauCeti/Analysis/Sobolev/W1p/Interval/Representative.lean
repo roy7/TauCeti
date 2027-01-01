@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.Basic
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 public import Mathlib.Topology.ContinuousMap.Compact
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuous representatives and endpoint traces on an interval

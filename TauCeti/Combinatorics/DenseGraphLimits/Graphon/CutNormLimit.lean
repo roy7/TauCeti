@@ -5,9 +5,13 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Approximation
-public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.CutNorm
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Approximation
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.CutNorm
 import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Energy
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.ConditionalExpectation
+import TauCeti.Probability.Process.PartitionFiltration
+public import TauCeti.Combinatorics.DenseGraphLimits.Kernel.CutNorm
+public import TauCeti.Combinatorics.DenseGraphLimits.Graphon.Basic
 
 /-!
 # Cut-norm limits of graphon sequences

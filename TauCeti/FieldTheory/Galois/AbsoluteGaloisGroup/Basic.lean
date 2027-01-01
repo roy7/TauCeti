@@ -10,11 +10,11 @@ public import Mathlib.FieldTheory.Galois.Infinite
 public import Mathlib.FieldTheory.Galois.Profinite
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
-public import TauCeti.FieldTheory.Galois.FixedField
+import TauCeti.FieldTheory.Galois.FixedField
 public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.FieldTheory.IntermediateField.Algebraic
-public import TauCeti.FieldTheory.IntermediateField.Lift
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.FieldTheory.IntermediateField.Algebraic
+import TauCeti.FieldTheory.IntermediateField.Lift
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 
 /-!
 # The absolute Galois group of a field, taken at its separable closure

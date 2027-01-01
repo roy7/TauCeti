@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Algebra.Nonarchimedean.TotallyDisconnected
 public import Mathlib.Topology.Algebra.Module.Cardinality
-public import TauCeti.NumberTheory.LocalField.NormedField
-public import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+import TauCeti.NumberTheory.LocalField.NormedField
+import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Point-set topology of a nonarchimedean local field

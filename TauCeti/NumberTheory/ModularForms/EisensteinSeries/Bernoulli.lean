@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Normalized
-public import TauCeti.NumberTheory.DirichletCharacter.LValues
+import TauCeti.NumberTheory.DirichletCharacter.LValues
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.GeneralizedBernoulli
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.QExpansion
+public import Mathlib.Analysis.Fourier.ZMod
 
 /-!
 # Bernoulli constant coefficients of character Eisenstein series

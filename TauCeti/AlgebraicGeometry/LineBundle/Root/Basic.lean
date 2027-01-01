@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.CategoryTheory.Comma.StructuredArrow.Automorphisms
+import TauCeti.CategoryTheory.Comma.StructuredArrow.Automorphisms
 public import Mathlib.CategoryTheory.Limits.Shapes.IsTerminal
 
 /-!

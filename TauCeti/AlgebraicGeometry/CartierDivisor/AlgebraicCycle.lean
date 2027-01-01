@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
+public import TauCeti.AlgebraicGeometry.CartierDivisor.LocalEquations
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The cycle of a Cartier divisor

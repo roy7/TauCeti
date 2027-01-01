@@ -8,13 +8,14 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Extension
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Transport
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
-public import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.MulIndicator
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import TauCeti.Algebra.Algebra.Equiv
 import TauCeti.FieldTheory.Galois.FixedField
 import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # Galois action on adeles

@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Semisimple.FrobeniusPerron
 public import TauCeti.RingTheory.BasedRing.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.CategoryTheory.Semisimple.Rigid
+public import TauCeti.CategoryTheory.Simple.Rigid
 
 /-!
 # The Grothendieck ring of a fusion category is a fusion ring

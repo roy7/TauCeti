@@ -11,8 +11,8 @@ public import Mathlib.CategoryTheory.PUnit
 public import Mathlib.CategoryTheory.Sigma.Basic
 public import Mathlib.CategoryTheory.SingleObj
 public import Mathlib.CategoryTheory.Skeletal
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
-public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
 public import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 public import TauCeti.CategoryTheory.Exact.QConstruction
 public import TauCeti.CategoryTheory.Exact.RankFunction
@@ -22,6 +22,17 @@ import TauCeti.CategoryTheory.Groupoid.Basic
 import TauCeti.CategoryTheory.Groupoid.SingleObj
 import TauCeti.CategoryTheory.Skeletal
 import TauCeti.CategoryTheory.Skeletal.UniqueRepresentatives
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The rank filtration of the Q-construction

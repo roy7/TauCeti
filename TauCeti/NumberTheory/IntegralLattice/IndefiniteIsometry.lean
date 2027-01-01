@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.OrthogonalExtension
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Transvection
-public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
-public import TauCeti.NumberTheory.IntegralLattice.Binary.NormOne
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.OrthogonalExtension
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Transvection
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
+import TauCeti.NumberTheory.IntegralLattice.Binary.NormOne
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
 import TauCeti.GroupTheory.Index.Basic
+public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
 
 /-!
 # Isometry groups of indefinite lattices are infinite

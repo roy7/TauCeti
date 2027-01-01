@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Flow.Ordered
 public import TauCeti.Geometry.Manifold.Measure
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arctan
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Generic tuples of ordered flows near the identity

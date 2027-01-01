@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.AugmentingPath
+import TauCeti.Combinatorics.Network.AugmentingPath
 public import TauCeti.Combinatorics.Network.AuxiliaryTerminals.VertexSplitting
 public import TauCeti.Combinatorics.Network.Decomposition
 public import TauCeti.Combinatorics.Network.Menger.Reduction.Vertex.Capacity
-public import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Menger.SetToSet
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.Nat.Cast.Order.Basic
 
 /-!
 # The split-network reduction for set-to-set vertex Menger

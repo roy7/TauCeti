@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Pi.Map
-public import TauCeti.RingTheory.KoszulComplex.ChangeOfRings
+import TauCeti.RingTheory.KoszulComplex.ChangeOfRings
 public import TauCeti.RingTheory.KoszulComplex.QuotientAlgebra
 public import TauCeti.RingTheory.MvPolynomial.Diagonal
+public import TauCeti.LinearAlgebra.ExteriorPower.Semilinear
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Koszul bimodule resolution of a polynomial algebra

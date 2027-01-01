@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
 import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.Probability.RandomMatrix.SpectralMeasure.Diagonal
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Diagonal perturbations of Wigner spectral measures

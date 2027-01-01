@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.Integral
 import TauCeti.RepresentationTheory.KLR.Spanning
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Finite generation of cyclotomic quiver Hecke algebras

@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Derivative
-public import TauCeti.LinearAlgebra.End.PowerSeries
+import TauCeti.LinearAlgebra.End.PowerSeries
+public import Mathlib.RingTheory.PowerSeries.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Power series in the derivative of a polynomial ring

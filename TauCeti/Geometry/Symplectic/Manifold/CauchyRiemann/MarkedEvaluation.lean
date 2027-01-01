@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MovingDomain
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.RiemannRoch
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized one-marked evaluation map of a pseudoholomorphic curve

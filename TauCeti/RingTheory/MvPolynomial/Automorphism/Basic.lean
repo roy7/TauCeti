@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Ideal
+import TauCeti.RingTheory.MvPolynomial.Ideal
 public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
 import Mathlib.Algebra.MvPolynomial.Nilpotent
 import TauCeti.Algebra.MvPolynomial.Degrees
+import Mathlib.Algebra.MvPolynomial.Division
 
 /-!
 # Polynomial automorphisms: the Jacobian and coordinates

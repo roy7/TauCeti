@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NoncentralBeta.Moments
+import TauCeti.Probability.Distributions.NoncentralBeta.Moments
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.Probability.Moments.WeakConvergence
 import Mathlib.Analysis.Normed.Group.FunctionSeries
+public import TauCeti.Probability.Distributions.NoncentralBeta.Basic
 
 /-!
 # Weak continuity of noncentral Beta laws

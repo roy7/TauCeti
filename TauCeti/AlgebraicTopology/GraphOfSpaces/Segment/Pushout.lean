@@ -11,6 +11,7 @@ public import TauCeti.Topology.Homotopy.HomotopyPullback.Cartesian
 import TauCeti.AlgebraicTopology.GraphOfSpaces.Segment.Cube
 import TauCeti.Topology.Homotopy.Extension.Pushout
 import TauCeti.Topology.Homotopy.HomotopyPullback.Pasting
+import TauCeti.Topology.Category.TopCat.Pushout
 
 /-!
 # The cube theorem for pushouts of topological spaces

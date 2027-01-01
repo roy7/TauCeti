@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
+import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 public import TauCeti.NumberTheory.LocalField.Uniformizer
 
 import Mathlib.FieldTheory.Finite.Basic
@@ -13,6 +13,13 @@ import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.NumberTheory.LocalField.MultiplicativeGroup
 import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
 import TauCeti.NumberTheory.LocalField.SquareClass
+public import TauCeti.FieldTheory.SquareClassGroup.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Square classes of a local field with odd residue characteristic

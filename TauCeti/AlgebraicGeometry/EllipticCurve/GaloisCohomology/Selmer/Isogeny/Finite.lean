@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Selmer.Is
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
 import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.FinitelyGenerated
 import TauCeti.GroupTheory.Index.Exact
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finiteness and order of an isogeny Selmer group

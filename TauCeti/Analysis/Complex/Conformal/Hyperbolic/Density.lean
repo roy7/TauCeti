@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Hyperbolic.Distance
-public import TauCeti.Analysis.SpecialFunctions.Artanh
+import TauCeti.Analysis.SpecialFunctions.Artanh
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The infinitesimal density of the Poincaré metric

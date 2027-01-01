@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Essential
+import TauCeti.Algebra.Module.Torsion.Essential
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
+public import TauCeti.Order.Essential
 
 /-!
 # Ideal-power torsion in essential extensions of a residue field

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
-public import TauCeti.RingTheory.PowerSeries.CoeffProd
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
+import TauCeti.RingTheory.PowerSeries.CoeffProd
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Symmetric polynomials in disjoint unions of alphabets

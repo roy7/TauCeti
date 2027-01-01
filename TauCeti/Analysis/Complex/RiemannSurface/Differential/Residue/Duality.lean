@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.EulerCharacteristic
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Existence
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Cohomology
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.EulerCharacteristic
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Existence
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Cohomology
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Pairing
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.MittagLeffler
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Vanishing
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Vanishing
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.FiniteDimensional
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Lie.OfAssociative
+import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # Serre duality on a compact Riemann surface

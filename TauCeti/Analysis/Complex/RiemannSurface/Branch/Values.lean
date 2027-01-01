@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
 import TauCeti.Analysis.Complex.RiemannSurface.OpenMapping
 import TauCeti.Data.Set.Restrict
 public import Mathlib.Topology.Covering.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coverings away from branch values

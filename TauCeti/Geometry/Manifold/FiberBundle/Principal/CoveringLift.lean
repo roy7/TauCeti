@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.FiberBundle.Principal
+public import TauCeti.Topology.FiberBundle.Principal.Basic
+import TauCeti.Algebra.Group.Action.Opposite
+public import TauCeti.Geometry.Manifold.FiberBundle.Basic
+public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Lifts of a covering of the base to a principal bundle

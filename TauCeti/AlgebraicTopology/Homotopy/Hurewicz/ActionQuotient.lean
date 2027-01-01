@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Relative
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.FaceRelation
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Relative
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Pair.FaceRelation
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Coefficients
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
 import TauCeti.Topology.UnitInterval.PathConnected
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Hurewicz
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.FundamentalGroupAction
+import TauCeti.AlgebraicTopology.Singular.Cubical.Compression.Retraction
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
 
 /-!
 # The relative Hurewicz theorem modulo the action of the fundamental group

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
-public import TauCeti.Algebra.AlgebraicGroup.Pinning.UnipotentRadical
+import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
+import TauCeti.Algebra.AlgebraicGroup.Pinning.UnipotentRadical
 import TauCeti.Algebra.AlgebraicGroup.Borel.Conjugacy.MaximalTorus
 import TauCeti.Algebra.AlgebraicGroup.Borel.Existence
 import TauCeti.Algebra.AlgebraicGroup.Borel.Radical
@@ -20,6 +20,16 @@ import TauCeti.Algebra.AlgebraicGroup.Reductive.OppositeRoot
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Extension
 import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Split
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Solvable
+public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
+import TauCeti.Algebra.AlgebraicGroup.Reductive.RootSpace
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Borel subgroups and dynamic subgroups of cocharacters

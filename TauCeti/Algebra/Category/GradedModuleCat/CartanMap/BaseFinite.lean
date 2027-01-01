@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
+import TauCeti.Algebra.Category.GradedModuleCat.FiniteLength
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.GradedDimension
-public import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
+import TauCeti.LinearAlgebra.LinearIndependent.Lemmas
 
 /-!
 # Simple classes and graded dimensions in `G₀^gr(fdmod A)`

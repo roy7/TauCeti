@@ -11,6 +11,10 @@ import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.GroupTheory.QuotientGroup.Subquotient
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # Correcting classes in `K₂` of a function field by symbols with a constant entry

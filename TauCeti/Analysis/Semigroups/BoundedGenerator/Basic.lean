@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Semigroups.Generator.Basic
 public import TauCeti.Analysis.Semigroups.GrowthBound
-public import TauCeti.Analysis.Semigroups.Generator.Uniqueness
+import TauCeti.Analysis.Semigroups.Generator.Uniqueness
 public import Mathlib.Analysis.SpecialFunctions.Exponential
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Operator.Exponential

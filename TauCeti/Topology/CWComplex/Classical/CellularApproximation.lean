@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.CWComplex.Classical.Map
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.Homotopy
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Compression
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Homotopy
 import TauCeti.Topology.CWComplex.Classical.Cylinder
 import TauCeti.Topology.CWComplex.Classical.Skeleton.Induction
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.Topology.Homotopy.Homotopic.Rel
+public import Mathlib.Topology.Homotopy.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Topology.AlexandrovDiscrete
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The cellular approximation theorem

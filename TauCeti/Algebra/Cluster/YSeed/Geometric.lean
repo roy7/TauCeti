@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Cluster.CoefficientSemifield.Tropical
 public import TauCeti.Algebra.Cluster.YSeed.Points
-public import TauCeti.Algebra.Cluster.YSeed.Word
+import TauCeti.Algebra.Cluster.YSeed.Word
 public import TauCeti.Algebra.Cluster.ExchangeMatrix.FrozenSupport
 
 import TauCeti.Algebra.Order.Ring.PosPart.Mul

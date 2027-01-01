@@ -6,9 +6,12 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.KLR.PolynomialNilCoxeter.Basic
-public import TauCeti.GroupTheory.Coxeter.NilCoxeter.ChangeCoefficients
+import TauCeti.GroupTheory.Coxeter.NilCoxeter.ChangeCoefficients
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Content.Basic
 public import Mathlib.LinearAlgebra.Dimension.Free
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The polynomial–nilCoxeter algebra of fixed content

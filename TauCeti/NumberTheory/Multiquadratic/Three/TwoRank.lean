@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
-public import TauCeti.NumberTheory.Multiquadratic.Three.ClassNumber
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.OrdinaryTwoRank
+import TauCeti.NumberTheory.Multiquadratic.Three.ClassNumber
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminants
+public import TauCeti.NumberTheory.Multiquadratic.Three.Basic
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.TwoRank
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.ElementaryTwoQuotient
+public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Finite
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The `2`-ranks of the class groups of `ℚ(√3)`

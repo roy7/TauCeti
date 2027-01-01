@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Crosscut.Image
+import TauCeti.Analysis.Complex.Conformal.Crosscut.Image
 public import TauCeti.Analysis.Complex.Conformal.LengthArea
 import TauCeti.Analysis.Complex.Conformal.Crosscut.Endpoints
 import TauCeti.MeasureTheory.Integral.DominatedIncrement
 import TauCeti.Topology.Circle.Metric
+import TauCeti.Analysis.Normed.Module.Ball.Cut
+public import TauCeti.Topology.ClusterSet
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # An image crosscut of finite length ends in two points

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Coarse.Points
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Coarse moduli data for cyclic subgroups

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FieldPoints.Basic
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.Topology.JacobsonSpace
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Multiplication by a nonzero integer is finite

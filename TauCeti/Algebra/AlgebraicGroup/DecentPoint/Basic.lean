@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BaseChange.Points
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
+public import Mathlib.GroupTheory.SemidirectProduct
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 
 /-!
 # Decent points of an affine group

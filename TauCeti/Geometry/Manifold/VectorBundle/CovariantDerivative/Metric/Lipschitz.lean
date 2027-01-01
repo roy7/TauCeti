@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Norm
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 import TauCeti.Topology.MetricSpace.Lipschitz.Limit
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.ContMDiff.Sqrt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The norm of a section with bounded covariant derivative is Lipschitz

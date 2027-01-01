@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Algebra.Group.ChartExponential
 import TauCeti.Analysis.Normed.Group.Int
 import TauCeti.Topology.Algebra.Group.Compact.AutomaticContinuity
+import TauCeti.Topology.Algebra.Group.Separation
 
 /-!
 # Homomorphisms into a compact group with one chart factor through the exponential

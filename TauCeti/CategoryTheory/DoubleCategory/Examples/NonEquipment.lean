@@ -9,7 +9,8 @@ public import Mathlib.CategoryTheory.CodiscreteCategory
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Terminal
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Strict
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Instances
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Instances
+public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
 
 /-!
 # An equivalence that does not preserve the equipment property

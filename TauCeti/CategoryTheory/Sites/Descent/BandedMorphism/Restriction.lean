@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.HomGroupoid
 public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Action
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Restriction of fibre isomorphisms along arrows of the site

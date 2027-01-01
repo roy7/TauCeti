@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
-public import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Constant
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Cohomology.Sum
+import TauCeti.Geometry.Manifold.Projectivization.LineBundle.Constant
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+public import TauCeti.Topology.VectorBundle.Pullback
 
 /-!
 # The first cohomology of a pullback along a constant map from `ℂℙ¹` vanishes

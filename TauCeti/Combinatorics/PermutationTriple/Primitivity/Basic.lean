@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.Primitivity.Defs
 public import TauCeti.Combinatorics.PermutationTriple.Decidable
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Deciding primitivity of a permutation triple

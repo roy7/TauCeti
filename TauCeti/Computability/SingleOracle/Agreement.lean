@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Primrec
+import TauCeti.Computability.SingleOracle.Primrec
 public import TauCeti.Computability.Enumeration.Stage
-public import TauCeti.Computability.TuringDegree
+import TauCeti.Computability.TuringDegree
 public import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
+public import TauCeti.Computability.SingleOracle.Evaln
+import TauCeti.Computability.Primrec.FiniteSet
+public import Mathlib.Combinatorics.Colex
 
 /-!
 # Length of agreement and its restraint

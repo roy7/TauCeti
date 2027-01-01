@@ -6,7 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The affine span of the image of a moment map

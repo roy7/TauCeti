@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.ExtensionProperty.Witness
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
-public import TauCeti.Probability.Distributions.PoissonBinomial.Count
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+import TauCeti.Probability.Distributions.PoissonBinomial.Count
 import TauCeti.Combinatorics.SimpleGraph.Basic
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Probability.Independence.DisjointBlocks
+public import Mathlib.Probability.Distributions.Binomial
+import TauCeti.Data.Sym.Sym2
 
 /-!
 # Witness laws of extension requests in binomial random graphs

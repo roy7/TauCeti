@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Covering.BalancedProduct.Basic
 public import TauCeti.Algebra.GroupAction.DiagonalOrbits
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # Orbitwise decomposition of balanced products

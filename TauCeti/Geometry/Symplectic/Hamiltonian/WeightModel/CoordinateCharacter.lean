@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import TauCeti.Algebra.AddCircle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coordinate characters of the rotation torus

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Sliding.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Adjunction
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Calculus.Adjunction
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Mate
+public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Adjunction.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Adjunction
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Mate
+import Mathlib.CategoryTheory.Adjunction.Basic
 
 /-!
 # Adjunction Interrelations and the Framed Mate Correspondence

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import Mathlib.FieldTheory.KrullTopology
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.RootsOfUnity.FourthAndSixth
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Decomposition and inertia groups of `G_ℚ` acting on `√-1`

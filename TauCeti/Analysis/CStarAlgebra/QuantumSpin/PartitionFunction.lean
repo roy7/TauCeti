@@ -9,6 +9,8 @@ public import TauCeti.Analysis.CStarAlgebra.QuantumSpin.Interaction
 import TauCeti.Analysis.Matrix.Exponential.Trace
 import TauCeti.Analysis.Matrix.L2OpNorm
 import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Analysis.CStarAlgebra.QuantumSpin.GibbsState
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The logarithmic partition function of a quantum spin system

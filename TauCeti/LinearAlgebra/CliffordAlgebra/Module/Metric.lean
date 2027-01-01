@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Module.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.MonomialGroup.Basic
-public import TauCeti.RepresentationTheory.InvariantForm.SumOfConjugates
+import TauCeti.LinearAlgebra.CliffordAlgebra.Module.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.MonomialGroup.Basic
+import TauCeti.RepresentationTheory.InvariantForm.SumOfConjugates
+public import Mathlib.LinearAlgebra.CliffordAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Positive metrics on negative Clifford modules

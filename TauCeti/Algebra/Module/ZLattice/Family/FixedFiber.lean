@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.Stabilizer
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 /-!
 # Quotients of fixed fibres of a torus family

@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.BetaBinomial.Basic
-public import TauCeti.Probability.Distributions.Binomial.Complement
+import TauCeti.Probability.Distributions.Binomial.Complement
 import TauCeti.Probability.Distributions.Beta.Reflection
+import TauCeti.Probability.Distributions.Binomial.Measurability
+import TauCeti.MeasureTheory.Measure.NatCast
 
 /-!
 # Complementing beta-binomial counts

@@ -14,6 +14,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
 import TauCeti.Analysis.Complex.FieldEmbedding
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma0.Moduli
 import TauCeti.FieldTheory.IsAlgClosed.Cardinal
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
+import Mathlib.RingTheory.Radical.NatInt
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.Algebra.Polynomial.Bivariate.Basic
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The modular equation and cyclic isogenies

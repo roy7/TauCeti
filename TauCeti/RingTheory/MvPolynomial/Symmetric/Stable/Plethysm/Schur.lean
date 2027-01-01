@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Plethysm.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Convolution
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Convolution
 import TauCeti.LinearAlgebra.Basis.NonnegRepr.Map
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LittlewoodRichardson
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Plethysm of a Schur function with a sum

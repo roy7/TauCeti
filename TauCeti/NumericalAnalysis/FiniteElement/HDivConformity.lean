@@ -12,6 +12,10 @@ import TauCeti.Analysis.BoundedVariation.Simplex
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Distribution.TestFunction.Gradient
 import TauCeti.Analysis.Distribution.TestFunction.Inner
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformity in `H(div)` of piecewise `C¹` fields on a mesh

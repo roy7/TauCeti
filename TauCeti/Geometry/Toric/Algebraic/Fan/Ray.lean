@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Equiv
 import TauCeti.Geometry.Toric.Algebraic.Cone.Finiteness
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
 
 /-!
 # Rays of a finite toric fan

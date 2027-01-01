@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.LatticeDefect.Basic
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
 public import TauCeti.RepresentationTheory.Reduction
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The classes of reductions of `G`-modules and the lattice defect

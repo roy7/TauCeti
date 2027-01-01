@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Alternating.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Algebra.Algebra.IsSimpleRing
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pairings of products through an alternating four-form

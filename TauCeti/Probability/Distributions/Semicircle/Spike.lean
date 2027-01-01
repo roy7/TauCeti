@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
-public import TauCeti.Analysis.Matrix.Resolvent.Outlier
+import TauCeti.Probability.Distributions.Semicircle.ResolventTransform
+import TauCeti.Analysis.Matrix.Resolvent.Outlier
 import TauCeti.Algebra.QuadraticDiscriminant.Sqrt
 import TauCeti.Analysis.Matrix.Eigenvalues.Order
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Real
 import TauCeti.Topology.Order.Lattice
+public import TauCeti.Probability.Distributions.Semicircle.LocationScale
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The secular equation of a spike outside the semicircle support

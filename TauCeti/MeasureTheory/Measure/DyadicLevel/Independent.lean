@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Measure.Partition
 import TauCeti.Order.Disjoint
 import TauCeti.Probability.Independence.Completion
 import TauCeti.Probability.Independence.Halving
+import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Independent refinements of dyadic levels

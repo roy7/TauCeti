@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.Components
+import TauCeti.KnotTheory.PDCode.Components
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.OrbitDecomposition.Basic
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+public import TauCeti.KnotTheory.PDCode.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Faces and planarity of PD-codes

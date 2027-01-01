@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.CharacterSubgroupConductor
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RealCyclotomic.Conductor
-public import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.CharacterSubgroupConductor
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RealCyclotomic.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Quadratic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
+public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Conductors of dyadic hosts with two auxiliary primes

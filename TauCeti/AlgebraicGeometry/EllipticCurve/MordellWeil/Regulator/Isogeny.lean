@@ -11,6 +11,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
 import TauCeti.GroupTheory.QuotientGroup.Index
 import TauCeti.LinearAlgebra.BilinearMap.Gram.Congruence
 import TauCeti.LinearAlgebra.FreeModule.Int
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The regulator along an isogeny

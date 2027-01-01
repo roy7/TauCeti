@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Proper
-public import TauCeti.Geometry.Manifold.Morse.Examples.QuadraticWell
-public import TauCeti.Geometry.Manifold.Morse.CWModel.Projectivization
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.CWModel.Proper
+import TauCeti.Geometry.Manifold.Morse.Examples.QuadraticWell
+import TauCeti.Geometry.Manifold.Morse.CWModel.Projectivization
+import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 public import TauCeti.Topology.CWComplex.Classical.ComplexProjective
 import TauCeti.Analysis.Calculus.Morse.NormSq
 import TauCeti.Topology.Algebra.Polynomial.Basic
+import TauCeti.Geometry.Manifold.Morse.Projectivization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples of the CW model of a Morse function

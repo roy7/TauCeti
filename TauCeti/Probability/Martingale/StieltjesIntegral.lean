@@ -8,7 +8,7 @@ module
 public import Mathlib.Probability.Martingale.Basic
 public import Mathlib.Probability.Process.LocalProperty
 public import Mathlib.Probability.Process.Predictable
-public import TauCeti.Probability.Process.Stieltjes.VectorMeasure
+import TauCeti.Probability.Process.Stieltjes.VectorMeasure
 import Mathlib.MeasureTheory.VectorMeasure.SetIntegral
 import TauCeti.MeasureTheory.VectorMeasure.Random
 import TauCeti.Probability.Martingale.Basic
@@ -16,6 +16,8 @@ import TauCeti.Probability.Martingale.Local.Dominated
 import TauCeti.Probability.Process.Predictable.Basic
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.Order.Cadlag
+public import TauCeti.Probability.Process.Variation
+public import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
 
 /-!
 # Predictable integrals against martingales of integrable variation

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.CurveAction.Basic
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Reparameterization
+import TauCeti.MeasureTheory.Function.MetricDerivative.Reparameterization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Affine reparameterization of curve action

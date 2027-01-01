@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
+import TauCeti.Geometry.ScatteringDiagram.Path.Restriction
 public import TauCeti.GroupTheory.CompletedGroup.OrderedProduct
+public import TauCeti.Geometry.ScatteringDiagram.Path.Product
 
 /-!
 # Finite-order transport for completed labels

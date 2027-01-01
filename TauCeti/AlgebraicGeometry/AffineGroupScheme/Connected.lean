@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
-public import TauCeti.AlgebraicGeometry.Geometrically.Connected
+import TauCeti.AlgebraicGeometry.Geometrically.Connected
 
 /-!
 # Geometric connectedness of affine group schemes

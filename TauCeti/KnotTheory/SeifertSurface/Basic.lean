@@ -12,6 +12,54 @@ public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Hemisphere
 public import TauCeti.Geometry.Manifold.Orientation.ClosedBall
 public import TauCeti.KnotTheory.SmoothCircle
 import TauCeti.Analysis.Convex.Contractible
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Boundary.Basic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Topology.Algebra.SeparationQuotient.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Topology.Homeomorph.Semiconj
+import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Topology.VectorBundle.Pullback
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import TauCeti.Geometry.Manifold.ExtChartAt
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.Geometry.Euclidean.Inversion
+public import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Pullback
+public import TauCeti.Geometry.Manifold.Boundary.Basic
+public import TauCeti.Analysis.InnerProductSpace.Reflection
+public import TauCeti.Topology.Algebra.SeparationQuotient.Basic
+public import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.Topology.Homeomorph.Semiconj
+public import TauCeti.Geometry.Manifold.Immersion.Differential
+public import TauCeti.Topology.VectorBundle.Pullback
+public import TauCeti.Topology.FiberBundle.Pullback.Atlas
+public import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.Geometry.Manifold.ContMDiff.Defs
+public import TauCeti.Geometry.Manifold.Immersion.Basic
+public import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+public import TauCeti.Geometry.Manifold.ExtChartAt
+public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+public import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.LeftInverse
+public import TauCeti.Topology.Algebra.ProperAction.Basic
+public import TauCeti.Topology.Maps.Proper.Basic
 
 /-!
 # Seifert surfaces and the Seifert genus of a knot

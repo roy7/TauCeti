@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Diffeomorphism.Group
 public import TauCeti.Geometry.Diffeomorphism.Topology
 public import TauCeti.Topology.Homeomorph.Congr
 import TauCeti.Geometry.Diffeomorphism.Composition
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Transporting the self-diffeomorphism group along a diffeomorphism

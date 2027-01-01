@@ -8,11 +8,12 @@ module
 public import Mathlib.RepresentationTheory.Irreducible
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
-public import TauCeti.Algebra.Module.Torsion.Localization
+import TauCeti.Algebra.Module.Torsion.Localization
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 import Mathlib.RingTheory.Nakayama
 import TauCeti.RingTheory.Ideal.Operations
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generic fibres of lattices over a discrete valuation ring

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.StrongConvergence
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # Closed partial linear maps between Banach spaces

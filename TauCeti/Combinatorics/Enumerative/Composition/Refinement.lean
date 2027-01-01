@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Composition
+import TauCeti.Combinatorics.Enumerative.Composition
 import Mathlib.Algebra.Module.BigOperators
+public import Mathlib.Combinatorics.Enumerative.Composition
 
 /-!
 # Sums over composition refinements

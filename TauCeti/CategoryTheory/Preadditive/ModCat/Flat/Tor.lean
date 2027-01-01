@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Lambek
+import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Lambek
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Basic
 
 import Mathlib.Algebra.Category.ModuleCat.AB
@@ -18,6 +18,10 @@ import TauCeti.CategoryTheory.Preadditive.ModCat.Grothendieck
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Balance
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.LongExact
 import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Restriction
+import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Ideal
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
 
 /-!
 # The Tor criterion for flat modules over preadditive categories

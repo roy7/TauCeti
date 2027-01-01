@@ -12,6 +12,7 @@ import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Geometry.Lie.Subgroup.Transport
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Existence of models of the real points

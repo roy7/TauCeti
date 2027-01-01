@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Basic
-public import TauCeti.RingTheory.ClassGroup.RelNorm
+import TauCeti.RingTheory.ClassGroup.RelNorm
 public import TauCeti.RingTheory.FractionalIdeal.RelNorm
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # The norm of Arakelov divisors along an extension of number fields

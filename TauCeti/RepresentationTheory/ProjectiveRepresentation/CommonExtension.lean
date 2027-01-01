@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Extension
-public import TauCeti.Algebra.MonoidAlgebra.Twisted.Finite
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Extension
+import TauCeti.Algebra.MonoidAlgebra.Twisted.Finite
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+public import TauCeti.GroupTheory.GroupExtension.Of.FactorSet
+public import TauCeti.Algebra.GroupAction.Trivial
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # A common finite extension lifting projective representations

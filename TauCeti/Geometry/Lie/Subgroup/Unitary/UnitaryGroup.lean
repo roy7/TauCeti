@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.Unitary
 public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.Adjoint
+import TauCeti.Geometry.Lie.Subgroup.Unitary.Adjoint
 import TauCeti.Geometry.Lie.Tangent.ContinuousMulEquiv
+public import TauCeti.Geometry.Manifold.Instances.Unitary
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of the unitary group `U(n)`

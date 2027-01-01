@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Finrank
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Finrank
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Additivity of the Euler characteristic along open covers

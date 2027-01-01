@@ -7,11 +7,15 @@ module
 
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
 public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import TauCeti.Geometry.Manifold.Riemannian.Distance
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Lattice
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Module.Quotient
 
 /-!
 # The flat torus `ℝⁿ / ℤⁿ`

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IterativeMethods.HestenesStiefel
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Moments
+import TauCeti.Analysis.Matrix.SpectralMeasure.Krylov
+import TauCeti.Analysis.Matrix.SpectralMeasure.Moments
 import Mathlib.RingTheory.Polynomial.Tower
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.MeasureTheory.Integral.Bochner.Dirac
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+public import TauCeti.Analysis.OrthogonalPolynomials.Basic
 
 /-!
 # Exact termination of conjugate gradients and the spectral measure

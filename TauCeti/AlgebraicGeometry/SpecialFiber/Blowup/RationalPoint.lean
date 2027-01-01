@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.SpecialFiber.Blowup.IntersectionMatrix
 import TauCeti.AlgebraicGeometry.Blowup.Flat
 import TauCeti.AlgebraicGeometry.SpecialFiber.Blowup
 import TauCeti.AlgebraicGeometry.SpecialFiber.Blowup.Weight
+import TauCeti.AlgebraicGeometry.SpecialFiber.Dimension
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Blowing up rational points of the special fibre of a regular model

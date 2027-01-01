@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.BaseChange
 public import TauCeti.AlgebraicGeometry.AbelianVariety.NeronSeveri.Tensor
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.FieldExtension
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.FieldExtension
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.MonHom
 import Mathlib.RingTheory.Flat.Localization
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The Néron–Severi group under extension of the base field

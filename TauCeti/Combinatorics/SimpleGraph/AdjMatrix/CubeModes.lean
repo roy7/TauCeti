@@ -5,7 +5,7 @@ Authors: Eduardo Nava-Hernández, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.BoxProd
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.BoxProd
 public import TauCeti.Combinatorics.SimpleGraph.PathGraph.AdjSpectrum
 public import TauCeti.Combinatorics.SimpleGraph.Prod
 

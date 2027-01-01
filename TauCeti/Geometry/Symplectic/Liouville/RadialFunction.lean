@@ -12,6 +12,7 @@ import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Geometry.Manifold.IntegralCurve.Transform
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 
 /-!
 # Hamiltonians that are functions of a radial function of a Liouville field

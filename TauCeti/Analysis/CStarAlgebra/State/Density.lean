@@ -11,6 +11,8 @@ import TauCeti.Analysis.Convex.StdSimplex.Dense
 import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.Analysis.InnerProductSpace.Spectral.FiniteRange
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import TauCeti.Geometry.Convex.ConvexSpace.Defs
+public import Mathlib.Algebra.Module.LinearMap.FiniteRange
 
 /-!
 # Density of finite-rank density states

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Nonsplitting
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Splitting
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Splitting
 public import Mathlib.MeasureTheory.Measure.Decomposition.Exhaustion
 import Mathlib.MeasureTheory.Function.LpSeminorm.SMul
 import TauCeti.MeasureTheory.Function.EssSup.Basic
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Essential bounds for multipliers from test bounds

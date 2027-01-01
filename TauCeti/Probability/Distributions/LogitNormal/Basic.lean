@@ -5,10 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 public import Mathlib.Probability.Moments.Variance
 import Mathlib.Probability.Moments.IntegrableExpMul
+public import TauCeti.Analysis.SpecialFunctions.Erf.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.CDF
+public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # The logit-normal distribution

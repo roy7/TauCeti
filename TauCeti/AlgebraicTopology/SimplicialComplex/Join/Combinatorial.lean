@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Join
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Join
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Join
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Join
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Basic
 
 /-!
 # Joins of combinatorial balls and spheres

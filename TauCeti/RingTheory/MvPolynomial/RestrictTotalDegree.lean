@@ -21,6 +21,7 @@ import TauCeti.Algebra.MvPolynomial.Rename
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.LinearAlgebra.Basis.Submodule
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 
 /-!
 # The submodules of polynomials of bounded total degree

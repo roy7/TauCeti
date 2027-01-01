@@ -9,7 +9,8 @@ public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
 public import TauCeti.Analysis.Normed.Interpolation.Regular
 import Mathlib.Analysis.Normed.Group.Submodule
-import TauCeti.Analysis.Normed.Operator.LinearIsometry
+public import TauCeti.Analysis.Normed.Operator.LinearIsometry
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 
 /-!
 # Endpoint identifications and regularization invariance in the complex method

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Atlas
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.LocalCoordinates
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.TubularNeighborhood.LocalCoordinates
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Basic
-public import TauCeti.Topology.MetricSpace.Lebesgue
+import TauCeti.Topology.MetricSpace.Lebesgue
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Tubular neighbourhoods in a Euclidean space

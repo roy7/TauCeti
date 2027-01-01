@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Cohomology
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Cohomology
 public import TauCeti.Geometry.Manifold.Instances.HopfManifold
 import TauCeti.Analysis.Complex.Hartogs
 import TauCeti.Analysis.Normed.Field.ZPowers
 import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Opens.Contraction
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Complex
+public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hopf manifolds have no holomorphic forms

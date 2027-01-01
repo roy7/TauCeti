@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
-public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
-public import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
+import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.Geometry.Manifold.LocallyFlat.Smooth
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Bicollars of regular level components

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
-public import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The interior of a Riemann surface with boundary

@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.FilteredAlgebra.Algebra
+import TauCeti.RingTheory.FilteredAlgebra.Algebra
 public import TauCeti.RingTheory.Nilpotent.Log
+public import TauCeti.RingTheory.FilteredAlgebra.Completion
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Exponential and logarithm in filtered completions

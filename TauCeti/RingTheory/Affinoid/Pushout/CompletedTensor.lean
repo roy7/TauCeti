@@ -13,6 +13,8 @@ import TauCeti.RingTheory.Affinoid.FiniteQuotient
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
 import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.RingTheory.Affinoid.Restricted
+import TauCeti.RingTheory.Affinoid.Continuity
 
 /-!
 # The affinoid pushout is the completed tensor product

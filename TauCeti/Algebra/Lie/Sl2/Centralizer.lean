@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
+import TauCeti.Algebra.Lie.Sl2.EigenspaceMap
 import Mathlib.Algebra.BigOperators.Group.Finset.Interval
 import Mathlib.Data.Finsupp.Multiset
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
@@ -15,6 +15,10 @@ import TauCeti.LinearAlgebra.Dimension.DirectSum
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.LinearAlgebra.Eigenspace.Split
 import TauCeti.LinearAlgebra.Eigenspace.Trace
+import TauCeti.Algebra.Lie.Sl2.Spectrum
+public import Mathlib.Algebra.Lie.Sl2
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # The centralizer of the raising element of an `sl₂` triple

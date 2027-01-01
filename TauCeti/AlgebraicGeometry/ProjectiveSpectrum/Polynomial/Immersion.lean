@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.AffineModel
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.AffineModel
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.FieldExtension
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Coproduct
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Polynomial
-public import TauCeti.AlgebraicGeometry.Limits.Sigma
-public import TauCeti.AlgebraicGeometry.Scheme.DenseAffineCover
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Coproduct
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Polynomial
+import TauCeti.AlgebraicGeometry.Limits.Sigma
+import TauCeti.AlgebraicGeometry.Scheme.DenseAffineCover
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-!
 # Immersions into polynomial projective spaces over a base scheme

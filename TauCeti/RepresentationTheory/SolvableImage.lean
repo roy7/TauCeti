@@ -14,6 +14,9 @@ import TauCeti.LinearAlgebra.ExtensionBasis
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Solvable
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Solvable
 import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations with solvable image and rank-two irreducibility

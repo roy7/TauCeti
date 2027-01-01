@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.RingTheory.Idempotents.Clopen.RankModule
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.RingTheory.Idempotents.Clopen.RankModule
+public import TauCeti.RingTheory.Spectrum.Prime.Rank.Decomposition
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 
 /-!
 # Prescribed-rank finitely generated projective modules

@@ -13,6 +13,10 @@ import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.Coalgebra.Convolution.Ideal
 import TauCeti.Algebra.Coalgebra.Convolution.Scalar
 import TauCeti.RingTheory.Nilpotent.GeomSum
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Roots of the points of an affine group that are congruent to the identity

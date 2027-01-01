@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Minimal
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Minimal
 import TauCeti.Dynamics.Ergodic.Action.QuotientProbability
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import TauCeti.GroupTheory.GroupAction.Quotient.Basic
@@ -15,6 +15,15 @@ import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.GroupAction.Stabilizer
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Polish.Matrix
+public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
+public import TauCeti.Topology.Algebra.Group.Generation.Flows
+import TauCeti.Dynamics.Ergodic.Action.ConnectedOrbit
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Full minimal algebraic support on a connected subgroup quotient

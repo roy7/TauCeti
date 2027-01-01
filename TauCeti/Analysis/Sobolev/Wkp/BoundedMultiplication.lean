@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 import Mathlib.Analysis.Calculus.Deriv.Inv
 public import TauCeti.Analysis.Calculus.ContDiff.BoundedDerivatives
 import TauCeti.Analysis.Sobolev.Leibniz
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Multiplication and division by functions with bounded derivatives in `W^{k,p}(Ω)`

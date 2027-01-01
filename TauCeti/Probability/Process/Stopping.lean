@@ -8,8 +8,8 @@ module
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 public import Mathlib.Probability.Process.Stopping
 public import Mathlib.Probability.Process.Indistinguishable
-public import TauCeti.Topology.Order.Cadlag
-public import TauCeti.Topology.Order.WithTop
+import TauCeti.Topology.Order.Cadlag
+import TauCeti.Topology.Order.WithTop
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.Indicator
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure

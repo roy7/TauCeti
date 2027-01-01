@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.BackAndForth.Presentation
 public import TauCeti.ModelTheory.Scott.Rank
 public import Mathlib.Data.Set.Card
 

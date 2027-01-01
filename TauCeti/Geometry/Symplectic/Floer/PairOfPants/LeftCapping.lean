@@ -10,7 +10,9 @@ public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Capping the input at `0` along the input-exchange family

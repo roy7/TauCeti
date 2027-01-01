@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LocallyConvex.Bipolar
+import TauCeti.Analysis.LocallyConvex.Bipolar
 public import TauCeti.Analysis.LocallyConvex.Polar.Topology
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Bounded
-public import TauCeti.Topology.Algebra.Module.IsCompatibleDual
-public import TauCeti.Topology.Algebra.Module.IsWeak
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Bounded
+import TauCeti.Topology.Algebra.Module.IsCompatibleDual
+import TauCeti.Topology.Algebra.Module.IsWeak
 import TauCeti.Analysis.LocallyConvex.Polynormable
 import TauCeti.Analysis.LocallyConvex.WeakDual.BanachAlaoglu
+public import Mathlib.Analysis.LocallyConvex.AbsConvex
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # The Mackey topology and the Mackey–Arens theorem

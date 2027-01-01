@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.VortexSlice.Convergence
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.ConfinedBlowUp
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.VortexSlice.Convergence
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.ConfinedBlowUp
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+public import TauCeti.Analysis.PDE.Vortex.CutoffCurrent
+public import TauCeti.Analysis.PDE.SeibergWitten.IteratedCovariantDeriv
+public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
+public import TauCeti.Analysis.PDE.SeibergWitten.FlatLimit
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Newton variance of the slices of confined blow-ups

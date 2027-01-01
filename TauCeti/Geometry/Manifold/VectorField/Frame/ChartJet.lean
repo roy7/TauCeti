@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorField.Frame.Deriv
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 
 /-!
 # Chart jets under iterated differentiation along vector fields

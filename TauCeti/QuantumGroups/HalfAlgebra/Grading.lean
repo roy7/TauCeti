@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import TauCeti.Algebra.FreeAlgebra.Grading
 public import TauCeti.QuantumGroups.HalfAlgebra.Basic
-public import TauCeti.QuantumGroups.HalfAlgebra.Quotient.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Quotient.Grading
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 
 import TauCeti.Algebra.FreeAlgebra
@@ -18,6 +18,7 @@ import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 import TauCeti.LinearAlgebra.LinearIndependent.NonnegCombination
 import TauCeti.QuantumGroups.HalfAlgebra.WordPairing
 import TauCeti.RingTheory.GradedAlgebra.Basic
+import TauCeti.LinearAlgebra.FreeAlgebra
 
 /-!
 # The multidegree grading of Lusztig's half algebra

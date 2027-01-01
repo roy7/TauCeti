@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
 public import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Integrated
-public import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Normed
+import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Normed
 import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Regular
 import TauCeti.Analysis.CStarAlgebra.Action.CentralTwist.Subrepresentation
 import TauCeti.Analysis.CStarAlgebra.Representation.GNS
 import TauCeti.Analysis.CStarAlgebra.Seminorm
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The full C⋆-seminorm of a central multiplier cocycle

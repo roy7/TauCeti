@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.Current.AdjointLift.FirstOrder
 public import TauCeti.Algebra.Lie.Current.MaurerCartan.VectorField
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Conjugating vector fields by loops

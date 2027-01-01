@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.Robustness.IntervalBound
+import TauCeti.Analysis.NeuralNetwork.Robustness.IntervalBound
 public import TauCeti.Analysis.NeuralNetwork.Robustness.ReluEnvelope
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import TauCeti.Analysis.NeuralNetwork.Robustness.Margin
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Linear bound propagation through one hidden ReLU layer

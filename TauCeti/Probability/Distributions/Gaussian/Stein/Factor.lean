@@ -16,6 +16,8 @@ import TauCeti.Analysis.SpecialFunctions.Integrals.Trigonometric.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Multivariate
+import Mathlib.Probability.Distributions.Gaussian.Fernique
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Gaussian Stein factor

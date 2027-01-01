@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.KoszulBraiding
+import TauCeti.Algebra.Homology.Monoidal.KoszulBraiding
 public import TauCeti.AlgebraicTopology.Cohomology.Cross.Product
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
 public import TauCeti.AlgebraicTopology.Cohomology.MayerVietoris.Pair
 public import TauCeti.AlgebraicTopology.Singular.AlexanderWhitney.RelativeCup
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative cup and cross products in singular cohomology

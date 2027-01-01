@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
-public import TauCeti.Algebra.Module.LocalizedModule.Submodule
-public import TauCeti.LinearAlgebra.Quotient.RankTwoIndex
+import TauCeti.Algebra.Module.LocalizedModule.Submodule
+import TauCeti.LinearAlgebra.Quotient.RankTwoIndex
 
 /-!
 # Examples of gluing quotients of lattices in the plane

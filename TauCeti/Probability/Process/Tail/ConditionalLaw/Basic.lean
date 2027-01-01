@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.ProbabilityMeasure
+import TauCeti.Probability.Kernel.ProbabilityMeasure
 public import TauCeti.Probability.Process.Tail.Basic
 public import Mathlib.Probability.Kernel.CondDistrib
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Tail-conditioned laws of a process

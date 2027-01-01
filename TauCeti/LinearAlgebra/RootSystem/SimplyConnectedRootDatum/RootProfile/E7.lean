@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Candidate
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.Coefficient
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Certificate
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Certificate
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Bounds
 
 /-!
 # Support bounds and injectivity of the E₇ adjoint root profile

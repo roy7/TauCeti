@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.QInvariant
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.FinitePresentation
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.CohomFp
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Abelianization
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FinitePresentation
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.CohomFp
 import TauCeti.Data.ZMod.TrivialAction
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Relation.Rank
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Character
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CohomFp
+import TauCeti.Topology.Separation.TypeTags
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+public import Mathlib.NumberTheory.Padics.ProperSpace
+public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 
 /-!
 # `ℤ_p × ℤ_p` is a Demushkin group

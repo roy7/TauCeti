@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.DiagonalTorus
-public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel.Split
+import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel.Split
+public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel
+public import TauCeti.LinearAlgebra.QuadraticForm.Split
 
 /-!
 # The diagonal torus of `ker(det) ⊆ O(q_l)` over every ring

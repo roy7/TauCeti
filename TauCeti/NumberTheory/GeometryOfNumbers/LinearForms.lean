@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.GeometryOfNumbers
-public import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+import TauCeti.MeasureTheory.Group.GeometryOfNumbers
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Minkowski's linear forms theorem

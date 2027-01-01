@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GraphAutomorphism
-public import TauCeti.Data.ZMod.MonoidHomEquiv
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
 
 /-!
 # The type-A graph automorphism on the special linear group

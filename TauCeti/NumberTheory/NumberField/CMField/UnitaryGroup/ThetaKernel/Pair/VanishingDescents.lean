@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Functions with vanishing theta descents

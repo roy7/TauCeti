@@ -9,6 +9,7 @@ public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 public import Mathlib.LinearAlgebra.Determinant
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.Determinant.Basic
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Top-degree continuous alternating forms

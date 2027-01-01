@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Group.Action.Pointwise.Set.Basic
 public import Mathlib.Algebra.Order.Ring.Defs
 public import Mathlib.Data.Fintype.Prod
 public import Mathlib.GroupTheory.FreeGroup.Orbit
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.FreeGroup.Reduce
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Data.Nat.Cast.Basic

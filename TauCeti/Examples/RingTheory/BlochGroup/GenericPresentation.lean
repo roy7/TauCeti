@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.BlochGroup.GenericPresentation
-public import TauCeti.RingTheory.BlochGroup.SmallField
+import TauCeti.RingTheory.BlochGroup.GenericPresentation
+import TauCeti.RingTheory.BlochGroup.SmallField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Checks for the generic configuration presentation

@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Repres
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.RepresentationTheory.NonsplitCartanNormalizer
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Structure
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Mod `p` Galois images in the normalizer of a nonsplit Cartan subgroup

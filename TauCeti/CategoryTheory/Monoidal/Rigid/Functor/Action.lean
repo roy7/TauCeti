@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Action.Coefficient
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Endofunctor
+import TauCeti.CategoryTheory.Action.Monoidal
 
 /-!
 # Exact pairings under monoidal functors to actions

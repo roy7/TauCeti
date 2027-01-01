@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import Mathlib.RingTheory.FinitePresentation
-public import TauCeti.Algebra.HopfAlgebra.SpreadingOut
+import TauCeti.Algebra.HopfAlgebra.SpreadingOut
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 import TauCeti.RingTheory.DedekindDomain.SInteger.Basic
+public import Mathlib.RingTheory.DedekindDomain.SInteger
 
 /-!
 # Spreading out affine groups over the `S`-integers

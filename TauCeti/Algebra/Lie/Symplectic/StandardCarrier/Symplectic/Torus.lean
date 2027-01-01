@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Symplectic.Integral
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Basic
 
 /-!
 # The integral type-C weight torus in symplectic coordinates

@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Basic
 public import Mathlib.Analysis.Complex.Basic
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Lagrange
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Existence of the stationary position

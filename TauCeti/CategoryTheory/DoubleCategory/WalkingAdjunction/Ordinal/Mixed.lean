@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Whiskering
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Whiskering
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.BotOrdinal
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 
 /-!
 # Ordinal formulas for mixed right whiskering

@@ -10,6 +10,9 @@ public import TauCeti.NumberTheory.GaloisRepresentation.InertiaInvariants
 import Mathlib.Data.Nat.Prime.Int
 import Mathlib.RingTheory.KrullDimension.PID
 import TauCeti.RingTheory.Ideal.Inertia
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Unramifiedness of a group homomorphism at a rational prime

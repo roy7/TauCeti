@@ -5,13 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.LeadingCoefficient
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.LeadingCoefficient
 public import TauCeti.Algebra.AlgebraicGroup.Oper.Basic
 public import TauCeti.RingTheory.LaurentSeries.Derivative
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.RegularConnection
 import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
 import TauCeti.RingTheory.PowerSeries.Derivation.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.WeightedDiagram
+public import TauCeti.Algebra.Lie.AdjointAction.Regular
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Orbit.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Basic
+public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Gauge.Basic
+public import Mathlib.Algebra.Lie.Sl2
+public import Mathlib.Algebra.Lie.Killing
+public import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.MvPowerSeries.Basic
+public import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Connections with regular nilpotent leading coefficient are opers

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isomorphism
-public import TauCeti.RingTheory.IntegralClosure.ExtendAlgHom
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isomorphism
+import TauCeti.RingTheory.IntegralClosure.ExtendAlgHom
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Every character of the centre is a Verma central character

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Topology.Spectral.Hom
 public import TauCeti.AlgebraicGeometry.AdicSpace.RestrictToIdeal
-public import TauCeti.AlgebraicGeometry.AdicSpace.PatchPresentation
-public import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.AlgebraicGeometry.AdicSpace.PatchPresentation
+import TauCeti.Topology.Spectral.SpectralMap
 import TauCeti.Topology.Spectral.PatchCriterion
+public import TauCeti.Topology.Spectral.ProConstructible
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `Spv (A, I)` is a spectral space

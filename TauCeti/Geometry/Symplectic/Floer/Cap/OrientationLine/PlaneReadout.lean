@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.Dimension
-public import TauCeti.Algebra.Homology.LinearHomComplex.Tensor.Evaluation
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Untwist
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.Algebra.Homology.LinearHomComplex.Dimension
+import TauCeti.Algebra.Homology.LinearHomComplex.Tensor.Evaluation
+import TauCeti.CategoryTheory.Monoidal.Rigid.Untwist
+import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 import TauCeti.Algebra.Homology.Monoidal.Preadditive
 import TauCeti.CategoryTheory.Monoidal.Preadditive
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Twisted
+public import TauCeti.Algebra.Homology.LinearHomComplex.Sewing
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 
 /-!
 # The vector readouts of the plane kernels

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Fppf.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Infinitesimal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Abel–Jacobi classes over split thickenings

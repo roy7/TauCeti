@@ -10,6 +10,8 @@ import TauCeti.GroupTheory.Solvable.Composition.Series
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Constituent
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Independence
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.PGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Glauberman degree-divisibility

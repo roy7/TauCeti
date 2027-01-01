@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.ProductFormula
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Semilocal
+import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.ProductFormula
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Semilocal
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.QuadraticCharacter.Basic
 public import TauCeti.NumberTheory.QuadraticForm.Global.IdeleCharacter
 public import TauCeti.RingTheory.Norm.Character
@@ -18,6 +18,12 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Open
 import TauCeti.NumberTheory.QuadraticForm.Global.SignPrescription
 import TauCeti.NumberTheory.QuadraticForm.Global.Squares
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.FinitePlace
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.InfinitePlace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The quadratic idele character as a product of local norm characters

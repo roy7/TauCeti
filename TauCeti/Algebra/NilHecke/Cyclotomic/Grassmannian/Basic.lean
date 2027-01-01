@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.NilHecke.Cyclotomic.Matrix
-public import TauCeti.Algebra.NilHecke.Vanishing
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.VariablePower
-public import TauCeti.Combinatorics.Young.Rect.Partitions
+import TauCeti.Algebra.NilHecke.Vanishing
+import TauCeti.RingTheory.MvPolynomial.Symmetric.VariablePower
+import TauCeti.Combinatorics.Young.Rect.Partitions
 public import Mathlib.LinearAlgebra.Matrix.StdBasis
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Grassmannian.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Grassmannian matrix model of the cyclotomic nilHecke algebra

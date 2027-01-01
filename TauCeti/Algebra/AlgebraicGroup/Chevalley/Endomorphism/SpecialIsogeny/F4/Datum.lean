@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.SpecialIsogeny.F4.Root
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Perfect
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.SpecialIsogeny.F4.Root
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Perfect
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Comparison
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.F4.SpecialMap.RootPerm
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.SpecialIsogeny.F4.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.F4.WeightLattice
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The exceptional isogeny on the elementary subgroup of an F₄ datum

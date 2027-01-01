@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
 public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Group
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 
 /-!
 # The metric `dt² + g` on the mapping torus of an isometry

@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.DG.Cochain.OrientationHolonomy
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr.Twisted.Degree
 import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct map after the Umkehr map of an orientation-true map is the degree

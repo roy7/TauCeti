@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.Derived
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Derived.TorAmplitude
+import TauCeti.AlgebraicGeometry.Sites.Etale.Derived.TorAmplitude
 import Mathlib.RingTheory.Flat.CategoryTheory
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Derived.Tensor
+public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
 
 /-!
 # Constructible complexes of finite Tor amplitude

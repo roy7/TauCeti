@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.RingHom.Etale
 public import Mathlib.RingTheory.Flat.TorsionFree
-public import TauCeti.RingTheory.MvPolynomial.Squarefree
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.MvPolynomial.Squarefree
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 
 /-!
 # Relative algebraic normal crossings charts

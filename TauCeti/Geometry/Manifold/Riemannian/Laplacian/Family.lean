@@ -5,12 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Family
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.ChainRule
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Chart.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.Family
-public import TauCeti.Geometry.Manifold.VectorField.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Family
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian.ChainRule
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram.Family
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Analysis.Calculus.ContDiff.TimeReparametrization
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
 
 /-!
 # Joint continuity of scalar operators for metric families

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.End.Adjoin
+import TauCeti.LinearAlgebra.End.Adjoin
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.RepresentationTheory.Spin.OddStructure
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
+import TauCeti.RepresentationTheory.Spin.Structure
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # Irreducibility of the spin and half-spin modules over the orthogonal Lie algebra

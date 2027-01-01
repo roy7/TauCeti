@@ -5,7 +5,7 @@ Authors: Jin-Cheng Guu
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.BigOperators.Group.List
 public import Mathlib.Algebra.Order.Chebyshev
 public import Mathlib.Data.Finsupp.Order
 

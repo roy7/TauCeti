@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Quaternion.Cauchy.Concentration
+import TauCeti.Analysis.Quaternion.Cauchy.Concentration
 public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Box
 import TauCeti.MeasureTheory.Constructions.Pi.Restriction
+public import TauCeti.Analysis.Quaternion.Cutoff
 
 /-!
 # The cut-off flux and the box Cauchy–Fueter formulas

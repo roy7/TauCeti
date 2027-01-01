@@ -13,6 +13,8 @@ import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E6.HighestRoot
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CartanType
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
 import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+import Mathlib.Algebra.Order.Star.Rat
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Weyl group of type `E₆` has order `51840`

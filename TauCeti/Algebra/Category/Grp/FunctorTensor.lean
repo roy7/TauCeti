@@ -7,11 +7,12 @@ module
 
 public import Mathlib.RingTheory.Flat.Basic
 public import TauCeti.Algebra.Category.Grp.TensorProduct
-public import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Objectwise tensor products of functors to abelian groups

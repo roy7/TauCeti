@@ -9,9 +9,10 @@ public import TauCeti.AlgebraicGeometry.Descent.FiniteLocallyFreeSheaf.Free
 public import TauCeti.AlgebraicGeometry.Stack.VectorBundle.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.TwoFiberProduct.IsoChain
-public import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
-public import TauCeti.CategoryTheory.Sites.Descent.Pi
+import TauCeti.CategoryTheory.Sites.Descent.TwoFiberProduct
+import TauCeti.CategoryTheory.Sites.Descent.Pi
 import TauCeti.CategoryTheory.Sites.Descent.Core
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The stack of chains of modifications of vector bundles

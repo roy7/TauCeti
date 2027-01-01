@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.Antisymmetrization
-public import TauCeti.RingTheory.CyclicCohomology.Normalized.CoefficientAction
+import TauCeti.RingTheory.CyclicCohomology.Normalized.Antisymmetrization
+import TauCeti.RingTheory.CyclicCohomology.Normalized.CoefficientAction
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.Basic
 import TauCeti.RingTheory.CyclicCohomology.Normalized.Leibniz
 import TauCeti.Algebra.Homology.ModuleCat.Basic

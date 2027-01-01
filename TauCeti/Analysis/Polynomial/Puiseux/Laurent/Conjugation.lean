@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Basic
-public import TauCeti.Analysis.Analytic.Laurent.Conjugation
+import TauCeti.Analysis.Polynomial.Puiseux.Laurent.Basic
+import TauCeti.Analysis.Analytic.Laurent.Conjugation
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.RingTheory.Polynomial.IntegralNormalization
 
 /-!
 # Conjugation-compatible Laurent forms of nonmonic roots

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Invertible
+import TauCeti.Algebra.Homology.DG.Twisted.Invertible
 public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
 public import TauCeti.Geometry.Manifold.Morse.DG.Cochain
-public import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
+import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Chain-level Poincaré duality for DG Morse homology

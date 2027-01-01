@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.FDeriv.Comp
-public import TauCeti.Topology.Compactification.OnePoint.Nhds
-public import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Analysis.Calculus.FDeriv.Comp
+import TauCeti.Topology.Compactification.OnePoint.Nhds
+import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 public import Mathlib.Topology.MetricSpace.ProperSpace
+import TauCeti.Topology.Compactness.SigmaCompact
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Colliding marked points, ghost components and marks on bubbles

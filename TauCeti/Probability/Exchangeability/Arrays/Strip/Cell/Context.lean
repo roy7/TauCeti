@@ -11,7 +11,8 @@ import all Mathlib.Probability.Kernel.CondDistrib
 public import TauCeti.Probability.Exchangeability.Arrays.Basic
 public import TauCeti.Probability.Process.Array.Context
 public import Mathlib.Probability.Kernel.CondDistrib
-public import TauCeti.Probability.Kernel.Randomization
+import TauCeti.Probability.Kernel.Randomization
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # A common conditional cell kernel for exchangeable arrays

@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.Noetherian
+import TauCeti.RingTheory.Dagger.Noetherian
 import TauCeti.RingTheory.Ideal.Quotient.Radical
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra
+import TauCeti.RingTheory.Dagger.Weierstrass
+import TauCeti.RingTheory.Dagger.Distinguished
+public import TauCeti.RingTheory.Dagger.GaussNorm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Noether normalisation and residue fields of overconvergent algebras

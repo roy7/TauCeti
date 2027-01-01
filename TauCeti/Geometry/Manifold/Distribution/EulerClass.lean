@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
-public import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
 
 /-!
 # Naturality of the Euler class of an oriented distribution

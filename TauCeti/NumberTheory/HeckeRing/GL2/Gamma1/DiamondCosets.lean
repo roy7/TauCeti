@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.Associativity
 public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma1.Basic
-public import TauCeti.NumberTheory.HeckeRing.Normalizer
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.HeckeRing.Normalizer
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+public import TauCeti.NumberTheory.HeckeRing.GL2.Gamma0.Basic
 
 /-!
 # The diamond double cosets of the `Γ₁(N)` Hecke ring

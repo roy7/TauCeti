@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Invariants
-public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Action
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Invariants
+import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Action
 public import TauCeti.RingTheory.Perfectoid.AMax.Galois
+public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod.Action
+public import TauCeti.RingTheory.Perfectoid.AMax.BDeRham.Basic
+public import TauCeti.RingTheory.Perfectoid.BDeRham.AlgebraicClosure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Galois invariants of `B_max`

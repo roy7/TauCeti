@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.StructureConstants
 public import Mathlib.LinearAlgebra.Matrix.ToLin
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The class-multiplication matrices of a finite group

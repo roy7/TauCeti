@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.UqSl2.Casimir.Basic
-public import TauCeti.QuantumGroups.UqSl2.LadderModule.TensorBasis
+import TauCeti.QuantumGroups.UqSl2.LadderModule.TensorBasis
 
 import Mathlib.Tactic
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.QuantumGroups.UqSl2.HighestWeight
+public import TauCeti.QuantumGroups.UqSl2.LadderModule.Basic
+import TauCeti.QuantumGroups.UqSl2.TensorProduct
 
 /-!
 # The quantum Clebsch–Gordan decomposition

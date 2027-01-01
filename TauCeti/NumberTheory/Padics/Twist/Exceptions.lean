@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Nat.Log
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 import Mathlib.Order.SuccPred.ENat
+public import Mathlib.NumberTheory.Padics.RingHoms
 
 /-!
 # Exceptional twists for a family of p-adic centres

@@ -10,13 +10,14 @@ public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
 public import TauCeti.GroupTheory.GraphOfGroups.Cyclic
 import TauCeti.Algebra.Group.Subgroup.Closure
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.Eigenspace.ConjugatePow
 import TauCeti.LinearAlgebra.End.CyclicNorm
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Finrank
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.PresentedGroup
 import TauCeti.RepresentationTheory.Invariants
+import TauCeti.GroupTheory.PresentedGroup
 
 /-!
 # The dimension of the first cohomology of the tame group

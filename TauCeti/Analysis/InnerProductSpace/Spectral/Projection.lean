@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Analysis.InnerProductSpace.Positive.FunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Positive.FunctionalCalculus
 import TauCeti.Algebra.Algebra.StrictPositivity
 import TauCeti.Analysis.InnerProductSpace.FunctionalCalculusComparison
 import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Commute
+public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth positive and negative spectral projections

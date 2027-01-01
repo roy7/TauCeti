@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Common
+import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 
 /-!
 # The union of two fixed-degree effective Weil divisors

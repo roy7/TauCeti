@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.TateNormalForm
 public import TauCeti.AlgebraicGeometry.ModularCurve.YOne.FieldPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The analytic orbits and the complex points of `Y₁(N)`

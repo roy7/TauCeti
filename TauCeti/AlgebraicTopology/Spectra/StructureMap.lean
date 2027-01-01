@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Suspension
-public import TauCeti.AlgebraicTopology.Spectra.SphereMonoid
+import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.Suspension
+import TauCeti.AlgebraicTopology.Spectra.SphereMonoid
+public import TauCeti.AlgebraicTopology.Spectra.SmashPow
+public import TauCeti.CategoryTheory.Monoidal.DayConvolution.Module
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Single structure maps of symmetric spectra

@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.Log.Base
 public import Mathlib.NumberTheory.Height.NumberField
 public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # The logarithmic height as a sum over the places

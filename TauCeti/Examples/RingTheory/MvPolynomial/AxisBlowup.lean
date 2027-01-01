@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.AxisBlowup
 import Mathlib.Tactic.Ring
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Axis blowups of `(x², 1)` and `(x, 1)`

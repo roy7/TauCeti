@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.InfinitelyDivisible.IidArray
+import TauCeti.Probability.InfinitelyDivisible.IidArray
 import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.InfinitelyDivisible.SizeConstraints
 

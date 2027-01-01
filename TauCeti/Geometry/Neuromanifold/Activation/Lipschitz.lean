@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Lp.PiLp.Lipschitz
+import TauCeti.Analysis.Normed.Lp.PiLp.Lipschitz
 public import TauCeti.Geometry.Neuromanifold.Activation
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Lipschitz constants of coordinatewise activation layers

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Incompressible.Fourier
+import TauCeti.Analysis.PDE.Incompressible.Fourier
 import TauCeti.Examples.Analysis.PDE.Incompressible.Plane
 import TauCeti.MeasureTheory.Function.Lp.Basic
+public import TauCeti.Analysis.PDE.Incompressible.LerayProjection.Basic
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
 
 /-!
 # The Leray projection of explicit fields

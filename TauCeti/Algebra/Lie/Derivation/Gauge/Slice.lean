@@ -7,13 +7,18 @@ module
 
 public import Mathlib.Algebra.Lie.Derivation.BaseChange
 public import TauCeti.Algebra.Lie.Derivation.Gauge.Basic
-public import TauCeti.Algebra.Lie.Filtration.Operations
+import TauCeti.Algebra.Lie.Filtration.Operations
 import TauCeti.Algebra.Lie.BCHGroup.Abelianization
 import TauCeti.Algebra.Lie.BaseChange.Basic
 import TauCeti.Algebra.Lie.BaseChange.Hom
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Derivation.BaseChange
 import TauCeti.Algebra.Lie.InnerAutomorphism
+public import TauCeti.Algebra.Lie.Filtration.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # A slice theorem for the exponential gauge action

@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import Mathlib.Order.PiLex
 import Mathlib.Order.Prod.Lex.Basic
 import TauCeti.Algebra.Order.BigOperators.Sum.Range.Card
 import TauCeti.LinearAlgebra.Matrix.Triangular
+public import TauCeti.RingTheory.MvPolynomial.Demazure.Perm
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The perfect pairing of the longest divided difference

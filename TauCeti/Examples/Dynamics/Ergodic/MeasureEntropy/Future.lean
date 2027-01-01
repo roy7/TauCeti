@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Future
+public import TauCeti.InformationTheory.CondExpPartitionEntropy
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Worked example: the future formula for the fair Bernoulli shift

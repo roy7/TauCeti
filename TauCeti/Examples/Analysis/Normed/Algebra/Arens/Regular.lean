@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Arens.Regular
-public import TauCeti.Analysis.Normed.Algebra.GroupAlgebra.PointMass
+import TauCeti.Analysis.Normed.Algebra.Arens.Regular
+import TauCeti.Analysis.Normed.Algebra.GroupAlgebra.PointMass
 import TauCeti.MeasureTheory.Function.Lp.Restriction
+public import TauCeti.Analysis.Normed.Algebra.GroupAlgebra.Basic
+public import TauCeti.Analysis.Normed.Module.Dual.ArensRegular
+public import TauCeti.MeasureTheory.Measure.Count.Topology
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The group algebra `ℓ¹(ℤ)` is not Arens regular

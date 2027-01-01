@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Dual
+import TauCeti.Algebra.Module.ZLattice.Basic
 
 /-!
 # Integral, even and unimodular lattices in a real inner product space

@@ -11,6 +11,9 @@ import TauCeti.NumberTheory.ModularForms.CharacterDecomp
 import TauCeti.NumberTheory.ModularForms.Cusps.Weight.Two
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Raising
 import TauCeti.NumberTheory.ModularForms.SturmBound
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Count
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Cusp.Gamma1
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Basic
 
 /-!
 # The weight-two cusp–Eisenstein decomposition with nebentypus

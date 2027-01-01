@@ -5,15 +5,29 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Face
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Orbit
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Face
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Orbit
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Lattice
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Reindex
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Lattice
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Reindex
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Slice
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Fiber
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Stabilizer
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The symplectic slices of a symplectic toric manifold over a point of its polytope

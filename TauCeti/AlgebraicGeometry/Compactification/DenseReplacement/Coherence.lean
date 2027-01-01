@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Compactification.DenseReplacement.BaseChange
-public import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+import TauCeti.AlgebraicGeometry.Compactification.DenseReplacement.BaseChange
+import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+public import TauCeti.AlgebraicGeometry.Compactification.DenseReplacement.Basic
 
 /-!
 # Coherence of dense replacement under base change

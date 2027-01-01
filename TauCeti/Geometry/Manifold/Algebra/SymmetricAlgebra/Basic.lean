@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 
 /-!

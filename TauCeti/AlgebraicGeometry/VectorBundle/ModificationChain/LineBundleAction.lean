@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.VectorBundle.LineBundleAction
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Basic
 import TauCeti.CategoryTheory.Category.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Line bundles act on chains of modifications by tensoring

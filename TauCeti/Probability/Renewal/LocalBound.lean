@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.DisjointBlocks
+import TauCeti.Probability.Independence.DisjointBlocks
 public import TauCeti.Probability.Renewal.Measure
 import Mathlib.Algebra.Order.Floor.Semiring
 import TauCeti.Probability.Independence.InfinitePi

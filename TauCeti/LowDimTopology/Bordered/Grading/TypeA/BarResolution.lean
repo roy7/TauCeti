@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Ungraded.BarResolu
 public import TauCeti.LowDimTopology.Bordered.Grading.TypeA.Basic
 import TauCeti.Algebra.BigOperators.Group.List.OfFn
 import TauCeti.LinearAlgebra.Multilinear.Span
+import TauCeti.Algebra.BigOperators.Group.List
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of bar resolutions of type `A` modules

@@ -8,11 +8,14 @@ module
 public import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Eisenstein
 public import TauCeti.RingTheory.PowerSeries.Cartier
 public import TauCeti.RingTheory.PowerSeries.CharacteristicSeries
-public import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.RingTheory.PowerSeries.PiTopology
 public import TauCeti.RingTheory.PowerSeries.Swap
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.CoeffProd
 
 /-!
 # The characteristic series of the Witten genus and its logarithm

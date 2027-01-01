@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Fin.Sum
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+public import TauCeti.LinearAlgebra.Matrix.Realify
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # Reindexing the symplectic, orthogonal and complex-linear groups

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Fiberwise
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Fiberwise
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.ChainMap
 public import TauCeti.Topology.VectorBundle.Thom.Sign.FiberwiseEquiv
 import all TauCeti.Topology.Category.TopPair
@@ -13,6 +13,7 @@ import all TauCeti.Topology.VectorBundle.EulerClass
 import all TauCeti.Topology.VectorBundle.Thom.FiberwiseEquiv
 import all TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Basic
 import all TauCeti.Topology.VectorBundle.Thom.Sign.LocalSystem
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
 
 /-!
 # The lift to the orientation cover along fibrewise isomorphisms

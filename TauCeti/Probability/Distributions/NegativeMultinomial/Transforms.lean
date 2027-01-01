@@ -8,6 +8,10 @@ module
 public import TauCeti.Probability.Distributions.NegativeMultinomial.Basic
 import TauCeti.Probability.Distributions.Poisson.Transforms
 import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.Probability.Distributions.Gamma.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Directional real transforms of negative-multinomial laws

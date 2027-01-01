@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Resolution
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.GradedDimension
+import TauCeti.LinearAlgebra.Exact
 
 /-!
 # Degreewise Euler cancellation for linear resolutions

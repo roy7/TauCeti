@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.WeilData
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Levi.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Levi.Phase
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.WeilData
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Levi.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Levi.Phase
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Multipliers of Levi elements conjugated by an adapted point

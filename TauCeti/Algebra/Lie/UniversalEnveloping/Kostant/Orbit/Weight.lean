@@ -10,6 +10,9 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
 public import TauCeti.Algebra.Module.IntegralOrbit
 import TauCeti.Algebra.Lie.Basis.Cartan
 import TauCeti.LinearAlgebra.Eigenspace.Binomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Kostant orbit of a weight vector

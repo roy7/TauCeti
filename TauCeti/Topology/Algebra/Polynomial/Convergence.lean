@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Polynomial.Root.Limit
+import TauCeti.Topology.Algebra.Polynomial.Root.Limit
 import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.RingTheory.Polynomial.DegreeLT
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Algebra.Ring.Basic
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.Polynomial.Degree.Defs
 
 /-!
 # Pointwise convergence of polynomials of bounded degree

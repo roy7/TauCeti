@@ -18,6 +18,7 @@ import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Quotient.Weierstrass
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Charpoly
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.RingTheory.PowerBasis
 
 /-!
 # The kernel of an isogeny of formal group laws

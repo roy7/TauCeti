@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.LinearAlgebra.Basis.Basic
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.NumberTheory.ModularForms.Derivative.VectorValued
+import TauCeti.Analysis.Calculus.Deriv.Submodule
 
 /-!
 # Covariant derivatives in the actual value span

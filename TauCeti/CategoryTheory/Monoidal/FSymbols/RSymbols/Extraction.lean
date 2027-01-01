@@ -7,9 +7,10 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Hexagon
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Hexagon
 import TauCeti.LinearAlgebra.Matrix.Kronecker.BlockDiagonal
 import TauCeti.LinearAlgebra.Matrix.Module
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extraction of R-symbols

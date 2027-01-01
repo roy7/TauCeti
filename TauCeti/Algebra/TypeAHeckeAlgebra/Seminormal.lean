@@ -11,6 +11,9 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite
 public import TauCeti.Combinatorics.Young.StandardTableau.Content
 public import TauCeti.GroupTheory.Perm.Parabolic
 import TauCeti.LinearAlgebra.ExtendByZero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Seminormal representations of the type-A Hecke algebra

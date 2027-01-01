@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+public import TauCeti.Topology.VectorBundle.RestrictScalars
 
 /-!
 # Smooth complex external tensor products over real bases

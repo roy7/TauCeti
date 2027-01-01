@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Star.Unitary.Basic
-public import TauCeti.Analysis.Matrix.Cartan.Basic
+import TauCeti.Analysis.Matrix.Cartan.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Units
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MaximalCompact
 import TauCeti.Algebra.Group.Submonoid.Units
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.Exponential.Mostow
@@ -18,6 +18,11 @@ import TauCeti.Geometry.Lie.Exponential.Units.Basic
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+public import TauCeti.Analysis.Matrix.L2OpNorm
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The Cartan decomposition of a closed matrix group stable under conjugate transpose

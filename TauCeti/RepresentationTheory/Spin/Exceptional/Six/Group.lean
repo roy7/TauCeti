@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Six.SpecialLinear
-public import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Six.SpecialLinear
+import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.FieldTheory.IsSepClosed
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The six-dimensional Spin group

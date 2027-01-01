@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
-public import TauCeti.AlgebraicTopology.NotSimplyConnected
+import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
+import TauCeti.AlgebraicTopology.NotSimplyConnected
 public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Circle
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The fundamental group of the real projective line is `ℤ`

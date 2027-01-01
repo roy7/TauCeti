@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
 
 /-!
 # Checks for the complex method of the couple `(ℂ, ℂ)`

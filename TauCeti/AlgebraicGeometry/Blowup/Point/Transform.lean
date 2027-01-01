@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Blowup.Colon
-public import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 import TauCeti.AlgebraicGeometry.Blowup.AffineCharts
 import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Ideal.AffineBlowup.Transform
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.LocalRing.Length
 import TauCeti.RingTheory.RegularLocalRing.DimensionTwo
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The colength of the transform of an ideal under a point blowup

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.Module.ZMod
 public import TauCeti.Algebra.Module.ZMod.SMulCommClass
-public import TauCeti.RepresentationTheory.GroupAlgebra.TraceSplit
-public import TauCeti.RepresentationTheory.NormSplit.Basic
+import TauCeti.RepresentationTheory.GroupAlgebra.TraceSplit
+import TauCeti.RepresentationTheory.NormSplit.Basic
 import Mathlib.Algebra.Algebra.ZMod
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.Unramified.Field
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.RingTheory.Unramified.Basic
 
 /-!
 # Higman's criterion for modules over a group algebra

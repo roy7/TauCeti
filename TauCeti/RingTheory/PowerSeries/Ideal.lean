@@ -28,6 +28,8 @@ import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.QuotSMulTop
 -- Proof-only: `prime_C_iff` is the one-variable case of the multivariate statement.
 import TauCeti.RingTheory.MvPowerSeries.Dvd
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Kernels of the coefficient maps of power series

@@ -21,6 +21,7 @@ import TauCeti.RingTheory.Congruence.MvPolynomial
 import TauCeti.RingTheory.Congruence.TensorProduct
 import TauCeti.RingTheory.FiniteType.MvPolynomial
 import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.RingTheory.Congruence.Hom
 
 /-!
 # Finite presentation of algebras over semirings through congruences

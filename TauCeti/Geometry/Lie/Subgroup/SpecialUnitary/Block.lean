@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Exponential.Block
-public import TauCeti.Geometry.Lie.AutomaticSmoothness
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Analysis.Matrix.Exponential.Block
+import TauCeti.Geometry.Lie.AutomaticSmoothness
+import TauCeti.Geometry.Lie.Exponential.OneParameter
 public import TauCeti.Geometry.Lie.Subgroup.Differential
 public import TauCeti.Geometry.Lie.Subgroup.SpecialUnitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The block inclusion of special unitary Lie groups and its differential

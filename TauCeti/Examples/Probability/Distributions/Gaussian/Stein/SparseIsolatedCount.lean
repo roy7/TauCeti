@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.SparseIsolatedCount
+import TauCeti.Probability.Distributions.Gaussian.Stein.SparseIsolatedCount
 import TauCeti.Analysis.SpecialFunctions.Exp.BinomialApproximation
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
+public import TauCeti.Probability.Distributions.Gaussian.Stein.IsolatedCount
 
 /-!
 # The normal approximation of isolated vertices at `p = n ^ (-3/2)`

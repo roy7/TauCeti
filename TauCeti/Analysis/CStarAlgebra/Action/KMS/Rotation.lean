@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Action.ContinuousMap
-public import TauCeti.Analysis.CStarAlgebra.Action.KMS.ContinuousMap
+import TauCeti.Analysis.CStarAlgebra.Action.KMS.ContinuousMap
+public import TauCeti.Analysis.CStarAlgebra.Action.KMS.Basic
+import Mathlib.Analysis.CStarAlgebra.PositiveLinearFunctional
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # KMS states of the rotation of the circle

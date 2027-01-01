@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.StationaryPhase.SplitQuadratic
+import TauCeti.Analysis.Fourier.StationaryPhase.SplitQuadratic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import TauCeti.LinearAlgebra.Complex.Determinant
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Quadratic stationary phase on a complex vector space

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Holder.Comp.Basic
 public import Mathlib.Geometry.Manifold.Instances.Icc
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Geometry.Manifold.Instances.Icc
+public import TauCeti.Geometry.Manifold.ContMDiff.Holder
 
 /-!
 # The Hölder class at a boundary point

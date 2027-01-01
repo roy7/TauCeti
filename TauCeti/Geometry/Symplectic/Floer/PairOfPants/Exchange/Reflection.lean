@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Reflection
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Reflection
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Analysis.Sobolev.Conformal.Reflection
 
 /-!
 # The linearized operator at the end of the input-exchange family

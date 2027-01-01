@@ -14,6 +14,9 @@ import TauCeti.Analysis.Complex.Polynomial.LowerHalfPlane
 import TauCeti.Analysis.Convex.Cone.Orthant
 import TauCeti.Analysis.MvPolynomial.Homogeneous.Dilation
 import TauCeti.Analysis.Polynomial.RootLocation
+import TauCeti.Analysis.MvPolynomial.Complexification.Basic
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Gårding's theorem: hyperbolicity in the directions of the cone

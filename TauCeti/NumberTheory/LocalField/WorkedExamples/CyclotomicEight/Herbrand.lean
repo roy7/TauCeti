@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.CyclotomicEight.Basic
 public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Herbrand functions of `ℚ₂(ζ₈)/ℚ₂`

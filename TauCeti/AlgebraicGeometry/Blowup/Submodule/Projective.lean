@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Blowup.Submodule.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ClosedImmersion
 
 /-!
 # Projectivity of the blowup of a submodule

@@ -9,6 +9,7 @@ public import Mathlib.Dynamics.PeriodicPts.Lemmas
 public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
 import TauCeti.Algebra.AddCircle
 import TauCeti.Dynamics.PeriodicPts.Finite
+import TauCeti.Topology.Instances.AddCircle.Torus
 
 /-!
 # Periodic points of toral endomorphisms

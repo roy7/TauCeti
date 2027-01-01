@@ -5,9 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.SmoothMap
-public import TauCeti.Geometry.Manifold.ContMDiff.Sigma
+import TauCeti.Geometry.Manifold.Boundary.SmoothMap
+import TauCeti.Geometry.Manifold.ContMDiff.Sigma
 import TauCeti.Topology.Homeomorph.Sigma
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Boundary of a disjoint union

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Category.Basic
-public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Stack
+import TauCeti.CategoryTheory.Category.Basic
+import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Stack
 import Mathlib.Tactic.Abel
+public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Basic
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Map
 
 /-!
 # Objects of the stack `h¹/h⁰` as cocycles

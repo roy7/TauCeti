@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Basic
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
 
 /-!
 # Characters of the idelic roots of unity from local characters

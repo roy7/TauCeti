@@ -6,16 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.Representation.JordanDecomposition.Eigenvalue
-public import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
-public import TauCeti.NumberTheory.WeilNumber.Mixed
+import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
+import TauCeti.NumberTheory.WeilNumber.Mixed
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
 import TauCeti.LinearAlgebra.Eigenspace.Decomposition
 import TauCeti.NumberTheory.WeilNumber.Power
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight cocharacter of a mixed point

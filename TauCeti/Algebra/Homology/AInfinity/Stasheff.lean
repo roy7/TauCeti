@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-public import TauCeti.LinearAlgebra.Graded.Insertion
+import TauCeti.LinearAlgebra.Graded.Insertion
 public import TauCeti.LinearAlgebra.Graded.Shift
 
 /-!

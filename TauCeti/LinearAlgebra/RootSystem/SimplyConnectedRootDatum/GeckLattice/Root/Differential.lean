@@ -8,6 +8,7 @@ module
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.Tangent
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Tangent
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.GeckLattice.BaseChange
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Integral root differentials of the Geck carrier

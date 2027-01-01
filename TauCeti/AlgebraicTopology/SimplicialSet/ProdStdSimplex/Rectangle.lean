@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Square
-public import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Op
+import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.Op
 import TauCeti.AlgebraicTopology.SimplicialSet.Op.Faces
 import TauCeti.CategoryTheory.Monoidal.Mono
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Rectangles in simplicial sets

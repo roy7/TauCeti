@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Invariant
+import TauCeti.RingTheory.DiscreteValuationRing.Invariant
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
-public import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
 import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
 import TauCeti.RingTheory.Invariant.Finite
 import TauCeti.RingTheory.LocalRing.FixedPoints.ResidueField
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+public import Mathlib.RingTheory.Invariant.Defs
 
 /-!
 # Inertia group cardinality on discrete valuation rings

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Basis
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Basis
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Basic
+public import TauCeti.LinearAlgebra.Orientation.Basis
 
 /-!
 # Operations on signed chart coefficients

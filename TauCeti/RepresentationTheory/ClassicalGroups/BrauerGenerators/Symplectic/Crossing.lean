@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Symp
 public import TauCeti.RepresentationTheory.Symmetric.TensorAction.Sign
 -- The entrywise identities for `Matrix.J` the relations below contract with.
 import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The symplectic Brauer crossing on a tensor power

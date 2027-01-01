@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Analysis.Complex.Fuchsian.Covolume
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
 public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
 public import TauCeti.Geometry.Manifold.Instances.Quotient
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+public import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # The free-locus quotient of a Fuchsian group

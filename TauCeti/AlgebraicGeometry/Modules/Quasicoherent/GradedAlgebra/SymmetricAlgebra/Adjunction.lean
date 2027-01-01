@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.Sections
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The universal property of the graded symmetric algebra

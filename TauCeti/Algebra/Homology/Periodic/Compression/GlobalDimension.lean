@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Perfect
-public import TauCeti.Algebra.Homology.Periodic.Compression.FullyFaithful
+import TauCeti.Algebra.Homology.DerivedCategory.Perfect
+import TauCeti.Algebra.Homology.Periodic.Compression.FullyFaithful
 public import TauCeti.Algebra.Homology.Periodic.Compression.Gradable
-public import TauCeti.Algebra.Homology.Periodic.GlobalDimension
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.Algebra.Homology.Periodic.GlobalDimension
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.Algebra.Homology.DerivedCategory.ProjectiveResolution
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # The derived orbit functor in finite global dimension

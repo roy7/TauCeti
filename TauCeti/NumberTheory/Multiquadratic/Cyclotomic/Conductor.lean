@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
-public import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.Quadratic.Character
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.GaussSum
+import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
+import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.Quadratic.Character
+import TauCeti.NumberTheory.NumberField.Cyclotomic.GaussSum
 import Mathlib.RingTheory.Prime
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # The conductor of a multiquadratic field

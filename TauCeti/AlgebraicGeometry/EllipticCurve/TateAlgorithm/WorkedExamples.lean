@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.LocalIndex
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Type
 public import TauCeti.AlgebraicGeometry.EllipticCurve.WorkedExamples
 -- Proof-only: `v (Δ) < 12` implies minimal.
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
@@ -14,6 +14,11 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 import TauCeti.Data.Nat.Prime.IntCast
 -- Proof-only: `norm_num` decides primality of the small primes.
 import Mathlib.Tactic.NormNum.Prime
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Semistable
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.FieldTheory.Finite.Basic
 
 /-!
 # Worked examples: Tate's algorithm on curves over `ℚ`, one for each reduction symbol

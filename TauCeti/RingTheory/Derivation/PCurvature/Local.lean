@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.PCurvature.BaseChange
-public import TauCeti.RingTheory.Derivation.Localization
+import TauCeti.RingTheory.Derivation.PCurvature.BaseChange
+import TauCeti.RingTheory.Derivation.Localization
 import Mathlib.RingTheory.LocalProperties.Submodule
+public import TauCeti.RingTheory.Derivation.PCurvature.Basic
 
 /-!
 # Vanishing of the `p`-curvature is a local property

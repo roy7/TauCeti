@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 public import Mathlib.Topology.Compactness.LocallyCompact
-import Mathlib.Topology.OpenPartialHomeomorph.Constructions
+public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Topology.Maps.IsOpenMap
 
 /-!

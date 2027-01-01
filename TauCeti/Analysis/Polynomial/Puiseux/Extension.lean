@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Monic.OfCoeff
-public import TauCeti.Analysis.Complex.RemovableSingularity
+import TauCeti.Analysis.Polynomial.Monic.OfCoeff
+import TauCeti.Analysis.Complex.RemovableSingularity
 import Mathlib.RingTheory.Polynomial.IntegralNormalization
+public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Extending analytic polynomial root branches across a hyperplane

@@ -8,12 +8,14 @@ module
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Complexification
 public import TauCeti.LinearAlgebra.LinearPMap.Comap
-public import TauCeti.LinearAlgebra.LinearPMap.RestrictScalars
+import TauCeti.LinearAlgebra.LinearPMap.RestrictScalars
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 import TauCeti.Analysis.InnerProductSpace.ReInner
 import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Operators on a real form of a Hilbert space

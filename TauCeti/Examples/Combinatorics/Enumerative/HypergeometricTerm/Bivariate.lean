@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Combinatorics.Enumerative.HypergeometricTerm.Bivariate
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Checks for bivariate hypergeometric terms

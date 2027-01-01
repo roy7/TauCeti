@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.Ramified.Teichmuller
+import TauCeti.RingTheory.WittVector.Ramified.Teichmuller
 
 import TauCeti.RingTheory.Jacobson.Basic
+public import TauCeti.RingTheory.WittVector.Ramified.Verschiebung
 
 /-!
 # Units and the Jacobson radical of ramified Witt vectors

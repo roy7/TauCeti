@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Rescale.Basic
 public import TauCeti.RepresentationTheory.KLR.Parameters.Holonomy
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Cyclotomic quiver Hecke algebras of rescaled parameters

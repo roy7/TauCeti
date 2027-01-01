@@ -6,9 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.RepresentationTheory.KLR.CentralScalars
-public import TauCeti.RepresentationTheory.KLR.Sequence
-public import TauCeti.RingTheory.MvPolynomial.PermInvariant.FiberSubgroup
+import TauCeti.RepresentationTheory.KLR.Sequence
+import TauCeti.RingTheory.MvPolynomial.PermInvariant.FiberSubgroup
 import Mathlib.LinearAlgebra.Dimension.Constructions
+import TauCeti.RingTheory.MvPolynomial.PermInvariant.Family
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
+import TauCeti.LinearAlgebra.Basis.Semilinear
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariants of fixed-content polynomial families

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors, Jon Crall, GPT-6
 module
 
 public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 import Mathlib.Tactic.Module
+public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Unitarily invariant seminorms on rectangular linear maps

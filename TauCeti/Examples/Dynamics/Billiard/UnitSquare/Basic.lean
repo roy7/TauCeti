@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.PhaseSpace
+import TauCeti.Dynamics.Billiard.PhaseSpace
 public import TauCeti.Dynamics.Billiard.PolygonalTable.InteriorAngle
 public import TauCeti.Dynamics.Billiard.PolygonalTable.Trajectory
-public import TauCeti.Analysis.Complex.Rectangle
+import TauCeti.Analysis.Complex.Rectangle
 import TauCeti.Analysis.Complex.PlaneSeparation.Convex
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The unit square as a polygonal billiard table

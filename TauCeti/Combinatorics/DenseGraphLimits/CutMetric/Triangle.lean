@@ -5,12 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Stability
-public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Regularity
+import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Stability
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Regularity
 import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
 import TauCeti.Combinatorics.DenseGraphLimits.Kernel.Pullback
 import TauCeti.MeasureTheory.MeasurableSpace.Finpartition
 import TauCeti.MeasureTheory.OptimalTransport.Gluing
+public import TauCeti.Combinatorics.DenseGraphLimits.CutMetric.Distance
 
 /-!
 # The triangle inequality for graphon cut distance

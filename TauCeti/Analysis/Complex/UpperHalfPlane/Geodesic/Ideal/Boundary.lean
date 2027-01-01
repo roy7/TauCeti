@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
 public import TauCeti.Analysis.Complex.UpperHalfPlane.IdealBoundary
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Ideal boundaries of geodesic lines and half-planes

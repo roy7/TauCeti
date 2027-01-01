@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.DifferentialForm.SmoothPartition
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Stokes
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+import TauCeti.Geometry.Manifold.Boundary.Restriction
+public import TauCeti.Geometry.Manifold.Boundary.Integration
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Stokes' theorem on manifolds with boundary

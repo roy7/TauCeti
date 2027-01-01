@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.SuccPred.Basic
 public import Mathlib.Data.Int.Basic
-import Mathlib.Order.Interval.Set.ProjIcc
+public import Mathlib.Order.Interval.Set.ProjIcc
 import Mathlib.Order.SuccPred.Int
 
 /-!

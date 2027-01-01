@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
 
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Locally continuous cohomology in degrees one and two

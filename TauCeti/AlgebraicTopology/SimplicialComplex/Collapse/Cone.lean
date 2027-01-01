@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.FaceCount
+import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.FaceCount
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Cone
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Basic
 import Mathlib.Order.Preorder.Finite
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Link
 
 /-!
 # A finite cone collapses to its apex

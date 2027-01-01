@@ -6,11 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Affine
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Subscheme
-public import TauCeti.AlgebraicGeometry.IdealSheaf.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Subscheme
+import TauCeti.AlgebraicGeometry.IdealSheaf.EulerCharacteristic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
 import TauCeti.AlgebraicGeometry.Modules.AffineRestriction
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cokernel
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The conductor ideal as a direct image

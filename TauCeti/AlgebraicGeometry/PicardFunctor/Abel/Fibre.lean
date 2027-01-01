@@ -6,7 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Basic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
 
 /-!
 # Cartier image ideals and fibres of the Abel map

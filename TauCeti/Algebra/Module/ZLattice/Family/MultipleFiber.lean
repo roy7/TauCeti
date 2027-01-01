@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Map
 public import TauCeti.Algebra.Module.ZLattice.Family.CyclicQuotient
-public import TauCeti.Algebra.Module.ZLattice.Family.RotatedDisc
+import TauCeti.Algebra.Module.ZLattice.Family.RotatedDisc
 public import TauCeti.Algebra.Module.ZLattice.Family.Stabilizer
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+import TauCeti.Algebra.Module.ZLattice.Family.Topology
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # The multiple fibre of a cyclic quotient of a family of tori

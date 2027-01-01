@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.Inside
-public import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.MeasureTheory.Measure.OpenPos
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.MeasureTheory.Measure.OpenPos
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # From almost-everywhere disk equality to a circular Jordan curve

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Cubic.TripleRoot
+import TauCeti.Algebra.Polynomial.Cubic.TripleRoot
 public import Mathlib.Algebra.CubicDiscriminant
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Repeated roots of monic cubics over perfect fields

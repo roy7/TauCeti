@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.L2.Pi
-public import TauCeti.Analysis.SpecialFunctions.Laguerre.HilbertBasis
+import TauCeti.Analysis.InnerProductSpace.L2.Pi
+import TauCeti.Analysis.SpecialFunctions.Laguerre.HilbertBasis
+public import TauCeti.Analysis.SpecialFunctions.Laguerre.Measure
+public import TauCeti.RingTheory.Polynomial.Laguerre.Basic
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.MeasureTheory.Function.L2Space
 
 /-!
 # Multi-index Laguerre bases

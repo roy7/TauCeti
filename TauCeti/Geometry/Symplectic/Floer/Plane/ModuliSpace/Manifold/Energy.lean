@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
 public import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Manifold.Basic
 import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.CapClass
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Plane.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of Floer planes at capped orbits

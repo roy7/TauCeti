@@ -9,6 +9,13 @@ public import TauCeti.InformationTheory.Coding.Additive.Equivalence
 public import TauCeti.InformationTheory.Coding.Binary.Golay.Basic
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Data.ZMod.Two
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Sextets of the extended binary Golay code

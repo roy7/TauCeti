@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Forget
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Cat
 import TauCeti.CategoryTheory.Bicategory.Adjunction.Cat
 import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Adjunctions of pseudo double categories

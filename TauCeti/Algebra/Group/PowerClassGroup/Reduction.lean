@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Group.PowerClassGroup.Basic
 public import TauCeti.GroupTheory.QuotientGroup.Map
 import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Algebra.Group.PowMonoidHom
 
 /-!
 # Changing the exponent of power classes

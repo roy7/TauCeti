@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.FundamentalGroupAction
-public import TauCeti.CategoryTheory.Action.Tannaka
+import TauCeti.CategoryTheory.Action.Tannaka
 
 /-!
 # The fundamental group is the automorphism group of the fibre functor

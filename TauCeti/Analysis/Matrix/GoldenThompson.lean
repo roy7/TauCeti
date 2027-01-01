@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.LiebConcavity
+import TauCeti.Analysis.Matrix.LiebConcavity
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.Matrix.Exponential.Trace
+import TauCeti.Analysis.Matrix.Exponential.Log
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Golden–Thompson inequality

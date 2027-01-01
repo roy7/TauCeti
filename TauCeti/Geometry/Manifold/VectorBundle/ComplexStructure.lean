@@ -8,14 +8,17 @@ module
 public import TauCeti.Topology.VectorBundle.Complex.Structure
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import Mathlib.Geometry.Manifold.Diffeomorph
 import Mathlib.Geometry.Manifold.Notation
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smoothness of the complex bundle of a complex structure

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.SeparableClosure
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Basic
 import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Decomposition and inertia groups via the local completion

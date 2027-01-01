@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
+import TauCeti.MeasureTheory.Measure.ResolventTransform.Basic
 public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 public import Mathlib.MeasureTheory.Measure.Tight
 import TauCeti.MeasureTheory.Measure.ResolventTransform.Atoms
@@ -17,6 +17,7 @@ import Mathlib.MeasureTheory.Measure.TightNormed
 import Mathlib.Topology.MetricSpace.Equicontinuity
 import Mathlib.Topology.Metrizable.Basic
 import Mathlib.Tactic.Positivity
+public import Mathlib.MeasureTheory.Measure.ResolventTransform
 
 /-!
 # Weak convergence and the resolvent transform

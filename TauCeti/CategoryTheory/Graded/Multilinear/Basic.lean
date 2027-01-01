@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Graded.Basic
-public import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
+public import TauCeti.LinearAlgebra.Graded.Multilinear
 
 /-!
 # Multilinear operations on composable graded morphisms

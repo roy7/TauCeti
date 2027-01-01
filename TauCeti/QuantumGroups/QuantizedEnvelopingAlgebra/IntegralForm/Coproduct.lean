@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.Coproduct
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.ToralBinomial.Coproduct
 public import TauCeti.Algebra.HopfAlgebra.Form
 
 /-!

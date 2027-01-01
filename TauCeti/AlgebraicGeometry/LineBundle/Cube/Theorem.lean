@@ -29,6 +29,11 @@ import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Scheme.Basic
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over.Slice
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The theorem of the cube over a field

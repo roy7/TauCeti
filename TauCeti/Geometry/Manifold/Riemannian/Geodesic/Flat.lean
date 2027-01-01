@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
-public import TauCeti.Topology.Covering.ClosedLift
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Euclidean
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
+import TauCeti.Topology.Covering.ClosedLift
 import Mathlib.Analysis.Convex.Contractible
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import Mathlib.Topology.Covering.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # Closed geodesics of manifolds covered by a Euclidean space

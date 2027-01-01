@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Instances.ENNReal.Lemmas
 public import TauCeti.Topology.MetricSpace.Hyperbolic.Boundary.Basic
 import Mathlib.Topology.Algebra.Order.LiminfLimsup
+import TauCeti.Topology.MetricSpace.GromovProduct
 
 /-!
 # The Gromov bordification and the extended Gromov product

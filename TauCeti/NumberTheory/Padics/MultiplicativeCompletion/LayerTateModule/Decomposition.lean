@@ -5,12 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Decomposition
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Decomposition
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.LayerTateModule.Basic
 import Mathlib.RingTheory.Noetherian.Basic
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
-import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
 import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.LayerTateModule.Cohomology
+public import TauCeti.NumberTheory.LocalField.TameFrameModule.Basic
+public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
+public import TauCeti.Algebra.Module.Presentation.Basic
+import Mathlib.NumberTheory.Padics.LocalField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # The integral decomposition of a Tate module of a local field layer

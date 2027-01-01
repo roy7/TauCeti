@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.ZModFourLift
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.ZModFourLift
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Equiv
 import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Rank.Parity
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.ElementaryAbelian
 import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicInt
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
 
 /-!
 # `ℤ/2` is the unique Demushkin group of rank one

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Smooth.Presentation
+import TauCeti.Algebra.Category.ModuleCat.Smooth.Presentation
 public import TauCeti.Algebra.Lie.Current.LeftIdeal
 
 /-!

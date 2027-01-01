@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-public import TauCeti.Analysis.InnerProductSpace.FoldedComplex
+import TauCeti.Analysis.InnerProductSpace.FoldedComplex
 public import TauCeti.Analysis.Pseudodifferential.Elliptic
+public import TauCeti.Analysis.InnerProductSpace.HodgeLaplacian
+import TauCeti.Analysis.Normed.Operator.Banach
 
 /-!
 # Laplacians of complexes of homogeneous symbols

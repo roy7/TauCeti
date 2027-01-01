@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.Tau
-public import TauCeti.KnotTheory.Grid.TorusLink.Homology
+import TauCeti.KnotTheory.Grid.TorusLink.Homology
+public import TauCeti.KnotTheory.Grid.TorusLink.Basic
 
 /-!
 # The invariant `τ` of the torus knot grids

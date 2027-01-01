@@ -9,6 +9,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import TauCeti.FieldTheory.Galois.IsProfiniteGaloisGroup
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Henselian local field data

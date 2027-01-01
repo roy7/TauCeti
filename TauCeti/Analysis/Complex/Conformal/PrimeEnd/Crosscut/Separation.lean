@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.Basic
+import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.Basic
 public import TauCeti.Topology.Path.Separation
 import TauCeti.Analysis.Complex.Conformal.PrimeEnd.Crosscut.Chord
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Convex.PathConnected
 
 /-!
 # The sides of a crosscut

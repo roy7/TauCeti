@@ -14,6 +14,7 @@ import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.Multiquadratic.Cyclotomic.FundamentalDiscriminant
 import TauCeti.RepresentationTheory.Irreducible.CyclicRestriction
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Basic
 
 /-!
 # Cyclotomic and quadratic irreducibility tests

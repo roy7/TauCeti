@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The dot action on sums of positive roots

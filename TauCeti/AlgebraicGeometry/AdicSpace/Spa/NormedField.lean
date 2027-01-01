@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Basic
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.Pair.Normed
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.Pair.Normed
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import TauCeti.RingTheory.Valuation.Continuous.Valued
+public import TauCeti.RingTheory.Huber.Pair
+public import Mathlib.Topology.Algebra.Valued.NormedValued
 
 /-!
 # The adic spectrum of a normed field

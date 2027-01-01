@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FormallySmooth
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FormallySmooth
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
+public import Mathlib.RingTheory.RingHom.Smooth
 
 /-!
 # The Lie differential of a formally smooth or formally étale morphism

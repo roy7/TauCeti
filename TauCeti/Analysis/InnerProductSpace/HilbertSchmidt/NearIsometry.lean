@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Isometry
-public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Pythagoras
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Isometry
+import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Pythagoras
+public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Near isometries and the Hilbert–Schmidt defect

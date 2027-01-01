@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.MvPolynomial.GaussFiltration
 import Mathlib.Algebra.CharP.Frobenius
 import Mathlib.Algebra.MvPolynomial.Supported
 import Mathlib.RingTheory.Ideal.Quotient.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Filtration of conjugated Frobenius factors

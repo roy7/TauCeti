@@ -8,14 +8,15 @@ module
 public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
 public import TauCeti.Algebra.Group.Subgroup.Map
 public import TauCeti.Algebra.GroupAction.PermutationRepresentation
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Coset.Basic
 public import TauCeti.GroupTheory.GroupAction.Transitive
-public import TauCeti.GroupTheory.Index.Map
-public import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.GroupTheory.Index.Map
+import TauCeti.GroupTheory.QuotientGroup.Basic
 import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.GroupTheory.QuotientGroup.Congr
 import TauCeti.GroupTheory.Schreier
+public import Mathlib.GroupTheory.GroupAction.SubMulAction
 
 /-!
 # Permutation representations on coset spaces

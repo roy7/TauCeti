@@ -10,6 +10,10 @@ public import Mathlib.CategoryTheory.Comma.Arrow
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Basic
 import TauCeti.Algebra.Homology.Embedding.HomotopyEquiv
 import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Homotopy
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy fibres of maps of chain complexes

@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Matrix.Basic
 public import TauCeti.RingTheory.Nilpotent.Log
 public import Mathlib.RingTheory.Bialgebra.Primitive
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Logarithms of coefficient matrices over cocommutative bialgebras

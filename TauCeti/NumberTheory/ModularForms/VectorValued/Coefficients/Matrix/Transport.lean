@@ -5,9 +5,10 @@ Authors: Jin-Cheng Guu
 -/
 module
 public import TauCeti.NumberTheory.ModularForms.VectorValued.Coefficients.LiftTransport
-public import TauCeti.Algebra.BigOperators.GroupWithZero.Action
+import TauCeti.Algebra.BigOperators.GroupWithZero.Action
 public import Mathlib.Data.Matrix.Mul
 public import Mathlib.Topology.Algebra.InfiniteSum.Ring
+import Mathlib.Analysis.Complex.Trigonometric
 /-!
 # Matrix action on full vector expansions
 

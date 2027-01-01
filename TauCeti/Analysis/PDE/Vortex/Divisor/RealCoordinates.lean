@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Vortex.Divisor.Normalized
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.RealChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normalized plane vortices in real Sobolev coordinates

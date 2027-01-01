@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Specialization
 
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The base change of the toral part of the integral form

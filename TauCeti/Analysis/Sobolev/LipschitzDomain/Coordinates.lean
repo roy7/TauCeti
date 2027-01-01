@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
-public import TauCeti.Analysis.InnerProductSpace.Euclidean.LastCoordinate
+import TauCeti.Analysis.InnerProductSpace.Euclidean.LastCoordinate
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Lipschitz domains in rigid coordinates

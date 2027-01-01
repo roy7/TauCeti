@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Topology
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring.Basic
 
 /-!
 # Dividing the common factors of a numerical type

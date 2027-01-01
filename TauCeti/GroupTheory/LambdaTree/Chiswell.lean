@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Order.Hom.GroupNorm
 public import TauCeti.GroupTheory.LambdaTree.Action
 public import TauCeti.GroupTheory.LambdaTree.SpannedTree
+import TauCeti.GroupTheory.LambdaTree.GromovProduct
 
 /-!
 # Chiswell's tree of a Lyndon length function

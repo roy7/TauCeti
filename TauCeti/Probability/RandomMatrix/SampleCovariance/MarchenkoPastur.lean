@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MarchenkoPastur.Stability
-public import TauCeti.Probability.Moments.HansonWright
-public import TauCeti.Probability.RandomMatrix.SampleCovariance.ZeroMass
+import TauCeti.Probability.Distributions.MarchenkoPastur.Stability
+import TauCeti.Probability.Moments.HansonWright
+import TauCeti.Probability.RandomMatrix.SampleCovariance.ZeroMass
 import TauCeti.Analysis.Matrix.SampleCovariance.SelfConsistency
 import TauCeti.Analysis.Matrix.SpectralMeasure.Scaling
 import TauCeti.Probability.Independence.InfinitePi
@@ -16,6 +16,13 @@ import TauCeti.Probability.RandomMatrix.SampleCovariance.PopulationCovariance.Li
 import TauCeti.Probability.RandomMatrix.SampleCovariance.ExpectedSpectralMeasure
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Probability.ProductMeasure
+public import TauCeti.Probability.Distributions.MarchenkoPastur.Basic
+import TauCeti.Probability.Moments.SubGaussian.ExponentialMoments
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import TauCeti.Analysis.Matrix.L2OpNorm
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The Marchenko–Pastur law

@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Irreducible
-public import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses.SimpleModule
+import TauCeti.RepresentationTheory.GroupAlgebra.PRegularClasses.SimpleModule
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.OfModule
+public import TauCeti.GroupTheory.OrderOfElement.PPart.Section
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+public import Mathlib.RepresentationTheory.FDRep
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The irreducible representations of a finite group and the `p`-regular classes

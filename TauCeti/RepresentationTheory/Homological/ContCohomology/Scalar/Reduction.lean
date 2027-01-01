@@ -7,8 +7,8 @@ module
 
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.OpenQuotient
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopHomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.OpenQuotient
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TopHomologySequence
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RepresentationTheory.Homological.ContCohomology.LowDegree
 import Mathlib.RingTheory.Flat.Localization
@@ -19,6 +19,8 @@ import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RepresentationTheory.BaseChange.Noetherian
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Averaging
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RepresentationTheory.Continuous.TopRep.QuotSMulTop
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExactCochains.Basic
 
 /-!
 # Orders of the cohomology of a representation modulo a scalar

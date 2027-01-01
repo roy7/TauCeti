@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
 public import TauCeti.Combinatorics.ButcherTree.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-!
 # Elementary differentials

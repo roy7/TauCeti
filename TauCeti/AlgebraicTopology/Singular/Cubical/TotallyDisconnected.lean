@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.Connected.PathConnected
 public import Mathlib.Topology.Connected.TotallyDisconnected
 public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
+import TauCeti.AlgebraicTopology.Singular.Cubical.Normalized
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Normalized cubical chains of a totally disconnected space

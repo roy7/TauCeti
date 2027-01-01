@@ -6,7 +6,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Infinitesimal.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Derivation.Module
+import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Derivation.Module
+public import TauCeti.AlgebraicGeometry.Morphisms.FormallySmooth.Lift.Torsor
 
 /-!
 # Derivations and first-order points of a group scheme

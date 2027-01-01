@@ -10,6 +10,7 @@ public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Basic
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 import TauCeti.CategoryTheory.Preadditive.Radical.Minimal
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Projective covers of functors

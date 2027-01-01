@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Sign
+import TauCeti.MeasureTheory.Function.Sign
 public import TauCeti.Probability.Distributions.Stable.PDF
 
 /-!

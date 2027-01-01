@@ -6,7 +6,9 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Algebra.Polynomial.Thom.Basic
-public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Roots
+import TauCeti.Geometry.RealAlgebraic.SignDetermination.Roots
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Moments
+public import TauCeti.Geometry.RealAlgebraic.SignDetermination.Defs
 
 /-! # Recovering Thom encodings from sign sums
 

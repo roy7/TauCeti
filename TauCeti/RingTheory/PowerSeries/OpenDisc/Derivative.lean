@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Derivative
+import TauCeti.RingTheory.PowerSeries.Derivative
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Rescale
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
 
 /-!
 # Hasse derivatives, ordinary derivatives, and the chain rule on open discs

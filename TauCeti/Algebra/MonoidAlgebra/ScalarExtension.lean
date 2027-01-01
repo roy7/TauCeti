@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Basic
-public import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.Algebra.MonoidAlgebra.Basis
 public import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 
 /-!

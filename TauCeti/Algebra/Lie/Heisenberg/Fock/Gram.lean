@@ -5,9 +5,9 @@ Authors: jcguu95
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 public import TauCeti.Algebra.Lie.Heisenberg.Fock.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # The intrinsic quadratic Fock state of a Gram form

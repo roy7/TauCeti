@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.DividedPowers.RatAlgebra
-public import TauCeti.Algebra.Ring.Commutator
+import TauCeti.Algebra.Ring.Commutator
 import TauCeti.Data.Nat.Choose.Cast
 import Mathlib.Tactic.FieldSimp
+public import Mathlib.Algebra.Module.Rat
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Divided powers in associative algebras

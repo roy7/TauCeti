@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Basic
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Basic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The parabolic maximum principle on `e^{-t} sin x`, on `u = t` and on `t sin x`

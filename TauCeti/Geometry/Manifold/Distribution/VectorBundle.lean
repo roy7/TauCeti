@@ -16,6 +16,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Subbundle.Section
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
 
 /-!
 # Distributions as vector bundles

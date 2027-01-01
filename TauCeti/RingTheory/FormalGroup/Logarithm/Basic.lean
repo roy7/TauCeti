@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.FormalGroup.Basic
 public import Mathlib.RingTheory.PowerSeries.Inverse
 public import Mathlib.RingTheory.PowerSeries.Log
-public import TauCeti.RingTheory.MvPowerSeries.Derivative
+import TauCeti.RingTheory.MvPowerSeries.Derivative
 public import TauCeti.RingTheory.FormalGroup.Hom.Basic
 public import TauCeti.RingTheory.PowerSeries.MahlerDerivation
 
@@ -16,6 +16,9 @@ import Mathlib.RingTheory.PowerSeries.WellKnown
 import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.Primitive
 import TauCeti.RingTheory.PowerSeries.Subst.Inv
+import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.MvPowerSeries.Equiv
+import TauCeti.RingTheory.MvPowerSeries.Substitution
 
 /-!
 # The invariant differential and the logarithm of a formal group law

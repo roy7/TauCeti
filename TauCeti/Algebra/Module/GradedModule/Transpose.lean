@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Dual.Pairing
+import TauCeti.Algebra.Module.GradedModule.Dual.Pairing
 public import TauCeti.Algebra.Module.GradedModule.Finsupp
 import TauCeti.LinearAlgebra.Finsupp.LSum
+public import TauCeti.Algebra.Module.GradedModule.Homology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded homology of complexes with transposed matrices

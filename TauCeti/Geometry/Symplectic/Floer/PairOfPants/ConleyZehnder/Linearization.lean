@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Cap
+import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Cap
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Linearization.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.UnitaryFrame.Orbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.UnitaryFrame.Orbit
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OrbitFrame
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of the linearized Floer operator along a pair of pants in a symplectic manifold

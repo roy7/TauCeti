@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Piece
+import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Piece
 public import TauCeti.Probability.Martingale.Difference.Finite
 public import TauCeti.Probability.Martingale.OnCover
 import TauCeti.MeasureTheory.Measure.Trim
+public import TauCeti.MeasureTheory.Function.Lp.HaarBasis.Line.Basic
 
 /-!
 # Martingales of averages on shifted dyadic grids

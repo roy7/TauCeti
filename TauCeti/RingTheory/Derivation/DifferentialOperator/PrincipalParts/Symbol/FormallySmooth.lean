@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.SymmetricPower.Algebra
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.RingTheory.Derivation.FormallySmooth
 import TauCeti.RingTheory.Ideal.Operations.FinsetProd
+import TauCeti.RingTheory.Kaehler.MultilinearLift
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 
 /-!
 # Symbols of differential operators over formally smooth algebras

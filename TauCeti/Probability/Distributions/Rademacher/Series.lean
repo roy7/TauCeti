@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Rademacher.Realization
+import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Analysis.Normed.Module.RademacherSum.Contraction
 import Mathlib.Topology.Order.MonotoneConvergence
+import TauCeti.Probability.RandomSums.Realization
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+public import TauCeti.Analysis.Normed.Module.RademacherSum.Moment
 
 /-!
 # Norms of Rademacher series

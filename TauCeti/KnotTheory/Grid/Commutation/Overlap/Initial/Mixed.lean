@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.Grid.Commutation.Overlap.Initial.Sum
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Commutation.Overlap.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The mixed partners of common-initial-side overlaps

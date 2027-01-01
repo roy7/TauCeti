@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.GradedDimension.Series
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.Algebra.Module.GradedModule.Basis
 import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.GradedAlgebra.HilbertSeries
 import TauCeti.RingTheory.HahnSeries.Geometric
 import Mathlib.Data.Fintype.Order
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Laurent-series dimension of weighted polynomials

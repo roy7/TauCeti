@@ -5,15 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.OrbitSpace
-public import TauCeti.Geometry.Lie.Adjoint.Representation.OrbitSpace
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.AdjointOrbit
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.OrbitSpace
+import TauCeti.Geometry.Lie.Adjoint.Representation.OrbitSpace
+import TauCeti.Geometry.Lie.Subgroup.Weyl.AdjointOrbit
 public import TauCeti.RepresentationTheory.InvariantForm
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
 import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.Topology.Algebra.Module.ModuleTopology
 import TauCeti.Topology.Homeomorph.Quotient
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+public import TauCeti.RepresentationTheory.OrbitSpace
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+public import TauCeti.Geometry.Lie.Subgroup.Torus
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The adjoint and coadjoint orbit spaces of a compact Lie group

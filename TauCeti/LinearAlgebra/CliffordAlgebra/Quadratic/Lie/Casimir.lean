@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
 
 import TauCeti.LinearAlgebra.CliffordAlgebra.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Coordinates
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Casimir element in the Clifford algebra of the Killing form

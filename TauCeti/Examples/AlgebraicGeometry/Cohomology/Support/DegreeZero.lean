@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Support.Integral
+import TauCeti.AlgebraicGeometry.Cohomology.Support.Integral
+public import TauCeti.AlgebraicGeometry.Cohomology.Support
+public import TauCeti.AlgebraicGeometry.Modules.Unit
 
 /-!
 # Example: `H⁰_Z(𝔸¹, 𝒪) = 0` for `Z = {0}`

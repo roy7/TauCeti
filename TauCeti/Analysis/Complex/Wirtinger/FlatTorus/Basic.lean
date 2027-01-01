@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.MeasureTheory.Integral.Prod
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.NumberTheory.Real.Irrational
+import TauCeti.NumberTheory.Real.Irrational
 import Mathlib.Algebra.Order.Round
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
@@ -21,6 +21,7 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Integral.Rectangle
+public import Mathlib.NumberTheory.Real.Irrational
 
 /-!
 # The Cauchy–Riemann operator on a flat line bundle over a torus

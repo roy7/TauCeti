@@ -9,6 +9,32 @@ public import TauCeti.Analysis.PDE.Incompressible.CircularFlow
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.PDE.Incompressible.CauchyFormula
+public import TauCeti.Dynamics.Flow.Interval
+public import Mathlib.Geometry.Euclidean.Angle.Oriented.Rotation
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import TauCeti.Analysis.ODE.Gronwall.Forcing
+import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Trace
+import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.Normed.Module.Ball.Action
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+import TauCeti.Topology.Algebra.Support
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.LinearAlgebra.UnitaryGroup
+import TauCeti.LinearAlgebra.CrossProduct
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.LinearAlgebra.Matrix.Module
+import TauCeti.Data.Matrix.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Checks: rigid rotation of the plane

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.NormTrace.BaseChange
 public import TauCeti.RingTheory.TensorProduct.BaseChange.Algebra
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # The relative norm of a base-changed algebra tower on pure tensors

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Calculus.TangentCone.Chart
+import TauCeti.Analysis.Calculus.TangentCone.Chart
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Analysis.Normed.Operator.LowerBound
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Calculus.TangentCone.Defs
 
 /-!
 # Transverse discs in a flattened set

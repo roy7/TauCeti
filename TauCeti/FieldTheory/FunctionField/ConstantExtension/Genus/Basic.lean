@@ -6,10 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Algebraic
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Conorm
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.RiemannRoch
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Conorm
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.RiemannRoch
 public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
+public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Existence
+public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basic
+import TauCeti.RingTheory.Algebraic.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The genus under a constant field extension

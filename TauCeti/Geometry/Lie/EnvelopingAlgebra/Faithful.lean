@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Basic
 public import TauCeti.Geometry.Lie.EnvelopingAlgebra.Basic
-public import TauCeti.Geometry.Lie.Exponential.LocalInverse
+import TauCeti.Geometry.Lie.Exponential.LocalInverse
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Polarization
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # The enveloping algebra of a Lie group acts faithfully on smooth functions

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.FlatBoundary.HalfBall
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.FlatBoundary.HalfBall
 import TauCeti.Analysis.Calculus.FDeriv.ConstantDirection
 import TauCeti.Analysis.Calculus.GraphFlattening.Direction
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
@@ -19,6 +19,14 @@ import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.VariableCoefficient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Topology.MetricSpace.Holder
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # Schauder estimates near a curved boundary

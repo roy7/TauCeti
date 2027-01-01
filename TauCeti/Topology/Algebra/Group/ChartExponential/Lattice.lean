@@ -12,6 +12,8 @@ import TauCeti.Analysis.Normed.Module.FiniteDimension.LocallyCompact
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Topology.Algebra.Module.CompactQuotient
+import TauCeti.Topology.Algebra.Group.Separation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel and the image of the exponential of a compact group with one chart

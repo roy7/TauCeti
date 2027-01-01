@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Measurability
+import TauCeti.Analysis.PDE.EnergyForm.Measurability
 public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import TauCeti.Analysis.PDE.EnergyForm.Basic
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
 
 /-!
 # Integrability of pointwise PDE energy densities

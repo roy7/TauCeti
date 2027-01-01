@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
-public import TauCeti.Analysis.Normed.Lp.C0Ideal
+import TauCeti.Analysis.Normed.Lp.C0Ideal
 
 /-!
 # Norms in the quotient of a bounded product of C⋆-algebras by its `c₀` ideal

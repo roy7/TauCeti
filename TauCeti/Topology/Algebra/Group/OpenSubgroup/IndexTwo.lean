@@ -7,7 +7,13 @@ module
 
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.GroupTheory.Index.Two
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.Monoid.Defs
+public import Mathlib.Topology.Constructions
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The character of an open subgroup of index two is continuous

@@ -10,6 +10,9 @@ import TauCeti.Algebra.Homology.DerivedCategory.IdempotentComplete
 import TauCeti.Algebra.Homology.ModuleCat.Perfect.Retract
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
 import TauCeti.CategoryTheory.Retract.Basic
+import Mathlib.Algebra.Category.ModuleCat.AB
+import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import Mathlib.CategoryTheory.Idempotents.Basic
 
 /-!
 # Perfect objects on a scheme form a thick, idempotent-complete subcategory

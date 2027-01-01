@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.SingleOracle.Primrec
-public import TauCeti.Computability.RecursiveIn
+import TauCeti.Computability.RecursiveIn
 import TauCeti.Computability.Primrec.List
 
 /-!

@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.LogarithmicSeries.Basic
-public import TauCeti.Probability.Cdf
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
 
 /-!
 # Cumulative probabilities of logarithmic-series laws

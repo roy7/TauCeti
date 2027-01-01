@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Costandard
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Costandard
 import TauCeti.CategoryTheory.Abelian.SimpleDetection
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Support
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Comparing standard and costandard supports

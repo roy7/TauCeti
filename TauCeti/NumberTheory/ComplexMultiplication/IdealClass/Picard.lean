@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Period
+import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Period
 public import TauCeti.NumberTheory.ComplexMultiplication.HomothetyClass
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Elliptic invariants of invertible ideal classes

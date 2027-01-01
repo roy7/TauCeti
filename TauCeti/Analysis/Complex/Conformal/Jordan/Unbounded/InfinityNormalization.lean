@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded.BoundaryPrevertex
+import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded.BoundaryPrevertex
 
 import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded.LocalBoundary
 import TauCeti.Analysis.Complex.Conformal.Reflection.Infinity
 import TauCeti.Analysis.Complex.UpperHalfPlane.Holomorphic
+import TauCeti.Analysis.Complex.Conformal.Jordan.Unbounded.LocallyConnectedBoundary
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
+public import TauCeti.Topology.ClusterSet
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.LogDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Sending the point at infinity of the half-plane to a finite boundary point

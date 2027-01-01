@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.Matrix.Frobenius
 public import Mathlib.Analysis.Normed.Group.Submodule
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Matrix.SelfAdjoint
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Trace representation of Hermitian matrix functionals

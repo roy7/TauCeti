@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Positive
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Basic
 
 /-!
 # The height of the highest root of type `G₂`

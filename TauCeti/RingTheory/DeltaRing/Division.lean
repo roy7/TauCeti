@@ -12,6 +12,12 @@ import TauCeti.RingTheory.DeltaRing.Completion
 import TauCeti.RingTheory.DeltaRing.Localization
 import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.MvPolynomial.RestrictSupport
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Dividing by a distinguished element in a `δ`-ring

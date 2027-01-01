@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Basic
 public import Mathlib.Algebra.Category.Grp.EpiMono
+import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree-zero relative Picard fppf sheaf

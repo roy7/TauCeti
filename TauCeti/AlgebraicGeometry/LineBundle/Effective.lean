@@ -5,13 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effectivity
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 public import TauCeti.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Basic
 import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.CartierDivisor.WeilComparison
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Effective representatives of line bundles

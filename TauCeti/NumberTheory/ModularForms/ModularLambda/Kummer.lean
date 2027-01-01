@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Binomial.Integrality
 import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import TauCeti.Combinatorics.Enumerative.Pentagonal.PowerSeries
 
 /-!
 # The normalized Kummer coordinate of the modular lambda function

@@ -5,10 +5,11 @@ Authors: jcguu95
 -/
 -- Prepared by jcguu95@gmail.com, aided by Muse Spark, Codex, Claude.
 module
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.Module.Submodule.Map
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Module.Submodule.Map
 public import TauCeti.Algebra.Vertex.Graded
 public import TauCeti.Algebra.Vertex.Transport
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-! # Transport of every graded vertex mode
 

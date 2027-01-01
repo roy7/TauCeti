@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.AveragedTaylor
+import TauCeti.Analysis.Sobolev.Wkp.AveragedTaylor
 public import TauCeti.MeasureTheory.Integral.RieszPotential.Bounded
 import TauCeti.Analysis.Calculus.BumpFunction.Normed
 import TauCeti.Analysis.Sobolev.PolynomialApproximation.Remainder
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.ContinuousRepresentative.Basic
+public import TauCeti.Analysis.Sobolev.PolynomialApproximation.AveragedTaylor
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Continuous representatives of `W^{k,p}` functions on domains star-shaped with respect to a ball

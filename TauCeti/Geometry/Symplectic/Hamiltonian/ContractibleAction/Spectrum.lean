@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
 import TauCeti.Geometry.Manifold.Sard.Basic
 import TauCeti.Topology.Order.IntermediateValue
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The contractible action spectrum

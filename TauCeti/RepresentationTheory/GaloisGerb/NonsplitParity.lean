@@ -11,6 +11,12 @@ public import Mathlib.LinearAlgebra.Complex.Module
 import TauCeti.GroupTheory.GroupExtension.Real
 import TauCeti.RepresentationTheory.GaloisGerb.Parity
 import TauCeti.RepresentationTheory.GaloisGerb.Pure
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Odd weights of nonsplit real gerbs

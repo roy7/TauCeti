@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Comodule
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Comodule
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SplitExtension.Basic
 
 /-!
 # The projection of a split extension to the finite group

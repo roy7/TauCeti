@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.MatrixQuotient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-!
 # Coefficients along the centre of a radical, and translations at a set of finite places

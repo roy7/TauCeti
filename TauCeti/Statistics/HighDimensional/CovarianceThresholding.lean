@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.SampleCovariance.EntrywiseConcentration
+import TauCeti.Probability.RandomMatrix.SampleCovariance.EntrywiseConcentration
 public import TauCeti.Analysis.Matrix.HardThreshold
+public import TauCeti.Analysis.Matrix.SampleSecondMoment
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # Hard-thresholded covariance estimation

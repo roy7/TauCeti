@@ -13,6 +13,7 @@ import Mathlib.Algebra.Order.Field.Subfield
 import Mathlib.NumberTheory.Real.Irrational
 import TauCeti.Analysis.BoxIntegral.Partition.Additive
 import TauCeti.Combinatorics.Tiling.Rectangle.Grid.Basic
+public import Mathlib.Data.Rat.Cast.CharZero
 
 /-!
 # Commensurable tiles and Dehn's theorem on squared rectangles

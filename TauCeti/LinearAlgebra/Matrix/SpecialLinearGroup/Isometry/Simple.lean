@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Iwasawa
+import TauCeti.GroupTheory.GroupAction.Iwasawa
 public import TauCeti.GroupTheory.Quasisimple
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Perfect
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Perfect
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Primitive
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Iwasawa
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.IsotropicPoints
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
 
 /-!
 # Simplicity of projective special unitary groups

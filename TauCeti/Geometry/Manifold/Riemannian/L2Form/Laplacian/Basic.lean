@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.HilbertComplex.Laplacian
 public import TauCeti.Geometry.Manifold.Riemannian.L2Form.HodgeDecomposition
 
 import TauCeti.LinearAlgebra.LinearPMap.Basic
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # The Hodge Laplacian on `L²` forms

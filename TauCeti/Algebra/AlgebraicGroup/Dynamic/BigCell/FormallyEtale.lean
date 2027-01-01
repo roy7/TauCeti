@@ -11,6 +11,12 @@ import TauCeti.RingTheory.Etale.Lifting
 import TauCeti.RingTheory.Ideal.Extended
 import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.RingHom.Etale
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Opposite
+public import Mathlib.RingTheory.Etale.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Multiplication on the dynamic big cell is formally étale

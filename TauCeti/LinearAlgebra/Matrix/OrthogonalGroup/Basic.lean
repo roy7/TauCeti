@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # Scalar, diagonal and determinant facts for orthogonal matrices

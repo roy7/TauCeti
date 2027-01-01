@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.HomotopyCategory
-public import TauCeti.Algebra.Homology.Bifunctor.Associator
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.Bifunctor.Associator
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
 public import TauCeti.Algebra.Homology.Bifunctor.Unitor
+public import Mathlib.Algebra.Homology.BifunctorHomotopy
+import TauCeti.Algebra.Homology.Bifunctor.Basic
+public import Mathlib.Algebra.Homology.BifunctorAssociator
 
 /-!
 # Bifunctors on homotopy categories

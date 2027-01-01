@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.EllipticDivisibilitySequence.ComplAux
-public import TauCeti.NumberTheory.EllipticDivisibilitySequence.Complement
-public import TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.NormEDS
-public import TauCeti.NumberTheory.EllipticDivisibilitySequence.Six
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Complement
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.NormEDS
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Six
+public import TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.Basic
+import TauCeti.NumberTheory.EllipticDivisibilitySequence.Universal
 
 /-!
 # The reduced invariant of a normalised EDS

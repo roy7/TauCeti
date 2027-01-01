@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.Basic
-public import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+public import TauCeti.Geometry.Lie.Exponential.Units.Basic
 
 /-!
 # Compatibility between abstract and Banach-algebra exponentials

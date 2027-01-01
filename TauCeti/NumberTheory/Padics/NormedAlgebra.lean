@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.FieldTheory.Minpoly.Field
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.NumberTheory.Padics.PadicNumbers
-public import TauCeti.Analysis.Normed.Ring.Basic
-public import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Analysis.Normed.Ring.Basic
+import TauCeti.Analysis.Normed.Ring.Ultra
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic
 

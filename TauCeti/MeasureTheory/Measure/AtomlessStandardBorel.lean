@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal
-public import TauCeti.Probability.Quantile
+import TauCeti.Probability.Quantile
 
 import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
+public import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
 
 /-!
 # Atomless standard-Borel transport to the unit interval

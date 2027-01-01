@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.OfWeierstrass
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Structure
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.GroupLaw
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Field points of the elliptic curve of a Weierstrass equation

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Fintype.Fiber.Basic
-public import TauCeti.LinearAlgebra.RootSystem.LacingNumber
+import TauCeti.LinearAlgebra.RootSystem.LacingNumber
 
 import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.SimpleRoots
 import TauCeti.LinearAlgebra.Matrix.Cartan.Classical
+public import TauCeti.LinearAlgebra.RootSystem.RootLength
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Determinants and invariants of standard Dynkin types

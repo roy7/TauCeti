@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.TensorProduct.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import TauCeti.LinearAlgebra.TensorProduct.Hom
-public import TauCeti.Algebra.Module.Generator.Projective
+import TauCeti.Algebra.Module.Generator.Projective
 import TauCeti.Algebra.TensorProduct.BaseChange
 
 /-!

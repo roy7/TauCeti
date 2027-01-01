@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 import TauCeti.Algebra.DirectSum.Internal
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Semilinear functoriality of symmetric algebras

@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FormalGroup.Basic
-public import TauCeti.RingTheory.MvPowerSeries.CharP
+import TauCeti.RingTheory.MvPowerSeries.CharP
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Formal groups with a subgroup cut out by `X ^ (p ^ n)`

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Tannaka.Connected
+import TauCeti.CategoryTheory.Tannaka.Connected
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Regular
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
+public import TauCeti.CategoryTheory.Monoidal.SumOfUnits
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
 
 /-!
 # Checks of the tensor-hull connectedness criterion

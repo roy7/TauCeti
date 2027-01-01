@@ -9,6 +9,8 @@ public import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables
 public import TauCeti.Analysis.Sobolev.W1p.HyperplaneReflection
 import TauCeti.Data.Set.Function
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Odd reflection of weak solutions across a flat boundary

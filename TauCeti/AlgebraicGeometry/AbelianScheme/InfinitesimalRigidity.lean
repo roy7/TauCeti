@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Rigidity.SurjectiveBaseChange
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Infinitesimal rigidity of abelian scheme homomorphisms

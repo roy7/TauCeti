@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Coordinate
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Scheme
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
-public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Scheme
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Basic
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import Mathlib.Algebra.BigOperators.Pi
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representability of the component group

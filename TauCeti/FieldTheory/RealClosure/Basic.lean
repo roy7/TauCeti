@@ -6,9 +6,10 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.FieldTheory.RealClosure.OrderedIntermediateField
-public import TauCeti.FieldTheory.RealClosure.OddExtension
+import TauCeti.FieldTheory.RealClosure.OddExtension
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import TauCeti.Algebra.Polynomial.OddDegreeFactor
 
 /-! # Existence of ordered algebraic real closures
 

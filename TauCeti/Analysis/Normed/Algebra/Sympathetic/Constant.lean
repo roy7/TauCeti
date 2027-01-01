@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Algebra.Sympathetic.VectorSpace
-public import TauCeti.CategoryTheory.Adjunction.Linear
-public import TauCeti.CategoryTheory.Functor.Const
-public import TauCeti.CategoryTheory.Linear.FunctorCategory
-public import TauCeti.CategoryTheory.Preadditive.FunctorCategory
+import TauCeti.CategoryTheory.Adjunction.Linear
+import TauCeti.CategoryTheory.Functor.Const
+import TauCeti.CategoryTheory.Linear.FunctorCategory
+import TauCeti.CategoryTheory.Preadditive.FunctorCategory
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Maps out of constant sympathetic Vector Spaces

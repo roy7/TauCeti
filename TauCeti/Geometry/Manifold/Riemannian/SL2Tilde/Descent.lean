@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Descent
+import TauCeti.Geometry.Manifold.Diffeomorph.Descent
 public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Projection
 
 /-!

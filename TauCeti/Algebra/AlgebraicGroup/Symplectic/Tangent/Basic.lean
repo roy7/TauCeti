@@ -5,9 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Tangent
+import TauCeti.Algebra.AlgebraicGroup.ConstantForm.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
-public import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Algebra.Lie.Symplectic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The tangent Lie algebra of the symplectic group scheme

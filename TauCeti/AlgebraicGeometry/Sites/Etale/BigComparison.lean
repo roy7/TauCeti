@@ -7,15 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.Big.Pushforward
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
-public import TauCeti.AlgebraicGeometry.Sites.EtaleSepClosed
-public import TauCeti.CategoryTheory.Adjunction.WeakSerre
-public import TauCeti.CategoryTheory.Sites.CoverLifting
-public import TauCeti.CategoryTheory.Sites.Pullback.RepresentablyFlat
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
-public import TauCeti.CategoryTheory.Sites.Point.Corepresentable
+import TauCeti.AlgebraicGeometry.Sites.EtaleSepClosed
+import TauCeti.CategoryTheory.Adjunction.WeakSerre
+import TauCeti.CategoryTheory.Sites.CoverLifting
+import TauCeti.CategoryTheory.Sites.Pullback.RepresentablyFlat
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Sites.Point.Corepresentable
 
 import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Basic
 import TauCeti.CategoryTheory.EssentialImage
+public import Mathlib.CategoryTheory.ObjectProperty.Extensions
 
 /-!
 # The comparison morphism from the big étale site of a scheme to its small étale site

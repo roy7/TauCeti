@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Diffeomorph
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Diffeomorph
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
-public import TauCeti.Geometry.Diffeomorphism.PushforwardOperator
-public import TauCeti.RepresentationTheory.Invariants
+import TauCeti.Geometry.Diffeomorphism.PushforwardOperator
+import TauCeti.RepresentationTheory.Invariants
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Semilinear
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Diffeomorph
+public import TauCeti.Geometry.Diffeomorphism.Group
+public import Mathlib.RepresentationTheory.Invariants
 
 /-!
 # Averaging pseudodifferential operators between bundles over a finite group

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Fiber
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.FittingIdeal.BaseChange
 public import Mathlib.RingTheory.Jacobson.Ring
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 import Mathlib.Algebra.Module.SpanRankOperations
@@ -16,6 +16,7 @@ import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 import TauCeti.RingTheory.LocalRing.Localization
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Fibre dimensions of finite modules

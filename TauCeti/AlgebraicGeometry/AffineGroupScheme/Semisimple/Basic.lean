@@ -7,8 +7,11 @@ module
 
 import TauCeti.CategoryTheory.ObjectProperty.Equivalence
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Semisimple affine group schemes

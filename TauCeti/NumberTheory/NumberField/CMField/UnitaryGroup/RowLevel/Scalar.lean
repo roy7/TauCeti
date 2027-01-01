@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RowLevel
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Scalar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Scalar
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
 
 /-!
 # Scalar matrices at row congruence levels

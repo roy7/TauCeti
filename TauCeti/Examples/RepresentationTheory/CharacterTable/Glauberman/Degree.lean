@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.CharacterTable.Glauberman.CanonicalExtension.Quaternion
-public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Independence
+import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Independence
+public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Correspondence
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Checks for the degree relations of the Glauberman correspondence

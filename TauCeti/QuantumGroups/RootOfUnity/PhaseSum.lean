@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.PhaseSum.Orthogonality
-public import TauCeti.QuantumGroups.RootOfUnity.DotOrbit
+import TauCeti.QuantumGroups.RootOfUnity.DotOrbit
 public import TauCeti.QuantumGroups.RootOfUnity.ReductiveAlcove.Basic
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Coefficients
+import TauCeti.QuantumGroups.RootOfUnity.AffineWeyl.Basic
 
 /-!
 # Nonsingularity of the matrix of Weyl phase sums on level-`ℓ` alcoves

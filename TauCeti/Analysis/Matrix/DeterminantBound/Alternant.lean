@@ -11,6 +11,7 @@ public import Mathlib.LinearAlgebra.Vandermonde
 import TauCeti.Analysis.Matrix.DeterminantBound
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Data.Fin.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Norm bounds for alternant determinants

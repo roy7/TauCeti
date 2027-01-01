@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Density
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Density
 
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Section.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Slices of a moment level read in the reduced space

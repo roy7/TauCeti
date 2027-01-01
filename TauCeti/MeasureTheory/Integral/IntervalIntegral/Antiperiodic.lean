@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interval integrals of antiperiodic functions

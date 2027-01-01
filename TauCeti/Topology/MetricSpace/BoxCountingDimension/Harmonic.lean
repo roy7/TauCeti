@@ -10,6 +10,7 @@ import Mathlib.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.Normed.Module.CoveringNumber
 import TauCeti.Analysis.SpecialFunctions.Pow.ForwardDiff
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Topology.MetricSpace.CoveringNumbers
 
 /-!
 # Box-counting dimension of harmonic and power-decay sequences

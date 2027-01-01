@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Disk
-public import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
-public import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
 public import TauCeti.Geometry.Convex.ConvexSpace.CellBall
 import Mathlib.CategoryTheory.Limits.Shapes.ConcreteCategory
+public import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
+public import Mathlib.AlgebraicTopology.SimplicialSet.Boundary
 
 /-!
 # Geometric realization of simplex boundaries

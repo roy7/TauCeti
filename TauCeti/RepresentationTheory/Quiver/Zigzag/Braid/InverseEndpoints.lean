@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Unit
+import TauCeti.Algebra.Homology.Bifunctor.Support
+public import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
+public import Mathlib.Algebra.Homology.Bifunctor
+import TauCeti.Algebra.Homology.ComplexShape.Signs
 
 /-!
 # Endpoint terms of an inverse braid-complex product

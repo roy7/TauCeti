@@ -17,6 +17,10 @@ import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.Localization.Module.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.FiniteStability
+import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flatness over finitely generated coefficient subalgebras

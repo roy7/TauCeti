@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basis
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Japanese
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.WeaklyStable
+import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basis
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Japanese
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.WeaklyStable
 
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import Mathlib.FieldTheory.PurelyInseparable.PerfectClosure
 import TauCeti.RingTheory.MvPowerSeries.Order
+public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.FractionField
+public import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
+public import Mathlib.FieldTheory.PurelyInseparable.Basic
 
 /-!
 # Non-vacuous field-extension examples for Tate algebras

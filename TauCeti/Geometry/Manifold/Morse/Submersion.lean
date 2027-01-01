@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Submersion
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Signature.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical points along a submersion

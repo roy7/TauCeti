@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.HolomorphicFunctions.RestrictionEstimate
+import TauCeti.Analysis.Complex.HolomorphicFunctions.RestrictionEstimate
+public import TauCeti.Analysis.Complex.HolomorphicFunctions.Basic
 
 /-!
 # Small restriction to compact subsets

@@ -13,6 +13,7 @@ import Mathlib.RingTheory.RootsOfUnity.Complex
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # The center of the special unitary group `SU(n)`

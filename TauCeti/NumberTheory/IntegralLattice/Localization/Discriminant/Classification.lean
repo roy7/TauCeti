@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Discriminant.Form
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
+import TauCeti.NumberTheory.IntegralLattice.Localization.Discriminant.Form
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
 import Mathlib.NumberTheory.LegendreSymbol.Basic
 import TauCeti.LinearAlgebra.FiniteBilinearModule.OddCyclic.Bilinear
 import TauCeti.NumberTheory.IntegralLattice.Diagonalization
@@ -15,6 +15,12 @@ import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.NumberTheory.Padics.Squares
 import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Primary.Component
+public import TauCeti.NumberTheory.IntegralLattice.Genus
+import TauCeti.LinearAlgebra.BilinearForm.Henselian
+public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Bilinear
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Localizations at odd primes from the discriminant bilinear form

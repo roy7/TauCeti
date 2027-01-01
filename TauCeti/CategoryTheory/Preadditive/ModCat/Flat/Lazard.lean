@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Ind
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Factorization
+import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Factorization
 import TauCeti.Algebra.Category.Grp.FilteredColimits
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Colimits
 import TauCeti.CategoryTheory.Functor.LocallySmall
+public import TauCeti.CategoryTheory.Preadditive.ModCat.FiniteFree
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
 
 /-!
 # The Lazard–Govorov presentation of flat modules

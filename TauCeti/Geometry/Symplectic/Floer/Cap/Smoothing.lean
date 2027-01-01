@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
 import TauCeti.Geometry.Manifold.SmoothApprox.PeriodicLoop
 import TauCeti.Geometry.Symplectic.Floer.Cap.Transport
 import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Smooth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Smooth representatives of raw caps

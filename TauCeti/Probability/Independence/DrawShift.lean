@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.ProductMeasure
-public import TauCeti.Probability.Independence.Stopping
+import TauCeti.Probability.Independence.Stopping
 public import TauCeti.Probability.Process.Filtration.Draw
 import TauCeti.MeasureTheory.Constructions.FullShift.Shift
 import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.InfinitePi
+public import Mathlib.Probability.HasLaw
 
 /-!
 # Shifting independent draws at a stopping time

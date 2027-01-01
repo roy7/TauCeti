@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 public import Mathlib.Algebra.Homology.Embedding.HomEquiv
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Complex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse complex with constant coefficients

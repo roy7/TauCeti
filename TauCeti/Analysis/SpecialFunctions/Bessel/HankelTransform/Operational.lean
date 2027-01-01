@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.SpecialFunctions.Bessel.Basic
 import TauCeti.Analysis.SpecialFunctions.Bessel.HankelTransform.Kernel
 import TauCeti.MeasureTheory.Integral.IntegralEqImproper
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operational rules for the Hankel transform

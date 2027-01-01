@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Notation
-public import TauCeti.Analysis.Matrix.EuclideanLin
-public import TauCeti.Analysis.Matrix.Exponential.EuclideanCLM
-public import TauCeti.Analysis.Normed.Algebra.MatrixExponential
-public import TauCeti.Analysis.ODE.Propagator.Liouville
+import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.Exponential.EuclideanCLM
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Analysis.ODE.Propagator.Liouville
 public import TauCeti.Examples.Analysis.ODE.Propagator.Basic
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import Mathlib.Tactic.FinCases
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Checks for Liouville's formula

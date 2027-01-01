@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
-public import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.Kernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.SmoothKernel
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
-public import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Topology.VectorBundle.Dual
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Coordinates
 import TauCeti.Topology.Algebra.Support
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators with smooth kernels between vector bundles

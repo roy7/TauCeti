@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
-public import TauCeti.LinearAlgebra.Basis.RangeSpan
+import TauCeti.LinearAlgebra.Basis.RangeSpan
 
 /-!
 # Double duality in basis coordinates

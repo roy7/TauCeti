@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Basic
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Basic
 import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Lower bounds for parabolic inequalities with a quadratic reaction term

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.PhysicalSection
-public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.QuadraticEstimate
+import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.QuadraticEstimate
 import Mathlib.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
+public import TauCeti.Analysis.PDE.SeibergWitten.RescaledNorm
+import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The linear estimate and the mapping property of the physical section

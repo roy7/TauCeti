@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Constant
+import TauCeti.AlgebraicTopology.LocalCoefficient.Contractible
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Comparison.Constant
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Contractible
+public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Relative.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Pair
 
 /-!
 # The identity cube with a coefficient, read in relative homology with local coefficients

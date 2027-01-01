@@ -10,10 +10,15 @@ public import Mathlib.Algebra.Homology.CochainComplexOpposite
 public import Mathlib.Algebra.Homology.Embedding.RestrictionHomology
 public import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 import Mathlib.Tactic.DSimpPercent
-public import TauCeti.Algebra.Homology.Embedding.Regrade
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
-public import TauCeti.Algebra.Ring.NegOnePow
+import TauCeti.Algebra.Homology.Embedding.Regrade
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.UniversalCoefficient.Basic
+import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Homology.Boundaries
+public import Mathlib.Algebra.Homology.LinearYonedaObj
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The Hom complex into or out of an object placed in degree zero

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.GeometricLevel
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.StrictLevel
-public import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.StrictLevel
+import TauCeti.NumberTheory.ModularForms.Degeneracy
 import TauCeti.NumberTheory.ModularForms.Cusps.LevelRaise
 import TauCeti.NumberTheory.ModularForms.WithCenter
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Conjugates of subgroups of `SL(2, ℤ)` by rational matrices, and the level after scaling

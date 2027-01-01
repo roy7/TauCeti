@@ -10,6 +10,8 @@ public import Mathlib.LinearAlgebra.Matrix.Hadamard
 import TauCeti.Analysis.InnerProductSpace.KyFan
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Matrix.SingularValues
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Singular values of Hadamard products

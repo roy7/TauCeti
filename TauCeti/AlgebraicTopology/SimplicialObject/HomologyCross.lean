@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Associativity
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Braiding
-public import TauCeti.AlgebraicTopology.SimplicialObject.EilenbergZilber
+import TauCeti.Algebra.Homology.Monoidal.Homology.Associativity
+import TauCeti.Algebra.Homology.Monoidal.Homology.Braiding
+import TauCeti.AlgebraicTopology.SimplicialObject.EilenbergZilber
+public import TauCeti.AlgebraicTopology.SimplicialObject.Shuffle
+public import TauCeti.AlgebraicTopology.SimplicialObject.AlexanderWhitney
+public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
+import TauCeti.Algebra.Homology.Monoidal.Basic
 
 /-!
 # The homology cross product of simplicial objects

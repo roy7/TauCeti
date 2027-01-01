@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
-public import TauCeti.RingTheory.Huber.Pair
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import TauCeti.RingTheory.Huber.Pair
 public import TauCeti.RingTheory.Huber.Reduction
 public import TauCeti.RingTheory.Valuation.Center
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Center
@@ -15,6 +15,9 @@ import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
 import TauCeti.Topology.Spectral.LocallyProConstructible
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+import TauCeti.Topology.Spectral.SpectralMap
 
 /-!
 # The specialization map of an adic spectrum

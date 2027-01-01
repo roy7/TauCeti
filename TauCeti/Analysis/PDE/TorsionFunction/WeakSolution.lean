@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.ClassicalSolution
-public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.PDE.ClassicalSolution
+import TauCeti.Analysis.PDE.EnergyForm.Sobolev
 public import TauCeti.Analysis.PDE.TorsionFunction.Ball
 public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 import TauCeti.Analysis.PDE.WeakLaplacian
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+public import TauCeti.Analysis.PDE.DirichletProblem
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The torsion function of the unit ball as a weak solution

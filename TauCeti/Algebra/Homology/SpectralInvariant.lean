@@ -9,6 +9,7 @@ public import Mathlib.Data.EReal.Operations
 public import Mathlib.Topology.DiscreteSubset
 public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 public import TauCeti.Algebra.Homology.ModuleCat.HomologyImage
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Spectral invariants of filtered homology

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.GlobalEllipticRegularity
+import TauCeti.Analysis.Pseudodifferential.GlobalEllipticRegularity
 import TauCeti.Analysis.Distribution.WaveFrontSet.Tempered
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Deriv
+import TauCeti.Analysis.Pseudodifferential.UniformSobolev
+public import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
+public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+import Mathlib.Algebra.Order.Star.Real
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # Ellipticity on compact sets does not give the global elliptic estimate

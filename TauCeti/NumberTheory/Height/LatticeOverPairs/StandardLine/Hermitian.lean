@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Height.LatticeOverPairs.StandardLine.Basic
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Basic
 import TauCeti.Analysis.Complex.FieldEmbedding
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Covolume of an embedded scalar

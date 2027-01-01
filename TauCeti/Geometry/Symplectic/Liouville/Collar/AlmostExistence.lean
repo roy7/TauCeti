@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
-public import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.Basic
+import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
 import TauCeti.Geometry.Contact.Pullback
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reeb.ClosedCharacteristic
 import TauCeti.Geometry.Symplectic.Liouville.ContactType
+public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
+public import TauCeti.Geometry.Contact.Reeb
+public import TauCeti.Geometry.Manifold.DifferentialForm.LieDeriv
+public import TauCeti.Geometry.Manifold.Flow.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # From almost existence to a closed Reeb orbit on a hypersurface of contact type

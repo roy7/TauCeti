@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.GoodReduction.Subscheme
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Closure
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Smooth
 import TauCeti.AlgebraicGeometry.Fibers.Composition
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GenericFiber
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 
 /-!
 # Good reduction of hypersurfaces

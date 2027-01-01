@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic
-public import TauCeti.Algebra.Module.ZLattice.Covolume
-public import TauCeti.Analysis.Fourier.Poisson.Lattice
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Analysis.Fourier.Poisson.Lattice
 import TauCeti.Analysis.Normed.Group.DiscreteSubgroup
 import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import TauCeti.Algebra.Module.ZLattice.Dual
+import TauCeti.Algebra.Module.ZLattice.Basic
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Poisson summation on the mixed space of a number field

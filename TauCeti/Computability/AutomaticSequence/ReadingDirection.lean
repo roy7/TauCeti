@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.AutomaticSequence.BoundedDigits
+import TauCeti.Computability.AutomaticSequence.BoundedDigits
 import Mathlib.Data.Set.Finite.Range
 import Mathlib.Basic.Finite.Prod
 import TauCeti.Data.Nat.Digits
+public import TauCeti.Computability.AutomaticSequence
 
 /-!
 # Most-significant-first automatic sequences

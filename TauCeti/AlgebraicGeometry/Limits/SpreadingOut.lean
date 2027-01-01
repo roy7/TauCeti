@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.Limits.Descent
 import TauCeti.AlgebraicGeometry.Limits.MorphismProperty
 import TauCeti.AlgebraicGeometry.Limits.Separated
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Spreading out schemes over a localization or a local ring of the base

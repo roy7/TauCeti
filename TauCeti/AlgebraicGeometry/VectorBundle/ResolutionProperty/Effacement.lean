@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Homology.Ext.Efface
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
 public import TauCeti.AlgebraicGeometry.VectorBundle.ResolutionProperty.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Ext
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Vector bundles efface Ext on a scheme with the resolution property

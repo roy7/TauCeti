@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.PlanarMatching.Cut
+import TauCeti.Combinatorics.PlanarMatching.Cut
 import TauCeti.Logic.Equiv.Fin.Basic
+public import TauCeti.Combinatorics.PlanarMatching.Through
 
 /-!
 # Gluing half-diagrams

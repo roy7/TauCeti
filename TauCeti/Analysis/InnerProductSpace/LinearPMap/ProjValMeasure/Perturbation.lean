@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.KatoRellich
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.KatoRellich
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
-public import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
+import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
 
 /-!
 # Spectral bounds under self-adjoint perturbations

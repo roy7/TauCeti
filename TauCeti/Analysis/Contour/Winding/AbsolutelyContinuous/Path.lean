@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
+import TauCeti.Analysis.Contour.Winding.Number.AbsolutelyContinuous
 public import Mathlib.MeasureTheory.Integral.CurveIntegral.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Path
 import TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # The winding number as an ordinary path integral

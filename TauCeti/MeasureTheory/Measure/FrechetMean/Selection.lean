@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
-public import TauCeti.MeasureTheory.Measure.Dirac
-public import TauCeti.MeasureTheory.MeasurableSpace.Selection
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.MeasurableSpace.Selection
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 

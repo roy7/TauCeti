@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
-public import TauCeti.Geometry.Manifold.DifferentialForm.Opens
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Opens
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.Analysis.Calculus.DifferentialForm.Relative.FirstJet
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.Diffeomorph.OpenSubset
 
 /-!
 # Primitives from a homotopy on an open set

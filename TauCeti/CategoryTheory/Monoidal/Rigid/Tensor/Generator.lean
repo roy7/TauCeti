@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Group.Subsemigroup.Basic
 public import TauCeti.CategoryTheory.Abelian.SubquotientHull
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
 import TauCeti.CategoryTheory.Monoidal.SubquotientHull
+import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Tensor generators

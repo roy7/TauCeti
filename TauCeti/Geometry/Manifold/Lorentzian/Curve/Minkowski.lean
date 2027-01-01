@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Curve.Piecewise
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Prod
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Future-directed curves in Minkowski space

@@ -10,6 +10,11 @@ public import TauCeti.RepresentationTheory.Induction.ClassFunction
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.RepresentationTheory.BrauerCharacter.CycleTrace
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Brauer characters of induced representations

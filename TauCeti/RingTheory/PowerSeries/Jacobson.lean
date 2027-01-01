@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerSeries.Inverse
-public import TauCeti.RingTheory.MvPowerSeries.Jacobson
+import TauCeti.RingTheory.MvPowerSeries.Jacobson
 
 /-!
 # The Jacobson radical of a power series ring

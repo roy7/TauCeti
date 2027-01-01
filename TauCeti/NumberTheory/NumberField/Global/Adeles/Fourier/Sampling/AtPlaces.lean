@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.FourierAway
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FourierAway
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar.Places
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Sampling.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Sampling.Basic
 import TauCeti.Analysis.Fourier.CharacterAnnihilator
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SelfDual
 
 /-!
 # One-sided Poisson summation at the infinite places and finitely many finite places

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.Injective
+import TauCeti.Algebra.Module.ZMod.Injective
 public import TauCeti.Data.ZMod.MulCastHom
-public import TauCeti.GroupTheory.Torsion.Basic
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ShortExact
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicUnits
+public import Mathlib.NumberTheory.Padics.RingHoms
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Module.ZMod
 
 /-!
 # The twisted coefficients `I(χ)/pⁱ` of a `p`-adic character

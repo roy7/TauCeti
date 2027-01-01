@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.SimpleModule.Rank
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.Representation
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Representation
 public import TauCeti.RepresentationTheory.Quiver.Representation.Indecomposable
 public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The three indecomposable representations of the `A₂` quiver

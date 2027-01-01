@@ -8,8 +8,9 @@ module
 public import TauCeti.Algebra.Category.FGModuleCat.Cyclic
 public import TauCeti.Algebra.Category.FGModuleCat.Stable.Basic
 public import TauCeti.CategoryTheory.Exact.Stable.Loop
-public import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.AdjoinRoot.Basic
 public import TauCeti.RingTheory.Noetherian.MulOpposite
+public import TauCeti.Algebra.Category.FGModuleCat.Projective
 
 /-!
 # Syzygies of cyclic modules in the stable module category

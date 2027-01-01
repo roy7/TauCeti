@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.GeneralizedGamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Real-power moments of generalized gamma laws

@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.CondExp
+import TauCeti.Probability.Exchangeability.CondExp
 public import TauCeti.Probability.Process.Cylinder
 public import TauCeti.Probability.Process.Tail.ConditionalLaw.Basic
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.Probability.DeFinetti.ViaL2.WindowProduct
 import TauCeti.Probability.Process.Tail.ConditionalLaw.Integral
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+public import TauCeti.Probability.Exchangeability.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The finite-block factorization, via `L²`

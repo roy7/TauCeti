@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.ElementaryEtale.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.ElementaryEtale.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.AlgebraicGeometry.Pullback.OpenImmersion
 import TauCeti.AlgebraicGeometry.ResidueField
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-!
 # Persistence of elementary étale localization

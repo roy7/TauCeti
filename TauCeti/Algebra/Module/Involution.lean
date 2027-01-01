@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.PicardGroup
 public import TauCeti.Algebra.Module.Generator
 public import TauCeti.RingTheory.Antistructure
-public import TauCeti.RingTheory.RingInvo
+import TauCeti.RingTheory.RingInvo
 
 /-!
 # Modules with involution and their invertibility

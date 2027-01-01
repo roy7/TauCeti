@@ -14,10 +14,12 @@ public import Mathlib.CategoryTheory.Limits.EssentiallySmall
 public import Mathlib.CategoryTheory.Sites.Pullback
 public import Mathlib.CategoryTheory.Sites.Subcanonical
 public import TauCeti.CategoryTheory.Sites.ConstantSheaf
-public import TauCeti.CategoryTheory.Sites.Continuous
+import TauCeti.CategoryTheory.Sites.Continuous
 import TauCeti.CategoryTheory.Adjunction.Linear
 import TauCeti.CategoryTheory.Adjunction.Mates
 import TauCeti.CategoryTheory.Adjunction.Representable
+public import Mathlib.CategoryTheory.Linear.LinearFunctor
+public import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-!
 # Functoriality, exactness, and existence of sheaf pullback

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Forget
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Tilde
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 
 /-!
 # Flags of the sheaf associated to a module

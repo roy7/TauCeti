@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.LinearAlgebra.Matrix.Integer
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import TauCeti.LinearAlgebra.SymplecticGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Period matrices and the symplectic action on the fibres of the Siegel family

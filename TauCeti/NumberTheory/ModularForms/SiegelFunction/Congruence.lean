@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Transform
+import TauCeti.NumberTheory.ModularForms.SiegelFunction.Transform
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Data.Nat.GCD
@@ -13,6 +13,8 @@ import TauCeti.Data.ZMod.Two
 import TauCeti.LinearAlgebra.Matrix.RationalVector
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.LevelThree
+public import TauCeti.NumberTheory.ModularForms.SiegelFunction.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Congruence invariance of powers and products of Siegel functions

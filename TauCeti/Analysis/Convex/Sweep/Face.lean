@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Exposed
+import TauCeti.Analysis.Convex.Exposed
 public import TauCeti.Analysis.Convex.Sweep.Basic
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Convex.Exposed
 
 /-!
 # Exposed faces of transverse sweeps

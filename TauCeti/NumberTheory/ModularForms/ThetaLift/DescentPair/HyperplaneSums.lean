@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.TypeProjection
 public import TauCeti.RepresentationTheory.GroupAlgebra.HyperplaneSum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The hyperplane sums annihilating a form of a descent pair

@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Ring.Semireal.Defs
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.Complex.Trigonometric
 public import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
-public import TauCeti.Analysis.RCLike.Basic
+import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Algebra.Order.BigOperators.Group.Multiset
 import TauCeti.Topology.Order.Interval.Basic
 

@@ -7,6 +7,10 @@ module
 
 import Mathlib.ModelTheory.Graph
 import TauCeti.ModelTheory.RelationalConfiguration.IncidenceGraph
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Examples of incidence graphs

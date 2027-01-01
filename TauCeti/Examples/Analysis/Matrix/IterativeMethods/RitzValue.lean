@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IterativeMethods.RitzValue
+import TauCeti.Analysis.Matrix.IterativeMethods.RitzValue
 import Mathlib.Tactic.NormNum
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.Moments.CompactDeterminacy
+public import TauCeti.Analysis.OrthogonalPolynomials.Zeros
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for the largest Ritz value

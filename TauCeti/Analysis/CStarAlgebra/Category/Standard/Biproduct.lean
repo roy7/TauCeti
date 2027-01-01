@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Category.Basic
-public import TauCeti.CategoryTheory.Dagger.Standard.Biproduct
+import TauCeti.CategoryTheory.Dagger.Standard.Biproduct
 import TauCeti.Analysis.CStarAlgebra.Category.Biproduct
 import TauCeti.Analysis.CStarAlgebra.Category.Standard
+public import TauCeti.CategoryTheory.Dagger.Standard
 
 /-!
 # Standard solutions of the conjugate equations for direct sums in C*-categories

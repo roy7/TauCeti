@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Sections
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Proper
 public import TauCeti.AlgebraicGeometry.RelativeProj.Basic
-public import TauCeti.AlgebraicGeometry.RelativeProj.ClosedImmersion
+import TauCeti.AlgebraicGeometry.RelativeProj.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact
+public import TauCeti.AlgebraicGeometry.Modules.GradedAlgebra.DegreeOne
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Properness of the relative `Proj`

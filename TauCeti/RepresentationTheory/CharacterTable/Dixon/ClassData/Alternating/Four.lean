@@ -7,6 +7,7 @@ module
 
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Executable conjugacy-class data for the alternating group of degree four

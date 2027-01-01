@@ -9,6 +9,11 @@ public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.Fiber
 public import TauCeti.Algebra.Module.ZLattice.Family.Remark
 public import TauCeti.AlgebraicTopology.Singular.Torus.Family.Basic
 public import TauCeti.AlgebraicTopology.Singular.Torus.ZLattice
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Canonical homology markings of the fibers of a family of tori

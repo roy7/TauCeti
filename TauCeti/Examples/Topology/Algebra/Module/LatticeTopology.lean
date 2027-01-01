@@ -13,6 +13,54 @@ public import TauCeti.NumberTheory.Padics.PadicInt.ModuleTopology
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.LatticeTopology
 public import TauCeti.RepresentationTheory.Continuous.IntegralModel.LatticeBaseChange
 public import TauCeti.Topology.Algebra.Module.LatticeTopology.Finite
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RepresentationTheory.Continuous.StableLattice.Basic
+import TauCeti.Topology.Algebra.Module.GroupAction
+import TauCeti.NumberTheory.LocalField.Lattice
+import TauCeti.Data.Int.WithZero
+import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
+import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.IsOpenUnits
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.Algebra.Module.LocalizedModule.BaseChange
+import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.PathComponent
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import TauCeti.Topology.Algebra.Module.ModuleTopology
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.LinearAlgebra.Dual.Basis
+import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.Discrete
+import TauCeti.Data.Setoid.Basic
+import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Checks: the lattice topology on `ℚ_p ⊗[ℤ_p] M`

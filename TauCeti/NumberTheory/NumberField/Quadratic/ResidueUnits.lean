@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
-public import TauCeti.NumberTheory.NumberField.ResidueUnits
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Character
+import TauCeti.NumberTheory.NumberField.ResidueUnits
 import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
+public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
+public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
+import Mathlib.RingTheory.Ideal.Int
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Residue units of a quadratic field modulo a rational integer

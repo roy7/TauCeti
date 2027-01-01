@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Regroup
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
 public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
 public import TauCeti.NumberTheory.NumberField.ArtinSymbol
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The ideal weight of a Galois character

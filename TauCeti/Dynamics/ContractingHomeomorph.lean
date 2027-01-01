@@ -15,6 +15,8 @@ import TauCeti.Topology.Maps.IsOpenMap
 import TauCeti.Topology.Spectral.Prespectral
 import TauCeti.Topology.Spectral.ProConstructible
 import TauCeti.Topology.Spectral.Quotient
+import TauCeti.Topology.Homeomorph.Semiconj
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quotients by contracting homeomorphisms

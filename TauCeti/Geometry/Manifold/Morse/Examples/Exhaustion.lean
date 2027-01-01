@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
-public import TauCeti.Geometry.Manifold.Exhaustion
+import TauCeti.Geometry.Manifold.Exhaustion
 import TauCeti.Geometry.Manifold.Morse.Examples.QuadraticWell
 import TauCeti.Topology.Algebra.Polynomial.Basic
 import TauCeti.Topology.Maps.Proper.Metric
 import TauCeti.Topology.MetricSpace.ProperSpace
+public import Mathlib.Geometry.Manifold.ContMDiffMap
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Examples of proper exhaustions and proper Morse functions

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
-public import TauCeti.CategoryTheory.Exact.Opposite
+import TauCeti.CategoryTheory.AlmostSplit.Uniqueness
+import TauCeti.CategoryTheory.Exact.Opposite
 public import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
 public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
 import TauCeti.CategoryTheory.Exact.YonedaExt.Minimal
 import TauCeti.CategoryTheory.Preadditive.Radical.Minimal
+import TauCeti.CategoryTheory.Exact.Bicartesian
+public import TauCeti.CategoryTheory.AlmostSplit.Sequence
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Almost-split conflations

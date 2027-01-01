@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.GeneralLinear.Casimir.Basic
-public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.MatrixUnitLieHom
+import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.MatrixUnitLieHom
 
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Ring.Commutator

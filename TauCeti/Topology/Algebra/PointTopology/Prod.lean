@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Algebra.Prod
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # Points with values in a product of coefficient rings

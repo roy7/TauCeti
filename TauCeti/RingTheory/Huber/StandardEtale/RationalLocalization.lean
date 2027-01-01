@@ -10,6 +10,8 @@ public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
 import TauCeti.RingTheory.Huber.LocalizationTopology.FiniteType
 import TauCeti.RingTheory.Huber.LocalizationTopology.Quotient
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
+import TauCeti.RingTheory.Huber.LocalizationTopology.Restriction
 
 /-!
 # Rational localisations have standard étale presentations

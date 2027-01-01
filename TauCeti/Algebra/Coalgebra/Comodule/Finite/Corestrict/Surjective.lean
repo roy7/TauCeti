@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Abelian
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Cover
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
 import Mathlib.Algebra.Module.ULift
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
-public import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
+import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
+import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 
 /-!
 # Surjective coalgebra maps and subquotients of corestricted comodules

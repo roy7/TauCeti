@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Map
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Map
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Opposite
 public import TauCeti.CategoryTheory.AInfinity.SingleObj
 public import TauCeti.CategoryTheory.Graded.Opposite

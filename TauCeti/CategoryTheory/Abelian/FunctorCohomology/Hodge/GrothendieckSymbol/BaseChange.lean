@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.BaseChange
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.GrothendieckSymbol
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.UniversalPoints
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison.UniversalPoints
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Grothendieck's symbol is compatible with base change

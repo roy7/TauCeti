@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Order.Prod.Lex.Basic
-public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Cochain
+import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.Cochain
 public import TauCeti.Combinatorics.CoboundaryExpansion.Sym3.Complete
-public import TauCeti.GroupTheory.Perm.DistErr.Basic
+import TauCeti.GroupTheory.Perm.DistErr.Basic
 import Mathlib.Data.Nat.Choose.Cast
 import Mathlib.Data.Nat.Factors
 import Mathlib.Tactic.FieldSimp
@@ -19,6 +19,7 @@ import TauCeti.Combinatorics.CoboundaryExpansion.StarBound
 import TauCeti.Combinatorics.CoboundaryExpansion.GraphCochain
 import TauCeti.Combinatorics.SimpleGraph.Staircase
 import TauCeti.GroupTheory.Perm.DistErr.Invariance
+public import TauCeti.Combinatorics.CoboundaryExpansion.CrossDegree.CheegerConstant
 
 /-!
 # The cross-degree coboundary constant

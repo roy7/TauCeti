@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
-public import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.Analysis.Analytic.OfScalars
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import TauCeti.Analysis.Calculus.FDeriv.Pow
 import TauCeti.RingTheory.PowerSeries.Radius
+public import Mathlib.Analysis.Analytic.OfScalars
 
 /-!
 # Power series in a Banach algebra

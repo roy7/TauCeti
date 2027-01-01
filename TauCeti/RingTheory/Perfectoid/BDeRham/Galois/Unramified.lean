@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.LocalField
-public import TauCeti.Algebra.Module.Lattice.GaloisStable.Equiv
+import TauCeti.Algebra.Module.Lattice.GaloisStable.Equiv
 public import TauCeti.FieldTheory.IntermediateField.ScalarTower
 public import TauCeti.NumberTheory.LocalField.Unramified.Maximal
-public import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
+import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Action
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.Ring.Action.Invariant
 import TauCeti.FieldTheory.Galois.FixedField
@@ -19,6 +19,13 @@ import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.NumberTheory.Padics.Complex.Unramified.FixedPoints
 import TauCeti.NumberTheory.Padics.Complex.Unramified.TateTwist
 import TauCeti.RingTheory.Perfectoid.BDeRham.Galois.Invariants
+public import TauCeti.Algebra.Module.Lattice.RationalFiltration
+public import TauCeti.RingTheory.Perfectoid.BDeRham.Action
+import TauCeti.RingTheory.Perfectoid.BDeRham.PadicComplex
+public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Algebra.Module.Filtration.HodgeNumber
 
 /-!
 # Galois-stable `B_dR⁺`-lattices over the completed maximal unramified extension

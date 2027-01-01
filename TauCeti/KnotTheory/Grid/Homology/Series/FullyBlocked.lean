@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Bigraded.StableEquiv
-public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Bigraded
+import TauCeti.Algebra.Bigraded.StableEquiv
+import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Bigraded
 public import TauCeti.KnotTheory.Grid.Homology.Series.SimplyBlocked
 import TauCeti.LinearAlgebra.Dimension.DirectSum
+public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
+public import TauCeti.KnotTheory.Grid.Homology.PartiallyBlocked.Collapsed
+public import TauCeti.Algebra.Module.GradedModule.StableFactor
+public import TauCeti.Algebra.Bigraded.Stabilization
 
 /-!
 # The bigraded series of fully blocked grid homology

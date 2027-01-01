@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.PowerSeries.Coordinate.Infinitesimal
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Ring.SquareZero
 import TauCeti.RingTheory.LaurentSeries.Substitution.Lattice
+public import TauCeti.RingTheory.LaurentSeries.Derivative
 
 /-!
 # Coordinate changes acting on `n`-forms on the punctured formal disc

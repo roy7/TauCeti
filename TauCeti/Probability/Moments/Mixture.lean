@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Bind
+import TauCeti.MeasureTheory.Integral.Bind
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.Probability.Moments.Covariance.Basic
 

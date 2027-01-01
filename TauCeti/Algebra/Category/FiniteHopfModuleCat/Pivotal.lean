@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.Coalgebra.GroupLike
 public import TauCeti.Algebra.Category.FiniteHopfModuleCat.Rigid
-public import TauCeti.Algebra.HopfAlgebra.InverseAntipode
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
+import TauCeti.Algebra.HopfAlgebra.InverseAntipode
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Basic
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.LeftDual
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Monoidal trivializations of the double dual of finite-dimensional Hopf modules

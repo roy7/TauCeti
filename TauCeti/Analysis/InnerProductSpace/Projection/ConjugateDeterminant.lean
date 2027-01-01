@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Projection.NormalKernels
+import TauCeti.Analysis.InnerProductSpace.Projection.NormalKernels
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Normed.Operator.Semilinear
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Conjugate determinant bounds for orthogonal compressions

@@ -7,9 +7,11 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import TauCeti.Algebra.BigOperators.Pi
-public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
+import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 public import TauCeti.RingTheory.MvPolynomial.Quotient.Polystable.Weight
 public import TauCeti.RingTheory.MvPolynomial.Rescale
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.LinearAlgebra.Basis.Diagonal
 
 /-!
 # The torus action on a polystable block

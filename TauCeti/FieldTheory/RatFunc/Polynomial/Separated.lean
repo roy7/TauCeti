@@ -11,6 +11,7 @@ import TauCeti.FieldTheory.Minpoly.BaseChange
 import TauCeti.FieldTheory.RatFunc.Basic
 import TauCeti.FieldTheory.RatFunc.Polynomial.Luroth
 import TauCeti.RingTheory.Polynomial.Primitive
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-!
 # Irreducibility of `G(Y) - H(X)` for coprime degrees

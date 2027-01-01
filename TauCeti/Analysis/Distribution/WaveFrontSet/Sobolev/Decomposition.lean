@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.Distribution.TestFunction.FourierAtom
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Fourier.Decay
 import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Analysis.Sobolev.BesselPotential.PrescribedFourier
 import TauCeti.MeasureTheory.Integral.ConicDecay
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Basic
+public import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
+public import Mathlib.Analysis.Distribution.Sobolev
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Microlocal Sobolev regularity modulo microlocal smoothness

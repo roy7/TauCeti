@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.IndepNum
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.IndepNum
 public import TauCeti.Combinatorics.SimpleGraph.Kneser
 import TauCeti.Combinatorics.SimpleGraph.Kneser.ErdosKoRado
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Johnson
 import TauCeti.Data.Nat.Choose.Basic
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 
 /-!
 # The Kneser graphs attain Hoffman's ratio bound

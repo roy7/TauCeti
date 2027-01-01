@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.Symplectic.Killing
 import TauCeti.Algebra.Lie.Symplectic.Split
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The real rank of `𝔰𝔭(2n, ℝ)`

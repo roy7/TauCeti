@@ -6,19 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.Defs
-public import TauCeti.Algebra.Lie.Weights.Exact
+import TauCeti.Algebra.Lie.Weights.Exact
 public import TauCeti.Algebra.Lie.Weights.Integrality
 public import TauCeti.Algebra.Lie.Weights.Prod
 public import TauCeti.Algebra.Lie.Weights.TensorProduct
-public import TauCeti.Algebra.Lie.Weights.WeylInvariance
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
-public import TauCeti.LinearAlgebra.Dimension.TensorProduct
-public import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.Algebra.Lie.Weights.WeylInvariance
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.LinearAlgebra.Dimension.TensorProduct
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
 -- Non-public: this supplies the inputs of the direct-sum additivity proof, never the vocabulary of
 -- a statement.
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Lie.Submodule.DirectSum
 import TauCeti.Algebra.Lie.Weights.Basic
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The formal character of a finite-dimensional Lie module

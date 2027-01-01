@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.Basic
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Split.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Decomposition
 import TauCeti.Algebra.Ring.Prod
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # The Witt decomposition over the split quadratic algebra `F × F`

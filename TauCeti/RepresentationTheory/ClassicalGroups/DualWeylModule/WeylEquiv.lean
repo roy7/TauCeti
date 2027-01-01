@@ -16,6 +16,12 @@ import TauCeti.RepresentationTheory.Character.OfGL
 import TauCeti.RepresentationTheory.ClassicalGroups.Unitary.Trick
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Laurent
 import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Rationality
+import TauCeti.RepresentationTheory.ClassicalGroups.WeylModule.Character
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Equivalence between the Schur-matrix model and the rational Weyl modules

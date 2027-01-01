@@ -10,6 +10,7 @@ public import Mathlib.RepresentationTheory.Intertwining
 public import TauCeti.RepresentationTheory.Smooth.Basic
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Schur's lemma for irreducible smooth representations

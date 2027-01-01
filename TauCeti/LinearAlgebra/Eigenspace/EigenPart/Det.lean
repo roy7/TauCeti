@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Weights
-public import TauCeti.LinearAlgebra.Determinant.InvariantSum
+import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Weights
+import TauCeti.LinearAlgebra.Determinant.InvariantSum
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import TauCeti.LinearAlgebra.End.Restrict
 import TauCeti.LinearAlgebra.FixedSubmodule
+public import TauCeti.LinearAlgebra.Eigenspace.EigenPart.Basic
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Determinants of positive diagonal actions

@@ -6,10 +6,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.SupportLocus
+import TauCeti.AlgebraicGeometry.IdealSheaf.SupportLocus
 
 public import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.AlgebraicGeometry.IdealSheaf.Extension
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Open charts of the Hilbert functor

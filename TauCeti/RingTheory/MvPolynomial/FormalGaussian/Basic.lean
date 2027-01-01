@@ -7,13 +7,16 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.PerfectMatching.Weighted
 public import TauCeti.RingTheory.MvPolynomial.Harmonic
-public import TauCeti.RingTheory.MvPolynomial.LinearSubst
+import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.Algebra.Module.Basic
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Algebra.Ring.Commutator
 import TauCeti.LinearAlgebra.End.LocallyNilpotent
 import TauCeti.RingTheory.Derivation.Basic
 import TauCeti.RingTheory.MvPolynomial.Basic
+public import Mathlib.Algebra.Module.LinearMap.Polynomial
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Algebra.MvPolynomial.PDeriv
 
 /-!
 # The formal Gaussian functional on polynomials

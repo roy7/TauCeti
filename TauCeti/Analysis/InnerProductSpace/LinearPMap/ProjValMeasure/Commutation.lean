@@ -6,6 +6,7 @@ Authors: Jin Guu
 module
 
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Intertwining
 
 /-!
 # Two-operator resolvent and spectral commutation

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Birational.Iterate
-public import TauCeti.AlgebraicGeometry.Birational.PartialIso
+import TauCeti.AlgebraicGeometry.Birational.PartialIso
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
 
 /-!

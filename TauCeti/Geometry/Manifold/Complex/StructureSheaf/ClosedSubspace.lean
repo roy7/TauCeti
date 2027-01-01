@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.RingedSpace
 public import TauCeti.Topology.Sheaves.IdealQuotient

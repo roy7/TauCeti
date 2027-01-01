@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Basic
 import TauCeti.Analysis.SpecialFunctions.Bessel.HankelTransform.Operational
 import TauCeti.Analysis.SpecialFunctions.Bessel.LargeArgument.Hankel
 import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Decay of the Hankel transform of test functions

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.NegativePower
 
 /-!
 # The Balakrishnan integrals of the truncated parametrices of an expansion

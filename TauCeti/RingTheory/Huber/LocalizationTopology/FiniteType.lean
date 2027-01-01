@@ -13,6 +13,8 @@ public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Cancel
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
 import TauCeti.RingTheory.Huber.TopologicallyFiniteType.WeightedPresentation
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Finite-type presentations of rational localisation pairs

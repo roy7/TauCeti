@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 public import Mathlib.Data.Finset.Sups
 public import Mathlib.Data.Finset.Union
-public import TauCeti.Data.Bool.Lattice
+import TauCeti.Data.Bool.Lattice
+public import Mathlib.Data.Fintype.Order
 
 /-!
 # Clauses, models and entailment

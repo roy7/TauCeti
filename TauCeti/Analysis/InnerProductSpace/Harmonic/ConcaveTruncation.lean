@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Comp
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Comp
 public import TauCeti.Analysis.SpecialFunctions.ConcaveTruncation
 import Mathlib.Analysis.Normed.Module.RCLike.Real
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
 
 /-!
 # Concave truncation of a harmonic function near infinity

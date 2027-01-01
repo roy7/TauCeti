@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowerAlgebra.BaseChange
-public import TauCeti.RingTheory.DividedPowerAlgebra.Grading
-public import TauCeti.RingTheory.DividedPowerAlgebra.Representability
-public import TauCeti.RingTheory.PolynomialLaw.Bilinear
+import TauCeti.RingTheory.DividedPowerAlgebra.Grading
+import TauCeti.RingTheory.DividedPowerAlgebra.Representability
+import TauCeti.RingTheory.PolynomialLaw.Bilinear
 import TauCeti.LinearAlgebra.TensorProduct.Decomposition
 import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
+public import TauCeti.RingTheory.DividedPowerAlgebra.UniversalLaw
 
 /-!
 # Divided powers of a tensor product

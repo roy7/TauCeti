@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.GKModule.CommutingAction
 public import TauCeti.RepresentationTheory.GKModule.Twist.PairCharacter
-public import TauCeti.RepresentationTheory.Smooth.Character
+import TauCeti.RepresentationTheory.Smooth.Character
+public import TauCeti.Topology.Algebra.Group.SmoothCharacter
 
 /-!
 # Twisting a `(𝔤, K)`-module with a commuting action

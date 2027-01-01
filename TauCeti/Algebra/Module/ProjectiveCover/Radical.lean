@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+import Mathlib.Algebra.Category.ModuleCat.Projective
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Radical bounds from labelled projective covers

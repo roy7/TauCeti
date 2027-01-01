@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Geometry.Manifold.Morse.Perfect
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: the Morse polynomial of the empty manifold and of finitely many points

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Combinatorics.Words.FactorComplexity
 public import TauCeti.Combinatorics.Words.Occurrence
-public import TauCeti.Data.Nat.Periodic.Frequency
+import TauCeti.Data.Nat.Periodic.Frequency
 import Mathlib.Data.Int.CardIntervalMod
+import TauCeti.Data.Nat.Periodic.Card
 
 /-!
 # Factor counts in periodic words

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
 
 /-!
 # The norm-one class groups `Cl_Q` of a CM field

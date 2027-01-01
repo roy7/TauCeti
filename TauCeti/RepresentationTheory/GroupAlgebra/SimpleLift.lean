@@ -12,12 +12,16 @@ public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.BaseChange.FractionRing
+import TauCeti.RepresentationTheory.BaseChange.FractionRing
 import Mathlib.RepresentationTheory.Maschke
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.GroupAlgebra.ProjectiveLift
 import TauCeti.RepresentationTheory.OfModule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Simple modules over groups of order prime to `p` lift to simple lattices

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.LSeries.Dirichlet
 public import Mathlib.NumberTheory.LSeries.HurwitzZetaValues
-public import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Meromorphic.Divisor
 public import Mathlib.Analysis.Calculus.LogDeriv
 import TauCeti.Analysis.Calculus.LogDeriv
 import TauCeti.Analysis.Complex.VerticalStrip.Line.Basic
@@ -15,6 +15,7 @@ import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.Analysis.Meromorphic.Counting.Rectangle
 -- `re_mem_Ioo_of_riemannZeta_eq_zero` confines the zeros of `Λ` to the open critical strip.
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+public import Mathlib.Analysis.Meromorphic.Divisor
 
 /-!
 # Meromorphy and poles of the completed Riemann zeta function

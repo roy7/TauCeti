@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.QuadraticAlgebra.Cartan
+import TauCeti.Algebra.QuadraticAlgebra.Cartan
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import Mathlib.NumberTheory.Padics.PadicIntegers
 import TauCeti.LinearAlgebra.Matrix.Commute
 import TauCeti.Algebra.QuadraticAlgebra.Split
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Nat.Prime.Defs
 
 /-!
 # Orders and normalizers of Cartan subgroups over small rings

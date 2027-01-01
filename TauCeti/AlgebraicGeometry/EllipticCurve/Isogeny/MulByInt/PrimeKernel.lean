@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
 
 /-!
 # Multiplication by a prime

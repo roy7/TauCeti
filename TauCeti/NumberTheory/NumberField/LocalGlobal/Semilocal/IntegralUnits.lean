@@ -8,6 +8,11 @@ module
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.GaloisAction
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
 import Mathlib.Tactic.DSimpPercent
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.NumberTheory.RamificationInertia.Galois
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Coinduction of semi-local integral units

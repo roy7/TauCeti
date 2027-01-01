@@ -14,6 +14,7 @@ import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Algebra.Algebra.Spectrum
 import TauCeti.Topology.Algebra.Algebra.IsIntegral
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Squares of units fixed by endomorphisms and inverted by anti-endomorphisms

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.Prod
 public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.DoubleCover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coadjoint orbits of `SU(2) × SU(2)` as products of spheres

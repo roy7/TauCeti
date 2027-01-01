@@ -7,6 +7,7 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.RingTheory.NovikovSeries.Functoriality
+import TauCeti.Algebra.Group.Torsion
 
 /-!
 # Power series in a monomial of positive period

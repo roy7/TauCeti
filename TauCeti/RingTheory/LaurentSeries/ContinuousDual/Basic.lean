@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.CoefficientDuality
-public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
+import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
 
 /-!
 # The continuous residue dual of a Laurent-series field

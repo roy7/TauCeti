@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Rays
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Matrix.PrincipalMinorProd
 import TauCeti.RepresentationTheory.DiscreteSeries.LowerLiePart
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Holomorphic extension of coefficients of `K`-highest vectors

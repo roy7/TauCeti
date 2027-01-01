@@ -8,12 +8,14 @@ module
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import Mathlib.RingTheory.Coprime.Basic
-public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
-public import TauCeti.Algebra.MonoidAlgebra.Grading
-public import TauCeti.Algebra.MonoidAlgebra.Units
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.MonoidAlgebra.Units
 import Mathlib.Algebra.Order.Field.Rat
 import Mathlib.Tactic.Abel
 import TauCeti.GroupTheory.Divisible.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Algebra.MonoidAlgebra.Defs
 
 /-!
 # Relative primality along independent rays in torsion-free group algebras

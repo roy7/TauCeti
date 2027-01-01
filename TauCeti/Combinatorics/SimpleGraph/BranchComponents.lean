@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
 import Mathlib.Combinatorics.SimpleGraph.Ends.Defs
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Components left by deleting a branch vertex of a tree

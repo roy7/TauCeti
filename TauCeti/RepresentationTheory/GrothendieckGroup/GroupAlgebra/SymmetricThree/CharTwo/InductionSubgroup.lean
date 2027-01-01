@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharTwo.Simple
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharTwo
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharTwo.Simple
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharTwo
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.InducedClasses
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.Alternating
 import TauCeti.RepresentationTheory.Symmetric.Modular.Three.Alternating
 import TauCeti.RingTheory.CompositionSeries.Regular
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PGroup
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Symmetric.Standard
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The prime-to-two induction subgroup of S₃ over 𝔽₂

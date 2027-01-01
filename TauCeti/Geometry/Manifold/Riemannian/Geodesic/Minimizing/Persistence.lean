@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Local persistence of minimizing vectors

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperStandard.Head
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
-public import TauCeti.CategoryTheory.Abelian.Projective.SimpleHead
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.End
+import TauCeti.CategoryTheory.Abelian.Projective.SimpleHead
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Maps between proper standards

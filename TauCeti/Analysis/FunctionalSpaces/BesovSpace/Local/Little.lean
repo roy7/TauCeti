@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.LocalRegularity
-public import TauCeti.Analysis.Distribution.MicrolocalRegularity
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.ChangeOfVariables
+import TauCeti.Analysis.Distribution.LocalRegularity
+import TauCeti.Analysis.Distribution.MicrolocalRegularity
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.ChangeOfVariables
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Little
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local
 import TauCeti.Analysis.Distribution.ChangeOfVariables.Tempered
@@ -15,6 +15,7 @@ import TauCeti.Analysis.Distribution.OfFun
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Distribution.TestFunction.Schwartz
 import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local little Besov regularity of distributions

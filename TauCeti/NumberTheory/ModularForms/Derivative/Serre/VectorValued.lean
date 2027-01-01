@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dual.Basis
-public import TauCeti.Geometry.Manifold.ContMDiff.Basis
-public import TauCeti.NumberTheory.ModularForms.Derivative.Serre.Iterate
+import TauCeti.Geometry.Manifold.ContMDiff.Basis
+import TauCeti.NumberTheory.ModularForms.Derivative.Serre.Iterate
+public import Mathlib.NumberTheory.ModularForms.Derivative
 
 /-!
 # Vector-valued Serre derivatives in a finite basis

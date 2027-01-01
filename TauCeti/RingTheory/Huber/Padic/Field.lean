@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.AdicHom.Basic
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.Padic.Basic
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.Topology.Algebra.Ring.Subring
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Analysis.Normed.Group.Ultra
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # The p-adic numbers are a Tate ring

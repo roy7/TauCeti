@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Factorizations.CM5a
-public import TauCeti.Algebra.Homology.CochainComplex.Opposite
+import TauCeti.Algebra.Homology.CochainComplex.Opposite
 
 /-!
 # Projective resolutions of bounded above cochain complexes

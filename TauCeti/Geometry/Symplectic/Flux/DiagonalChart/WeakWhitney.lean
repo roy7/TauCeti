@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer
 public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.CompactSupport
-public import TauCeti.Geometry.Symplectic.Flux.DiagonalChart
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart.WeakWhitney
+import TauCeti.Geometry.Symplectic.Flux.DiagonalChart
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart.WeakWhitney
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.DiagonalChart
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Neighborhood
+public import TauCeti.Geometry.Symplectic.Flux.Endpoint
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ContMDiffMap
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Manifold.TwistedProd
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The endpoint flux of symplectomorphisms near the identity

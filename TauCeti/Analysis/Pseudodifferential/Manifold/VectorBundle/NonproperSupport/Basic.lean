@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Cutoff
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators between bundles without proper support

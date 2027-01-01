@@ -13,6 +13,8 @@ import Mathlib.Algebra.MvPolynomial.Variables
 import Mathlib.RingTheory.Polynomial.Basic
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.MvPolynomial.Flat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Coherence of multivariate polynomial rings

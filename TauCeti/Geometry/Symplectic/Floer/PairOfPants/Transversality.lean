@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Linearization.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder.Linearization.Fredholm
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.Evaluation
+import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.Evaluation
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.W1p
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+public import TauCeti.Analysis.Sobolev.Conformal.Evaluation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian variations make the operator of a pair of pants in a closed manifold onto

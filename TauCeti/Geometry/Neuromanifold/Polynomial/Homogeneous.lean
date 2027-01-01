@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Neuromanifold.Polynomial.Constructors
-public import TauCeti.Geometry.Neuromanifold.Polynomial.Presentation
+import TauCeti.Geometry.Neuromanifold.Polynomial.Presentation
 
 /-!
 # Homogeneous coefficient presentations of polynomial models

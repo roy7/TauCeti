@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.RingQuot.Abelianization
 public import TauCeti.RingTheory.DividedPowerAlgebra.RobyAlgebra
 public import TauCeti.RingTheory.PolynomialLaw.Determinant
-public import TauCeti.RingTheory.PolynomialLaw.Power
+import TauCeti.RingTheory.PolynomialLaw.Power
 
 /-!
 # The determinant coordinate ring

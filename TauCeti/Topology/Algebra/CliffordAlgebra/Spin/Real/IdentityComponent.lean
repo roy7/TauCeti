@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Connected
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.OneOne
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinorNorm
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Connected
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.OneOne
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.SpinorNorm
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+public import TauCeti.Topology.Algebra.QuadraticForm.SpecialOrthogonal
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
+import TauCeti.Topology.Algebra.Group.Connected
 
 /-!
 # The image of `Spin(p, q)` is the identity component of `SO(p, q)`

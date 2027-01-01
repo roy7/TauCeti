@@ -12,6 +12,8 @@ import TauCeti.Algebra.Module.GradedModule.FormalCharacter
 import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.FiniteType.DotAction
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.CharacterFormula
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Vector
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 import
   TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.FiniteDimensional
 

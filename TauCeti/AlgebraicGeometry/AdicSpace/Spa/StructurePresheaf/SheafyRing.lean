@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SheafForEveryPresentation
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.SubsetLimit
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sheafy and stably sheafy Huber rings

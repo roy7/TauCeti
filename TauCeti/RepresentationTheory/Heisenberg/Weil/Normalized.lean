@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
 public import TauCeti.Algebra.Module.EvenFunction
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 import TauCeti.LinearAlgebra.Determinant.Idempotent
@@ -16,6 +16,7 @@ import TauCeti.RepresentationTheory.Heisenberg.Weil.Parity
 import TauCeti.RepresentationTheory.Heisenberg.Weil.Projective
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.ProjectiveRepresentation.DeterminantNormalization
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Finite
 
 /-!
 # The normalized finite Weil representation

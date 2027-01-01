@@ -12,6 +12,11 @@ import TauCeti.Data.Nat.Factorization.Basic
 import TauCeti.Data.Nat.GCD
 import TauCeti.Data.Rat.NumDenDvd
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
+import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
+import TauCeti.NumberTheory.LocalField.RealAddValuation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The denominator theorem for rams

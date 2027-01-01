@@ -10,16 +10,18 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 public import Mathlib.Algebra.Category.ModuleCat.Products
 public import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import Mathlib.RingTheory.Flat.CategoryTheory
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
 public import TauCeti.Algebra.Homology.CyclesComplex
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
-public import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
+import TauCeti.Algebra.Homology.Semisimple
 public import TauCeti.CategoryTheory.GradedObject.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.Algebra.Homology.Split
+import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
 
 /-!
 # The Künneth map on the homology of a tensor product of complexes

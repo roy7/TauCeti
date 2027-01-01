@@ -13,6 +13,8 @@ import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Measure.Subtype
 import TauCeti.Topology.Algebra.Module.Trace
 import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stationary varifolds: planes and constant plane fields

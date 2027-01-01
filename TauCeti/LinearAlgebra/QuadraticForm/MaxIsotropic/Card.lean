@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import TauCeti.LinearAlgebra.Submodule.Basic
 import TauCeti.LinearAlgebra.Submodule.CardFinrank
 import TauCeti.LinearAlgebra.Submodule.Compl
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Counting maximal isotropic subspaces over a finite field, by intersection dimension

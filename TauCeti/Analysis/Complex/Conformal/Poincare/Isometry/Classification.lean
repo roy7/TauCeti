@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.Poincare.Isometry.Equiv
-public import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Isometry
+import TauCeti.Analysis.Complex.Conformal.SchwarzPick.Isometry
 import TauCeti.Analysis.Complex.Isometry
-public import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Analysis.InnerProductSpace.Isometry
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The isometries of the Poincaré disc are the disc automorphisms and their conjugates

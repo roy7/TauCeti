@@ -10,7 +10,7 @@ public import TauCeti.Algebra.Lie.Orthogonal.TypeD.SpinCarrier.GraphAutomorphism
 public import TauCeti.GroupTheory.FixedPointCandidate
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.GraphTwisted
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 
 /-!
 # The three families on a type-`D` diagram, and the candidate groups of `Dₙ(q)` and `²Dₙ(q)`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.CondExp
-public import TauCeti.Probability.Distributions.Tilted
+import TauCeti.Probability.Independence.CondExp
+import TauCeti.Probability.Distributions.Tilted
 import Mathlib.Probability.Independence.Integration
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Gaussian change of measure with a known random drift

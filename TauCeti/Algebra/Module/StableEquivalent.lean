@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Module.StablyFree.Basic
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 public import Mathlib.RingTheory.Finiteness.Prod
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.LinearAlgebra.Pi
 
 /-!
 # Stable equivalence of modules

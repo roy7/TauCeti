@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.FixedPoints
-public import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.FixedPoints
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Orbits of a Coxeter element on the roots

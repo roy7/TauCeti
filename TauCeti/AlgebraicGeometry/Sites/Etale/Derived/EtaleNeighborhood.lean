@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
-public import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
-public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
+import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.EtaleNeighborhood
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
+public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 
 /-!
 # Complexes of étale sheaves on étale neighbourhoods of a geometric point

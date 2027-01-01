@@ -11,6 +11,12 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Position.Group
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.UnitaryExtension
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.LinearAlgebra.UnitaryGroup
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positions for diagonal forms

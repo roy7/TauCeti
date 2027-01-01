@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
 public import TauCeti.Combinatorics.PlanarMatching.ArcPositions
 import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Coefficients
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The closed formula for the coefficients of the Jones–Wenzl projections

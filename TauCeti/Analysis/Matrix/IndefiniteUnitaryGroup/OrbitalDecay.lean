@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.CosetNorm
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.NormBall
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.NormBall
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+public import Mathlib.MeasureTheory.Group.Defs
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 /-!
 # Decay of orbital averages on matrix isometry groups

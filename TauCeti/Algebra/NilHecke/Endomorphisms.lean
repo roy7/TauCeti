@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.NilHecke.Basis
+import TauCeti.Algebra.NilHecke.Basis
 public import TauCeti.Algebra.NilHecke.Scalars
-public import TauCeti.RingTheory.MvPolynomial.Demazure.Pairing
+import TauCeti.RingTheory.MvPolynomial.Demazure.Pairing
 public import Mathlib.Algebra.Central.End
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.ArtinBasis
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The nilHecke algebra as a matrix algebra over symmetric polynomials

@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.DiscConfiguration
-public import TauCeti.Topology.Connected.DiscComplement
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.DiscConfiguration
+import TauCeti.Topology.Connected.DiscComplement
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Configuration
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Moving configurations while protecting closed discs

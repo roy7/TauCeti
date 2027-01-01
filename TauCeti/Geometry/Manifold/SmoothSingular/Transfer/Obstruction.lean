@@ -7,6 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SingularHomology.Basic
 public import TauCeti.Geometry.Manifold.SmoothSingular.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Necessity of the homotopy hypothesis in smooth-chain transfer

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ModuleAlgebra.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
-public import TauCeti.QuantumGroups.QuantumInteger.Binomial
+import TauCeti.QuantumGroups.QuantumInteger.Binomial
 public import TauCeti.QuantumGroups.QuantumPlane.Operators
 
 import Mathlib.Tactic.Ring

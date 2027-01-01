@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Triadic.PairRecoloring
+import TauCeti.Combinatorics.Hypergraph.Triadic.PairRecoloring
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Positivity
+public import TauCeti.Combinatorics.Hypergraph.Triadic.Basic
+import TauCeti.Combinatorics.Hypergraph.Polyad.Map
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Top regularity after moving vertices between matched cells

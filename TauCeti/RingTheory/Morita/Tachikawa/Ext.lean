@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
 public import TauCeti.Algebra.Module.Generator
 import TauCeti.Algebra.Module.Generator.Injective
 public import TauCeti.RingTheory.DominantDimension.Basic
@@ -20,6 +20,10 @@ import TauCeti.Algebra.Homology.Ext.Presentation
 import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.RingTheory.Artinian.End
+public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+import Mathlib.Algebra.Category.ModuleCat.Injective
 
 /-!
 # Müller's theorem: dominant dimension of an endomorphism ring and self-extensions

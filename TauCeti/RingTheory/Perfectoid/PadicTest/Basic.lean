@@ -11,16 +11,20 @@ public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.TestRing
-public import TauCeti.Algebra.Category.ModuleCat.Basic
+import TauCeti.Algebra.Category.ModuleCat.Basic
 public import TauCeti.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
+import TauCeti.RingTheory.Perfectoid.Integral.AbsolutelyIntegrallyClosed
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Pi
-public import TauCeti.RingTheory.TestRing
+import TauCeti.RingTheory.TestRing
 
 import Mathlib.Algebra.Regular.Pi
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.CharZero.NatCast
 import TauCeti.RingTheory.AdicCompletion.Principal
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cells and `p`-adic tests

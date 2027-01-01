@@ -7,8 +7,8 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Stieltjes
 public import Mathlib.Topology.Instances.EReal.Lemmas
-import TauCeti.Topology.Instances.EReal
-import TauCeti.Topology.Instances.EReal.Affine
+public import TauCeti.Topology.Instances.EReal
+public import TauCeti.Topology.Instances.EReal.Affine
 
 /-!
 # Stieltjes functions with values in the extended reals

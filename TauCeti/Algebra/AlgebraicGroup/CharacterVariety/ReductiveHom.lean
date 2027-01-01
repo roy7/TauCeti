@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
 public import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.RepresentationTheory.Intertwining.Conj
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
 
 /-!
 # Reductive homomorphisms to the points of an affine group

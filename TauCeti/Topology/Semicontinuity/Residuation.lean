@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.EReal.Quantale
-public import TauCeti.Topology.Instances.EReal
+import TauCeti.Data.EReal.Quantale
+import TauCeti.Topology.Instances.EReal
+public import Mathlib.Topology.Semicontinuity.Defs
+public import Mathlib.Algebra.Order.Quantale
+public import Mathlib.Data.EReal.Basic
 
 /-!
 # Semicontinuity of extended real additive residuation

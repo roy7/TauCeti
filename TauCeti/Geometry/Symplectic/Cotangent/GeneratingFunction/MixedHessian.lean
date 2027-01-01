@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The intrinsic mixed Hessian of a function on a product of manifolds

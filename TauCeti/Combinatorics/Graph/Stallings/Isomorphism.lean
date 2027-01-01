@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Serre.Degree
-public import TauCeti.Combinatorics.Graph.Stallings.Morphism
+import TauCeti.Combinatorics.Graph.Stallings.Morphism
+public import TauCeti.Combinatorics.Graph.Stallings.Folded
 
 /-!
 # Isomorphisms of based labelled graphs

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
-public import TauCeti.LinearAlgebra.Finsupp.CoordinateInclusion
-public import TauCeti.LinearAlgebra.Finsupp.Supported
+import TauCeti.LinearAlgebra.Finsupp.CoordinateInclusion
+import TauCeti.LinearAlgebra.Finsupp.Supported
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
-public import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.LinearAlgebra.Matrix.ToLin
 
 /-!
 # `GL_∞(A)` as the finitary automorphisms of the countable free module

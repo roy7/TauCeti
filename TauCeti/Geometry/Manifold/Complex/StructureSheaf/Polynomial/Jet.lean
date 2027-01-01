@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Polynomial.ClosedSubspace
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LocalRing
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Completion.Basic
 import TauCeti.Geometry.Manifold.Complex.StructureSheaf.StalkPullback
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.Ideal.Quotient.Operations
 import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 import Mathlib.Analysis.Analytic.Polynomial
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Polynomial germs modulo powers of the maximal ideal

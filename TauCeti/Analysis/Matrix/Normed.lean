@@ -18,6 +18,7 @@ import Mathlib.Topology.UniformSpace.Matrix
 import TauCeti.Analysis.Normed.Ring.Units
 import TauCeti.Data.Matrix.Mul
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Topologies from matrix norms, and limits of products

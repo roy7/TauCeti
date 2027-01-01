@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Reparametrization
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Reparametrization
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Map
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex normal bundle of a reparametrized curve

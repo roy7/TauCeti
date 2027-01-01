@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
 import TauCeti.Geometry.Lie.FundamentalVectorField.FixedTangentSubspace
 import TauCeti.Geometry.Manifold.Riemannian.Invariant
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints.Submanifold
 import TauCeti.Geometry.Symplectic.Manifold.Invariants.FixedLocus
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Analysis.Convex.DualHull
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Torus moment images of the fixed components of a subgroup

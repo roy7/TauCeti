@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Block
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Block
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.PowerSum.Ram
 import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Regular
+import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.CycleWord
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Cocenter.Basic
+public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Atomic traces of the cycle-block elements on positive letters

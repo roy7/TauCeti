@@ -10,6 +10,9 @@ public import TauCeti.Analysis.Sobolev.W1p.Restriction
 import TauCeti.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
+import TauCeti.MeasureTheory.Integral.EndpointEstimates
+import TauCeti.Analysis.Sobolev.W1p.Density
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Boundary energy estimates on infinite strips

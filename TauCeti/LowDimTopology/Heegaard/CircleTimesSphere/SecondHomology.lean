@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere.FirstHomology
-public import TauCeti.LowDimTopology.Heegaard.DehnFilling.SecondHomology
+import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere.FirstHomology
+import TauCeti.LowDimTopology.Heegaard.DehnFilling.SecondHomology
 import TauCeti.LowDimTopology.Heegaard.Balanced
 import TauCeti.LowDimTopology.Heegaard.Periodic.Lattice
+public import TauCeti.LowDimTopology.Heegaard.DehnFilling.Diagram
+public import TauCeti.LowDimTopology.Heegaard.CircleTimesSphere
 
 /-!
 # The periodic domains of the diagram of `S¹ × S²` and the second homology of `S¹ × S²`

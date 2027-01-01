@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Geometry
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Basic
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.Dual
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.Evaluation.Dual
 
 import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.WordMonomial
 import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+public import TauCeti.LinearAlgebra.Matrix.Kronecker.Power
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Schur map for a weight Levi

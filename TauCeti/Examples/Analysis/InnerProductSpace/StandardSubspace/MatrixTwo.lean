@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.StandardSubspace.Data
 public import TauCeti.Analysis.Matrix.RowMajor.Frobenius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Modular data for a nontracial state on two by two matrices

@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
-public import TauCeti.Probability.Distributions.Dirichlet.Marginal
+import TauCeti.Probability.Distributions.Dirichlet.Marginal
 import TauCeti.Probability.Distributions.Dirichlet.Factorization
+import TauCeti.Analysis.Normed.Module.Normalize.Measurable
+import TauCeti.Probability.Distributions.Gaussian.ChiSquared
+public import TauCeti.Probability.Distributions.Dirichlet.Basic
+public import Mathlib.Probability.Distributions.Beta
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Squared coordinates of a uniform sphere point

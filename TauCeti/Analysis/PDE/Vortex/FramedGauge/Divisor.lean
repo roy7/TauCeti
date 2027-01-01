@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Vortex.Existence
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Regularity
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Sobolev
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.Uniqueness
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The divisor classifies the Sobolev gauge orbits of framed plane vortices

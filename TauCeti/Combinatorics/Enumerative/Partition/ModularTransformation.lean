@@ -6,11 +6,12 @@ Authors: Bastiaan J Braams, The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.DedekindEta
-public import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.Analysis.Complex.Sqrt
 public import TauCeti.Combinatorics.Enumerative.Partition.AnalyticGenFun
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Transformation
+public import Mathlib.Analysis.RCLike.Sqrt
 
 /-!
 # The modular transformation of the partition generating function

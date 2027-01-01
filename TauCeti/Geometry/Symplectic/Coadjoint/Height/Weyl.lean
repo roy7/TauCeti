@@ -5,14 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra.GroupLieAlgebra
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.AdjointOrbit
-public import TauCeti.Geometry.Lie.Subgroup.Weyl.Finite
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
+import TauCeti.Geometry.Lie.Subgroup.Weyl.AdjointOrbit
+import TauCeti.Geometry.Lie.Subgroup.Weyl.Finite
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.RootPlane
 public import TauCeti.RepresentationTheory.OrbitSpace
 import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
 import TauCeti.Geometry.Lie.Subgroup.Weyl.OrbitSpace
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.InvariantForm
+import TauCeti.Geometry.Symplectic.Coadjoint.Height
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Lie.Subgroup.Weyl.Group
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Algebra.Lie.Coadjoint.Height
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Torus.Conjugacy
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Weyl group indexes the critical points of a regular height

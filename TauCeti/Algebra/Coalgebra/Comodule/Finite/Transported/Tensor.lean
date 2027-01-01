@@ -7,7 +7,10 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.ExternalTensor
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.MarkedMonoidalEquivalence
-public import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import TauCeti.Algebra.Coalgebra.Comodule.Transport
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor coactions transported across an equivalence

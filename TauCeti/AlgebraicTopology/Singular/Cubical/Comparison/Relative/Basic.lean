@@ -8,13 +8,15 @@ module
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.Relative
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Relative
 import TauCeti.Algebra.Homology.ComplexShape.Basic
 import TauCeti.Algebra.Homology.ModuleCat.Cokernel
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # The relative comparison of cubical and simplicial singular chains

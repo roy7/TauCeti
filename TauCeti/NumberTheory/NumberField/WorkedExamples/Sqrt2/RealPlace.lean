@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
 import TauCeti.NumberTheory.NumberField.Index.PowerBasis
 import TauCeti.NumberTheory.NumberField.Minpoly
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # The real places of `ℚ(√2)`

@@ -20,6 +20,8 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
 import TauCeti.LinearAlgebra.ExteriorAlgebra.AlgebraMapInv
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The scalar-part trace of a Clifford algebra

@@ -12,9 +12,10 @@ import Mathlib.RingTheory.TensorProduct.Free
 import TauCeti.Algebra.Algebra.SMulDistribClass
 import TauCeti.Algebra.Group.Submonoid.MulAction
 import TauCeti.Algebra.Module.LinearMap.CompHom
-import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 public import TauCeti.Algebra.Group.Action.MulDistribMulAction
 public import TauCeti.RepresentationTheory.Coinduced.Semilinear.Basic
+import TauCeti.LinearAlgebra.LinearIndependent.Semilinear
 
 /-!
 # `(φ, N, G)`-modules and their endomorphism algebras

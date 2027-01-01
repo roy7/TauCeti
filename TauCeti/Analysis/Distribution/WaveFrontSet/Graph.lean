@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Calculus.ProjectionGraph
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+public import TauCeti.Analysis.Distribution.TestFunction.ChangeOfVariables
+import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a measure on a smooth graph

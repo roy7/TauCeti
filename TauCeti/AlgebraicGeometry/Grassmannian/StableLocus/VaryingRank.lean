@@ -7,13 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.Grassmannian.StableLocus.Basic
 public import TauCeti.RingTheory.Grassmannian.VaryingRank
-public import TauCeti.AlgebraicGeometry.Scheme.Rank
-public import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.BaseChange
-public import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
+import TauCeti.AlgebraicGeometry.Scheme.Rank
+import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.BaseChange
+import TauCeti.AlgebraicGeometry.Limits.Coproduct.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
 public import TauCeti.CategoryTheory.Limits.Shapes.Products.OverClass
 public import TauCeti.RingTheory.Spectrum.Prime.Rank.Surjective
 import TauCeti.AlgebraicGeometry.Limits.Sigma
+public import TauCeti.AlgebraicGeometry.Scheme.LocallyConstant
 
 /-!
 # Classifying stable quotients of varying rank

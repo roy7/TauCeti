@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.ModularForms.LFunction
 public import TauCeti.NumberTheory.ModularForms.LevelOne.Eigenbasis
 
 import TauCeti.NumberTheory.ModularForms.LFunction.EulerProduct
+import TauCeti.NumberTheory.ModularForms.LFunction.Basic
 
 /-!
 # Nonvanishing of L-functions on the level-one newform basis

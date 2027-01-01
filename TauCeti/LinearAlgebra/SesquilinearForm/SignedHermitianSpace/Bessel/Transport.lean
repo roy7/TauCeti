@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Bessel.Basic
 import TauCeti.Algebra.Group.Subgroup.Ker
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Transport of the Bessel data along similitudes of framed pairs

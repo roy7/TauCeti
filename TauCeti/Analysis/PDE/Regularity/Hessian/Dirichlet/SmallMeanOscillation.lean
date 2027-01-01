@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.VanishingMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.VanishingMeanOscillation
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
@@ -15,6 +15,18 @@ import TauCeti.Analysis.PDE.Ellipticity.VanishingMeanOscillation
 import TauCeti.Analysis.Sobolev.FiniteMeasure
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.BoundedMeanOscillation.Sarason
+import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary.VanishingMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.VanishingMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.Hessian.Dirichlet.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
+import TauCeti.Analysis.Sobolev.Wkp.Zero
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The `W^{2,p}` Dirichlet estimate with small mean oscillation at one radius

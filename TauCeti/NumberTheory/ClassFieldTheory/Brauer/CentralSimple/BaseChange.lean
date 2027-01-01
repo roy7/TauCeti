@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.BaseChange.Naturality
+import TauCeti.Algebra.CrossedProduct.BaseChange.Naturality
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
+public import TauCeti.Algebra.BrauerGroup.BaseChange
 
 /-!
 # Scalar extension of central simple algebras is restriction of Brauer classes

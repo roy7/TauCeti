@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Exterior
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.OneFormHodgeStar
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.OneFormHodgeStar
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Exterior.OneFormHodgeStar
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.AdjointSection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hodge star of tensorial one-forms and the covariant derivative

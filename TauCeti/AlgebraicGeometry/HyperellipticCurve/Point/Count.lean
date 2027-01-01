@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.HyperellipticCurve.Point.Basic
 -- Proof-only: `N(N - 1)` and `N(N - 1)(N - 2)` as integer polynomials in `N`.
 import Mathlib.Data.Nat.Factorial.Cast
 import Mathlib.RingTheory.Polynomial.Pochhammer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Point counts of hyperelliptic curves with up to three markings

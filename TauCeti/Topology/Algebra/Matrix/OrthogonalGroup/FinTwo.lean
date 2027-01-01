@@ -9,6 +9,7 @@ public import Mathlib.Topology.Instances.Matrix
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
 import Mathlib.Topology.Instances.Int
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The sign of `O(2)` is locally constant

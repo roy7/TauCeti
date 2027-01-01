@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.AlgebraicDependence
-public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Subgroup
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.AlgebraicDependence
+import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Subgroup
 public import TauCeti.Topology.Algebra.Group.Connected
 public import Mathlib.Topology.Algebra.OpenSubgroup
+import TauCeti.RingTheory.MvPolynomial.AlgebraicSet.Irreducible
+public import TauCeti.RingTheory.MvPolynomial.AlgebraicSet
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
 
 /-!
 # Semialgebraic subsets of a subgroup

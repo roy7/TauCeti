@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.FiberBundle.Principal.Tensor
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Twist
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Twisting twice is twisting by the tensor product

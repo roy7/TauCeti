@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ExteriorPower.GramForm
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.Analysis.InnerProductSpace.ExteriorPower.GramForm
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.Invertible
+import TauCeti.LinearAlgebra.ExteriorPower.Invertible
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.BaseChange
+public import Mathlib.LinearAlgebra.ExteriorPower.BaseChange
+public import Mathlib.RingTheory.PicardGroup
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
 
 /-!
 # Exterior powers and determinants of hermitian vector bundles

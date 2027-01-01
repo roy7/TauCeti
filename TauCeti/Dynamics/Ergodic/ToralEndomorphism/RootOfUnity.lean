@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.ToralEndomorphism.Ergodic
+import TauCeti.Dynamics.Ergodic.ToralEndomorphism.Ergodic
 public import Mathlib.Algebra.Algebra.Spectrum.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
 import TauCeti.LinearAlgebra.Matrix.FiniteOrbit
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
+public import Mathlib.Dynamics.Ergodic.Ergodic
 
 /-!
 # Ergodic toral endomorphisms and roots of unity

@@ -15,6 +15,7 @@ import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RingTheory.GradedAlgebra.Cotangent
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The degrees of a system of basic invariants

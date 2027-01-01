@@ -10,9 +10,10 @@ public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import Mathlib.RingTheory.Nakayama
-public import TauCeti.RingTheory.Derivation.Ideal
+import TauCeti.RingTheory.Derivation.Ideal
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.Derivation.Localization
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # The Hessian of an element of a local ring

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.ChargeConjugation
+import TauCeti.Analysis.PDE.SeibergWitten.ChargeConjugation
 public import TauCeti.Analysis.PDE.SeibergWitten.FlatWeitzenbock
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Basic
-import Mathlib.Analysis.Normed.Affine.MazurUlam
+public import Mathlib.Analysis.Normed.Affine.MazurUlam
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Expansion
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # Charge conjugation of the flat Seiberg–Witten equations

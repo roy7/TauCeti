@@ -12,6 +12,10 @@ public import TauCeti.Algebra.GroupAction.TypeTags
 import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.NumberTheory.Cyclotomic.FixingSubgroup
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Compatibility of finite cyclotomic characters

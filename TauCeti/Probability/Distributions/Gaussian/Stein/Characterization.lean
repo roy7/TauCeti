@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.Solution
+import TauCeti.Probability.Distributions.Gaussian.Stein.Solution
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Stein's characterization of the standard normal law

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.MvPolynomial.Conjugation
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.DeterminantTests
+import TauCeti.Topology.Algebra.MvPolynomial.Conjugation
+import TauCeti.RingTheory.MvPolynomial.Evaluation.DeterminantTests
 public import TauCeti.Algebra.Group.Units.Conjugation
 import TauCeti.LinearAlgebra.FiniteDimensional.Stabilizer
 import Mathlib.Topology.Algebra.MvPolynomial
+public import TauCeti.Topology.Algebra.Group.BackwardLimits
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DetConjLinear
+public import TauCeti.LinearAlgebra.Determinant.Block
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.ContractingSubgroup
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # A determinant test for a subspace stabilizer

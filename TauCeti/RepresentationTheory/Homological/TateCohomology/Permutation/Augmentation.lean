@@ -8,8 +8,11 @@ module
 import Mathlib.Algebra.Group.TypeTags.Finite
 import Mathlib.GroupTheory.Abelianization.Finite
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Finite
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Basic
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Basic
 public import TauCeti.RepresentationTheory.Augmentation.Basic
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Herbrand quotient of the sum-zero permutation lattice

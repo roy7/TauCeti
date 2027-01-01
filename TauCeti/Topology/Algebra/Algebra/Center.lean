@@ -8,8 +8,9 @@ module
 public import Mathlib.Topology.Algebra.Algebra
 public import Mathlib.Topology.Algebra.IsUniformGroup.Basic
 public import Mathlib.Topology.UniformSpace.UniformEmbedding
-public import TauCeti.Topology.Algebra.Group.Basic
-public import TauCeti.Topology.Algebra.LinearTopology
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.LinearTopology
+public import Mathlib.Topology.Algebra.LinearTopology
 
 /-!
 # Centers of topological algebras

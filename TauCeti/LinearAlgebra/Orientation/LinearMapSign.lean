@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.Basis
+import TauCeti.LinearAlgebra.Orientation.Basis
 public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # The sign of a linear map between oriented spaces

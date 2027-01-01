@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Rank
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Relative
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DeterminantK1
 
 /-!
 # Checks for the relative group `K₀(R, I)` and its exact sequence

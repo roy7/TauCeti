@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Filter.Cofinite.Basic
-public import TauCeti.RingTheory.NovikovSeries.ExpLog
+import TauCeti.Order.Filter.Cofinite.Basic
+import TauCeti.RingTheory.NovikovSeries.ExpLog
 public import TauCeti.RingTheory.NovikovSeries.InfiniteProduct
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Orbit zeta functions and their Euler products

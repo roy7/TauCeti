@@ -6,11 +6,17 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
-public import TauCeti.Probability.Distributions.Beta.Quantile
+import TauCeti.Probability.Distributions.Beta.Quantile
 import TauCeti.Probability.Distributions.Uniform.Sphere.Dirichlet
 import TauCeti.Probability.Distributions.Beta.Square
 import TauCeti.Probability.Distributions.Affine
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.Probability.Distributions.Beta.Cdf
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Signed coordinates of a uniform sphere point

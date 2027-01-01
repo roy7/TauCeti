@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.SetTheory.Function
-public import TauCeti.ModelTheory.SetTheory.Ordinal
+import TauCeti.ModelTheory.SetTheory.Ordinal
+import TauCeti.ModelTheory.SetTheory.Pair
+public import TauCeti.SetTheory.ZFC.Basic
+import TauCeti.ModelTheory.Semantics
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # `Δ₀` formulas for the standard notions of set theory

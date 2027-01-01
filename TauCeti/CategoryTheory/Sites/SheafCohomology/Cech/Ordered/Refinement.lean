@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Ordered.HomotopyEquiv
 import TauCeti.Data.Fin.Tuple.Sort
 import TauCeti.Data.Finset.Inversions
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
 
 /-!
 # Refinements of ordered Čech complexes

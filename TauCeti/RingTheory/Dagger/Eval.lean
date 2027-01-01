@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Dagger.Map
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.BoundedEval
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Evaluating overconvergent power series on the closed unit polydisc

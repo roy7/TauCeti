@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.CanonicalMap
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tensor
-public import TauCeti.RingTheory.Flat.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tensor
+import TauCeti.RingTheory.Flat.TensorProduct
 
 /-!
 # The kernel criterion for a quotient by normal coinvariants

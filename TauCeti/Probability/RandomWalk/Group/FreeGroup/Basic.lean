@@ -10,6 +10,7 @@ public import TauCeti.Probability.RandomWalk.Group.Basic
 import TauCeti.GroupTheory.FreeGroup.StartsWith
 import TauCeti.Probability.RandomWalk.Group.OperatorNorm
 import TauCeti.Topology.Algebra.InfiniteSum.FreeGroup
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
 
 /-!
 # The simple random walk on a free group

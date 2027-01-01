@@ -9,8 +9,10 @@ public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 public import Mathlib.RingTheory.RamificationInertia.Ramification
 public import Mathlib.RingTheory.Ideal.Int
 public import Mathlib.Algebra.Order.Floor.Ring
-public import TauCeti.NumberTheory.NumberField.Units.Torsion.Basic
+import TauCeti.NumberTheory.NumberField.Units.Torsion.Basic
 import TauCeti.RingTheory.RamificationInertia.Basic
+public import Mathlib.NumberTheory.NumberField.Units.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # The truncated local-depth order of a level in a number field

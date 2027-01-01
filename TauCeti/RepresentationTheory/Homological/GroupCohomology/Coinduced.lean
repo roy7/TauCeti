@@ -9,6 +9,7 @@ public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 public import TauCeti.RepresentationTheory.Induction.TrivialSubgroup
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cohomology of modules coinduced from the trivial subgroup

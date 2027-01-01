@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.PrescribedDifferential
 import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LineTrivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.Smul
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Interpolation
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Compatible variations with a prescribed normal derivative along a submanifold

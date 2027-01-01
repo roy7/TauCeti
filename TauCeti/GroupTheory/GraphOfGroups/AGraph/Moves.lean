@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GraphOfGroups.AGraph.Comparison
+import TauCeti.GroupTheory.GraphOfGroups.AGraph.Comparison
 import TauCeti.Algebra.Group.Subgroup.Map
+public import TauCeti.GroupTheory.GraphOfGroups.AGraph.Basic
 
 /-!
 # The auxiliary moves on `𝔸`-graphs

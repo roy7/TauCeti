@@ -9,16 +9,18 @@ import TauCeti.Algebra.Category.Grp.Limits
 public import Mathlib.Algebra.Category.Grp.Limits
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.BirkhoffGuenther
-public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Block.Equation
+import TauCeti.Analysis.Meromorphic.DifferenceEquation.Block.Equation
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.Stokes.Horizontal
 public import TauCeti.CategoryTheory.Sites.AbelianSheafToGrpSheaf
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Connecting
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ExactSequence
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Connecting
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ExactSequence
 public import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
 public import TauCeti.LinearAlgebra.Matrix.RaisesDegree
 import Mathlib.CategoryTheory.Sites.LocallyInjective
 import TauCeti.LinearAlgebra.Matrix.DegreeComponent.Gram
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Map
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # The gap filtration of the integral-slope q-Stokes sheaf

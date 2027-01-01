@@ -7,18 +7,19 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
-public import TauCeti.Analysis.Calculus.DifferentialForm.Basic
-public import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 public import TauCeti.Geometry.Symplectic.Complex.Line
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Varying
-public import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
+import TauCeti.Geometry.Symplectic.Liouville.Linear.Basic
 public import TauCeti.Geometry.Symplectic.Prod.Skew
-import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
 import TauCeti.Geometry.Symplectic.JHolomorphic.ComplexDifferentiable
 import TauCeti.Geometry.Symplectic.JHolomorphic.Prod.Skew
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Geometry.Symplectic.CompatibleMetric
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 /-!
 # The linear normal model of a pseudoholomorphic curve and its taming form

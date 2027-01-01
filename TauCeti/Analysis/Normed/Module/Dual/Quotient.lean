@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Analysis.Normed.Module.Quotient
 public import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
+public import Mathlib.Analysis.Normed.Group.Quotient
 
 /-!
 # The dual of a quotient

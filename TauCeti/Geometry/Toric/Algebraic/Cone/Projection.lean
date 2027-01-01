@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Convex.Cone.Simplicial
-public import TauCeti.Geometry.Convex.Cone.Face.Map
-public import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Map
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Basic
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
+import TauCeti.Geometry.Convex.Cone.Basic
 
 /-!
 # Cones in one dimension higher and their projection

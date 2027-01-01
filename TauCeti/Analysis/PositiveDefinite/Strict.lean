@@ -10,10 +10,12 @@ public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Support
 public import TauCeti.Analysis.PositiveDefinite.FourierAtom
-public import TauCeti.Analysis.InnerProductSpace.FiniteSeparation
-public import TauCeti.LinearAlgebra.Matrix.OfReal
+import TauCeti.Analysis.InnerProductSpace.FiniteSeparation
+import TauCeti.LinearAlgebra.Matrix.OfReal
 import Mathlib.LinearAlgebra.Vandermonde
 import TauCeti.Analysis.Bochner.Fourier.Convention
+import TauCeti.Analysis.Bochner.CharFun.PosDef
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Strictly positive definite functions from the spectral support

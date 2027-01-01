@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.TensorPow
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.TensorPow
 public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.GradedPullback
 import TauCeti.AlgebraicGeometry.LineBundle.Epimorphism
 import TauCeti.AlgebraicGeometry.VectorBundle.SymmetricPower.Basic

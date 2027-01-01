@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.Frame.Basic
+import TauCeti.Algebra.Lie.Chevalley.Frame.Basic
 public import TauCeti.Algebra.Lie.Chevalley.Existence
 public import TauCeti.Algebra.Lie.Pi.Basic
 public import Mathlib.Algebra.Lie.Semisimple.Defs
@@ -19,6 +19,10 @@ import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.LinearAlgebra.RootSystem.Base.Integral
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Killing
+import TauCeti.Algebra.Lie.Chevalley.SignComparison
+import TauCeti.Algebra.Lie.Chevalley.Components
+import TauCeti.LinearAlgebra.RootSystem.Component.RootString
+public import TauCeti.Algebra.Lie.Chevalley.Reductive
 
 /-!
 # The normalized rational components of a full Chevalley frame

@@ -12,6 +12,16 @@ public import TauCeti.ModelTheory.Positive
 import TauCeti.GroupTheory.FreeGroup.Basic
 import TauCeti.GroupTheory.FreeGroup.CSA
 import TauCeti.GroupTheory.FreeGroup.Vaught
+public import TauCeti.ModelTheory.Algebra.Group.Basic
+import TauCeti.ModelTheory.Equivalence
+import TauCeti.ModelTheory.LanguageMap
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.ProperPower
+import TauCeti.ModelTheory.Complexity
+import TauCeti.Algebra.Group.Hom.Defs
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # Positive group formulas as single equations

@@ -12,8 +12,8 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Nat.Count
 public import Mathlib.Data.Sym.Sym2
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Combinatorics.Enumerative.DyckWord
-public import TauCeti.Data.List.OfFn
+import TauCeti.Combinatorics.Enumerative.DyckWord
+import TauCeti.Data.List.OfFn
 
 /-!
 # Closed tree walks traversing every edge twice

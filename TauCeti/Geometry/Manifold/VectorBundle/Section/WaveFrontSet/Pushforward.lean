@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Pushforward
-public import TauCeti.Geometry.Manifold.ContMDiffMap.ChartPreimage
+import TauCeti.Analysis.Distribution.WaveFrontSet.Pushforward
+import TauCeti.Geometry.Manifold.ContMDiffMap.ChartPreimage
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Pushforward
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundlePushforward
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+public import TauCeti.Analysis.Distribution.CutoffPushforward
+import TauCeti.Topology.FiberBundle.Pullback.Atlas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a pushforward of distribution densities

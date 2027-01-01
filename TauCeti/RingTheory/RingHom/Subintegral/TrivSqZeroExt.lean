@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TrivSqZeroExt.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Basic
 public import TauCeti.RingTheory.RingHom.Subintegral
 import TauCeti.RingTheory.Ideal.Radical
+public import Mathlib.Algebra.TrivSqZeroExt.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Subintegrality of trivial square-zero extensions

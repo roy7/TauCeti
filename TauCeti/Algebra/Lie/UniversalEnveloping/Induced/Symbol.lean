@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Character
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symbol
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
 import TauCeti.Algebra.MvPolynomial.Monomial
 import TauCeti.Data.Multiset.Sort
 import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 import TauCeti.RingTheory.MvPolynomial.Initial.Weight
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.Data.Finsupp.Multiset
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+public import Mathlib.Algebra.Lie.Character
 
 /-!
 # Symbols in a module induced from a character

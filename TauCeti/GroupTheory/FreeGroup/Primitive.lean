@@ -7,9 +7,16 @@ module
 
 public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
+import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
 import Mathlib.GroupTheory.FreeGroup.GeneratorEquiv
-public import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+public import TauCeti.Algebra.Group.ProperPower
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
 
 /-!
 # Primitive elements of free groups

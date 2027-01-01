@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
-public import TauCeti.NumberTheory.Padics.FiniteSublattice
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import TauCeti.NumberTheory.Padics.FiniteSublattice
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.AdicCompletion.Pi
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.TypeTags
 import TauCeti.Topology.Algebra.Ring.Compact
+import TauCeti.NumberTheory.Padics.RingHoms
+public import Mathlib.NumberTheory.Padics.RingHoms
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import Mathlib.Topology.Instances.ZMod
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Algebra.OpenSubgroup
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # Uniform levels of products of `p`-adic integers

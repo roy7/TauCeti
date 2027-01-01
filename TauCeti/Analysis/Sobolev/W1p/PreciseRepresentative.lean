@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Basic
+import TauCeti.Analysis.Sobolev.W1p.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
 public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.Sobolev.WeakDeriv.ContinuousRepresentative
+import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 
 /-!
 # The precise representative of a `W^{1,p}` function

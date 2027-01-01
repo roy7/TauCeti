@@ -8,7 +8,9 @@ module
 public import Mathlib.Algebra.Group.Action.End
 public import Mathlib.Algebra.Group.Subgroup.Ker
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.Perm.PermCongr
+public import Mathlib.Algebra.Group.Subgroup.Actions
+public import Mathlib.GroupTheory.GroupAction.Defs
 
 /-!
 # The permutation representation of a group action on an enumerated set

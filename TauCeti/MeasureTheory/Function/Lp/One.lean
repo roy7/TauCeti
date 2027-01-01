@@ -7,8 +7,9 @@ module
 
 public import Mathlib.MeasureTheory.Function.LpOrder
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Analysis.Normed.Order.PositiveLinearMap
+import TauCeti.Analysis.Normed.Order.PositiveLinearMap
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import Mathlib.Algebra.Order.Module.PositiveLinearMap
 
 /-!
 # The constant one in `L∞`

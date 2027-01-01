@@ -6,6 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.PositiveMonoid.Exponent
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Int.Order.Basic
+public import Mathlib.Order.Monotone.Defs
+public import Mathlib.Data.Nat.Basic
+public import Mathlib.Basic.FunLike.Basic
+public import Mathlib.Algebra.Group.Units.Defs
 
 /-!
 # Checks: the exponent map and the lowest-weight characters of the positive parahoric monoid

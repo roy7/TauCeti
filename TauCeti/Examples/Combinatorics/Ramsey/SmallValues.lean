@@ -12,6 +12,9 @@ import TauCeti.Combinatorics.Ramsey.SmallValues
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
 import TauCeti.Combinatorics.SimpleGraph.Clique.Translation
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Combinatorics.Ramsey.UpperBound
+import TauCeti.Combinatorics.SimpleGraph.Coloring.EdgeLabeling
+import TauCeti.Data.Fin.Basic
 
 /-!
 # Regression examples: small Ramsey numbers of complete graphs

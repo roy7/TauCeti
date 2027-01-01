@@ -10,6 +10,7 @@ public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Reduced.Basic
 public import TauCeti.AlgebraicTopology.TitsBuilding.Basic
 public import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
 
 /-!
 # The Steinberg module of a vector space

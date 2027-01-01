@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Lie.DirectSum
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
 -- Non-public: this supplies the inputs of the proofs, never the vocabulary of a statement.
 import TauCeti.Algebra.Lie.DirectSum
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weight vectors in direct sums

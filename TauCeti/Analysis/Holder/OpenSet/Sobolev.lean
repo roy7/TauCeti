@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Holder.OpenSet.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Sobolev.Wkp.Classical
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `C^{k,α}` functions are `W^{k,∞}` functions

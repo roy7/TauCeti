@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.Basic
+import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.Basic
 public import TauCeti.Algebra.Module.ZLattice.Family.CyclicQuotient
-public import TauCeti.Algebra.Module.ZLattice.Family.Gauge
-public import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import TauCeti.Algebra.Module.ZLattice.Family.Gauge
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.SpecialFunctions.Complex.Log.Deriv
 import TauCeti.RingTheory.RootsOfUnity.Basic
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The logarithmic gauge of a cyclic quotient of a family of tori

@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity.Smooth
+import TauCeti.Geometry.Symplectic.JHolomorphic.RemovableSingularity.Smooth
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.Complex.CauchyRiemann.BranchValue
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Removal of a branch point of a pseudoholomorphic curve

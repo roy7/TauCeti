@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Statistics.DiscriminantAnalysis.BayesRule
+import TauCeti.Statistics.DiscriminantAnalysis.BayesRule
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Tactic.NormNum
+public import TauCeti.Statistics.DiscriminantAnalysis.Gaussian
+public import TauCeti.Statistics.Learning.Risk.BayesClassifier
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: Bayes rules of Gaussian discriminant analysis

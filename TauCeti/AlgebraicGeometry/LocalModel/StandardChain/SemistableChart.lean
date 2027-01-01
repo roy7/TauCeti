@@ -14,6 +14,12 @@ import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.RingTheory.MvPolynomial.Quotient.Polystable.Regular
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+import Mathlib.RingTheory.RegularLocalRing.Polynomial
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Semistable charts of the standard chain incidence scheme in quotient rank one

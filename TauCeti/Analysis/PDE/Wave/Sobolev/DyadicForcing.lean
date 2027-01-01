@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Wave.DyadicForcing
+import TauCeti.Analysis.PDE.Wave.DyadicForcing
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Fourier.LittlewoodPaley.Tail
 import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
 import TauCeti.Analysis.SpecificLimits.DyadicSum
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Series
+import TauCeti.Analysis.PDE.Wave.InhomogeneousStrichartz
+public import TauCeti.Analysis.PDE.Wave.Propagator
+public import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousLittlewoodPaley
+import TauCeti.Analysis.Fourier.LittlewoodPaley
 
 /-!
 # The retarded wave integral of a forcing term with square-summable dyadic blocks

@@ -12,6 +12,9 @@ import TauCeti.RingTheory.Perfectoid.PadicTest.Tilt.Basic
 import TauCeti.RingTheory.Spectrum.Prime.LocallyConstant.Comap
 import TauCeti.RingTheory.Spectrum.Prime.Topology
 import TauCeti.Topology.LocallyConstant.Comap
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Locally constant functions and the primitive map on `p`-adic tests

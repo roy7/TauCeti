@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
-public import TauCeti.RingTheory.Spectrum.Prime.Semicontinuity
+import TauCeti.Algebra.Homology.ModuleCat.BaseChange.KernelQuotient
+import TauCeti.RingTheory.Spectrum.Prime.Semicontinuity
 
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.RingTheory.Spectrum.Prime.Point
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+public import Mathlib.Topology.Semicontinuity.Defs
 
 /-!
 # Semicontinuity of the fibre homology of a complex of modules

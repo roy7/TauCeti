@@ -10,6 +10,7 @@ public import TauCeti.Examples.RepresentationTheory.Smooth.Dual.Basic
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Convolution.NormalizedIndicator
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicInt.UnitProOrder
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Examples: the Hecke algebra of `ℚ_p` normalised on `ℤ_p`

@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Category.ModuleCat.Sheaf.KoszulComplex.Basic
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExactImageSieve
 import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 
 /-!
 # Exactness of the Koszul complex of a morphism to the structure sheaf

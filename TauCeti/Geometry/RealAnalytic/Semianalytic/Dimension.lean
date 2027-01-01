@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Basic
+import TauCeti.Analysis.Analytic.Submanifold.Basic
 public import TauCeti.Analysis.Analytic.Submanifold.Dimension
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Basic
 public import TauCeti.Geometry.RealAnalytic.Semianalytic.Basic
@@ -16,6 +16,12 @@ import TauCeti.Geometry.RealAnalytic.Semianalytic.Decomposition
 import TauCeti.Topology.Closure
 import TauCeti.Topology.Connected.TotallyDisconnected
 import TauCeti.Topology.DiscreteSubset
+import TauCeti.Analysis.Analytic.Submanifold.ContDiff
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Dimension of semianalytic sets

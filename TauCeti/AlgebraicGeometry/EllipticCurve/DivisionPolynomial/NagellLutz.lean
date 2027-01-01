@@ -7,9 +7,11 @@ module
 
 import TauCeti.Algebra.Squarefree
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Descent
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Basic
-public import TauCeti.RingTheory.Localization.NumDen
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Descent
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Basic
+import TauCeti.RingTheory.Localization.NumDen
+import TauCeti.AlgebraicGeometry.EllipticCurve.Integrality
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Jacobian.Point
 
 /-!
 # Nagell–Lutz integrality

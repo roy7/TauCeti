@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Connected
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FundamentalGroup
 import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.FieldExtension
-public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Homomorphism
+import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.Homomorphism
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.ShortExact
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The arithmetic fundamental group sequence of a scheme over a field

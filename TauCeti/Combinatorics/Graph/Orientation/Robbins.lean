@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Characterization
-public import TauCeti.Combinatorics.Graph.Orientation.StronglyConnected
+import TauCeti.Combinatorics.Graph.Connectivity.Ear.Characterization
+import TauCeti.Combinatorics.Graph.Orientation.StronglyConnected
 public import TauCeti.Combinatorics.Graph.Orientation.Subgraph
+public import TauCeti.Combinatorics.Graph.Connectivity.Ear.Basic
+public import Mathlib.Combinatorics.Quiver.ConnectedComponent
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Strong orientations along ear decompositions

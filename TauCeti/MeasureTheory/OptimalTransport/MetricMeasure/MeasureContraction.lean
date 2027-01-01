@@ -11,6 +11,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.DynamicPlan
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.DistortionCoefficient
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The measure-contraction property `MCP(K, N)`

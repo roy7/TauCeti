@@ -7,6 +7,8 @@ module
 
 public import TauCeti.QuantumGroups.TwoSidedBoson.Decomposition
 public import TauCeti.RepresentationTheory.Crystal.Basis.Content
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Boson operators for several indices, and the lattice spanned by words

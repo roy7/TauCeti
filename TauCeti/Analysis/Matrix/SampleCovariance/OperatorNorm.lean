@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
+import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
 public import TauCeti.Analysis.Matrix.SampleSecondMoment
 import TauCeti.Analysis.Matrix.L2OpNorm
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The operator norm of a sample covariance matrix

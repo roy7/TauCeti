@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Equiv
-public import TauCeti.Algebra.MonoidAlgebra.Basis
-public import TauCeti.Algebra.MonoidAlgebra.TensorProduct
+import TauCeti.Algebra.MonoidAlgebra.Basis
+import TauCeti.Algebra.MonoidAlgebra.TensorProduct
 import TauCeti.RepresentationTheory.FreeOfBasis
 
 /-!

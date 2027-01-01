@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Action
 public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # Continuity of the Lipschitz action

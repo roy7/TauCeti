@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.OptimalTransport.CTransform.Extended
-public import TauCeti.Topology.Semicontinuity.CompactInfimum
-public import TauCeti.Topology.Semicontinuity.Residuation
+import TauCeti.Topology.Semicontinuity.CompactInfimum
+import TauCeti.Topology.Semicontinuity.Residuation
 
 /-!
 # Regularity of infimal transforms for extended costs

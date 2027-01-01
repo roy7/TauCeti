@@ -8,8 +8,9 @@ module
 public import Mathlib.GroupTheory.Perm.ViaEmbedding
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ChangeOfRepresentative
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Trivial
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Trivial
 public import TauCeti.Topology.Algebra.Group.Perm
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Changing a transposition cocycle in the symmetric group

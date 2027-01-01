@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GaloisConjugate
-public import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Vanishing
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GaloisConjugate
+import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Vanishing
 
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
 import TauCeti.RingTheory.PowerSeries.PowChar
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Reducing the `ℓ`-depth of the level by `U_ℓ` of a Frobenius-twisted power

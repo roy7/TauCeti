@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.Category.Presentation
 public import TauCeti.Algebra.TemperleyLieb.Category.Trace
 public import TauCeti.Algebra.TemperleyLieb.JonesWenzl
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Jones–Wenzl projections in the diagram algebras: partial trace and absorption

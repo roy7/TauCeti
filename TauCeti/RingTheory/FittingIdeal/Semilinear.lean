@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FittingIdeal.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Fitting ideals and semilinear equivalences

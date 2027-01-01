@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Basic
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 import TauCeti.Analysis.Meromorphic.IsolatedZeros
 import TauCeti.Geometry.Manifold.ChartedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The divisor of a meromorphic `1`-form

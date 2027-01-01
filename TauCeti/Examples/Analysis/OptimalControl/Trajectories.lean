@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.ODE.PicardLindelof
-public import TauCeti.Analysis.OptimalControl.Trajectory
+import TauCeti.Analysis.OptimalControl.Trajectory
 import TauCeti.Examples.Analysis.ODE.NonlinearCaratheodory.Basic
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Integrability.Basic
 import Mathlib.Analysis.SpecialFunctions.NonIntegrable
 import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import TauCeti.Analysis.OptimalControl.Basic
 
 /-!
 # Examples of controlled trajectories

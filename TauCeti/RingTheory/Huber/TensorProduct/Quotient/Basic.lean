@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Huber.TensorProduct.Map.Basic
 
 import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
 
 
 /-!

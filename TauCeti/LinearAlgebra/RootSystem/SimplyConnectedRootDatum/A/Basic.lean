@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fin.Basic
+import TauCeti.Data.Fin.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Positive
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
 import TauCeti.Algebra.Group.AffineSequence
 import TauCeti.Algebra.Group.Submonoid.Telescoping
 import TauCeti.Data.Fin.DistinctPairs
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.RootSystem.Swap
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 
 /-!
 # The simply connected root datum of type `Aₙ`

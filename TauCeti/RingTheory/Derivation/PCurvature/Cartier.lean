@@ -5,14 +5,17 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.PCurvature.Flat
-public import TauCeti.RingTheory.Derivation.Frobenius.Basic
+import TauCeti.RingTheory.Derivation.PCurvature.Flat
+import TauCeti.RingTheory.Derivation.Frobenius.Basic
 public import Mathlib.LinearAlgebra.TensorProduct.Lift
 import TauCeti.LinearAlgebra.End.KatzProjector
 import TauCeti.RingTheory.Connection.Coordinates
 import Mathlib.Data.Nat.Factorial.NatCast
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.RingTheory.Derivation.PCurvature.Basic
+public import TauCeti.RingTheory.Connection.Flat
+public import TauCeti.Algebra.CharP.Frobenius.Image
 
 /-!
 # Horizontal sections and the Cartier comparison map in coordinates

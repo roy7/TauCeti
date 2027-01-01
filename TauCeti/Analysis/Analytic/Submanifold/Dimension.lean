@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Submanifold.Immersion
+import TauCeti.Analysis.Analytic.Submanifold.Immersion
 public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Const
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import TauCeti.Topology.LocallyClosed
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Dimension of analytic submanifolds and analytic dimension of sets

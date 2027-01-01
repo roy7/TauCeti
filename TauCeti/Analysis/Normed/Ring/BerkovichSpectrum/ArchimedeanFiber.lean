@@ -13,6 +13,7 @@ import Mathlib.Topology.Maps.Strict.Basic
 import TauCeti.Analysis.AbsoluteValue.Complex
 import TauCeti.Analysis.Normed.Algebra.RealField
 import TauCeti.Analysis.Normed.Field.Archimedean
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The archimedean fibre of an affine Berkovich analytification over `ℤ`

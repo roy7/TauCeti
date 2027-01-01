@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Lipschitz.Rademacher
+import TauCeti.Geometry.Manifold.Lipschitz.Rademacher
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
 import TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz
+import TauCeti.Geometry.Manifold.Lipschitz.Basic
+import TauCeti.Geometry.Manifold.Measure.Atlas
+public import TauCeti.Geometry.Manifold.ContMDiff.Holder
 
 /-!
 # Locally Lipschitz maps are Sobolev maps

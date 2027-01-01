@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Basis
-public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Product
-public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Restriction
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent
-public import TauCeti.Topology.Category.TopCat.Monoidal
+import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Product
+import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Restriction
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.Topology.Category.TopCat.Monoidal
+public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Leray–Hirsch theorem for a product with fibrewise basis classes

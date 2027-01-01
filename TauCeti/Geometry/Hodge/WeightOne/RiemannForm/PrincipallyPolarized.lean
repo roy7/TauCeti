@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 public import TauCeti.Geometry.Hodge.WeightOne.Lattice.Morphism
 public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The groupoid of principally polarized lattices with complex structure

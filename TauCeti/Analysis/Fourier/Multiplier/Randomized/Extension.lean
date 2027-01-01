@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Extension
-public import TauCeti.MeasureTheory.Function.Lp.Randomized
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+import TauCeti.MeasureTheory.Function.Lp.Randomized
+public import Mathlib.Analysis.Fourier.FourierTransform
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Extending randomized Fourier multiplier estimates to Bochner Lᵖ

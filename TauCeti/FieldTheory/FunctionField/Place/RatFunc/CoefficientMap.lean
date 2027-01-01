@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.Extension
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 public import TauCeti.RingTheory.Ideal.Span.Comap
 import TauCeti.Algebra.Polynomial.Map.Multiplicity
 import TauCeti.FieldTheory.RatFunc.Map
 import TauCeti.FieldTheory.RatFunc.NumDenom
 import TauCeti.RingTheory.Polynomial.Factors
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 
 /-!
 # Orders and residue fields under coefficient maps

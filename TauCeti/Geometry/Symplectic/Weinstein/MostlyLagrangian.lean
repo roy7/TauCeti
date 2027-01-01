@@ -11,6 +11,10 @@ import TauCeti.Geometry.Manifold.Exhaustion
 import TauCeti.Geometry.Symplectic.Weinstein.StableManifold
 import TauCeti.Geometry.Symplectic.Weinstein.Subcritical
 import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Geometry.Symplectic.ExistsCompatible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The skeleton of a Weinstein manifold is mostly Lagrangian

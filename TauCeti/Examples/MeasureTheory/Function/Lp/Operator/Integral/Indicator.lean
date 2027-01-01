@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Indicator
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Indicator
 import TauCeti.MeasureTheory.Integral.SchurTest
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Basic
 
 /-!
 # Examples: Schur's test for indicator kernels on the line

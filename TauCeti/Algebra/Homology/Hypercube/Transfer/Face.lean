@@ -8,6 +8,11 @@ module
 public import TauCeti.Algebra.Homology.Hypercube.MappingCone
 public import TauCeti.Algebra.Homology.Hypercube.Transfer
 import TauCeti.Order.Interval.Finset.Basic
+import TauCeti.Data.Finset.SubtypeNe
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Transferring a hypercube commutes with taking its faces

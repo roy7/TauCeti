@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Connection
+import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Connection
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 import Mathlib.LinearAlgebra.Basis.Prod
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 -- The derivative bridge uses the inherited model-space atlas of the type synonym.
 import all TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.SL2Tilde.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
 
 /-!
 # Curvature of the Sasaki metric on `SL₂ℝ~`

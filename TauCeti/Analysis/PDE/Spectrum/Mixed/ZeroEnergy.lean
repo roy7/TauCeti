@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Spectrum.Mixed.MinMax
-public import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
+import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
 import TauCeti.Analysis.PDE.Neumann.Multiplicity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Zero mixed eigenvalues of the Laplacian

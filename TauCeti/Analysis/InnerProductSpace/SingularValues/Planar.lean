@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import TauCeti.Analysis.InnerProductSpace.Trace.Free
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Singular values in dimension two

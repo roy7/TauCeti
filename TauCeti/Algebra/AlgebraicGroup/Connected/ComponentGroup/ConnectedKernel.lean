@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Functor
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Coordinate
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ConnectedComponent
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Component groups of quotients with connected kernel

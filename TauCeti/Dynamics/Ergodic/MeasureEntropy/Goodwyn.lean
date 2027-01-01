@@ -13,6 +13,7 @@ import TauCeti.Dynamics.Ergodic.MeasureEntropy.Iterate
 import TauCeti.Dynamics.TopologicalEntropy.Basic
 import TauCeti.Dynamics.TopologicalEntropy.Iterate
 import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.MeasurableSpace.Sum
 
 /-!
 # Goodwyn's inequality

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
+import TauCeti.CategoryTheory.Bicategory.Functor.Prelax
 public import TauCeti.CategoryTheory.Bicategory.SemistrictMonoidal.Basic
-public import TauCeti.CategoryTheory.Iso.HEq
-public import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.CategoryTheory.Iso.HEq
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Structure-preserving maps of semistrict monoidal 2-categories

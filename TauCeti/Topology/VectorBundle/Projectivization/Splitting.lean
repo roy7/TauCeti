@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.MorphismProperty.Composition
-public import TauCeti.Topology.VectorBundle.Projectivization.Tautological
+import TauCeti.Topology.VectorBundle.Projectivization.Tautological
 public import TauCeti.Topology.VectorBundle.Subbundle.LineSplitting
-public import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
+import TauCeti.Topology.VectorBundle.Subbundle.Orthogonal
 import Mathlib.Topology.VectorBundle.FiniteDimensional
+import TauCeti.Topology.VectorBundle.Subbundle.Map
+public import TauCeti.Topology.VectorBundle.Projectivization.Basic
+import TauCeti.Topology.FiberBundle.Proper
 
 /-!
 # The splitting principle for vector bundles

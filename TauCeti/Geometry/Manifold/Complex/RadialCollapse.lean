@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Symplectic.Manifold.Surface
 import TauCeti.Analysis.InnerProductSpace.Radial.Rescale
 import TauCeti.Topology.Algebra.Module.Determinant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Collapsing a coordinate disc of a Riemann surface

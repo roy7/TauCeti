@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
-public import TauCeti.NumberTheory.Padics.FractionField
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+import TauCeti.NumberTheory.Padics.FractionField
 public import Mathlib.RingTheory.Etale.Basic
 import Mathlib.RingTheory.Etale.Field
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Formal étaleness of the p-adic algebraic closure over the p-adic integers

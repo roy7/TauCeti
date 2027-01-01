@@ -7,6 +7,9 @@ module
 
 public import TauCeti.FieldTheory.GaloisGroups.Label
 public import TauCeti.RingTheory.Polynomial.Roots
+import TauCeti.FieldTheory.GaloisGroups.Degree
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Translating the variable, and depressed quartics

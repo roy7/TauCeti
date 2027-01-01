@@ -13,6 +13,9 @@ public import Mathlib.RingTheory.Invariant.Defs
 import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.FieldTheory.KrullTopology
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Integral elements fixed by a Galois group

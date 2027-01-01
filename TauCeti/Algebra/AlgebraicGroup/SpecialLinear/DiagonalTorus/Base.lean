@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RootDatum
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.A.Positive
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
 
 /-!
 # The simple roots of the special linear group

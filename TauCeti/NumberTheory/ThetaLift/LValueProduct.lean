@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Conjugate
+import TauCeti.NumberTheory.LFunctions.Grossencharacter.Conjugate
+public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Inverse
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Products of squared Hecke L-values

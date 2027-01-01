@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Adjunction.Evaluation
 public import TauCeti.AlgebraicTopology.SimplicialSet.Pointed.AddBasepoint
 public import TauCeti.AlgebraicTopology.Spectra.SymmetricSpectrum
 public import TauCeti.CategoryTheory.Monoidal.Mod.Free.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Free symmetric spectra

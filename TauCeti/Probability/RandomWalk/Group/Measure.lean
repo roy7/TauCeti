@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.Countable
+import TauCeti.MeasureTheory.Group.Convolution.Countable
 public import TauCeti.Probability.RandomWalk.Group.Basic
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # Step measures and mass functions

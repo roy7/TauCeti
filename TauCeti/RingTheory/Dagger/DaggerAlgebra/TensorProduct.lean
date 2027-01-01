@@ -7,7 +7,10 @@ module
 
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import TauCeti.RingTheory.Dagger.DaggerAlgebra.WeakCompleteness
-public import TauCeti.RingTheory.Dagger.FiniteExtension
+import TauCeti.RingTheory.Dagger.FiniteExtension
+import TauCeti.RingTheory.Dagger.NoetherNormalization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The dagger tensor product of dagger algebras

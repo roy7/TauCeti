@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Breaking
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LeftCapping.Breaking
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The chains of levels breaking off along the ends of the left capping family

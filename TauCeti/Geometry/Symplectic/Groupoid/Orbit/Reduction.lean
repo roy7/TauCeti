@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Groupoid.Orbit.FiberProduct
 public import TauCeti.Geometry.Symplectic.Groupoid.Reduction
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct.Quotient
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct.Quotient
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Groupoid reduction and orbit reduction

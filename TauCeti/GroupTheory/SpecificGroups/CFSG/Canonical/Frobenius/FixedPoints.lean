@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Canonical.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Fixed points of the Frobenius on the canonical ambient group

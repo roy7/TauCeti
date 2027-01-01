@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.Stack.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.ModuliFunctor
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 
 import TauCeti.Algebra.TensorProduct.CommonOverfield
 import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+public import Mathlib.CategoryTheory.Bicategory.Modification.Pseudo
 
 /-!
 # Field-valued objects and the point set of a stack

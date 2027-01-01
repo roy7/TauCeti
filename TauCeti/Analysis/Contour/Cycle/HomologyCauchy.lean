@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Cycle.Winding
+import TauCeti.Analysis.Contour.Cycle.Winding
 import TauCeti.Analysis.Contour.Dixon.H1Diff
 import TauCeti.Analysis.Contour.Dixon.H2.Bound
 import TauCeti.Analysis.Contour.Dixon.H2.Diff
 import TauCeti.Analysis.Contour.Dixon.FunctionDiff
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
+public import TauCeti.Analysis.Contour.Cycle.Basic
 
 /-!
 # The homology Cauchy theorem for contour cycles

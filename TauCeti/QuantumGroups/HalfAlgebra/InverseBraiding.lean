@@ -13,6 +13,8 @@ import TauCeti.Algebra.Star.Free
 import TauCeti.Data.List.OfFn
 import TauCeti.LinearAlgebra.FreeAlgebra
 import TauCeti.QuantumGroups.HalfAlgebra.WordPairing
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Inverting the braiding on Lusztig's half

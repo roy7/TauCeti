@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.QuotientGroup.Basic
-public import TauCeti.NumberTheory.HeckeRing.NormalSubgroup
-public import TauCeti.RepresentationTheory.OfMulAction.Hecke.DoubleCoset
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.NumberTheory.HeckeRing.NormalSubgroup
+import TauCeti.RepresentationTheory.OfMulAction.Hecke.DoubleCoset
+public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
+public import TauCeti.NumberTheory.HeckeRing.Commensurated
 
 /-!
 # The Hecke algebra of a normal level is a group algebra

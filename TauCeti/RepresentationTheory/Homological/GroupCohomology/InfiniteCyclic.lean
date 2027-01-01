@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.InfiniteCyclic
+import TauCeti.RepresentationTheory.Homological.GroupHomology.InfiniteCyclic
+import TauCeti.CategoryTheory.Abelian.LeftDerived
 
 /-!
 # Group cohomology of an infinite cyclic group

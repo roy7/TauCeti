@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.Global.Adeles.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
 import Mathlib.RingTheory.Flat.Basic
 import TauCeti.RepresentationTheory.GaloisDescent.Range
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 
 /-!
 # Galois descent for adeles

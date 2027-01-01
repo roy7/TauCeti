@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Differential.CyclicPermutation
 public import TauCeti.KnotTheory.Grid.Filtered.Alexander
-public import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Grading.CyclicPermutation
 public import TauCeti.Algebra.Homology.SquareZero.Filtered
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The filtered grid complex under cyclic permutation

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PlusComparison
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedRationalSubset
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PlusComparison
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PresentationIndependence
+import TauCeti.RingTheory.Huber.Henselian.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedHomeomorph
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Units of a rational coordinate ring near a point

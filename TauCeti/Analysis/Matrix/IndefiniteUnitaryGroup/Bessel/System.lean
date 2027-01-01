@@ -10,11 +10,13 @@ public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.Algebra.Group.Units.UnitOrOne
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Cut.Pair
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.SchurBound
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
 public import TauCeti.MeasureTheory.Integral.SieveSystem
 public import TauCeti.MeasureTheory.Measure.HermitianMatrix.GramDensity
 public import TauCeti.RepresentationTheory.Continuous.Unitary.StronglyContinuous
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.SplitWeyl
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local bounds and Bessel systems

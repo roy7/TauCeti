@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Periodic.Cone
+import TauCeti.Algebra.Homology.Periodic.Cone
 public import TauCeti.Algebra.Homology.Periodic.HomotopicallyProjective
 
 /-!

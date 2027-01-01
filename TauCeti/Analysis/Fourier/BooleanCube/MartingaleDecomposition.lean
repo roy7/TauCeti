@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Fourier.BooleanCube.RademacherProjection
 public import Mathlib.Data.Finset.Max
 public import TauCeti.MeasureTheory.Function.LpSeminorm.Rademacher
 import TauCeti.Analysis.Convex.StrictConvexSpace
+import TauCeti.MeasureTheory.Function.Lp.Iterated
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Walsh differences and randomized extraction of the Rademacher projection

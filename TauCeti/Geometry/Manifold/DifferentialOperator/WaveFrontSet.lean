@@ -5,18 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.Analysis.Distribution.WaveFrontSet.DifferentialOperator
 import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
+import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Localization
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Support.Local
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential operators on bundles and wave front sets

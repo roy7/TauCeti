@@ -16,6 +16,7 @@ import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.Exp.Subst
 import TauCeti.RingTheory.PowerSeries.Log.Basic
 import TauCeti.RingTheory.PowerSeries.Substitution
+import TauCeti.RingTheory.PowerSeries.Rescale
 
 /-!
 # The coefficients in the expansion of `[zⁿ] (1 - z) ^ (-α)`

@@ -18,6 +18,8 @@ import TauCeti.RingTheory.Derivation.Flow
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.Derivation
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import Mathlib.Analysis.Complex.Trigonometric
+public import Mathlib.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Stabilizers of ideals in the additive group times the torus

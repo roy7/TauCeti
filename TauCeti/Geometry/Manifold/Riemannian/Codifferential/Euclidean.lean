@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Calculus.DifferentialForm.Codifferential
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The codifferential of a Euclidean space

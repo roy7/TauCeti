@@ -6,7 +6,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.Diagonal
+import TauCeti.AlgebraicGeometry.IdealSheaf.Functor.Diagonal
+import TauCeti.AlgebraicGeometry.Morphisms.Separated.Representable
+public import Mathlib.CategoryTheory.MorphismProperty.Representable
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The diagonal of the Hilbert functor of points

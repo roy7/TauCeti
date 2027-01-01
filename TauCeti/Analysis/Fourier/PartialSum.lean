@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Periodic
+import TauCeti.Analysis.Fourier.Multiplier.Periodic
 public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
 import TauCeti.Analysis.LocallyConvex.StrongOperatorTopology.Basic
 import Mathlib.Order.Filter.AtTopBot.Interval
+public import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Normed.Operator.Dense.Basic
 
 /-!
 # Fourier partial sums on Banach-valued Lp spaces

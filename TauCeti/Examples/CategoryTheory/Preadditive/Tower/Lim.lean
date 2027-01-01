@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Padic
-public import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
+import TauCeti.Algebra.Category.ModuleCat.Tower.Padic
+import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
+public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
+public import TauCeti.Algebra.Category.ModuleCat.Tower.ProZero
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Limits
 
 /-!
 # `lim` and `lim¹` of three towers of abelian groups

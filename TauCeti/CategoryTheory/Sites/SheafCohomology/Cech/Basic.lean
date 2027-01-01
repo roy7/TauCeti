@@ -8,12 +8,14 @@ module
 public import Mathlib.Algebra.Category.Grp.Abelian
 public import Mathlib.Algebra.Homology.SingleHomology
 public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
-public import TauCeti.AlgebraicTopology.CechNerve.Basic
-public import TauCeti.AlgebraicTopology.CosimplicialObject.Homotopy
-public import TauCeti.CategoryTheory.Limits.FormalCoproducts.Cech
-public import TauCeti.CategoryTheory.Sites.IsSheafFor
+import TauCeti.AlgebraicTopology.CechNerve.Basic
+import TauCeti.AlgebraicTopology.CosimplicialObject.Homotopy
+import TauCeti.CategoryTheory.Limits.FormalCoproducts.Cech
+import TauCeti.CategoryTheory.Sites.IsSheafFor
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import Mathlib.CategoryTheory.Limits.Shapes.ConcreteCategory
+public import Mathlib.Algebra.Homology.QuasiIso
+public import Mathlib.CategoryTheory.Sites.IsSheafFor
 
 /-!
 # The augmented Čech complex of a presheaf

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.HyperplaneReflection
+import TauCeti.Analysis.PDE.EnergyForm.HyperplaneReflection
 public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.PDE.Regularity.ConstantCoefficientDecay
@@ -16,6 +16,12 @@ import TauCeti.Analysis.SpecificLimits.DecayIteration
 import TauCeti.MeasureTheory.Function.Campanato
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.PDE.DirichletProblem
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.HyperplaneReflection
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Campanato's method at a flat boundary for `-Δu = -div G`

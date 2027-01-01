@@ -10,6 +10,7 @@ import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
 import TauCeti.MeasureTheory.Integral.BoundedContinuousFunction
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel.PairingTail
 
 /-!
 # The pairing with `T1` is locally a continuous functional

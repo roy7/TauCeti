@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Duality.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.TwistedCoefficients
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Duality.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.TwistedCoefficients
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.TateDuality
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Tate's duality maps of a Demushkin group with twisted coefficients

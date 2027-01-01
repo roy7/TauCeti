@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Reciprocity
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Reciprocity
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Range
 public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.LocalNorm
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Algebra.Group.PowerClassGroup.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import TauCeti.RingTheory.NormTrace.Pi
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Idele norms from a Galois extension of exponent `n`

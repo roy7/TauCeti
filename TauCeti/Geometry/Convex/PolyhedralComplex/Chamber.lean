@@ -12,6 +12,7 @@ import TauCeti.Geometry.Convex.PolyhedralComplex.OfPolyhedron
 import TauCeti.Geometry.Convex.PolyhedralComplex.Subdivision
 import TauCeti.Geometry.Convex.PolyhedralComplex.Subcomplex
 import TauCeti.LinearAlgebra.AffineSpace.Span
+import TauCeti.Analysis.Convex.Intrinsic
 
 /-!
 # Chambers of ambient polyhedral complexes

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 
 /-!
 # Ramification of radicals in extensions of Dedekind domains

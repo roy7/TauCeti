@@ -21,6 +21,11 @@ import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.Basic
 import TauCeti.NumberTheory.LSeries.SmoothedSum.Basic
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.SafeHeight
 import TauCeti.Topology.Instances.Real.TSupport
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+import TauCeti.Analysis.MellinTransform.Basic
+import TauCeti.Analysis.Calculus.LogDeriv
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weil's explicit formula for the Riemann zeta function

@@ -9,7 +9,7 @@ public import Mathlib.LinearAlgebra.Basis.Fin
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.LinearAlgebra.Trace
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.LinearAlgebra.Matrix.ToLin
 

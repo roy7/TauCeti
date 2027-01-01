@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Counting.Levels
+import TauCeti.ModelTheory.Counting.Levels
 public import TauCeti.ModelTheory.Counting.Stratification
-public import TauCeti.ModelTheory.RelationalConfiguration.BorelIsomorphism
+import TauCeti.ModelTheory.RelationalConfiguration.BorelIsomorphism
+public import TauCeti.ModelTheory.Counting.Classes
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The bounded-rank dichotomy

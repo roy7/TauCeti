@@ -5,17 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.Analysis.Normed.Module.FiniteDimension
+import TauCeti.Algebra.Lie.Basic
+import TauCeti.Analysis.Normed.Module.FiniteDimension
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
-public import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Relation
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Relation
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.MomentMap
 
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.Subgroup.Differential
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.RepresentationTheory.Stabilizer
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Cotangent reduction at zero

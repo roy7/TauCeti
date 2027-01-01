@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Cohomology
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Cohomology
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Sign
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.ChainMap
 import TauCeti.Geometry.Manifold.Boundary.EndpointCoordinate
@@ -15,6 +15,11 @@ import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Ends
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.InternalEdge
 import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.LongEdge
 import TauCeti.Data.Set.Card
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Associativity.Gluing
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Associativity
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Signed.Cohomology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Associativity of the integral Morse cup product

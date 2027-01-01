@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tree.Plane.Interpolated.Limit
-public import TauCeti.Probability.GaltonWatson.ConditionedTree
+import TauCeti.Combinatorics.Tree.Plane.Interpolated.Limit
+import TauCeti.Probability.GaltonWatson.ConditionedTree
+public import TauCeti.Combinatorics.Tree.Plane.HeightFunction
 
 /-!
 # Height and contour functions of conditioned Bienaymé–Galton–Watson trees

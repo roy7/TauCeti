@@ -12,13 +12,14 @@ public import Mathlib.Topology.Algebra.Group.Matrix
 public import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.ContinuousLift
 import Mathlib.Topology.Instances.Matrix
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
 import TauCeti.NumberTheory.Padics.SpecialLinearGroup.SymmetricPower
 import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.MatrixCoefficient
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+public import TauCeti.LinearAlgebra.SymmetricPower.Basis
 
 /-!
 # The algebraic Peter–Weyl theorem on open subgroups of `SL₂(ℤ_p)^ι`

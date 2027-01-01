@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.TruncatedNormal.Cdf
+import TauCeti.Probability.Distributions.TruncatedNormal.Cdf
+public import TauCeti.Probability.Distributions.TruncatedNormal.Basic
+import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Regularity and endpoints of truncated normal quantiles

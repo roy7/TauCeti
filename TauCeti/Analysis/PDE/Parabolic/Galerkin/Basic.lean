@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Inhomogeneous
+import TauCeti.Analysis.ODE.Inhomogeneous
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
@@ -18,6 +18,7 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.FiniteDimensional
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Galerkin approximations of linear parabolic equations

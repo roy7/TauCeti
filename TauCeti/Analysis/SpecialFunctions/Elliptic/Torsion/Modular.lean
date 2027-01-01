@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Modular substitutions on division points

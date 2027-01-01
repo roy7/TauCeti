@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Complexification
-public import TauCeti.Topology.Algebra.CliffordAlgebra.BaseChange
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Complexification
+import TauCeti.Topology.Algebra.CliffordAlgebra.BaseChange
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Complexification
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # The unitary part of a complex Spin group

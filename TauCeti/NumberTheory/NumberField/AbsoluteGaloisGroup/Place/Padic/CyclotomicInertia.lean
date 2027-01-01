@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Frobeniu
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Jumps
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Cyclotomic characters of inertia at a place of `ℚᵃˡᵍ` above `ℓ`

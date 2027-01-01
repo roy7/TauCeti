@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Group.Ultra
 public import TauCeti.RingTheory.MvPowerSeries.HasseDeriv.Basic
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
 
 /-!
 # Hasse derivatives of restricted multivariate power series

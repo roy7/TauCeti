@@ -8,11 +8,13 @@ module
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.RingTheory.Adjoin.Basic
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 import Mathlib.RingTheory.Adjoin.FG
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.LinearAlgebra.End.Restrict
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
 
 /-!
 # Endomorphisms preserving a full lattice

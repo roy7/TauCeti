@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.HatExtension
+import TauCeti.Analysis.Fourier.Multiplier.HatExtension
 public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Hat
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.MixedDeriv
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Basic
+public import TauCeti.Algebra.Group.InwardDifference
 
 /-!
 # Mihlin bounds for tensor hat interpolation

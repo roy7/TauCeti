@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CohenMacaulay.Basic
-public import TauCeti.RingTheory.Depth.TrivSqZeroExt
+import TauCeti.RingTheory.Depth.TrivSqZeroExt
+public import TauCeti.RingTheory.TrivSqZeroExt
 
 /-!
 # Trivial square-zero extensions which are not Cohen–Macaulay

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Left.Basic
 public import TauCeti.CategoryTheory.Bicategory.Path.Functor
-public import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Evaluation
+import TauCeti.CategoryTheory.DoubleCategory.Representation.Path.Evaluation
 
 /-!
 # Horizontal representations of left-adjoint squares

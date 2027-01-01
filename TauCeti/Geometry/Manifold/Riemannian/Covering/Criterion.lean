@@ -19,6 +19,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 import TauCeti.Topology.Covering.Clopen
 import TauCeti.Topology.Homotopy.Covering
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Local isometries from complete manifolds are coverings

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.Basic
+import TauCeti.RepresentationTheory.SU2.ClebschGordan.Recoupling.Basic
 import TauCeti.Algebra.BigOperators.Finset.SumComm
 import TauCeti.RepresentationTheory.SU2.ClebschGordan.Orthogonality
+public import TauCeti.RepresentationTheory.SU2.ClebschGordan.SixJ.Basic
 
 /-!
 # The pentagon of recouplings of four spins

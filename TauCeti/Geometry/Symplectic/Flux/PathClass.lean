@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass.Stabilizer
 public import TauCeti.Geometry.Symplectic.Flux.Endpoint
+import TauCeti.Geometry.Symplectic.Flux.Trans
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flux homomorphism on path classes of symplectic isotopies

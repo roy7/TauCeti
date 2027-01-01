@@ -11,6 +11,7 @@ import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Basic
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Complement
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The algebraic connectivity of a graph

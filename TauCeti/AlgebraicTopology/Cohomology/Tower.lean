@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Category.ModuleCat.Tower.Milnor.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
 import TauCeti.AlgebraicTopology.Singular.DirectedUnion
 import TauCeti.Topology.Category.TopCat.Compact
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import Mathlib.CategoryTheory.Limits.Filtered
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Milnor sequence of singular cohomology

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Nat.Factorization.PowDvd
-public import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
-public import TauCeti.RepresentationTheory.Induction.Restriction
-public import TauCeti.RepresentationTheory.Tensor.External
+import TauCeti.Data.Nat.Factorization.PowDvd
+import TauCeti.RepresentationTheory.CharacterTable.Degree.Basic
+import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.RepresentationTheory.Tensor.External
 import TauCeti.Algebra.Group.Semiconj
+public import Mathlib.RepresentationTheory.FDRep
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The degree of an irreducible character divides the index of a central subgroup

@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Normalizer
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Maximal abelian subspaces of the symmetric matrices in a matrix Lie algebra

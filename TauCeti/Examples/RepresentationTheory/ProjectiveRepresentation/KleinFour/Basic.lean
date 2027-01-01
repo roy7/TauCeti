@@ -7,7 +7,13 @@ module
 
 public import Mathlib.Data.ZMod.Defs
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Degree
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Degree
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Tactic.Continuity
 
 /-!
 # An irreducible projective representation of `C₂ × C₂`

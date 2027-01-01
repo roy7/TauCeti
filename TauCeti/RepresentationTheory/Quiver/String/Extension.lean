@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Quiver.String.Basic
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Basic
 import TauCeti.RepresentationTheory.Quiver.Symmetrify
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # One-letter extensions of finite strings

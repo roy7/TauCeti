@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.TypeProjection
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Centralizer
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Centralizer
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Scalar
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.OrbitSumDenominator
+import TauCeti.NumberTheory.ModularForms.ThetaLift.OrbitSumDenominator
 import TauCeti.Algebra.Group.Semiconj
+public import TauCeti.NumberTheory.ModularForms.ThetaLift.ProjectionDenominator
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.AsAlgebraHom
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The central action on the forms of a descent pair

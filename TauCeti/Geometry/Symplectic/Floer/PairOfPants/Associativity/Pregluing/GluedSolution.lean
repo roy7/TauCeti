@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Gluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.InputEnd
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity.Pregluing.InputEnd
 import TauCeti.Analysis.Complex.EquivRealProd
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # The glued members of the associativity family are transversal and locally unique

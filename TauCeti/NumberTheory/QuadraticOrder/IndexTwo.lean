@@ -9,10 +9,15 @@ public import Mathlib.Algebra.Field.Equiv
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.GroupTheory.Index
 public import TauCeti.Algebra.QuadraticAlgebra.ChangeGenerator
-public import TauCeti.Algebra.QuadraticAlgebra.DualNumber
-public import TauCeti.Algebra.QuadraticAlgebra.Split
-public import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
+import TauCeti.Algebra.QuadraticAlgebra.DualNumber
+import TauCeti.Algebra.QuadraticAlgebra.Split
+import TauCeti.NumberTheory.QuadraticOrder.PrimeIdeal
 public import TauCeti.NumberTheory.QuadraticOrder.Reduction
+import TauCeti.Algebra.DualNumber.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The index-two comparison of quadratic orders

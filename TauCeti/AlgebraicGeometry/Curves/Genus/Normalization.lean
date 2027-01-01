@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.Curves.Normalization
 public import TauCeti.AlgebraicGeometry.Normalization.Basic
 import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
 import TauCeti.AlgebraicGeometry.Normalization.Finite
+import TauCeti.AlgebraicGeometry.Normalization.Modification
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The normalization genus of a curve

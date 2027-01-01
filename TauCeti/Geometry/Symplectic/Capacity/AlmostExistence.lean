@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Capacity.Monotonicity
+import TauCeti.Geometry.Symplectic.Capacity.Monotonicity
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Dynamics.Flow.Periodic.Limit
 import TauCeti.Geometry.Manifold.Flow.Complete
@@ -15,6 +15,10 @@ import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.LocallyContractible
 import TauCeti.Geometry.Manifold.RegularValue.Factorization
 import TauCeti.Geometry.Symplectic.Hamiltonian.Characteristic
+public import TauCeti.Geometry.Symplectic.Capacity.Relative
+public import TauCeti.Geometry.Symplectic.Hamiltonian.AlmostExistence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Contractible almost existence from a finite capacity

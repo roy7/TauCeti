@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.TwistingSheaf
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.TwistingSheaf
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Pullback
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Ext
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Section
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 
 /-!
 # Universal property of polynomial projective space

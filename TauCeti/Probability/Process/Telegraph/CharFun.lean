@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Complex.Trigonometric
 public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
-public import TauCeti.Probability.Process.Telegraph.RandomSign
+import TauCeti.Probability.Process.Telegraph.RandomSign
 import TauCeti.Analysis.Bochner.CharFun.Basic
 import TauCeti.Analysis.ODE.SecondOrder.ConstantCoefficients
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Probability.Distributions.Exponential.Basic
+public import TauCeti.Probability.Process.Telegraph.Basic
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # The characteristic function of the telegraph process

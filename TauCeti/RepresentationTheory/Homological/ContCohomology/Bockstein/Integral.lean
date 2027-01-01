@@ -8,9 +8,11 @@ module
 import TauCeti.Algebra.Group.ULift.Torsion
 public import TauCeti.Data.ZMod.TrivialAction
 public import TauCeti.Data.ZMod.MulCastHom
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.ConnectingMap
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.ConnectingMap
 public import Mathlib.Topology.Instances.ZMod
 public import Mathlib.GroupTheory.Torsion
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegrees
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Integral Bockstein maps and finite-order characters

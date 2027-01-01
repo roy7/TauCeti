@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.FilteredColimits
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.Algebra.Category.ModuleCat.Topology.FilteredColimits
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Canonical
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 
 /-!
 # The finite-quotient colimit theorem in every degree

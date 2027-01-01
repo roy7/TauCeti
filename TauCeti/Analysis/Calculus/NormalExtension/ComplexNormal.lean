@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.RCLike
-public import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
-public import TauCeti.Analysis.Calculus.NormalExtension.Chart
+import TauCeti.Analysis.Calculus.ContDiff.ContinuousLinearMap
+import TauCeti.Analysis.Calculus.NormalExtension.Chart
+public import TauCeti.Analysis.Calculus.NormalExtension.Basic
+public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
 
 /-!
 # Charts adapted to a pseudoholomorphic curve

@@ -6,6 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Topology.MetricSpace.GromovHausdorff.Correspondence
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Basic
 
 /-!
 # Marked Gromov–Hausdorff convergence

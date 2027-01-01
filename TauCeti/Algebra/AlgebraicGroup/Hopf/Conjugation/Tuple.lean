@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Simultaneous conjugation on finite tuples of points

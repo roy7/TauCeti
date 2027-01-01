@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Hadamard.OrderOne
+import TauCeti.Analysis.Complex.Hadamard.OrderOne
 import TauCeti.Analysis.Complex.GrowthOrder.Zero.Summability
+public import TauCeti.Analysis.Complex.GrowthOrder
+import TauCeti.Analysis.Meromorphic.Divisor
+public import Mathlib.Analysis.Meromorphic.Divisor
+import Mathlib.Analysis.Convex.Contractible
 
 /-!
 # Real-part partial fractions for order-one entire functions with zeros in a vertical strip

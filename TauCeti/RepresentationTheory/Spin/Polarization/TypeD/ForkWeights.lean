@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.GraphAutomorphism
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.GraphAutomorphism
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.KostantLattice
 
 /-!
 # The fork-weight vectors in the type-D spin representation

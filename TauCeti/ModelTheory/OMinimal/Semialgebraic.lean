@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
 public import TauCeti.ModelTheory.OMinimal.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Semialgebraic sets in o-minimal structures

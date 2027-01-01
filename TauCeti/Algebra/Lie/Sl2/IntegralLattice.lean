@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Module.Lattice.Full
 public import TauCeti.Algebra.Lie.Sl2.Standard
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Form
-public import TauCeti.LinearAlgebra.CoordinateLattice
-public import TauCeti.RingTheory.Binomial
+import TauCeti.LinearAlgebra.CoordinateLattice
+import TauCeti.RingTheory.Binomial
 import Mathlib.Tactic.FinCases
 
 /-!

@@ -11,10 +11,12 @@ public import TauCeti.Data.Fin.Tuple.Sort
 public import TauCeti.Data.Finsupp.MonomialOrder.DegRevLex
 public import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 public import TauCeti.Order.Hom.Lex
-public import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
+import TauCeti.RingTheory.MvPolynomial.DeterminantalIdeal
 import Mathlib.Order.Interval.Finset.Fin
 import Mathlib.Order.Preorder.Finite
 import TauCeti.GroupTheory.Perm.Subgroup
+public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
+public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Maximal minors, Plücker evaluation and quadratic straightening relations

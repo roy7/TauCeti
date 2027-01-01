@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.HomLocalDatum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Terms.Parabolic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Terms.Parabolic
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.StandardData
-public import TauCeti.NumberTheory.ThetaLift.StandardData.Frame
+import TauCeti.NumberTheory.ThetaLift.StandardData.Frame
 public import TauCeti.NumberTheory.ThetaLift.StandardData.ReadsAt
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.LocalDatum.StandardRow
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Terms
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Vacuum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
 
 /-!
 # Terms of the theta kernel on the standard row and column data

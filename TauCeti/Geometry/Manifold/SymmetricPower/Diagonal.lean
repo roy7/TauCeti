@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.Topology.Codiscrete
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.Sym.Incidence
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # The diagonal of a symmetric power and holomorphic curves

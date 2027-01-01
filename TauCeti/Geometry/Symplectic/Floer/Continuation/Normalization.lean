@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Continuation.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Continuation.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Normalizing the Hamiltonians of a continuation cylinder

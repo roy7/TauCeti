@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Comparison
+import TauCeti.Probability.MarkovChain.Comparison
 public import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.Algebra.BigOperators.Group.List.ConsecutivePairs
 import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
 import TauCeti.MeasureTheory.Group.Measure
 import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import TauCeti.Probability.MarkovChain.DirichletForm
 
 /-!
 # Comparison of random walks on a finite group by words

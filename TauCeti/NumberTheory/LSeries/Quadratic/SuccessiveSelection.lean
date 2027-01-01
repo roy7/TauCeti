@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Quadratic.WindowSelection
+import TauCeti.NumberTheory.LSeries.Quadratic.WindowSelection
+public import TauCeti.NumberTheory.LSeries.Quadratic.PrimeWindowDensity
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
+public import TauCeti.MeasureTheory.Integral.IntervalIntegral.ClippedSum
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Successive selection of Legendre twists

@@ -8,6 +8,8 @@ module
 import TauCeti.Data.Matrix.Countable
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.CentralPhase
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.MatrixQuotient
+import TauCeti.NumberTheory.NumberField.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Central Fourier coefficients of integrated frame expansions

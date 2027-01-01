@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Module
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.PadicPow
+import TauCeti.Topology.Algebra.GroupAction.TypeTags
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Abelian pro-`p` groups with a continuous action as modules over `ℤ_p[[Γ]]`

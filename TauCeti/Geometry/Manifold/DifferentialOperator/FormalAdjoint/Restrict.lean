@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Existence
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Restrict.Section
-public import TauCeti.Topology.VectorBundle.Riemannian.Pullback
+import TauCeti.Topology.VectorBundle.Riemannian.Pullback
 import TauCeti.Geometry.Manifold.Metrizable
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.MeasureTheory.Integral.ComapSubtype
 import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # Formal adjoints of restricted differential operators between sections

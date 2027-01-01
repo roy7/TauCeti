@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Computability.SingleOracle.Agreement
 public import TauCeti.Computability.Priority.Injury.Basic
-public import TauCeti.Computability.Enumeration.Code
-public import TauCeti.Computability.RE
+import TauCeti.Computability.Enumeration.Code
+import TauCeti.Computability.RE
+import TauCeti.Computability.Partrec.FiniteSet
 
 /-!
 # Preservation of agreement along a stage enumeration

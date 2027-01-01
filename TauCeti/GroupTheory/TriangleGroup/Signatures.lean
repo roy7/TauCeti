@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.PermutationTriple.Orders.Basic
-public import TauCeti.GroupTheory.TriangleGroup.Hyperbolic
+import TauCeti.GroupTheory.TriangleGroup.Hyperbolic
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.GroupTheory.TriangleGroup.Cyclic
 import TauCeti.GroupTheory.TriangleGroup.Dihedral
@@ -14,6 +14,7 @@ import TauCeti.GroupTheory.TriangleGroup.Polyhedral
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Linarith
+public import TauCeti.GroupTheory.TriangleGroup.Basic
 
 /-!
 # Triangle group signatures: the spherical and Euclidean parameter triples

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.OrbitSpace
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.OrbitSpace
 public import TauCeti.Topology.Algebra.Module.ModuleTopology
 import TauCeti.Topology.Algebra.GroupAction.LocallyClosedOrbit
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
+public import TauCeti.RepresentationTheory.Stabilizer
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Locally closed coadjoint orbits are embedded

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
-public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Basic
+import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Basic
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.SpecialLinear.Cartan.Killing
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The real rank of `𝔰𝔩_n(ℝ)`

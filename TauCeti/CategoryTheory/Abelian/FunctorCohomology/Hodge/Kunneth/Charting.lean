@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
-public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.UnivPoint
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.Algebra.Category.CommAlgCat.HodgePair.UnivPoint
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
+public import TauCeti.Algebra.Category.CommAlgCat.HodgePair.Basic
 
 /-!
 # Charting subfunctors on Hodge pairs

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.FirstOrder.BaseChange
 public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.Sugawara
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.SpecialLinear
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Loop equivariance of the first-order transport of critical-level modules

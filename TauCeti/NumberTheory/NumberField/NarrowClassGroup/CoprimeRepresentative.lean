@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
 import Mathlib.RingTheory.DedekindDomain.Factorization
 import TauCeti.LinearAlgebra.Span.Basic
-public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 
 /-!
 # Coprime representatives of narrow ideal classes

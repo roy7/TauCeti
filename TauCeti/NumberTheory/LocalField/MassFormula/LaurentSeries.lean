@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Infinite
-public import TauCeti.NumberTheory.LocalField.MassFormula.Main
+import TauCeti.NumberTheory.LocalField.MassFormula.Infinite
+import TauCeti.NumberTheory.LocalField.MassFormula.Main
 public import TauCeti.RingTheory.LaurentSeries.LocalField
+public import TauCeti.NumberTheory.LocalField.MassFormula.Basic
 
 /-!
 # Totally ramified extensions of `𝔽_q((X))`

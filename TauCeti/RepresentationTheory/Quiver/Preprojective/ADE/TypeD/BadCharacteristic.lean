@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.InducedSubgraph
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.InducedSubgraph
 import all TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Grading
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The bad characteristic of the type-`D` cyclic quotient

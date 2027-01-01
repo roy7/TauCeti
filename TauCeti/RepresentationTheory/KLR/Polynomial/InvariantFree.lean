@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.CentralScalars
-public import TauCeti.RingTheory.MvPolynomial.PermInvariant.FiberSubgroup
+import TauCeti.RingTheory.MvPolynomial.PermInvariant.FiberSubgroup
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import TauCeti.LinearAlgebra.Basis.Pi
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import Mathlib.Data.Finite.Perm
 import Mathlib.GroupTheory.Index
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polynomial families are free over the invariant families

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.HomogeneousUnits
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous.HomogeneousUnits
 public import TauCeti.RingTheory.Polynomial.Resultant.GenericDepressed.Basic
+public import TauCeti.RingTheory.GradedAlgebra.Localization.Away
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Homogeneous units away from the generic depressed discriminant

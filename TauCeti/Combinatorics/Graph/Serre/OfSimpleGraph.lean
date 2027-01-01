@@ -7,15 +7,16 @@ module
 
 public import Mathlib.Algebra.Order.Group.End
 public import TauCeti.Combinatorics.Graph.Serre.Aut
-public import TauCeti.Combinatorics.Graph.Serre.Convex.Basic
+import TauCeti.Combinatorics.Graph.Serre.Convex.Basic
 public import TauCeti.Combinatorics.Graph.Serre.Cycle.Forest
 public import TauCeti.Combinatorics.Graph.Serre.CyclicallyReduced
-public import TauCeti.Combinatorics.Graph.Serre.Tree
-public import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.Combinatorics.Graph.Serre.Tree
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.SimpleGraph.Backtracking
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
 import TauCeti.Combinatorics.SimpleGraph.Maps
 import TauCeti.Data.List.Chain
+public import TauCeti.Combinatorics.Graph.Serre.Reduction
 
 /-!
 # Connectivity and trees of the Serre graph of a simple graph

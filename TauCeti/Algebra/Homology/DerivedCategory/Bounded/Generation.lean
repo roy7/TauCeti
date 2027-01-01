@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.Heart
-public import TauCeti.CategoryTheory.Triangulated.TStructure.Bounded
+import TauCeti.Algebra.Homology.DerivedCategory.Heart
+import TauCeti.CategoryTheory.Triangulated.TStructure.Bounded
+public import Mathlib.CategoryTheory.Triangulated.Generators
+public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 
 /-!
 # Generation by cohomology objects

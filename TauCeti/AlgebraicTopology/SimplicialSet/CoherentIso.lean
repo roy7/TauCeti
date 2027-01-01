@@ -7,11 +7,15 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.CoherentIso
 public import Mathlib.AlgebraicTopology.SimplicialSet.NerveCodiscrete
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Groupoid
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
-public import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
-public import TauCeti.CategoryTheory.Codiscrete
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Groupoid
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.NatTrans
+import TauCeti.AlgebraicTopology.SimplicialSet.TrivialFibration
+import TauCeti.CategoryTheory.Codiscrete
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # The standard edge in the coherent isomorphism

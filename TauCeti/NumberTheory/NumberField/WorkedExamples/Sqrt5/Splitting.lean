@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
-public import TauCeti.NumberTheory.NumberField.Quadratic.Splitting
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Splitting
 import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 import TauCeti.NumberTheory.LegendreSymbol.Five
 import TauCeti.NumberTheory.NumberField.Minpoly
 import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Invariants
+public import Mathlib.NumberTheory.LegendreSymbol.Basic
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # The splitting law of `ℚ(√5)`

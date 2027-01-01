@@ -7,9 +7,10 @@ module
 
 public import Mathlib.FieldTheory.IntermediateField.Basic
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
-public import TauCeti.Data.Finset.Basic
+import TauCeti.Data.Finset.Basic
 public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Subfield
-public import TauCeti.NumberTheory.Multiquadratic.Subfield.Count
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Count
+import TauCeti.NumberTheory.Multiquadratic.Subfield.Lattice
 
 /-!
 # The quadratic subfields are exactly the subset-product subfields

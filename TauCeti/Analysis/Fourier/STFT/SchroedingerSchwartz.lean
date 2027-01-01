@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.STFT.Basic
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Comparison
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Comparison
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 import TauCeti.Analysis.Fourier.FourierCharDeriv
 import TauCeti.Analysis.Fourier.LpSpace.Modulation
 import TauCeti.Analysis.PositiveDefinite.FourierAtom
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Schwartz
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Centered shifts of Schwartz functions

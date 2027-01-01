@@ -8,11 +8,14 @@ module
 public import TauCeti.Algebra.Lie.Cohomology.Continuous.Basic
 public import TauCeti.Algebra.Lie.Current.ResidueCocycle
 public import TauCeti.Algebra.Lie.Current.Topology
-public import TauCeti.Algebra.Lie.Loop.Cocycle
+import TauCeti.Algebra.Lie.Loop.Cocycle
 public import Mathlib.Topology.LocallyConstant.Basic
 -- Non-public: used only inside proofs.
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Algebra.Lie.Killing.InvariantForm
+import TauCeti.Algebra.Lie.Killing.Perfect
+public import Mathlib.Algebra.Lie.Killing
 
 /-!
 # Continuous cochains on formal currents

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Adjacent.Differentials
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Adjacent.Differentials
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Normal
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Triple.Differentials
-public import TauCeti.Algebra.Homology.Contraction.FourTerm
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Triple.Differentials
+import TauCeti.Algebra.Homology.Contraction.FourTerm
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Triple.Terms
+public import TauCeti.Algebra.Homology.Contraction.Basic
 
 /-!
 # The adjacent braid product contracts to the common evaluation complex

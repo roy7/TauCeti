@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
 public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Complex
-public import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Involution
+import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Involution
 public import TauCeti.RingTheory.Morita.ModuleEnd
 -- Private: transporting eigenspaces along the evaluation isomorphism.
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+public import TauCeti.LinearAlgebra.Eigenspace.Involution
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Graded Clifford modules and their multiplicity spaces

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiniteBase
-public import TauCeti.Topology.Category.TopCat.Trivialization
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.FiniteBase
+import TauCeti.Topology.Category.TopCat.Trivialization
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import Mathlib.Topology.CWComplex.Classical.Finite
+public import TauCeti.Topology.Category.TopCat.Fiber
+public import Mathlib.Topology.FiberBundle.Basic
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # The cohomology of a fibre bundle over a finite CW complex

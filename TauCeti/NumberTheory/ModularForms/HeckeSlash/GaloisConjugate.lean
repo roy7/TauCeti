@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GaloisConjugate
 import TauCeti.NumberTheory.MulChar.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Hecke eigenvectors under Galois conjugation

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Covolume
-public import TauCeti.Algebra.Module.ZLattice.Basic
+import TauCeti.Algebra.Module.ZLattice.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.Quotient
 public import TauCeti.GroupTheory.QuotientGroup.LiftPeriodic
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Op

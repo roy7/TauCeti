@@ -10,6 +10,7 @@ public import Mathlib.Probability.Martingale.Basic
 public import TauCeti.Probability.Process.SimpleProcess.Basic
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Probability.Martingale.QuadraticSums
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Second moment of the elementary integral against a square-integrable martingale

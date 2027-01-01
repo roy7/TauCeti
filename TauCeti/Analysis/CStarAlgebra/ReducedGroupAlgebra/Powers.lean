@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Combination
-public import TauCeti.Analysis.CStarAlgebra.Basic
+import TauCeti.Analysis.CStarAlgebra.Basic
 public import TauCeti.Analysis.CStarAlgebra.ReducedGroupAlgebra.Basic
-public import TauCeti.Analysis.InnerProductSpace.Projection.Averaging
+import TauCeti.Analysis.InnerProductSpace.Projection.Averaging
 public import TauCeti.GroupTheory.PowersGroup
 
 /-!

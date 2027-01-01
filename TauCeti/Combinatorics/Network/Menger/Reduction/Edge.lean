@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Pi
-public import TauCeti.Combinatorics.Network.Menger.Edge
+import TauCeti.Combinatorics.Network.Menger.Edge
+public import TauCeti.Combinatorics.Network.SetFlow
+public import TauCeti.Combinatorics.Network.Augmentation
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Algebra.Order.Group.Int
 
 /-!
 # The auxiliary-network reduction for edge Menger

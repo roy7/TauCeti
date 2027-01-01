@@ -13,6 +13,8 @@ import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.GroupTheory.QuotientGroup.Map
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Card
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.SignedQuotient
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The projective principal congruence quotient `PSL₂(ℤ) ⧸ GammaProjective N`

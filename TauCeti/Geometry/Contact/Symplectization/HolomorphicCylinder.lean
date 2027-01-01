@@ -10,6 +10,7 @@ import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Periodic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
+public import TauCeti.Geometry.Contact.StableHamiltonian
 
 /-!
 # Holomorphic cylinders in `ℝ × V`

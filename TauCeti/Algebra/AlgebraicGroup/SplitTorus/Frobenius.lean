@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Frobenius
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Frobenius
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.LinearMap
 
 /-!

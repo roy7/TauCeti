@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Pullbacks
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
-public import TauCeti.CategoryTheory.Preadditive.Endomorphism
+import TauCeti.CategoryTheory.Preadditive.Endomorphism
 
 /-!
 # Base change of endomorphisms of commutative group schemes

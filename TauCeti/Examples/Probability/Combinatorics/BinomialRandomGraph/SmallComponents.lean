@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.SmallComponents
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.SmallComponents
 
 /-!
 # Regression example: the number of vertices of `G(n, 2 / n)` in large components

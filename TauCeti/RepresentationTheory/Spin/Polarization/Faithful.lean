@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Lie.Prod
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Representation
 import TauCeti.RepresentationTheory.Spin.OddStructure
+import TauCeti.RepresentationTheory.Spin.Structure
 
 /-!
 # Faithfulness of the spin Lie representations

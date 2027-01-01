@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.Maximal.Lp
+import TauCeti.Probability.Martingale.Transform.Maximal.Lp
 public import TauCeti.Probability.Martingale.PaleyWalsh.FiniteFiltration
 import TauCeti.Probability.Martingale.PaleyWalsh.JumpNorm
 import TauCeti.Probability.Martingale.MaximalInequality.Weighted
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Extrapolation for martingales with predictable jump norms

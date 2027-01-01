@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Discrepancy.Determinant
-public import TauCeti.Combinatorics.Discrepancy.SetSystem
+import TauCeti.Combinatorics.Discrepancy.Determinant
+import TauCeti.Combinatorics.Discrepancy.SetSystem
+public import TauCeti.Combinatorics.Discrepancy.Basic
+public import Mathlib.LinearAlgebra.Matrix.Notation
 
 /-!
 # Sharpness and empty cases of the discrepancy volume bound

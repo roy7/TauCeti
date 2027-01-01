@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.GroupAction.BisetProduct
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Levi.IwahoriFiltration
 import Mathlib.Tactic.Group
 import TauCeti.GroupTheory.DoubleCoset.TwistedConj
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # The twisted-product comparison for affine Deligne–Lusztig cells

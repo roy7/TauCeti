@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.DegreeZero
-public import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Projective.DegreeZero
+import TauCeti.RepresentationTheory.KLR.Content.Graded.Finite
+public import TauCeti.RepresentationTheory.KLR.Content.Grading
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ProjectiveBasis
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Ideal
+public import TauCeti.RingTheory.GradedAlgebra.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded indecomposable projectives of fixed-content quiver Hecke algebras

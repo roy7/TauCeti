@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Volume.Distribution
+import TauCeti.Geometry.Contact.Volume.Distribution
+public import TauCeti.Geometry.Contact.Distribution
+import TauCeti.Geometry.Contact.Levi
+public import TauCeti.Geometry.Contact.Volume
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The orientation of a contact structure in dimension `4 k + 3`

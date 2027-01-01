@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Cylinder
+import TauCeti.Analysis.Sobolev.Cylinder
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import TauCeti.Analysis.Sobolev.Morrey.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.ReProdIm
 import TauCeti.MeasureTheory.Integral.Lebesgue.Strip
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
+public import TauCeti.Analysis.Sobolev.Strip.Jet
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Morrey's estimate on the cylinder

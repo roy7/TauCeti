@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Descent
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Kernel
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Kernel
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The special orthogonal group scheme of a flat-locally split form of even rank

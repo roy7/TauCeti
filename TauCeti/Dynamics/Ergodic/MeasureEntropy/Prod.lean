@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Factor
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.FinitePartition
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Approximation
 import TauCeti.MeasureTheory.Measure.ProdApproximation
 import TauCeti.MeasureTheory.MeasurableSpace.Prod
 import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # Entropy of product systems

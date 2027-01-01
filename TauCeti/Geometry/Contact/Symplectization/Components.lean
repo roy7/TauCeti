@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Coorientation
+import TauCeti.Geometry.Contact.Coorientation
 public import TauCeti.Geometry.Contact.Symplectization.Trivialization
-public import TauCeti.Topology.VectorBundle.Orientation.ZeroSectionCompl
+import TauCeti.Topology.VectorBundle.Orientation.ZeroSectionCompl
 import TauCeti.Topology.VectorBundle.Orientation.PositiveSection
+public import TauCeti.Topology.VectorBundle.Orientation.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The connected components of the symplectization of a contact structure

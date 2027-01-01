@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.Module
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+public import TauCeti.Geometry.Lie.FundamentalVectorField.Right
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal
+import TauCeti.Geometry.Manifold.VectorField.Regularity
 
 /-!
 # Invariant coordinates on the tangent bundle of a principal bundle

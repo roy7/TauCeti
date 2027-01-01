@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty
 public import TauCeti.RingTheory.HochschildHomology.Basic
-import TauCeti.Algebra.Algebra.Hom
+public import TauCeti.Algebra.Algebra.Hom
 import TauCeti.Algebra.Homology.Linear
 
 /-!

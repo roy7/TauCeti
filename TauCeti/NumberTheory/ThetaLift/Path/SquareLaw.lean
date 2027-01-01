@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.MatchedFunctions.SquareLaw
 public import TauCeti.NumberTheory.ThetaLift.Path.Tuples
 public import TauCeti.NumberTheory.ThetaLift.Path.Turn
 import TauCeti.Data.Matrix.ColumnRowPartitioned
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The square-law exchange on a turn of a path

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AddCircle
+import TauCeti.Algebra.AddCircle
 public import TauCeti.Algebra.CrossedProduct.TwoTorsion
-public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.BaseChange
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Invariant
 import TauCeti.NumberTheory.LocalField.Henselian
+public import TauCeti.Algebra.BrauerGroup.BaseChange
 
 /-!
 # The local invariant of central simple algebras

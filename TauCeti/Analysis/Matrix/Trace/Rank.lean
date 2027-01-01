@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.InnerProductSpace.Trace.OpNorm
+import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.Topology.Algebra.Module.Trace
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Rank-sensitive trace bounds for matrices

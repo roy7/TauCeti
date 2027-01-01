@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.OrbitCount.Basic
+import TauCeti.GroupTheory.Perm.OrbitCount.Basic
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
 
 /-!
 # Inserting copies of points into the cycles of a permutation

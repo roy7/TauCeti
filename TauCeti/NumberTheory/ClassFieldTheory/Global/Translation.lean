@@ -8,12 +8,15 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.TotallyPositive
 public import Mathlib.FieldTheory.Galois.Abelian
 import TauCeti.FieldTheory.Galois.Compositum
-import TauCeti.FieldTheory.Galois.Restriction
+public import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.GroupTheory.Abelianization.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.TotallyPositiveNorm
 import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Norm
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Reciprocity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The translation theorem of class field theory

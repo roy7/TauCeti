@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Solvable.Composition.Series
+import TauCeti.GroupTheory.Solvable.Composition.Series
 public import TauCeti.GroupTheory.CompositionSeries.JordanHolder
+public import TauCeti.GroupTheory.Solvable.DerivedLength
 
 /-!
 # Derived length and composition length

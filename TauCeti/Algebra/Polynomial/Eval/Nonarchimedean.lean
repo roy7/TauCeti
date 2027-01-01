@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Order.Ring.IsNonarchimedean
 public import Mathlib.Algebra.Polynomial.Monic
 public import Mathlib.RingTheory.IntegralClosure.IsIntegral.Defs
-public import TauCeti.Algebra.Order.Ring.IsPowMul
+import TauCeti.Algebra.Order.Ring.IsPowMul
+public import Mathlib.Basic.Real.Basic
 
 /-!
 # Evaluation of polynomials under nonarchimedean functions

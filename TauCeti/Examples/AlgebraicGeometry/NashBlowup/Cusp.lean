@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NashBlowup.Normalized.Iterate
-public import TauCeti.AlgebraicGeometry.NashBlowup.Trivial
-public import TauCeti.Examples.AlgebraicGeometry.Modules.LocallyFreeQuotient.Cusp.Spec
+import TauCeti.AlgebraicGeometry.NashBlowup.Trivial
+import TauCeti.Examples.AlgebraicGeometry.Modules.LocallyFreeQuotient.Cusp.Spec
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Dense
 import TauCeti.AlgebraicGeometry.NashBlowup.Normalized.Trivial
 import TauCeti.Examples.AlgebraicGeometry.Scheme.CuspNotSmooth
 import TauCeti.AlgebraicGeometry.Geometrically.Reduced
+public import TauCeti.Examples.AlgebraicGeometry.Modules.LocallyFreeQuotient.Cusp.Basic
+public import TauCeti.AlgebraicGeometry.NashBlowup.Iterate
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFreeQuotient.Basic
 
 /-!
 # Checks: the Nash blowup of the cusp

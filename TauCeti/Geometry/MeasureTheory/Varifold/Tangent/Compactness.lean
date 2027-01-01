@@ -9,6 +9,9 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.Tangent.Basic
 public import TauCeti.MeasureTheory.Measure.LocallyFiniteMeasure.Topology
 import TauCeti.MeasureTheory.Integral.CompactlySupported
 import TauCeti.MeasureTheory.Measure.LocallyFiniteMeasure.Compactness
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Compactness of the set of varifold tangents

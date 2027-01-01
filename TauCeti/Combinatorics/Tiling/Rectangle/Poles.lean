@@ -8,6 +8,8 @@ module
 public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 public import Mathlib.Topology.Order.IntermediateValue
 public import TauCeti.Combinatorics.Tiling.Rectangle.Segment
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The poles of a rectangle tiling

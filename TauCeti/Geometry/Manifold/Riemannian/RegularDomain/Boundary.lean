@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Sublevel
+import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Sublevel
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
-public import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.ChainRule
+import TauCeti.Geometry.Manifold.Riemannian.Hessian.Isometry
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Isometry
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inward normal and the second fundamental form of a regular domain

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.One
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.One
 public import Mathlib.CategoryTheory.Subfunctor.Image
 import TauCeti.AlgebraicGeometry.Hilbert.Basic
 import TauCeti.CategoryTheory.Yoneda
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Graph
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Relative effective Cartier divisors of degree zero and one are representable

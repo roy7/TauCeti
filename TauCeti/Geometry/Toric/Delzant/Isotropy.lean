@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Geometry.Toric.Delzant.Free
-public import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
+import TauCeti.Geometry.Toric.Delzant.Free
+import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
 
 import TauCeti.Algebra.AddCircle
 import TauCeti.LinearAlgebra.LinearIndependent.Basic
+public import TauCeti.Geometry.Toric.Delzant.Level
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isotropy groups of labelled Delzant presentations

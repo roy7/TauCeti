@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Algebra.Basic
 public import Mathlib.Algebra.Ring.Opposite
-public import TauCeti.NumberTheory.HeckeRing.Algebra
+import TauCeti.NumberTheory.HeckeRing.Algebra
 public import TauCeti.NumberTheory.HeckeRing.Commutativity
-public import TauCeti.NumberTheory.HeckeRing.LinearExtension
+import TauCeti.NumberTheory.HeckeRing.LinearExtension
 
 import TauCeti.NumberTheory.HeckeRing.Multiplicity.Equiv
+public import TauCeti.NumberTheory.HeckeRing.Associativity
 
 /-!
 # The anti-automorphism of a Hecke ring induced by an anti-involution

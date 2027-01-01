@@ -13,6 +13,7 @@ import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 import TauCeti.Topology.VectorBundle.Hom
 import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Convergence of vectors in the total space of a vector bundle

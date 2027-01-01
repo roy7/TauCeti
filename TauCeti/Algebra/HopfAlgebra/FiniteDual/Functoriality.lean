@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Bialgebra.Equiv
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 
 /-!

@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
-public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.AreaClass
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.Geometry.Manifold.DeRham.MappingTorus.AreaClass
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.TimeClass
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Period
 import TauCeti.AlgebraicTopology.Singular.Kunneth.AddCircle
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.FiberPeriod
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cohomology class of the symplectic form of a suspension

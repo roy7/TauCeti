@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic
-public import TauCeti.Geometry.Manifold.Riemannian.CoulombGauge.Disconnected
+import TauCeti.Geometry.Manifold.Riemannian.CoulombGauge.Disconnected
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Hodge theorem in degree one

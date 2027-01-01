@@ -8,8 +8,9 @@ module
 public import Mathlib.Topology.CWComplex.Classical.Finite
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Data.Fin.PartialProd
+import TauCeti.Data.Fin.PartialProd
 public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+public import Mathlib.LinearAlgebra.Projectivization.Subspace
 
 /-!
 # The CW structure on real projective space

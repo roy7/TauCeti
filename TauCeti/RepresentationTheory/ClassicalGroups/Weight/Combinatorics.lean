@@ -15,6 +15,8 @@ public import Mathlib.Data.Finsupp.Multiset
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
 -- `Sym.ofFn`, the unordered tuple underlying an ordered one.
 public import TauCeti.Data.Sym.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The weight of a multiset

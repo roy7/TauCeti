@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.IntegrationByParts
+import TauCeti.Analysis.Sobolev.Trace.IntegrationByParts
 import TauCeti.Analysis.Sobolev.W1p.CompactSupport
 import TauCeti.Analysis.Sobolev.W1p.HyperplaneReflection
 import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import TauCeti.Analysis.Sobolev.Wkp.Translation
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+public import TauCeti.Analysis.Sobolev.Trace.Extension
+public import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The kernel of the half-space trace

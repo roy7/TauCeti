@@ -7,8 +7,8 @@ module
 
 public import Mathlib.GroupTheory.FixedPointFree
 public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-public import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
-public import TauCeti.RingTheory.Valuation.Discrete.AddVal
+import TauCeti.NumberTheory.LocalField.Unramified.ResidueField
+import TauCeti.RingTheory.Valuation.Discrete.AddVal
 import Mathlib.Data.Nat.Prime.Infinite
 import TauCeti.Algebra.Ring.Frobenius.Lift
 import TauCeti.Data.Nat.Factorization.Basic
@@ -22,6 +22,7 @@ import TauCeti.RingTheory.LocalRing.Frobenius.Lift
 import TauCeti.RingTheory.Valuation.Basic
 import TauCeti.RingTheory.Valuation.ValuativeRel.Frobenius
 import TauCeti.RingTheory.Valuation.ZPow
+public import TauCeti.NumberTheory.LocalField.Unramified.DiscreteValuation
 
 /-!
 # Frobenius congruence, fixed fields, and transcendence of `Breve E`

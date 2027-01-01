@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Orthogonal.TypeB.GeneratorRelations
+import TauCeti.Algebra.Lie.Orthogonal.TypeB.GeneratorRelations
 public import TauCeti.RepresentationTheory.Spin.Polarization.Split.Odd
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.KostantLattice
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.KostantLattice
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.KostantForm
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.SpinWeight
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegralLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
+public import Mathlib.Algebra.Lie.Sl2
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
 public import
   TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Points
 import TauCeti.Algebra.Module.NatInt

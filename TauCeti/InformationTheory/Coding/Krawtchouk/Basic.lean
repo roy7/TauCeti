@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Binomial
-public import TauCeti.InformationTheory.Hamming
+import TauCeti.Algebra.Polynomial.Binomial
+import TauCeti.InformationTheory.Hamming
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+public import Mathlib.InformationTheory.Hamming
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Polynomial.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Krawtchouk values on Hamming space

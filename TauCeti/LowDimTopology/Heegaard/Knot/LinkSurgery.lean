@@ -9,6 +9,7 @@ public import TauCeti.LowDimTopology.Heegaard.AlexanderGrading
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
 
 /-!
 # The complexes `A⁻(H, s)` of the link surgery formula and their inclusion maps

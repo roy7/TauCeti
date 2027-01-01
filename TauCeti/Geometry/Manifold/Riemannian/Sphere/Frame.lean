@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
-public import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
+import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Module.Euclidean
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame.Orthonormal
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.MaximalAtlas
 
 /-!
 # Orthonormal Clifford tangent frames and parallelizability of `S⁰`, `S¹`, `S³`, and `S⁷`

@@ -8,6 +8,22 @@ module
 public import TauCeti.MeasureTheory.Measure.Haar.RestrictedProduct.Basic
 public import TauCeti.MeasureTheory.Measure.Count.Topology
 public import Mathlib.Topology.Instances.ZMod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
+import TauCeti.MeasureTheory.Measure.Haar.InfinitePi
+import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Topology.Algebra.RestrictedProduct.Away.Decomposition
+import TauCeti.Topology.Algebra.RestrictedProduct.Finite
+import TauCeti.Topology.Algebra.RestrictedProduct.ContinuousRng
+import TauCeti.Topology.Algebra.RestrictedProduct.Sum
+import TauCeti.Topology.Algebra.RestrictedProduct.SecondCountable
+import TauCeti.Topology.Algebra.RestrictedProduct.TopologicalSpace
+import TauCeti.Analysis.SpecialFunctions.Log.Summable
+import TauCeti.Topology.Bases
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Examples for convergent restricted products of local Haar measures

@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Coordinate
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer.BaseChange
 public import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.Geometry.Hodge.Decomposition
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hodge decomposition of a representation of the Deligne torus

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
-public import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+import TauCeti.NumberTheory.Chebotarev.Density.Chebotarev
+import TauCeti.NumberTheory.Chebotarev.PrimeCounting.FrobeniusPrimeCount
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.NaturalDensity
+public import TauCeti.NumberTheory.Chebotarev.FrobeniusPrimeSet
 
 /-!
 # Natural density of Frobenius fibres: the ramified primes and Dirichlet density

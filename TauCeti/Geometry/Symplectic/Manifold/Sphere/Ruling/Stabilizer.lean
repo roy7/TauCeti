@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere.HomologyAction
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.HomologyAction
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Pushforward
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The diffeomorphisms of `S² × S²` preserving the product structure

@@ -5,7 +5,8 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # Signed and subset-weighted binomial convolutions

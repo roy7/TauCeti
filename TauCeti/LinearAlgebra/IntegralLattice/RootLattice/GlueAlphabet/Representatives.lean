@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Cos
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Glued
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeA.Weights
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Weights
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Explicit shortest dual-lattice representatives of ADE glue labels and glue words

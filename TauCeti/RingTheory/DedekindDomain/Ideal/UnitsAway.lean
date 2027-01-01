@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.Ideal.Away
 public import Mathlib.RingTheory.DedekindDomain.SInteger
-public import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.ClassGroup.Basic
 
 /-!
 # Local units and principal ideals away from finitely many primes

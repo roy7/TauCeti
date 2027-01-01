@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
-public import TauCeti.AlgebraicTopology.Disk
+import TauCeti.AlgebraicTopology.Disk
 public import TauCeti.AlgebraicTopology.Disk.LinearIsometry
-public import TauCeti.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 public import TauCeti.Topology.Order.Sublevel
 import TauCeti.Analysis.Real.Sqrt
 

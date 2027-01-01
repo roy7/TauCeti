@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.OrthogonalGroup
-public import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.Topology.Algebra.Star.Unitary
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Center
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.LinearAlgebra.UnitaryGroup
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The identity component of the real orthogonal group

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Amenable.Subgroup
-public import TauCeti.GroupTheory.Amenable.Tarski
-public import TauCeti.GroupTheory.FreeGroup.Paradoxical
+import TauCeti.GroupTheory.Amenable.Subgroup
+import TauCeti.GroupTheory.Amenable.Tarski
+import TauCeti.GroupTheory.FreeGroup.Paradoxical
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # Free groups are not amenable

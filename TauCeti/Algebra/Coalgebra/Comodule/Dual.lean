@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Contraction
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+import TauCeti.Algebra.HopfAlgebra.Antipode
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Duals of finite projective comodules

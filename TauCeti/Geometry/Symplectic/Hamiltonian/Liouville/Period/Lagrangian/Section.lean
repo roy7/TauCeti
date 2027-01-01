@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Section
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Twisted
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Twisted
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sections of a regular Lagrangian torus fibration and one-forms on its base

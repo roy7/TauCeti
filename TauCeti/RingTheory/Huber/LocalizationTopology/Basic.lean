@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RingTheory.Localization.Away.Basic
 public import Mathlib.Topology.Algebra.Nonarchimedean.Bases
-public import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Huber.OpenIdeal
+public import TauCeti.RingTheory.Huber.Basic
 
 /-!
 # The localisation topology: construction

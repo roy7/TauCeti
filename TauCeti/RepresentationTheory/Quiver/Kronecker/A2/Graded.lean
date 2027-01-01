@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.A2.Basic
-public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Betti
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Betti
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedExtEuler.Pairing
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedCartanMatrix
+public import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Betti
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
 
 /-!
 # Graded Cartan, Betti, and Euler conventions for the one-arrow quiver

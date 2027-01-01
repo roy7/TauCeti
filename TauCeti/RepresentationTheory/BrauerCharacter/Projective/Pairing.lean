@@ -26,6 +26,9 @@ import TauCeti.RepresentationTheory.OfModule
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.RingTheory.RootsOfUnity.Henselian
 import TauCeti.RingTheory.RootsOfUnity.Transfer
+import TauCeti.RepresentationTheory.FDRep.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The pairing of projective characters with Brauer characters

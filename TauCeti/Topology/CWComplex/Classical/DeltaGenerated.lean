@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Compactness.DeltaGeneratedSpace
-public import TauCeti.Topology.CWComplex.Classical.Quotient
+import TauCeti.Topology.Compactness.DeltaGeneratedSpace
+import TauCeti.Topology.CWComplex.Classical.Quotient
+public import Mathlib.Topology.Compactness.DeltaGeneratedSpace
+import TauCeti.Topology.Convenient.GeneratedBy
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # CW complexes are delta-generated, hence locally path-connected

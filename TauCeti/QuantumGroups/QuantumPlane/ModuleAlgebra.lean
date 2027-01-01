@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantumPlane.Operators
-public import TauCeti.QuantumGroups.UqSl2.TensorProduct
+import TauCeti.QuantumGroups.UqSl2.TensorProduct
 
 import Mathlib.Tactic.Ring
+public import TauCeti.QuantumGroups.UqSl2.Hopf
+public import TauCeti.Algebra.Bialgebra.Module.TensorProduct
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The quantum plane as a `U_q(sl₂)`-module algebra

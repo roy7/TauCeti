@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
-public import TauCeti.Data.Matrix.Pullback
-public import TauCeti.LinearAlgebra.Matrix.Idempotent.Elementary
+import TauCeti.Data.Matrix.Pullback
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Elementary
+public import Mathlib.RingTheory.LocalRing.Pullback
 
 /-!
 # The Mayer–Vietoris sequence of `K₀` at `K₀(A₁) × K₀(A₂)`

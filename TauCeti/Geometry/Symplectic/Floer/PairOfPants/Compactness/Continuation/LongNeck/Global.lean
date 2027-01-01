@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.LongNeck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.LongNeck
 import TauCeti.Geometry.Symplectic.Floer.Compactness.Exhaustion.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Closed
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Continuation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Chart
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The pair of pants at the long-neck end of the continuation family, on the whole domain

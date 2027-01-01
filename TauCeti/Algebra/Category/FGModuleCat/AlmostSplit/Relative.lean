@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Approximation
+import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Approximation
 public import TauCeti.CategoryTheory.AlmostSplit.Relative
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 public import Mathlib.RingTheory.HopkinsLevitzki
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.Sequence
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+import TauCeti.RingTheory.Artinian.FiniteLength
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Auslander–Smalø almost split sequences in subcategories

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Perfectoid.FontaineTheta
-public import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Perfection
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Twisted.FontaineTheta
-public import TauCeti.RingTheory.WittVector.Ramified.PTypical
+import TauCeti.RingTheory.WittVector.Ramified.PTypical
 
 import TauCeti.RingTheory.Perfectoid.Untilt
 import TauCeti.RingTheory.WittVector.AdicLift
 import TauCeti.RingTheory.WittVector.MapEquiv
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The ramified Fontaine map and Mathlib's `p`-typical Fontaine map

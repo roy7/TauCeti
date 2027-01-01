@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
 public import TauCeti.Analysis.Convex.Conjugate.Basic
-public import TauCeti.Analysis.PDE.HopfLax.Lipschitz
+import TauCeti.Analysis.PDE.HopfLax.Lipschitz
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.Deriv.Slope
@@ -21,6 +21,7 @@ import TauCeti.Analysis.Convex.FenchelMoreau
 import TauCeti.Analysis.Convex.Legendre.Basic
 import TauCeti.Analysis.Convex.Subdifferential.Basic
 import TauCeti.Analysis.Convex.Superlinear
+public import TauCeti.Analysis.PDE.HopfLax.Basic
 
 /-!
 # The Hopf–Lax value solves the Hamilton–Jacobi equation where it is differentiable

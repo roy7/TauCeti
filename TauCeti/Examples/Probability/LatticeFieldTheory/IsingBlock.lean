@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.LatticeFieldTheory.Ising.Block
 import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Probability.LatticeFieldTheory.Ising.Basic
 
 /-!
 # Two-spin Ising systems and Ising blocks

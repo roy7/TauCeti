@@ -7,6 +7,10 @@ module
 
 public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.RingTheory.DeltaRing.Localization
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Checks for the `δ`-structure on a localization

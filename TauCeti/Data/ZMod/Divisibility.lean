@@ -6,7 +6,7 @@ Authors: Chris Birkbeck, The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Units
-public import TauCeti.Data.Int.Cast.Divisibility
+import TauCeti.Data.Int.Cast.Divisibility
 
 /-!
 # Divisibility read off congruences modulo `n`

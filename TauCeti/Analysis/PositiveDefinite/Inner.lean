@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import TauCeti.Analysis.PositiveDefinite.AddGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Stationary inner products

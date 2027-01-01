@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.SemiFredholm
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Analysis.ODE.PeriodicOrbitLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The semi-Fredholm estimates along the associativity family

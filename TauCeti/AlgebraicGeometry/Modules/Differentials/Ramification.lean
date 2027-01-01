@@ -10,14 +10,14 @@ public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteType
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.AlgebraicGeometry.LineBundle.Dual
+import TauCeti.AlgebraicGeometry.LineBundle.Dual
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rational
 public import TauCeti.AlgebraicGeometry.Modules.FiniteType
 public import TauCeti.AlgebraicGeometry.Modules.FittingIdeal.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Cokernels
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
 import Mathlib.RingTheory.Etale.Field
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
@@ -31,6 +31,10 @@ import TauCeti.LinearAlgebra.Dimension.BaseChange
 import TauCeti.RingTheory.Kaehler.BaseChange
 import TauCeti.RingTheory.Kaehler.UnramifiedBase
 import TauCeti.RingTheory.Unramified.Differentials
+import TauCeti.AlgebraicGeometry.LineBundle.Hom.Basic
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 
 /-!
 # The ramification ideal sheaf and the Picard-group Riemann–Hurwitz relation

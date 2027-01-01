@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Basic
 public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
 public import TauCeti.Probability.Distributions.Poisson.Mixed.Basic
 public import Mathlib.Probability.Distributions.Poisson.Basic
@@ -13,6 +13,7 @@ public import Mathlib.Probability.Distributions.Poisson.Basic
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 import TauCeti.Probability.Distributions.Poisson.Measurability
 import TauCeti.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.Distributions.Gamma
 
 /-!
 # Gamma mixtures of Poisson distributions

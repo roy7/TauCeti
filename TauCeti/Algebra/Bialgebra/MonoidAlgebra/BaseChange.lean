@@ -9,10 +9,11 @@ public import Mathlib.Algebra.MonoidAlgebra.MapDomain
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 public import Mathlib.RingTheory.Bialgebra.TensorProduct
 public import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.Algebra.Bialgebra.BaseChange
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 import TauCeti.Algebra.MonoidAlgebra.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Base change of monoid bialgebras

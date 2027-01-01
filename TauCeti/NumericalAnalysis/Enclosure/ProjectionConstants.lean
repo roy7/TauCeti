@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Analysis.Fourier.Wirtinger
-public import TauCeti.NumericalAnalysis.Galerkin.AubinNitsche
+import TauCeti.Analysis.Fourier.Wirtinger
+import TauCeti.NumericalAnalysis.Galerkin.AubinNitsche
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.MeasureTheory.Function.L2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Constructive projection error constants

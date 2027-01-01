@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
 import TauCeti.Algebra.Homology.ModuleCat.Surjectivity
 import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.FiniteProjective
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 
 /-!
 # Cohomology and base change over a Noetherian ring

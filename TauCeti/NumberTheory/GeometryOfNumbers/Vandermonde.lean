@@ -10,6 +10,10 @@ public import Mathlib.LinearAlgebra.Vandermonde
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 import TauCeti.Algebra.Polynomial.OfFn
 import TauCeti.NumberTheory.GeometryOfNumbers.LinearForms
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-!
 # Vandermonde–Minkowski construction of integer polynomials with small values

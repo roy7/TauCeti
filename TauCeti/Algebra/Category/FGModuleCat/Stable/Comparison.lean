@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Injective
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Category.FGModuleCat.Injective
+import TauCeti.Algebra.Category.FGModuleCat.Projective
 public import TauCeti.Algebra.Category.ModuleCat.InjectiveStable.FinitelyGenerated
 public import TauCeti.Algebra.Category.ModuleCat.ProjectiveStable.FinitelyPresented
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FullSubcategory
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.FullSubcategory
 
 import Mathlib.CategoryTheory.Limits.Constructions.EpiMono
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # Comparing stable quotients of finitely generated modules

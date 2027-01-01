@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.Hurewicz
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Chern
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Basic
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Chern
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Line.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
 public import TauCeti.Geometry.Symplectic.Floer.Examples.ComplexProjectiveSpace.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.Hurewicz
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Symplectic
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.ComplexProjectiveSpace
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The period group of complex projective space with its Fubini–Study form

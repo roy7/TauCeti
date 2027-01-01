@@ -11,6 +11,7 @@ public import Mathlib.Topology.Algebra.SeparationQuotient.Basic
 public import Mathlib.Topology.Semicontinuity.Basic
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Analysis.Normed.Lp.PiLp.ExponentComparison
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 
 /-!
 # Absolutely summing operators

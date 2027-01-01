@@ -6,9 +6,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.ContMDiff.Defs
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
 
 /-!
 # Curve speed, length and energy in a chosen metric

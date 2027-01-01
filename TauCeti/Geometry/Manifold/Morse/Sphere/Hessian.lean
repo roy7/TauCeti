@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 
 import TauCeti.Geometry.Manifold.Morse.ScalarComposition
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Stereographic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The critical Hessian of the height function on the sphere

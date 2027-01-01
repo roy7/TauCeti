@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.DiskSphere
+import TauCeti.AlgebraicTopology.Singular.DiskSphere
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Linear.Basic
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Complex
 public import Mathlib.Topology.Homotopy.Affine
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Cube.Generator
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Excisive
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.CoordinateClass
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Prod
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.Data.Fin.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The oriented generators of cubes and their cross products

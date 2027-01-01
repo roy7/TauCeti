@@ -7,10 +7,12 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Formation
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.InfinitePlace
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.TrivialLayer
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.TrivialLayer
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 
 import TauCeti.FieldTheory.RealClosure.ArtinSchreier
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
+public import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Class formations at archimedean places

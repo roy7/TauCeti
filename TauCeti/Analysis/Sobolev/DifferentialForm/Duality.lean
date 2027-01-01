@@ -10,6 +10,8 @@ public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Covector
 public import TauCeti.Analysis.Sobolev.DifferentialForm.WeakExtDeriv
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Testing weak exterior derivatives by duality

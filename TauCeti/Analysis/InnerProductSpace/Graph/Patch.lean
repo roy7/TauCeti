@@ -11,7 +11,7 @@ public import Mathlib.Analysis.InnerProductSpace.Continuous
 public import Mathlib.Topology.EMetricSpace.Lipschitz
 public import Mathlib.Topology.MetricSpace.Thickening
 public import Mathlib.Topology.MetricSpace.ProperSpace
-public import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.Order.OrderClosed
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 

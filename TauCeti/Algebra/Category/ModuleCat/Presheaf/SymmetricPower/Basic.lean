@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Monoidal
 public import TauCeti.Algebra.Category.ModuleCat.SymmetricPower.Mul
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Symmetric powers of presheaves of modules

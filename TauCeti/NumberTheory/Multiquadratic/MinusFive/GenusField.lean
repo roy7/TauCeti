@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.GenusField
-public import TauCeti.NumberTheory.Multiquadratic.CMField.Basic
+import TauCeti.NumberTheory.Multiquadratic.CMField.Basic
 import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.OddPrime
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The genus field of `ℚ(√-5)`

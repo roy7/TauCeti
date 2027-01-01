@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Semigroups.Generator.SmoothVectors
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Density of smooth semigroup vectors

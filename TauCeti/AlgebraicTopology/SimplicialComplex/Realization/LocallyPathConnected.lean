@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+public import Mathlib.Topology.Connected.LocallyPathConnected
 
 /-!
 # Local path-connectedness of weak realizations

@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Gluing
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product.Cone
 public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap.CutoffFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Gluing
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.ReproducingFamily
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of distributional sections of two vector bundles

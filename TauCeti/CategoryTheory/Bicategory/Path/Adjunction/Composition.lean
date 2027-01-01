@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Path.Adjunction.Basic
-public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
+import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 
 /-!
 # Composition of adjunctions between singleton paths

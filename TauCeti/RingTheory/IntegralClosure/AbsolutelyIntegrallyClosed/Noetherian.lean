@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
 import Mathlib.Algebra.Group.Irreducible.Lemmas
 import Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain
 import TauCeti.RingTheory.Ideal.CompatibleRoots
+import TauCeti.RingTheory.Perfection
 
 /-!
 # Noetherian absolutely integrally closed domains

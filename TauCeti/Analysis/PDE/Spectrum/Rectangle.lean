@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Spectrum.Box
-public import TauCeti.Analysis.PDE.Spectrum.CompleteFamily
+import TauCeti.Analysis.PDE.Spectrum.CompleteFamily
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
@@ -17,6 +17,9 @@ import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.Analysis.PDE.ClassicalSolution
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # The mixed spectrum of `-Δ` on a rectangle with one Dirichlet side

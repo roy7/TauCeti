@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Module.Action
-import TauCeti.Analysis.CStarAlgebra.Module.Semidef
+import TauCeti.Analysis.CStarAlgebra.Module.Action
+public import TauCeti.Analysis.CStarAlgebra.Module.Semidef
 
 /-!
 # The special factorization of vectors in Hilbert C⋆-modules

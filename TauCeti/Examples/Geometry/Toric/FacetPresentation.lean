@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Interior
-public import TauCeti.Geometry.Toric.Delzant.Interval
+import TauCeti.Geometry.Toric.Delzant.Interior
+import TauCeti.Geometry.Toric.Delzant.Interval
 
 import TauCeti.Analysis.Normed.Module.HalfSpace
+public import TauCeti.Geometry.Toric.Delzant.Basic
 
 /-!
 # Examples: facet presentations of intervals, points and half-lines

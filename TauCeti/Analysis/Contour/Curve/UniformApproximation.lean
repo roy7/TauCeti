@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.UniformSpace.UniformApproximation
-public import TauCeti.Analysis.Contour.Curve.Integrability
+import TauCeti.Analysis.Contour.Curve.Integrability
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
 
 /-!
 # Approximation of contour integrals

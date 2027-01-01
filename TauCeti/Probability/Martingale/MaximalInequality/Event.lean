@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Basic.ENNReal.Real
-public import TauCeti.Probability.Martingale.MaximalInequality.Basic
+import TauCeti.Basic.ENNReal.Real
+import TauCeti.Probability.Martingale.MaximalInequality.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.Order.IsLUB
+import TauCeti.MeasureTheory.Constructions.BorelSpace.RightContinuous
+public import Mathlib.Probability.Martingale.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Closed-level event-refined maximal inequality and running-supremum finiteness

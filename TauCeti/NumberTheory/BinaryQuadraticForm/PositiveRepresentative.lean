@@ -5,9 +5,10 @@ Authors: Wentao Li
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Content
+import TauCeti.NumberTheory.BinaryQuadraticForm.Content
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import TauCeti.NumberTheory.BinaryQuadraticForm.Basic
 
 /-!
 # Positive-leading representatives of indefinite binary forms

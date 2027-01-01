@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Submodule.EqLocus
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Basic
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Primitives
 
 /-!

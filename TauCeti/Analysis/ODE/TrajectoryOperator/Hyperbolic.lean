@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Criteria
+import TauCeti.Analysis.Fredholm.Criteria
 public import TauCeti.Analysis.ODE.GreenIntegral
-public import TauCeti.Analysis.ODE.TrajectoryOperator.APriori
+import TauCeti.Analysis.ODE.TrajectoryOperator.APriori
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trajectory operator of a constant hyperbolic coefficient

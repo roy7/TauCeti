@@ -14,7 +14,7 @@ public import Mathlib.Algebra.Central.Defs
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.RingTheory.SimpleRing.Defs
 public import Mathlib.RingTheory.TensorProduct.Basic
-public import TauCeti.Algebra.CentralSimple.TensorProduct
+import TauCeti.Algebra.CentralSimple.TensorProduct
 -- Non-public: none of these appears in the type of an exported declaration. The
 -- `B ⊗[K] Aᵐᵒᵖ`-module structure on `A`, the descent of simplicity to a tensor factor, the
 -- classification of modules over a simple Artinian algebra and finiteness of a tensor product are
@@ -30,6 +30,7 @@ import TauCeti.Algebra.CentralSimple.BaseChange
 import TauCeti.Algebra.CentralSimple.Bimodule
 import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.RingTheory.Semisimple.SimpleArtinian
+import Mathlib.Algebra.Central.Basic
 
 /-!
 # The Skolem-Noether theorem

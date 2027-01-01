@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
 public import TauCeti.Geometry.Manifold.Riemannian.SMulGroupoid.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 
 /-!
 # The curvature of an `(Isom X, X)`-manifold

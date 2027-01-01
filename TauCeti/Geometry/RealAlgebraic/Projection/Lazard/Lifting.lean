@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Projection.Lazard.Product
-public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.SquarefreeBasis
-public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Lifting
-public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Product
+import TauCeti.Geometry.RealAlgebraic.Projection.Lazard.Product
+import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.SquarefreeBasis
+import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Lifting
+import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Product
+public import TauCeti.Geometry.RealAlgebraic.Projection.Lazard.Basic
+public import TauCeti.Geometry.RealAlgebraic.Stack.Lazard.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lazard lifting of squarefree bases and families

@@ -8,7 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.ExteriorPower.Pullback
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Comparison
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Comparison
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Basic
 
 /-!
 # The exterior-power pullback comparison for sheaves of modules

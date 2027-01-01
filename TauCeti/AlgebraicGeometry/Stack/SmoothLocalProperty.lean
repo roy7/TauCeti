@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Scheme.SmoothLocal
-public import TauCeti.AlgebraicGeometry.Stack.Algebraic.FiberProduct
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
+import TauCeti.AlgebraicGeometry.Stack.Algebraic.FiberProduct
+import TauCeti.AlgebraicGeometry.Stack.Representable.Property.Comp
 public import TauCeti.AlgebraicGeometry.Stack.Substack
 import TauCeti.AlgebraicGeometry.Stack.Immersion.Smooth
+public import TauCeti.AlgebraicGeometry.Stack.Algebraic
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Smooth-local properties of algebraic stacks

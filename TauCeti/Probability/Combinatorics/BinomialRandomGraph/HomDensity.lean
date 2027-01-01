@@ -5,7 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.AlmostSure.Marginals
+import TauCeti.Combinatorics.DenseGraphLimits.Sampling.AlmostSure.Marginals
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+public import TauCeti.Combinatorics.DenseGraphLimits.HomDensity.Finite
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Almost-sure homomorphism densities in binomial random graphs

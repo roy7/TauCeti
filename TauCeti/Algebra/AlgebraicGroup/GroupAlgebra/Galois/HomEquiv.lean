@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Map
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Character
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Recovering morphisms from Galois-equivariant characters

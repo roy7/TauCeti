@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticFunction.SquarefreeTotientSum.Abel
-public import TauCeti.NumberTheory.PrimeCounting
+import TauCeti.NumberTheory.ArithmeticFunction.SquarefreeTotientSum.Abel
+import TauCeti.NumberTheory.PrimeCounting
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Monotone
+public import TauCeti.NumberTheory.ArithmeticFunction.SquarefreeTotientSum.Weighted
+public import Mathlib.NumberTheory.PrimeCounting
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Choosing the weighted sieve cutoff for Brun–Titchmarsh

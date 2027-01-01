@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Algebra
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.AdicCompletion.Regular.Basic
+import TauCeti.RingTheory.AdicCompletion.Regular.Basic
 public import TauCeti.RingTheory.AdicCompletion.Iterated
 public import TauCeti.RingTheory.Regular.Pair
 public import TauCeti.RingTheory.Patching.GlueingPair
@@ -16,6 +16,8 @@ import Mathlib.Algebra.Module.LocalizedModule.IsLocalization
 import TauCeti.Algebra.Module.LocalizedModule.Regular
 import TauCeti.RingTheory.AdicCompletion.Exactness
 import TauCeti.RingTheory.AdicCompletion.Pi
+public import Mathlib.RingTheory.AdicCompletion.Functoriality
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # The principal localization–completion square

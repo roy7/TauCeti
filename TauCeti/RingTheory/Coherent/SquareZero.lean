@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Coherent.Basic
-public import TauCeti.RingTheory.Ideal.Cotangent.Basic
+import TauCeti.RingTheory.Ideal.Cotangent.Basic
+public import Mathlib.RingTheory.Ideal.Cotangent
 
 /-!
 # Coherence of ring extensions and of square-zero extensions

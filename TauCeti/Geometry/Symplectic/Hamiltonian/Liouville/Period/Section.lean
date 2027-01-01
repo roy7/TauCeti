@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.CoordinateCover
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.CoordinateCover
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Fibration
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The section map of a regular Lagrangian torus fibration

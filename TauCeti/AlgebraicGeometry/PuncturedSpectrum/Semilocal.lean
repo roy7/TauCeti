@@ -9,6 +9,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 public import TauCeti.AlgebraicGeometry.PuncturedSpectrum
 public import TauCeti.RingTheory.Jacobson.Semilocal
 import Mathlib.RingTheory.Ideal.GoingUp
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Punctured spectrum of a semilocal ring

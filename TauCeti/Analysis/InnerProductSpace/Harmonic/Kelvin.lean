@@ -13,6 +13,7 @@ import TauCeti.Analysis.InnerProductSpace.Harmonic.RemovableSingularity
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Comp
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Geometry.Euclidean.Inversion
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # The Kelvin transform

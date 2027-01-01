@@ -13,6 +13,7 @@ import TauCeti.Algebra.GradedMonoid
 import TauCeti.NumberTheory.Bernoulli.Values
 import TauCeti.NumberTheory.ModularForms.LevelOne.DimensionFormula
 import TauCeti.RingTheory.PowerSeries.GenusPolynomials
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Modularity of the Witten genus

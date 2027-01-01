@@ -9,7 +9,10 @@ public import Mathlib.Algebra.Group.PUnit
 public import Mathlib.Combinatorics.Digraph.Orientation
 public import TauCeti.Combinatorics.Digraph.Basic
 public import TauCeti.Combinatorics.Network.Walk
-public import TauCeti.Combinatorics.Quiver.Reachable
+import TauCeti.Combinatorics.Quiver.Reachable
+public import TauCeti.Combinatorics.Quiver.UnderlyingGraph
+import TauCeti.Combinatorics.Quiver.Vertices
+public import Mathlib.Combinatorics.Quiver.ConnectedComponent
 
 /-!
 # Digraphs as arrow families

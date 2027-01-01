@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.Semisimplification
 public import TauCeti.RepresentationTheory.TwistDecomposition.Basic
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The twist decomposition of a semisimple representation

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.FixedPoints.Topology
 public import Mathlib.Topology.Order.MonotoneConvergence
-public import TauCeti.Order.Iterate
+import TauCeti.Order.Iterate
 
 /-!
 # Monotone orbits on a closed interval

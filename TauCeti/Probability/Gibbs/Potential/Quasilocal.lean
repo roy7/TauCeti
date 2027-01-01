@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Gibbs.Potential.APriori
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Quasilocality of the Gibbsian specification of a potential

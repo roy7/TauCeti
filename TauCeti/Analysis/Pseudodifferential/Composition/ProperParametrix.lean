@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Composition.Parametrix
 public import TauCeti.Analysis.Pseudodifferential.Composition.ProperSupport
+import TauCeti.Analysis.Pseudodifferential.Composition.Associativity
 
 /-!
 # Properly supported parametrices

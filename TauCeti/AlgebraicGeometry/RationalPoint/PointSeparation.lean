@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.RationalPoint.IdealSheaf
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PointSeparation
+import TauCeti.AlgebraicGeometry.RationalPoint.IdealSheaf
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PointSeparation
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
 import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+public import TauCeti.AlgebraicGeometry.LineBundle.Class
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rational points of a curve of positive genus are separated by their ideal sheaves

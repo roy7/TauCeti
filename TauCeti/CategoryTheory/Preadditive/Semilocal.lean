@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Category
+import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Category
 public import TauCeti.CategoryTheory.Preadditive.Semisimple
-public import TauCeti.CategoryTheory.Preadditive.SingleObj
-public import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
+import TauCeti.CategoryTheory.Preadditive.SingleObj
+import TauCeti.CategoryTheory.Preadditive.VonNeumannRegular
 public import TauCeti.RingTheory.Jacobson.Semilocal
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+import TauCeti.CategoryTheory.Endomorphism
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Semilocal preadditive categories

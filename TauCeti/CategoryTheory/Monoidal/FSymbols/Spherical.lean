@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Dimension
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.SplitSimpleFamily
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Dimension
+import TauCeti.CategoryTheory.Monoidal.Pivotal.SplitSimpleFamily
 import TauCeti.CategoryTheory.Monoidal.Rigid.SplitSimpleFamily
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Pivotal
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Spherical structures in terms of F-symbols

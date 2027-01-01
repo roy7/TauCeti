@@ -14,6 +14,7 @@ import TauCeti.Algebra.Group.Hom.Powers
 import TauCeti.NumberTheory.WeilNumber.Power
 import TauCeti.NumberTheory.WeilNumber.Twist
 import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Geometric Weil representations

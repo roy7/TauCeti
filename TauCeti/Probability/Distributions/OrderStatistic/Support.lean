@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Topology.Order.OrderStatistic
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Topology.Order.OrderStatistic
+import TauCeti.MeasureTheory.Measure.Support
+public import TauCeti.Data.Fin.Tuple.OrderStatistic
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Constructions.Pi
 
 /-!
 # Topological support of iid order statistics

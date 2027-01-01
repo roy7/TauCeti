@@ -7,13 +7,16 @@ module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.StrongSite.Basic
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Subdomain
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.SupSeminorm
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.SupSeminorm
 
 import Mathlib.RingTheory.AdjoinRoot
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import TauCeti.RingTheory.Affinoid.MaximumModulus
 import TauCeti.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Eval
+import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Strict sublevel opens and the unit-disc checks for the strong affinoid G-topology

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.GroupAction.Trivial
 public import TauCeti.GroupTheory.GroupExtension.Cohomology
-public import TauCeti.GroupTheory.GroupExtension.Of.Surjective
+import TauCeti.GroupTheory.GroupExtension.Of.Surjective
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Center
 
 /-!

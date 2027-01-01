@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.NormLowerBound
-public import TauCeti.Analysis.Fourier.RieszTransform.DimensionLift
+import TauCeti.Analysis.Fourier.RieszTransform.NormLowerBound
+import TauCeti.Analysis.Fourier.RieszTransform.DimensionLift
 import TauCeti.Analysis.Fourier.RieszTransform.Rotations
 import TauCeti.Analysis.Fourier.Multiplier.Integral
+public import TauCeti.Analysis.Fourier.RieszTransform.Regularized
+import TauCeti.Analysis.Fourier.Multiplier.Prod
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+public import TauCeti.Probability.Distributions.Uniform.Sphere.Basic
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Sharp Riesz multiplier bounds on Banach-valued Lp

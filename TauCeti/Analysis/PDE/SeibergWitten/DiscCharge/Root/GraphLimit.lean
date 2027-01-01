@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
-public import TauCeti.Analysis.Polynomial.ContinuityOfRoots.RootGraph
+import TauCeti.Analysis.Polynomial.ContinuityOfRoots.RootGraph
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Holder
 
 /-!

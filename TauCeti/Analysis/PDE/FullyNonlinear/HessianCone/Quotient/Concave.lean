@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Derivative
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone.Derivative
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Analysis.MeanInequalities
 import Mathlib.Algebra.BigOperators.Intervals
@@ -13,6 +13,15 @@ import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.Analysis.PDE.FullyNonlinear.HessianCone
+public import TauCeti.Analysis.MvPolynomial.NewtonMaclaurin
+import TauCeti.RingTheory.MvPolynomial.Symmetric.PDeriv
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Concavity of Hessian quotients

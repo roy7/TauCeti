@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MatrixNormal.PDF
+import TauCeti.Probability.Distributions.MatrixNormal.PDF
 
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.LinearAlgebra.Matrix.PosDef.Rank
 import TauCeti.MeasureTheory.Measure.Matrix.Basic
+public import TauCeti.Probability.Distributions.MatrixNormal.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.Matrix.Rank
 
 /-!
 # Almost-sure rank of matrix normal laws

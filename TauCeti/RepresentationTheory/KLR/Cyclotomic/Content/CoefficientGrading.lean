@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.CoefficientGrading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Total gradings on fixed-content cyclotomic algebras

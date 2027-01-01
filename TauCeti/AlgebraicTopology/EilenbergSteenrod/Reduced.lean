@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.Topology.Category.TopCat.Limits.Products
-public import TauCeti.AlgebraicTopology.EilenbergSteenrod
+import TauCeti.AlgebraicTopology.EilenbergSteenrod
 public import TauCeti.Topology.Category.BasedTopologicalSpace
+public import Mathlib.AlgebraicTopology.EilenbergSteenrod
 
 /-!
 # Split pair sequences and reduced homology for homology pretheories

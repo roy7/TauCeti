@@ -7,7 +7,11 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Monomorphisms
 public import Mathlib.CategoryTheory.Limits.Shapes.Products
-public import TauCeti.AlgebraicTopology.Quasicategory.CoherentIso
+import TauCeti.AlgebraicTopology.Quasicategory.CoherentIso
+public import TauCeti.AlgebraicTopology.SimplicialSet.CoherentIso
+public import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Attaching walking equivalences

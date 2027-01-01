@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Graded.Quadratic.Power.Basic
+public import TauCeti.CategoryTheory.Graded.Quadratic.Square
 
 /-!
 # Maps of composable tensor powers

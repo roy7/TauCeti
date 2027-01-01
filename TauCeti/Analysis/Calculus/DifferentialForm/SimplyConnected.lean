@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 import TauCeti.Geometry.Manifold.DeRham.SimplyConnected
 import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Gradient fields on simply connected sets

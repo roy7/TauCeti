@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.Functional.Coding
-public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
-public import TauCeti.ModelTheory.Infinitary.GraphTranslation.Relationalize
-public import TauCeti.Topology.Discrete
+import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import TauCeti.ModelTheory.Infinitary.GraphTranslation.Relationalize
+import TauCeti.Topology.Discrete
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.ModelTheory.Complexity
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # First-order formulas on the functional coding space

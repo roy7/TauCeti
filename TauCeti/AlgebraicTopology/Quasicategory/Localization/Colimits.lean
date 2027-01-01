@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Localization.Uniqueness
+import TauCeti.AlgebraicTopology.Quasicategory.Localization.Uniqueness
 import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.Equivalence
 import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration.Core
 import TauCeti.AlgebraicTopology.Quasicategory.Conservative
@@ -17,6 +17,18 @@ import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 import TauCeti.CategoryTheory.Monoidal.Closed.Products
 import TauCeti.CategoryTheory.Monoidal.Closed.Pushout
 import Mathlib.AlgebraicTopology.SimplicialSet.Monomorphisms
+public import TauCeti.AlgebraicTopology.Quasicategory.Localization
+import TauCeti.AlgebraicTopology.Quasicategory.PointwiseEquivalence
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Gluing localizations along colimits

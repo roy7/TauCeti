@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Elementary
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Comparison
 public import Mathlib.GroupTheory.Subgroup.Centralizer
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus equivariance of elementary Chevalley comparisons

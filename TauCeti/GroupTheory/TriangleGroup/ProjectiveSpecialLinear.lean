@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.TriangleGroup.Polyhedral
+import TauCeti.GroupTheory.TriangleGroup.Polyhedral
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
-public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.ZMod
+import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.ZMod
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.GroupTheory.SpecificGroups.Alternating.Simple
 import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
+public import TauCeti.GroupTheory.TriangleGroup.Basic
 
 /-!
 # The icosahedral presentation of `PSL₂(𝔽₅)`

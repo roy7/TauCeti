@@ -11,6 +11,8 @@ public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Constructions.Basic
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Chart
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Patching bundle morphisms along a relative homeomorphism

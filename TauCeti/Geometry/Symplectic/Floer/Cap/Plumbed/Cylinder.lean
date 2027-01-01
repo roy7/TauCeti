@@ -10,6 +10,9 @@ public import TauCeti.Geometry.Symplectic.Floer.Cap.Plumbed.Sphere.Basic
 import TauCeti.Analysis.Normed.Module.Ray
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.OutputSweep
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Topology.Homotopy.AsymptoticCylinder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The class of a pair of pants with a cylinder along an end

@@ -12,6 +12,7 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Restrict.Intersection
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Injective
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Singleton
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Habiro ring as an intersection of divisor completions in a power series ring

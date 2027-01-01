@@ -10,14 +10,16 @@ public import Mathlib.RingTheory.AdicCompletion.LocalRing
 public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.Topology.Algebra.UniformRing
-public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.AdicCompletion.IdealIndependence
-public import TauCeti.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.IdealIndependence
+import TauCeti.RingTheory.AdicCompletion.Noetherian
 public import TauCeti.RingTheory.AdicRing.Basic
 
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Localization.Away.Quotient
 import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+public import TauCeti.RingTheory.Ideal.Extended
 
 /-!
 # The completed localisation of an adic ring

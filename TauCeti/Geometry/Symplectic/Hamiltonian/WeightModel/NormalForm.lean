@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.FundamentalVectorField
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.FundamentalVectorField
 import TauCeti.Analysis.Normed.Group.Prod
 import TauCeti.Analysis.Normed.Module.Prod
 import TauCeti.Geometry.Manifold.GroupAction.IdentityPrinciple
@@ -21,7 +21,14 @@ import TauCeti.Geometry.Symplectic.Darboux.EuclideanBasis
 import TauCeti.Geometry.Symplectic.Manifold.EquivariantDarboux
 import TauCeti.Geometry.Symplectic.Manifold.Invariants
 import TauCeti.Geometry.Symplectic.WeightDecomposition
-import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The weight normal form of a Hamiltonian torus action at a fixed point

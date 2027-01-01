@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Patching
+import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing.Patching
 import TauCeti.Geometry.Symplectic.Floer.Plane.Fredholm
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Pregluing
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 
 /-!
 # The cokernel of the linearized operator along a pre-glued PSS plane

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
-public import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.ProP.Marked.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Orientation
 import Mathlib.RingTheory.Prime
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.FiniteExtension
@@ -14,6 +14,13 @@ import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Surjectivity
 import TauCeti.FieldTheory.Kummer.Extension
 import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.EvenDegree
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.MarkedCase
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Orientation
+public import Mathlib.NumberTheory.Padics.LocalField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # The marked pro-`2` Galois group of `ℚ₂(√-2)`

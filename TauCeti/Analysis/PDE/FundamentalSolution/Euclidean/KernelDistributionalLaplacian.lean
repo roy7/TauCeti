@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Superharmonic
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Superharmonic
 public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DistributionalLaplacian
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.EReal
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Distributional identities for the fundamental-solution kernel

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.TensorProduct
+import TauCeti.Analysis.Fredholm.TensorProduct
 public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct.LTensor
-public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.TensorProduct
+import TauCeti.RepresentationTheory.RepresentationRing.Continuous.TensorProduct
 import TauCeti.LinearAlgebra.TensorProduct.TensorKer
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The equivariant index of an operator twisted by a finite-dimensional representation

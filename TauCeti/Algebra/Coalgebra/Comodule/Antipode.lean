@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Shear
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Shear
+public import TauCeti.Algebra.Coalgebra.Comodule.Basic
 
 /-!
 # Antipode identities for comodules

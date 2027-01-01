@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Polar
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.FinTwo.Angle
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Complex coordinates for plane motions

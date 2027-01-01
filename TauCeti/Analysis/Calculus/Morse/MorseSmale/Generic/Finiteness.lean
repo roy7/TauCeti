@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Generic.Example
-public import TauCeti.Analysis.Calculus.Morse.Prod
+import TauCeti.Analysis.Calculus.Morse.Prod
 import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.Calculus.Morse.MorseSmale.Prod
 import TauCeti.Analysis.Calculus.Morse.OneDimensional
@@ -14,6 +14,12 @@ import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Finitely many critical points are needed for Morse–Smale perturbations

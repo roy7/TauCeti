@@ -10,8 +10,9 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Factorial
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.TaylorProduct
-public import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The joint Taylor map

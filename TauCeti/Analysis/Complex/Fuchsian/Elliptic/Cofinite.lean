@@ -14,6 +14,8 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Displacement
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # A cofinite Fuchsian group has finitely many elliptic orbits

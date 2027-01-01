@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 public import TauCeti.Topology.Sheaves.Leray.Basic
 import Mathlib.Algebra.Category.Grp.AB
 import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.Algebra.Homology.ShortComplex.Injective
 import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Injective
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Leray comparison in degree one

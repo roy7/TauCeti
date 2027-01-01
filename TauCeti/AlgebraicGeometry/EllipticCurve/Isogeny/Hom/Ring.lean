@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
 -- Proof-only: an elliptic curve has infinitely many points over a separably closed field.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
 -- Proof-only: the multiples `n • id` are distinct.
@@ -17,6 +17,9 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Fiber
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Factorisation
 -- Proof-only: relative Frobenius acts on points by powering the coordinates.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Point
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The endomorphism ring of an elliptic curve

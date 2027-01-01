@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.FormalDegree.Basic
+import TauCeti.RepresentationTheory.Compact.FormalDegree.Basic
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct
 import Mathlib.LinearAlgebra.Dimension.Constructions
+public import TauCeti.RepresentationTheory.Continuous.Unitary.FormalDegree
+public import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # Formal degree of a compact external tensor product

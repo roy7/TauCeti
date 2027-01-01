@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.QuasiIso
-public import TauCeti.Algebra.Homology.Embedding.CochainComplex
-public import TauCeti.CategoryTheory.Abelian.Images
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.CategoryTheory.Abelian.Images
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
 
 import TauCeti.Algebra.Homology.EulerCharacteristic.ComplexShape
 import TauCeti.Algebra.Homology.ShortComplex.Abelian
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # The Euler characteristic of a bounded complex in abelian and exact `K₀`

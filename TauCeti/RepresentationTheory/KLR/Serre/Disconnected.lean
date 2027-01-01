@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Projectives
-public import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.RepresentationTheory.KLR.Projectives
+import TauCeti.RingTheory.Idempotents.Hom
+public import TauCeti.RepresentationTheory.KLR.Grading
+public import TauCeti.Algebra.Category.GradedModuleCat.Ideal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Swapping disconnected colours in sequence projectives

@@ -8,7 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.PontryaginThom.DivisorLine
 public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.FramedTube
 public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.Tube
-public import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+import TauCeti.Topology.VectorBundle.Thom.IntersectionPairing
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.CupPairing
+public import TauCeti.Topology.VectorBundle.Thom.IntegralCoefficients
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of a line from the winding numbers of a section around the cores of tubes

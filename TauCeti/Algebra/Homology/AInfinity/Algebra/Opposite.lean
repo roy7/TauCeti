@@ -12,6 +12,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Data.Nat.Choose.Basic
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
 
 /-!
 # The opposite of an `A∞` algebra

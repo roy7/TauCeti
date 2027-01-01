@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Distribution.WaveFrontSet.TensorProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ScalarTensorProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a tensor product of scalar distributions on manifolds in a fixed cone

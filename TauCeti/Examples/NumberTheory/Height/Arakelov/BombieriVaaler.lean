@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
+import TauCeti.NumberTheory.Height.Arakelov.IntMatrix
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Integral kernels against the Bombieri–Vaaler bound

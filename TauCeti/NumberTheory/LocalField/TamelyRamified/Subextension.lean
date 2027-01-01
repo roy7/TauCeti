@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.WildInertia.Basic
-public import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
+import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.NumberTheory.LocalField.Unramified.Factorization
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.NumberTheory.LocalField.Teichmuller
 
 /-!
 # The maximal tamely ramified subextension

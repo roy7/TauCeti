@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.WittVector.DiscreteValuationRing
-public import TauCeti.RingTheory.Kaehler.Logarithmic.DiscreteValuationRing
+import TauCeti.RingTheory.Kaehler.Logarithmic.DiscreteValuationRing
 import Mathlib.Algebra.CharP.Algebra
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.RingTheory.Kaehler.Logarithmic.TotallyRamified
@@ -17,6 +17,8 @@ import TauCeti.RingTheory.WittVector.Ideal.ConstantCoeff
 import TauCeti.RingTheory.WittVector.ResidueField
 import TauCeti.RingTheory.WittVector.TotallyRamified
 import TauCeti.RingTheory.WittVector.Units
+public import TauCeti.RingTheory.Kaehler.Logarithmic.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # Logarithmic differentials over the Witt vectors

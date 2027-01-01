@@ -10,6 +10,7 @@ import TauCeti.FieldTheory.Finite.ChevalleyWarning.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.FinTwo
 import TauCeti.NumberTheory.ModularForms.BinaryForms
 import TauCeti.RingTheory.MvPolynomial.Finrank
+import Mathlib.Algebra.MvPolynomial.Nilpotent
 
 /-!
 # Serre weights in the mod `ℓ` principal series of `GL₂(𝔽_ℓ)`

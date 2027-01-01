@@ -21,6 +21,8 @@ import TauCeti.NumberTheory.Padics.PadicInt.TensorProduct
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Finite
 import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # `p`-adic extensions of maps that detect divisibility by `p`

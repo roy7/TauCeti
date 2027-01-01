@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.Analytic
-public import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
+import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
 public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 import Mathlib.Geometry.Manifold.Complex
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The `∂bar`-closed functions are the holomorphic functions

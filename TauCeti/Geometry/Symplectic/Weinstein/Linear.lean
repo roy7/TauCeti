@@ -12,6 +12,10 @@ import TauCeti.Geometry.Manifold.Morse.Examples.Bowl
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
 import TauCeti.Geometry.Symplectic.Liouville.Ball
 import TauCeti.Topology.Maps.Proper.Metric
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A symplectic vector space as a Weinstein manifold

@@ -8,9 +8,9 @@ module
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
 public import Mathlib.Tactic.LinearCombination
-public import TauCeti.Algebra.BigOperators.Pi
-public import TauCeti.Algebra.Group.Action.End
-public import TauCeti.GroupTheory.CoprimeAction.FixedPoints
+import TauCeti.Algebra.BigOperators.Pi
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.GroupTheory.CoprimeAction.FixedPoints
 
 /-!
 # Fixed classes under a coprime action of a nonsolvable group

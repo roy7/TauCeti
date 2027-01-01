@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiP
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.Basic
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.UpperTriangular.MultiInvertible
 import Mathlib.RingTheory.MvPolynomial.Tower
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Tactic.Continuity
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Upper triangular semi-invariants at several places

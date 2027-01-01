@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
-public import TauCeti.Analysis.AbsoluteValue.Evertse
+import TauCeti.Analysis.AbsoluteValue.Evertse
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.NumberTheory.NumberField.Global.Approximation.SInteger
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic

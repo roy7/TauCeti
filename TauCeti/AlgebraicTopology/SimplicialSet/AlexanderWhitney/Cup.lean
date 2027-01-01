@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Monoidal.Cup
-public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.AlexanderWhitney.Diagonal
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cup product of simplicial cochains

@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Order.Monoid.Prod
 public import TauCeti.Combinatorics.Network.ShortestAugmentation
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Network.AugmentingPath
 
 /-!
 # Full-bottleneck augmentation need not terminate

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.RealRank
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RealRank
 import TauCeti.Algebra.Lie.Orthogonal.Reindex
 import TauCeti.Algebra.Lie.Orthogonal.Split
+import TauCeti.Algebra.Lie.Orthogonal.Cartan
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.Classical
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The real rank of `𝔰𝔬(p, q)`

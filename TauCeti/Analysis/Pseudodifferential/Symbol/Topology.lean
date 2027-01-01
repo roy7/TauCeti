@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.LocallyConvex.WithSeminorms
 public import Mathlib.Topology.Algebra.UniformFilterBasis
 public import Mathlib.Topology.Sets.Compacts
-public import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
+import TauCeti.Analysis.Normed.Module.Seminorm.WeightedSup
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Map
 import TauCeti.Analysis.Calculus.CoordinateDeriv.Locality
 import TauCeti.Analysis.LocallyConvex.WithSeminorms

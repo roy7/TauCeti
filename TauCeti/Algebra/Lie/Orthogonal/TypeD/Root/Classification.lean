@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.AllGenerators
 import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basic
 
 /-!
 # Roots of the split even orthogonal Lie algebra

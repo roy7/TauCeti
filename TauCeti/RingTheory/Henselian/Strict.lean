@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
-public import TauCeti.RingTheory.Henselian.Etale
-public import TauCeti.RingTheory.Henselian.Integral
-public import TauCeti.RingTheory.Henselian.Quotient
-public import TauCeti.RingTheory.LocalRing.ResidueField.Instances
+import TauCeti.RingTheory.Henselian.Etale
+import TauCeti.RingTheory.Henselian.Integral
+import TauCeti.RingTheory.Henselian.Quotient
+import TauCeti.RingTheory.LocalRing.ResidueField.Instances
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 import Mathlib.Algebra.Polynomial.Lifts
@@ -19,6 +19,9 @@ import TauCeti.RingTheory.RootsOfUnity.Henselian
 import TauCeti.RingTheory.Etale.AdjoinRoot
 import TauCeti.RingTheory.LocalRing.Etale
 import TauCeti.RingTheory.Unramified.LocalRing
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.Henselian
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Strictly henselian local rings

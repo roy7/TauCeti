@@ -14,6 +14,8 @@ import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Saturation
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Sections of high tensor powers are spanned by monomials

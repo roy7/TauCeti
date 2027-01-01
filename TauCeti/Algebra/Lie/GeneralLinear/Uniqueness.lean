@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.Lie.Basic
 public import TauCeti.Algebra.Lie.GeneralLinear.HighestWeight
-public import TauCeti.Algebra.Lie.Prod
+import TauCeti.Algebra.Lie.Prod
 public import Mathlib.Algebra.Module.Torsion.Prod
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition

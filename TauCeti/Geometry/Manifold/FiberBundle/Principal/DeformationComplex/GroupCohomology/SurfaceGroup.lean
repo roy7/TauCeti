@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Paral
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.GroupCohomology.FirstCohomology
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.SurfaceGroup
+import TauCeti.GroupTheory.PresentedGroup
+import TauCeti.RepresentationTheory.Invariants
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 
 /-!
 # The Euler formula for connections with central curvature over a surface

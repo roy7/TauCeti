@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The trace argument for lifts, and spanning families of lifted sections

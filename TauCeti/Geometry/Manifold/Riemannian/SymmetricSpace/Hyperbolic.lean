@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Lorentz
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
+public import TauCeti.Geometry.Hyperbolic.Hyperboloid.Lorentz
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hyperbolic space as a Riemannian symmetric space

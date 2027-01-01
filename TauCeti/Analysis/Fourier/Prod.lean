@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 public import Mathlib.Analysis.Fourier.Inversion
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
-public import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
+import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.Fourier.Continuous

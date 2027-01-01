@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.HasLaw
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 import TauCeti.Probability.Distributions.Gamma.Pi
 import TauCeti.Probability.Distributions.Gamma.Measurability
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Hypoexponential distributions

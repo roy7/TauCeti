@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Prod
+public import Mathlib.LinearAlgebra.BilinearForm.IsometryEquiv
 
 /-!
 # Isometric equivalences of orthogonal sums of bilinear forms

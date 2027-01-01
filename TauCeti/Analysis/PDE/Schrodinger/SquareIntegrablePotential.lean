@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
+import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
 public import TauCeti.Analysis.PDE.Schrodinger.BoundedPotential
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.KatoRellich
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Perturbation

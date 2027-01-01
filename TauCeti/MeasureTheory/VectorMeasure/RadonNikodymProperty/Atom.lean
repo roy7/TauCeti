@@ -8,6 +8,7 @@ module
 public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 public import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set
+import TauCeti.MeasureTheory.VectorMeasure.Variation.Basic
 
 /-!
 # The Radon–Nikodým property on atoms

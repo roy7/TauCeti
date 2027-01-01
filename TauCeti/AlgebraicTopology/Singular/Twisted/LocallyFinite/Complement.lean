@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
+import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocallyFinite.Tower
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Triple.Excision
-public import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.AlgebraicTopology.Singular.Twisted.Triple.Excision
+import TauCeti.Topology.Compactness.SigmaCompact
+public import TauCeti.AlgebraicTopology.Singular.Excision
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Borel–Moore homology of the complement of a closed set

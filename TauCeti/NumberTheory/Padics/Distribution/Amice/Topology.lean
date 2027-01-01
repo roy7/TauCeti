@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.Padics.Distribution.Amice.Convolution
 public import TauCeti.NumberTheory.Padics.Distribution.Topology
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Topology
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The Amice transform is an isomorphism of Fréchet algebras

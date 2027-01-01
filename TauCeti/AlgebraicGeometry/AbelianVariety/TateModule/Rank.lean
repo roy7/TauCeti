@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
 public import TauCeti.AlgebraicGeometry.AbelianVariety.TateModule.Basic
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Ample
 import TauCeti.AlgebraicGeometry.AbelianVariety.Torsion.Count
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The rank of the Tate module of an abelian variety

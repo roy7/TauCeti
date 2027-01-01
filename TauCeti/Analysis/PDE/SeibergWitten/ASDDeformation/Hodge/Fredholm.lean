@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.CoordinateDeriv
-public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Hodge.Basic
 public import TauCeti.Analysis.PDE.SeibergWitten.ASDDeformation.Section
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.AlternatingForm
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.AlternatingForm
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.RealCokernel
 import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.BundleMap
@@ -20,6 +20,8 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Fredholm alternative for operators with the symbol of the Atiyah–Hitchin–Singer operator

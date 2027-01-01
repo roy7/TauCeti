@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.TransverseDivisor
-public import TauCeti.Analysis.PDE.Vortex.AmplitudeForm
-public import TauCeti.Analysis.PDE.Vortex.Existence
+import TauCeti.Analysis.Complex.TransverseDivisor
+import TauCeti.Analysis.PDE.Vortex.AmplitudeForm
+import TauCeti.Analysis.PDE.Vortex.Existence
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+public import TauCeti.Analysis.PDE.Vortex.Deformation
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The ratio of a confined holomorphic section to a plane vortex with the same zeros

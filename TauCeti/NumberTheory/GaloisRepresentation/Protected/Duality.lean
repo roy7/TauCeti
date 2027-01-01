@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.AdZeroDual
-public import TauCeti.NumberTheory.GaloisRepresentation.Protected.Tangent
+import TauCeti.NumberTheory.GaloisRepresentation.AdZeroDual
+import TauCeti.NumberTheory.GaloisRepresentation.Protected.Tangent
 import Mathlib.Algebra.Algebra.ZMod
 import TauCeti.Algebra.CharP.LinearMaps
 import TauCeti.GroupTheory.OrderOfElement.Cauchy
 import TauCeti.NumberTheory.ClassFieldTheory.Local.EulerCharacteristic.Theorem
+public import TauCeti.NumberTheory.GaloisRepresentation.UnipotentInertia.Tangent
+public import TauCeti.NumberTheory.GaloisRepresentation.Protected
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Duality.Cardinality
+import TauCeti.NumberTheory.LocalField.Tame.Quotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Local duality at a protected place

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CharacterModule
-public import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Projective
-public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import TauCeti.Algebra.Category.ModuleCat.CharacterModule
+import TauCeti.CategoryTheory.Generator.GeneratorCogenerator
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Projective
+import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Basic
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+public import Mathlib.CategoryTheory.Preadditive.SingleObj
+public import TauCeti.CategoryTheory.SingleObj
+public import TauCeti.Logic.Small.Opposite
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Tests: Lambek's dual test needs injective coefficients

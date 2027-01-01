@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Ring.Commute
 public import Mathlib.Algebra.Ring.CompTypeclasses
 public import Mathlib.Algebra.Ring.Equiv
 public import Mathlib.Algebra.Ring.Subring.Defs
-import Mathlib.Algebra.Ring.Subsemiring.Basic
+public import Mathlib.Algebra.Ring.Subsemiring.Basic
 import Mathlib.Data.Int.Cast.Lemmas
 import Mathlib.Data.Nat.Cast.Basic
 import Mathlib.Tactic.Abel

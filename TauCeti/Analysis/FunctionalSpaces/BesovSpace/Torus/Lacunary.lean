@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Torus.Little
 import TauCeti.Analysis.Fourier.Torus.FourierCoeff
 import TauCeti.Analysis.InnerProductSpace.Euclidean.IntegerPoints
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Lacunary Fourier series in the periodic Besov spaces

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Systole
+import TauCeti.Analysis.Complex.Fuchsian.Systole
 import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
 import TauCeti.Analysis.Complex.UpperHalfPlane.Displacement
 import TauCeti.Topology.MetricSpace.IsometricSMul
+public import TauCeti.Analysis.Complex.Fuchsian.Covolume
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Separation of elliptic thin neighbourhoods

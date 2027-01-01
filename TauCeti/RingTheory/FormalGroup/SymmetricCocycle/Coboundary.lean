@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.FormalGroup.Hom.Basic
 public import TauCeti.RingTheory.FormalGroup.SymmetricCocycle.Basic
 import TauCeti.RingTheory.FormalGroup.AddInv
 import TauCeti.RingTheory.FormalGroup.Obstruction
+import TauCeti.RingTheory.MvPowerSeries.Substitution
 
 /-!
 # Symmetric 2-cocycles of a formal group law

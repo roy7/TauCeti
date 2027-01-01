@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.CohenMacaulay.Secant
+import TauCeti.RingTheory.CohenMacaulay.Secant
 import TauCeti.RingTheory.KrullDimension.Module
 import Mathlib.Algebra.Module.Torsion.Free
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE

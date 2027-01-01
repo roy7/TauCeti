@@ -8,11 +8,11 @@ module
 public import Mathlib.Analysis.Calculus.Deriv.Prod
 public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 public import Mathlib.Analysis.ODE.ExistUnique
-public import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
-public import TauCeti.Analysis.Calculus.FDeriv.Prod
-public import TauCeti.Analysis.Calculus.InverseFunctionTheorem
-public import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
-public import TauCeti.Analysis.ODE.SmoothParameter
+import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
+import TauCeti.Analysis.ODE.SmoothParameter
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-!

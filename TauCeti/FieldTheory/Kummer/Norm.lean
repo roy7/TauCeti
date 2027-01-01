@@ -5,12 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.FieldTheory.Kummer.Cyclic
-public import TauCeti.RingTheory.Norm.RationalPoint
+import TauCeti.FieldTheory.Kummer.Cyclic
+import TauCeti.RingTheory.Norm.RationalPoint
 public import TauCeti.RingTheory.Norm.Units
 import Mathlib.FieldTheory.SeparableDegree
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
+public import Mathlib.FieldTheory.Separable
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Norms from radical extensions

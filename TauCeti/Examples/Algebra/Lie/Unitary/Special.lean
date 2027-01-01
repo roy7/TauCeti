@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Unitary.Special
-public import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+import TauCeti.RepresentationTheory.SU2.Weyl.Basic
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Checks: the Cartan three-form on a root `𝔰𝔲(2)` of `𝔰𝔲(3)`

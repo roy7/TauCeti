@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule
-public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
+import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Exact
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.LinearHom
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.InjectiveCriterion
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
+public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative Hopf modules on a torsor are injective comodules

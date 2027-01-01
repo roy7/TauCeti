@@ -8,6 +8,8 @@ module
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
 public import TauCeti.Probability.Exchangeability.MarkovExchangeable
 public import TauCeti.Probability.Recurrent.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A nonrecurrent Markov exchangeable process

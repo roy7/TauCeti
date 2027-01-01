@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Computability.Simple.Low
 public import TauCeti.Computability.Jump.Low
-public import TauCeti.Computability.Approximation.Limit
+import TauCeti.Computability.Approximation.Limit
+public import TauCeti.Computability.Approximation.Modulus
+import TauCeti.Computability.Enumeration.Domain
 
 /-!
 # Lowness of the finite-injury simple set

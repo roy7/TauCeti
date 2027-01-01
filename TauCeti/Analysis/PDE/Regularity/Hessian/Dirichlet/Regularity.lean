@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary.Regularity
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
+import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary.Regularity
+import TauCeti.Analysis.Sobolev.LipschitzDomain.ContDiff
 import TauCeti.Analysis.Sobolev.LipschitzDomain.MeasureDensity
 import TauCeti.Analysis.Sobolev.W1p.Hardy
 import TauCeti.Topology.MetricSpace.Bounded
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `W^{2,q}` regularity of strong solutions of the Dirichlet problem

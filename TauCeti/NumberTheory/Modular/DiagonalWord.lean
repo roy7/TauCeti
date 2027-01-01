@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
 
 /-!
 # Diagonal words in finite quotients of the modular group

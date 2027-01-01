@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Generation
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Generation
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpecialOrthogonal
+public import Mathlib.Algebra.CharP.Invertible
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Reflection-pair generation for positive-definite real Spin groups

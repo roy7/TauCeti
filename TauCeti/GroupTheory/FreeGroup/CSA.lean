@@ -6,9 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.CSA
-public import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
-public import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.HNNExtension.Basic
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import TauCeti.GroupTheory.ProperPower
+import Mathlib.GroupTheory.FreeGroup.Center
+import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
+public import Mathlib.GroupTheory.HNNExtension
+public import TauCeti.Algebra.Group.ProperPower
+public import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
+import TauCeti.Algebra.Group.Subgroup.Centralizer
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Free groups are CSA

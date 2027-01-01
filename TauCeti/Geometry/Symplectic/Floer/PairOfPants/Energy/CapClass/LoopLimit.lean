@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Action
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Cap.Action
+import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
 import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature.Cylindrical
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Truncation
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy identity of pairs of pants whose ends converge in `C¹`

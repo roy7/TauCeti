@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.Coxeter.Parabolic.Basic
 public import Mathlib.GroupTheory.Complement
 public import Mathlib.GroupTheory.NoncommCoprod
 public import Mathlib.GroupTheory.NoncommPiCoprod
+import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # Coxeter groups of decomposable Coxeter matrices

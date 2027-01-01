@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Projection
+import TauCeti.Probability.Distributions.Gaussian.Projection
 public import Mathlib.Probability.CDF
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 import TauCeti.Analysis.InnerProductSpace.Reflection
 import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Quantile
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Orthogonal splitting of the standard Gaussian measure

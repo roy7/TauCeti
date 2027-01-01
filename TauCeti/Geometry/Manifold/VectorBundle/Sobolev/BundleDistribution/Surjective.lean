@@ -10,11 +10,13 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Local
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Square
-import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.BaseSetChart
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.BaseSetChart
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.LocalRep
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Atlas
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev.OfSection
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `H^{k,p}` distributional sections are `W^{k,p}` sections

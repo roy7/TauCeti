@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
-public import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
 import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 import TauCeti.MeasureTheory.Measure.InterBall
 import TauCeti.Topology.Baire.RealSeparation
+import TauCeti.MeasureTheory.Covering.Besicovitch
+import TauCeti.MeasureTheory.Measure.OpenPos
 
 /-!
 # Essential boundaries of line sections

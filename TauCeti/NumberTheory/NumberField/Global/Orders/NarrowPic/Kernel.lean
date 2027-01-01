@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Orders.NarrowPic
-public import TauCeti.NumberTheory.NumberField.Units.Signature.Surjective
+import TauCeti.NumberTheory.NumberField.Units.Signature.Surjective
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
 
 /-!
 # The kernel of the narrow-to-wide Picard map of an order

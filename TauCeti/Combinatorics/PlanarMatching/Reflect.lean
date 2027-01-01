@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.PlanarMatching.Generator
-public import TauCeti.Combinatorics.PlanarMatching.Pivotal
+import TauCeti.Combinatorics.PlanarMatching.Pivotal
 import all TauCeti.Combinatorics.Enumerative.PerfectMatching
 import all TauCeti.Combinatorics.PlanarMatching.Basic
 import all TauCeti.Combinatorics.PlanarMatching.TLDiagram

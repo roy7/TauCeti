@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
 public import Mathlib.CategoryTheory.MorphismProperty.Retract
 public import TauCeti.Topology.Sheaves.KSheaf.Homotopy
+import Mathlib.Algebra.Homology.HomologicalComplexLimits
 
 /-!
 # Retracts of homotopy K-sheaves

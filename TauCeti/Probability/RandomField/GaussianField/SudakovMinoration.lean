@@ -12,6 +12,7 @@ import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Data.Finset.Lattice.Fold
 import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.SudakovMinoration
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Sudakov's minoration for Gaussian fields

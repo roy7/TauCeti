@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.CentralPoint
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Adjoint
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.BaseChange
 import TauCeti.Algebra.Coalgebra.Comodule.StableLattice
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Change of coefficients for Weil–Deligne parameters with values in an affine group

@@ -7,13 +7,15 @@ module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Glauberman.CompositionSeries
 import TauCeti.Algebra.Group.Subgroup.Map
-import TauCeti.GroupTheory.QuotientGroup.Subquotient
+public import TauCeti.GroupTheory.QuotientGroup.Subquotient
 import TauCeti.GroupTheory.Solvable.Composition.Series
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.ModPrime
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.Cyclic.Transport
 import TauCeti.RepresentationTheory.CharacterTable.Glauberman.PGroup
 import TauCeti.RepresentationTheory.CharacterTable.ModPrime
 import TauCeti.RingTheory.IntegralClosure.ModPrime
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Steps of Glauberman's composition-series construction

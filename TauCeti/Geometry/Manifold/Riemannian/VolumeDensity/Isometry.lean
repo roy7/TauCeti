@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Geometry.Manifold.InvarianceOfDomain
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 import TauCeti.Geometry.Manifold.Polish
+import TauCeti.MeasureTheory.Measure.Glue
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isometry invariance of the Riemannian volume

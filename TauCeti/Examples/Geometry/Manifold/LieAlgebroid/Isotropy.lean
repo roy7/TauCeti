@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.CrossProduct
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Isotropy.Bundle
 public import TauCeti.Geometry.Manifold.LieAlgebroid.Transformation
-public import TauCeti.Geometry.Manifold.VectorField.Real
+import TauCeti.Geometry.Manifold.VectorField.Real
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # Checks: isotropy Lie algebras

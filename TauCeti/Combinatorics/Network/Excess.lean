@@ -13,8 +13,9 @@ public import Mathlib.Algebra.Group.Submonoid.BigOperators
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Data.Fintype.BigOperators
 public import Mathlib.Tactic.Abel
-public import TauCeti.Algebra.Order.Group.ZMultiples
+import TauCeti.Algebra.Order.Group.ZMultiples
 public import TauCeti.Combinatorics.Network.Basic
+public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 
 /-!
 # Arrow assignments and their excess

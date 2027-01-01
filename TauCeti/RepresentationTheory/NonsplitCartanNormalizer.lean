@@ -7,10 +7,15 @@ module
 
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.NonsplitCartan
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Normalizer
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Normalizer
 import TauCeti.Algebra.Algebra.Subalgebra.Normalizer
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
 import TauCeti.RingTheory.Adjoin.Unit
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.FieldExtension
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonSplitTorus.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations with image in the normalizer of a nonsplit Cartan subgroup

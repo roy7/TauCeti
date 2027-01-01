@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.EReal.Lemmas
-public import TauCeti.Probability.Distributions.Pareto.Basic
+import TauCeti.Probability.Distributions.Pareto.Basic
 public import TauCeti.Probability.Quantile
+public import Mathlib.Probability.Distributions.Pareto
 
 /-!
 # Quantiles of the Pareto distribution

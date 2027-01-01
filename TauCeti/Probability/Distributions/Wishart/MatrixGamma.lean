@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Gamma
 public import TauCeti.Probability.Distributions.Wishart.Nonsingular
 import TauCeti.Analysis.Matrix.PosDef.Measurable
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Wishart law as a matrix Gamma law

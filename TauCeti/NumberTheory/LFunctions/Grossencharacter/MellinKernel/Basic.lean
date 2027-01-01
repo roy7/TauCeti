@@ -11,6 +11,12 @@ public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Cone
 import TauCeti.Analysis.MellinTransform
 import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Unfolding
+import TauCeti.NumberTheory.LFunctions.Theta.Decay
+import TauCeti.Analysis.SpecialFunctions.Exp.StretchedDecay
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Mellin kernel of a Grossencharacter

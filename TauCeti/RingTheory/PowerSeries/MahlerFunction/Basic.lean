@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.Data.Nat.Pow
 import TauCeti.LinearAlgebra.LinearIndependent.FiniteSpan
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Derivative
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Mahler functions

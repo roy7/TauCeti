@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.FixedSubgroup
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.FieldCoordinates
+import TauCeti.GroupTheory.SpecificGroups.CFSG.FieldCoordinates
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+public import TauCeti.GroupTheory.SpecificGroups.CFSG.Frobenius
 
 /-!
 # The finite-field descent of the symplectic group

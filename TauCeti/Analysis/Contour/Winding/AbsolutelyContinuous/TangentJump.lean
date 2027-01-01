@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
+import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Basic
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Concat
 import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Continuity
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.StarConvex
 import TauCeti.Analysis.Contour.Winding.Number.Segment.Jump
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
 import TauCeti.Order.Interval.Set.Injective
+public import TauCeti.Analysis.Contour.Winding.Number.Basic
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Winding-number jump across a regular point of an absolutely continuous curve

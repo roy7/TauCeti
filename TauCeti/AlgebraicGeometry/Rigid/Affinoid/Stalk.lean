@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Comap
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Site
-public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Subdomain
-public import TauCeti.Topology.GTopology.StalkMap
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Site
+import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Subdomain
+import TauCeti.Topology.GTopology.StalkMap
 public import Mathlib.RingTheory.AdicCompletion.Algebra
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 
@@ -18,6 +18,10 @@ import TauCeti.RingTheory.Affinoid.Subdomain.Kernel
 import TauCeti.RingTheory.Ideal.KrullIntersection
 import Mathlib.Algebra.Category.Ring.FilteredColimits
 import Mathlib.RingTheory.Filtration
+public import TauCeti.Topology.GTopology.Points
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The analytic stalks of an affinoid space

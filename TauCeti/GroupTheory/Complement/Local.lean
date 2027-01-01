@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Complement.Basic
-public import TauCeti.Algebra.Group.Subgroup.ModularLaw
+import TauCeti.GroupTheory.Complement.Basic
+import TauCeti.Algebra.Group.Subgroup.ModularLaw
 public import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.Algebra.Group.Subgroup.Normalizer
+public import Mathlib.GroupTheory.Complement
 
 /-!
 # Local complements of subgroups

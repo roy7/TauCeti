@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Embedding
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Embedding
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
 public import TauCeti.RingTheory.GradedAlgebra.QuadraticCover.Basic
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Grading
 
 /-!
 # Recovering the data of a relative quadratic presentation

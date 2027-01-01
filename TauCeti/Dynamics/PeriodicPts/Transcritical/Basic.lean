@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.PeriodicPts.Defs
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
-public import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FixedPointIndex.Basic
+import TauCeti.Topology.Algebra.Module.Determinant
 public import TauCeti.Topology.Homotopy.Homotopic.Iterate
 
 import TauCeti.Analysis.Calculus.ContDiff.Comp
@@ -18,6 +18,9 @@ import TauCeti.Dynamics.PeriodicPts.FixedPointIndex.Orbit
 import TauCeti.LinearAlgebra.Matrix.ToLin
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.Topology.Algebra.Module.Determinant.LinearMap
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # The signs of a periodic orbit crossing a fixed point

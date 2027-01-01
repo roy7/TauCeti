@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.LocalDegree
+import TauCeti.Analysis.Complex.RiemannSurface.LocalDegree
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The open mapping theorem for Riemann surfaces

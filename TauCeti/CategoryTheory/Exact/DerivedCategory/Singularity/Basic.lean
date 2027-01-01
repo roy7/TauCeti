@@ -7,11 +7,12 @@ module
 
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Basic
 public import TauCeti.CategoryTheory.Exact.Projective
-public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
-public import TauCeti.CategoryTheory.Exact.HomologicalComplex.Projective.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.MappingCone
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
+import TauCeti.CategoryTheory.Exact.HomologicalComplex.Projective.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.MappingCone
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Mk
 public import Mathlib.CategoryTheory.Triangulated.Orthogonal
+public import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 
 /-!
 # The singularity category of an exact category

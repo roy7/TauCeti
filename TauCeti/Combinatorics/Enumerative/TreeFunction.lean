@@ -13,6 +13,9 @@ import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.CompleteGraph
 import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tree function counts rooted forests

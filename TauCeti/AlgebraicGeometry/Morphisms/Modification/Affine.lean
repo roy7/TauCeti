@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Cohomology
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.Unit
 import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.LinearAlgebra.Exact
+import TauCeti.AlgebraicGeometry.Modules.StructureSheafSequence.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Affineness descends along finite modifications in dimension at most one

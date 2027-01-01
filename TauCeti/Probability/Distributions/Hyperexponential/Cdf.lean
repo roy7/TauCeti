@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Hyperexponential.Basic
 import TauCeti.Probability.Cdf
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Strict increase of hyperexponential cdfs

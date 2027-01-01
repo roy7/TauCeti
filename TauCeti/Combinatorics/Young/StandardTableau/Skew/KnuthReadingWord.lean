@@ -9,6 +9,11 @@ public import TauCeti.Combinatorics.Young.SkewTableau.KnuthReadingWord
 public import TauCeti.Combinatorics.Young.StandardTableau.Rows
 public import TauCeti.Combinatorics.Young.StandardTableau.Skew.Standardize
 public import TauCeti.Data.List.Standardize
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The Knuth reading word of a standard skew tableau

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.List.SignVariations.Max
+import TauCeti.Data.List.SignVariations.Basic
 
 /-!
 # Sign blocks and alternating entries of a vector

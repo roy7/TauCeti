@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Geodesic.Gluing
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing geodesics

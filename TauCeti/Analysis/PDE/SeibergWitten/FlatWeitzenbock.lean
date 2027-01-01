@@ -23,6 +23,9 @@ import TauCeti.Analysis.InnerProductSpace.SquaredDistance
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Weitzenbock
 import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.OrthonormalBasis
 import TauCeti.LinearAlgebra.CliffordAlgebra.Hermitian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Complex.Module
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The flat Weitzenböck formula for the Seiberg–Witten Dirac operator

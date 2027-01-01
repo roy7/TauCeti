@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.KrullTopology
+import TauCeti.FieldTheory.KrullTopology
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.Symmetrize
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
+import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
 import TauCeti.FieldTheory.Galois.Abelian.Equiv
 import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteLocal
@@ -17,6 +17,8 @@ import TauCeti.NumberTheory.NumberField.AlgEquiv
 import TauCeti.NumberTheory.NumberField.Frobenius
 import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteOpenSubgroup
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conjugation equivariance of the global Artin map on finite ideles

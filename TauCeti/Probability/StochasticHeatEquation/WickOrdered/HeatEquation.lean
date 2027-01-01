@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import TauCeti.Analysis.PDE.HeatKernel.Planar
-public import TauCeti.Probability.StochasticHeatEquation.WickOrdered.Duhamel
+import TauCeti.Probability.StochasticHeatEquation.WickOrdered.Duhamel
 import TauCeti.Analysis.PDE.HeatKernel.MeasureFlow
 import TauCeti.Probability.Distributions.Gaussian.Basic
+public import TauCeti.Probability.StochasticHeatEquation.WickOrdered.Basic
+public import TauCeti.MeasureTheory.Integral.Kernel.Duhamel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Wick-ordered stochastic heat equations

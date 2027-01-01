@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.RademacherProjection
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.RademacherProjection
 import TauCeti.Analysis.Fourier.BooleanCube.Observation
 import Mathlib.MeasureTheory.Function.FactorsThrough
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Cube
+public import TauCeti.Analysis.Fourier.BooleanCube.Walsh
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Rademacher projection bounds on arbitrary probability spaces

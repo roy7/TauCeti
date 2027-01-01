@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Naturality
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
 public import TauCeti.Algebra.AlgebraicGroup.Frobenius.FiniteField
-public import TauCeti.GroupTheory.GroupExtension.FixedPoints
+import TauCeti.GroupTheory.GroupExtension.FixedPoints
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Functor
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Fixed points of the dynamic Levi decomposition

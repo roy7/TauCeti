@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.PointAction
-public import TauCeti.LinearAlgebra.Matrix.Diagonal
+import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.PointAction
+import TauCeti.LinearAlgebra.Matrix.Diagonal
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.Basic
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Torus
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Represented.Carrier.Basic
+public import TauCeti.Algebra.Lie.F4.ShortRoot.TorusAction
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus pinning of the represented F4 quotient comodule

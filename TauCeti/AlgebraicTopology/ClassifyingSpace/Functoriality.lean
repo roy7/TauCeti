@@ -8,7 +8,13 @@ module
 public import Mathlib.Algebra.Category.Grp.Basic
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.EilenbergMacLane
 public import TauCeti.Topology.Category.BasedTopologicalSpace
-public import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Strict functoriality of Milnor's classifying spaces

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Complexification.Conjugation
+import TauCeti.Probability.Distributions.Gaussian.Complexification.Conjugation
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.Analysis.Fourier.Multiplier.Conjugation
 import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 
 /-!
 # Real Fourier multipliers and Gaussian complexification

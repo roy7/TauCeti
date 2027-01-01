@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import TauCeti.Algebra.Ring.QPochhammer.InverseBase
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.RingTheory.QCalculus.Series
+public import Mathlib.Analysis.Normed.Field.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
 
 /-!
 # The analytic q-binomial theorem and limits of Gaussian binomials

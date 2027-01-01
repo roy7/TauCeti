@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.DiamondOperators
-public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Cusps
+import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Cusps
+public import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Sum
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The descent of a cusp form to the lower level

@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Triangulated.Adjunction
 public import TauCeti.CategoryTheory.Idempotents.Karoubi
 public import TauCeti.CategoryTheory.Idempotents.Shift
-public import TauCeti.CategoryTheory.Triangulated.Idempotent
+import TauCeti.CategoryTheory.Triangulated.Idempotent
 
 /-!
 # The idempotent completion of a pretriangulated category

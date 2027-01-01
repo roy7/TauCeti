@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.Normed.Ring.WithAbs
 public import TauCeti.Analysis.Normed.Operator.CompletelyContinuous
 import TauCeti.LinearAlgebra.Finsupp.Supported
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous maps of ring-scalar operator norm zero

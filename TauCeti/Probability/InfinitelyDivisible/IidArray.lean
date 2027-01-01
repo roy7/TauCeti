@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Map
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Wiener
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.ZeroFree
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.MeasureTheory.Measure.LevyConvergence
 
 /-!
 # Limits of sums of independent identically distributed rows

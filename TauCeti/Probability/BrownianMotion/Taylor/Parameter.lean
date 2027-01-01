@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.Parameter
+import TauCeti.Analysis.Calculus.Taylor.Parameter
 import TauCeti.Analysis.Normed.Group.UniformContinuity
-public import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+import TauCeti.Probability.BrownianMotion.QuadraticVariation.Basic
+public import Mathlib.Probability.BrownianMotion.Basic
+import TauCeti.Analysis.Calculus.Taylor.Basic
+public import Mathlib.Analysis.Calculus.Taylor
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Spatial Taylor remainders along Brownian partitions with varying parameters

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
-public import TauCeti.RingTheory.Idempotents.Corner.Grading
+import TauCeti.RingTheory.Idempotents.Corner.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Grading the fixed-content quiver Hecke algebras

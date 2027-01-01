@@ -17,6 +17,9 @@ import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered.Atlas.Higher
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered.Morrey
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Locality
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic.Bordered.Comparison
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regularity up to a totally real boundary of weak pseudoholomorphic maps

@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.MixedModel.Trans
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Vacuum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Vacuum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.RealVacuum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.FrameVector.WeilData
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates.Matrix
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteRestriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The real mixed model of an adapted point

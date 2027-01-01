@@ -12,6 +12,7 @@ import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 import TauCeti.Combinatorics.SimpleGraph.Covering
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.CompleteMultipartite
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.TwoLift
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Bipartite Ramanujan graphs of every degree

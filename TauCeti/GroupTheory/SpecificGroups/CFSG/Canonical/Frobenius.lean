@@ -7,6 +7,7 @@ module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Canonical.AmbientGroup
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Frobenius on the canonical Lie-type ambient group

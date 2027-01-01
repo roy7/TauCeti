@@ -11,6 +11,9 @@ import TauCeti.Algebra.Group.Subgroup.Pi
 import TauCeti.GroupTheory.Index.Map
 import TauCeti.GroupTheory.Index.Pi
 import TauCeti.GroupTheory.Index.Sup.Disjoint
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Central lattices for split tori over a function field

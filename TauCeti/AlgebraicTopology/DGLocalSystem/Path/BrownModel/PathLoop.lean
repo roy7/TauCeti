@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The path-loop fibration: coefficients in the chains on the loops

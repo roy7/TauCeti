@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.BrauerTorsion
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
+import TauCeti.FieldTheory.GaloisCohomology.BrauerTorsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Comparison
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Cohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Product.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologyComparison
+public import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Cup products into `μₙ` vanish exactly when they bound in `(Kˢ)ˣ`

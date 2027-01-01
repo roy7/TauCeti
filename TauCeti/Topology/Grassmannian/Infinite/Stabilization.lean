@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Grassmannian.Infinite.Basic
 import TauCeti.Data.Nat.Set
+import TauCeti.Topology.Grassmannian.Plucker
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rank stabilization of the infinite Grassmannian

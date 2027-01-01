@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.AddCircle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
 import TauCeti.Topology.Circle.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
 
 /-!
 # Fundamental chains of the circle and of the interval

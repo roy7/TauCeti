@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BasisChange
+import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.BasisChange
 public import TauCeti.RepresentationTheory.Continuous.LieSmoothVector.Topology
 
 /-!

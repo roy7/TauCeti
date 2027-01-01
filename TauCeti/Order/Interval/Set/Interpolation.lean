@@ -14,6 +14,7 @@ import Mathlib.Order.Interval.Set.OrderIso
 import TauCeti.Order.Hom.Basic
 import TauCeti.Order.Hom.Set
 import TauCeti.Order.Interval.Set.Subdivision
+public import Mathlib.Order.Hom.Set
 
 /-!
 # Interpolating decreasing sequences by an order isomorphism

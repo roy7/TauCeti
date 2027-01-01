@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Nat.Defs
-public import TauCeti.CategoryTheory.Profunctor.Center
+import TauCeti.CategoryTheory.Profunctor.Center
+public import Mathlib.CategoryTheory.Profunctor.Basic
+public import Mathlib.CategoryTheory.SingleObj
 
 /-!
 # A non-flatness witness for profunctors

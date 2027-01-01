@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Homotopy
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Edge
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
 
 /-!
 # The component edges of a simplicial homotopy

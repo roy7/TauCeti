@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.BallVolume
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.BallVolume
 public import TauCeti.Geometry.RicciFlow.StandardCap.CylindricalEnd
 import TauCeti.Geometry.Manifold.Riemannian.Cone.RadiusDomain
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.BallVolume
@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Prod.BallVolume
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmallBalls
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Prod.Basic
 import TauCeti.Geometry.RicciFlow.StandardCap.Complete
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Intrinsic balls in the standard cap

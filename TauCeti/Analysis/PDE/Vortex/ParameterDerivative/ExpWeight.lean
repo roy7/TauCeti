@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Splitting
+import TauCeti.Analysis.PDE.Vortex.ParameterDerivative.Splitting
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.MeasureTheory.Function.L2Space.ExpWeight
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
 import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.PDE.Vortex.Index
+public import TauCeti.Analysis.PDE.Vortex.WeakKernel
+public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponentially weighted estimates for the parameter derivatives of the vortex splitting

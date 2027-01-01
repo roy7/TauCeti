@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Independence
+import TauCeti.FieldTheory.FunctionField.Differential.Independence
 public import TauCeti.FieldTheory.IntermediateField.Map
+public import TauCeti.FieldTheory.FunctionField.Differential.Comparison
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pulling Kähler differentials back along a separable extension

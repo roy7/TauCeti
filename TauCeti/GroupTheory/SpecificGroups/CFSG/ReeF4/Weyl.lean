@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.SpecialIsogeny.FixedWeyl
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeF4.Torus
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!
 # The Weyl representatives in the Ree F₄ fixed-point group

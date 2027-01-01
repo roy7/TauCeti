@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
+import TauCeti.AlgebraicGeometry.Grassmannian.IdealLocus
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
 public import TauCeti.RingTheory.Grassmannian.Pi
+public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Basic
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The direct-sum embedding of a finite product of Grassmannians

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+import TauCeti.Geometry.Manifold.VectorBundle.DoubleDual.Line
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+public import TauCeti.Topology.VectorBundle.DoubleDual.Line
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 
 /-!
 # Dual-density tests of a dual-density bundle

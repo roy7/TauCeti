@@ -8,9 +8,10 @@ module
 public import Mathlib.Topology.Algebra.PontryaginDual
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
-public import TauCeti.Data.ZMod.MulCastHom
+import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Topology.Algebra.PontryaginDual.MulShift
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # Pontryagin self-duality of finite cyclic groups

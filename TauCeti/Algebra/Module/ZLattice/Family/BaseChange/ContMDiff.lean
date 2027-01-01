@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.BaseChange.Basic
 public import TauCeti.Algebra.Module.ZLattice.Family.Manifold
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth base change of period quotients

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Measure.AEMeasurableMap
-public import TauCeti.Geometry.Manifold.Measure.MemLpLoc
+import TauCeti.Geometry.Manifold.Measure.MemLpLoc
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobian
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential

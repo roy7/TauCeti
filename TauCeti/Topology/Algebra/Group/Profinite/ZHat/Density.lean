@@ -7,6 +7,9 @@ module
 
 public import Mathlib.Algebra.GCDMonoid.Finset
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Integer approximation at finitely many levels

@@ -10,9 +10,9 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
 public import Mathlib.Probability.Process.Stopping
 public import Mathlib.Topology.Semicontinuity.Defs
-public import TauCeti.Probability.Process.SkorokhodSpace.Filtration
+import TauCeti.Probability.Process.SkorokhodSpace.Filtration
 public import TauCeti.Probability.Process.SkorokhodSpace.RunningSup
-public import TauCeti.Probability.Process.SkorokhodSpace.Topology
+import TauCeti.Probability.Process.SkorokhodSpace.Topology
 
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
@@ -28,6 +28,9 @@ import TauCeti.Probability.Process.SkorokhodSpace.Continuous
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.Topology.Order.LeftRight
+public import TauCeti.Probability.Process.SkorokhodSpace.Concat
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
+import TauCeti.Probability.Process.Filtration.RightCont
 
 /-!
 # First-passage times of real càdlàg paths

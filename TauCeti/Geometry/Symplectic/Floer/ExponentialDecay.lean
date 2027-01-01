@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Periodic
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
-public import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+import TauCeti.Analysis.ODE.Periodic
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit.Convergence
 import TauCeti.Analysis.Normed.Operator.Prod
@@ -19,6 +19,10 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.CauchySchwarz
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Duality
+public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # Exponential decay and exponential convergence at a nondegenerate end

@@ -9,9 +9,11 @@ public import Mathlib.Algebra.Star.UnitaryStarAlgAut
 public import Mathlib.Analysis.CStarAlgebra.Multiplier
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Calculus.Deriv.Star
-public import TauCeti.Algebra.Star.Basic
-public import TauCeti.Analysis.CStarAlgebra.Hom
-public import TauCeti.Analysis.Normed.Algebra.Multiplier.DoubleCentralizer
+import TauCeti.Algebra.Star.Basic
+import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.Normed.Algebra.Multiplier.DoubleCentralizer
+public import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Functoriality of multiplier algebras of C⋆-algebras

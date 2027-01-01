@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Order
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Meromorphic
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.Order
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Manifold
+public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Laurent
+public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Laurent coefficients compute orders at compactifying cusps

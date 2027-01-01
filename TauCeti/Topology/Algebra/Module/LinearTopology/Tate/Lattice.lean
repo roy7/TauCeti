@@ -11,6 +11,7 @@ import Mathlib.RingTheory.Finiteness.Finsupp
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
 import Mathlib.Topology.Algebra.OpenSubgroup
 import TauCeti.LinearAlgebra.Submodule.Quotient
+public import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-!
 # Lattices in topological modules

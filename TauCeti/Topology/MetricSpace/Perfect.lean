@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Topology.EMetricSpace.Diam
 public import Mathlib.Topology.MetricSpace.Perfect
-public import TauCeti.Topology.Bases
+import TauCeti.Topology.Bases
+public import Mathlib.SetTheory.Cardinal.Continuum
 
 /-!
 # Perfect sets in metric spaces

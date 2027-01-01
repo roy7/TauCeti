@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Module.Augmentation
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Basic
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.QuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.CoefficientPairing
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Changing the basepoint of a Brown model

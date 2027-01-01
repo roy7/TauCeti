@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Map
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.CircleProduct
+import TauCeti.Geometry.Manifold.DeRham.Map
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.CircleProduct
 public import TauCeti.Geometry.Manifold.SmoothSingular.SingularCohomology
+public import TauCeti.Geometry.Manifold.DifferentialForm.Interior
+public import TauCeti.Geometry.Manifold.Instances.AddCircle
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The classes of closed forms on `S¹ × Y` without a circle component

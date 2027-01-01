@@ -10,6 +10,7 @@ public import Mathlib.GroupTheory.GroupAction.Defs
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
 import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Conjugation
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Conjugation on affine group homomorphisms

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SkewAdjoint
+import TauCeti.Algebra.Lie.SkewAdjoint
 public import Mathlib.Algebra.Lie.Classical
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm

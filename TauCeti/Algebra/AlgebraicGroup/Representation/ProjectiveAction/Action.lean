@@ -7,10 +7,11 @@ module
 
 public import Mathlib.AlgebraicGeometry.Group.Affine
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Naturality
-public import TauCeti.Algebra.Coalgebra.Convolution
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Naturality
+import TauCeti.Algebra.Coalgebra.Convolution
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mod
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Translation
 
 /-!
 # The scheme action of an affine group on projective space

@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Bandit.Stochastic
-public import TauCeti.Probability.Bandit.WeightedNoise
+import TauCeti.Probability.Bandit.WeightedNoise
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Moments.SubGamma
+public import Mathlib.Probability.Moments.SubGaussian
 
 /-!
 # The first rewards of a bandit arm

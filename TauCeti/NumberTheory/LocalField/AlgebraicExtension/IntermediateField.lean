@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+public import Mathlib.FieldTheory.IntermediateField.Basic
 
 /-!
 # Valuative extensions through algebraic intermediate fields

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Injective
-public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Injective
+import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Acyclic
+public import TauCeti.Algebra.Coalgebra.Comodule.Cohomology.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
+public import Mathlib.RingTheory.HopfAlgebra.Basic
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology of tensor products with injective comodules

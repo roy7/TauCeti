@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Topology.Grassmannian.Map
-public import TauCeti.Topology.Grassmannian.Orthonormal
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import TauCeti.Topology.Grassmannian.Map
+import TauCeti.Topology.Grassmannian.Orthonormal
 public import TauCeti.Topology.VectorBundle.IdempotentRange
+public import TauCeti.Topology.Grassmannian.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!
 # The tautological bundle of a finite Grassmannian and its orthogonal complement

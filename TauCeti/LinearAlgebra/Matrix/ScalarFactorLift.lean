@@ -8,9 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.RingTheory.Ideal.Quotient.Defs
 public import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.Defs
-public import TauCeti.LinearAlgebra.Matrix.IdealEntries
+import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import TauCeti.LinearAlgebra.Matrix.Defs
+import TauCeti.LinearAlgebra.Matrix.IdealEntries
 
 import TauCeti.Data.Matrix.Basic
 

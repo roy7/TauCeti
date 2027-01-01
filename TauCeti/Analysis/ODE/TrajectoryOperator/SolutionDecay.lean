@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DysonSeries
+import TauCeti.Analysis.ODE.DysonSeries
 public import TauCeti.Analysis.ODE.TrajectoryOperator.HalfLine
 import Mathlib.MeasureTheory.Integral.Asymptotics
 import Mathlib.MeasureTheory.Integral.ExpDecay
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.InnerProductSpace.PointSpectrum.Kernel
 import TauCeti.LinearAlgebra.Eigenspace.Isolated
 import TauCeti.MeasureTheory.Integral.Asymptotics
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Decay rates of the solutions of a linear equation with a limit

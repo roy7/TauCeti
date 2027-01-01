@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Pullback
-public import TauCeti.RingTheory.Perfectoid.Integral.Pi
-public import TauCeti.RingTheory.Perfectoid.Integral.PowerTorsion
-public import TauCeti.RingTheory.Perfectoid.PreTilt.Pullback
-public import TauCeti.RingTheory.Pullback
+import TauCeti.RingTheory.AdicCompletion.Pullback
+import TauCeti.RingTheory.Perfectoid.Integral.Pi
+import TauCeti.RingTheory.Perfectoid.Integral.PowerTorsion
+import TauCeti.RingTheory.Perfectoid.PreTilt.Pullback
+import TauCeti.RingTheory.Pullback
 
 import Mathlib.Tactic.LinearCombination
+import TauCeti.RingTheory.Perfectoid.Integral.Map
+import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.LocalRing.Pullback
+public import Mathlib.RingTheory.LocalRing.Pullback
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fibre products of integral perfectoid rings

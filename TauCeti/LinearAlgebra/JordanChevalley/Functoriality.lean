@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.JordanChevalley.Prod
-public import TauCeti.LinearAlgebra.GeneralLinearGroup.Intertwining
+import TauCeti.LinearAlgebra.JordanChevalley.Prod
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Intertwining
 
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+public import TauCeti.LinearAlgebra.JordanChevalley.Multiplicative
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Functoriality of the multiplicative Jordan decomposition

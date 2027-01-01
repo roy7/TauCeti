@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Excision
+import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
+import TauCeti.AlgebraicTopology.Singular.Fibration.Excision
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
+public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Relative cup products of preimages of subcomplexes under a Serre fibration

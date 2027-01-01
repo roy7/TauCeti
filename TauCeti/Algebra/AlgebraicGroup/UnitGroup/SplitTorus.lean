@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Functoriality
+import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Functoriality
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Group
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The unit group of a split commutative algebra

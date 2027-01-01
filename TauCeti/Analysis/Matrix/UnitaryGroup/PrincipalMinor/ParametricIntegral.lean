@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Matrix.MeasurableSpace
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Analysis.Matrix.Accretive
-public import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
+import TauCeti.LinearAlgebra.Matrix.PrincipalMinorProd
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Matrix.PrincipalMinorProd

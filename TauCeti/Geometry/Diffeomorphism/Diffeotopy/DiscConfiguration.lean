@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Configuration
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Disjoint
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.RadialContraction
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Orientation
-public import TauCeti.Geometry.Manifold.Orientation.CoordinateBall
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Configuration
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Disjoint
+import TauCeti.Geometry.Manifold.SmoothEmbedding.RadialContraction
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Orientation
+import TauCeti.Geometry.Manifold.Orientation.CoordinateBall
 
 import TauCeti.Data.Set.Pairwise
 import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Orientation
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moving finite ordered configurations of discs

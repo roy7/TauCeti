@@ -7,10 +7,11 @@ module
 
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.FieldTheory.IsPerfectClosure
-public import TauCeti.RingTheory.PiTensorProduct.Map
-public import TauCeti.RingTheory.TensorProduct.FractionRing
+import TauCeti.RingTheory.PiTensorProduct.Map
+import TauCeti.RingTheory.TensorProduct.FractionRing
 import TauCeti.RingTheory.PiTensorProduct.FiberwiseMul
 import TauCeti.RingTheory.PiTensorProduct.Frobenius
+public import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Partial Frobenius maps on the function field of a product

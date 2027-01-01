@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
-public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.QExpansion.Laurent
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Clearing explicit cusp poles with the discriminant

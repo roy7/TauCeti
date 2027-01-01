@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.CharacterSum
+import TauCeti.InformationTheory.Coding.CharacterSum
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Residue
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.AddChar.Residue
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The datum named by a point mass modulo an ideal

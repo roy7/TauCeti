@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.FiniteType.Graph
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Geometric
+import TauCeti.GroupTheory.Coxeter.FiniteType.Graph
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Geometric
+public import TauCeti.GroupTheory.Coxeter.FiniteType.Basic
+public import TauCeti.GroupTheory.Coxeter.Graph
+public import TauCeti.GroupTheory.Coxeter.Geometric.Basic
 
 /-!
 # Positive definiteness of the finite Coxeter types

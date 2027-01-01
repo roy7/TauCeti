@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Order.PartialSups
 public import Mathlib.SetTheory.Cardinal.Aleph
-public import TauCeti.Order.Cofinal
-public import TauCeti.SetTheory.Forcing.Projection
+import TauCeti.Order.Cofinal
+import TauCeti.SetTheory.Forcing.Projection
 public import TauCeti.SetTheory.Forcing.RegularCompletion
 
 /-!

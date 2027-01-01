@@ -5,11 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Unimodular
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Unimodular
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.InvariantVolume
-public import TauCeti.MeasureTheory.Group.HomogeneousSpace
+import TauCeti.MeasureTheory.Group.HomogeneousSpace
 import TauCeti.GroupTheory.GroupAction.FixedBy
 import TauCeti.MeasureTheory.Measure.Haar.Unimodular
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.ProperAction
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HomogeneousSpace
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+public import TauCeti.MeasureTheory.Group.Lattice
+import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
+import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Lattices in `PU(1, q)` and the volume of the ball

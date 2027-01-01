@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
-public import TauCeti.Probability.Martingale.Convergence
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+import TauCeti.Probability.Martingale.Convergence
 public import TauCeti.Topology.Instances.Real.DyadicGrid
 public import TauCeti.Probability.Process.Filtration.NullAugmentation
 import Mathlib.MeasureTheory.Function.FactorsThrough
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Completion
 import TauCeti.Probability.Process.DenseObservations
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # Dyadic observations of continuous paths

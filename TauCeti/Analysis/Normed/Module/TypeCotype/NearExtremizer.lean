@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Probability.RandomSums.CoefficientLaw
-public import TauCeti.Probability.RandomSums.Norm.Localization
+import TauCeti.Probability.RandomSums.Norm.Localization
 import Mathlib.Algebra.Order.Chebyshev
 import TauCeti.Algebra.BigOperators.Finset.SquaredDeviation
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Normed.Module.BoundedCoefficients
 import TauCeti.Analysis.Normed.Module.RademacherSum.L1
+import TauCeti.Probability.RandomSums.Norm.Endpoints
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Near extremizers of the type-two and cotype-two constants

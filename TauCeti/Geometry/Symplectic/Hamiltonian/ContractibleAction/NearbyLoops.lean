@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.TubularNeighborhood.Existence
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.JointConvergence
 import TauCeti.Topology.Compactness.Compact
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Normed.Affine.AddTorsor
 
 /-!
 # Cylinders between nearby loops and the continuity of the action

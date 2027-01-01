@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Module.ZLattice.Rank
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.DensePoints
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
+public import TauCeti.AlgebraicGeometry.AbelianScheme.MulBy
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # The period lattice of a complex abelian scheme

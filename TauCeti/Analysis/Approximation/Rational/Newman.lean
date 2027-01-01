@@ -11,6 +11,7 @@ import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.Analysis.SpecialFunctions.Artanh
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Newman's rational approximation of `|x|`

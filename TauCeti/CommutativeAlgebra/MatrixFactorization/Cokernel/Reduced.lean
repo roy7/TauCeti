@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.FullyFaithful
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.MaximalCohenMacaulay
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.FullyFaithful
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.MaximalCohenMacaulay
 public import Mathlib.LinearAlgebra.Unimodular
 import TauCeti.Algebra.Module.LinearMap.EndQuotient
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.CategoryTheory.EpiMono
 import TauCeti.LinearAlgebra.Basis.ExtendedIdeal
+import TauCeti.RingTheory.RegularLocalRing.AuslanderBuchsbaum.Hypersurface
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Basic
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+public import Mathlib.RingTheory.Depth.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Reduced matrix factorizations and modules without free summands

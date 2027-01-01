@@ -12,6 +12,7 @@ import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Analysis.Calculus.MeanValue
 import TauCeti.RingTheory.DividedPowers.NormalOrdering
 import TauCeti.Topology.Algebra.Field
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Baker–Campbell–Hausdorff for a central commutator

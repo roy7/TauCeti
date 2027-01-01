@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecificLimits.OddGeometric
+import TauCeti.Analysis.SpecificLimits.OddGeometric
 public import TauCeti.Data.ZMod.ClosestPredecessor
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Matching odd tops to terms of the Frobenius prime-power sum

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Filtered.Final
-public import TauCeti.FieldTheory.Galois.Profinite
+import TauCeti.FieldTheory.Galois.Profinite
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Galois.Basic
 public import TauCeti.RingTheory.LaurentSeries.RamificationIndex
 

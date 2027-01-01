@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
-public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+import TauCeti.Analysis.ODE.EnergyEstimate.Cokernel
+import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import TauCeti.Analysis.Calculus.BumpFunction.Path
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.ODE.Caratheodory
 import TauCeti.LinearAlgebra.Submodule.Quotient
 import TauCeti.MeasureTheory.Function.L2Space
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Vertical variations of a lifted vector field make the linearized equation onto

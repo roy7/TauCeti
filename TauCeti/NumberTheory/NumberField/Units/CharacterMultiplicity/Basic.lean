@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.CharacterMultiplicity
+import TauCeti.NumberTheory.NumberField.InfinitePlace.CharacterMultiplicity
 public import TauCeti.NumberTheory.NumberField.Units.Log.BaseChange
 import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import TauCeti.Algebra.Group.Hom.Defs
@@ -16,6 +16,9 @@ import TauCeti.NumberTheory.NumberField.Units.TensorProduct
 import TauCeti.RepresentationTheory.BaseChange.Invariants
 import TauCeti.RepresentationTheory.LinearCharacter.BaseChange
 import TauCeti.RingTheory.Invariant.Units
+import TauCeti.RepresentationTheory.OfMulAction.CharEigenspace
+import Mathlib.NumberTheory.Height.NumberField
+public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 
 /-!
 # The multiplicity of a character in the units of a number field

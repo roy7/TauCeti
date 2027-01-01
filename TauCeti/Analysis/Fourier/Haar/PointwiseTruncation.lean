@@ -10,6 +10,9 @@ import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Convolution.BroadDilation
 import TauCeti.Analysis.Convolution.LebesguePoint
 import TauCeti.MeasureTheory.Covering.DensityTheorem
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Average
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pointwise Petermichl cutoff errors

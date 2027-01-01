@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Kernel.Matrix.Basic
-public import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.Kernel.Invariance
 public import Mathlib.LinearAlgebra.Matrix.Symmetric
 
 /-!

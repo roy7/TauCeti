@@ -8,9 +8,11 @@ module
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.ContinuousMap.Algebra
 public import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
-public import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 public import TauCeti.Topology.MappingSpace.Evaluation
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Group actions on mapping spaces and the evaluation fibration of a homogeneous space

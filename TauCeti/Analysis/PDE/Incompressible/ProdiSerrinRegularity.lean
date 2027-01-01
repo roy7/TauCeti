@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.MeasureTheory.VectorMeasure.RadonNikodymProperty.Reflexive
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Regularity of weak solutions in the Prodi–Serrin class

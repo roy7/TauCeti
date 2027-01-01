@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.LocalIndex
-public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
+import TauCeti.Analysis.Complex.Conformal.LocalIndex
+import TauCeti.Topology.VectorBundle.Orientation.SectionIndex.Degree
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The local index of a section vanishing to a given order

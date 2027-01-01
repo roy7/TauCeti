@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Pi
-public import TauCeti.LinearAlgebra.Eigenspace.Commute
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
+import TauCeti.LinearAlgebra.Eigenspace.Commute
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Exists
 import TauCeti.Algebra.Algebra.Hom.Interpolation
 import TauCeti.LinearAlgebra.Eigenspace.Separation
 import TauCeti.LinearAlgebra.Eigenspace.Transport
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Generalized character spaces of an algebra of endomorphisms

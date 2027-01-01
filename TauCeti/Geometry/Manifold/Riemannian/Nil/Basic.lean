@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import Mathlib.GroupTheory.SemidirectProduct
-public import TauCeti.Analysis.Normed.Group.Prod
+import TauCeti.Analysis.Normed.Group.Prod
 public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Coercive
+import TauCeti.Geometry.Manifold.Riemannian.Coercive
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # The model geometry Nil

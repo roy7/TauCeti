@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.FiberHomology
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.Naturality
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.Naturality
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence.SecondPage
-public import TauCeti.AlgebraicTopology.Singular.Cubical.FilteredSpace
+import TauCeti.AlgebraicTopology.Singular.Cubical.FilteredSpace
 public import TauCeti.AlgebraicTopology.Singular.Fibration.MooreReplacement
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
-public import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
+import TauCeti.AlgebraicTopology.Singular.Fibration.Naturality
+import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
 public import TauCeti.Topology.PathSpace.Moore.Replacement.Equiv
 

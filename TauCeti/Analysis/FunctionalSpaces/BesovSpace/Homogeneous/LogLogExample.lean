@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Critical
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Critical
 public import TauCeti.Analysis.Sobolev.Local.LogLogExample
 public import TauCeti.Analysis.Calculus.BumpFunction.UnitDisc
 public import TauCeti.Analysis.Sobolev.Homogeneous.Basic
@@ -13,6 +13,9 @@ import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Local
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `\dot H^1(ℝ²)` is not contained in `L^∞`: the function `log log (4 / ‖z‖)`

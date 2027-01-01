@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Torsion
-public import TauCeti.Algebra.Group.Primary.Card
+import TauCeti.Algebra.Group.Primary.Card
 
 import Mathlib.GroupTheory.NoncommPiCoprod
 

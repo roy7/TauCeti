@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.EdgeIntersection.Criterion
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.EdgeIntersection.Criterion
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.UnboundedEdge
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.ClosedEdge
+import TauCeti.Data.Fin.Basic
 
 /-!
 # Recovering side intersections from a simple Schwarz--Christoffel boundary

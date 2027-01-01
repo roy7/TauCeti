@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.ChainMap
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.ChainMap
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Hom
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.SignedEnds
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDifferential
-public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.SignedEnds
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDifferential
+import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.Boundary.ParametrizedPair.EdgeSign
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral digon homotopy

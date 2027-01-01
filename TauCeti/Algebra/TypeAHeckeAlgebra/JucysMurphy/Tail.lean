@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Star
+import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Star
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Turnover
+public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Reversed (tail) Jucys–Murphy elements and first-site recursion

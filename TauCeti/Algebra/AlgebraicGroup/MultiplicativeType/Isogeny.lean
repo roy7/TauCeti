@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.GroupLike.Isogeny
-public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Descent
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.GroupLike.Isogeny
+import TauCeti.Algebra.AlgebraicGroup.Isogeny.Descent
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Functoriality
+public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
 
 /-!
 # Geometric character criterion for isogenies of multiplicative-type groups

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HyperbolicSet.Uniqueness
-import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Dynamics.HyperbolicSet.Uniqueness
+public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import TauCeti.Dynamics.HyperbolicSet.Basic
 
 /-!
 # Inverses and iterates of hyperbolic sets

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+import TauCeti.AlgebraicGeometry.LineBundle.SectionLift
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
+public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Sections of tensor powers of line bundles: products and pullback

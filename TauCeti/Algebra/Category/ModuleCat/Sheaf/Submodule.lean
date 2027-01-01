@@ -9,8 +9,12 @@ public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PushforwardContinuous
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
 public import Mathlib.CategoryTheory.Sites.Spaces
 public import Mathlib.CategoryTheory.Sites.Subsheaf
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Submodule
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Submodule
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pushforward.Exact
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Factoring through and generating submodules of a sheaf of modules

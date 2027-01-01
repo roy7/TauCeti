@@ -8,6 +8,10 @@ module
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Solvability
 public import TauCeti.Analysis.Holder.Translation
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Spatial translations of parabolic problems at every order

@@ -10,7 +10,7 @@ public import Mathlib.Combinatorics.Enumerative.Bell
 public import Mathlib.Combinatorics.Enumerative.Stirling
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Setoid
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Setoid
 public import TauCeti.Order.Partition.Setoid
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Combinatorics.Enumerative.Stirling.Setoid

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.DriftMaximumPrinciple
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Analysis.SpecialFunctions.Exp.Deriv
+import TauCeti.Analysis.Calculus.DerivativeTest
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import TauCeti.Algebra.Order.Field.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The weak maximum principle for the heat equation

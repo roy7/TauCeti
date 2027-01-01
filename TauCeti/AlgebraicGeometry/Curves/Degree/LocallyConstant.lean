@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.LineBundle.Degree
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.Fiber.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Local constancy of the degree in a family of curves

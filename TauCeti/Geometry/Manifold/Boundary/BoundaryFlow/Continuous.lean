@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Global
+import TauCeti.Geometry.Manifold.Boundary.BoundaryFlow.Global
 public import TauCeti.Topology.Category.TopCat.GlueData.PartialHomeomorph
 import TauCeti.Geometry.Manifold.IntegralCurve.SmoothFlow
+public import TauCeti.Geometry.Manifold.IntegralCurve.Forward
+import TauCeti.Geometry.Manifold.Boundary.InwardFlow
+public import TauCeti.Geometry.Manifold.Boundary.Orientation
+import TauCeti.Geometry.Manifold.IntegralCurve.Interval
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuity of the inward flow up to the boundary

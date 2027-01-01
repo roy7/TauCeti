@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.Representing
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel.Region
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Representing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse homology of a saturated region does not depend on the chain system

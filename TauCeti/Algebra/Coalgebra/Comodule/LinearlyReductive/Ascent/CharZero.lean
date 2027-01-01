@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
-public import TauCeti.RingTheory.Semisimple.BaseChange
-public import TauCeti.RingTheory.SimpleModule.Subalgebra
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
+import TauCeti.RingTheory.Semisimple.BaseChange
+import TauCeti.RingTheory.SimpleModule.Subalgebra
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.BaseChange
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
 

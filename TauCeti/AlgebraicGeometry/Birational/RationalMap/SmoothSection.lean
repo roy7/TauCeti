@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Birational.RationalMap.Hartogs
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.Hartogs
 public import TauCeti.AlgebraicGeometry.Birational.RationalMap.Over
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Normal
 import TauCeti.AlgebraicGeometry.Scheme.Normal.ConnectedComponent
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.Regular.Hartogs
 import TauCeti.RingTheory.SerreCondition.Normal
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hartogs' principle along a section of a smooth morphism

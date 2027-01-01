@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.PrimeFactors.Bounds
+import TauCeti.NumberTheory.PrimeFactors.Bounds
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Prime support of least common multiples with powers

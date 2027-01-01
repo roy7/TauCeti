@@ -10,7 +10,9 @@ public import Mathlib.Analysis.Normed.Ring.Units
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.Topology.LocallyConstant.Basic
 public import TauCeti.Analysis.Normed.Module.Submodule.DistanceGap
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+public import TauCeti.Algebra.Ring.Idempotent.Pair
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
 
 /-!
 # The rank of a continuous family of projections

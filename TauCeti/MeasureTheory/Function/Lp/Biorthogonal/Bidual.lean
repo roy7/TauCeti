@@ -11,6 +11,7 @@ public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
 import TauCeti.Analysis.Normed.Module.Dual.LocalReflexivity
 import TauCeti.Analysis.Normed.Operator.HomogeneousBound
 import TauCeti.MeasureTheory.Function.Lp.BochnerDual
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The bidual norm of a finite coefficient space

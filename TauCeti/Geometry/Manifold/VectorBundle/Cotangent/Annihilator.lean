@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Analysis.LocallyConvex.Polar
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
-public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
+import TauCeti.Geometry.Manifold.Distribution.VectorBundle
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.ZeroSection
 import TauCeti.Analysis.LocallyConvex.Polar.Basic
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Geometry.Manifold.ContMDiff.QuotientRange
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
+import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
+public import TauCeti.Geometry.Manifold.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # The annihilator subbundle of a distribution

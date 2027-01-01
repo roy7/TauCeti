@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit.Convergence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Convergence of the ends of a Floer pair of pants to nondegenerate orbits

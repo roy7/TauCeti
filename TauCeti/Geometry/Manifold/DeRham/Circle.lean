@@ -5,21 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
 public import TauCeti.Geometry.Manifold.Orientation.TopForm
 public import Mathlib.Geometry.Manifold.Instances.Sphere
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
 
-import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Topology.Circle.Arc
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The angular form on the circle: de Rham class, pullback calculus, integral, time coordinate

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.CharP.Algebra
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Jacobian.Point
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 import Mathlib.Algebra.MvPolynomial.Nilpotent
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.LocalProperties.Reduced

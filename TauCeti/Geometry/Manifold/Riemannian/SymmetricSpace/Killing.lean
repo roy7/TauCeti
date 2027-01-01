@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.ReductiveCartanDatum
+import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair.Curvature
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Killing metric on `G ⧸ K`

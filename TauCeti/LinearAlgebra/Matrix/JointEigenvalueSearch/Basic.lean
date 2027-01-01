@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.EigenvalueSearch
+import TauCeti.LinearAlgebra.Matrix.EigenvalueSearch
 public import TauCeti.LinearAlgebra.Matrix.Echelon.KernelBasis
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 

@@ -13,7 +13,7 @@ public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.Analysis.Calculus.TangentCone.Defs
 import Mathlib.Analysis.Calculus.TangentCone.Real
-import Mathlib.LinearAlgebra.Matrix.Bilinear
+public import Mathlib.LinearAlgebra.Matrix.Bilinear
 import Mathlib.LinearAlgebra.Matrix.RowCol
 import Mathlib.Order.Interval.Set.OrdConnected
 import TauCeti.Analysis.Normed.Algebra.Basic
@@ -21,11 +21,12 @@ import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Data.Matrix.Mul
-public import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.Basic
 public import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.LinearAlgebra.Matrix.Exponential.UpperTriangular
 import TauCeti.LinearAlgebra.Matrix.Intertwining
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The matrix exponential

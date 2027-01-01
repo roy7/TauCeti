@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Center.Decomposition
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.ScalarTrace
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Pivotal.ScalarTrace
 public import TauCeti.CategoryTheory.Monoidal.Scalar.Center
 public import TauCeti.CategoryTheory.Semisimple.Basic
-public import TauCeti.RingTheory.Idempotents.Basis
+import TauCeti.RingTheory.Idempotents.Basis
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 
 /-!
 # Spherical functionals on the endomorphisms of the unit

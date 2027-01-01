@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Quotient
-public import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.Quotient.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Orthogonal complements and quotients of an orthogonal direct sum

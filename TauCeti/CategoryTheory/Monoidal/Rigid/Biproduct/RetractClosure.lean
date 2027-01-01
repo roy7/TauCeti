@@ -10,6 +10,8 @@ public import Mathlib.CategoryTheory.Preadditive.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.BiproductRetractClosure
 import TauCeti.CategoryTheory.Monoidal.Preadditive.OfRigid
 import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
+import Mathlib.Tactic.Bound.Init
 
 /-!
 # Duals of retracts of finite biproducts

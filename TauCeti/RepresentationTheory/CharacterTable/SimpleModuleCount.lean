@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
-public import TauCeti.RepresentationTheory.Simple.FDRepClasses
-public import TauCeti.RingTheory.Semisimple.CenterDimension
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Basis
+import TauCeti.RepresentationTheory.Simple.FDRepClasses
+import TauCeti.RingTheory.Semisimple.CenterDimension
+public import TauCeti.RingTheory.Semisimple.RegularIsotypicComponent
+public import TauCeti.RepresentationTheory.Simple.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A finite group has at most as many irreducibles as conjugacy classes

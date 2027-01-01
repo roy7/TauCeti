@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Average
 public import TauCeti.Analysis.Asymptotics.ModerateGrowth
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
 import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Integral.Average.ChangeOfVariables
@@ -16,6 +16,10 @@ import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Constant terms along a subgroup

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.Bounded.Localization
-public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
+import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Generation
 public import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 public import Mathlib.CategoryTheory.Abelian.Projective.Extend
 public import Mathlib.CategoryTheory.Abelian.Projective.Resolution

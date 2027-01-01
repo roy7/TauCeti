@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Contact.Jacobi
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Changes of contact form for Hamiltonian fields and Jacobi brackets

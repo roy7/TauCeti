@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Reduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Reduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Twist
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Reduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Reduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Twist
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Specialization
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Character
+public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # Potentially multiplicative reduction: twisted Tate curves over a local field

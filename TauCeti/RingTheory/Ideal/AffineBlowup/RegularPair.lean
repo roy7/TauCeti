@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Height
-public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Ideal.AffineBlowup.Presentation
+import TauCeti.RingTheory.AdjoinRoot.Basic
+import TauCeti.RingTheory.Ideal.AffineBlowup.Presentation
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.KrullDimension.Field
@@ -17,6 +17,8 @@ import TauCeti.RingTheory.LocalRing.MaximalIdeal.Square
 import TauCeti.RingTheory.LocalRing.ResidueField.Map
 import TauCeti.RingTheory.Localization.AtPrime.Basic
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # The affine blowup algebra of a regular pair

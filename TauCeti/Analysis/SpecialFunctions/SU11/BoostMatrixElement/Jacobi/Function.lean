@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Jacobi.Basic
-public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Hypergeometric
+import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Hypergeometric
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
+public import TauCeti.Analysis.SpecialFunctions.SU11.BoostMatrixElement.Basic
 
 /-!
 # The matrix elements `𝔓^τ_{mn}(cosh t)` of `SU(1,1)` as Jacobi functions

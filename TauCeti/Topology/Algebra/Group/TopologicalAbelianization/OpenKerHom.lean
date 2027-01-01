@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Algebra.Group.OpenKerHom.Basic
 public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Lifting homomorphisms with open kernel

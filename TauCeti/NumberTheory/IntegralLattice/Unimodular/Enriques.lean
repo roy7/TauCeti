@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.IntegralLattice.PosDef.SmallRankUnimodular
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
 import TauCeti.NumberTheory.IntegralLattice.EvenUnimodular.Genus
 import TauCeti.NumberTheory.IntegralLattice.RationalForm
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The Enriques integral normal form

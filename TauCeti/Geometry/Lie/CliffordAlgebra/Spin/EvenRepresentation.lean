@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Representation
-public import TauCeti.RepresentationTheory.Spin.Representation
+import TauCeti.RepresentationTheory.Spin.Representation
+import TauCeti.Geometry.Lie.AlgebraHom
 
 /-!
 # Differentiating even Clifford actions of compact real Spin

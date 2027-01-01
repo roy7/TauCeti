@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import TauCeti.RingTheory.MvPolynomial.Polarization
+import Mathlib.Algebra.MvPolynomial.Funext
 
 /-!
 # Polynomial functions on a real inner product space

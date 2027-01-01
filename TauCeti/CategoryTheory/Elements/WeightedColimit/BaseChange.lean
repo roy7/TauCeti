@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Elements
+import TauCeti.CategoryTheory.Elements
 public import Mathlib.CategoryTheory.Limits.HasLimits
+public import Mathlib.CategoryTheory.Elements
 
 /-!
 # Maps of weighted colimits across a change of category

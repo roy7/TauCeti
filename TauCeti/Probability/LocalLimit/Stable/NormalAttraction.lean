@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.NormalAttraction
+import TauCeti.Probability.Distributions.Stable.NormalAttraction
 public import TauCeti.Probability.Distributions.Stable.PDF
 public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.PowerScaling
 import TauCeti.MeasureTheory.Integral.Gamma
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Moments
 import TauCeti.Probability.LocalLimit.Norming
+public import TauCeti.Probability.Distributions.Stable.Sum
 
 /-!
 # The lattice local limit theorem for normal attraction to a stable law

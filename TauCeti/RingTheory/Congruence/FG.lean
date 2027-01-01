@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.FiniteType
-public import TauCeti.RingTheory.Congruence.Hom
-public import TauCeti.RingTheory.Congruence.Ring
+import TauCeti.RingTheory.Congruence.Hom
+import TauCeti.RingTheory.Congruence.Ring
 
 import TauCeti.Algebra.Algebra.Hom
+import TauCeti.RingTheory.Congruence.Subtractive
+public import TauCeti.RingTheory.Congruence.Ideal
 
 /-!
 # Finitely generated congruences

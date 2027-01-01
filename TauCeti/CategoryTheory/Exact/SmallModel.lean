@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Equivalence
-public import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
-public import TauCeti.CategoryTheory.Preadditive.SmallModel
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.CategoryTheory.Preadditive.SmallModel
 
 /-!
 # Small exact models

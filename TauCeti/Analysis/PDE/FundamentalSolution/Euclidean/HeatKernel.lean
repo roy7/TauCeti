@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
 public import TauCeti.Analysis.PDE.HeatKernel.Basic
 import TauCeti.Analysis.PDE.HeatKernel.TimeIntegral
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Newtonian kernel is the time integral of the heat kernel

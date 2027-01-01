@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Holonomy
+import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Holonomy
+public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Basic
 
 /-!
 # Parallel and anti-parallel fields on a scalar triangle

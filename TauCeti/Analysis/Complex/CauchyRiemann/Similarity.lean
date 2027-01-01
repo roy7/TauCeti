@@ -9,8 +9,8 @@ public import Mathlib.Analysis.InnerProductSpace.Basic
 public import TauCeti.Analysis.Complex.CauchyRiemann.UniqueContinuation
 public import TauCeti.Analysis.Complex.Pompeiu.Basic
 public import TauCeti.Analysis.Complex.Wirtinger.Weak
-public import TauCeti.Analysis.Sobolev.Local.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Basic
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Topology.MetricSpace.Contracting
 import TauCeti.Analysis.Complex.Pompeiu.Pointwise
@@ -24,6 +24,9 @@ import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence
 import TauCeti.MeasureTheory.Function.RankOne
 import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The similarity principle for linear Cauchy–Riemann equations

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.PrincipalCurvatures
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.PrincipalCurvatures
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.Quadric
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Convexity.Basic
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Projected-norm sublevels as regular domains, and the solid cylinder

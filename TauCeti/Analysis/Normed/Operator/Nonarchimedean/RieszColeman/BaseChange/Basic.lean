@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.BaseChange
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Decomposition
 import TauCeti.RingTheory.PowerSeries.Dvd
 import TauCeti.RingTheory.PowerSeries.Entire.Coprime
+import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.Algebra.Polynomial.Reverse
 
 /-!
 # Coefficientwise base change of Riesz–Coleman projections

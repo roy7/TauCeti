@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.Hopf
-public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.HalfAlgebra.Coproduct
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-!
 # Lusztig's form is a Hopf pairing for the braided coproduct

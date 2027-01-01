@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Fibration
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Fibration
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Translate
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.IntegralAffine
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.IntegralAffine
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+public import TauCeti.Geometry.Symplectic.Lagrangian.Fibration
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Changes of action–angle coordinates

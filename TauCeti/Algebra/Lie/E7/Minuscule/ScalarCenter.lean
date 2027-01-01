@@ -5,9 +5,10 @@ Authors: Robert Joseph
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.ChevalleyRelations
+import TauCeti.Algebra.Lie.E7.Minuscule.ChevalleyRelations
 public import TauCeti.Algebra.Lie.E7.Minuscule.Frobenius
-public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Centralizer
+import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Centralizer
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Scalar centers of the minuscule E7 carrier

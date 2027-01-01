@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
 public import Mathlib.AlgebraicGeometry.AffineScheme
-public import TauCeti.CategoryTheory.Sites.ExactImageSieve
+import TauCeti.CategoryTheory.Sites.ExactImageSieve
 import Mathlib.AlgebraicGeometry.Limits
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Defs
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.OpensBasis
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The underlying abelian sheaf of a sheaf of modules on a scheme

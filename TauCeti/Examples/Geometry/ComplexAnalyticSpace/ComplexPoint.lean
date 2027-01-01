@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.ComplexAnalyticSpace.ComplexPoint
+import TauCeti.Geometry.ComplexAnalyticSpace.ComplexPoint
 public import Mathlib.FieldTheory.RatFunc.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.OverPoints
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Examples of complex points of analytic spaces over a scheme

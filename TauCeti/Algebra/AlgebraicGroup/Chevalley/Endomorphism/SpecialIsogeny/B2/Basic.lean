@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Elementary
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.CharacterMap
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Elementary
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.CharacterMap
 public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Special
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.B.SpecialMap.RootPerm
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.StructureConstant.CharTwo
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Basic
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Commutator.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
+public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The exceptional isogeny of the Chevalley group of type `B₂` in characteristic two

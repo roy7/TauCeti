@@ -8,11 +8,14 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
 public import TauCeti.Geometry.Manifold.Morse.Stable.ChartChange
 public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Prod
 import TauCeti.Analysis.Normed.Module.Orientation.LinearMapSign
 import TauCeti.Data.Set.Card
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Signs of index-one Morse trajectories

@@ -10,6 +10,8 @@ public import TauCeti.Algebra.NilHecke.Grading
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
 import TauCeti.Algebra.DirectSum.Component
 import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Degrees in cyclotomic nilHecke algebras

@@ -15,6 +15,11 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import Mathlib.GroupTheory.Coset.Card
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.LinearAlgebra.Matrix.Block
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Groups of invertible block triangular matrices and their orders

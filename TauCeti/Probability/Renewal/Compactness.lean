@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Translate.Bounds
-public import TauCeti.MeasureTheory.Measure.Prokhorov
+import TauCeti.Probability.Renewal.Translate.Bounds
+import TauCeti.MeasureTheory.Measure.Prokhorov
 import TauCeti.MeasureTheory.Measure.Vague
+public import TauCeti.Probability.Renewal.Translate.Basic
+public import Mathlib.Topology.ContinuousMap.CompactlySupported
 
 /-!
 # Subsequential limits of translated renewal measures

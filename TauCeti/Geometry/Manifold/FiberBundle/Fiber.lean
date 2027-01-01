@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Submersion
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Regular fibres of smooth bundle projections

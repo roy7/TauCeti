@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.MorseBott.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.MorseBott.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Class
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex orientations of the normal bundles of heights on coadjoint orbits

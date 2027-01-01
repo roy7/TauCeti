@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Assoc
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Basic
+public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 
 /-!
 # Wedging with a form along a derivation pairing

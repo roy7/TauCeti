@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Semi
 public import TauCeti.Algebra.Coalgebra.Conilpotent
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Coassoc
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coassoc
 public import TauCeti.LinearAlgebra.TensorCoalgebra.ReducedCompleted
 
 /-!

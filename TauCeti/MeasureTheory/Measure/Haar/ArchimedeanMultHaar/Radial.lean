@@ -7,6 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Pi
 public import TauCeti.MeasureTheory.Measure.Haar.ArchimedeanMultHaar
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The radial majorant `(1 + log² |z|)⁻¹` for the multiplicative Haar measure of `ℂˣ`

@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Enumerative.Partition.GaleRyser
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Elementary
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
+import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The elementary symmetric polynomials in the monomial basis

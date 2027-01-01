@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.End
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation.End
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 
 /-!
 # Gluing a continuation cylinder into an end of the pair of pants

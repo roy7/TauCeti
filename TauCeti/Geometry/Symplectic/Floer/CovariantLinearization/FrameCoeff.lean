@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 import TauCeti.Topology.VectorBundle.Tendsto
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The zeroth-order coefficient of the linearized Floer operator in a frame

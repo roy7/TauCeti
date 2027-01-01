@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Smoothness
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Smoothness
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The endomorphism-valued curvature two-form

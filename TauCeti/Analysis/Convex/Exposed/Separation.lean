@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Exposed
+import TauCeti.Analysis.Convex.Exposed
 import TauCeti.Analysis.Convex.Separation
+public import Mathlib.Analysis.Convex.Exposed
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Opposite exposing functionals at a common facet

@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.Fibers.Specialization
 import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Fibrewise rigidity along a section

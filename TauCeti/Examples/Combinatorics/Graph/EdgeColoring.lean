@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Matching.Coloring
-public import TauCeti.Combinatorics.Graph.Matching.Regular
+import TauCeti.Combinatorics.Graph.Matching.Coloring
+import TauCeti.Combinatorics.Graph.Matching.Regular
 import Mathlib.Tactic.FinCases
-import TauCeti.Combinatorics.Graph.Union
+public import TauCeti.Combinatorics.Graph.Union
+public import TauCeti.Combinatorics.Graph.LineGraph
+public import TauCeti.Combinatorics.Graph.Matching.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Examples of bipartite multigraph edge-colourings

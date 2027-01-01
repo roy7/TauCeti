@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.PointMaps
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.PointMaps
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
 public import Mathlib.LinearAlgebra.Matrix.Block
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 
 /-!
 # Dynamic subgroups of the general linear group from weights

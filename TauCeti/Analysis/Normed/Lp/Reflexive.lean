@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Reflexive
-public import TauCeti.Analysis.Normed.Lp.Dual.Family
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Reflexive
+import TauCeti.Analysis.Normed.Lp.Dual.Family
+public import TauCeti.Analysis.Normed.Lp.Basis
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
 
 /-!
 # Reflexivity of `ℓᵖ`

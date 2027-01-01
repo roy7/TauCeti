@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Defs
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.KleinFour
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.KleinFour
 import Mathlib.Algebra.Order.Field.Rat
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NormNum
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.ProjectiveImage
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InvariantLine
 
 /-!
 # Projective images and invariant lines of determinant kernels: examples

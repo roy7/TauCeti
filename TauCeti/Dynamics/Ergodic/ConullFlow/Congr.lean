@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.L2Space
 public import TauCeti.Analysis.InnerProductSpace.LinearIsometry.SpectralMeasure
-public import TauCeti.Dynamics.Ergodic.Action.Mixing
+import TauCeti.Dynamics.Ergodic.Action.Mixing
 public import TauCeti.Dynamics.Ergodic.ConullFlow.Basic
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 public import TauCeti.Dynamics.Ergodic.MixingOfOrder
@@ -16,6 +16,7 @@ import TauCeti.Dynamics.Ergodic.Factor.Mixing
 import TauCeti.Dynamics.Ergodic.Factor.WeakMixing
 import TauCeti.Dynamics.Ergodic.MeasureEntropy.Factor
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Independence of the conull carrier

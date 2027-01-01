@@ -9,7 +9,7 @@ public import Mathlib.Topology.Algebra.Group.Order
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 public import Mathlib.Topology.Order.LeftRightLim
 import Mathlib.Topology.Instances.ENNReal.Lemmas
-import Mathlib.Topology.Order.MonotoneContinuity
+public import Mathlib.Topology.Order.MonotoneContinuity
 import TauCeti.Topology.Order.LeftRight
 import TauCeti.Topology.Order.LimWithin
 

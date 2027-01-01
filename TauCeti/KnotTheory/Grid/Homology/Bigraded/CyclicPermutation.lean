@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Equiv.RestrictScalars.OfAlgEquiv
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.CyclicPermutation
-public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Basic
+import TauCeti.Algebra.Module.Equiv.RestrictScalars.OfAlgEquiv
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.CyclicPermutation
+import TauCeti.KnotTheory.Grid.Homology.Bigraded.Basic
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Collapsed
 public import TauCeti.KnotTheory.Grid.Homology.CyclicPermutation
 

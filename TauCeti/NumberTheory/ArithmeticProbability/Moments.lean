@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticFunction.PrimeDivisibilitySum
-public import TauCeti.NumberTheory.ArithmeticProbability.CenteredProducts
+import TauCeti.NumberTheory.ArithmeticProbability.CenteredProducts
+import TauCeti.NumberTheory.ArithmeticProbability.Divisibility
+public import TauCeti.Probability.Process.EmpiricalMeasure
 
 /-!
 # Moments of weighted prime divisibility sums

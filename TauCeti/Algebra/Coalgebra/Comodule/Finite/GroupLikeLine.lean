@@ -10,14 +10,15 @@ public import TauCeti.Algebra.Bialgebra.GroupLike.CoalgHom
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Dual
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trivial
 public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Space
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Comp
 import TauCeti.Algebra.Coalgebra.Comodule.Schur
 import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.GroupLike
 import TauCeti.Algebra.Coalgebra.Subcomodule.Finrank
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
 
 /-!
 # The rank one comodule of a group-like element

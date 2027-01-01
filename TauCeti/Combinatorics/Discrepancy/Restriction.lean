@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Discrepancy.BeckFiala
+import TauCeti.Combinatorics.Discrepancy.BeckFiala
 public import TauCeti.Combinatorics.Discrepancy.Hereditary
+public import TauCeti.Combinatorics.Discrepancy.SetSystem
 
 /-!
 # Restrictions of a family of sets and hereditary discrepancy

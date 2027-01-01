@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.AlmostSplit.Sequence
-public import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
+import TauCeti.CategoryTheory.Exact.YonedaExt.Basic
 public import TauCeti.CategoryTheory.Minimal
+public import TauCeti.CategoryTheory.Exact.ExactStructure
 
 /-!
 # Minimality and almost split conflations

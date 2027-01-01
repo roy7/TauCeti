@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Affinoid.Subdomain.Basic
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Adic completions along affinoid subdomains

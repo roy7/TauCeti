@@ -20,6 +20,8 @@ import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import TauCeti.NumberTheory.ModularForms.SiegelFunction.Transform
+import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Jacobi's theta function divided by the Dedekind eta function

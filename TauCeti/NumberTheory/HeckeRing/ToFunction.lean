@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Coinduced
-public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
+import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 public import TauCeti.NumberTheory.HeckeRing.InvariantsAction
+import TauCeti.GroupTheory.DoubleCoset.Basic
 
 /-!
 # Elements of a Hecke ring as functions on the group

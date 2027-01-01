@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Monoidal
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Monoidal
 public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
 import TauCeti.CategoryTheory.Monoidal.Closed.Equivalence
 import TauCeti.CategoryTheory.Monoidal.Closed.Naturality
+public import TauCeti.AlgebraicGeometry.Modules.Restriction.Tensor
 
 /-!
 # Restriction of internal Hom to an open subscheme

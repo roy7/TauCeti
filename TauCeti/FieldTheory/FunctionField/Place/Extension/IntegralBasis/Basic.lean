@@ -7,7 +7,8 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 public import Mathlib.RingTheory.Localization.Module
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+public import TauCeti.FieldTheory.FunctionField.Place.Basic
 
 /-!
 # Local integral bases of extensions of algebraic function fields

@@ -10,7 +10,7 @@ public import TauCeti.Geometry.Neuromanifold.Activation
 public import TauCeti.Geometry.Neuromanifold.Chain.Basic
 public import TauCeti.Geometry.Neuromanifold.Dense
 public import TauCeti.Geometry.Neuromanifold.MLP.Basic
-public import TauCeti.Geometry.Neuromanifold.Reparametrization
+import TauCeti.Geometry.Neuromanifold.Reparametrization
 
 /-!
 # MLPs as iterated layer compositions

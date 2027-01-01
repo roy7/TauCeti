@@ -5,8 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Noetherian
+import TauCeti.RepresentationTheory.KLR.Noetherian
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Content.Basic
+public import TauCeti.RepresentationTheory.KLR.Content.Basic
+public import TauCeti.RepresentationTheory.KLR.Scalars
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Polynomial scalars in fixed-content quiver Hecke algebras

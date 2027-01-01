@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Glue
-public import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
+import TauCeti.Topology.VectorBundle.FiniteRank.Pullback
 public import TauCeti.Topology.VectorBundle.FiniteRank.DoubleAlong
 
 /-!

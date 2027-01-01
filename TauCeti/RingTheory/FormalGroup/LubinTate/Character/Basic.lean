@@ -7,11 +7,15 @@ module
 
 public import Mathlib.FieldTheory.KrullTopology
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
-public import TauCeti.RingTheory.FormalGroup.LubinTate.DivisionField
+import TauCeti.RingTheory.FormalGroup.LubinTate.DivisionField
 public import TauCeti.RingTheory.LocalRing.UnitFiltration
 import Mathlib.Topology.Algebra.Group.Units
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.RingTheory.AdicCompletion.Basic
+public import TauCeti.RingTheory.FormalGroup.LubinTate.FormalModule
+public import TauCeti.RingTheory.FormalGroup.LubinTate.Polynomial
+public import TauCeti.RingTheory.PowerSeries.Weierstrass.AevalRoot
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # The Lubin–Tate character

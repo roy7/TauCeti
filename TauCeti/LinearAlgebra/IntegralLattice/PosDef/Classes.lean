@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Gram
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import TauCeti.LinearAlgebra.IntegralLattice.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
 import TauCeti.LinearAlgebra.BilinearForm.FiniteClasses
+public import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finitely many classes of positive definite lattices

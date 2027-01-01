@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.PowerBasis
-public import TauCeti.Algebra.Group.Coprime
+import TauCeti.Algebra.Group.Coprime
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Basic
 
 /-!

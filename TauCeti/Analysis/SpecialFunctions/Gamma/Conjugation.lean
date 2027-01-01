@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
-public import TauCeti.Analysis.Complex.Conformal.Reflection.LogDeriv
+import TauCeti.Analysis.Complex.Conformal.Reflection.LogDeriv
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 
 /-!

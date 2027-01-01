@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Compactness.Uniform
-public import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
+import TauCeti.Analysis.Sobolev.Local.Compactness.Uniform
+import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
 import TauCeti.Analysis.Calculus.IteratedGradient.Multilinear
 import TauCeti.Analysis.Sobolev.WeakDeriv.Chain
 import TauCeti.Topology.Algebra.IsUniformGroup.Basic
+import TauCeti.Analysis.Sobolev.Local.Compactness
+import TauCeti.Analysis.Sobolev.Local.Coordinates
+import TauCeti.Analysis.Sobolev.Local.Wkp
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Classical `Cᵏ` convergence of local Rellich subsequences for `p > 2`

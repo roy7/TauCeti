@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Extension.PrescribedDifferential
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Riemannian
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Basic
 
 /-!
 # Functions with prescribed normal gradient along a closed submanifold

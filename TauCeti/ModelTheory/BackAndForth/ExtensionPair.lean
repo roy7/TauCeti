@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Presentation
+import TauCeti.ModelTheory.BackAndForth.Presentation
+public import TauCeti.ModelTheory.BackAndForth.TupleSystem
+public import Mathlib.ModelTheory.PartialEquiv
 
 /-!
 # Back-and-forth equivalence from extension pairs

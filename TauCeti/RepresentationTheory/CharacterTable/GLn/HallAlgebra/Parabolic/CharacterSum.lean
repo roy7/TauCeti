@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.Induction
-public import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Parabolic.Induction
+import TauCeti.RepresentationTheory.Induction.FrobeniusReciprocity
 import TauCeti.RepresentationTheory.CharacterTable.Values
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.FDRep.Basic
 import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Block.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Character sums of parabolically induced Hall-algebra characters

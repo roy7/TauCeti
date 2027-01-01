@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.NumericalClass
+import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.NumericalClass
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Acyclic
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.Degree
+public import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.Degree
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The class of a coherent sheaf twisted by a line bundle

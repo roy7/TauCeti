@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Eisenstein
+import TauCeti.RingTheory.PowerSeries.Eisenstein
 import TauCeti.RingTheory.PowerSeries.Hensel
+public import TauCeti.RingTheory.PowerSeries.ScaledIntegral
+public import Mathlib.RingTheory.LaurentSeries
+import TauCeti.RingTheory.PowerSeries.Substitution
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Uniform denominators of tangent coordinates

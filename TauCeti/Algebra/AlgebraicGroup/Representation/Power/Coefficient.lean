@@ -8,8 +8,11 @@ module
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Diagonal
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.ExternalTensor
-public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Tensor
+import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Tensor
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.BiInvariant
+public import TauCeti.Algebra.Coalgebra.Comodule.SemiInvariant.Functional
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
 
 /-!
 # Coefficient functions on the powers of an affine group

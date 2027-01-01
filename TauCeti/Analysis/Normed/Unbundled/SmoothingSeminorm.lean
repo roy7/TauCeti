@@ -12,6 +12,8 @@ import Mathlib.Analysis.Normed.Unbundled.SeminormFromBounded
 import TauCeti.Algebra.Order.Ring.IsPowMul
 import TauCeti.Analysis.Normed.Unbundled.RingSeminorm
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Smoothings of ring seminorms on commutative rings

@@ -8,8 +8,8 @@ module
 public import Mathlib.FieldTheory.Minpoly.Field
 public import Mathlib.RingTheory.Algebraic.Denominator
 public import Mathlib.RingTheory.Polynomial.GaussLemma
-public import TauCeti.Algebra.Polynomial.Reverse
-public import TauCeti.RingTheory.Algebraic.Denominator
+import TauCeti.Algebra.Polynomial.Reverse
+import TauCeti.RingTheory.Algebraic.Denominator
 
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.Algebra.GCDMonoid.IntegrallyClosed

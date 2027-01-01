@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.RatFunc.Laurent.Regular
+import TauCeti.FieldTheory.RatFunc.Laurent.Regular
 import TauCeti.FieldTheory.RatFunc.NumDenom
+public import TauCeti.Algebra.Polynomial.Laurent.RatFunc
+public import TauCeti.FieldTheory.RatFunc.Specialization
+public import TauCeti.FieldTheory.RatFunc.Mobius
+import TauCeti.Algebra.Polynomial.Laurent.Basic
 
 /-!
 # Functions regular at zero and at infinity: checks

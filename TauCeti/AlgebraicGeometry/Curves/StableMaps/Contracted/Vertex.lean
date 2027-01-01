@@ -9,6 +9,10 @@ public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.DualGraph
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Basic
 import TauCeti.Topology.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Vertices of the dual graph contracted by a prestable map

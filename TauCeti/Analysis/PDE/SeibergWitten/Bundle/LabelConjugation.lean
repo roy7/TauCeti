@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ChargeConjugation
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.ChargeConjugation
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Twist
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.ChargeConjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Charge conjugation of spinors from the label `E` to the label `K ⊗ E⁻¹`

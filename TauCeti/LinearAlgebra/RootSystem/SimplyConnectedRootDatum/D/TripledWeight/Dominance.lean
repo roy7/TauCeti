@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.TripledWeight.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.Positive
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.Positive
 import Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate
 import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Basic
 -- The equal-length certificate computes the explicit classical root enumeration and its
 -- signed-pair indexing rather than introducing a second invariant form.
 import all TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.Basic
 import all TauCeti.Data.Fin.DistinctPairs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positive-root order on the tripled D₄ weight diagram

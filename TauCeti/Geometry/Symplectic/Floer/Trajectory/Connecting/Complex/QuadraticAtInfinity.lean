@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Restrict
+import TauCeti.Algebra.Homology.DG.Twisted.Restrict
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Complex
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Confinement
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Floer complex of a Hamiltonian quadratic at infinity

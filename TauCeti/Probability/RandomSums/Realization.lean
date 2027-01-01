@@ -10,6 +10,7 @@ public import TauCeti.Probability.RandomSums.MomentBound.Basic
 public import Mathlib.Probability.IdentDistrib
 import Mathlib.Probability.IdentDistribIndep
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Realizations of finite coefficient norms

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.StringLift
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.StringLift
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.Algebra.Ring.Parity
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Weight
 
 /-!
 # Lusztig's operators on integrable modules

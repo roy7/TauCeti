@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LegendreSymbol.KroneckerSymbol
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.LegendreSymbol.KroneckerSymbol
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
 public import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.Dirichlet
+import TauCeti.NumberTheory.FundamentalDiscriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The primitive character of a fundamental discriminant

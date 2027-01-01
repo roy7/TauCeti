@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Algebra
-public import TauCeti.LinearAlgebra.Submodule.Relation.Regular.Graph
+import TauCeti.LinearAlgebra.Submodule.Relation.Regular.Graph
 public import TauCeti.RepresentationTheory.Quiver.Kronecker.Representation
 public import TauCeti.RepresentationTheory.Quiver.Representation.WordRelation
 

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Induction.Inertia
 public import Mathlib.GroupTheory.GroupExtension.Defs
 import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical Clifford extension

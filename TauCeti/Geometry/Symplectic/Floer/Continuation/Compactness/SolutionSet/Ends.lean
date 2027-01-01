@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.Geometry.Symplectic.Floer.Action
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet
 public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Asymptotic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit.Convergence
 import TauCeti.Geometry.Symplectic.Floer.Compactness.Limit
 import TauCeti.Geometry.Symplectic.Floer.ExponentialDecay.SquareIntegrable
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
 import TauCeti.Topology.UniformSpace.UniformConvergence.Periodic
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The ends of continuation cylinders and of their limits

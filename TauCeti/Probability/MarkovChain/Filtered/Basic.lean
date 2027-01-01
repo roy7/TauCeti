@@ -7,9 +7,13 @@ module
 
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.MeasurePreserving
 import TauCeti.Probability.Kernel.Condexp
-public import TauCeti.Probability.MarkovChain.MarkovProperty
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.MarkovChain.MarkovProperty
+import TauCeti.Probability.Kernel.Composition.Power
 public import TauCeti.Probability.Process.Filtration.Comap
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.Markov.Chain
+import TauCeti.Probability.Process.PathLaw.Filtration
+public import TauCeti.Probability.Process.Filtration.Measurable
 
 /-!
 # Markov chains relative to a filtration

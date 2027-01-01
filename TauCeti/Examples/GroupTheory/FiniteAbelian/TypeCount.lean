@@ -7,6 +7,9 @@ module
 
 import TauCeti.Combinatorics.Young.Partitions
 import TauCeti.GroupTheory.FiniteAbelian.TypeCount
+import TauCeti.Combinatorics.Young.Diagram
+import TauCeti.Algebra.Module.Torsion.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 
 /-!
 # Examples of the number of subgroups of a given type

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Sequence.Face
-public import TauCeti.NumberTheory.LocalField.Discriminant.Integral
+import TauCeti.NumberTheory.LocalField.Discriminant.Integral
 public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
 import Mathlib.FieldTheory.Normal.Closure
 import TauCeti.FieldTheory.Galois.SubfieldDictionary
+public import TauCeti.NumberTheory.LocalField.Herbrand.Subextension
+public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # The slope polygon of a finite separable local-field extension

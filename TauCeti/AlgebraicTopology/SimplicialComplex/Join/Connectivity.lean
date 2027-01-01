@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Join.Indexed
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
 import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Cone
 import TauCeti.AlgebraicTopology.SimplicialComplex.Collapse.Link
@@ -15,6 +15,7 @@ import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Basic
 import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # Connectivity of finite joins

@@ -10,6 +10,8 @@ public import TauCeti.Probability.Distributions.Gumbel.Basic
 import TauCeti.Probability.Distributions.Gamma.Basic
 import TauCeti.Probability.Distributions.Logistic.Gumbel
 import TauCeti.Probability.Distributions.Logistic.Moments
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 
 /-!
 # Moments of the Gumbel distribution

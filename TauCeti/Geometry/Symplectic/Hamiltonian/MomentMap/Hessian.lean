@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Isotropy
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Linearization
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.Manifold
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+import TauCeti.Geometry.Lie.FundamentalVectorField.Linearization
+import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit.Manifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hessians of moment map components

@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.Residual
-public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Geometry.Manifold.Orientation.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Harmonic
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.LocalModel
 public import TauCeti.GroupTheory.SurfaceGroup.Basic
 import TauCeti.Geometry.Manifold.DeRham.Period.SurfaceGroup
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.TrivialCoefficients
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex.GroupCohomology.SurfaceGroup
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.CenterProjection
 import TauCeti.Geometry.Symplectic.AtiyahBott.RegularLevel
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Sobolev.Kuranishi
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Kuranishi
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 
 /-!
 # The local model of the moduli space at a regular connection

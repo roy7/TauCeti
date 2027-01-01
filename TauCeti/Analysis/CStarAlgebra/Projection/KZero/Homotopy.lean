@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Unitization
-public import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
+import TauCeti.Analysis.CStarAlgebra.Projection.Perturbation
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Unitization.Basic
+import TauCeti.RingTheory.GrothendieckRing
 
 /-!
 # Homotopy invariance of `K₀` of C⋆-algebras

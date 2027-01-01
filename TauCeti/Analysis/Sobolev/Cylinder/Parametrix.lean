@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Cylinder
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.Sobolev.JetOperator.Compact
 import TauCeti.Analysis.Normed.Operator.Compact.Interpolation

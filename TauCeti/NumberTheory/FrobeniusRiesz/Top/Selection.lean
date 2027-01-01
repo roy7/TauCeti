@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Concentration.WeightedCosetSelection
+import TauCeti.Probability.Concentration.WeightedCosetSelection
 public import Mathlib.GroupTheory.Index
 public import Mathlib.NumberTheory.PrimeCounting
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.GroupTheory.Coset.Fiber
 import TauCeti.NumberTheory.Chebyshev.Mertens.Basic
+public import TauCeti.Probability.Concentration.WeightedEventCount
+import TauCeti.Probability.Distributions.Bernoulli.Basic
+public import Mathlib.Probability.Distributions.Bernoulli
 
 /-!
 # Selecting tops for cyclic Frobenius averages

@@ -10,6 +10,10 @@ public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Component
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Path
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Three.Component
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Component
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Component bijections along Reidemeister moves and paths

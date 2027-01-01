@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.Order.BigOperators.Group.List
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Geometry
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
 import TauCeti.Algebra.Order.BigOperators.Group.List
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Complex.UpperHalfPlane.SemicircleHeight
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Ford polygon of a digit cycle

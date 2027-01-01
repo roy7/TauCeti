@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.FixingSubgroup
-public import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
 public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+public import Mathlib.RepresentationTheory.Stabilizer
 
 /-!
 # The centralizer in a Lie group of a set of the Lie algebra

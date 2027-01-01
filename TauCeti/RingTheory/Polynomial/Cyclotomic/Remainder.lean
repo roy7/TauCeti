@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
-public import TauCeti.Data.Nat.Totient
+import TauCeti.Data.Nat.Totient
 public import TauCeti.NumberTheory.Divisors
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Resultant
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Resultant
 public import TauCeti.RingTheory.Polynomial.Resultant.Remainder
 import Mathlib.FieldTheory.Separable
 import TauCeti.Algebra.Polynomial.XPow.SubOne
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Adjacency
 
 /-!
 # The simultaneous remainder map

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.Data.Fin.Basic
 
 /-!
 # The automorphisms of a cycle graph

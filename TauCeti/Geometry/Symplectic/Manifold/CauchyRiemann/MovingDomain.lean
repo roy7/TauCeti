@@ -15,6 +15,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Exact
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Torsion
 import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Tangential
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized operator of a pseudoholomorphic curve with moving domain

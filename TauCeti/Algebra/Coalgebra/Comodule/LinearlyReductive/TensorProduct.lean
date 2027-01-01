@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Cointegral
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Injective
-public import TauCeti.Algebra.HopfAlgebra.Cointegral.TensorProduct
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Cointegral
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Injective
+import TauCeti.Algebra.HopfAlgebra.Cointegral.TensorProduct
 import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 
 /-!
 # Products of linearly reductive groups

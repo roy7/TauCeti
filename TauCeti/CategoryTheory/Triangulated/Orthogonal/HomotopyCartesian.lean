@@ -10,6 +10,7 @@ public import Mathlib.CategoryTheory.Triangulated.Orthogonal
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 import TauCeti.CategoryTheory.Preadditive.IsIso
 import TauCeti.CategoryTheory.Triangulated.Biproduct
+import TauCeti.CategoryTheory.Triangulated.Triangle.Iso
 
 /-!
 # Homotopy cartesian squares detected by two classes of objects

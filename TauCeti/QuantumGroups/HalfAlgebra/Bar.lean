@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.HalfAlgebra.BaseChange
-public import TauCeti.QuantumGroups.HalfAlgebra.Grading
+import TauCeti.QuantumGroups.HalfAlgebra.Grading
 public import TauCeti.QuantumGroups.HalfAlgebra.InverseBraiding
-public import TauCeti.QuantumGroups.QuantumInteger.Factorial
+import TauCeti.QuantumGroups.QuantumInteger.Factorial
 import TauCeti.Algebra.Algebra.Hom
 
 /-!

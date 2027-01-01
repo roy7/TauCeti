@@ -19,6 +19,10 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
 import TauCeti.Geometry.Symplectic.Lagrangian.CompatibleMetric
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Dual
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Integral.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy--Riemann operator on `W^{1,p}` of the strip

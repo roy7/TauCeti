@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Cohomology.Relative.Map
-public import TauCeti.Algebra.Lie.SemiDirect.Basic
+import TauCeti.Algebra.Lie.Cohomology.Relative.Map
+import TauCeti.Algebra.Lie.SemiDirect.Basic
 public import TauCeti.Algebra.Lie.Subalgebra.IsLieTower
+public import TauCeti.Algebra.Lie.Cohomology.Relative.Basic
+public import TauCeti.Algebra.Lie.Cohomology.Map
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The relative complex of a semidirect sum

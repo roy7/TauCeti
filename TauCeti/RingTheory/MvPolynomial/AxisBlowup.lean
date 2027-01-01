@@ -7,10 +7,13 @@ module
 
 public import TauCeti.RingTheory.Ideal.AffineBlowup.Coordinates
 public import TauCeti.RingTheory.MarkedIdeal.NormalizedOrder
-public import TauCeti.RingTheory.MvPolynomial.LocalOrder
+import TauCeti.RingTheory.MvPolynomial.LocalOrder
 import Mathlib.Basic.ENNReal.Inv
 import TauCeti.Algebra.MvPolynomial.Division
 import TauCeti.Data.Finsupp.Weight
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+public import Mathlib.RingTheory.Nullstellensatz
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Recovering the normalized order from axis blowups

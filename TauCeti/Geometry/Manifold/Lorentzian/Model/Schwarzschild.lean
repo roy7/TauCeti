@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Lorentzian.Static
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schwarzschild exterior

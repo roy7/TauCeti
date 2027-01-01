@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Dual
-public import TauCeti.LinearAlgebra.TensorAlgebra.Basic
-public import TauCeti.LinearAlgebra.TensorAlgebra.Projection
+import TauCeti.LinearAlgebra.TensorAlgebra.Basic
+import TauCeti.LinearAlgebra.TensorAlgebra.Projection
+public import Mathlib.LinearAlgebra.TensorAlgebra.Basic
 
 /-!
 # Functionals on the tensor algebra from families of functionals

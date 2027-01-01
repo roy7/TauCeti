@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Def
-public import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
 
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 import TauCeti.Probability.Independence.Pi
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Independence of linear images of a Gaussian vector

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.MeasureTheory.Group.Coset.DoubleCoset
-public import TauCeti.MeasureTheory.Group.Coset.Stabilizer
+import TauCeti.MeasureTheory.Group.Coset.DoubleCoset
+import TauCeti.MeasureTheory.Group.Coset.Stabilizer
 public import TauCeti.MeasureTheory.Group.OrbitCutoff.CosetMeasure
 import TauCeti.GroupTheory.DoubleCoset.Basic
 import TauCeti.Topology.Algebra.Group.DoubleCoset
+import TauCeti.GroupTheory.Coset.Pullback
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # Double coset volumes on a quotient

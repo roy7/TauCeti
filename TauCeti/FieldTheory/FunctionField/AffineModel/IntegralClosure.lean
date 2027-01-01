@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+import TauCeti.FieldTheory.FunctionField.AffineModel.Prime
 -- Proof-only: Dedekind integral closures without separability.
 import TauCeti.RingTheory.DedekindDomain.IntegralClosure
 -- Proof-only: finiteness of the normalization of `k[x]` without separability.
 import TauCeti.RingTheory.IntegralClosure.MvPolynomial
+public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+public import TauCeti.FieldTheory.FunctionField.AffineModel.Place
+public import TauCeti.FieldTheory.FunctionField.Place.Adic
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The affine model `R_x`: the integral closure of `k[x]`

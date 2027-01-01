@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.JFunction.Count
+import TauCeti.KnotTheory.Grid.JFunction.Count
+public import TauCeti.KnotTheory.Grid.JFunction.Basic
 
 /-!
 # Pairing grid points against markings at the centers of their squares

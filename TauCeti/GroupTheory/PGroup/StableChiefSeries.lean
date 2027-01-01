@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.PGroup
-public import TauCeti.GroupTheory.Nilpotent.StableChiefSeries
+import TauCeti.GroupTheory.Nilpotent.StableChiefSeries
+public import TauCeti.GroupTheory.NormalSubgroup.StableChiefSeries
+public import Mathlib.GroupTheory.Nilpotent
 
 /-!
 # Elementary abelian factors of chief series of `p`-groups with operators

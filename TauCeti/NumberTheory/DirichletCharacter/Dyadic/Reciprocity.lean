@@ -9,9 +9,10 @@ public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
 public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Orthogonality
+import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Orthogonality
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.DirichletCharacter.Dyadic.Classification
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 
 /-!
 # The quadratic reciprocity matrix of the characters modulo eight

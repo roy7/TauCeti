@@ -10,6 +10,7 @@ public import Mathlib.Data.EReal.Basic
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Topology.Instances.EReal.Affine
+import TauCeti.Analysis.Complex.Poisson.Basic
 
 /-!
 # Planar Poisson integrals of approximations from above

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.FreeEndpoint
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Shear
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Changing the cutoffs of free endpoint variables

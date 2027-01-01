@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.RandomSums.FirstChaos.Independent
+import TauCeti.Probability.RandomSums.FirstChaos.Independent
 public import TauCeti.Probability.RandomSums.Symmetry
 import TauCeti.MeasureTheory.Integral.OddSymmetric
 import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Modulus
@@ -16,6 +16,9 @@ import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Probability.RandomSums.Norm.Map
 import TauCeti.Probability.RandomSums.OptimalComparison.Lower
 import Mathlib.Analysis.Normed.Module.Completion
+public import TauCeti.Probability.RandomSums.FirstChaos.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Replacing circular coordinates by real signs in complex coefficient spaces

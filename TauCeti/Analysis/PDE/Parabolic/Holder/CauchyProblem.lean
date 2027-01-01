@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Backward
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Schauder
+import TauCeti.Analysis.PDE.Parabolic.Holder.Schauder
 import Mathlib.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.Analysis.Matrix.QuadraticBounds
 import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
 import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+import TauCeti.Analysis.PDE.Parabolic.Holder.ConstantCoefficient.CauchyProblem
+import TauCeti.Analysis.Holder.Coefficient
+import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The parabolic Cauchy problem with variable coefficients

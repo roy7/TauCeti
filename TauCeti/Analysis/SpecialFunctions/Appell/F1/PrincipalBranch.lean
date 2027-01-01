@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Appell.F1.Continuation
+import TauCeti.Analysis.SpecialFunctions.Appell.F1.Continuation
 public import TauCeti.Analysis.SpecialFunctions.Appell.F1.EulerIntegral
+public import TauCeti.Analysis.SpecialFunctions.Appell.Continuation
+public import TauCeti.Analysis.SpecialFunctions.Appell.Series
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # The principal branch of Appell's `F₁`

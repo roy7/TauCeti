@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ULift
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
-public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Topology.CWComplex.Classical.FiniteCWType
 public import TauCeti.Topology.CWComplex.Classical.ULift
 
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
@@ -17,6 +17,14 @@ import TauCeti.Algebra.Category.ModuleCat.AB
 import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.AlgebraicTopology.Singular.Coefficients.MapCoefficients
 import TauCeti.RingTheory.Noetherian.ULift
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Basic
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
+import TauCeti.AlgebraicTopology.Singular.Empty
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The Euler characteristic of a space of finite CW type

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.FiniteRank.Biproduct
-public import TauCeti.Topology.VectorBundle.Complement
-public import TauCeti.Topology.VectorBundle.TrivialEmbedding
+import TauCeti.Topology.VectorBundle.Complement
+import TauCeti.Topology.VectorBundle.TrivialEmbedding
 public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Orthogonal complements of finite-rank bundle cores in trivial cores

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cut-off frames of a trivial bundle

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Hom.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.MulBy.Rank
-public import TauCeti.AlgebraicGeometry.GroupScheme.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.MulBy.Rank
+import TauCeti.AlgebraicGeometry.GroupScheme.Degree
 public import TauCeti.AlgebraicGeometry.GroupScheme.Isogeny.FactorisationDual
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.MulBy.Finite
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Isogenies of elliptic curves over a scheme

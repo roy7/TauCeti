@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace
+import TauCeti.Analysis.PDE.PoissonIntegral.HalfSpace
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The normalizing constant of the Poisson kernel of a half-space

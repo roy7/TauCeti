@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.BaseChange
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
 
 /-!
 # Base change of Kummer-cup Brauer classes

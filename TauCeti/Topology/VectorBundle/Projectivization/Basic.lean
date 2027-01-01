@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Topology.Category.TopCat.Basic
 public import TauCeti.Analysis.Normed.Operator.BoundedLinearMaps
-public import TauCeti.LinearAlgebra.Projectivization.Action
+import TauCeti.LinearAlgebra.Projectivization.Action
 public import TauCeti.Topology.Algebra.Projectivization.Action
-public import TauCeti.Topology.FiberBundle.Associated.Section
-public import TauCeti.Topology.FiberBundle.Proper
+import TauCeti.Topology.FiberBundle.Associated.Section
+import TauCeti.Topology.FiberBundle.Proper
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Principal
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import TauCeti.LinearAlgebra.Dimension.FactFinrank
+public import TauCeti.Topology.FiberBundle.Associated.Basic
+public import TauCeti.Topology.Algebra.Projectivization
 
 /-!
 # The projectivization of a Hermitian vector bundle

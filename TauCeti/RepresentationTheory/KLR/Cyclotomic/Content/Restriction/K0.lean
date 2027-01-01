@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Pairing
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Restriction.Projective
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Restriction.Projective
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cyclotomic restriction on classes of graded projectives

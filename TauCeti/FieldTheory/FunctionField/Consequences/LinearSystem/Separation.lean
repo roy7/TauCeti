@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Consequences.BasePointFree
+import TauCeti.FieldTheory.FunctionField.Consequences.BasePointFree
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Uniqueness
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separation of places and local parameters by linear systems

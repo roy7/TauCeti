@@ -11,6 +11,7 @@ public import TauCeti.LowDimTopology.Heegaard.MinusDifferential
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 import TauCeti.LinearAlgebra.Finsupp.BaseChange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The short exact sequences relating the flavors of a Heegaard diagram

@@ -15,6 +15,7 @@ import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Integrable
 import TauCeti.Probability.Distributions.Gaussian.IntegrationByParts.Linear
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian interpolation

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
 import TauCeti.Analysis.Normed.Module.TypeCotype.Gaussian
 import TauCeti.Analysis.Normed.Module.TypeCotype.Symmetric
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Normed.Operator.RBounded.Coordinate.Gaussian
 import TauCeti.Analysis.Normed.Operator.RBounded.Moment
 import TauCeti.Probability.Process.JohnNirenberg.UnitSum
 import TauCeti.Probability.RandomSums.Norm.Symmetric
+import TauCeti.Analysis.Normed.Operator.RBounded.Coordinate.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian bounds control R-bounds exactly under finite cotype

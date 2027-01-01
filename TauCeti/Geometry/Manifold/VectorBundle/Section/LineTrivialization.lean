@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 public import TauCeti.Topology.VectorBundle.Trivialization
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
-import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import TauCeti.Topology.Algebra.Module.Equiv.RestrictScalars
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Trivialization of a line bundle by a nowhere-zero section

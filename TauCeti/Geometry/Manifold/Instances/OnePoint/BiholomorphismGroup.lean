@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Action
-public import TauCeti.Geometry.Diffeomorphism.LieGroup
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
+import TauCeti.Geometry.Diffeomorphism.Action
+import TauCeti.Geometry.Diffeomorphism.LieGroup
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Automorphism
+import TauCeti.Geometry.Manifold.Instances.OnePoint.DistinctTriples
+import TauCeti.Geometry.Manifold.Instances.OnePoint.PSLAction
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import TauCeti.Geometry.Diffeomorphism.Topology
+public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The biholomorphism group of the Riemann sphere is `PSL(2, ℂ)`

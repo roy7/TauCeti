@@ -10,6 +10,11 @@ public import TauCeti.Algebra.TypeAHeckeAlgebra.BaseChange
 public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Basic
 
 import Mathlib.RingTheory.Polynomial.Basic
+import TauCeti.Algebra.TypeAHeckeAlgebra.Embedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomiality and homogenization of the Ocneanu trace

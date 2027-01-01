@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Algebra.Hom.CochainComplex
 public import TauCeti.Algebra.Module.ULift
-public import TauCeti.Algebra.Homology.ModuleCat.ULift
+import TauCeti.Algebra.Homology.ModuleCat.ULift
 public import TauCeti.RingTheory.GradedAlgebra.ULift
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.Algebra.Category.ModuleCat.Basic

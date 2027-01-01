@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.Filling.Basic
 public import TauCeti.Geometry.Sphere.Circle
 public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 import Mathlib.Topology.Semicontinuity.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Filling width of free-loop families

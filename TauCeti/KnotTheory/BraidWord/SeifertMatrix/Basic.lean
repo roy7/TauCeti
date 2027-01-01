@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.List.Swap
+import TauCeti.Data.List.Swap
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Word
-public import TauCeti.KnotTheory.Signature
+import TauCeti.KnotTheory.Signature
 public import TauCeti.KnotTheory.TristramLevine.Basic
 
 import TauCeti.Data.List.AppendCons

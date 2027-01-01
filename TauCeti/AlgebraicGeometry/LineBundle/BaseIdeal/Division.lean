@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
+import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.TensorProduct
+import TauCeti.CategoryTheory.Monoidal.Epi
 
 /-!
 # Dividing sections of a line bundle by an effective Cartier divisor

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.Disk
 public import TauCeti.AlgebraicTopology.FundamentalGroup.TwoCellAttachment
-public import TauCeti.Topology.CWComplex.Abstract.AttachCells
+import TauCeti.Topology.CWComplex.Abstract.AttachCells
 public import TauCeti.Topology.CWComplex.Abstract.CellAttachment
-public import TauCeti.Topology.CWComplex.Abstract.Trans
+import TauCeti.Topology.CWComplex.Abstract.Trans
 
 import TauCeti.Topology.UnitInterval.OpenSquare
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # Attaching 2-cells along loops is attaching disks

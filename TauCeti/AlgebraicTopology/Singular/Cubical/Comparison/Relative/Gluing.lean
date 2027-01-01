@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+public import Mathlib.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Cubical cycles glued from relative cycles of faces

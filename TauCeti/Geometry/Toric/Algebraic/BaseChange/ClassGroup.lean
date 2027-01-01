@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
-public import TauCeti.Geometry.Toric.Algebraic.BaseChange.CharacterDivisor
+import TauCeti.Geometry.Toric.Algebraic.BaseChange.CharacterDivisor
 public import TauCeti.Geometry.Toric.Algebraic.BaseChange.Factorial
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.ClassGroup
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
 import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Finiteness
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.FieldFibres
+public import TauCeti.Geometry.Toric.Algebraic.BaseChange.InvariantDivisor
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.TensorProduct
+public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 
 /-!
 # The divisor class group and Picard group of a toric scheme

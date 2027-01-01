@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BaseChange
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
 public import Mathlib.RingTheory.Localization.BaseChange
+public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.BaseChange
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # Symmetric powers of localized modules

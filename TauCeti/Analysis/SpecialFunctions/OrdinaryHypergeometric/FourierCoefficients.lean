@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
-public import TauCeti.Analysis.Fourier.BinomialPower
+import TauCeti.Analysis.Fourier.BinomialPower
 import TauCeti.Analysis.Fourier.AddCircle
 import TauCeti.Analysis.Fourier.Uniqueness
 import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.RingTheory.Polynomial.Pochhammer
+public import Mathlib.Analysis.Fourier.AddCircle
+import TauCeti.RingTheory.Binomial
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # A Fourier coefficient formula for the Gauss hypergeometric function

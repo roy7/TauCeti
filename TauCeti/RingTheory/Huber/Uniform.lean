@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.RingTheory.Huber.RingOfDefinition
 public import Mathlib.RingTheory.Nilpotent.Defs
 public import Mathlib.Topology.Algebra.Ring.Ideal
 public import Mathlib.Topology.Category.TopCommRingCat
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Uniform Huber rings

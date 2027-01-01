@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import TauCeti.Algebra.Module.FiniteFreeResolution.Basic
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.ProjectiveDimension
 import TauCeti.LinearAlgebra.Exact
 public import Mathlib.RingTheory.LocalRing.Module
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import TauCeti.CategoryTheory.Exact.Resolution.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite free resolutions over local rings

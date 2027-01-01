@@ -9,10 +9,10 @@ public import Mathlib.GroupTheory.PGroup
 public import Mathlib.GroupTheory.SemidirectProduct
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RingTheory.Nilpotent.Lemmas
-public import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
-public import TauCeti.Data.ZMod.MonoidHomEquiv
+import TauCeti.Algebra.MonoidAlgebra.CyclicTwo
+import TauCeti.Data.ZMod.MonoidHomEquiv
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import Mathlib.LinearAlgebra.Matrix.Transvection
 import TauCeti.Algebra.Lie.Matrix.NegTranspose
 import TauCeti.Algebra.Module.ZMod.Exponent
@@ -21,6 +21,7 @@ import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.GroupTheory.SemidirectProduct.CyclicTwo
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.PGroup
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut.InverseTranspose
+import TauCeti.Data.ZMod.Two
 
 /-!
 # The group `𝒢_n` of Clozel, Harris and Taylor

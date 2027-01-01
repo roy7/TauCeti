@@ -17,6 +17,10 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.End.Lift
 import TauCeti.Geometry.Symplectic.Floer.Plane.EnergyBound
 import TauCeti.Geometry.Symplectic.Floer.Plane.Orbit.Basic
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The moduli space of Floer planes asymptotic to an orbit

@@ -5,13 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.PDF
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Affine
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.PDF
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Affine
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.PiWithDensity
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Independence.Pi
 import TauCeti.Probability.RandomSums.CoefficientLaw.Gaussian
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Products of standard proper complex Gaussian laws

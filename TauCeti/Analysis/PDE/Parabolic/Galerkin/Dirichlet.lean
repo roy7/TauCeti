@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
-public import TauCeti.Analysis.PDE.Parabolic.Galerkin.Eigenbasis
+import TauCeti.Analysis.PDE.Parabolic.DirichletProblem
+import TauCeti.Analysis.PDE.Parabolic.Galerkin.Eigenbasis
 import TauCeti.Analysis.PDE.Parabolic.Galerkin.Basic
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Galerkin method for the parabolic Dirichlet problem

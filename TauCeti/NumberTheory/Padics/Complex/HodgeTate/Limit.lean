@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Normed.Ring.Basic
 public import Mathlib.Topology.UniformSpace.UniformConvergence
-public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Twist
+import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Twist
 import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Limits of Hodge–Tate jumps under uniform trace readouts

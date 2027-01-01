@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.Points
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Integral
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Bosma–Lenstra addition morphism commutes with changes of variables

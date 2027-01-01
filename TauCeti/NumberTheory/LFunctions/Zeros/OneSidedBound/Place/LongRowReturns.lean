@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ComplexMultiplication.PartnerExponents
+import TauCeti.NumberTheory.ComplexMultiplication.PartnerExponents
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.OfInt

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Basic
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Periodic.Homology
 import TauCeti.Algebra.Ring.Parity
 import TauCeti.Data.Fin.Basic
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.Dual.Basic
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The torsion of the transpose of a based two-periodic complex

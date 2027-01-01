@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Finset.Interval
 public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.EulerianPoset
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.MobiusChains
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.MobiusChains
 import Mathlib.Data.Nat.Choose.Sum
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.SignTwist

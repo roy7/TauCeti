@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ExactSequence
+import TauCeti.Algebra.Homology.ExactSequence
 public import Mathlib.Algebra.Homology.SpectralObject.Basic
 
 /-!

@@ -13,6 +13,8 @@ public import TauCeti.Geometry.Shimura.ShimuraData.Level
 public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.Torus
 public import TauCeti.Geometry.Shimura.ShimuraData.SpecialPair
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.WeilRestriction
+public import TauCeti.RingTheory.TotallySplit
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reflex norm of a special torus

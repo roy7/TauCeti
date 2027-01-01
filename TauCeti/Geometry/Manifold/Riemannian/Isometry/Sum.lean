@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
 public import TauCeti.Geometry.Manifold.Riemannian.Sum.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Sum
 import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Curvature of a disjoint union of Riemannian manifolds

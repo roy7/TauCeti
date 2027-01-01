@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The degree-zero trace/corestriction comparison

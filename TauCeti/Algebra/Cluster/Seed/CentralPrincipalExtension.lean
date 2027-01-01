@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.BasedChart.OreLocalization
+import TauCeti.Algebra.Cluster.BasedChart.OreLocalization
 public import TauCeti.Algebra.Cluster.ExchangeData.DegreePrincipalExtension
 public import TauCeti.Algebra.Cluster.Seed.CentralFrozenExtension
+import TauCeti.LinearAlgebra.Matrix.FinsuppBilinForm
+public import TauCeti.Algebra.MonoidAlgebra.Twisted.Ore
+public import TauCeti.Algebra.MonoidAlgebra.Twisted.NoZeroDivisors
+public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Central principal extensions of seeds

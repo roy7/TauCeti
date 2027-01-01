@@ -5,8 +5,13 @@ Authors: pi
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Unitarization
-public import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Subcomodule
+import TauCeti.Algebra.Coalgebra.Comodule.Unitarization
+import TauCeti.Algebra.Coalgebra.Comodule.Unitary.Subcomodule
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Algebra.Coalgebra.Star
+public import TauCeti.Algebra.HopfAlgebra.Integral
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+public import Mathlib.Analysis.Complex.Order
 
 /-!
 # Complete reducibility from a positive invariant integral

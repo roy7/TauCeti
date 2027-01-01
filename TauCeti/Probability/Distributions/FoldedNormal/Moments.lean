@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.FoldedNormal.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
-public import TauCeti.Probability.Distributions.Gaussian.Moments
-public import TauCeti.Probability.Distributions.NoncentralChi.Moments
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Gaussian.Moments
+import TauCeti.Probability.Distributions.NoncentralChi.Moments
 import TauCeti.Probability.Distributions.Tilted
+import TauCeti.MeasureTheory.Measure.Real
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Moments and generating functions of folded normal laws

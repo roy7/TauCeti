@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.IsomorphismClasses
+import TauCeti.CategoryTheory.IsomorphismClasses
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.Constructions
+public import Mathlib.CategoryTheory.IsomorphismClasses
 
 /-!
 # Coarse maps of refinement functors

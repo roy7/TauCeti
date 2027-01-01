@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompletedGroupAlgebraModule
-import TauCeti.NumberTheory.Padics.Module
+public import TauCeti.NumberTheory.Padics.Module
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.CompactModule
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Equivariant maps of completed group algebra modules for abelian pro-p groups

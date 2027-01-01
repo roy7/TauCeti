@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Order.Group.ConvexSubgroup.Basic
-public import TauCeti.Algebra.Order.Group.Pointwise.LowerSet
+import TauCeti.Algebra.Order.Group.Pointwise.LowerSet
 
 import TauCeti.Order.UpperLower
+public import Mathlib.Algebra.Order.UpperLower
 
 /-!
 # Idempotent lower sets of a linearly ordered group and convex subgroups

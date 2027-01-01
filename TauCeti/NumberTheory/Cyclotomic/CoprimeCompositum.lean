@@ -7,8 +7,8 @@ module
 
 public import Mathlib.FieldTheory.LinearDisjoint
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
-public import TauCeti.FieldTheory.Galois.FiberProduct
-public import TauCeti.NumberTheory.Cyclotomic.Basic
+import TauCeti.FieldTheory.Galois.FiberProduct
+import TauCeti.NumberTheory.Cyclotomic.Basic
 public import TauCeti.RingTheory.Cyclotomic.ComplexField
 
 /-!

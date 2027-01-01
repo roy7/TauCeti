@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
+import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
 import TauCeti.Combinatorics.SimpleGraph.Arborescence
+public import TauCeti.Combinatorics.WeightedDigraph.OutLaplacian
+public import TauCeti.Combinatorics.Digraph.Arborescence
 
 /-!
 # Arborescences of the complete digraph

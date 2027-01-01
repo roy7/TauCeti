@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Connected
+import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Connected
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
 import TauCeti.Algebra.Algebra.Pi
+public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Basic
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Rational points of finite constant groups

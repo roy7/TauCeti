@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.NumberTheory.LocalField.Teichmuller
 import TauCeti.RingTheory.RootsOfUnity.FourthAndSixth
 import TauCeti.RingTheory.RootsOfUnity.PrimeOrder
+public import Mathlib.NumberTheory.Padics.LocalField
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # Teichmüller representatives in `ℚ_2`, `ℚ_5` and `ℚ_7`

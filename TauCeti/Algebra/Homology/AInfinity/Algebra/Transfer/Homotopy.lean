@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Transfer.Basic
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Homotopy
-public import TauCeti.Algebra.Homology.Contraction.TensorTrick.Perturbation.Homotopy
+import TauCeti.Algebra.Homology.Contraction.TensorTrick.Perturbation.Homotopy
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy equivalence with the transferred A-infinity structure

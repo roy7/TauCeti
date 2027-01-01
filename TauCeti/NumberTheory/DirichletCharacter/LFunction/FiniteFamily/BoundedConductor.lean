@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 
 /-!
 # Uniform lower bounds for regularized L-functions of bounded conductor

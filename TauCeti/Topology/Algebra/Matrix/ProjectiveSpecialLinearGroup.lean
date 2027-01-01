@@ -10,10 +10,12 @@ public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.FinTwo
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Dilation
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Projective
-public import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Subgroup
 
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
 
 /-!
 # Topology on projective special linear groups

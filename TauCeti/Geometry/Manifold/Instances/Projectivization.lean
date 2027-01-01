@@ -8,9 +8,10 @@ module
 public import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 public import Mathlib.LinearAlgebra.Projectivization.Constructions
-public import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
-public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
 public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Algebra.GroupWithZero.Fin.Tuple
 
 /-!
 # Projective space as an analytic manifold

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Dual.Pairing
-public import TauCeti.LowDimTopology.Heegaard.Flavor.Tower
+import TauCeti.Algebra.Module.GradedModule.Dual.Pairing
+import TauCeti.LowDimTopology.Heegaard.Flavor.Tower
 public import TauCeti.LowDimTopology.Heegaard.Swap.Differential
 import TauCeti.Algebra.Polynomial.Laurent.Coeff
 import TauCeti.Algebra.Polynomial.Laurent.Polynomial
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # `CF⁺` of `-Y` is the graded dual of `CF⁻` of `Y`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Idempotents.Karoubi
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Functor
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
+import TauCeti.CategoryTheory.Idempotents.Karoubi
+import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Functor
+import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
+public import TauCeti.CategoryTheory.Idempotents.FunctorExtension
+public import Mathlib.CategoryTheory.Preadditive.Mat
 
 /-!
 # The functor from the idempotent completion to the additive and idempotent envelope

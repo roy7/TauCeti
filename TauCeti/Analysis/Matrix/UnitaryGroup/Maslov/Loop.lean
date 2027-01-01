@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Lagrangian
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.Lagrangian
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Path
-public import TauCeti.LinearAlgebra.TotallyReal.Maslov.RealImage
-public import TauCeti.Topology.Algebra.Star.Unitary
+import TauCeti.LinearAlgebra.TotallyReal.Maslov.RealImage
+import TauCeti.Topology.Algebra.Star.Unitary
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Unitary
+import TauCeti.LinearAlgebra.Matrix.OfReal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Maslov index of paths of unitary frames and of loops of Lagrangian subspaces

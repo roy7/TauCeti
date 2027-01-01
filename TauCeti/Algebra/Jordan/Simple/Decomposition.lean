@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Jordan.Basic
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 public import TauCeti.Algebra.Jordan.Ideal
-public import TauCeti.Algebra.Ring.IsFormallyReal
+import TauCeti.Algebra.Ring.IsFormallyReal
 import Mathlib.Algebra.CharP.Invertible
 import TauCeti.Algebra.Jordan.Euclidean
 import TauCeti.Algebra.Order.Ring.Ordering.Semireal
+public import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Decomposition of a Euclidean Jordan algebra into minimal nonzero ideals

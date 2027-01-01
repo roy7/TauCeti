@@ -16,6 +16,7 @@ import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.AdjoinRoot
 import TauCeti.NumberTheory.NumberField.CMType.AdjoinRoot
 import TauCeti.NumberTheory.NumberField.CMField.SignPrescription
 import TauCeti.Data.SignType.Complex
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AdjoinRoot
 
 /-!
 # Changing the signs of an elliptic similitude by a finite adelic frame

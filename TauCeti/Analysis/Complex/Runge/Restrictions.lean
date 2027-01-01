@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Germ.HolomorphicRestrictions.Basic
-public import TauCeti.Analysis.Complex.Runge.Approximation
+import TauCeti.Analysis.Complex.Runge.Approximation
 import TauCeti.Analysis.Complex.Runge.Basic
+public import TauCeti.Topology.FilledIn
 
 /-!
 # Runge density in the algebra of holomorphic restrictions

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RestrictedReflection
-public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RestrictedRoot
+import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RestrictedRoot
 import TauCeti.Analysis.InnerProductSpace.Projection.FixedPoint
 import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Conjugacy
 import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RegularCentralizer
 import TauCeti.LinearAlgebra.BilinearForm.Coroot.ReflectionGroup
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomain
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weyl group of the restricted roots is `N_{K⁰}(𝔞) / Z_{K⁰}(𝔞)`

@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.SignedAlternant.Dominant
+import TauCeti.Algebra.MonoidAlgebra.SignedAlternant.Dominant
 public import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact
 public import TauCeti.Analysis.Fourier.Torus.LaurentPolynomial
 import TauCeti.Algebra.MonoidAlgebra.SignedAlternant.Denominator
 import TauCeti.Data.Fintype.Fiber.Numbering
-import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.KDominant
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.KDominant
 import TauCeti.LinearAlgebra.Vandermonde
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.SchurMatrix
 import TauCeti.RepresentationTheory.DiscreteSeries.MaximalCompact.HighestWeight
+public import TauCeti.Algebra.MonoidAlgebra.SignedAlternant
+import TauCeti.Data.Nat.Factorial.SuperFactorial
 
 /-!
 # Weyl's character and dimension formulas for the maximal compact subgroup of `U(p, q)`

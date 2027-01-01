@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Node.EtaleChart
-public import TauCeti.RingTheory.Smooth.CriticalSection
+import TauCeti.RingTheory.Node.EtaleChart
+import TauCeti.RingTheory.Smooth.CriticalSection
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.RingTheory.RingHom.Quotient
+public import TauCeti.RingTheory.Node.Basic
+public import TauCeti.RingTheory.LocalRing.Hessian
+public import Mathlib.RingTheory.RingHom.Etale
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Node charts at nondegenerate critical points

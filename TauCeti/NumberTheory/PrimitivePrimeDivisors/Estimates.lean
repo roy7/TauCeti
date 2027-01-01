@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Field.Basic
-public import TauCeti.Data.Nat.Pow
+import TauCeti.Data.Nat.Pow
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 

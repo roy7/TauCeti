@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Dual.Annihilator
 public import TauCeti.LinearAlgebra.Dual.Basis
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.TensorProduct.Dual
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Determinant lines of duals and of dual maps

@@ -7,10 +7,14 @@ module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
-public import TauCeti.Algebra.Coalgebra.Comodule.Cat
+import TauCeti.Algebra.Coalgebra.Comodule.Cat
 public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
 
 import Mathlib.CategoryTheory.EqToHom
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Scalar extension of comodules

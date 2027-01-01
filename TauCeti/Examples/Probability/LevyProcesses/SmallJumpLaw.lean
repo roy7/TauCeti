@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LevyProcesses.SmallJumpLaw
+import TauCeti.Probability.LevyProcesses.SmallJumpLaw
 import TauCeti.MeasureTheory.Integral.Bochner.Dirac
 import TauCeti.MeasureTheory.Integral.Lebesgue.Dirac
 import TauCeti.Probability.Distributions.Affine
+public import TauCeti.Probability.LevyProcesses.ShellSum
 
 /-!
 # Examples: the law of the compensated sum of small marks

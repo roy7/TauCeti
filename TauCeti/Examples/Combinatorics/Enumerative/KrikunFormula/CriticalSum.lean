@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.KrikunFormula.CriticalSum
+import TauCeti.Combinatorics.Enumerative.KrikunFormula.CriticalSum
 
 /-!
 # Examples of critical partition functions of triangulations of a polygon

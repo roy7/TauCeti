@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 import TauCeti.Topology.Discrete
 import TauCeti.Topology.InverseSystem
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Adic topology on completions as an initial topology of discrete quotients

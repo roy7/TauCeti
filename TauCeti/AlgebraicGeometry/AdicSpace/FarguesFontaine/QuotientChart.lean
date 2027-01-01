@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.IntervalChart
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Plus.PreAdicSpace
+import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.IntervalChart
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Plus.PreAdicSpace
 
 import TauCeti.Analysis.SpecialFunctions.Pow.NNRat
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Plus.Basic
+public import TauCeti.RingTheory.WittVector.Window.Localization
+public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.PreAdicSpace
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyAffinoid
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Plus.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Images of windows in `𝒳` are the affinoid spectra `Spa(B^I, B^{I,+})`

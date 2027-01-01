@@ -15,6 +15,7 @@ import TauCeti.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.Normed.Module.Dual.NullSequence
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Analysis.Normed.Operator.Compact.NullSequence
+public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 
 /-!
 # The approximation property and approximation of compact operators

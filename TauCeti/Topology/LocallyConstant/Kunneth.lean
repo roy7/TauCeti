@@ -8,6 +8,7 @@ module
 public import Mathlib.RingTheory.TensorProduct.Maps
 public import TauCeti.Topology.LocallyConstant.Free
 public import TauCeti.Topology.LocallyConstant.Product
+import TauCeti.Topology.LocallyConstant.Algebra
 
 /-!
 # The Künneth formula for locally constant functions

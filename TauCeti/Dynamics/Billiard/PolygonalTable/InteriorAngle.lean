@@ -14,6 +14,8 @@ import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.JordanPolygon
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
 import TauCeti.Analysis.Normed.Module.Ray
 import TauCeti.Dynamics.Billiard.PolygonalTable.HalfDisc
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior angles of a polygonal billiard table

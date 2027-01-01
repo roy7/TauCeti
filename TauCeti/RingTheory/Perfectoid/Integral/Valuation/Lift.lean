@@ -18,6 +18,10 @@ import TauCeti.RingTheory.Perfectoid.Integral.Valuation.Ring
 import TauCeti.RingTheory.Valuation.Integral.Basic
 import TauCeti.RingTheory.Valuation.ResidueField
 import TauCeti.FieldTheory.Perfect
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Perfect.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting valuations from the tilt of an integral perfectoid ring

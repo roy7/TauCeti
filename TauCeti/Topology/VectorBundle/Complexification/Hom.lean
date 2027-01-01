@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Hom
 public import TauCeti.Topology.VectorBundle.Complexification
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complexification of real Hom bundles

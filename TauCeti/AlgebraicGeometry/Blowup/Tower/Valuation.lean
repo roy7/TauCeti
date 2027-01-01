@@ -18,6 +18,10 @@ import TauCeti.AlgebraicGeometry.Scheme.NonClosedCentre
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.FunctionField
 import TauCeti.AlgebraicGeometry.Fibers.Algebraic
 import TauCeti.RingTheory.LocalRing.ResidueField.Map
+import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Centres of discrete valuations along towers of point blowups

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.FromU1
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
 public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
+public import TauCeti.NumberTheory.NumberField.IntegralClosure
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+public import TauCeti.RingTheory.Valuation.LocalizationAtCenter
 
 /-!
 # Auxiliary sets and auxiliary prime data

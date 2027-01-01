@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.LinearAlgebra.Matrix.Spanning
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.LinearAlgebra.Matrix.Spanning
+import TauCeti.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.OfGL
+public import Mathlib.RepresentationTheory.Irreducible
 
 /-!
 # Irreducibility of the reductions of a spanning matrix representation

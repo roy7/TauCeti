@@ -7,7 +7,12 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Subring
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Almost every place admits a prescribed integral basis

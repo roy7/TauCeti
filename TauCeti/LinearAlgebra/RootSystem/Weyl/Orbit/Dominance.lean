@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Hull
-public import TauCeti.LinearAlgebra.RootSystem.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Dominance
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.DominantRepresentative
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Transport
 import TauCeti.Analysis.Convex.Orbit
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.ConvexHull
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The dominance order on Weyl orbits

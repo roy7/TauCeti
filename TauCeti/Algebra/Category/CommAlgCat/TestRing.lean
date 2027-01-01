@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Terminal
 public import Mathlib.Topology.LocallyConstant.Algebra
-public import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
+import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
 public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.Algebra.Category.Ring.LocallyConstant
 public import TauCeti.Algebra.Category.Ring.TestRing

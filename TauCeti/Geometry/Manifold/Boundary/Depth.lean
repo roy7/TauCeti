@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.Charts
 public import Mathlib.Geometry.Manifold.ContMDiffMap
 import TauCeti.Geometry.Manifold.ContMDiffMap.Radius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # A smooth depth inside a neighbourhood of the boundary zero section

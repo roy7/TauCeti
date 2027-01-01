@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.MetricVariation
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Analysis.Calculus.MetricVariation
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
+import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
+import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Metric variation of paths in open Riemannian submanifolds

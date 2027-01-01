@@ -11,6 +11,8 @@ import TauCeti.RingTheory.Depth.WeaklyRegular
 import TauCeti.RingTheory.KrullDimension.Module
 import TauCeti.RingTheory.Localization.Module
 import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Ideal.AssociatedPrime.Basic
 
 /-!
 # Localizing a Cohen–Macaulay module

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Actions
 public import TauCeti.GroupTheory.CrossedCocycle.Splitting
 public import TauCeti.GroupTheory.SemidirectProduct.Action
-import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # The affine action of a crossed cocycle

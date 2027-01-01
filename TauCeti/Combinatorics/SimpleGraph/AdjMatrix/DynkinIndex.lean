@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
-public import TauCeti.Combinatorics.SimpleGraph.PathGraph.AdjSpectrum
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PerronFrobenius
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.AdjSpectrum
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Number
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import TauCeti.Combinatorics.SimpleGraph.Spectrum
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of a Dynkin diagram

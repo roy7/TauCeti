@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Groupoid.Isotropy.Quotient
+import TauCeti.Geometry.Manifold.Groupoid.Isotropy.Quotient
 public import TauCeti.Geometry.Symplectic.Groupoid.Hamiltonian
 public import TauCeti.Geometry.Symplectic.Groupoid.ReducedForm
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
-public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Isotropy
+import TauCeti.Topology.CategoryTheory.ActionGroupoid.Isotropy
+import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Groupoid reduction of a Hamiltonian space

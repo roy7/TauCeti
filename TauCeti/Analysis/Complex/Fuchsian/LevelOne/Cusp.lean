@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Basic
 public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Extension
 import Mathlib.NumberTheory.Modular
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The normalized level-one cusp

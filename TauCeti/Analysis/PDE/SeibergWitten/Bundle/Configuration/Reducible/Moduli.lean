@@ -8,6 +8,11 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Reducible.Basic
 public import TauCeti.Geometry.Manifold.DeRham.LogDeriv
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Energy
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The torsor of reducible Seiberg–Witten solutions modulo gauge

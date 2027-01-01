@@ -9,8 +9,8 @@ public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.Probability.BrownianMotion.Basic
 public import TauCeti.Probability.Martingale.Difference.Array
-public import TauCeti.Probability.Process.SkorokhodSpace.Continuous
-public import TauCeti.Probability.Process.SkorokhodSpace.SequenceStepPath
+import TauCeti.Probability.Process.SkorokhodSpace.Continuous
+import TauCeti.Probability.Process.SkorokhodSpace.SequenceStepPath
 import Mathlib.Analysis.Convex.SpecificFunctions.Deriv
 import Mathlib.MeasureTheory.Measure.LevyConvergence
 import Mathlib.Probability.CentralLimitTheorem

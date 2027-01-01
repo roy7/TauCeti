@@ -9,8 +9,8 @@ public import Mathlib.LinearAlgebra.Basis.Fin
 public import Mathlib.LinearAlgebra.Basis.SMul
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
-public import TauCeti.LinearAlgebra.SesquilinearForm.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
+import TauCeti.LinearAlgebra.SesquilinearForm.Basic
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Basic
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Isometry
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.Rank

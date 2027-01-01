@@ -16,6 +16,7 @@ import TauCeti.Probability.BrownianMotion.Integral.Ito.Local
 import TauCeti.Probability.BrownianMotion.Integral.Ito.ProductRule
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Probability.BrownianMotion.Integral.Ito.L2
 
 /-!
 # Linear systems of stochastic differential equations

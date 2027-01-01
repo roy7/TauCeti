@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Relation
 public import TauCeti.Geometry.Manifold.VectorBundle.Translate
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Fibre translations and the cotangent relation

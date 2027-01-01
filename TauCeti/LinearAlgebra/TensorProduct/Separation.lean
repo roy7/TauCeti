@@ -5,12 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 public import TauCeti.RingTheory.PruferDomain.Basic
 public import Mathlib.RingTheory.Flat.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.RingTheory.PruferDomain.Projective
+public import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Separating tensors by linear maps

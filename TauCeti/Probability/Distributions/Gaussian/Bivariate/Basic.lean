@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.OwensT
-public import TauCeti.Probability.Distributions.Gaussian.Sheppard
+import TauCeti.Probability.Distributions.Gaussian.OwensT
+import TauCeti.Probability.Distributions.Gaussian.Sheppard
 
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
@@ -18,6 +18,11 @@ import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.PDF
 import TauCeti.Probability.Distributions.Gaussian.Planar.Mass
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+public import TauCeti.Analysis.SpecialFunctions.OwensT
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.Probability.CDF
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Standard bivariate normal laws and their distribution functions

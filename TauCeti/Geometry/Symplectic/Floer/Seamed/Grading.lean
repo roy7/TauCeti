@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.ConleyZehnder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The recapped Conley–Zehnder index on the reference-cylinder cover of seamed paths

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Analysis.ODE.DysonSeries.Path
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.ConleyZehnder
+import TauCeti.Geometry.Symplectic.ConleyZehnder
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Propagators preserving `Im ⟪·, ·⟫`

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.LaurentSeries
-public import TauCeti.RingTheory.HahnSeries.Map
-public import TauCeti.RingTheory.LaurentSeries.Ramified
+import TauCeti.RingTheory.HahnSeries.Map
+import TauCeti.RingTheory.LaurentSeries.Ramified
 public import TauCeti.RingTheory.LaurentSeries.Rescale
 import Mathlib.FieldTheory.PrimeField
 

@@ -8,7 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Fiber
 public import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.RingTheory.Noetherian.ULift
-public import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import TauCeti.Topology.NoetherianSpace.ConnectedComponents
 import Mathlib.AlgebraicGeometry.Properties
 import TauCeti.RingTheory.Ideal.Height
 import TauCeti.RingTheory.KrullDimension.Basic
@@ -17,6 +17,10 @@ import TauCeti.Topology.Irreducible
 import TauCeti.Topology.Sober
 
 import TauCeti.Topology.Spectral.Prespectral
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Noetherianity under finite-type morphisms and fibres

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.OreExtension.Division
-public import TauCeti.Algebra.OreExtension.SkewPolynomial
+import TauCeti.Algebra.OreExtension.Division
+import TauCeti.Algebra.OreExtension.SkewPolynomial
 public import Mathlib.RingTheory.Ideal.Span
 
 import Mathlib.RingTheory.PrincipalIdealDomain
+public import TauCeti.Algebra.OreExtension.Degree
+public import Mathlib.Algebra.SkewPolynomial.Basic
 
 /-!
 # Left ideals of Ore extensions of division rings are principal

@@ -5,16 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Index
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.InputContinuation
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.OutputContinuation
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Index
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.InputContinuation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.OutputContinuation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Quadratic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.ModelKernel
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.DecayingPerturbation
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index on spheres with moving input ends in terms of the Conley–Zehnder indices of its ends

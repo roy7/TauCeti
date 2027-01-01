@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Morse.Prod
+import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Morse.Prod
 public import TauCeti.Geometry.Symplectic.Coadjoint.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Heights on the coadjoint orbit of a product of Lie groups

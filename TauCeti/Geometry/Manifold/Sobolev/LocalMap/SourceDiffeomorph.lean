@@ -8,6 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap
 import TauCeti.Geometry.Manifold.Diffeomorph.MaximalAtlas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Sobolev maps under structomorphisms of the source

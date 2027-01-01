@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.RiemannSphere
-public import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
+import TauCeti.Analysis.Complex.RiemannSurface.MappingDegree
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.RiemannSphere
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere.RiemannSphere
+import TauCeti.Geometry.Symplectic.Manifold.Energy.Sphere
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
-public import TauCeti.Geometry.Symplectic.Manifold.Prod.Area
+import TauCeti.Geometry.Symplectic.Manifold.Prod.Area
 import TauCeti.Algebra.Order.Ring.Int.Mul
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.FubiniStudy
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Tangent.Clutching
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic spheres in `S² × S²` for the product structure

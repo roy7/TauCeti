@@ -10,6 +10,7 @@ public import TauCeti.Topology.Algebra.ApproximatingMonoid
 import TauCeti.LinearAlgebra.Charpoly.Trace
 import TauCeti.RepresentationTheory.Continuous.LimitOfTraces
 import TauCeti.Topology.Algebra.ApproximatingMonoid.Charpoly
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
 
 /-!
 # Attached Galois representations from approximating monoids

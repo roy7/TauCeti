@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Charpoly.Dual
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.RegularEigenvector
+import TauCeti.LinearAlgebra.Charpoly.Dual
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.RegularEigenvector
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Jacobian
+import TauCeti.LinearAlgebra.Dual.Basic
+public import Mathlib.LinearAlgebra.Charpoly.Basic
 
 /-!
 # Invariant degrees and regular eigenvectors

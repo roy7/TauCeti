@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Quotient
+import TauCeti.MeasureTheory.Measure.Haar.Quotient
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.CompactQuotient.Matrix
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.MatrixQuotient
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.MatrixQuotient
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix.MulMulConjTranspose
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Cocompact
 import TauCeti.MeasureTheory.Measure.Haar.Quotient.Fubini
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Coefficients along the centre of a radical, and partial means

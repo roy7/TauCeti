@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Adjoint.RootSpace
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.TwoWeylCocharacter
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Adjoint.RootSpace
 public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.DiagonalTorus.Base
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Weights
 import TauCeti.Algebra.Lie.GeneralLinear.Borel
+public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Tangent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootDatum.TwoWeylCocharacter
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Representability
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
 
 /-!
 # The parabolic subgroup of `2ρ^∨` in the projective general linear group

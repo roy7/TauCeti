@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FiniteEtale.Galois.SmoothSheaf
-public import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.SepClosed
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.SepClosed
 public import TauCeti.CategoryTheory.Galois.ModuleSheaf.Basic
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
-public import TauCeti.RingTheory.Etale.Field
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.RingTheory.Etale.Field
+public import TauCeti.AlgebraicGeometry.Sites.Etale.ModuleSheaf
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Étale sheaves of modules on a field from Galois representations

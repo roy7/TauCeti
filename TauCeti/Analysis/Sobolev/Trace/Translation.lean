@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Trace.Continuous
+import TauCeti.Analysis.Sobolev.Trace.Continuous
 public import TauCeti.Analysis.Sobolev.W1p.Translation
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.MeasureTheory.Function.Lp.Translation
+public import TauCeti.Analysis.Sobolev.Trace.Hyperplane
+import TauCeti.Analysis.Sobolev.W1p.Density
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flat traces commute with tangential translations

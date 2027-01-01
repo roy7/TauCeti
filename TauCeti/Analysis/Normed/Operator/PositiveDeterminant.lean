@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PositiveDeterminant
+import TauCeti.Analysis.Matrix.PositiveDeterminant
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.Algebra.Module.FiniteDimension.ToMatrix
+import TauCeti.Topology.Algebra.Module.FiniteDimension.ToMatrix
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Smooth paths of orientation-preserving linear maps

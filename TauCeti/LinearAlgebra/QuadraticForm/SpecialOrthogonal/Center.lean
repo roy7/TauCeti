@@ -11,6 +11,11 @@ import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.QuadraticForm
 import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Center
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 import TauCeti.LinearAlgebra.QuadraticForm.SepClosed
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+public import Mathlib.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The center of an odd-dimensional special orthogonal group

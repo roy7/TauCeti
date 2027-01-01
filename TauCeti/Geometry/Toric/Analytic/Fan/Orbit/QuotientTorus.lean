@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.Cone.Sublattice
 public import TauCeti.Geometry.Toric.Analytic.Fan.Orbit.Basic
-public import TauCeti.Geometry.Toric.Analytic.Torus.Topology
+import TauCeti.Geometry.Toric.Analytic.Torus.Topology
 
 /-!
 # Orbits of a toric fan as quotient tori

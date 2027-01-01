@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Infinity
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Intrinsic
 import TauCeti.Analysis.Sobolev.W1p.Locality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Locality of the trace on a bounded Lipschitz domain

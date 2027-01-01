@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
-public import TauCeti.Geometry.Lie.MaurerCartan.Circle
-public import TauCeti.Geometry.Lie.Subgroup.Commutative
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
+import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
+import TauCeti.Geometry.Lie.MaurerCartan.Circle
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Trivial
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central
 public import TauCeti.Geometry.Symplectic.Prequantization.Transport
+public import TauCeti.Geometry.Lie.Exponential.Circle
+public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The exact prequantum circle bundle

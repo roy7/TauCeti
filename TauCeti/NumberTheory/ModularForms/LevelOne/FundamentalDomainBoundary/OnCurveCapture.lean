@@ -12,6 +12,10 @@ public import TauCeti.NumberTheory.ModularForms.Order.OfVanishing
 
 import Mathlib.NumberTheory.ModularForms.QExpansion
 import TauCeti.NumberTheory.ModularForms.LevelOne.FundamentalDomainBoundary.Containment
+public import Mathlib.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # On-curve capture of the boundary zeros

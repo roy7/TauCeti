@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Subcoalgebra
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.RegularSubcomodule
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
-public import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.LinearAlgebra.Dual.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
+public import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-!
 # Matrix coefficients as regular-comodule morphisms

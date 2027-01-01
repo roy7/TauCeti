@@ -6,8 +6,9 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Probability.MarkovChain.AsymptoticVariance
-public import TauCeti.Probability.MarkovChain.Mixing.Matrix
+import TauCeti.Probability.MarkovChain.Mixing.Matrix
 import TauCeti.Topology.Instances.Matrix.MulVec
+public import TauCeti.Probability.MarkovChain.Mixing
 
 /-!
 # The Poisson solution under a mixing-time bound

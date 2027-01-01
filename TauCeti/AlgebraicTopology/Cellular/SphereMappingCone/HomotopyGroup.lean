@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.SphereMappingCone.Homology
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.PowerTorsion
-public import TauCeti.AlgebraicTopology.Homotopy.ModTwoVanishing
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.PowerTorsion
+import TauCeti.AlgebraicTopology.Homotopy.ModTwoVanishing
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.Homotopy.Relative.CellDimension
 import TauCeti.Topology.CWComplex.Classical.PathComponent
+import TauCeti.AlgebraicTopology.SerreClass.Torsion
+public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+public import TauCeti.Algebra.Module.LocalizedModule.TwoDivisible
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Homotopy groups of `Sⁿ⁺¹ ∪_f Dⁿ⁺²` (Moore spaces)

@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Domain
+import TauCeti.LowDimTopology.Heegaard.HandleSlide.Domain
 public import TauCeti.LowDimTopology.Heegaard.HandleSlide.Opposite
-public import TauCeti.LowDimTopology.Heegaard.HatDifferential
-public import TauCeti.LowDimTopology.Heegaard.Reverse.Differential
+import TauCeti.LowDimTopology.Heegaard.HatDifferential
+import TauCeti.LowDimTopology.Heegaard.Reverse.Differential
 
 /-!
 # The hat differential after a handle slide

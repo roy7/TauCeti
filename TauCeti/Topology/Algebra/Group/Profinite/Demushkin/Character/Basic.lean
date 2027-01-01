@@ -5,17 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.Newton
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.CrossedHomLinearization
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicUnits
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Equiv
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Presentation
+import TauCeti.RingTheory.AdicCompletion.Newton
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+import TauCeti.Topology.Algebra.Group.Profinite.Free.CrossedHomLinearization
+import TauCeti.Topology.Algebra.Group.Profinite.Free.PadicUnits
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Equiv
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Presentation
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.NumberTheory.Padics.Matrix
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.CrossedHom
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.DegreeOneForm
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The canonical character of a Demushkin group

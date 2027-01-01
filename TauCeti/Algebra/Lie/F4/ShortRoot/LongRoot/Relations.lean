@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
 import TauCeti.LinearAlgebra.Matrix.UnipotentCommutator
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Nested commutators at the long simple roots of the short-root F₄ carrier

@@ -9,6 +9,7 @@ public import TauCeti.Probability.Percolation.Basic
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 import TauCeti.MeasureTheory.MeasurableSpace.SimpleGraph
 import TauCeti.Probability.Percolation.TranslationInvariant
+import TauCeti.Probability.Distributions.SetBernoulli
 
 /-!
 # The zero–one law for an infinite open cluster

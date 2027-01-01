@@ -9,13 +9,16 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
 public import TauCeti.Analysis.CompletelyMonotone.Laplace.TailFunction
 public import TauCeti.Probability.Distributions.Arcsine.Basic
-public import TauCeti.Probability.Renewal.Excess.LastRenewal
+import TauCeti.Probability.Renewal.Excess.LastRenewal
 import TauCeti.Analysis.Asymptotics.RegularVariation.MassFunction
 import TauCeti.Analysis.Asymptotics.RegularVariation.Norming
 import TauCeti.Analysis.Asymptotics.RegularVariation.TailFunction
 import TauCeti.Probability.Distributions.Beta.Cdf
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import TauCeti.Probability.Renewal.Integrated
+public import TauCeti.Probability.Renewal.Excess.Basic
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Probability.Cdf
 
 /-!
 # The Dynkin–Lamperti theorem and the generalized arcsine law

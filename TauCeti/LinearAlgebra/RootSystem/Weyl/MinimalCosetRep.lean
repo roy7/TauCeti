@@ -13,6 +13,34 @@ import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Flip
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Functional
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Face
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Combinatorics
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Length
+import TauCeti.Algebra.Module.Submodule.GroupAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Transport
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.RootSystem.Base.Exists
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
+import TauCeti.LinearAlgebra.RootSystem.ProportionalRoot
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
+import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
 
 /-!
 # Root signs at the orbit weights of a dominant weight

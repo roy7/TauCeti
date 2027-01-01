@@ -9,6 +9,9 @@ public import Mathlib.MeasureTheory.Measure.Hausdorff
 public import TauCeti.MeasureTheory.Integral.CurveIntegral.ArcLength
 import TauCeti.Analysis.ConstantSpeed
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Line integrals and the trace of a path

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+import TauCeti.NumberTheory.LFunctions.Hecke.EulerCorrection.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Changing the presentation in a Hecke zero-free region

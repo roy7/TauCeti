@@ -12,6 +12,8 @@ public import TauCeti.Analysis.PositiveDefinite.AddGroup
 public import TauCeti.LinearAlgebra.Matrix.CondNegSemidef
 import TauCeti.Analysis.PositiveDefinite.Kernel.NormRpow.Basic
 import TauCeti.Analysis.PositiveDefinite.Kernel.Schoenberg
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Conditionally negative definite functions on an additive group

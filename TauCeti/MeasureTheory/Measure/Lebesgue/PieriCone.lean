@@ -11,7 +11,7 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.LinearAlgebra.Matrix.Block
-import Mathlib.LinearAlgebra.Matrix.Permutation
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination

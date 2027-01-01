@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Kronecker
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
 
 /-!
 # Equivariant lifts of functions at a set of finite places

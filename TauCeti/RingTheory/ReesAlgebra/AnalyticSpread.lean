@@ -16,6 +16,7 @@ import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.KrullDimension.Integral
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.NoetherNormalization
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Analytic spread and minimal reductions

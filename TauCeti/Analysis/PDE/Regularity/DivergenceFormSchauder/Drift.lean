@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.DataEstimate
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.DataEstimate
 import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 import TauCeti.Analysis.Normed.Operator.MethodOfContinuity
 import TauCeti.Analysis.PDE.DirichletProblem
@@ -20,6 +20,13 @@ import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Global `C^{1,β}` well-posedness for divergence-form equations with a drift of any size

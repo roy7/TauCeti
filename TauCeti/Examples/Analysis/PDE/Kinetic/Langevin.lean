@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Kinetic.Langevin.MicroscopicCoercivity
+import TauCeti.Analysis.PDE.Kinetic.Langevin.MicroscopicCoercivity
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
+public import TauCeti.Analysis.PDE.Kinetic.Langevin.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Worked example: the constant in microscopic coercivity is optimal

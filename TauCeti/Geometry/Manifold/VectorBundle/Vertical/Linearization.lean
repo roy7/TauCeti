@@ -8,9 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
-public import TauCeti.Analysis.Calculus.FDeriv.Rescale
-public import TauCeti.Geometry.Manifold.VectorBundle.Submersion
-public import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Analysis.Calculus.FDeriv.Rescale
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # Rescaling a map of a vector bundle to its linearization along the zero section

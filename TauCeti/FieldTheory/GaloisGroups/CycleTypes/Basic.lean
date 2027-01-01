@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.FieldTheory.GaloisGroups.Orbits
 public import TauCeti.GroupTheory.Perm.Partition
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
 
 /-!
 # Intrinsic cycle types of a polynomial Galois group

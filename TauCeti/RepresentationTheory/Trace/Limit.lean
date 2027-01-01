@@ -10,10 +10,12 @@ public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.Topology.MetricSpace.Ultra.Basic
 public import Mathlib.Topology.UniformSpace.UniformConvergence
-public import TauCeti.RepresentationTheory.Semisimple.TraceForm
+import TauCeti.RepresentationTheory.Semisimple.TraceForm
 import Mathlib.Algebra.Polynomial.Eval.Coeff
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.GroupAlgebra.Ultrametric
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.LinearAlgebra.Matrix.Trace
 
 /-!
 # Relations and annihilating polynomials at uniform limits of traces

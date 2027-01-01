@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Smooth
-public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
-public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
+import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Collar
-public import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The polar collar of the closed unit ball

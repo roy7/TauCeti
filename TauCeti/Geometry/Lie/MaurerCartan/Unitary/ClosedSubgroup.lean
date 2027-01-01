@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.MaurerCartan.Unitary
+import TauCeti.Geometry.Lie.MaurerCartan.Unitary
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.GroupLieAlgebra
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Lie.Subgroup.Unitary.TangentSpace
+public import TauCeti.Geometry.Lie.MaurerCartan
 
 /-!
 # The left Maurer–Cartan form of a closed subgroup of `U(n)`

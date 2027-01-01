@@ -10,6 +10,10 @@ import Mathlib.Algebra.GroupWithZero.Action.Regular
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Algebra.Module.Torsion.Hom
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Parabolic cohomology and modular symbols modulo Eisenstein symbols

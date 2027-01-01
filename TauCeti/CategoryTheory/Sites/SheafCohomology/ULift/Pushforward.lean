@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
 public import TauCeti.CategoryTheory.Sites.Continuous
-public import TauCeti.CategoryTheory.Sites.Over.Extension
+import TauCeti.CategoryTheory.Sites.Over.Extension
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.ULift.FreeYoneda
 import TauCeti.Algebra.Category.Grp.AB
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.CategoryTheory.Adjunction.Additive
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Cohomology with universe-lifted coefficients along a functor of sites

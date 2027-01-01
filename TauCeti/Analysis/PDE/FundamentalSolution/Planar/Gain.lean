@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import Mathlib.MeasureTheory.Measure.Haar.Unique
@@ -14,6 +14,8 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.Convolution
 import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import TauCeti.Analysis.Sobolev.WeakDeriv.Convolution.Basic
+public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
+public import Mathlib.Analysis.Convolution
 
 /-!
 # The planar Newtonian potential of a continuous source gains one derivative

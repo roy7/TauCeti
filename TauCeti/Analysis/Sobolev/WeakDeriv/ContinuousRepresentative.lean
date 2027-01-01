@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
+import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import TauCeti.MeasureTheory.Function.LocalRepresentative
 import TauCeti.Analysis.Sobolev.Mollification.Interior
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # Classical representatives from continuous weak derivatives

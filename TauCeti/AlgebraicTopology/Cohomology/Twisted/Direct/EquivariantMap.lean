@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.GroupCohomology
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
 public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Pullback
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.EquivariantMap
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.ChangeOfGroups

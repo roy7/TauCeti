@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
-public import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
-public import TauCeti.Algebra.Homology.TotalComplex.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.TotalComplex.AcyclicAssembly
+import TauCeti.Algebra.Homology.TotalComplex.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Colimit
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Colimit
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.Colimit
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.LongExactSequence
+import TauCeti.Algebra.Homology.TotalComplex.ShortExact
+public import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 
 /-!
 # Čech hypercohomology of complexes concentrated in one degree

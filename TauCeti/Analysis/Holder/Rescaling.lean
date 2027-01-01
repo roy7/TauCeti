@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.Localization
+import TauCeti.Analysis.Holder.Localization
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.Holder.Iterated
+import TauCeti.Analysis.Holder.Jet.Bounds
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Rescaling a map vanishing at the origin to small Hölder norm

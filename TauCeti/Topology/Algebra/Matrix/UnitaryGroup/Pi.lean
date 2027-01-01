@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Pi
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The topology of unitary groups over a product of rings

@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
 public import TauCeti.LinearAlgebra.TensorProduct.Tower
 import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+public import TauCeti.Topology.Algebra.UniformMulAction
+public import TauCeti.Topology.MetricSpace.IsometricSMul
 
 /-!
 # Vectors of a Hodge–Tate weight

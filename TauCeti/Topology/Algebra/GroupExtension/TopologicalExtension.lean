@@ -8,9 +8,10 @@ module
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.GroupTheory.GroupExtension.Basic
+import TauCeti.GroupTheory.GroupExtension.Basic
 
 import TauCeti.Topology.Algebra.GroupExtension.Splitting
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # Topological extensions and their local split charts

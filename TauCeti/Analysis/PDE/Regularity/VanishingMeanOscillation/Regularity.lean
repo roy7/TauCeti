@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
+import TauCeti.Analysis.PDE.Regularity.VanishingMeanOscillation.Basic
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.Analysis.Holder.MeanValue
@@ -21,6 +21,11 @@ import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
 import TauCeti.Analysis.Sobolev.W1p.Convex
 import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Interior `W^{1,p}` regularity for coefficients of vanishing mean oscillation

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient.Subgroup
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
+public import TauCeti.Geometry.Manifold.GroupAction.Quotient
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+public import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 
 /-!
 # Orbit spaces of a Lie subgroup over the orbit space of the group

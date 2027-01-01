@@ -6,9 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Ring.EqualizerPushout
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.FaithfullyFlat
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Epi
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.Dimension
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.FaithfullyFlat
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Epi
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Smooth.Dimension
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Homomorphisms with trivial kernel are closed immersions

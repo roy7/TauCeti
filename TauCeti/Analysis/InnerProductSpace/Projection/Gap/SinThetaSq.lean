@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Normed.Module.Submodule.DistanceGap
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Distance
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The gap and the squared Frobenius sine of two orthonormal families

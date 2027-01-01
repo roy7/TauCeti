@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Eval
+public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Points of a Weierstrass curve from formal-group parameters

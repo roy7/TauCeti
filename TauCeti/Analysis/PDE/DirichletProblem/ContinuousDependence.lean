@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PDE.DirichletProblem
 import TauCeti.Topology.Algebra.Module.ClosedSubmodule
 import TauCeti.Topology.Instances.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 /-!
 # Continuous dependence of the Dirichlet problem on its coefficients and data

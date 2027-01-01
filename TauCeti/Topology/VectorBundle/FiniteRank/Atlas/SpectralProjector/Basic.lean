@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Continuity
-public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Eigenspace
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Continuity
+import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.Eigenspace
 public import TauCeti.LinearAlgebra.Eigenspace.ClusterSpace
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Biproduct
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
@@ -14,6 +14,8 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.ClusterSpace
 import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Chart
+public import TauCeti.Analysis.Normed.Algebra.HolomorphicFunctionalCalculus.Riesz.SpectralPart
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Spectral projectors of endomorphisms of complex vector bundles

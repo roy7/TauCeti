@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
+import TauCeti.Combinatorics.WeightedDigraph.MatrixTree
+public import TauCeti.Combinatorics.Digraph.Arborescence
 
 /-!
 # Arborescence sums of balanced directed weights

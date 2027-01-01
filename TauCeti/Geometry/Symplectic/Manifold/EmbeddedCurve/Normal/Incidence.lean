@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Topology
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.CanonicalClass
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.IncidenceSign
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence.Perturbation
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CanonicalClass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Perturbing `J` to make the incidence sign of an embedded curve nonzero

@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 public import TauCeti.Algebra.Homology.HomotopyCategory.Bounded.Basic
-public import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.CategoryTheory.Triangulated.FullSubcategory
 public import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
 
 /-!
 # Bounded complexes are built from their terms

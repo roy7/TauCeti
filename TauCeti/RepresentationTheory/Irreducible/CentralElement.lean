@@ -12,6 +12,7 @@ import Mathlib.FieldTheory.IsAlgClosed.Spectrum
 import Mathlib.RingTheory.Finiteness.Nakayama
 import TauCeti.RepresentationTheory.AsAlgebraHom
 import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Central elements of irreducible representations finitely generated over their powers

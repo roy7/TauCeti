@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Descent
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.BaseChange
-public import TauCeti.CategoryTheory.Sites.Descent.DescentToCoalgebra.Equivalence
-public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.BaseChange
+import TauCeti.CategoryTheory.Sites.Descent.DescentToCoalgebra.Equivalence
+import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Module.Family
+public import Mathlib.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+public import Mathlib.CategoryTheory.Sites.Descent.DescentData
 
 /-!
 # Faithfully flat descent of modules

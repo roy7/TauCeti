@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.Ideal.Span
 public import TauCeti.Algebra.MonoidAlgebra.TwistedProj
-public import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentEval
+import TauCeti.RepresentationTheory.GroupAlgebra.IdempotentEval
 import TauCeti.RingTheory.Idempotents.Corner.Basic
+public import TauCeti.RepresentationTheory.GroupAlgebra.CharIdempotent
 
 /-!
 # Character idempotents and twisted component projections

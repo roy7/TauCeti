@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.PolynomialNilCoxeter.Content
+import TauCeti.GroupTheory.Coxeter.NilCoxeter.ChangeCoefficients
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restricting the polynomial–nilCoxeter model to the support of the content

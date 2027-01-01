@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
-public import TauCeti.Analysis.Polynomial.Runge.Chebyshev
-public import TauCeti.Analysis.Polynomial.Runge.Equispaced
+import TauCeti.Analysis.Polynomial.Runge.Chebyshev
+import TauCeti.Analysis.Polynomial.Runge.Equispaced
+public import TauCeti.Analysis.Polynomial.Runge.Basic
+public import TauCeti.Analysis.Polynomial.EquispacedNode
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Roots
 
 /-!
 # Runge's function at nine and seventeen points

@@ -9,6 +9,12 @@ public import TauCeti.Algebra.Homology.AInfinity.Algebra.Formal
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Obstruction
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.CoalgHom
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Invariance of the first obstruction under `A∞` isomorphisms

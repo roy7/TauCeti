@@ -12,6 +12,7 @@ public import TauCeti.CategoryTheory.Functor.InverseSystem
 public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
 import TauCeti.CategoryTheory.Functor.MittagLefflerTower
 import TauCeti.CategoryTheory.Subobject.Image
+import TauCeti.CategoryTheory.Subobject.Limits
 
 /-!
 # The image towers of a tower and Boardman's `Q` and `RQ`

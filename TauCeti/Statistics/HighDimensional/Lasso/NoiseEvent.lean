@@ -9,7 +9,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Real
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.Basic
 public import Mathlib.Probability.Moments.SubGaussian
-public import TauCeti.Analysis.Matrix.DesignCol
+import TauCeti.Analysis.Matrix.DesignCol
 public import TauCeti.Probability.Moments.SubGaussian.Vector
 public import TauCeti.Statistics.HighDimensional.Lasso.Rates
 import TauCeti.MeasureTheory.Measure.Typeclasses.Probability

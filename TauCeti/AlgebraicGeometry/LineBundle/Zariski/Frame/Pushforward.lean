@@ -6,6 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Torsor
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct
+public import TauCeti.CategoryTheory.Sites.LocallyBijective
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frames under change of coefficients

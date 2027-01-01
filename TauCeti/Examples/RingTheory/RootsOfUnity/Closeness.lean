@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.PadicIntegers
-public import TauCeti.RingTheory.RootsOfUnity.Closeness
+import TauCeti.RingTheory.RootsOfUnity.Closeness
 
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Noetherian

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Complex.LatticeFactor.AlternatingForm
 public import TauCeti.Geometry.Hodge.WeightOne.ComplexTorus
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.Lattice
 import TauCeti.Analysis.Complex.LatticeFactor.Invariant
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # The alternating form of a line bundle on a uniformised group scheme

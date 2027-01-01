@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.LevelOne.ModularPolynomial.LevelOne.Families
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GeometricJ
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Geometric points of the normalized level-one modular equation

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.DirichletCharacter.GaloisCharacter
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.KroneckerWeber
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Rational
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Characters of `G_ℚ` with open kernel are Dirichlet characters

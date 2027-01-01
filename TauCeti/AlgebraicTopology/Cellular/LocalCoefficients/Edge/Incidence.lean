@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Boundary
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
+import TauCeti.AlgebraicTopology.Cellular.Boundary
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
-public import TauCeti.AlgebraicTopology.Singular.Twisted.DiskSphere
+import TauCeti.AlgebraicTopology.Singular.Twisted.DiskSphere
 
 /-!
 # The cellular differential of a `1`-cell with local coefficients

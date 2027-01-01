@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.ODE.Propagator
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translating and dilating the time variable of a propagator

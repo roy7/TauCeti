@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DividedPowerAlgebra.Augmentation
-public import TauCeti.RingTheory.DividedPowerAlgebra.DirectSum
-public import TauCeti.RingTheory.DividedPowerAlgebra.RankOne
+import TauCeti.RingTheory.DividedPowerAlgebra.DirectSum
+import TauCeti.RingTheory.DividedPowerAlgebra.RankOne
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basis
+public import TauCeti.RingTheory.DividedPowerAlgebra.Homogeneous
 
 /-!
 # The divided monomial basis of a divided power algebra

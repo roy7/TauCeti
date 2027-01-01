@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Kernel.Basic
 public import TauCeti.Probability.MarkovChain.Mixing
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.TotalVariation
 import TauCeti.Probability.Kernel.Composition.Power
 import TauCeti.Topology.MetricSpace.Betweenness
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 
 /-!
 # Path coupling

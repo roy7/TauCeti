@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Fpqc.Cover
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Fpqc.Cover
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Surjective
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Separated
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed

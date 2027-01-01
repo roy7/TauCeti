@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Restriction
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Restriction
+public import TauCeti.AlgebraicTopology.Quasicategory.RightKanExtension.Comma
 
 /-!
 # Homotopies into right Kan extensions

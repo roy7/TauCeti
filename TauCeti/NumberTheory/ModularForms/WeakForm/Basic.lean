@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.StrictLevel
-public import TauCeti.NumberTheory.ModularForms.MulDiscriminant
+import TauCeti.NumberTheory.ModularForms.MulDiscriminant
 public import TauCeti.NumberTheory.ModularForms.QExpansion.CuspAlgebra
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
+import TauCeti.NumberTheory.ModularForms.QExpansion.Growth
 import Mathlib.NumberTheory.ModularForms.CuspFormSubmodule
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import Mathlib.NumberTheory.ModularForms.Discriminant
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Weak forms on subgroups of `SL₂(ℤ)`

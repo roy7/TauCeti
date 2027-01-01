@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Normed.Operator.LinearIsometry.Prod
 public import TauCeti.Topology.VectorBundle.IsometricAction
-public import TauCeti.Topology.VectorBundle.Prod
+import TauCeti.Topology.VectorBundle.Prod
 
 /-!
 # Isometric actions on Whitney sums

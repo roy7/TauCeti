@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary
+import TauCeti.Analysis.PDE.Regularity.Hessian.CurvedBoundary
 public import TauCeti.Analysis.InnerProductSpace.Graph.Patch
-public import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.VanishingMeanOscillation
+import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.VanishingMeanOscillation
 import TauCeti.Analysis.Calculus.GraphFlattening.Volume
 import TauCeti.Analysis.PDE.Ellipticity.OperatorNorm
 import TauCeti.Analysis.PDE.Ellipticity.VanishingMeanOscillation
@@ -17,6 +17,13 @@ import TauCeti.Analysis.Sobolev.Wkp.Compactness
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure
 import TauCeti.Analysis.Normed.Module.Ball
+public import TauCeti.Analysis.PDE.Regularity.Hessian.ChangeOfVariables
+import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Calderón–Zygmund estimate up to a `C^{1,1}` boundary for VMO coefficients

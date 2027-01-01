@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Covolume
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
-public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Flat quotients by Euclidean lattices

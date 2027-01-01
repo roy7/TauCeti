@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.StandardComodule
 import Mathlib.RingTheory.Algebraic.Integral
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.CentralPoint
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The unit group of a division algebra is anisotropic modulo its centre

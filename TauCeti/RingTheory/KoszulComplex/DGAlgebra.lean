@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.ExteriorAlgebra.IntegerGrading
 public import TauCeti.RingTheory.GradedAlgebra.Coarsen
 public import TauCeti.RingTheory.KoszulComplex.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Contraction
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # The Koszul complex as a differential graded algebra

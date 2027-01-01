@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal
-public import TauCeti.Geometry.Contact.PrescribedDerivative.Distribution
+import TauCeti.Geometry.Contact.PrescribedDerivative.Distribution
 import TauCeti.Geometry.Contact.Levi
 import TauCeti.Geometry.Manifold.PartitionOfUnity.TangentCoordinates
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Gluing first-order data along an isotropic submanifold

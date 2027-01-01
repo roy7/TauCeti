@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Corners.Depth
-public import TauCeti.Geometry.Manifold.Lorentzian.Null.Generator.Basic
+import TauCeti.Geometry.Manifold.Lorentzian.Null.Generator.Basic
 import TauCeti.Geometry.Manifold.Corners.Flow
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.IntegralCurve.Velocity
 import TauCeti.Geometry.Manifold.VectorField.Immersion
+public import TauCeti.Geometry.Manifold.Lorentzian.Null.OpticalFunction
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pregeodesic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Null generators at the boundary and corners of a null hypersurface

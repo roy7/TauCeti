@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.Lebesgue.UnmarkedTimes
-public import TauCeti.MeasureTheory.Polynomial.Sublevel
+import TauCeti.MeasureTheory.Polynomial.Sublevel
 public import TauCeti.Analysis.Polynomial.VectorPathNorm
 
 /-!

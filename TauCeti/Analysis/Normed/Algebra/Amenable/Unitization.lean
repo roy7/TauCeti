@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Amenable.Diagonal
-public import TauCeti.Analysis.Normed.Module.Unitization.Bimodule
+import TauCeti.Analysis.Normed.Algebra.Amenable.Diagonal
+import TauCeti.Analysis.Normed.Module.Unitization.Bimodule
+public import TauCeti.Analysis.Normed.Algebra.Amenable.Basic
+public import Mathlib.Analysis.Normed.Algebra.UnitizationL1
 
 /-!
 # Amenability of the unitization

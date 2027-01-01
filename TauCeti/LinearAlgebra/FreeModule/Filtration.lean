@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.LinearAlgebra.DirectSum.Basis
-public import TauCeti.LinearAlgebra.DirectSum.Filtration
+import TauCeti.LinearAlgebra.DirectSum.Filtration
 
 /-!
 # Free modules with an exhaustive filtration by free subquotients

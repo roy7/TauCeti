@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Sphere.Hersch.Basic
 public import Mathlib.Geometry.Manifold.Instances.Sphere
+import TauCeti.Analysis.InnerProductSpace.Sphere.Basic
 
 /-!
 # Hersch's maps in stereographic coordinates

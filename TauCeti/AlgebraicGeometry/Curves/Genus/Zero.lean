@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
-public import TauCeti.AlgebraicGeometry.RationalPoint.Degree
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
-public import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
+import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.RationalPoint.Degree
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
 public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
 import TauCeti.AlgebraicGeometry.Curves.Genus.BaseChange
@@ -26,6 +26,16 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
 import TauCeti.FieldTheory.FunctionField.Consequences.SeparablePlace
 import TauCeti.FieldTheory.FunctionField.Divisor.ConstantField
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.Curves.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Curves of genus zero and the projective line

@@ -7,12 +7,15 @@ module
 
 public import Mathlib.Analysis.Complex.Poisson
 public import Mathlib.MeasureTheory.Measure.FiniteMeasure
-public import TauCeti.MeasureTheory.Group.Circle
+import TauCeti.MeasureTheory.Group.Circle
 import Mathlib.Analysis.Complex.OpenMapping
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.MeasureTheory.Measure.Prokhorov
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.MeasureTheory.Group.Circle
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Herglotz representation of holomorphic functions with nonnegative real part

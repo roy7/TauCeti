@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.KalmanFilter.AffineEstimator
+import TauCeti.Probability.KalmanFilter.AffineEstimator
 import TauCeti.Probability.Distributions.Gaussian.Affine
+public import TauCeti.Probability.KalmanFilter.GaussianModel
+import TauCeti.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The innovations of the Kalman filter

@@ -7,11 +7,13 @@ module
 
 public import TauCeti.Analysis.Calculus.ACL.Basic
 public import TauCeti.InformationTheory.DifferentialEntropy.EntropyPower
-public import TauCeti.InformationTheory.DifferentialEntropy.Triangular
+import TauCeti.InformationTheory.DifferentialEntropy.Triangular
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Examples.InformationTheory.EntropyPower
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Distributions.Uniform.Affine
+public import TauCeti.Probability.Distributions.Uniform.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Worked examples: the entropy of a sum of two uniform variables

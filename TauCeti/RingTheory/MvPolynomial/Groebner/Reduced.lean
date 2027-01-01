@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
 import Mathlib.Data.Finsupp.PWO
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Reduced monic Gröbner bases

@@ -5,11 +5,14 @@ Authors: Otis Chodosh, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative
 public import Mathlib.Analysis.InnerProductSpace.Symmetric
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Covariant derivatives of symmetric endomorphisms

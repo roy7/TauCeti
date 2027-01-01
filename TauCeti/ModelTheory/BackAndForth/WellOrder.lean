@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Interval
-public import TauCeti.SetTheory.Ordinal.Principal
+import TauCeti.ModelTheory.BackAndForth.Interval
+import TauCeti.SetTheory.Ordinal.Principal
 public import Mathlib.SetTheory.Ordinal.Exponential
+import TauCeti.ModelTheory.BackAndForth.LinearOrder
+public import TauCeti.ModelTheory.BackAndForth.Equivalence
+public import Mathlib.ModelTheory.Order
 
 /-!
 # Back-and-forth equivalence of ordinal multiples

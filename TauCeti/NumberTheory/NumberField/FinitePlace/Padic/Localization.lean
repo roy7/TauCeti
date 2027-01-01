@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
-public import TauCeti.Analysis.Normed.Ring.IntegralScalars
+import TauCeti.Analysis.Normed.Ring.IntegralScalars
 import TauCeti.RingTheory.Unramified.LocalRing
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # The local ring at a `p`-adic prime inside the integral scalars

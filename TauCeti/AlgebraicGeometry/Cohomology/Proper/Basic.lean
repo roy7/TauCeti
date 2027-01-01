@@ -5,9 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Induction
+import TauCeti.AlgebraicGeometry.Cohomology.Proper.Induction
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Linear
 public import TauCeti.AlgebraicGeometry.Restrict
@@ -19,6 +19,17 @@ import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Linear
 import TauCeti.AlgebraicGeometry.Modules.FiniteType
 import TauCeti.AlgebraicGeometry.Modules.InternalHom.FinitePresentation
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+import TauCeti.AlgebraicGeometry.Noetherian
+public import Mathlib.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Finite coherent cohomology for proper schemes

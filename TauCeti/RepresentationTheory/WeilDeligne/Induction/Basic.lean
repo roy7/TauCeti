@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
 public import TauCeti.RepresentationTheory.WeilDeligne.Restriction
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Induction of raw Weil–Deligne parameters

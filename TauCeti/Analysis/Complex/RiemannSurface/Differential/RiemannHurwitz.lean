@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Pullback
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Sphere
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Sphere
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The canonical-divisor form of Riemann–Hurwitz

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
-public import TauCeti.Analysis.InnerProductSpace.Reflection
+import TauCeti.Analysis.InnerProductSpace.Reflection
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 /-!
 # Measurability of hyperplane reflections

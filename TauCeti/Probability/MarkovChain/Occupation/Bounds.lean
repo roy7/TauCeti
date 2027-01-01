@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Markov.Chain
-public import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # Uniform bounds on finite-window occupation

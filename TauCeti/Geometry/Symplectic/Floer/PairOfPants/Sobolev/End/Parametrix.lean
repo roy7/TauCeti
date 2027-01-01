@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
-public import TauCeti.Analysis.Sobolev.Cylinder.Parametrix
+import TauCeti.Analysis.Sobolev.Cylinder.Parametrix
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 

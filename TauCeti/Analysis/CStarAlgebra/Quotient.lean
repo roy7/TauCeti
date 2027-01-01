@@ -10,6 +10,8 @@ public import TauCeti.Analysis.CStarAlgebra.Ideal
 public import TauCeti.Analysis.Normed.Ring.TwoSidedIdeal
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import TauCeti.Algebra.Star.Subalgebra
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Quotient C⋆-algebras and closed range of `⋆`-homomorphisms

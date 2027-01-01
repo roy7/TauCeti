@@ -7,15 +7,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
-public import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
 public import TauCeti.AlgebraicGeometry.Modules.Unit
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
 public import Mathlib.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # The exact sequence of a closed subscheme

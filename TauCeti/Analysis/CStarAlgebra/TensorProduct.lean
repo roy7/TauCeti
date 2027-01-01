@@ -10,8 +10,8 @@ public import Mathlib.RingTheory.TensorProduct.Basic
 public import Mathlib.Algebra.Star.TensorProduct
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import TauCeti.Analysis.CStarAlgebra.Completion
-public import TauCeti.Analysis.Normed.Ring.Completion
-public import TauCeti.Algebra.Star.TensorProductLift
+import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Algebra.Star.TensorProductLift
 import Mathlib.Analysis.Normed.Operator.Extend
 import TauCeti.Analysis.CStarAlgebra.Quotient
 import TauCeti.Topology.Algebra.Module.Span

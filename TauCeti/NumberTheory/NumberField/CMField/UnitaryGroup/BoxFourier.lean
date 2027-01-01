@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Basic
 import TauCeti.Algebra.Group.AddChar.Quotient
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Finite Fourier expansion of scaled adelic boxes

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Exchange
 import TauCeti.Geometry.Manifold.ContMDiff.Pi
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Family
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.Pullback
+public import Mathlib.Geometry.Manifold.MFDeriv.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Perturbation data for capping with PSS planes

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Action.Rigid
+import TauCeti.CategoryTheory.Action.Rigid
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
 import TauCeti.CategoryTheory.Action.TensorPow
+public import Mathlib.CategoryTheory.Action.Monoidal
 
 /-!
 # Traces of actions in a symmetric rigid category

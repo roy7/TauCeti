@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.FrameCoeff
-public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
-public import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
+import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Analysis.Calculus.FDeriv.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.Basic
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.AlongMap
+public import TauCeti.Geometry.Symplectic.Floer.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The intrinsic Floer operator under holomorphic changes of domain coordinates

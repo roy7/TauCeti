@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Chart
-public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Manifold
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.MovingEnds.TotalEnergy
 import TauCeti.Order.Filter.AtTopBot.Cluster
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The total energy of a broken solution of the associativity family

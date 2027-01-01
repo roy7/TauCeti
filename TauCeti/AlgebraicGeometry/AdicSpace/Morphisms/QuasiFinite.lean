@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.WeaklyFiniteType
-public import TauCeti.Topology.Spectral.LocallyProConstructible
+import TauCeti.Topology.Spectral.LocallyProConstructible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Locally quasi-finite and quasi-finite morphisms of adic spaces

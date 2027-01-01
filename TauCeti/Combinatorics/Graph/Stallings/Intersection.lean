@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Graph.Stallings.Basis
-public import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
+import TauCeti.Combinatorics.Graph.Stallings.Coset.Comparison
 public import TauCeti.Combinatorics.Graph.Stallings.Product
+public import TauCeti.Combinatorics.Graph.Stallings.Coset.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # The product core and intersections of subgroups of a free group

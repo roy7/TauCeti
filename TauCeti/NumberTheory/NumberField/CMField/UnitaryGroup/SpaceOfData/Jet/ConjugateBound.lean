@@ -7,9 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.Jet.Series
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Combination
-public import TauCeti.RingTheory.MvPolynomial.JetPairing.Rename
-public import TauCeti.Analysis.HeisenbergModel.Fock.GaussianGrowth
+import TauCeti.RingTheory.MvPolynomial.JetPairing.Rename
+import TauCeti.Analysis.HeisenbergModel.Fock.GaussianGrowth
 public import TauCeti.Analysis.MvPolynomial.ConjugateGrowth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Archimedean bounds for the conjugates of jets

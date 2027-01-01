@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.AlexanderGrading
-public import TauCeti.LowDimTopology.Heegaard.AlphaComponent
+import TauCeti.LowDimTopology.Heegaard.AlphaComponent
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
-public import TauCeti.LowDimTopology.Heegaard.Periodic.PointStabilization
+import TauCeti.LowDimTopology.Heegaard.Periodic.PointStabilization
+public import TauCeti.LowDimTopology.Heegaard.PointStabilization
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Integrality and differentials of the Alexander multigrading of a link diagram

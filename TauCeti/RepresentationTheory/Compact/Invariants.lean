@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Compact.Integrated
+import TauCeti.RepresentationTheory.Compact.Integrated
 import TauCeti.Analysis.Matrix.EuclideanLin
+public import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Continuous.Character
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Haar averaging projects onto the invariants, and the character integral counts them

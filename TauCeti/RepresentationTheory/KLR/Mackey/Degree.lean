@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Parabolic.Mackey
+import TauCeti.GroupTheory.Perm.Parabolic.Mackey
 public import TauCeti.RepresentationTheory.KLR.Grading
+public import TauCeti.Data.Fin.Sum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The degree of the Mackey crossing

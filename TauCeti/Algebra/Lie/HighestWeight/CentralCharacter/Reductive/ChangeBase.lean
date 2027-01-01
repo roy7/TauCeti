@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Changing the positive system for a reductive Lie algebra

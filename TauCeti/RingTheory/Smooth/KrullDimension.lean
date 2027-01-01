@@ -6,12 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Unramified.LocalStructure
-public import TauCeti.RingTheory.KrullDimension.FiniteType
-public import TauCeti.RingTheory.Jacobson.FiniteType
-public import TauCeti.RingTheory.Ideal.MinimalPrime.Localization
-public import TauCeti.RingTheory.RegularLocalRing.Basic
-public import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.Jacobson.FiniteType
+import TauCeti.RingTheory.Ideal.MinimalPrime.Localization
+import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Smooth.Regular
 import TauCeti.RingTheory.QuasiFinite.Height
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.KrullDimension.Quotient
+public import TauCeti.Topology.PureDimension
+public import Mathlib.RingTheory.Ideal.Height
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Krull dimension of standard smooth algebras over a field

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Orientation.Exact.Line
 public import TauCeti.LinearAlgebra.Orientation.FiberProduct.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Coefficient transports of orientation lines along transverse fibre products

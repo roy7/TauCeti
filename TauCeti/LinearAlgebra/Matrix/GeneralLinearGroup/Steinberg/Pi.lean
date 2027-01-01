@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Prod
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Prod
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Steinberg.Symbol
 
 import Mathlib.Algebra.Ring.ULift

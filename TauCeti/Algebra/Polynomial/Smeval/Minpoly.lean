@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Smeval
 public import Mathlib.FieldTheory.Minpoly.Field
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.Algebra.Group.NatPowAssoc
+import TauCeti.Algebra.Group.NatPowAssoc
 
 /-!
 # Polynomial evaluation and the minimal polynomial in a power-associative algebra

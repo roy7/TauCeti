@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Eisenstein
+import TauCeti.NumberTheory.NewtonPolygon.Eisenstein
 public import TauCeti.NumberTheory.Padics.LogGauge
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import Mathlib.NumberTheory.Padics.RingHoms
+public import TauCeti.NumberTheory.NewtonPolygon.Slopes
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # What Newton polygons do not decide about irreducibility

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.ModulusOfSmoothness.Sobolev
+import TauCeti.Analysis.FunctionalSpaces.ModulusOfSmoothness.Sobolev
 public import TauCeti.Analysis.Sobolev.GraphStep.Couple
 public import TauCeti.MeasureTheory.Function.Lp.CastMeasure
 public import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.MeasureTheory.Function.LpSeminorm.Restrict
+public import TauCeti.Analysis.FunctionalSpaces.ModulusOfSmoothness
 
 /-!
 # The modulus of smoothness as a lower bound for the Sobolev `K`-functional

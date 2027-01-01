@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Linearization
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator under a change of the almost complex structure

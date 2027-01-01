@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.RootIdeal
+import TauCeti.RingTheory.Huber.RootIdeal
 public import TauCeti.RingTheory.Perfectoid.PseudoUniformizerRoots.Basic
+public import TauCeti.RingTheory.Huber.Pair
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The root ideal of a pseudouniformiser with compatible roots

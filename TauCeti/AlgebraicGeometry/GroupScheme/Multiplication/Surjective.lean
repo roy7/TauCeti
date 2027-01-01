@@ -13,6 +13,14 @@ import TauCeti.AlgebraicGeometry.GroupScheme.IdentityComponent.Irreducible
 import TauCeti.AlgebraicGeometry.GroupScheme.Reduced
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.RationalPoint.Image
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.Geometrically.Connected
+import TauCeti.Topology.NoetherianSpace.ConnectedComponents
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Surjective multiplication by integers on group schemes

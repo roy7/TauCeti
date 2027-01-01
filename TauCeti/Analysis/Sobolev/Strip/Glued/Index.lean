@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Analysis.Fredholm.StabilizedPerturbation
 import TauCeti.Analysis.Sobolev.Strip.Glued.Kernel
 import TauCeti.Analysis.Sobolev.Strip.Stabilizer
+public import TauCeti.Analysis.Sobolev.Strip.Cutoff
+public import TauCeti.Analysis.Gluing.Coefficient
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The index of glued operators over the strip

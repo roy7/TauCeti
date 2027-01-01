@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Huber.ModuleTopology.Pair
 
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import TauCeti.Topology.Algebra.Module.Finite
+import TauCeti.RingTheory.Huber.ModuleTopology.FiniteAlgebra
 
 /-!
 # The levels of a finite étale torsor tower as Huber pairs

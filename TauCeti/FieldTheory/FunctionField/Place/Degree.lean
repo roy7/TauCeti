@@ -7,10 +7,10 @@ module
 
 public import Mathlib.FieldTheory.Perfect
 public import Mathlib.RingTheory.Localization.Module
-public import TauCeti.Algebra.Polynomial.CommonXPower
+import TauCeti.Algebra.Polynomial.CommonXPower
 public import TauCeti.FieldTheory.FunctionField.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Basic
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
+import TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.RingTheory.Valuation.Polynomial.LocalSubring
 

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.NumberTheory.Padics.Module
+import TauCeti.NumberTheory.Padics.Module
 import TauCeti.Topology.Algebra.Module.Quotient
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The discrete quotient `ℚ_p/ℤ_p` and its character twists

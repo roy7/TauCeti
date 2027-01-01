@@ -12,6 +12,7 @@ public import TauCeti.RepresentationTheory.BaseChange
 import Mathlib.RingTheory.LocalProperties.FinitePresentation
 import Mathlib.RingTheory.LocalProperties.Projective
 import Mathlib.RingTheory.Localization.Finiteness
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations that are isomorphic locally on the base

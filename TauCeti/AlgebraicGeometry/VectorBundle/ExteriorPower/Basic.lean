@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.LocallyFree
-public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.LocallyFree
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
 public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Stalk
-public import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
+import TauCeti.AlgebraicGeometry.VectorBundle.Stalk
 import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Stalk
 
 /-!
 # Exterior powers of finite locally free sheaves on a scheme

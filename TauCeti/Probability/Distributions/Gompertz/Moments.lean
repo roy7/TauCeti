@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gompertz.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Gompertz moments and exponential integrability

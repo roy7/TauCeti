@@ -5,13 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.GenLoop.Homotopic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Homotopy.GenLoop.Homotopic
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
 public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 public import TauCeti.Topology.Homotopy.IteratedLoopSpace.Basic
-public import TauCeti.Topology.PathSpace.Loop
-public import TauCeti.Topology.PathSpace.Prepend
+import TauCeti.Topology.PathSpace.Loop
+import TauCeti.Topology.PathSpace.Prepend
 
 /-!
 # Loop maps of `n`-connected maps

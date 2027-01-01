@@ -14,6 +14,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
 import TauCeti.RingTheory.LocalRing.QuadraticDoubleRoot
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tate's algorithm: the additive normal form and the non-minimality test

@@ -14,6 +14,8 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.BallPotential
 import TauCeti.Data.EReal.PosNegPart
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Newtonian potentials of measures

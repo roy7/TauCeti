@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.CatMap
-public import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism.Growth
+import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism.Growth
 import Mathlib.Data.Int.NatAbs
 import TauCeti.Analysis.Matrix.Charpoly.Roots
 import TauCeti.Analysis.SpecificLimits.Log.OneSubPow
 import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
 
 /-!
 # Fixed-point growth on the torus: examples and a counterexample

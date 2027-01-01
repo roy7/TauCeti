@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 public import TauCeti.RingTheory.TensorProduct.Maps
 
 import TauCeti.RingTheory.Flat.Amitsur.Basic

@@ -9,6 +9,12 @@ public import TauCeti.Combinatorics.Young.BetaNumbers
 public import TauCeti.Combinatorics.Young.Kostka
 import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.Combinatorics.Young.Sublevel
+import TauCeti.Combinatorics.Young.Partitions
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Interlacing shapes and the branching of bounded tableaux

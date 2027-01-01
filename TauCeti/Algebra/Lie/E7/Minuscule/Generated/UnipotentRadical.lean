@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.StandardComodule
-public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.StandardComodule
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.BaseChange
 import TauCeti.Algebra.Lie.E7.Minuscule.Generated.RelativeBaseChange
+public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
 
 /-!
 # Triviality of the generated type-E₇ subgroup's unipotent radical

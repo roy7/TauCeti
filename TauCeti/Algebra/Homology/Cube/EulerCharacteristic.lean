@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import TauCeti.Algebra.Homology.Cube.Basic
-public import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
+import TauCeti.Algebra.Homology.EulerCharacteristic.Finite
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
 
 /-!
 # The Euler characteristic of a cube of modules

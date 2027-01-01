@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Oscillation
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.SegmentChain
+import TauCeti.Analysis.Sobolev.W1p.Oscillation
+import TauCeti.Analysis.Sobolev.LipschitzDomain.SegmentChain
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
 
 /-!
 # Oscillation of Sobolev functions with bounded gradient on Lipschitz domains

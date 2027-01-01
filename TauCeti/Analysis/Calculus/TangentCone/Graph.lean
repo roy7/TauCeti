@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.TangentCone.Embedding
-public import TauCeti.Analysis.Calculus.FDeriv.WithLp
+import TauCeti.Analysis.Calculus.TangentCone.Embedding
+import TauCeti.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Analysis.Calculus.FDeriv.ImageCone
+public import TauCeti.Analysis.Normed.Lp.GraphDomain
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Calculus.TangentCone.Defs
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Tangent spaces of normal graphs

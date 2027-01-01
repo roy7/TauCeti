@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Orthogonal.Basic
-public import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Basic
+import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Basic
 import TauCeti.LinearAlgebra.SesquilinearForm.Isotropic.Family
+import TauCeti.Algebra.Ring.Int.Units
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Hyperbolic spaces, isotropic vectors and hyperbolic frames

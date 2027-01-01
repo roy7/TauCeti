@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Equiv
-public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Holomorphic
+import TauCeti.Geometry.Toric.Analytic.Fan.Map.Holomorphic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
+public import TauCeti.Geometry.Toric.Analytic.Fan.Manifold
 
 /-!
 # Equivalences of fans induce biholomorphisms of analytic realizations

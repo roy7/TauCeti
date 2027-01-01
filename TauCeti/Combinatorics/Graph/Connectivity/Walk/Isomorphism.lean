@@ -10,6 +10,8 @@ public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
 public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Trace
 
 import TauCeti.Data.List.Attach
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Transporting multigraph walks along isomorphisms

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Bockstein.Rational
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CarryCocycle
+import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The connecting class of a character is its carry class

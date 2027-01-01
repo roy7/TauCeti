@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.KrullDimension.Basic
 public import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
 public import Mathlib.RingTheory.Spectrum.Prime.Basic
 import TauCeti.RingTheory.KrullDimension.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Propagating a property along the minimal primes of an ideal

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Algebra.BigOperators.Finset.Periodic
 import TauCeti.Algebra.Group.Pow
@@ -15,6 +15,10 @@ import TauCeti.Data.Nat.GCD
 import TauCeti.NumberTheory.Padics.AlgebraicClosure.ResidueField
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.Valuation.ResidueCharacteristic
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Integral elements with Frobenius orbit sum one

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Ear.Basic
+import Mathlib.Data.ENat.Lattice
 
 /-!
 # Ear decompositions of `2`-edge-connected simple graphs

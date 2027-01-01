@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Subalgebra.Equalizer
+import TauCeti.Algebra.Algebra.Subalgebra.Equalizer
 public import TauCeti.Algebra.Cluster.BasedChart.Bar.Basic
 public import TauCeti.Algebra.Cluster.Seed.ClusterAlgebra
-public import TauCeti.Algebra.Cluster.Seed.OneExchange
+import TauCeti.Algebra.Cluster.Seed.OneExchange
+import TauCeti.Algebra.Algebra.Subalgebra.MulOpposite
 
 /-!
 # Bar involutions on quantum cluster seeds and upper cluster algebras

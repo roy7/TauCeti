@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Norm.Endpoints
+import TauCeti.Probability.RandomSums.Norm.Endpoints
 public import TauCeti.Probability.RandomSums.Symmetry
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Pi
+public import TauCeti.Probability.RandomSums.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Random norms of arrays with product coefficients

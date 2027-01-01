@@ -21,6 +21,8 @@ import TauCeti.Probability.RandomMatrix.SpectralMeasure.Moments
 import TauCeti.Probability.RandomMatrix.Wigner.AsymptoticFreeness
 import TauCeti.Probability.RandomMatrix.Wigner.JointFreeness.SchwingerDyson
 import TauCeti.Probability.RandomMatrix.Wigner.Trace.Integrability
+import Mathlib.Combinatorics.Enumerative.DyckWord
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Asymptotic freeness of Wigner matrices and deterministic matrices

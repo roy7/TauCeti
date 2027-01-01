@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Transvection.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
+public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 
 /-!
 # Eichler transvections of a quadratic form

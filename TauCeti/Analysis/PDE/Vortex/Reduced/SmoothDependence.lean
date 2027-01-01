@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Existence
+import TauCeti.Analysis.PDE.Vortex.Existence
 public import TauCeti.Analysis.PDE.Vortex.Reduced.EquationMap
 import Mathlib.Analysis.Calculus.ImplicitContDiff
 import TauCeti.Analysis.PDE.Schrodinger.Realization
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Polynomial.Monic.OfCoeff
 import TauCeti.Analysis.Sobolev.BesselPotential.Laplacian.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Smooth dependence of the reduced vortex solution on the divisor

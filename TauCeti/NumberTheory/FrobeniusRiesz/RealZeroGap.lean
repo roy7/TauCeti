@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.TwistDecomposition
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic.TwistDecomposition
 import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Basic
+public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.LegendreTwist
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Bundle
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Real-zero gaps from auxiliary twists

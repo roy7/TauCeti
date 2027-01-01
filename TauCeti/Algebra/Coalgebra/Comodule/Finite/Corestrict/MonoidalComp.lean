@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Comp
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.StrongMonoidal
-public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
+import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
 
 /-!
 # Monoidal coherence of corestriction

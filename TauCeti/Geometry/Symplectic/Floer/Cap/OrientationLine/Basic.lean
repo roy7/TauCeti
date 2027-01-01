@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.ExactPairing
-public import TauCeti.Algebra.Homology.Monoidal.TwistedPairing
+import TauCeti.Algebra.Homology.LinearHomComplex.ExactPairing
+import TauCeti.Algebra.Homology.Monoidal.TwistedPairing
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
+public import TauCeti.CategoryTheory.Monoidal.Rigid.Twisted
+public import TauCeti.Algebra.Homology.Monoidal.Braiding
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cap pairing and its sewing coevaluation

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
-public import TauCeti.Probability.Hazard
+import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Hazard
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # The exponential hazard

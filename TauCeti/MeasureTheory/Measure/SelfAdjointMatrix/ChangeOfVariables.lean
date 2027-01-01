@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Eigenvalues.SpectralCoordinates
-public import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
-public import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Measure.SelfAdjointMatrix.Basic
+import TauCeti.MeasureTheory.Function.Jacobian
 import TauCeti.Topology.Algebra.Module.Determinant
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Local spectral change of variables

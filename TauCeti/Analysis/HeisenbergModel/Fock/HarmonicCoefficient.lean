@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.HeisenbergModel.Fock.ComplexLinearPart
-public import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
+import TauCeti.Analysis.HeisenbergModel.Fock.Fischer
 import Mathlib.Analysis.Matrix.Order
 import TauCeti.LinearAlgebra.Matrix.Block
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.PDeriv
+public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
+public import TauCeti.RingTheory.MvPolynomial.LinearSubst
+import TauCeti.Algebra.MvPolynomial.PDeriv
 
 /-!
 # Matrix coefficients of the Fock model between harmonic polynomial vectors

@@ -12,6 +12,7 @@ import Mathlib.Combinatorics.SimpleGraph.Acyclic
 import Mathlib.Order.Preorder.Finite
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Fan
 import TauCeti.Combinatorics.SimpleGraph.Paths
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Open ear decompositions and `2`-vertex-connectivity

@@ -10,12 +10,15 @@ public import Mathlib.Algebra.Lie.TraceForm
 public import Mathlib.Algebra.Lie.Weights.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import Mathlib.RingTheory.Nilpotent.Exp
-public import TauCeti.Algebra.Lie.Dual
+import TauCeti.Algebra.Lie.Dual
 public import TauCeti.Algebra.Lie.Weights.Span
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
 import TauCeti.Algebra.Lie.Solvable.Basic
 import TauCeti.Algebra.Lie.ToEndPow
 import TauCeti.Algebra.Lie.Weights.Basic
+import TauCeti.Algebra.Lie.Schur
+import TauCeti.Algebra.Lie.Weights.Central
+public import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Invariant bilinear forms on Lie modules

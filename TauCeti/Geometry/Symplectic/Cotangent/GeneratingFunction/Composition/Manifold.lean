@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Basic
-public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Correspondence
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.Basic
+import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Correspondence
 public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.GeneratedMap
 public import TauCeti.Geometry.Manifold.Morse.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Differentiable
@@ -15,6 +15,9 @@ import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Composition.GeneratedMap
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Composition of generating functions on manifolds

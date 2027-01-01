@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalPoint
 public import TauCeti.Topology.Algebra.InfiniteSum.IntegralCoefficients
 import Mathlib.Topology.Algebra.InfiniteSum.Basic
+public import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # Evaluation of the formal Tate point on an annulus

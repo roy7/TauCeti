@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.TotallyAcyclic.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Injective
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Total acyclicity over self-injective rings

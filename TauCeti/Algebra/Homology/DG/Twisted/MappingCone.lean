@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Block
 public import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
-public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
+import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
 import TauCeti.Algebra.Ring.NegOnePow
+public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 
 /-!
 # The twisted complex of the cone of a continuation cocycle is a mapping cone

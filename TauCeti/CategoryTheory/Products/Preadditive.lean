@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Limits.Shapes.Biproducts
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 public import TauCeti.CategoryTheory.Products.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts.Retract
 
 /-!
 # Products of preadditive categories

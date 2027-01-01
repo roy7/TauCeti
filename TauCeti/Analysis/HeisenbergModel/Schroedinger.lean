@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.PontryaginDual
-public import TauCeti.Analysis.HeisenbergModel.Unitary
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Continuous
+import TauCeti.Analysis.HeisenbergModel.Unitary
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Continuous
+public import TauCeti.Analysis.HeisenbergModel.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Schrödinger model of a Lagrangian decomposition

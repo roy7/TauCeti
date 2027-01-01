@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
 public import Mathlib.RingTheory.Regular.RegularSequence
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Reynolds
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Regular
 import TauCeti.RingTheory.Ideal.Quotient.Finite
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.SplitAlgebra.Basic
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homogeneous parameters of an invariant ring

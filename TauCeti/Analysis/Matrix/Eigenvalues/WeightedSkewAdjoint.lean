@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Matrix.Normed
 import TauCeti.Analysis.Matrix.Eigenvalues.OperatorNorm
 import TauCeti.Analysis.Normed.Group.Pi
+public import Mathlib.Analysis.Matrix.Spectrum
 
 /-!
 # Weighted extremizers of skew-adjoint forms

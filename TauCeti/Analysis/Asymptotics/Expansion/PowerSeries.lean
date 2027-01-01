@@ -12,6 +12,9 @@ public import TauCeti.Analysis.Asymptotics.Expansion.Basic
 import TauCeti.Analysis.Asymptotics.TruncatedPowerSeries
 import TauCeti.RingTheory.PowerSeries.Substitution
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Algebra of asymptotic power series

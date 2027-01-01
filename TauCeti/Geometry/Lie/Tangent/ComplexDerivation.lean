@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.BaseChange.Hom
 public import TauCeti.Geometry.Lie.Tangent.LieEquiv
 public import TauCeti.Geometry.Manifold.VectorField.ComplexDerivation
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 
 /-!
 # Left-invariant derivations on complex-valued smooth functions

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
 import TauCeti.RepresentationTheory.Subrepresentation.Orthogonal
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic

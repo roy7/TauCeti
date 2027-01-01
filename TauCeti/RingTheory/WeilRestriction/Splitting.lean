@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.TotallySplit
 public import TauCeti.RingTheory.WeilRestriction.Basic
 import TauCeti.Algebra.Algebra.Tower
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Splitting of a Weil restriction over a splitting field

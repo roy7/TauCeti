@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Branch.GenusOne
+import TauCeti.Analysis.Complex.RiemannSurface.Branch.GenusOne
 public import Mathlib.LinearAlgebra.BilinearForm.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.Genus
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Curves near a square-zero torus are unbranched torus covers

@@ -5,17 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDual
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDual
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.TwoVector
 public import TauCeti.Analysis.PDE.SeibergWitten.DeformationSymbol
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
-public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
-public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.OneForm.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
 import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The abelian deformation operator of a `Spinᶜ` structure

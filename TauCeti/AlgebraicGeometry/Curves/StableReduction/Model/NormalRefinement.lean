@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.CommonRefinement
-public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Normalization
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.CommonRefinement
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Normalization
+public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Normal common refinements of models

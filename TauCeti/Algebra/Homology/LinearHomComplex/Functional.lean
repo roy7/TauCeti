@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.Bidual
-public import TauCeti.Algebra.Homology.LinearHomComplex.Curry
+import TauCeti.Algebra.Homology.LinearHomComplex.Bidual
+import TauCeti.Algebra.Homology.LinearHomComplex.Curry
 public import TauCeti.Algebra.Homology.LinearHomComplex.DualTensor
-public import TauCeti.Algebra.Homology.LinearHomComplex.Tensor.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+import TauCeti.Algebra.Homology.LinearHomComplex.Tensor.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 
 /-!
 # Reading functionals on `A ⊗ B∨` as operators from `A` to `B`

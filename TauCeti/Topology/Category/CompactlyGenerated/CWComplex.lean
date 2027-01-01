@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
+import TauCeti.Topology.CWComplex.Classical.DeltaGenerated
 public import TauCeti.Topology.CWComplex.Classical.Map
 public import TauCeti.Topology.CWComplex.Classical.Product
 public import TauCeti.Topology.Category.CompactlyGenerated.Coreflection
 import TauCeti.Topology.CWComplex.Classical.CompactSupport
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # CW complexes and the `CompactlyGenerated` coreflection

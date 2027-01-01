@@ -14,6 +14,8 @@ import TauCeti.Data.EReal.Operations
 import TauCeti.InformationTheory.DifferentialEntropy.Gaussian
 import TauCeti.InformationTheory.KullbackLeibler.Convolution
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Differential entropy of a convolution

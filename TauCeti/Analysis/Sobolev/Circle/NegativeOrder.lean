@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Circle.Diffeomorphism
-public import TauCeti.Analysis.Sobolev.Circle.Duality
+import TauCeti.Analysis.Sobolev.Circle.Duality
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Analysis.Calculus.Deriv.AddCircle
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Periodic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circle diffeomorphisms act on the Sobolev spaces of negative order

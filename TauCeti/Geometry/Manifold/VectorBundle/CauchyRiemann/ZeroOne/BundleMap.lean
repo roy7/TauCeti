@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Sections
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.LeftInverse
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Splitting
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex bundle maps acting on smooth `(0,1)`-forms

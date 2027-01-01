@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.PartialDiffeomorph
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.PartialDiffeomorph
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of the first Chern class of an almost complex manifold

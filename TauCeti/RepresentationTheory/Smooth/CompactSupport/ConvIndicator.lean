@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
+import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport
 public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
-public import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
+import TauCeti.Topology.Algebra.Group.LocallyConstant.CompactSupport
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The test function `a ⋆ 1_U` of an element of the group algebra

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Dissipative.Part
-public import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
+import TauCeti.Analysis.Semigroups.Dissipative.Part
+import TauCeti.Analysis.Semigroups.Generation.LumerPhillips
+public import TauCeti.Analysis.Semigroups.Dissipative.Relation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Generation by the part of a dissipative linear relation

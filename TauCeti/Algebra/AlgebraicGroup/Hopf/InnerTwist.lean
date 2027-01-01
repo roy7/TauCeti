@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
-public import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
+import TauCeti.GroupTheory.FixedSubgroup.InnerTwist
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Inner twists on the points of an affine group scheme

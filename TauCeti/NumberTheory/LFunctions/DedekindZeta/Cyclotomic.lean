@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.DedekindZeta
-import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.NumberField.Cyclotomic.DedekindZeta
+public import TauCeti.NumberTheory.DirichletCharacter.Conductor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Primitive
 import TauCeti.NumberTheory.DirichletCharacter.Primitive
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 /-!
 # Cyclotomic factorizations of the continued Dedekind zeta function

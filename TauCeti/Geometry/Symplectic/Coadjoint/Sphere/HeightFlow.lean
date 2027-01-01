@@ -7,14 +7,19 @@ module
 
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent
 public import TauCeti.Geometry.Manifold.Morse.MinCriticalCount
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Hessian
-public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+import TauCeti.Geometry.Manifold.Morse.Sphere.Hessian
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
 public import TauCeti.LinearAlgebra.CrossProduct.Rodrigues
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Geometry.Manifold.IntegralCurve.Sphere
 import TauCeti.LinearAlgebra.CrossProduct
+public import TauCeti.Geometry.Symplectic.Manifold.Sphere
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Hamiltonian flows of the heights of the two-sphere

@@ -10,6 +10,9 @@ public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.Tactic.NormNum.Prime
 import TauCeti.Data.Nat.Factorization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The levels `Γ_p ⊇ Γ₁` of `PGL₂` over the fields of five and seven elements

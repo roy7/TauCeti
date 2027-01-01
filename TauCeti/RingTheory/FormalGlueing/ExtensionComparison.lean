@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Ext
+import TauCeti.RingTheory.FormalGlueing.Ext
 import TauCeti.RingTheory.FormalGlueing.CyclicExt
 import TauCeti.RingTheory.FormalGlueing.Koszul
+import TauCeti.RingTheory.FormalGlueing.Torsion
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+import TauCeti.Algebra.Homology.Ext.Map.Adjunction
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 
 /-!
 # Descent of extensions with ideal-power torsion quotient

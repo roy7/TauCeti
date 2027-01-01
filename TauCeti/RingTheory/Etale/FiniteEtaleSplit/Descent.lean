@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Colimit.Ring.Basic
+import TauCeti.Algebra.Colimit.Ring.Basic
 public import TauCeti.RingTheory.Etale.FiniteEtaleSplit.Basic
-public import TauCeti.RingTheory.Idempotents.DirectLimit
+import TauCeti.RingTheory.Idempotents.DirectLimit
+public import Mathlib.Algebra.Colimit.Ring
+import TauCeti.RingTheory.TensorProduct.Quotient
 
 /-!
 # Totally split models over a finite stage

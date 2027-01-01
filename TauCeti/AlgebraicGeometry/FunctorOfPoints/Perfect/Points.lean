@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Subfunctor.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The points of a functor on perfect algebras

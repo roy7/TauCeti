@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Induced.Adjunction
 public import TauCeti.Algebra.Coalgebra.Comodule.Induced.TensorIdentity
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Functor
 public import TauCeti.CategoryTheory.Abelian.RightDerived.Acyclic
+public import TauCeti.Algebra.Coalgebra.Comodule.Abelian
 
 /-!
 # The derived tensor identity for induction of comodules

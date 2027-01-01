@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Bijection
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Bijection
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.SubgroupQuotient
 
 /-!
 # Connectedness of the cover attached to an action

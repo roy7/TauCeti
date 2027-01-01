@@ -8,7 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Basis.Fin
 public import TauCeti.Algebra.PositiveDegrees.Basis
 public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.AffineTransport
-public import TauCeti.Geometry.ScatteringDiagram.DirectedWall.HalfSpace
+import TauCeti.Geometry.ScatteringDiagram.DirectedWall.HalfSpace
 public import TauCeti.Geometry.Toric.Algebraic.IntegralAffine.PlaneSwap
 
 /-!

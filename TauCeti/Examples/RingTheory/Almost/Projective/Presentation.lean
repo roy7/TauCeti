@@ -7,6 +7,10 @@ module
 
 import TauCeti.RingTheory.Almost.Projective.Presentation
 import TauCeti.RingTheory.Almost.ValuationRing
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost finite presentation from finite free factorizations

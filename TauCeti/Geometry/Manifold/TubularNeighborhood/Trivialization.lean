@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.TubularNeighborhood.NormalFrame
+import TauCeti.Geometry.Manifold.TubularNeighborhood.NormalFrame
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Euclidean
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Local trivializations of the Euclidean normal bundle

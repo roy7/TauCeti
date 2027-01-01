@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.Index
 public import Mathlib.RepresentationTheory.Subrepresentation
-public import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Induction.Basic
 -- Proof-only: the two cosets of a subgroup of index two.
 import TauCeti.GroupTheory.Index.Two
 -- Proof-only: inversion matches the right cosets of a subgroup with its left cosets.
@@ -15,6 +15,8 @@ import TauCeti.GroupTheory.Coset.Basic
 -- Proof-only: the inclusion of a subrepresentation is an intertwining map, and the translates of a
 -- stable submodule depend only on the coset.
 import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.Induced
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The representation induced from a stable submodule

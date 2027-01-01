@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Module
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Density
-public import TauCeti.Algebra.Lie.BaseChange.Irreducible
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.UniversalEnveloping.Density
+import TauCeti.Algebra.Lie.BaseChange.Irreducible
 import TauCeti.Algebra.Lie.HighestWeight.Endomorphism
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
+import TauCeti.Algebra.Lie.Submodule.Atom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Scalar endomorphisms and absolute irreducibility of highest weight modules

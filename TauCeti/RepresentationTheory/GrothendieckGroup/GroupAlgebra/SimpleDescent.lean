@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.NormalPSubgroup.SimpleDescent
+import TauCeti.RepresentationTheory.GroupAlgebra.NormalPSubgroup.SimpleDescent
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+public import Mathlib.RepresentationTheory.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # The Grothendieck-group class of a simple module descending through a normal `p`-subgroup

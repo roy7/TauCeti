@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
+import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.Compatibility
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.GeometricArtinMap
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.FinitePlace
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Global Artin maps at a finite place

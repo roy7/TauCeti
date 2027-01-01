@@ -10,6 +10,9 @@ public import TauCeti.NumericalAnalysis.FiniteElement.CiarletElement
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Nodes
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import TauCeti.LinearAlgebra.AffineSpace.Simplex.Basic
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lagrange finite element

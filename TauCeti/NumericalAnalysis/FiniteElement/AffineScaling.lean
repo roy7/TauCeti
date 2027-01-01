@@ -27,6 +27,8 @@ import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Affine scaling between the reference simplex and a cell

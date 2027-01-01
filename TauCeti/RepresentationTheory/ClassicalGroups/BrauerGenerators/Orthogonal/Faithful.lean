@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Polynomial.Roots
 public import Mathlib.LinearAlgebra.Matrix.DotProduct
 public import TauCeti.Algebra.BrauerAlgebra.Discriminant
-public import TauCeti.Algebra.Star.SelfAdjoint
+import TauCeti.Algebra.Star.SelfAdjoint
 public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.Action
 import Mathlib.Algebra.Order.Star.Rat
 import Mathlib.RingTheory.Artinian.Ring

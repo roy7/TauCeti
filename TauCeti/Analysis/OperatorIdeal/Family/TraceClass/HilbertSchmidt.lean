@@ -9,6 +9,8 @@ public import TauCeti.Analysis.OperatorIdeal.Family.HilbertSchmidt
 public import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Trace
 import TauCeti.Analysis.Normed.Operator.Completion
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Products of Hilbert–Schmidt operators

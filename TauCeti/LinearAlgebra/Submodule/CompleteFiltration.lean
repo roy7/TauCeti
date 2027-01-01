@@ -11,7 +11,7 @@ public import Mathlib.Algebra.Module.Submodule.Map
 public import Mathlib.Algebra.Module.Submodule.RestrictScalars
 public import Mathlib.Algebra.Ring.GeomSum
 public import Mathlib.LinearAlgebra.Pi
-public import TauCeti.LinearAlgebra.Submodule.Filtration
+import TauCeti.LinearAlgebra.Submodule.Filtration
 
 /-!
 # Complete separated filtrations and inverting `1 + T`

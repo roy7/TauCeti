@@ -7,8 +7,12 @@ module
 
 import Mathlib.Tactic.Linarith
 public import TauCeti.KnotTheory.Grid.Grading.Component
-public import TauCeti.KnotTheory.Grid.Grading.Unblocked.MonomialDegree
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.KnotTheory.Grid.Grading.Unblocked.MonomialDegree
+import TauCeti.LinearAlgebra.Graded.LinearMap
+public import TauCeti.KnotTheory.Grid.Unblocked
+public import TauCeti.Algebra.Module.GradedModule.Internal
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander multigrading of `GC⁻`

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.ComplexPairing
+import TauCeti.Analysis.Distribution.ComplexPairing
 public import TauCeti.Analysis.Distribution.Restriction
 public import TauCeti.Analysis.Hyperfunction.OneDimensional
 public import TauCeti.Basic.Complex.OfRealSub

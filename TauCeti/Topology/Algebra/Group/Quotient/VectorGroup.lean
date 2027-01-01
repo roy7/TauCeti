@@ -7,13 +7,17 @@ module
 
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Topology.Maps.Strict.Group
-public import TauCeti.Topology.Algebra.Group.Quotient.RealTorus
+import TauCeti.Topology.Algebra.Group.Quotient.RealTorus
 import TauCeti.Algebra.Module.ZLattice.Cylinder
 import TauCeti.GroupTheory.Divisible.Basic
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Covering
 import TauCeti.Topology.Algebra.Group.Splitting
 import TauCeti.Topology.Circle.AddCircle
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Abelian groups locally isomorphic to a vector group

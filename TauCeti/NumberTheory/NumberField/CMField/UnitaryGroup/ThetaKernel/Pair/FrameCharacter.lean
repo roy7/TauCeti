@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Hom.Character
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.CenterCoeff
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.CenterCoeff
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.VanishingDescents
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdeleMatrix
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Terms
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RationalFramePeriod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Periods of functions with vanishing descents against the characters of a frame

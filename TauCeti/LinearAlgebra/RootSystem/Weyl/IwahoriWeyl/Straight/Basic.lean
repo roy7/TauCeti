@@ -13,6 +13,8 @@ import TauCeti.Algebra.BigOperators.Ring.Int
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.NewtonPoint
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Straight elements of the Iwahori–Weyl group

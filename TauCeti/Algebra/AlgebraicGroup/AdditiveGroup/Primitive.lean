@@ -11,9 +11,9 @@ public import Mathlib.RingTheory.Smooth.Basic
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
-public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
+import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Primitive
-public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
+import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
@@ -24,6 +24,11 @@ import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Augmentation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 import TauCeti.LinearAlgebra.SymmetricAlgebra.RankOne
 import TauCeti.RingTheory.Kaehler.Transcendental
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Homomorphisms to the additive group given by primitive elements

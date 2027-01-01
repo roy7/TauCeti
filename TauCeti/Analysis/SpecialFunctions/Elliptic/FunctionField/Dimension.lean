@@ -10,6 +10,10 @@ public import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Parallelogram.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Torus.Genus
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.FiniteDimensional
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Dimension of the space of elliptic functions with bounded poles

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Segment
-public import TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion
+import TauCeti.Analysis.Complex.UpperHalfPlane.IdealRegion
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Complex.UpperHalfPlane.Bisector.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Orientation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Semicircle.Between
+import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Perpendicular bisectors and distance half-planes

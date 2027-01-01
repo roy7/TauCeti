@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.AllDegrees
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction with trivial `𝔽₂` coefficients

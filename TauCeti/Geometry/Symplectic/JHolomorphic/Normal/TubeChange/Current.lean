@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.Flat.Lipschitz.Pushforward
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TubeChange
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.TubeChange
+public import TauCeti.Analysis.Calculus.IteratedFDeriv.NormalDilationMap
 
 /-!
 # Changing the tube around a curve: transport of currents and supports

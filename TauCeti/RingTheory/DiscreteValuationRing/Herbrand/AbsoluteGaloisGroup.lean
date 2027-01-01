@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Henselian
 public import TauCeti.FieldTheory.Galois.Restriction
 public import TauCeti.RingTheory.LocalRing.Herbrand.AbsoluteGaloisGroup
-public import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.IntegralClosure
+import TauCeti.RingTheory.DiscreteValuationRing.Herbrand.IntegralClosure
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import TauCeti.FieldTheory.Galois.FiniteLevel
 import TauCeti.RingTheory.DiscreteValuationRing.IntegralClosure.Basic
@@ -16,6 +16,9 @@ import TauCeti.RingTheory.IntegralClosure.Action.Basic
 import TauCeti.RingTheory.LocalRing.RamificationGroup.Graded
 import TauCeti.RingTheory.Valuation.Henselian
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.RingTheory.DedekindDomain.IntegralClosure
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The absolute upper ramification filtration over a henselian discrete valuation ring

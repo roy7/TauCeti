@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.WeightedUncentered
+import TauCeti.MeasureTheory.Integral.MaximalFunction.WeightedUncentered
 -- `Mathlib.MeasureTheory.Function.SimpleFuncDenseLp` is imported privately: it supplies
 -- `MeasureTheory.MemLp.exists_simpleFunc_eLpNorm_sub_lt`, used only in a proof.
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 -- `TauCeti.MeasureTheory.Function.StronglyMeasurable.LpInfty` is imported privately: it supplies
 -- `TauCeti.stronglyMeasurable_lp_infty_of_forall_dist_lt`, used only in a proof.
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.LpInfty
+public import TauCeti.MeasureTheory.Integral.UncenteredMaximalFunction
 
 /-!
 # Coordinatewise uncentred maximal functions of `ℓ^∞`-valued functions

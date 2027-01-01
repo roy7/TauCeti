@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Sl2Triple.Basic
-public import TauCeti.LinearAlgebra.End.MonodromyFiltration.Grading
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Sl2Triple.Basic
+import TauCeti.LinearAlgebra.End.MonodromyFiltration.Grading
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Adjoint
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
 import TauCeti.LinearAlgebra.End.MonodromyFiltration.Sl2

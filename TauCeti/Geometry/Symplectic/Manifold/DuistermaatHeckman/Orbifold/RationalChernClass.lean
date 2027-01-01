@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.RationalChernClass
-public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.RationalChernClass
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.RationalChernClass
+import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.RationalChernClass
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree.Torsion
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Chamber.Transport
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Orbifold.ChernClass
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Orbifold.ChernClass
 public import TauCeti.Topology.Maps.Proper.DualBasis
 import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Connection
 import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Chamber.Trivialization
 import TauCeti.LinearAlgebra.Dual.Basis
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Maps.Proper.LocalAtTarget
+public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.Borel
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character.OrbitSpace
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation through the rational Chern classes of the reduced orbifold

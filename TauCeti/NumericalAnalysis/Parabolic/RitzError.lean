@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.DirichletProblem.LaplacianForm
 public import TauCeti.NumericalAnalysis.Galerkin.DirichletProblem
 public import TauCeti.NumericalAnalysis.Parabolic.Projection
 import TauCeti.Analysis.Normed.Operator.Coercive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Ritz projection error for the Dirichlet form

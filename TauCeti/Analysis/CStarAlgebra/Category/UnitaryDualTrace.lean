@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Category.Closure
-public import TauCeti.Analysis.CStarAlgebra.State.Weights
+import TauCeti.Analysis.CStarAlgebra.State.Weights
 public import TauCeti.Analysis.CStarAlgebra.TracialFunctional
 public import TauCeti.CategoryTheory.Dagger.UnitaryDual
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Functional
+public import TauCeti.Analysis.CStarAlgebra.State.TraceKernel
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The traces of a unitary dual functor and spherical states

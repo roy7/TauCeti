@@ -7,11 +7,18 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.WeakForm.Basic
 public import TauCeti.NumberTheory.NahmSeries.AnalyticSum.Cusp.Infinity
-public import TauCeti.NumberTheory.NahmSeries.AnalyticSum.LeadingAsymptotic
+import TauCeti.NumberTheory.NahmSeries.AnalyticSum.LeadingAsymptotic
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.Analysis.Complex.UpperHalfPlane.ResToImagAxis
 import TauCeti.NumberTheory.ModularForms.Order.Radial
 import TauCeti.Topology.Algebra.Order.Field
+public import TauCeti.NumberTheory.NahmSeries.RogersValue
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Growth
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # The cusps of a modular Nahm sum

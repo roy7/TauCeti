@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Trace.Basic
-public import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 import TauCeti.RingTheory.Idempotents.Primitive.Basic
+public import Mathlib.RingTheory.TwoSidedIdeal.Operations
+public import Mathlib.RingTheory.Ideal.Span
 
 /-!
 # Trace ideals of idempotent summands

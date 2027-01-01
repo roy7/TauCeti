@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TensorProduct.Galois
+import TauCeti.Algebra.TensorProduct.Galois
 public import TauCeti.Algebra.TensorProduct.ScalarConj.Basic
 public import TauCeti.Topology.Algebra.PointTopology.Basic
 import TauCeti.Topology.Algebra.Group.Perm
+public import Mathlib.FieldTheory.KrullTopology
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # The topology on the automorphism group of a scalar extension

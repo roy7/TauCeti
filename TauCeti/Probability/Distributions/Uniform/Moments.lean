@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Basic
-public import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Moments.Variance
 
 /-!
 # Centered moments of uniform intervals

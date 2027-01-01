@@ -7,10 +7,13 @@ module
 
 public import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Projective
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Projective
 public import TauCeti.NumberTheory.Bianchi.GeneralLinear
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Commensurable
 import TauCeti.NumberTheory.NumberField.Units.ElementaryTwoQuotient
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Component
+public import Mathlib.NumberTheory.ModularForms.ArithmeticSubgroups
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 
 /-!
 # Projective images of Bianchi component groups

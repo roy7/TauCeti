@@ -12,6 +12,9 @@ import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Convex.Caratheodory
 import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Immersion.SourceIsometry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convex hull property of Euclidean minimal immersions

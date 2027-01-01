@@ -18,6 +18,7 @@ import TauCeti.RingTheory.Binomial
 import TauCeti.RingTheory.Polynomial.Pochhammer
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.Deriv.Pow
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Inverse-argument expansions in Gauss hypergeometric polynomials

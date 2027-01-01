@@ -11,6 +11,41 @@ public import Mathlib.RingTheory.PiTensorProduct
 public import TauCeti.AlgebraicTopology.CyclicObject.MixedCone
 public import TauCeti.Data.Matrix.Basis
 public import TauCeti.RingTheory.CyclicCohomology.PrecyclicBar.Matrix
+public import TauCeti.RingTheory.CyclicCohomology.PrecyclicBar.Basic
+import TauCeti.RingTheory.HochschildCohomology.Matrix.Basic
+import TauCeti.Algebra.Homology.MixedComplex.Periodic.QuasiIso
+import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.QuasiIso
+import TauCeti.Algebra.Homology.MixedComplex.Cyclic.QuasiIso
+import TauCeti.Algebra.Homology.MixedComplex.SBI
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Algebra.Homology.HomologySequenceLemmas
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.CategoryTheory.Shift.ShiftMap
+import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import TauCeti.RingTheory.HochschildCohomology.Matrix.Basic
+public import TauCeti.Algebra.Homology.MixedComplex.Periodic.QuasiIso
+public import TauCeti.Algebra.Homology.MixedComplex.NegativeCyclic.QuasiIso
+public import TauCeti.Algebra.Homology.MixedComplex.Cyclic.QuasiIso
+public import TauCeti.Algebra.Homology.MixedComplex.SBI
+public import TauCeti.Algebra.Homology.ShortComplex.Colimit
+public import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+public import TauCeti.CategoryTheory.Limits.Shapes.Products
+public import TauCeti.Algebra.Homology.HomologySequenceLemmas
+public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+public import TauCeti.CategoryTheory.Shift.ShiftMap
+public import TauCeti.Algebra.Homology.Embedding.Restriction.Homology
+public import TauCeti.LinearAlgebra.PiTensorProduct.Map
+public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+public import TauCeti.Algebra.Category.ModuleCat.AB
+public import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Mixed cones of cyclic bar constructions
@@ -110,7 +145,7 @@ example (R : Type*) [CommRing R] (A : Type*) [NonUnitalRing A] [Module R A] [IsS
     IsZero ((precyclicBar R A).mixedCone.complex.X i) := by
   refine PrecyclicObject.isZero_mixedCone_X_of_isZero _ (fun n ↦ ?_) i
   have h : ∀ a : Fin (n + 1) → A, tprod R a = 0 := fun a ↦
-    (tprod R).map_coord_zero 0 (Subsingleton.elim _ _)
+    (PiTensorProduct.tprod R).map_coord_zero 0 (Subsingleton.elim _ _)
   rw [IsZero.iff_id_eq_zero]
   exact precyclicBar.hom_ext fun a ↦ by simp [h a]
 

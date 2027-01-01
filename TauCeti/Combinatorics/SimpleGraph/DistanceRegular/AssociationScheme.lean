@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import TauCeti.Combinatorics.AssociationScheme.Basic
 public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.DistAdjMatrix
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Distance-regular graphs are the graphs whose distance classes form a scheme

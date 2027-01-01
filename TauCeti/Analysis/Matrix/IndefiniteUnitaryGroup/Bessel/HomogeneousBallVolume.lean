@@ -10,6 +10,8 @@ public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HomogeneousBall
 import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The volume of the homogeneous balls of `U⁰`

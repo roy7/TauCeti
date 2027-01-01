@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Shuffle.Basic
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.BaseChange
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.BaseChange
+import TauCeti.LinearAlgebra.Matrix.Rank
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
+import TauCeti.Algebra.Group.Units.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Coefficient extension of shuffle modules

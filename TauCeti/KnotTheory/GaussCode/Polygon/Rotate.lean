@@ -7,6 +7,7 @@ module
 
 public import TauCeti.KnotTheory.GaussCode.Polygon.Basic
 public import TauCeti.KnotTheory.GaussCode.Unbased
+import TauCeti.Logic.Equiv.Fin.Rotate
 
 /-!
 # Relabelling the vertices of a polygonal knot changes its Gauss code only by a base point

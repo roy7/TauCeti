@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Trading a mispriced static claim against its replication

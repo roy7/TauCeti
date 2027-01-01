@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Cofree
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Cofree
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.ContractedProduct
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.Torsor
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.HopfAlgebra
+import Mathlib.RingTheory.LocalRing.Module
 
 /-!
 # Torsors under the general linear group over a local ring are trivial

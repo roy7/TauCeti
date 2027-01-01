@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.FractionalIdeal.Trace
-public import TauCeti.RingTheory.DedekindDomain.Different.Trace
+import TauCeti.RingTheory.DedekindDomain.Different.Trace
 import TauCeti.FieldTheory.Separable.FractionRing.Basic
 import TauCeti.RingTheory.RamificationInertia.DiscreteValuationRing
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Traces of fractional powers of the maximal ideal

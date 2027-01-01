@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 import Mathlib.Topology.Algebra.Module.Star
 public import TauCeti.Analysis.Normed.Module.Complexification
-public import TauCeti.LinearAlgebra.Complex.Conjugation
+import TauCeti.LinearAlgebra.Complex.Conjugation
 public import TauCeti.LinearAlgebra.TotallyReal.Complex
 import TauCeti.LinearAlgebra.Complex.RealForm
+public import TauCeti.Topology.Algebra.Module.Spaces.UniformConvergenceCLM
+public import Mathlib.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The complexification topology on `ℂ ⊗[ℝ] W`

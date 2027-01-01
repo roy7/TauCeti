@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Absolute
+import TauCeti.NumberTheory.Height.Absolute
 public import TauCeti.RingTheory.Norm.Charpoly.Primitive
 import TauCeti.Analysis.Polynomial.MahlerMeasure
+public import Mathlib.Analysis.Polynomial.MahlerMeasure
+import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Relative heights from characteristic polynomials

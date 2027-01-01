@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Restrict
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Stalk
 import TauCeti.AlgebraicGeometry.Modules.Stalk.Exact
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Point
+import Mathlib.AlgebraicGeometry.Modules.Tilde
 
 /-!
 # The stalks and the support of higher direct images

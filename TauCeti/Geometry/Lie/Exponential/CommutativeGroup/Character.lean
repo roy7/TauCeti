@@ -7,13 +7,18 @@ module
 
 public import TauCeti.Geometry.Lie.ContinuousFunctor
 public import TauCeti.Geometry.Lie.Exponential.Circle
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
-public import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
+import TauCeti.Geometry.Lie.Subgroup.Commutative
 public import TauCeti.Geometry.Toric.Algebraic.Lattice.Basic
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import TauCeti.Analysis.SpecialFunctions.Complex.UnitaryAddChar
 import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The period lattice and the real weights of circle characters

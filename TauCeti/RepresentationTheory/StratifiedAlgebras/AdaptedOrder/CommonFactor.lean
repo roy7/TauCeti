@@ -11,6 +11,13 @@ import Mathlib.Order.Preorder.Finite
 import TauCeti.Algebra.Category.ModuleCat.EssentialQuotient
 import TauCeti.CategoryTheory.Abelian.Projective.Cover
 import TauCeti.CategoryTheory.Abelian.SimpleDetection
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import TauCeti.Algebra.Module.ProjectiveCover.CompositionFactor
+import TauCeti.CategoryTheory.Abelian.Injective.Envelope
+import TauCeti.Algebra.Module.ProjectiveCover.ModuleCat
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Common upper composition factors for adapted orders

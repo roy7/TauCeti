@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Algebra.Bialgebra.Tensor.Product
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Products of convolution monoids of algebra maps

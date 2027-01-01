@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.ContractionP
 
 import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
 import TauCeti.Algebra.Homology.Ext.YonedaPower
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Hodge–Tate map on Hodge–Tate pairs: linearity, naturality, degree, and scaling

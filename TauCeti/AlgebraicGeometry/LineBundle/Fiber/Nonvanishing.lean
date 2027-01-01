@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
@@ -15,6 +15,7 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.Pushforward.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Nonzero sections on residue fibres

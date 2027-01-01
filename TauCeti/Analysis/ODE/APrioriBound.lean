@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.IntegralCurve.Maximal
 import Mathlib.Geometry.Manifold.VectorBundle.Tangent
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Analysis.ODE.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Solutions on a half-line from an a priori bound

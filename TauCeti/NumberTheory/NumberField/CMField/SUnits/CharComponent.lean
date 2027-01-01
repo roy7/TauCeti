@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.NatCast
-public import TauCeti.NumberTheory.NumberField.CMField.SUnits.MinusPart
-public import TauCeti.NumberTheory.RamificationInertia.PrimesAboveOrbits
-public import TauCeti.RepresentationTheory.OfMulAction.CharEigenspace
+import TauCeti.Algebra.Algebra.NatCast
+import TauCeti.NumberTheory.NumberField.CMField.SUnits.MinusPart
+import TauCeti.NumberTheory.RamificationInertia.PrimesAboveOrbits
+import TauCeti.RepresentationTheory.OfMulAction.CharEigenspace
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.SUnitsValuation
+public import TauCeti.RepresentationTheory.OfMulAction.CharTwist
+public import Mathlib.NumberTheory.NumberField.CMField
+public import TauCeti.RepresentationTheory.BaseChange
+public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
+import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 
 /-!
 # Character components of the S-units of a CM field

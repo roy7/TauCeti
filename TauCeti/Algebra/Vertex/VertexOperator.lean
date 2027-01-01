@@ -7,7 +7,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Vertex.VertexOperator
-public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.RingTheory.LaurentSeries.Lattice
 public import Mathlib.Algebra.Algebra.Equiv
 public import Mathlib.Data.Nat.Choose.Sum
 import TauCeti.Data.Finset.JointCutoff

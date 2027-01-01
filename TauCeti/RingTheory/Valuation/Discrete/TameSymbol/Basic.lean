@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Valuation.Discrete.TameSymbol.Coordinate
 public import TauCeti.RingTheory.Valuation.Discrete.UnitPart
-public import TauCeti.RingTheory.Valuation.UnitGroup
+import TauCeti.RingTheory.Valuation.UnitGroup
 import TauCeti.Algebra.Ring.Units
 
 /-!

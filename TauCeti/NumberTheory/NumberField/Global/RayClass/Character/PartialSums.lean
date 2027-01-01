@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Sum
 import TauCeti.NumberTheory.NumberField.Global.RayClass.Count.Asymptotic
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
 
 /-!
 # Cancellation in the partial sums of a nontrivial ray class character

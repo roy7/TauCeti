@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.PolygonalTable.ForwardRegular
-public import TauCeti.Dynamics.Billiard.PolygonalTable.HalfDisc
+import TauCeti.Dynamics.Billiard.PolygonalTable.HalfDisc
 public import Mathlib.Geometry.Euclidean.Projection
 import Mathlib.SetTheory.Cardinal.Free
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Normed.Affine.Isometry.Basic
 import TauCeti.Geometry.Euclidean.Projection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unfolding a billiard trajectory in a polygonal table

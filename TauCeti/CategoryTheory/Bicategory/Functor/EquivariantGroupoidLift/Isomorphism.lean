@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.EquivariantGroupoidLift.Bicategory
-public import TauCeti.CategoryTheory.Category.Cat
+import TauCeti.CategoryTheory.Category.Cat
 
 /-!
 # Invertibility of compatible modifications of lifts

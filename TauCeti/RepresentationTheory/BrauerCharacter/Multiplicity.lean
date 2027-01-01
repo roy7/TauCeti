@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.BrauerCharacter.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation.Multiplicity
+import TauCeti.RepresentationTheory.Subrepresentation.Multiplicity
 import TauCeti.LinearAlgebra.Charpoly.Degree
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+public import TauCeti.RepresentationTheory.AsModule
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Expansion of Brauer characters by Jordan–Hölder multiplicities

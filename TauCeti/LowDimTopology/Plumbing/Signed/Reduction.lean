@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Bockstein.Tor
+import TauCeti.Algebra.Homology.SquareZero.Bockstein.Tor
 public import TauCeti.LowDimTopology.Plumbing.Differential
 import TauCeti.Algebra.Polynomial.Map.ZMod
 import TauCeti.LinearAlgebra.Finsupp.MapRange
+public import TauCeti.RingTheory.Regular.Tor
 
 /-!
 # Reducing the integral lattice complex modulo two

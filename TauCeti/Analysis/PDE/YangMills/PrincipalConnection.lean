@@ -13,6 +13,8 @@ import Mathlib.LinearAlgebra.Projection
 import TauCeti.Geometry.Lie.Adjoint.OperatorExponential
 import TauCeti.Geometry.Lie.MaurerCartan.Unitary.ClosedSubgroup
 import TauCeti.Geometry.Manifold.MFDeriv.Opens
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.TangentSpace
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Principal-bundle comparison for smooth matrix gauge fields

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
-public import TauCeti.NumberTheory.LFunctions.Theta.Inversion
+import TauCeti.NumberTheory.LFunctions.Theta.Inversion
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # The normalization of Hecke's functional equation for the Dedekind zeta function

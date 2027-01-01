@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Subgroup.Radical.Basic
+import TauCeti.Geometry.Lie.Subgroup.Conjugation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conjugation on the solvable radical

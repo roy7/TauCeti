@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.ExtDeriv
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
@@ -21,6 +21,7 @@ import TauCeti.Geometry.Manifold.Instances.Icc
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 
 /-!
 # Integrals of two-forms over rectangles and their homotopy invariance

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Sphere.ReducedSuspension
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Suspension
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The suspension homomorphism of spheres

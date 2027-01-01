@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Dickson.Similitude.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Similitude
+import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Similitude
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Similitudes and the centre of the even Clifford algebra

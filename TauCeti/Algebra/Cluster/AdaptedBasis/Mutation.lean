@@ -8,7 +8,9 @@ module
 public import TauCeti.Algebra.Cluster.LatticeSeed
 public import TauCeti.Geometry.ScatteringDiagram.SkewLattice.AdaptedBasis
 
-import Mathlib.LinearAlgebra.Reflection
+public import Mathlib.LinearAlgebra.Reflection
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Signed mutation of adapted bases

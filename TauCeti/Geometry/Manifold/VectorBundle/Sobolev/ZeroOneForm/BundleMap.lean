@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleMap.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Constructions
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Bundle maps acting on Sobolev `(0,1)`-forms

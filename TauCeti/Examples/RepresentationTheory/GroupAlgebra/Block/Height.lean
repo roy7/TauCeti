@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Ordinary
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Splitting
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Height
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectZero.Splitting
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Height
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.Algebra.MonoidAlgebra.Basic
 
 /-!
 # Checks for Brauer's theorem on heights at `p = 2`

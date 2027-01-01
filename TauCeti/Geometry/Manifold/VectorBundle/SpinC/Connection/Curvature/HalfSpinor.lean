@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Curvature.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Parallel
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The curvature of half-spinors along a parallel vector field

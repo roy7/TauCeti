@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Hamiltonian dynamics under symplectic maps (canonical transformations)

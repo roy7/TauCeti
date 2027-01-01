@@ -11,6 +11,8 @@ public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 import TauCeti.Algebra.DirectSum.Supported
 import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The integer grading of the nilHecke algebra

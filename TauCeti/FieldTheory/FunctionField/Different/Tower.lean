@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Different.Divisor
-public import TauCeti.FieldTheory.FunctionField.Different.Localization
+import TauCeti.FieldTheory.FunctionField.Different.Localization
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
-public import TauCeti.RingTheory.DedekindDomain.Different.Tower
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
+import TauCeti.RingTheory.DedekindDomain.Different.Tower
 import TauCeti.FieldTheory.FunctionField.Different.Derivative
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The different in a tower of function fields

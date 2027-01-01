@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.Irreducible
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Birational.Irreducible
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+public import Mathlib.AlgebraicGeometry.Birational.Birational
 
 /-!
 # Krull dimension is a birational invariant over a field

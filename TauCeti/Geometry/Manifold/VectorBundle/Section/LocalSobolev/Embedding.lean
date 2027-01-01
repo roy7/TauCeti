@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalSobolev
 import TauCeti.Analysis.Sobolev.BesselPotential.Local.Embedding
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Embeddings of locally `H^{s,p}` functionals on bundle tests

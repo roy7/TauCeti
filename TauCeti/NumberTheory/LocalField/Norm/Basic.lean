@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import Mathlib.RingTheory.Localization.NormTrace
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 public import TauCeti.NumberTheory.LocalField.InertiaDegree
 public import TauCeti.NumberTheory.LocalField.Uniformizer
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
@@ -20,6 +20,9 @@ import TauCeti.NumberTheory.LocalField.UnitFiltration.Map
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Norm
 import TauCeti.RingTheory.Norm.Quotient
+public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Norm valuations in finite local-field extensions

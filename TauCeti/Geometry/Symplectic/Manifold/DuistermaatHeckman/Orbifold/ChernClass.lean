@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology.Borel
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.BasicCohomology
 import TauCeti.Geometry.Manifold.GroupAction.LocallyFree.Connection
 import TauCeti.Topology.Maps.Proper.DualBasis
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation of orbifold reduced spaces through first Chern classes

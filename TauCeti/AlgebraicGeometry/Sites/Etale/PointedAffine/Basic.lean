@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.EtalePoint
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
 public import TauCeti.RingTheory.StrictHenselization.Algebra
 
 import Mathlib.CategoryTheory.Filtered.Final
 import Mathlib.AlgebraicGeometry.Group.Affine
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
+import TauCeti.RingTheory.StrictHenselization.Filtered
 
 /-!
 # Affine pointed neighbourhoods of an étale geometric point

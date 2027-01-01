@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.GreenIntegral.Scalar
-public import TauCeti.Analysis.ODE.TrajectoryOperator.APriori
-public import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
+import TauCeti.Analysis.ODE.TrajectoryOperator.APriori
+import TauCeti.Analysis.ODE.TrajectoryOperator.Kernel
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import TauCeti.Analysis.ODE.Caratheodory
 import TauCeti.Data.ENNReal.Mul
+public import TauCeti.Analysis.ODE.TrajectoryOperator
 
 /-!
 # The trajectory operator of an expanding scalar coefficient

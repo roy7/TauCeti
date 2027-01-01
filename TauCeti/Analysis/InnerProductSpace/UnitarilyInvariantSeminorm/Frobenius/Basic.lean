@@ -8,11 +8,15 @@ module
 public import Mathlib.Algebra.Order.Chebyshev
 public import Mathlib.Analysis.InnerProductSpace.Trace
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.InnerProductSpace.Trace.Free
-public import TauCeti.Analysis.InnerProductSpace.Trace.Projection
+import TauCeti.Analysis.InnerProductSpace.Trace.Free
+import TauCeti.Analysis.InnerProductSpace.Trace.Projection
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.KyFan
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.Matrix.Frobenius
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+public import TauCeti.Analysis.InnerProductSpace.Projection.LinearMap
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Frobenius seminorm

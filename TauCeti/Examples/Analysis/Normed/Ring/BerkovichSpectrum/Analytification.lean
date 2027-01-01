@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Analytification
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Int
 public import Mathlib.Analysis.Normed.Group.Ultra
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the analytification of affine schemes

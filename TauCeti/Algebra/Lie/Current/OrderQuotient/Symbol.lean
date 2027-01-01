@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.OrderQuotient.Arc
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Symbol
+import TauCeti.Algebra.Lie.UniversalEnveloping.Induced.Symbol
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symbol
 
 /-!
 # Symbols of central elements in a congruence quotient

@@ -5,10 +5,11 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 public import TauCeti.Probability.LovaszLocalLemma.DependencyDigraph
 import Mathlib.Tactic.NormNum
 import TauCeti.Probability.Independence.Basic
+public import Mathlib.Probability.UniformOn
 
 /-!
 # Equality and counterexamples for the Lovász local lemma

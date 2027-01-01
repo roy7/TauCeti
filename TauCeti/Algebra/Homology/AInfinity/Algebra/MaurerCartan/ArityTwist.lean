@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.MaurerCartan.Twist
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
+import TauCeti.LinearAlgebra.TensorCoalgebra.Filtration.GradedCoderivation
 import Mathlib.Order.PartialSups
+import TauCeti.Algebra.Homology.AInfinity.Algebra.CoaugmentedBar
 
 /-!
 # Twisting with an insertion bound in each arity

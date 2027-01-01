@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Semigroups.Generator.SmoothVectors
 public import TauCeti.Analysis.Semigroups.Group.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.ContDiff.Operations
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth vectors of a strongly continuous group

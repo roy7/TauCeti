@@ -9,6 +9,7 @@ public import Mathlib.GroupTheory.Solvable
 public import TauCeti.RepresentationTheory.BaseChange
 import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.GroupTheory.Solvable.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Solvability of the image under extension of scalars

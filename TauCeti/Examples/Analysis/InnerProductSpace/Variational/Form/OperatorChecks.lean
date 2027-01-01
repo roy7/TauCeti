@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Operator
 public import TauCeti.Examples.Analysis.InnerProductSpace.LaxMilgram
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the operator of a shifted coercive form

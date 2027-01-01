@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.ExteriorAlgebra.Grading
-public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
-public import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
-public import TauCeti.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.TensorProduct.SquareZero
+import TauCeti.RingTheory.GradedAlgebra.DecomposeTensor
+import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.SquareZero
+public import TauCeti.Algebra.Coalgebra.Comodule.Algebra.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Decomposition
 
 /-!
 # The exterior algebra of a comodule

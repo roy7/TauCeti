@@ -7,9 +7,11 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.Cohomology
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Invariant
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 import TauCeti.Topology.Algebra.GroupExtension.FactorSet
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The relative Weil group of an extension of number fields

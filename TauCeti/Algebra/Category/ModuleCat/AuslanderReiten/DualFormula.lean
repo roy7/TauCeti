@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.Defect.Basic
 public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Formula
 public import TauCeti.Algebra.Category.ModuleCat.AuslanderReiten.StableEquivalence
+import TauCeti.CategoryTheory.Exact.YonedaExt.Projective
+import TauCeti.Algebra.Module.Projective.Schanuel
+import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # The second Auslander–Reiten formula

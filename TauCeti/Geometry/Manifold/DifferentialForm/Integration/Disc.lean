@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
-public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Manifold.Instances.Icc
 import TauCeti.Topology.Homotopy.GenLoop.Homotopic

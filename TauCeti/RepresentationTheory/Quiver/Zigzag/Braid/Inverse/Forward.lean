@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Inverse.Maps
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Inverse.Maps
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.InverseEndpoints
-public import TauCeti.Algebra.Homology.Contraction.ThreeTerm
+import TauCeti.Algebra.Homology.Contraction.ThreeTerm
+import TauCeti.Algebra.Homology.Bifunctor.Support
+import TauCeti.Algebra.Homology.ComplexShape.Signs
 
 /-!
 # The graded braid complex followed by its inverse

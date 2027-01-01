@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.AEStronglyAdapted
+import TauCeti.Probability.Process.AEStronglyAdapted
 public import TauCeti.Probability.StochasticIntegral.Extension.Basic
 import TauCeti.Probability.Process.SimpleProcess.DominatedInduction
 

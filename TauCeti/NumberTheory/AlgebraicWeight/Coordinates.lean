@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.AlgebraicWeight.Representation
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.WeylEquiv
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.WeylEquiv
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Product.Rep
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylEquiv
+public import TauCeti.RepresentationTheory.OfGL
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Coordinates on the coefficient space of an embedding-indexed weight

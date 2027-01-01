@@ -10,11 +10,14 @@ public import Mathlib.CategoryTheory.Endomorphism
 public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
-public import TauCeti.CategoryTheory.Category.QuiverTotal
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.CategoryTheory.Category.QuiverTotal
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 import TauCeti.CategoryTheory.Aut.Basic
 import TauCeti.CategoryTheory.Groupoid.Basic
+public import Mathlib.Combinatorics.Quiver.Subquiver
+import TauCeti.Topology.SeparatedMap
+public import Mathlib.Topology.IsLocalHomeomorph
 
 /-!
 # Cutoff functions for étale groupoids

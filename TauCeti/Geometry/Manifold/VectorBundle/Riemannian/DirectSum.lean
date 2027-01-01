@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 
 /-!
 # Smooth orthogonal direct sums of Hermitian vector bundles

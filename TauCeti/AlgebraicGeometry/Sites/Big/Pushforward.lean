@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Pullbacks
-public import TauCeti.CategoryTheory.Sites.Over.Pullback
+import TauCeti.CategoryTheory.Sites.Over.Pullback
 public import TauCeti.CategoryTheory.Sites.Pullback
+public import Mathlib.CategoryTheory.Sites.Over
 
 /-!
 # Direct and inverse images of sheaves on big sites

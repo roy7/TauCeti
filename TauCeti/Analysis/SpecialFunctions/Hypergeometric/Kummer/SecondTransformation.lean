@@ -5,12 +5,14 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
+import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
 import TauCeti.Analysis.Complex.IntegerCompl
 import TauCeti.Analysis.ODE.Complex.RegularSingularPoint
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.LowerParameterPole
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Parameters
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Analytic
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 
 /-!
 # Kummer's second transformation of the regularized Kummer function

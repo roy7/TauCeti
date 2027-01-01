@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Hyperbolic.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Classification
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Hyperbolic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Classification
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The full isometry group of hyperbolic space crossed with a line

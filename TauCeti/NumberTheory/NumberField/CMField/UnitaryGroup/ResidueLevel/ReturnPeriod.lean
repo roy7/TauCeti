@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.EmbRowStabilizer
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Units
 import TauCeti.NumberTheory.NumberField.CMField.Split.Idele

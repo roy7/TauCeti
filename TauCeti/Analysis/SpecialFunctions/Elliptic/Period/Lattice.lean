@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Topology
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Topology
 import Mathlib.AlgebraicGeometry.EllipticCurve.IsomOfJ
 import Mathlib.Analysis.Complex.Polynomial.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.TopologicalAddGroup
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Topology
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
+import TauCeti.Algebra.Module.ZLattice.Complex
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 
 /-!
 # The period lattice of a complex elliptic curve

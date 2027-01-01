@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Action
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.WeakContractibility
-public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Covering
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyPathConnected
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.AlgebraicTopology.ClassifyingSpace.WeakContractibility
+import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Covering
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyPathConnected
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+public import Mathlib.Topology.Covering.Deck
+public import TauCeti.AlgebraicTopology.SemilocallySimplyConnected.Basic
+public import Mathlib.Topology.Covering.Quotient
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Milnor's classifying space as an orbit space

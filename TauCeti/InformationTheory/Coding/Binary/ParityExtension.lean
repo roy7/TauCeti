@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Binary.Basic
 public import TauCeti.InformationTheory.Coding.ParityExtension
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Parity extension of binary codes

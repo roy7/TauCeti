@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Reciprocity
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.RelationModule.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Map
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Map
 import TauCeti.NumberTheory.Padics.Module
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Topology
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 
 /-!
 # Relation-module surjections from presentations of local Galois groups

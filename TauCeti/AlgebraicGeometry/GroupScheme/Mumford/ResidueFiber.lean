@@ -5,15 +5,22 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Geometrically.Integral
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.BaseChange
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.FieldExtension
+import TauCeti.AlgebraicGeometry.Geometrically.Integral
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.BaseChange
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.FieldExtension
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.LineBundle.Cube.Theorem
 import TauCeti.AlgebraicGeometry.LineBundle.FieldExtension
 import TauCeti.AlgebraicGeometry.LineBundle.TrivialLocus
 import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange.Monoid
+public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Class
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Residue fibres of the Mumford class

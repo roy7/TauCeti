@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.BumpFunction.Normed
 public import TauCeti.Analysis.Distribution.TestFunction.Convolution
 public import TauCeti.Analysis.Distribution.TestFunction.TranslateAverage.Homotopy
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Mollification of test forms on the whole space

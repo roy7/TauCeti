@@ -13,6 +13,12 @@ import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 import TauCeti.Topology.Algebra.Group.Cocompact
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Strict and proper homomorphisms of topological groups

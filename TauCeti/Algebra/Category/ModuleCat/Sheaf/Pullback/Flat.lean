@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 public import Mathlib.RingTheory.RingHom.Flat
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Stalk
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Stalk
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 import Mathlib.CategoryTheory.Abelian.Exact
 import Mathlib.RingTheory.Flat.Equalizer

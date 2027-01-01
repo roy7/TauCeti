@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Cylindrical
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Manifold.Instances.Icc.Curve.Basic
 import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Isotopies of cylindrical Lagrangians and positivity at infinity

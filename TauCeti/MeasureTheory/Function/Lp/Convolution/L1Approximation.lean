@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Integral.PeakFunction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Approximating translation-invariant L¹ operators by convolution

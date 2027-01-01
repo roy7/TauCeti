@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.RootDatum
-public import TauCeti.Algebra.Lie.Symplectic.RootLine
+import TauCeti.Algebra.Lie.Symplectic.RootLine
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Symplectic root lines and the characters of matrix entries

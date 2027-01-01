@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 public import TauCeti.LinearAlgebra.End.ScalarExtension.Automorphism
 public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Similitudes of a bilinear form and change of scalars

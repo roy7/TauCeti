@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Morita.Corner.Induction
-public import TauCeti.LinearAlgebra.Pi.Decomposition
+import TauCeti.LinearAlgebra.Pi.Decomposition
 
 /-!
 # Decomposing induction along a corner

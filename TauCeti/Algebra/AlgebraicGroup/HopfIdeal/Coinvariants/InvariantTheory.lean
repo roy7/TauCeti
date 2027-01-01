@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Galois
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Galois
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Corestrict
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.LinearlyReductive
 public import TauCeti.Algebra.Bialgebra.GeometricallyReductive
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.GeometricallyReductive
 

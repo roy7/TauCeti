@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.BaseChange
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Basic
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.SectionRing.Basic
 
@@ -14,7 +14,11 @@ import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.Algebra.Polynomial.Eval.Mem
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant.AffineChart
-import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.FieldTheory.FunctionField.HolomorphyRing.Localization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-chart model is `Proj` of a section ring

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Dyadic.Symbol.JordanSplitting
 import TauCeti.NumberTheory.IntegralLattice.Dyadic.Unimodular
 import TauCeti.NumberTheory.IntegralLattice.Localization.Characteristic
+import TauCeti.NumberTheory.IntegralLattice.Localization.Ideals
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
 
 /-!
 # The `2`-adic symbol of a lattice of odd determinant

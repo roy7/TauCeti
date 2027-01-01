@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient.ClassSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.DefiniteQuotient.ClassSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Level.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar.Product
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
+public import TauCeti.GroupTheory.DoubleCoset.ClassSum
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Integrals of kernels modulo an ideal over a definite quotient as class sums

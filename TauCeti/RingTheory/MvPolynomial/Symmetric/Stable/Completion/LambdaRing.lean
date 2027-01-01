@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.LambdaRing.Graded.Completion
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Completion
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.LambdaRing
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The λ-ring structure on the completion of the symmetric functions

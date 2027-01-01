@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SemidirectProduct
-public import TauCeti.RepresentationTheory.GroupAlgebra.RelativeTrace
+import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.RepresentationTheory.GroupAlgebra.RelativeTrace
+public import Mathlib.GroupTheory.SemidirectProduct
+public import Mathlib.Algebra.MonoidAlgebra.Basic
+public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 
 /-!
 # The centre of a semidirect product group algebra

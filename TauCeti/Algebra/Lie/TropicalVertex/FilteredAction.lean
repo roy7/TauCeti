@@ -10,6 +10,10 @@ public import TauCeti.Algebra.Lie.TropicalVertex.Action
 public import TauCeti.Algebra.PositiveDegrees.Filtration
 import TauCeti.Algebra.MonoidAlgebra.Filtration.Derivation
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The filtered tropical vertex Lie action

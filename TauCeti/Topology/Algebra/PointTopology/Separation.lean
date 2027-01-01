@@ -7,11 +7,13 @@ module
 
 public import Mathlib.RingTheory.FiniteStability
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
 public import TauCeti.Topology.Algebra.PointTopology.Basic
 import TauCeti.Algebra.Coalgebra.Convolution.Points
 import TauCeti.Topology.Algebra.Group.Separation
 import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Separation, countability and local compactness of the point topology

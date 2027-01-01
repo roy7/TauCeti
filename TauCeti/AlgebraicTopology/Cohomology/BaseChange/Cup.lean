@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.BaseChange
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.AlgebraicTopology.Cohomology.CochainValues
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Change of the coefficient ring and the cup product

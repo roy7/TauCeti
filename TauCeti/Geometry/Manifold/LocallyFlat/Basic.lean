@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.Topology.LocallyClosed
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.Topology.Homeomorph.SetCongr

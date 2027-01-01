@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.Macdonald.ParkingPolynomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The parking symmetric function

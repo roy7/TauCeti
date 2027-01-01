@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
+import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 public import TauCeti.AlgebraicTopology.Cohomology.LerayHirsch.Defs
-public import TauCeti.AlgebraicTopology.Cohomology.Point
-public import TauCeti.Topology.Category.TopCat.Monoidal
+import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.Topology.Category.TopCat.Monoidal
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restrictions of the Leray–Hirsch map

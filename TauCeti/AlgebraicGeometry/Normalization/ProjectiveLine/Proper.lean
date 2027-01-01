@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Normalization.ProjectiveLine.Basic
-public import TauCeti.AlgebraicGeometry.Gluing.Separated
-public import TauCeti.AlgebraicGeometry.ValuativeCriterion
+import TauCeti.AlgebraicGeometry.Gluing.Separated
+import TauCeti.AlgebraicGeometry.ValuativeCriterion
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Ring.Hom
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.IsPushout
+public import Mathlib.AlgebraicGeometry.ValuativeCriterion
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The normalized projective line is a proper, flat, normal model

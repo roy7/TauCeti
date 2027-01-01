@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.RieszGasKernel.Basic
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.KernelDistributionalLaplacian
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.KernelDistributionalLaplacian
 public import TauCeti.Geometry.Euclidean.Volume.Sphere
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.ShellPotential
+public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.EReal
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Coulomb gas kernel as a fundamental solution

@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.WeylGroup
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Conjugacy
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Point
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.RealPart.Point
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.RealCoweight
 public import TauCeti.Algebra.AlgebraicGroup.Representation.WeightCocharacter.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
-public import TauCeti.NumberTheory.WeilNumber.GradedPure
+import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
+import TauCeti.NumberTheory.WeilNumber.GradedPure
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.MixedPoint
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Weight.Multiplicity
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Points
@@ -24,6 +24,8 @@ import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
 import TauCeti.Algebra.Coalgebra.Comodule.PointSeparation
 import TauCeti.NumberTheory.WeilNumber.Embedding
 import TauCeti.NumberTheory.WeilNumber.Power
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Real parts and global weight patterns

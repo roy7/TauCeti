@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.IsManifold.IteratedProd
-public import TauCeti.Geometry.Manifold.Morse.Prod
+import TauCeti.Geometry.Manifold.Morse.Prod
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The iterated separated sum of a Morse function

@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Cohomology
 public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Cohomology
 public import TauCeti.AlgebraicGeometry.Sites.Etale.MultiplicativeGroup
 import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Restrict
+import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Tensor
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Map
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
 
 /-!
 # Étale Hilbert 90

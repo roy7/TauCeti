@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Separability
-public import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+import TauCeti.FieldTheory.FunctionField.Different.Hurwitz
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic
+public import TauCeti.FieldTheory.FunctionField.Different.Divisor
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A separable isogeny is unramified

@@ -8,8 +8,8 @@ module
 public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 public import Mathlib.NumberTheory.ModularForms.LFunction
 public import TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
-public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
-public import TauCeti.NumberTheory.ModularForms.LFunction.Reflection
+import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.ModularForms.LFunction.Reflection
 public import TauCeti.NumberTheory.DirichletCharacter.Conductor
 public import TauCeti.NumberTheory.LSeries.SmoothFactor
 import Mathlib.Analysis.Normed.Module.Connected
@@ -25,6 +25,11 @@ import TauCeti.Analysis.SpecialFunctions.Pow.EulerFactor
 import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
 import TauCeti.NumberTheory.ModularForms.Newforms.FullEigenform
 import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
+import TauCeti.NumberTheory.ModularForms.Newforms.AnalyticInvariants
+public import TauCeti.NumberTheory.ModularForms.Newforms.Fricke
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
+import TauCeti.NumberTheory.LSeries.Term
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The L-functions of eigenforms with the same eigenvalues at almost all primes

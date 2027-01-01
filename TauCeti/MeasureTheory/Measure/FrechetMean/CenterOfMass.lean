@@ -8,8 +8,10 @@ module
 public import Mathlib.MeasureTheory.Group.Defs
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Topology.MetricSpace.IsometricSMul
-public import TauCeti.MeasureTheory.Measure.FrechetMean.CATZero
+import TauCeti.MeasureTheory.Measure.FrechetMean.CATZero
 import Mathlib.MeasureTheory.Group.Integral
+public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
+public import TauCeti.Topology.MetricSpace.CATZero
 
 /-!
 # The centre of mass of a map to a CAT(0) space

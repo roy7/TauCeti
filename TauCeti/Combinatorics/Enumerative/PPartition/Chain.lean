@@ -7,7 +7,7 @@ module
 
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.Combinatorics.Enumerative.PPartition
-public import TauCeti.Data.Fin.Tuple.Standardize
+import TauCeti.Data.Fin.Tuple.Standardize
 import Mathlib.Order.Hom.PowersetCard
 import TauCeti.Data.Fin.StrictMono
 

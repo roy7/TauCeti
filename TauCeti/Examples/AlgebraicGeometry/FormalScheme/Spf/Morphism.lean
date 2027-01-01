@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Morphism
-public import TauCeti.RingTheory.AdicRing.Padic
-public import TauCeti.RingTheory.AdicRing.Quotient
+import TauCeti.RingTheory.AdicRing.Padic
+import TauCeti.RingTheory.AdicRing.Quotient
 public import Mathlib.Topology.Instances.ZMod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples of morphisms of formal spectra

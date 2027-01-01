@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Jordan.Basic
 public import TauCeti.Algebra.Lie.Derivation.Basic
+import TauCeti.Algebra.Regular.SMul
+public import Mathlib.Algebra.Jordan.Basic
 
 /-!
 # Inner derivations of a commutative Jordan algebra

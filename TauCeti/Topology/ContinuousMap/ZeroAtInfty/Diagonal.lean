@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.Basic
 public import Mathlib.Algebra.Algebra.Spectrum.Basic
 import TauCeti.Topology.ContinuousMap.Bounded.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Diagonal operators on the model space `C₀(I, R)`

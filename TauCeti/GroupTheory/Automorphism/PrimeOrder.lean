@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Perm.Cycle.Type
-public import TauCeti.Algebra.Group.End
+import TauCeti.Algebra.Group.End
 
 /-!
 # Prime-order automorphisms of small finite groups

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Seminormal.Basic
-public import TauCeti.RingTheory.Polynomial.Cusp
+import TauCeti.RingTheory.Polynomial.Cusp
 import TauCeti.RingTheory.Nilpotent.Reduced
 import TauCeti.RingTheory.Polynomial.Nilpotent
 

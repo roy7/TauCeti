@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Binomial
-public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.HigherCohomology
+import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.HigherCohomology
 public import TauCeti.AlgebraicGeometry.LineBundle.EulerCharacteristic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.TopDual
@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.TwistingSheaf
 import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpace.Vanishing
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Quasicoherent
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.TensorProduct
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Euler characteristics of the twisting sheaves on projective space

@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.ExteriorPower.Basis
 public import TauCeti.Data.Set.PowersetCard
 public import TauCeti.RingTheory.KoszulComplex.Basic
 import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # The Koszul differential in a basis

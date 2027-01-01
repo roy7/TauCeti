@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.NormallyHyperbolic.Basic
 public import TauCeti.Geometry.Manifold.Lorentzian.Null.Minkowski
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
-public import TauCeti.Geometry.Manifold.VectorField.Constant
-public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Acoustical
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorField.Constant
+import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Acoustical
 import TauCeti.Analysis.InnerProductSpace.Nondegenerate
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for normally hyperbolic operators on Minkowski space

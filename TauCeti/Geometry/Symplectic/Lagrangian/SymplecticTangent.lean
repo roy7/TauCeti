@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.ExistsCompatible
-public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
+import TauCeti.Geometry.Symplectic.ExistsCompatible
+import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
 public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Symplectic.Lagrangian.Constructions
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Symplectic.Prod.Basic
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Maps with symplectic tangent images

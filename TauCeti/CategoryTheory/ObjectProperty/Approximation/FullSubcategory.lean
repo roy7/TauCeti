@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.ObjectProperty.Approximation
-public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Approximations in nested full subcategories

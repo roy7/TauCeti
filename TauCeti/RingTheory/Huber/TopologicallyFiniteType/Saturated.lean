@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Module.Torsion.PrimaryComponent
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import TauCeti.RingTheory.Huber.CompleteRankOneBase.Basic
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.FinitePresentation
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
 
 import TauCeti.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Module.Torsion.PrimaryComponent
@@ -25,6 +25,9 @@ import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Groebner
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Submodule
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UnitBall
 import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Saturated submodules, Artin–Rees, and adhesiveness over complete rank-one bases

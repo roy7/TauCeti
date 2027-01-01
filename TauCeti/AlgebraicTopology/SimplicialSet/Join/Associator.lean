@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Triple
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # The associator of the join

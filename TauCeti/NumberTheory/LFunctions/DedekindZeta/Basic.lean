@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Meromorphic.Continuation
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 import TauCeti.Analysis.Meromorphic.Continuation.Conjugate
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
 
 /-!
 # The continued Dedekind zeta function

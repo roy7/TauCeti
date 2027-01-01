@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Postcomp
 public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Homogeneous.Product
-public import TauCeti.Analysis.Sobolev.VectorD1p.Embedding
+import TauCeti.Analysis.Sobolev.VectorD1p.Embedding
 public import TauCeti.Data.ENNReal.Holder
 public import TauCeti.Data.ENNReal.Inv
 import TauCeti.Analysis.Sobolev.Homogeneous.H1.Besov
@@ -17,6 +17,11 @@ import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
 import TauCeti.MeasureTheory.Measure.Restrict
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.Sobolev.VectorD1p.Basic
+public import TauCeti.Analysis.Sobolev.Embedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Products of vector-valued functions in the energy space `\dot H^1`

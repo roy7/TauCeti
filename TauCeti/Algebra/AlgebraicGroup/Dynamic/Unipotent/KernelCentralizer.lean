@@ -5,12 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Unipotent
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Unipotent
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.KernelCentralizer
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Smooth
 import TauCeti.Order.CompactlyGenerated
 import TauCeti.Order.CompleteLattice.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Contracted subgroups of the centralizer of a character kernel

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Submodule.Pointwise
-public import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Covolume
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
 import TauCeti.Analysis.Fourier.Poisson.Lattice
+public import TauCeti.Algebra.Module.ZLattice.Dual
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Gaussian sums on lattice translates

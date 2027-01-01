@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Wohlfahrt
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.GeometricLevel
 import TauCeti.NumberTheory.ModularForms.WithCenter
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.StrictLevel
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The congruence closure of a subgroup of `SL₂(ℤ)`

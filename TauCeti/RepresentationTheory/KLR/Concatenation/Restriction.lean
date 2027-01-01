@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
-public import TauCeti.RepresentationTheory.KLR.Concatenation.Basis
+import TauCeti.RepresentationTheory.KLR.Concatenation.Basis
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Grading
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Restriction along concatenation

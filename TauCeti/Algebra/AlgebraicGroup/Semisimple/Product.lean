@@ -5,11 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.TensorProduct
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.TensorProduct
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Connected.Product
 import TauCeti.Algebra.AlgebraicGroup.Smooth.Product
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Semisimple
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Products of semisimple affine groups

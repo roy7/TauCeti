@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Parabolic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Parabolic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Star
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Integrable
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data.AdelicChar
@@ -13,6 +13,10 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Multiplier.Lev
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Haar.Prod
 import TauCeti.NumberTheory.NumberField.Global.Ideles.CM
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Galois.Invariance
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ParabolicAction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.Vacuum
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Levi formula for the zero term and the slices

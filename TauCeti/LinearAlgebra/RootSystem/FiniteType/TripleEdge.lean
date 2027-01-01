@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
-public import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
 
 /-!
 # The triple-edge case of the finite-type classification

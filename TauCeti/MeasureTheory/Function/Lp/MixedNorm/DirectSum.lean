@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Interchange
-public import TauCeti.Analysis.Normed.Lp.PiLp.LpEquiv
+import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Interchange
+import TauCeti.Analysis.Normed.Lp.PiLp.LpEquiv
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.LpSeminorm.Count
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import Mathlib.Analysis.Normed.Lp.lpSpace
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.Analysis.Normed.Lp.PiLp
 
 /-!
 # Finite random-sum bounds in direct sums

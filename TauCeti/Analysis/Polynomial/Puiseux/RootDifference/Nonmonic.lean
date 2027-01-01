@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Basic
-public import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import TauCeti.Analysis.Polynomial.Puiseux.RootDifference.Basic
+import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Topology.Algebra.Module.PerfectSpace
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Laurent unit forms of nonmonic root differences

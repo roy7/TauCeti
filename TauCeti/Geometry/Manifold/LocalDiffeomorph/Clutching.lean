@@ -8,6 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Topology.VectorBundle.Complex.Clutching
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Clutching numbers of tangent bundles under local biholomorphisms

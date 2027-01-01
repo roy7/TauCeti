@@ -12,6 +12,8 @@ public import TauCeti.Geometry.Symplectic.Orientation
 import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.Geometry.Symplectic.Transport
 import TauCeti.LinearAlgebra.Complex.Orientation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Root planes, dimension and orientation of the coadjoint orbits of `U(n)`

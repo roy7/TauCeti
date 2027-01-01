@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.GaltonWatson.KestenStigum
+import TauCeti.Probability.GaltonWatson.KestenStigum
+public import TauCeti.Probability.GaltonWatson.Process
 
 /-!
 # Example: the Kesten–Stigum theorem for binary splitting

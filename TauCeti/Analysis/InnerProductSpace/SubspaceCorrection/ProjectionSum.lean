@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
-public import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Upper bounds for sums of energy projections

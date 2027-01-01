@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf
-public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Restrict
+import TauCeti.CategoryTheory.Sites.QuotientSheaf.Restrict
 
 /-!
 # Restricting the quotient sheaf of an equivalence relation of schemes

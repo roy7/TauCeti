@@ -8,6 +8,9 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
+public import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evaluation of differential forms is continuous in the form

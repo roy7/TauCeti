@@ -7,6 +7,8 @@ module
 
 public import Mathlib.RingTheory.Etale.Kaehler
 import TauCeti.RingTheory.Ideal.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Injectivity of conormal maps through flat lifts

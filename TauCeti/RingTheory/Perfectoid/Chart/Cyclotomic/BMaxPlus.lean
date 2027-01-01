@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.Chart.BMaxPlus
-public import TauCeti.RingTheory.Perfectoid.Chart.Cyclotomic.Invariance
+import TauCeti.RingTheory.Perfectoid.Chart.Cyclotomic.Invariance
 
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
 import TauCeti.RingTheory.Perfectoid.Cyclotomic.Specialization.Kernel
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Endomorphisms fixing a chart move `S_B` by multiples of `z φ⁻¹(μ)`

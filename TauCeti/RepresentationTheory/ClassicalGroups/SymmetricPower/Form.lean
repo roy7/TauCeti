@@ -12,6 +12,7 @@ public import Mathlib.Data.Nat.Choose.Multinomial
 import Mathlib.Algebra.MvPolynomial.Coeff
 import Mathlib.Algebra.MvPolynomial.Funext
 import TauCeti.RingTheory.MvPolynomial.Polarization
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # The invariant Hermitian form on forms of degree `d`

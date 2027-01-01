@@ -11,6 +11,13 @@ import TauCeti.Algebra.Category.GradedModuleCat.Coproducts.Basic
 import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 import TauCeti.Algebra.Category.ModuleCat.Telescope
 import TauCeti.Algebra.Category.ModuleCat.Tower.Basic
+import TauCeti.Algebra.Homology.Curved.Module.Right.Coproduct
+import TauCeti.Algebra.Homology.Curved.Module.Right.Product
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Sequential unions and limits of curved right modules

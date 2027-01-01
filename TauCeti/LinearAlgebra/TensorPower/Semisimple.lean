@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Semisimple
-public import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.LinearAlgebra.TensorPower.Basic
 import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 import TauCeti.LinearAlgebra.End.TensorProduct
 import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
 
 /-!
 # Semisimple endomorphisms of tensor powers

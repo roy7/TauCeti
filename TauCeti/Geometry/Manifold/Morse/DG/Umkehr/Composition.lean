@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftedConjugate
-public import TauCeti.AlgebraicTopology.DGLocalSystem.TwistedPullback
-public import TauCeti.CategoryTheory.Shift.Conjugate
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftedConjugate
+import TauCeti.AlgebraicTopology.DGLocalSystem.TwistedPullback
+import TauCeti.CategoryTheory.Shift.Conjugate
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.TotalSpace
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.DirectMap.Augmentation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The composition law of DG Morse cochain pullbacks and Umkehr maps

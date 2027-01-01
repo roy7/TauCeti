@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.ZpExtension
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Ramification
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Ramification
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.Basic
+public import Mathlib.NumberTheory.NumberField.InfinitePlace.Ramification
 
 /-!
 # Infinite places in a ℤₚ-extension

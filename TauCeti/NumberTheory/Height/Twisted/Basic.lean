@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.NumberTheory.NumberField.Global.Places.Height
+import TauCeti.NumberTheory.NumberField.Global.Places.Height
 
 import Mathlib.Algebra.BigOperators.Balance
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.NumberTheory.Height.NumberField
+public import TauCeti.NumberTheory.NumberField.Global.Places.Basic
 
 /-!
 # Twisted heights

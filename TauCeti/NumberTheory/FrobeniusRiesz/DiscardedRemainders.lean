@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz
-public import TauCeti.NumberTheory.FrobeniusRiesz.TwistFamily
+import TauCeti.NumberTheory.FrobeniusRiesz.TwistFamily
 import TauCeti.Algebra.Order.BigOperators.Sum.Union
 import TauCeti.NumberTheory.MulChar.Lemmas
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.LegendreTwist
+public import TauCeti.NumberTheory.DirichletCharacter.Primitive.CyclicFamily.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Discarded characters in a cyclic Frobenius average

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Field
+import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Field
 public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Diagonalization
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Quadric
+public import TauCeti.LinearAlgebra.Matrix.IsometryMatrices.Basic
 
 /-!
 # Orders of finite orthogonal groups

@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Toric.Algebraic.FaceLocalization
 public import TauCeti.Geometry.Toric.Analytic.Character.Action
-public import TauCeti.Geometry.Toric.Analytic.Character.Basic
+import TauCeti.Geometry.Toric.Analytic.Character.Basic
 public import TauCeti.Geometry.Toric.Analytic.Cone.Manifold
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import Mathlib.Geometry.Manifold.Algebra.Structures
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Face
 
 /-!
 # Face localizations of affine complex points

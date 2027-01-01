@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Parametrix
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Parametrix
 import Mathlib.Analysis.Convex.Basic
 import TauCeti.Analysis.Normed.Group.Bounded
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 
 /-!
 # The index of the weighted linearized Floer operator under changes of weight

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.Commutation.FullyBlocked
-public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Symmetry
-public import TauCeti.KnotTheory.Grid.Move.Components
+import TauCeti.KnotTheory.Grid.Homology.Commutation.FullyBlocked
+import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Symmetry
+import TauCeti.KnotTheory.Grid.Move.Components
 public import TauCeti.KnotTheory.Grid.Move.Unknot
 public import TauCeti.KnotTheory.Grid.Stabilization.NorthEast.Grading
-public import TauCeti.KnotTheory.Grid.Unknot.PoincareSeries
+import TauCeti.KnotTheory.Grid.Unknot.PoincareSeries
+import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Homology
+public import TauCeti.KnotTheory.Grid.Move.Stabilization
+public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
+public import TauCeti.Algebra.Bigraded.Stabilization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Grid-move invariance of fully blocked grid homology up to stabilization

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Fibers.Finite
+import TauCeti.AlgebraicGeometry.Fibers.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+public import Mathlib.AlgebraicGeometry.Fiber
 
 /-!
 # Finiteness on the closed fibre

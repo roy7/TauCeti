@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ZariskiDescent
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Excision
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.ZariskiDescent
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.Basic
 public import TauCeti.CategoryTheory.Preadditive.Endomorphism
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff.ClosedClass
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.UliftCoeff
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # Raised Hodge classes

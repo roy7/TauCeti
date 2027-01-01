@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.DiscreteMoments
+import TauCeti.Analysis.SpecialFunctions.Exp.DiscreteMoments
 import Mathlib.Algebra.Order.Field.GeomSum
 import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Tails of exponentially weighted series

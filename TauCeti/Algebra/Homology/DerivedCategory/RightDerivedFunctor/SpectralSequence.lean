@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Homology
-public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.TStructure
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.TStructure
 public import TauCeti.Algebra.Homology.DerivedCategory.SpectralObject
-public import TauCeti.Algebra.Homology.SpectralObject.Edge
+import TauCeti.Algebra.Homology.SpectralObject.Edge
 public import TauCeti.Algebra.Homology.SpectralObject.StrongConvergence
 
 /-!

@@ -7,14 +7,16 @@ module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import Mathlib.RingTheory.Unramified.LocalRing
-public import TauCeti.RingTheory.KrullDimension.Fiber
-public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Flat
-public import TauCeti.RingTheory.RegularLocalRing.Descent
+import TauCeti.RingTheory.KrullDimension.Fiber
+import TauCeti.RingTheory.LocalRing.MaximalIdeal.Flat
+import TauCeti.RingTheory.RegularLocalRing.Descent
 
 import Mathlib.RingTheory.Flat.Localization
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Quotient
 import TauCeti.RingTheory.LocalRing.ResidueField.Fiber.Basic
 import TauCeti.RingTheory.RegularLocalRing.OfQuotient
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.Ideal.GoingDown
 
 /-!
 # Regularity along flat homomorphisms

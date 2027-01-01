@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.AppellHumbert.LatticeSigma
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Periodicity
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The product formula for the Weierstrass `σ` function

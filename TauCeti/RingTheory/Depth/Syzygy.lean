@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.Abelian
+import TauCeti.CategoryTheory.Exact.Abelian
 public import TauCeti.CategoryTheory.Exact.Resolution.ChainComplex
-public import TauCeti.RingTheory.Depth.Basic
+import TauCeti.RingTheory.Depth.Basic
+public import Mathlib.RingTheory.Depth.Basic
 
 /-!
 # Depth of syzygies

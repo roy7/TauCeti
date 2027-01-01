@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.RingTheory.FittingIdeal.BaseChange
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+import TauCeti.RingTheory.Grassmannian.Basic
 
 import TauCeti.RingTheory.FittingIdeal.Content
 import TauCeti.RingTheory.FittingIdeal.Projective.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RingTheory.FittingIdeal.Span
+public import Mathlib.RingTheory.Grassmannian
+import TauCeti.RingTheory.FittingIdeal.Generators
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Rank conditions on the Grassmannian

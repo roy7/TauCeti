@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Gauss
-public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Gauss
+import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.SecondFundamentalForm
 public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Examples.ProjectionSublevel
 import TauCeti.Analysis.InnerProductSpace.Gram.Pair
 import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Examples
 import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Isometry
 import TauCeti.LinearAlgebra.BilinearForm.Symmetric
+public import TauCeti.Geometry.Manifold.Riemannian.ClosedBall.Basic
+import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Sublevel
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import TauCeti.Analysis.InnerProductSpace.PiL2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Gauss equation for the sphere and the cylinder

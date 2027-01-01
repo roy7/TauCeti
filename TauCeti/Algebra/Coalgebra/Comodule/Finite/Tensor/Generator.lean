@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FiniteType
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Tensor.Generator
 import TauCeti.Algebra.Coalgebra.Subcoalgebra.Finite
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite generation and tensor generators

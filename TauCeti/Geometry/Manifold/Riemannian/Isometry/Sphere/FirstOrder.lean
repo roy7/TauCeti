@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Tangent.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
+public import TauCeti.Geometry.Sphere.LinearIsometry
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Extending first-order data on the round sphere

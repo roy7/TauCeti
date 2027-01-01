@@ -26,6 +26,9 @@ import TauCeti.NumberTheory.MulChar.Orthogonality
 import TauCeti.NumberTheory.MulChar.PolynomialPower
 import TauCeti.NumberTheory.MulChar.Real
 import TauCeti.RingTheory.Polynomial.Radical
+import TauCeti.RingTheory.Polynomial.PowerReduction
+import Mathlib.NumberTheory.MulChar.Duality
+import TauCeti.NumberTheory.MulChar.Basic
 
 /-!
 # Weil's bound for multiplicative character sums

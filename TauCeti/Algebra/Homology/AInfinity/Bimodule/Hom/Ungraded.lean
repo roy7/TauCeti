@@ -13,6 +13,9 @@ import Mathlib.Tactic.LinearCombination
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Algebra.Homology.AInfinity.Module.Right.Block
 import TauCeti.LinearAlgebra.Multilinear.Comp.Split
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Morphisms of ungraded `A∞` bimodules

@@ -19,6 +19,11 @@ import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Tactic.NormNum.RealSqrt
+import TauCeti.Analysis.SpecialFunctions.Complex.PolarCoord
+import Mathlib.Analysis.SpecialFunctions.Sqrt
+import Mathlib.MeasureTheory.Group.Integral
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 /-!
 # The core of the pair of pants as a cylinder from its input circles to its output circle

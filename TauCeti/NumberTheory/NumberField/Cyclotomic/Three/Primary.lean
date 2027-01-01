@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Quadratic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
 import Mathlib.NumberTheory.NumberField.Cyclotomic.PID
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.IntCast
 import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.RingTheory.Norm.Congruence
 import TauCeti.RingTheory.RootsOfUnity.CyclotomicUnits
+public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 
 /-!
 # Primary elements of the Eisenstein integers

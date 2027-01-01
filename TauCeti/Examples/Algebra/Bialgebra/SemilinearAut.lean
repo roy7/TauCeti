@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.BaseChange
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
 public import TauCeti.Algebra.Bialgebra.SemilinearAut
 import TauCeti.Algebra.Polynomial.Laurent.Basic
 

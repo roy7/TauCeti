@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.BaseChange
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Sign
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Graph
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Signs of the legs of a global shtuka and the degree balance

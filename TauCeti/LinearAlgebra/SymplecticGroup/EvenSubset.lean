@@ -17,6 +17,7 @@ import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.ReduceModChar
 import TauCeti.LinearAlgebra.SymplecticGroup.Card
+import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!
 # The even-subset representation `S₆ ≃* Sp₄(𝔽₂)`

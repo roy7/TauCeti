@@ -18,6 +18,8 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.ExtremalVector
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Integrable
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.TensorProduct
+import TauCeti.GroupTheory.Coxeter.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The quantum Verma identities of types `B₂` and `G₂`

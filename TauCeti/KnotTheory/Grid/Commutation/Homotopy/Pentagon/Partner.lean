@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.SameSideRecut
+import TauCeti.KnotTheory.Grid.Commutation.Homotopy.SameSideRecut
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
 import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Geometry
+public import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Decomposition
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Unpaired hexagon composites are pentagon partners

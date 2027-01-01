@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Galois.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny
+import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisDescent
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
 -- Proof-only: the function-field criterion for descending an isogeny.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Descent
 -- Proof-only: base change preserves the degree.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Galois descent of Vélu's quotient curve and isogeny

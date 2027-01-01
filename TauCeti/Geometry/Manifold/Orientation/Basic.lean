@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Orientation.Lift
 public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Orientations of manifolds with corners

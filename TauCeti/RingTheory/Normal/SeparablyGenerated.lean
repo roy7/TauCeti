@@ -14,6 +14,9 @@ import TauCeti.RingTheory.AlgebraicIndependent.BaseChange
 import TauCeti.RingTheory.Etale.Normal
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.MvPolynomial.IntegrallyClosed
+import TauCeti.RingTheory.Etale.Field
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality under a finitely generated separable extension of the ground field

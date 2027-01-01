@@ -13,6 +13,7 @@ import TauCeti.Probability.Process.HittingTime
 import TauCeti.Probability.Process.HittingTime.Countable
 import TauCeti.Probability.Process.HittingTime.Sampled
 import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.Stopping
 
 /-!
 # Countable-range level localizers on raw filtrations

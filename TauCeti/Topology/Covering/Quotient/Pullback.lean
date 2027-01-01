@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Covering.Quotient
-public import TauCeti.Topology.Covering.Pullback
+import TauCeti.Topology.Covering.Pullback
+import TauCeti.Topology.Constructions.Basic
 
 /-!
 # Base change of quotient covering maps

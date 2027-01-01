@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Eigenrow
+import TauCeti.RepresentationTheory.CharacterTable.Eigenrow
+public import TauCeti.RepresentationTheory.CharacterTable.ClassSum.StructureConstants
+public import TauCeti.RepresentationTheory.CharacterTable.Table
 
 /-!
 # The Frobenius formula for product-one triples

@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.LKJ.CoordinateIntegral
+import TauCeti.Probability.Distributions.LKJ.CoordinateIntegral
 public import Mathlib.Probability.HasLaw
 import Mathlib.Algebra.Order.Star.Real
+public import TauCeti.Probability.Distributions.LKJ.Normalizer
+public import TauCeti.MeasureTheory.Measure.SymmetricMatrix.Correlation
+import TauCeti.Analysis.Matrix.PosDef.Measurable
 
 /-!
 # The LKJ correlation-matrix family

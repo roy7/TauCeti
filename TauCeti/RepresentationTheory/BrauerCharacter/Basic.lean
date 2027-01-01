@@ -9,15 +9,16 @@ public import Mathlib.LinearAlgebra.Charpoly.BaseChange
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 public import TauCeti.RepresentationTheory.BaseChange
-public import TauCeti.RepresentationTheory.Charpoly
-public import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
+import TauCeti.RepresentationTheory.Charpoly
+import TauCeti.RepresentationTheory.CharacterTable.ClassFunction.Basic
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Split
+import TauCeti.LinearAlgebra.Eigenspace.Split
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.RepresentationTheory.LinHom.Basic
 import TauCeti.RingTheory.Polynomial.Roots
+public import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Brauer characters

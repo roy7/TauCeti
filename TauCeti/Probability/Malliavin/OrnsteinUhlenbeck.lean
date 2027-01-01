@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Malliavin.Decomposition
+import TauCeti.Probability.Malliavin.Decomposition
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
+public import TauCeti.Probability.Malliavin.Chaos.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Ornstein–Uhlenbeck semigroup on Wiener space and its generator

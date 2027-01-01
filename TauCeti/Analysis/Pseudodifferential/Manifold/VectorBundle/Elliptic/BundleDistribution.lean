@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.ContMDiffSection
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.Solvability
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.WaveFrontSet.BundleDistribution
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.SquareChartPartition
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.ContMDiffSection
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.BesselPotential.BundleDistribution
+import TauCeti.Algebra.Module.LinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Elliptic equations in the space of all distributional sections

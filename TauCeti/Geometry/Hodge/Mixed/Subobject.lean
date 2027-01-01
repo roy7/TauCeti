@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Hodge.Mixed.Bigrading
 public import TauCeti.Geometry.Hodge.Mixed.Substructure
 public import TauCeti.Geometry.Hodge.SubquotientModel
 import TauCeti.LinearAlgebra.Submodule.Independent
+import TauCeti.Geometry.Hodge.Mixed.Decomposition
+import TauCeti.Order.CompactlyGenerated
 
 /-!
 # Mixed Hodge structures induced on rational subspaces

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.CharZero
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.HeckeSum.Basic
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Diamond
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Diamond
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
@@ -19,6 +19,8 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.Cusps
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.Hecke.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.Diamond
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Recurrence
+import Mathlib.RingTheory.Radical.NatInt
+import Mathlib.RingTheory.Coalgebra.CoassocSimps
 
 /-!
 # Hecke operators on arithmetic modular forms in characteristic zero

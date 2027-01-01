@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Tensor
+import TauCeti.Algebra.Module.Torsion.Tensor
 public import TauCeti.LinearAlgebra.TensorProduct.Quotient
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Reduction
 public import TauCeti.RepresentationTheory.TorsionBy
 -- Non-public: `DistribMulActionHom.toIntertwiningMap` is used only in proofs.
 import TauCeti.RepresentationTheory.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reduction classes and the lattice defect of a `G`-module

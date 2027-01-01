@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
-public import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
-public import TauCeti.RepresentationTheory.ClassicalGroups.Volume
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+import TauCeti.RepresentationTheory.ClassicalGroups.Volume
+public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
+public import TauCeti.RepresentationTheory.ExteriorPower
+public import Mathlib.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.LinearAlgebra.SesquilinearForm.IsometryGroup
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+public import TauCeti.LinearAlgebra.ExteriorPower.Basis
 
 /-!
 # The exterior-square action of the four-dimensional special linear group

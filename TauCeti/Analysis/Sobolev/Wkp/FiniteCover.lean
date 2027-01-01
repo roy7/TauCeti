@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Bilinear
-public import TauCeti.Analysis.Normed.Operator.Restrict
-public import TauCeti.Analysis.Normed.Operator.Compact.Pi
+import TauCeti.Analysis.Normed.Operator.Bilinear
+import TauCeti.Analysis.Normed.Operator.Restrict
+import TauCeti.Analysis.Normed.Operator.Compact.Pi
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
 import TauCeti.Analysis.Sobolev.Wkp.Gluing
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev spaces as compatible families over a finite open cover

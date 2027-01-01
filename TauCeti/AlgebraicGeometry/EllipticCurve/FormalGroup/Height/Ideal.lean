@@ -7,15 +7,24 @@ module
 
 public import Mathlib.RingTheory.Regular.RegularSequence
 public import Mathlib.RingTheory.RingHom.Flat
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalGroup
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.FormalGroup
+import TauCeti.AlgebraicGeometry.EllipticCurve.Universal
 public import TauCeti.RingTheory.FormalGroup.Height.Ideal
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.Regular.Flat
 import Mathlib.Tactic.Algebraize
 import TauCeti.RingTheory.Regular.PrimePair
 import TauCeti.RingTheory.Regular.RegularSequence
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Multiplicative
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The Hasse invariant as Landweber's `v₁` for Weierstrass formal groups

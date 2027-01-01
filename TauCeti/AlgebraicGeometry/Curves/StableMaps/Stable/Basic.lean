@@ -8,6 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Stable
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Category
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Contracted.Vertex
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Stable maps

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
-public import TauCeti.GroupTheory.Perm.AlternatingCharacter
-public import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.GroupTheory.Perm.AlternatingCharacter
+import TauCeti.GroupTheory.Perm.FinThree.Basic
+import TauCeti.GroupTheory.FiniteAbelian.Duality
 
 /-!
 # The linear characters of the symmetric group on three points

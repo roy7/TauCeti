@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.ProjectiveCone
-public import TauCeti.RingTheory.Etale.OverPolynomial
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
-public import TauCeti.RingTheory.Etale.Locus
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.ProjectiveCone
+import TauCeti.RingTheory.Etale.OverPolynomial
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
+import TauCeti.RingTheory.Etale.Locus
 public import TauCeti.RingTheory.NoetherNormalization.Cone.Projection
-public import TauCeti.RingTheory.Ideal.Span.Basic
+import TauCeti.RingTheory.Ideal.Span.Basic
 public import Mathlib.FieldTheory.IntermediateField.Basic
 public import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.RingTheory.RingHom.Etale
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.ProjectiveSpaceAtlas
+import Mathlib.RingTheory.TotallySplit
 
 /-!
 # An étale projection of a generic chart

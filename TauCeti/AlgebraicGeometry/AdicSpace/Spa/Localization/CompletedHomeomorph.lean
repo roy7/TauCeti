@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Completion.Homeomorph
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Homeomorph
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Homeomorph
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The adic spectrum of `A⟨T/s⟩` is the rational subset

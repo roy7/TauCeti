@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup.ULift
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
 public import TauCeti.Geometry.Symplectic.Manifold.Orientation
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical class of a closed almost complex four-manifold

@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Free.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Integral
-public import TauCeti.Algebra.HopfAlgebra.Integral.Sweedler
+import TauCeti.Algebra.HopfAlgebra.Integral.Sweedler
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Decomposition
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maschke's theorem for relative Hopf modules

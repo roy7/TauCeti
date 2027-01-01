@@ -11,6 +11,9 @@ public import Mathlib.RingTheory.Valuation.ValuationRing
 import TauCeti.RingTheory.Flat.TorsionFree
 import TauCeti.RingTheory.Ideal.TensorProduct
 import TauCeti.RingTheory.Valuation.IdempotentMaximalIdeal
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Torsion-freeness of `𝔪 ⊗ S` for valuation domains

@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+public import Mathlib.GroupTheory.Coxeter.Length
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Square-zero braid generators

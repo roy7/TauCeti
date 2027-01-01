@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.IntUnitsPower
-public import TauCeti.Algebra.DirectSum.HomogeneousExtend
+import TauCeti.Algebra.DirectSum.HomogeneousExtend
 public import TauCeti.LinearAlgebra.PerfectPairing.TrilinearProduct
+public import Mathlib.Algebra.DirectSum.Decomposition
 
 /-!
 # The product of a graded-symmetric trilinear form

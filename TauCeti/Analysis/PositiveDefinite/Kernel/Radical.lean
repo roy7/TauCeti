@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.PositiveDefinite.Kernel.Finsupp
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The kernel of a positive-definite kernel Gram form

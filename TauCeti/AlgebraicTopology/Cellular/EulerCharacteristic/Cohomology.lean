@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient.Field
+public import TauCeti.AlgebraicTopology.Cohomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Euler characteristic from singular cohomology

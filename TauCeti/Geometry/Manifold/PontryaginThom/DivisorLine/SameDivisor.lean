@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.PontryaginThom.DivisorLine
-public import TauCeti.Topology.VectorBundle.Associated.Circle.UniversalLine.Divisor
+import TauCeti.Topology.VectorBundle.Associated.Circle.UniversalLine.Divisor
+public import TauCeti.Topology.VectorBundle.Associated.Circle.UniversalLine
+public import TauCeti.Topology.VectorBundle.Section.Divisor
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sections with the divisor `Σ mᵢ Cᵢ` and the twisted universal line

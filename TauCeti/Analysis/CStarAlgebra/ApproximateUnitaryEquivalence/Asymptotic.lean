@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Multiplier
-public import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.CStarAlgebra.Hom
 public import Mathlib.Topology.Algebra.Star.Unitary
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnitaryEquivalence.Sequential
 
 /-!
 # Asymptotic unitary equivalence

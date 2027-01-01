@@ -10,6 +10,8 @@ public import TauCeti.Analysis.Optimization.InteriorPoint.SelfConcordant.Barrier
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Optimization.InteriorPoint.SelfConcordant.Affine
 import TauCeti.Analysis.Optimization.InteriorPoint.SelfConcordant.Sum
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Calculus of self-concordant barriers

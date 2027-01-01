@@ -12,6 +12,7 @@ import TauCeti.Analysis.MeanInequalities.Pow
 import TauCeti.Analysis.PositiveDefinite.Kernel.GaussianEnergy
 import TauCeti.Analysis.SpecialFunctions.Integrals.ExpPower
 import TauCeti.Probability.Distributions.Gaussian.Density
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Powers of distances are conditionally strictly negative definite on measures

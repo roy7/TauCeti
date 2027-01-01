@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Martingale.OnCover
-public import TauCeti.Probability.IdentDistrib.Exchangeable
+import TauCeti.Probability.IdentDistrib.Exchangeable
 import TauCeti.Probability.Process.Filtration.Interleave
+public import TauCeti.Probability.IdentDistrib.Conditional
 
 /-!
 # Interleaving conditionally exchangeable martingale increments

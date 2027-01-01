@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Polynomial.FactorDegrees
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Factorization
 import TauCeti.NumberTheory.NumberField.Index.Exponent
+import TauCeti.NumberTheory.NumberField.Index.Discriminant
 
 /-!
 # Prime counts and residue degrees by Kummer–Dedekind

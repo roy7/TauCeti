@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 
 /-!
 # The module of invariant differentials of a group scheme

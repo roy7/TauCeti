@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.Signature
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.LightCone
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The light cone of an integral lattice of positive index one

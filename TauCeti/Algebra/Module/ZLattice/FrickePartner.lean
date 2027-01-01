@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Content
 public import TauCeti.Algebra.Module.ZLattice.Level
+import TauCeti.Algebra.Module.ZLattice.Scaling
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Fricke partner of an even lattice

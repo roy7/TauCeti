@@ -13,8 +13,8 @@ public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 public import Mathlib.Topology.Instances.ZMod
 public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
-public import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
 public import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.FieldTheory.Galois.Basic
@@ -23,6 +23,8 @@ import TauCeti.NumberTheory.Cyclotomic.ModularCharacter
 import TauCeti.NumberTheory.Cyclotomic.Surjectivity
 import TauCeti.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
+import TauCeti.NumberTheory.Cyclotomic.Adjoin
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The cyclotomic character of an absolute Galois group

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
-public import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
-public import TauCeti.FieldTheory.FunctionField.Elliptic.NormalForm
+import TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
+import TauCeti.FieldTheory.FunctionField.Elliptic.NormalForm
+public import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonsingularity of the Weierstrass equation of a genus-one function field

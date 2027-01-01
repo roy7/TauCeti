@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.KZero
+import TauCeti.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix.KZero
 public import TauCeti.Examples.Analysis.CStarAlgebra.FiniteDimensional.MultiplicityMatrix
+public import TauCeti.Analysis.CStarAlgebra.FiniteDimensional.KZero
 
 /-!
 # Examples: `K₀` of matrix algebras in minimal-projection coordinates

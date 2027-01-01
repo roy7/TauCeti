@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Evaluation
-public import TauCeti.LinearAlgebra.End.Preserving
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Evaluation
+import TauCeti.LinearAlgebra.End.Preserving
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.BaseChange
 
 /-!
 # Stabilizers in the tensor automorphism group

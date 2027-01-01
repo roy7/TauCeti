@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.Matrix.RaisesDegree
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 import TauCeti.LinearAlgebra.Matrix.HermiteNormalForm.Valuation.Pair
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Triangular decomposition of matrices over the finite adeles

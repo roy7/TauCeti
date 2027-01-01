@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalTriviality
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
-public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.LocalTriviality
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocalIsomorphism
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Closed
+import TauCeti.CategoryTheory.Monoidal.Closed.Functor
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
+public import Mathlib.Algebra.Category.Grp.Abelian
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Duals of invertible sheaves

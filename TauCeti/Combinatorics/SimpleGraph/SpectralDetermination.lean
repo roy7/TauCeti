@@ -19,6 +19,7 @@ import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Cycle
 import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Complement
+public import TauCeti.Combinatorics.SimpleGraph.Sum
 
 /-!
 # Spectral determination and spectral recognition

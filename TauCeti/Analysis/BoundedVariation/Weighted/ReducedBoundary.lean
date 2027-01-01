@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
-public import TauCeti.Analysis.BoundedVariation.DeGiorgi
-public import TauCeti.Analysis.BoundedVariation.EssentialBoundary
+import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
+import TauCeti.Analysis.BoundedVariation.EssentialBoundary
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # The weighted perimeter as a weighted Hausdorff measure of the boundary

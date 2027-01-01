@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Optimization.Hopfield.Energy
-public import TauCeti.Combinatorics.Optimization.QuadraticBinary.Overlap
+import TauCeti.Combinatorics.Optimization.QuadraticBinary.Overlap
 import Mathlib.Data.Finset.CastCard
+public import Mathlib.InformationTheory.Hamming
 
 /-!
 # Hebbian weights and the alignment margin

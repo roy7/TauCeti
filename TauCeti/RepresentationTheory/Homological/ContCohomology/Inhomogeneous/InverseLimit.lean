@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inhomogeneous.Map
-public import TauCeti.RepresentationTheory.Continuous.TopRep.Limits
+import TauCeti.RepresentationTheory.Continuous.TopRep.Limits
 public import Mathlib.Algebra.Homology.HomologicalComplexLimits
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous inhomogeneous cochains into a limit

@@ -12,6 +12,7 @@ import TauCeti.RingTheory.Valuation.AlgebraicExtension
 import TauCeti.RingTheory.Valuation.Ramification.Prolongations
 import TauCeti.RingTheory.Valuation.Ramification.ValuationBasis
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.RingTheory.Valuation.Ramification.FundamentalInequality
 
 /-!
 # Valuation rings defectless in a finite extension

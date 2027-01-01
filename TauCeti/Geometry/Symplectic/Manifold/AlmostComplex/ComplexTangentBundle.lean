@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
 public import TauCeti.Topology.VectorBundle.Complex.Structure
-public import TauCeti.Topology.VectorBundle.Contractible
-public import TauCeti.Topology.VectorBundle.Pullback.Hom
+import TauCeti.Topology.VectorBundle.Contractible
+import TauCeti.Topology.VectorBundle.Pullback.Hom
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.Topology.VectorBundle.Pullback
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Topology.Homotopy.Contractible
 
 /-!
 # The tangent bundle of an almost complex manifold as a complex vector bundle

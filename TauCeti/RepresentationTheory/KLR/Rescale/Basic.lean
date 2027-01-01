@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Presentation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rescaling the generators of a quiver Hecke algebra

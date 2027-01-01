@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.FiniteOverCenter
-public import TauCeti.RingTheory.Ideal.Quotient.Finite
+import TauCeti.Algebra.Lie.UniversalEnveloping.FiniteOverCenter
+import TauCeti.RingTheory.Ideal.Quotient.Finite
 import TauCeti.Algebra.Lie.UniversalEnveloping.CentralAugmentation
 import TauCeti.RingTheory.Ideal.Extended
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Finite
+public import TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Finite-dimensional quotients of an enveloping algebra in prime characteristic

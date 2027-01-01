@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Convexity
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Convexity
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Pair
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Tangential
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Energy
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Comparison estimates for Jacobi fields

@@ -8,10 +8,11 @@ module
 public import Mathlib.Probability.Distributions.Exponential
 public import Mathlib.Probability.Independence.Basic
 public import Mathlib.Topology.Algebra.Monoid.FunOnFinite
-public import TauCeti.MeasureTheory.Measure.PiWithDensity
-public import TauCeti.Probability.Distributions.Gamma.Basic
-public import TauCeti.Probability.Distributions.Gamma.Sum
+import TauCeti.MeasureTheory.Measure.PiWithDensity
+import TauCeti.Probability.Distributions.Gamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Sum
 import TauCeti.Probability.Distributions.Gamma.PDF
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # Finite products of Gamma distributions

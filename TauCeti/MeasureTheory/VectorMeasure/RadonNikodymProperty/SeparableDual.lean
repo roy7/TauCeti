@@ -11,6 +11,8 @@ import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import TauCeti.Analysis.Normed.Module.Dual.Separable
 import TauCeti.MeasureTheory.Function.AEAdditiveFamily
 import TauCeti.MeasureTheory.MeasurableSpace.DualTests
+import TauCeti.MeasureTheory.VectorMeasure.Decomposition.RadonNikodym
+import TauCeti.MeasureTheory.VectorMeasure.Operations
 
 /-!
 # Separable dual spaces have the Radon–Nikodým property

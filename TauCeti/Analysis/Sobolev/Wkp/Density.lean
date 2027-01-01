@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Wkp.Classical
-public import TauCeti.Analysis.Sobolev.Wkp.SmoothDensity
+import TauCeti.Analysis.Sobolev.Wkp.Classical
+import TauCeti.Analysis.Sobolev.Wkp.SmoothDensity
 public import TauCeti.Analysis.Sobolev.Wkp.Zero
 import TauCeti.Analysis.Calculus.IteratedGradient.Multilinear
 import TauCeti.Analysis.Sobolev.SmoothCutoff

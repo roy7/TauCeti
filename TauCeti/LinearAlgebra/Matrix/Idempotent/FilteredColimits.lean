@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.Ring.FilteredColimits
+import TauCeti.Algebra.Category.Ring.FilteredColimits
 public import TauCeti.LinearAlgebra.Matrix.Idempotent.Monoid
+public import Mathlib.Algebra.Category.Ring.Basic
+public import Mathlib.CategoryTheory.Filtered.Basic
 
 /-!
 # Idempotent matrices over filtered colimits

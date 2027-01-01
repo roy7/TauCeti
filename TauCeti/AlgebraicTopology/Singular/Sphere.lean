@@ -7,24 +7,27 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Reduced
 public import TauCeti.AlgebraicTopology.Sphere.Equator
-public import TauCeti.AlgebraicTopology.Sphere.Puncture
-public import TauCeti.AlgebraicTopology.Sphere.Zero
+import TauCeti.AlgebraicTopology.Sphere.Puncture
+import TauCeti.AlgebraicTopology.Sphere.Zero
 public import TauCeti.Analysis.Normed.Group.BallSphere
 public import Mathlib.Analysis.InnerProductSpace.Orientation
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.AlgebraicTopology.Disk
+import TauCeti.AlgebraicTopology.Disk
 public import TauCeti.AlgebraicTopology.Disk.LinearIsometry
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
 public import TauCeti.Analysis.InnerProductSpace.OrthogonalLast
 public import TauCeti.Geometry.Sphere.LinearIsometry
-public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Extension
 import TauCeti.Analysis.Normed.Operator.LinearIsometryEquiv.Determinant
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
+import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # The homology of spheres

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.LinearAlgebra.Matrix.Module.Submodule
+import TauCeti.LinearAlgebra.Matrix.Module.Submodule
 public import TauCeti.LinearAlgebra.LinearIndependent.Matrix
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import TauCeti.NumberTheory.ModularForms.Derivative.ValueSpan
 public import TauCeti.NumberTheory.ModularForms.Derivative.Wronskian
+import TauCeti.LinearAlgebra.Matrix.Module
 
 /-!
 # The representation on a slash-stable span

@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Star.CuntzFamily
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.AlgebraicK1
+import TauCeti.Algebra.Algebra.Unitization.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `K₁` of orthogonal sums and corners of star homomorphisms

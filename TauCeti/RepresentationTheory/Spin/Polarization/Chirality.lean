@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Chirality
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Complex
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Complex
 public import TauCeti.RepresentationTheory.Spin.HalfSpin.Basic
 public import TauCeti.RepresentationTheory.Spin.Polarization.Fock.Basic
 -- Private: the involution eigenspaces, orthonormal-basis orthogonality, the parity of the

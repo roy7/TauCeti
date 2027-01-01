@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Haar.Mihlin
-public import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Line
+import TauCeti.Analysis.Fourier.Haar.Mihlin
+import TauCeti.Analysis.Fourier.Multiplier.Mihlin.Line
+public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import TauCeti.Analysis.Fourier.Haar.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Removing Haar factors from localized line Mihlin symbols

@@ -8,9 +8,10 @@ module
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
-public import TauCeti.Geometry.Manifold.Projectivization.MFDeriv
+import TauCeti.Geometry.Manifold.Projectivization.MFDeriv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
 
 /-!
 # The smooth antipodal cover of real projective space

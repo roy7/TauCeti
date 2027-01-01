@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Presentation
-public import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.RingTheory.Huber.RingOfDefinition
 
 /-!
 # The trivial presentation: `A⟨T/1⟩` is the completion of `A`

@@ -9,9 +9,12 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Bianchi
 import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Leibniz
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Nondegenerate
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Atiyah–Bott moment map of the trivial bundle with a nonabelian structure group

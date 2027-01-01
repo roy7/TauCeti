@@ -12,6 +12,7 @@ import TauCeti.Probability.Independence.CondExp
 import TauCeti.MeasureTheory.Function.ConditionalExpectation.MeasurePreserving
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
 import Mathlib.Probability.Independence.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # Symmetrizing the initial value of a martingale

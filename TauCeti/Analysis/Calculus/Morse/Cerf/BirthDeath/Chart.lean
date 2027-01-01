@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Cerf.NormalForm
-public import TauCeti.Analysis.Calculus.Morse.Cerf.Splitting
+import TauCeti.Analysis.Calculus.Morse.Cerf.NormalForm
+import TauCeti.Analysis.Calculus.Morse.Cerf.Splitting
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
 import TauCeti.LinearAlgebra.Unimodular
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.Analysis.Calculus.Morse.BirthDeath
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.Topology.OpenPartialHomeomorph.Constructions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Cerf's normal form chart at a birth–death point

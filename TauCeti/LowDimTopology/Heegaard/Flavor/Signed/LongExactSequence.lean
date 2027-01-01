@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Flavor.LongExactSequence
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Signed.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The integral long exact sequences relating `HF̂`, `HF⁻`, `HF^∞` and `HF⁺`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.AbsolutelySumming.Basic
-public import TauCeti.Analysis.Normed.Module.WeakDual.Basic
+import TauCeti.Analysis.Normed.Module.WeakDual.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.Analysis.LocallyConvex.Separation

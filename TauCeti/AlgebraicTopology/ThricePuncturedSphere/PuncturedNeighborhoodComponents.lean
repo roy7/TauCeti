@@ -8,8 +8,8 @@ module
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.InfinityGenerator
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.MonodromyTriple
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.ZeroOneGenerators
-public import TauCeti.Topology.Homotopy.Monodromy.BasepointChange
-public import TauCeti.Topology.Homotopy.Monodromy.PreimageComponents
+import TauCeti.Topology.Homotopy.Monodromy.BasepointChange
+import TauCeti.Topology.Homotopy.Monodromy.PreimageComponents
 
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.Topology.IsLocalHomeomorph.Basic

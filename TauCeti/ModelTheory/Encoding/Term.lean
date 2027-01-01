@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.ModelTheory.Encoding
-public import TauCeti.Computability.Partrec.List
-public import TauCeti.Logic.Equiv.List
+import TauCeti.Computability.Partrec.List
+import TauCeti.Logic.Equiv.List
 public import TauCeti.ModelTheory.Encoding.Symbols
-public import TauCeti.ModelTheory.Term.Substitution
+import TauCeti.ModelTheory.Term.Substitution
+public import Mathlib.Computability.Partrec
 
 /-!
 # Mathlib's encoding of first-order terms is primitive recursive

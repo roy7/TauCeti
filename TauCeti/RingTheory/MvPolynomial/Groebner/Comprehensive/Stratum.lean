@@ -7,12 +7,15 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Comprehensive.System
-public import TauCeti.RingTheory.MvPolynomial.Groebner.Fiber
+import TauCeti.RingTheory.MvPolynomial.Groebner.Fiber
 import Mathlib.Data.Finsupp.PWO
 import Mathlib.RingTheory.MvPolynomial.Localization
 import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.MvPolynomial.Groebner.ReducedNormalForm
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.MvPolynomial.Quotient.Fiber.BasicCondition
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
+import TauCeti.RingTheory.MvPolynomial.RestrictSupport
 
 /-!
 # The stratification of the parameters by leading exponents

@@ -11,6 +11,7 @@ public import Mathlib.Topology.Homotopy.Equiv
 public import TauCeti.AlgebraicTopology.AlexanderSpanier.Relative
 import TauCeti.Data.Fin.SuccAbove
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Homotopy invariance of Alexander–Spanier cohomology

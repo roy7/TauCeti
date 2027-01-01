@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Center.Integral
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Center.Integral
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.Standard
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Torus.Weyl
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.RankOne
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Weyl-twisted Frobenius and non-based standard endomorphisms of Chevalley data

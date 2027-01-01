@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
 import Mathlib.Order.Interval.Set.Nat
 import TauCeti.Geometry.Manifold.Immersion.Differential
+import TauCeti.Geometry.Diffeomorphism.Action
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 
 /-!
 # Closed orbits of the suspension flow and their orbit tori

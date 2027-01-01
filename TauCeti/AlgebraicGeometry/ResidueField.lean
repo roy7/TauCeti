@@ -10,7 +10,7 @@ public import Mathlib.AlgebraicGeometry.QuasiAffine
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.FieldTheory.IsSepClosed
-public import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.ResidueDegree
 import Mathlib.RingTheory.RingHom.EssFiniteType
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.FieldTheory.IsSepClosed

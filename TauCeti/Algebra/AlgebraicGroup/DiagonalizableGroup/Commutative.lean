@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.EssentialImage
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.EssentialImage
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Semisimple
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
 import TauCeti.Algebra.Coalgebra.Cocommutative
 import TauCeti.Algebra.Coalgebra.Comodule.Weight.Decomposition
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Commutative groups of semisimple elements are diagonalizable

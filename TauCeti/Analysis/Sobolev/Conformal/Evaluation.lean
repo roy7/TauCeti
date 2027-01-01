@@ -17,6 +17,7 @@ import TauCeti.Analysis.Sobolev.Morrey.Basic
 import TauCeti.Geometry.Manifold.PartitionOfUnity.LocallyConstant
 import TauCeti.LinearAlgebra.Prod.Ker
 import TauCeti.LinearAlgebra.Submodule.Quotient
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Evaluation at finitely many points on the conformal Sobolev space

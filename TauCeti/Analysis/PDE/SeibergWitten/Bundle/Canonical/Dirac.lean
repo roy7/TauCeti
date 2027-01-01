@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SmoothCanonicalSpinor
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.NegativeHalfSpinor
@@ -13,6 +13,12 @@ import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SpinCConnection
 import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Manifold
 import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Complex
 import TauCeti.Geometry.Manifold.VectorBundle.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Translate
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Taubes's identity and the projected Dirac equation on the canonical `Spinᶜ` structure

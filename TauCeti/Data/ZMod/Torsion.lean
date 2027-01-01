@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
-public import TauCeti.Data.ZMod.MulCastHom
+import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!

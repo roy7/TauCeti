@@ -9,7 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SectionProduct
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Exact
 public import TauCeti.Algebra.AlgebraicGroup.Product
 
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Basic
 /-!
 # An extension of affine groups with a regular section is a product of schemes
 

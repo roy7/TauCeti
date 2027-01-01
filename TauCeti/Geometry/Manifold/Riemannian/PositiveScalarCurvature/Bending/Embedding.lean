@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.Immersion.Differential
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.InnerProductSpace.Calculus
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The hypersurface swept out by a bending curve

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Primary.Decomposition
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Primary.Decomposition
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
 public import TauCeti.NumberTheory.IntegralLattice.Genus
 public import TauCeti.NumberTheory.IntegralLattice.Localization.Discriminant.Basic
 import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
 import TauCeti.NumberTheory.IntegralLattice.Localization.Ideals
 import TauCeti.NumberTheory.Padics.RatCast
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Discriminant forms are local, and invariants of the genus

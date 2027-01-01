@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LevyProcesses.CharFun
+import TauCeti.Probability.LevyProcesses.CharFun
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
+public import TauCeti.Probability.LevyProcesses.Basic
 
 /-!
 # Uniqueness in law of Lévy processes

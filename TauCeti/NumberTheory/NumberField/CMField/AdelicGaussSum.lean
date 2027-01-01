@@ -22,6 +22,12 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.Topology.Algebra.Group.CharacterAnnihilator
+import TauCeti.Topology.Algebra.Star.SelfAdjoint
+import TauCeti.RingTheory.DedekindDomain.Countable
+import TauCeti.Algebra.Group.AddChar.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.MeasureTheory.Group.Arithmetic
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Adelic Gauss sums over integral finite adeles and ideal-zeta bounds

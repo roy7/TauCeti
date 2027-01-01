@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.ProjectionFormula
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Quasicoherent
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Pairing
 public import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Pullback
 import TauCeti.AlgebraicGeometry.Modules.Frame
@@ -14,6 +14,7 @@ import TauCeti.AlgebraicGeometry.Modules.Pullback.Frame
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Pushforward
 import TauCeti.CategoryTheory.Monoidal.Rigid.Contraction
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 
 /-!
 # Transposing a pairing on higher direct images

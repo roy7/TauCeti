@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
-public import TauCeti.QuantumGroups.QuantumInteger.Straightening
+import TauCeti.QuantumGroups.QuantumInteger.Straightening
 
 import TauCeti.Algebra.Algebra.SkewCommute
 import TauCeti.LinearAlgebra.Span.Unitriangular
 import TauCeti.LinearAlgebra.Span.UnitsSMul
+public import TauCeti.QuantumGroups.QuantumInteger.Factorial
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The two families of monomials of type `A₂`

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
 public import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 import Mathlib.Topology.Homotopy.Contractible
 import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.CategoryTheory.Linear.Int
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Kronecker map of singular cohomology

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.CoherentSigns
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Coherent sign systems through the basepoints

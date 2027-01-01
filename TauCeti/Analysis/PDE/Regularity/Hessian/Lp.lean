@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.FourierMultiplier
+import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.FourierMultiplier
 public import TauCeti.MeasureTheory.Integral.CalderonZygmund.Operator
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Hessian
@@ -14,6 +14,9 @@ import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+public import TauCeti.Analysis.Fourier.HessianMultiplier.Basic
+public import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 
 /-!
 # The Calderón–Zygmund estimate `‖D²u‖_p ≤ C ‖Δu‖_p`

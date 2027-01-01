@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Equivalence
 import Mathlib.SetTheory.Cardinal.Arithmetic
 import TauCeti.Data.Set.Countable

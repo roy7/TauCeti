@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Box
 public import TauCeti.RingTheory.MvPolynomial.WeightedIndex
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear conditions imposing prescribed weighted indices

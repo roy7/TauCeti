@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import Mathlib.Order.Monotone.Union
 import TauCeti.Geometry.Manifold.Lipschitz.Curve
 import TauCeti.Order.Interval.Set.Image
+import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 
 /-!
 # Changes of parameter for piecewise smooth curves

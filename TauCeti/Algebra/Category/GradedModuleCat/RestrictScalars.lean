@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Basic
-public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Restriction of scalars of graded modules

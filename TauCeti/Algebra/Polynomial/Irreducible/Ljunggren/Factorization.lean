@@ -12,6 +12,7 @@ import TauCeti.RingTheory.Polynomial.Primitive
 import TauCeti.Data.Nat.GCD
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.Algebra.Ring.Int.Units
+import TauCeti.Algebra.Polynomial.UnitTrinomial
 
 /-!
 # Ljunggren's exceptional factorization

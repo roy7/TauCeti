@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Eisenstein
-public import TauCeti.NumberTheory.LocalField.Different.Tower
-public import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
-public import TauCeti.NumberTheory.LocalField.Unramified.Factorization
+import TauCeti.NumberTheory.LocalField.Different.Eisenstein
+import TauCeti.NumberTheory.LocalField.Different.Tower
+import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
+import TauCeti.NumberTheory.LocalField.Unramified.Factorization
+public import TauCeti.NumberTheory.LocalField.Different.Basic
 
 /-!
 # The upper bound for the different exponent

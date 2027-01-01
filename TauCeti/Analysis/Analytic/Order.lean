@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Analytic.Order
 import TauCeti.Analysis.Analytic.Constructions
 public import Mathlib.Analysis.Calculus.Deriv.Mul
-public import TauCeti.Topology.Algebra.Module.LocalFactorization
+import TauCeti.Topology.Algebra.Module.LocalFactorization
 
 /-!
 # The analytic order of products, power maps and derivatives

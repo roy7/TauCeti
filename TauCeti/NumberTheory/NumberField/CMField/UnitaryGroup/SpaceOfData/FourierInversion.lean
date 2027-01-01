@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.EntireTheta
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.EntireTheta
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FourierInversion
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Denominator
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RealTheta
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaDictionary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Fourier inversion on the standard space of data

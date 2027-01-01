@@ -5,12 +5,16 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Uniform
-public import TauCeti.Probability.Distributions.LKJ.EntryVariance
-public import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
-public import TauCeti.Probability.Distributions.LKJ.PrincipalBlock
-public import TauCeti.Probability.Distributions.LKJ.Symmetry
+import TauCeti.Probability.Distributions.Beta.Uniform
+import TauCeti.Probability.Distributions.LKJ.EntryVariance
+import TauCeti.Probability.Distributions.LKJ.PartialCorrelation
+import TauCeti.Probability.Distributions.LKJ.PrincipalBlock
+import TauCeti.Probability.Distributions.LKJ.Symmetry
 public import Mathlib.Probability.Moments.Covariance
+public import TauCeti.Probability.Distributions.LKJ.Basic
+import TauCeti.Probability.Distributions.Beta.Reflection
+public import TauCeti.Probability.Distributions.Uniform.Basic
+import TauCeti.LinearAlgebra.Matrix.Congruence
 
 /-!
 # Entries of LKJ matrices

@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Trace.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Section
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction through the coinduced trace in degree two

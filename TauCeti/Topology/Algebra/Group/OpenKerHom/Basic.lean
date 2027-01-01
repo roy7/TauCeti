@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.LocallyFinite
-public import TauCeti.Topology.Algebra.Group.LocallyConstant
+import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Algebra.Group.Subgroup.Ker
+public import Mathlib.Topology.Algebra.Monoid.Defs
 
 /-!
 # Homomorphisms with open kernel

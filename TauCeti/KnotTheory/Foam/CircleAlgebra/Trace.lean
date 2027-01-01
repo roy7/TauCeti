@@ -6,7 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Basis
-public import TauCeti.LinearAlgebra.Basis.Grading
+import TauCeti.LinearAlgebra.Basis.Grading
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The top Schur coefficient and normalized circle trace

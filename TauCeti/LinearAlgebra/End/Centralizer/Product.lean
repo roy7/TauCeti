@@ -15,6 +15,7 @@ import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.Data.Multiset.Fintype
 import TauCeti.FieldTheory.Finite.Irreducible
 import TauCeti.RingTheory.AdjoinRoot.Card
+import TauCeti.Algebra.Order.BigOperators.Sum.Min
 
 /-!
 # Product formulas for primary centralizer orders

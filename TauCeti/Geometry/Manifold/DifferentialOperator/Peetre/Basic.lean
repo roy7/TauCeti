@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.BumpFunction
-public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 import TauCeti.Analysis.Calculus.LocalOperator
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 import TauCeti.Geometry.Manifold.ContMDiffMap.ExtChartAt
+public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Basic
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
 
 /-!
 # Peetre's theorem on manifolds

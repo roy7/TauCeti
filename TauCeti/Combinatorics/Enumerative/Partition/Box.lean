@@ -8,12 +8,15 @@ module
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 public import Mathlib.Data.Finsupp.Weight
 public import Mathlib.Data.Set.Card
-public import TauCeti.Combinatorics.Young.BoxLattice.RankGeneratingFunction
+import TauCeti.Combinatorics.Young.BoxLattice.RankGeneratingFunction
 
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.Data.Multiset.Filter
 import TauCeti.Combinatorics.Young.OfRowLens
 import TauCeti.Combinatorics.Young.Partitions
+public import TauCeti.Combinatorics.Young.BoxLattice.Basic
+public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
+public import Mathlib.Combinatorics.Enumerative.Partition.YoungDiagram
 
 /-!
 # Partitions in a box

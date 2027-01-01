@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
+import TauCeti.Analysis.Sobolev.Conformal
+import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Complex.RealChart
 import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
 import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
 
 /-!
 # The linearized Floer operator of a PSS plane on `W^{1,2}`

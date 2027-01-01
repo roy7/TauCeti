@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Caratheodory
+import TauCeti.Analysis.ODE.Caratheodory
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
@@ -15,6 +15,8 @@ import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousSubstitution.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Order.Interval.Set.ProjIcc
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # The propagator of a linear equation with an integrable coefficient

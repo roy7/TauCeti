@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # Charts pulled back along a local homeomorphism

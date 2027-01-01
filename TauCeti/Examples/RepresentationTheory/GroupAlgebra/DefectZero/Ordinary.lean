@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Basic
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Ordinary
-public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.DefectZero.Ordinary
+import TauCeti.RepresentationTheory.Symmetric.Standard
 import TauCeti.RepresentationTheory.Symmetric.Standard.Endomorphism
+public import TauCeti.RepresentationTheory.GroupAlgebra.DefectGroup.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The ordinary character of the defect-zero block of `S₃` at `p = 2`

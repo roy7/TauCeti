@@ -5,11 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Perfect
-public import TauCeti.Algebra.AlgebraicGroup.Derived.Character
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Derived.Perfect
+import TauCeti.Algebra.AlgebraicGroup.Derived.Character
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Special linear groups are scheme-theoretically perfect

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Exceptional
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Exceptional
 public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.FormCount
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Penultimate.KeyInequality
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Penultimate.Nonvanishing
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Penultimate.KeyInequality
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Penultimate.Nonvanishing
 
 import TauCeti.Algebra.Order.Floor.Semifield
 import TauCeti.LinearAlgebra.Dual.Lemmas
+public import TauCeti.NumberTheory.Height.Subspace.Basic
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Span
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Volume
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # No long chains of hyperplane approximation spans of large height

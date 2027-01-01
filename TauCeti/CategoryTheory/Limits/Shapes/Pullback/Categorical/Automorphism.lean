@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Endomorphism
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Equivalence
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
+public import Mathlib.CategoryTheory.Conj
+public import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-!
 # Automorphisms in a categorical pullback

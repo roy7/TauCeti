@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Trace
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Trace
 import TauCeti.FieldTheory.Finite.UnitsSum
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
 
 /-!
 # Upper-triangular invertible matrices with a given trace over `𝔽₂` and `𝔽₃`

@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Basic
+import TauCeti.GroupTheory.Index.Basic
 public import TauCeti.RepresentationTheory.CharacterTable.Pairing
 public import TauCeti.RepresentationTheory.Induction.ClassFunction
-public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
+import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
 public import TauCeti.RepresentationTheory.Induction.Restriction
 public import Mathlib.RepresentationTheory.Character
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RepresentationTheory.Character.Basic
 import TauCeti.RepresentationTheory.Induction.Character
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
 
 /-!
 # Frobenius reciprocity as a character identity

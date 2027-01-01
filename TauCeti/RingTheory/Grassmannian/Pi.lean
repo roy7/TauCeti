@@ -7,9 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Quotient.Pi
 public import TauCeti.LinearAlgebra.BilinearForm.TwistedPi
-public import TauCeti.LinearAlgebra.Submodule.Pi.Coordinate
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
-public import TauCeti.RingTheory.Grassmannian.Basic
+import TauCeti.LinearAlgebra.Submodule.Pi.Coordinate
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 public import TauCeti.RingTheory.Grassmannian.Isotropic
 public import TauCeti.RingTheory.Grassmannian.RankLocus
 public import TauCeti.RingTheory.Grassmannian.StableLocus
@@ -19,6 +19,7 @@ import TauCeti.LinearAlgebra.TensorProduct.Basic
 import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
 import TauCeti.RingTheory.FittingIdeal.Projective.Basic
 import TauCeti.RingTheory.Grassmannian.Dual
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 
 /-!
 # Finite direct sums of Grassmannian points

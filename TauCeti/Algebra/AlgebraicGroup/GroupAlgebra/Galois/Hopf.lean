@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Tensor
 import TauCeti.Algebra.TensorProduct.BaseChange
 import Mathlib.RingTheory.Flat.Basic
+import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.BaseChange
 
 /-!
 # The Hopf algebra of Galois-invariant group-algebra elements

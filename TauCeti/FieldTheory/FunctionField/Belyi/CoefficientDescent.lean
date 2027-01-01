@@ -8,9 +8,16 @@ module
 public import TauCeti.FieldTheory.FunctionField.Belyi.PointedStabilizer
 public import TauCeti.FieldTheory.FunctionField.Belyi.SinglePole
 public import TauCeti.FieldTheory.FunctionField.Belyi.FieldOfModuli
-public import TauCeti.FieldTheory.RatFunc.Galois
-public import TauCeti.FieldTheory.Minpoly.Lifts
-public import TauCeti.FieldTheory.Galois.FiniteIndex
+import TauCeti.FieldTheory.RatFunc.Galois
+import TauCeti.FieldTheory.Minpoly.Lifts
+import TauCeti.FieldTheory.Galois.FiniteIndex
+import TauCeti.FieldTheory.FunctionField.Consequences.FirstPoleNumber
+public import Mathlib.FieldTheory.Relrank
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent of a pointed Belyi pair to its pointed fixed field

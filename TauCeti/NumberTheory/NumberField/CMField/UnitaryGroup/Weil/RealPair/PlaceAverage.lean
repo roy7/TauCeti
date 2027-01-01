@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
-public import TauCeti.MeasureTheory.Integral.Bochner.Multilinear
+import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
+import TauCeti.MeasureTheory.Integral.Bochner.Multilinear
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Averages of the real Weil action of a pair over products of local functions

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Discrete
 public import TauCeti.RepresentationTheory.Tensor.Induction.Ring.Discrete
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Evens's twisted multiplication and tensor-induction transitivity

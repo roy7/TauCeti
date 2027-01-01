@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Orientation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Orientation
 import TauCeti.Analysis.SpecialFunctions.SmoothLowerTruncation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.Continuation.SobolevRealization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Continuation.SemiFredholm
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
+import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Orientation transport along the pair of pants capped at `1`

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
-public import TauCeti.Topology.Algebra.Group.Transfer
+import TauCeti.Topology.Algebra.Group.Transfer
+import TauCeti.GroupTheory.Transfer.Basic
+public import Mathlib.GroupTheory.Transfer
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction of continuous characters

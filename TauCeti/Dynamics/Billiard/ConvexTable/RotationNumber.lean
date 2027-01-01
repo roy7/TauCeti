@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Annulus.RotationalInvariantCurve
-public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
+import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
 public import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
-public import TauCeti.Dynamics.Billiard.RotationNumber
+import TauCeti.Dynamics.Billiard.RotationNumber
 public import TauCeti.Dynamics.TwistMap.OpenStrip.RotationNumber
 import TauCeti.Dynamics.Billiard.ConvexTable.RotationalInvariantCurve
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rotation numbers of the rotational invariant curves of a convex billiard

@@ -6,6 +6,7 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.Probability.Finance.DiscreteTime.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The one-stock market with a bond

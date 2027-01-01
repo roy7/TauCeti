@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.LinearAlgebra.Matrix.Alternating.ModIdeal
+import TauCeti.LinearAlgebra.Matrix.Alternating.ModIdeal
 public import TauCeti.LinearAlgebra.Matrix.Determinant.Half
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import Mathlib.Tactic.LinearCombination

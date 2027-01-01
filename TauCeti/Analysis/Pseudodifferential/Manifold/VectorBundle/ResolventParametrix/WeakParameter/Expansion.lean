@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.Basic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.OperatorParametrix
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Expansion.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.OperatorParametrix
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.CompactSupport
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PatchedQuantization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weakly parametric parametrix of an expansion on a bundle, uniformly on a sector

@@ -16,6 +16,7 @@ import TauCeti.Algebra.MonoidAlgebra.Center
 import TauCeti.LinearAlgebra.TensorProduct.Hom
 import TauCeti.LinearAlgebra.LinearIndependent.BaseChange
 import TauCeti.LinearAlgebra.Matrix.Spanning
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Absolute irreducibility under extension of scalars

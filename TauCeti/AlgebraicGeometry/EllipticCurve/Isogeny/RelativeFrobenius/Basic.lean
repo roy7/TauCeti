@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PowerTower
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PowerTower
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.RelativeFrobenius
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
 
 /-!
 # The relative Frobenius isogeny

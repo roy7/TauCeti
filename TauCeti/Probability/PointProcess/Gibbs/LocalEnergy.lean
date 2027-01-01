@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.BigOperators.WithTop
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
-public import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
+import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 public import TauCeti.Probability.PointProcess.Finite.Papangelou
 
 /-!

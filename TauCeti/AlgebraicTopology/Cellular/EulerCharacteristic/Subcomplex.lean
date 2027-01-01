@@ -6,7 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+public import Mathlib.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # Additivity of the Euler characteristic along subcomplexes

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
+import TauCeti.RepresentationTheory.HeckeAlgebra.FiniteConvolution
 public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandPair
-public import TauCeti.RepresentationTheory.Semisimple.Commutant
+import TauCeti.RepresentationTheory.Semisimple.Commutant
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.GroupTheory.Coset.Card
 import TauCeti.RepresentationTheory.HeckeAlgebra.Level
 import TauCeti.RepresentationTheory.Semisimple
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The fixed-dimension criterion for finite Gelfand pairs

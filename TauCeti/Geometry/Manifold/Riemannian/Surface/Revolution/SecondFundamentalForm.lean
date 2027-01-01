@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Basic
 public import TauCeti.Analysis.InnerProductSpace.SecondFundamentalForm
+import TauCeti.Analysis.Calculus.SecondDerivative
 
 /-!
 # The second fundamental form of a surface of revolution

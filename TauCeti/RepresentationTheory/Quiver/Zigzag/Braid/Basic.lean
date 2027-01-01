@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Double
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 public import TauCeti.Algebra.CentralSimple.Bimodule
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.Module.GradedModule.Opposite
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
-public import TauCeti.RingTheory.Idempotents.TensorProduct
+import TauCeti.RingTheory.Idempotents.TensorProduct
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Casimir
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Corner.Basic
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Grading
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
 
 /-!
 # The braid complexes of a zigzag algebra

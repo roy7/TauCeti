@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Module.Submodule.ColengthDvd
 public import TauCeti.NumberTheory.Height.FamilyOverPairs.Basic
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.NormalizationBudget
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.NormalizationBudget
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.SmallNonsplitPrimes
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AllowedLoss
 
 /-!
 # The divisibility budget for composite theta lifts

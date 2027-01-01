@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.Solutio
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.Continuation.Reflection
 import TauCeti.Topology.UniformSpace.UniformConvergence.Shift
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The reflection of Floer cylinders between two orbits

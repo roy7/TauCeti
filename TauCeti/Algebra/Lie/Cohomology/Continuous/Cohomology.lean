@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Cohomology.Continuous.Cochain
 public import TauCeti.Algebra.Lie.Cohomology.Continuous.Map
-public import TauCeti.Topology.Algebra.Lie.Discrete
+import TauCeti.Topology.Algebra.Lie.Discrete
 
 import Mathlib.Topology.LocallyConstant.Algebra
 

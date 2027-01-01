@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Flow
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Leaf
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Flow
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
-public import TauCeti.Dynamics.Flow.Generator
+import TauCeti.Dynamics.Flow.Generator
 import TauCeti.Dynamics.Flow.Conjugacy
 import TauCeti.Dynamics.Flow.Diffeomorph
 import TauCeti.Geometry.Manifold.Diffeomorph.Prod
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.Geometry.Manifold.VectorField.AddCircle
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+public import TauCeti.Dynamics.Flow.ClosedOrbit
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Circle fibres of horizontal surfaces in a symplectic suspension

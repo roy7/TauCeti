@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Conformal
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The conformal connection tensor of the Minkowski metric

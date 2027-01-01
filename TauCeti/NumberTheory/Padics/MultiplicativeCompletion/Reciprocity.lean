@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ClassModule
-public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.ArtinMap
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.ProfiniteCompletion
+import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.ArtinMap
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.ProfiniteCompletion
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
 public import Mathlib.RepresentationTheory.Rep.Iso
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Topology
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Open
 
 /-!
 # Local reciprocity for the multiplicative p-adic completion

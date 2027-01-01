@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.PDE.Spectrum.Operator.Mixed
 import TauCeti.Analysis.InnerProductSpace.Variational.Rayleigh
 import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.Sobolev.LipschitzDomain.BoundaryPart
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mixed Laplacian under a Poincaré–Friedrichs inequality

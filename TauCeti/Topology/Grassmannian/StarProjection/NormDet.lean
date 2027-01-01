@@ -6,7 +6,9 @@ Authors: Riccardo Brasca
 module
 
 public import TauCeti.Topology.Grassmannian.StarProjection.Basic
-public import TauCeti.Analysis.InnerProductSpace.NormDet.Derivative
+import TauCeti.Analysis.InnerProductSpace.NormDet.Derivative
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Continuity of the plane Jacobian

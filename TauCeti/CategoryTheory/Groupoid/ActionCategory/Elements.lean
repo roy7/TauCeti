@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Action
 public import TauCeti.CategoryTheory.Elements
-public import TauCeti.CategoryTheory.SingleObj
+import TauCeti.CategoryTheory.SingleObj
 
 /-!
 # Action categories inside categories of elements

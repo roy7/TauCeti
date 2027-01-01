@@ -7,8 +7,8 @@ module
 
 public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 public import TauCeti.Probability.Martingale.OnCover
-public import TauCeti.MeasureTheory.Measure.DyadicLevel
-public import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.MeasureTheory.Measure.DyadicLevel
+import TauCeti.Probability.Process.Filtration.Comp
 public import TauCeti.Probability.Martingale.Transform.Basic
 public import TauCeti.Probability.Martingale.Difference.Finite
 import TauCeti.MeasureTheory.Function.ConditionalExpectation

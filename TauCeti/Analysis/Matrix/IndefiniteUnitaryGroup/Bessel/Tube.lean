@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.HomogeneousBallVolume
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Haar
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.HomogeneousBallVolume
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Unipotent.Haar
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.FreeEntries
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.HomogeneousBall
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
 
 /-!
 # Tubes along the group `U⁰` of the real group `G₁`

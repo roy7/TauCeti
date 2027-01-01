@@ -6,7 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.Isotopy.FinitePunctures
-public import TauCeti.Topology.Homotopy.Isotopy.Homogeneity
+import TauCeti.Topology.Homotopy.Isotopy.Homogeneity
+public import Mathlib.Geometry.Manifold.ChartedSpace
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Analysis.Normed.Module.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Finite.Perm
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Every permutation of the punctures is realized

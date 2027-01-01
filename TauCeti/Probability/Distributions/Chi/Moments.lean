@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.Distributions.Chi.Basic
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Gamma.GautschiKershaw
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Moments of chi laws

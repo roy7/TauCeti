@@ -12,6 +12,9 @@ import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.Symplectic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
 import TauCeti.RepresentationTheory.Spin.OddStructure
+import TauCeti.RepresentationTheory.Spin.Polarization.Exists
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The five-dimensional Spin group and its standard representation

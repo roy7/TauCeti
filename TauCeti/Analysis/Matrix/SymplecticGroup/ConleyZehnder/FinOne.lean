@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Normalization
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder.Normalization
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Determinant.Reindex
 import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
+public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Conley–Zehnder indices of hyperbolic paths and rotation loops of `2 × 2` matrices

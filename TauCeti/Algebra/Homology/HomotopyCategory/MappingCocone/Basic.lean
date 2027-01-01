@@ -14,6 +14,7 @@ public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCone.Basic
 public import TauCeti.CategoryTheory.Shift.CommShift.Basic
 import Mathlib.Algebra.Homology.HomotopyCategory.Plus
 import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+import TauCeti.Algebra.Homology.HomotopyCategory.HomComplex.Basic
 
 /-!
 # Projections of the mapping cocone and short exact sequences

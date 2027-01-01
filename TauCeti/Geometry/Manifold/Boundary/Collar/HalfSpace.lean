@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Smooth
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth collar of the half-space

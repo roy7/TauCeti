@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.RingAction
 public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
-public import TauCeti.AlgebraicGeometry.VectorBundle.Retract
+import TauCeti.AlgebraicGeometry.VectorBundle.Retract
 public import TauCeti.CategoryTheory.Idempotents.OrthogonalFamily
 public import TauCeti.NumberTheory.NumberField.EmbeddingSplitting
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 
 /-!
 # Embedding eigensheaves

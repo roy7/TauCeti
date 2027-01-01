@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Topology.FilteredColimits
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.Topology.FilteredColimits
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.Topology.Homology
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
+public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous cohomology of a compact group commutes with filtered colimits of coefficients

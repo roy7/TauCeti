@@ -7,7 +7,8 @@ module
 
 public import Mathlib.NumberTheory.RamificationInertia.Ramification
 public import Mathlib.RingTheory.Localization.Integer
-public import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
+public import Mathlib.RingTheory.DedekindDomain.Different
 
 /-!
 # Localization of the different ideal

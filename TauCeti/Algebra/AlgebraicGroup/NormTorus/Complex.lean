@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.NormTorus.Basic
-public import TauCeti.RingTheory.Norm.Complex
+import TauCeti.RingTheory.Norm.Complex
 public import Mathlib.Analysis.Complex.Norm
+public import Mathlib.LinearAlgebra.Complex.Module
 
 /-!
 # The norm torus of `ℂ/ℝ` on real points

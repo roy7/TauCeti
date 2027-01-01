@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.RealForm.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.DoubleCover
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.DoubleCover
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.SpinorNorm.Basic
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.One
 import Mathlib.Analysis.Real.Sqrt
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Kernel
+import TauCeti.LinearAlgebra.QuadraticForm.Isometry
+import TauCeti.GroupTheory.GroupExtension.Basic
+public import Mathlib.GroupTheory.GroupExtension.Defs
 
 /-!
 # Compact real Spin groups

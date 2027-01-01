@@ -12,7 +12,7 @@ import Mathlib.RingTheory.Finiteness.Projective
 import Mathlib.RingTheory.Flat.Basic
 import TauCeti.LinearAlgebra.Dual.FiniteProjective
 import TauCeti.RingTheory.Extension.Generators
-import TauCeti.RingTheory.Extension.Presentation.Basic
+public import TauCeti.RingTheory.Extension.Presentation.Basic
 
 /-!
 # Weil restriction along a finite projective algebra

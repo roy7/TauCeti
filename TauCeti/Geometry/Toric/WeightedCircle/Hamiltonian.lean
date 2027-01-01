@@ -16,6 +16,10 @@ public import TauCeti.Geometry.Toric.WeightedCircle.Basic
 public import TauCeti.Geometry.Toric.WeightedCircle.Sphere
 
 import TauCeti.RepresentationTheory.Stabilizer
+public import TauCeti.Geometry.Lie.Subgroup.Embedded
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The weighted circle action on `ℂ²` as a Hamiltonian action

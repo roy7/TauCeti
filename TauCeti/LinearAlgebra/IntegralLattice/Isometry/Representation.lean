@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
 public import TauCeti.RepresentationTheory.InvariantForm.SelfAdjoint
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The representations of the isometry group of a lattice

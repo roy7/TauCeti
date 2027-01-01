@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.NeatPoint
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.NeatLevel.OnePrime
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Examples of neat and non-neat levels

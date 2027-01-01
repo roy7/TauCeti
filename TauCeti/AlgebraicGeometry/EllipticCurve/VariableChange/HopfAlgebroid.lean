@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Weight
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Weierstrass Hopf algebroid

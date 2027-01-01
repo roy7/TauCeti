@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
+import TauCeti.RepresentationTheory.Symmetric.Specht.Ideal.Idempotent
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.RepresentationTheory.Symmetric.Symmetrizer
+import TauCeti.Algebra.MonoidAlgebra.Antipode
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The antipode of a Young symmetrizer

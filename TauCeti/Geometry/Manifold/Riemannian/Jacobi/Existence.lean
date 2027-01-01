@@ -13,6 +13,8 @@ import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Reparametrization
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Smoothness
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.InitialData
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LinearFamily
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Jacobi fields with prescribed initial data

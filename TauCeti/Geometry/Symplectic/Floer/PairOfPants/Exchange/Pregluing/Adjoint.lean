@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.SemiFredholm
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
@@ -14,6 +14,13 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Domain
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Patching
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Patching
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.SemiFredholm
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The estimate of the formal adjoint along the input-exchange family pre-glued at its output end

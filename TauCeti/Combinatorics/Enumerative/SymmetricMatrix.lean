@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.TwoLineArray
-public import TauCeti.RingTheory.MvPowerSeries.Inverse
+import TauCeti.Combinatorics.Young.TwoLineArray
+import TauCeti.RingTheory.MvPowerSeries.Inverse
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+public import Mathlib.RingTheory.MvPowerSeries.Basic
+public import Mathlib.LinearAlgebra.Matrix.Symmetric
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # The generating function of symmetric matrices of natural numbers

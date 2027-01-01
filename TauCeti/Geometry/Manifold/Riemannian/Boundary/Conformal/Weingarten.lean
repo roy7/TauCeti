@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Boundary.Conformal.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Boundary.Weingarten.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Weingarten map and mean curvature of the boundary under a conformal change

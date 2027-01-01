@@ -9,6 +9,7 @@ public import Mathlib.Combinatorics.Enumerative.Stirling
 public import Mathlib.NumberTheory.Bernoulli
 import TauCeti.Combinatorics.Enumerative.Stirling.Basic
 import TauCeti.LinearAlgebra.Matrix.Hankel
+import TauCeti.RingTheory.Polynomial.Pochhammer
 
 /-!
 # Bernoulli numbers and Stirling numbers

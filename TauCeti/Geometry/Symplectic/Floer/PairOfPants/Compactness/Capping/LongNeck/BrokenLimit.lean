@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck.LimitOrbit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck.Plane
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness.Neck
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck.LimitOrbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck.Plane
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness.Neck
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.LongNeck.Bubble.Tree
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Compactness.Levels
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Solutions of the capping families converge to a broken configuration at the long-neck end

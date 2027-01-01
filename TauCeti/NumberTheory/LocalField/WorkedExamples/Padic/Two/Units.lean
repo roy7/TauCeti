@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.LocalField.Squares
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Squares
+public import Mathlib.NumberTheory.Padics.LocalField
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 
 /-!
 # The sharp square depth in `ℚ₂`

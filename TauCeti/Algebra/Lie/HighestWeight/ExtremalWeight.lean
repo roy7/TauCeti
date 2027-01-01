@@ -11,6 +11,9 @@ import TauCeti.Algebra.Lie.HighestWeight.Reflection
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.LinearAlgebra.RootSystem.Height
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.Submodule.Atom
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extremal weights

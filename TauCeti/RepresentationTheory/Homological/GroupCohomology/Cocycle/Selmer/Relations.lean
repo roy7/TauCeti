@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
 public import TauCeti.LinearAlgebra.Dual.RelationLength
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The cocycle rule and the coboundaries against relations

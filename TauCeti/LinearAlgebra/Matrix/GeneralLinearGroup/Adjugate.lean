@@ -8,7 +8,7 @@ module
 -- `GL` occurs in the statements below.
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 -- `Matrix.adjugate_eq_det_smul_of_mul_eq_one` and `Matrix.adjugate_mul_self_eq_one_iff_det_eq_one`.
-public import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 -- `Matrix.GeneralLinearGroup.inverseTranspose` occurs in
 -- `Matrix.GeneralLinearGroup.adjugateTranspose_eq_scalar_mul_inverseTranspose`.
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose

@@ -19,6 +19,8 @@ import TauCeti.RingTheory.Jacobson.Int
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.KrullDimension.Localization
 import TauCeti.RingTheory.Localization.Int
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Krull dimension of finitely generated domains over `ℤ`

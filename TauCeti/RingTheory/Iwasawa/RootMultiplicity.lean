@@ -7,11 +7,12 @@ module
 
 public import Mathlib.FieldTheory.Separable
 public import TauCeti.RingTheory.Iwasawa.LambdaInvariant
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Minpoly
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Minpoly
 
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import TauCeti.FieldTheory.Separable.SimpleRoot
 import TauCeti.RingTheory.Polynomial.Distinguished
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Multiplicities of the characteristic ideal at the prime of a root

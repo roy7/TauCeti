@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.TypeA.Hom
 import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded.TwistedDifferential
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Composites of morphisms of type `A` modules on box tensor products

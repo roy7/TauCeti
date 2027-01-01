@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.GeneralLinearGroup.SubmoduleOrbit
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.LinearAlgebra.Submodule.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # The adjoint of the induction product, and cuspidal elements

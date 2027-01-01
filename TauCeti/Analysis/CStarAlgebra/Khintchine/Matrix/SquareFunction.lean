@@ -9,6 +9,7 @@ public import TauCeti.Analysis.CStarAlgebra.Khintchine.Matrix.Gauge
 
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
 import TauCeti.Analysis.InnerProductSpace.SchurHorn
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 
 /-!
 # Square-function bounds for Rademacher sums of matrices

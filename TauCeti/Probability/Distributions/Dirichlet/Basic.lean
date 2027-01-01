@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Convex.StdSimplex
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
-public import TauCeti.MeasureTheory.Function.NormalizeWeights
-public import TauCeti.Probability.Distributions.Gamma.Pi
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
+import TauCeti.Analysis.Convex.StdSimplex.ProbabilitySimplex
+import TauCeti.MeasureTheory.Function.NormalizeWeights
+import TauCeti.Probability.Distributions.Gamma.Pi
+import TauCeti.MeasureTheory.Measure.Typeclasses.Probability
 import TauCeti.Geometry.Convex.ConvexSpace.Topology
+public import Mathlib.Probability.Distributions.Gamma
+import TauCeti.Topology.Algebra.NormalizeWeights
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The Dirichlet distribution

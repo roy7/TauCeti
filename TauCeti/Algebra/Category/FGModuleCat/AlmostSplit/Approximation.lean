@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Minimal
-public import TauCeti.CategoryTheory.AlmostSplit.Approximation
+import TauCeti.Algebra.Category.FGModuleCat.Minimal
+import TauCeti.CategoryTheory.AlmostSplit.Approximation
 import TauCeti.CategoryTheory.ObjectProperty.Retract
+public import TauCeti.CategoryTheory.AlmostSplit.Basic
+public import TauCeti.CategoryTheory.ObjectProperty.Approximation
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Minimal almost split morphisms in subcategories of finitely generated modules

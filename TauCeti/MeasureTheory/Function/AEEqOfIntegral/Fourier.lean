@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.CharacteristicFunction.WithDensity
+import TauCeti.MeasureTheory.Measure.CharacteristicFunction.WithDensity
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 import TauCeti.Analysis.Bochner.CharFun.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Densities with vanishing Fourier integrals

@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.ConjugateNorm
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.FinitePart
 import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Splitting.Normalization
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Compatibility
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # A scalar determined by its modulus and phase

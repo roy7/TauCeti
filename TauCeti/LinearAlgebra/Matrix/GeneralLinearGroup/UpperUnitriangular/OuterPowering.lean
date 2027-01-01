@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Conj.OuterExponent
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Exponent
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Exponent
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Tactic.NoncommRing
 import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
 import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Commutator
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Nilpotent
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Outer powering on the derived subgroup of `Uₙ(R)` in small rank

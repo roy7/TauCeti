@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Idempotents.Quotient.Basic
-public import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.Jacobson.Basic
 import Mathlib.Tactic.NoncommRing
+import TauCeti.Algebra.Ring.Units
+public import Mathlib.RingTheory.Jacobson.Radical
 
 /-!
 # The Jacobson radical of a corner ring

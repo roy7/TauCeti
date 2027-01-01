@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Airy.Basic
 public import Mathlib.Analysis.Complex.CauchyIntegral
-public import TauCeti.Analysis.ODE.Wronskian
+import TauCeti.Analysis.ODE.Wronskian
 import TauCeti.Analysis.Calculus.Deriv.Second
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
+import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Airy's equation

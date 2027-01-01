@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Preadditive.Yoneda.Limits
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 
 /-!
 # Exactness of Hom under Ext vanishing

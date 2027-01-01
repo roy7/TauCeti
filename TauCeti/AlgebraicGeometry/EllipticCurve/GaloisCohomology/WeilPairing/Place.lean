@@ -16,6 +16,14 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Torsion
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Annihilator
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Orthogonality
 import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.WeilPairing.Reciprocity
+import TauCeti.NumberTheory.NumberField.LocalGlobal.FinitePadicExtension
+public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Restriction
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Algebra.Group.Subgroup.Ker
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The local Tate pairing of an isogeny at a place of a number field

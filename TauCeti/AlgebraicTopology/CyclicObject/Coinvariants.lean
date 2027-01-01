@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.MixedComplex.Cyclic.Cofiber
+import TauCeti.Algebra.Homology.MixedComplex.Cyclic.Cofiber
 public import TauCeti.AlgebraicTopology.CyclicObject.MixedCone
 public import Mathlib.Algebra.Homology.HomologicalComplexKernels
 import TauCeti.Algebra.Homology.Embedding.Extend
 import TauCeti.Algebra.Ring.GeomSum
 import TauCeti.CategoryTheory.Limits.Shapes.Products
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # The cyclic coinvariants of a precyclic object and cyclic homology

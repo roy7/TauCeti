@@ -9,6 +9,34 @@ public import TauCeti.Combinatorics.Words.Mechanical.Frequency
 public import TauCeti.Examples.Combinatorics.Words.Mechanical
 import TauCeti.Analysis.Real.Sqrt.DecimalBounds
 import TauCeti.Dynamics.Rotation.ThreeGap.Golden
+public import TauCeti.Dynamics.Rotation.ThreeGap.Basic
+public import TauCeti.Combinatorics.Words.Occurrence
+public import Mathlib.NumberTheory.Real.GoldenRatio
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Tactic.ENatToNat
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.GoldenRatio
+import TauCeti.Dynamics.Rotation.ThreeGap.ContFract
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.BestApproximation
+import TauCeti.Data.Nat.Fib
+import TauCeti.Combinatorics.Words.Mechanical.Complexity
+import TauCeti.Combinatorics.Enumerative.TransitionCount
+import TauCeti.Data.Nat.Nth
+import TauCeti.NumberTheory.Real.GoldenRatio
+import TauCeti.Algebra.Order.Group.List
+import TauCeti.NumberTheory.Real.Irrational
+import TauCeti.Algebra.Order.Floor.Ring
+import TauCeti.Data.Finset.Sort
+import TauCeti.Data.List.Sort
+import TauCeti.Data.List.GetD
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Data.List.Zip
+import TauCeti.Algebra.AddCircle
 
 /-!
 # Worked examples: frequencies of factors of mechanical words

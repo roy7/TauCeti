@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.ParametricArea.LeastSphereArea
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.RicciFlow.Volume.ParametricArea
+import TauCeti.Geometry.RicciFlow.Volume.ParametricArea
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Least sphere area under Ricci flow

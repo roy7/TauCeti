@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
 
 /-!

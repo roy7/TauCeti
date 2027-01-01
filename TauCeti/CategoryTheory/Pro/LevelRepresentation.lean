@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Pro.Hom
+import TauCeti.CategoryTheory.Pro.Hom
 public import TauCeti.CategoryTheory.Pro.Reindex
-public import TauCeti.CategoryTheory.Filtered.CofiniteDirected
+import TauCeti.CategoryTheory.Filtered.CofiniteDirected
 public import Mathlib.CategoryTheory.Comma.Final
 public import Mathlib.CategoryTheory.ComposableArrows.Basic
+public import Mathlib.Order.Interval.Finset.Defs
 
 /-!
 # Level representations of morphisms and chains of pro-objects

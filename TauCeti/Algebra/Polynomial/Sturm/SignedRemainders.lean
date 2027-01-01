@@ -6,7 +6,13 @@ Authors: Kim Morrison
 module
 
 public import TauCeti.Algebra.Polynomial.Sturm.Local
-public import TauCeti.Algebra.Polynomial.Sturm.Sequence
+import TauCeti.Algebra.Polynomial.Sturm.Sequence
+public import Mathlib.Algebra.Polynomial.Sturm.Sequence
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-! # Positive-scaled signed remainder chains
 

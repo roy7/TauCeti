@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Basic
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
 import Mathlib.Analysis.Matrix.Hermitian
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Dual Bessel frames with prescribed Gram matrix

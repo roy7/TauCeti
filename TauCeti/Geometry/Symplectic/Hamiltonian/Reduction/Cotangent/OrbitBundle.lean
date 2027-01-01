@@ -6,13 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Sternberg
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Sternberg
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 
 import TauCeti.Geometry.Lie.Subgroup.Differential
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Naturality
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Fibration
+public import TauCeti.Geometry.Lie.Subgroup.Quotient.OrbitProjection
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Topology.FiberBundle.Pullback
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The reduced space of cotangent reduction at an arbitrary value

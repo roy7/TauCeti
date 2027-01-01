@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.PeriodicPts.Resonance
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.Basic
+import TauCeti.Geometry.Symplectic.JHolomorphic.Bifurcation.Basic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Weight
 
 import TauCeti.Topology.Algebra.Module.Determinant.LinearMap
+public import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount
+import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Resonant bifurcations of orbit tori

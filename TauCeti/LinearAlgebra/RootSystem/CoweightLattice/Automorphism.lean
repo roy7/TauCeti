@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.AffineSpace.AffineEquiv
-public import TauCeti.Algebra.Module.Submodule.GroupAction
+import TauCeti.Algebra.Module.Submodule.GroupAction
 public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice
-public import TauCeti.LinearAlgebra.RootSystem.Flip
+import TauCeti.LinearAlgebra.RootSystem.Flip
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!
 # Automorphisms of a root pairing acting on `P∨ / Q∨`

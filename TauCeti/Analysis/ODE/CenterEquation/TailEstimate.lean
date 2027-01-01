@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Analysis.ODE.CenterEquation.Transverse
+import TauCeti.Analysis.ODE.CenterEquation.Transverse
 import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.InnerProductSpace.Calculus
@@ -20,6 +20,8 @@ import TauCeti.Analysis.ODE.GreenIntegral.Weighted
 import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
 import TauCeti.MeasureTheory.Function.SpecialFunctions.Projection
+public import TauCeti.Analysis.ODE.CenterEquation.TailWeight
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # The tail estimate at a degenerate end

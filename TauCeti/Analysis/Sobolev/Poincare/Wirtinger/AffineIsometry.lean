@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+public import TauCeti.Analysis.Sobolev.W1p.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Average
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Poincaré–Wirtinger inequality under rigid motions

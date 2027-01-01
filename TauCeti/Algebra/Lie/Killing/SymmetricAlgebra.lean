@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.Killing.Duality
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 
 import TauCeti.LinearAlgebra.BilinearForm.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # The Killing identification of `S(L)` with the polynomial functions on `L`

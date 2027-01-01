@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Convex.FullSimplex
 import Mathlib.Analysis.Calculus.FDeriv.Affine
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Simplex
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # The oriented current of the standard simplex

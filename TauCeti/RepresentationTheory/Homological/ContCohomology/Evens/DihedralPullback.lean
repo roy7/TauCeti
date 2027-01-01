@@ -8,7 +8,8 @@ module
 public import TauCeti.GroupTheory.GroupExtension.DihedralSixteen
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.IndexTwoNorm
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.IndexTwo
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.IndexTwo
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The index-two graph cochain as a pullback of the `D₁₆` extension cocycle

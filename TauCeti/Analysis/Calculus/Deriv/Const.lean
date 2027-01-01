@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Deriv.Basic
-public import TauCeti.Analysis.Calculus.FDeriv.Const
+import TauCeti.Analysis.Calculus.FDeriv.Const
 
 /-!
 # Vanishing derivatives of locally constant functions

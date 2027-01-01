@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Breaking
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Breaking
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Associativity.Breaking
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Breaking
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Matching
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
 import TauCeti.Topology.Separation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Matching the levels along the ends of the associativity family with its end orbits

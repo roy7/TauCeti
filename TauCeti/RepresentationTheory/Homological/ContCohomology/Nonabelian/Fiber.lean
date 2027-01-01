@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ExactSequence
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Twist
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The fibres of `H¹(G, A) → H¹(G, A'')` over an arbitrary class

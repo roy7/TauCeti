@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.RelativeEigenvalues.Vector
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.LinearAlgebra.Dimension.CardEqFinrank
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The sorted eigenvalue vector of a form relative to another

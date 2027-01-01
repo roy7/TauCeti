@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.CartanCriterion
-public import TauCeti.Algebra.Lie.Killing.DualBasis
-public import TauCeti.Algebra.Lie.GeneralLinear.Radical
+import TauCeti.Algebra.Lie.Killing.DualBasis
+import TauCeti.Algebra.Lie.GeneralLinear.Radical
 public import TauCeti.Algebra.Lie.Sl2.Basic
 public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
 public import TauCeti.Algebra.Lie.SpecialLinear.TraceForm
 public import TauCeti.Algebra.Lie.Weights.InvariantForm
 
 import TauCeti.Algebra.Lie.SpecialLinear.Killing
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # The Killing form of `sl₂`

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.VectorBundleVanishing
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.VectorBundleVanishing
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.CauchyRiemann
 public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
 import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.CechDolbeault.Isomorphism
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Divisor
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Iterate
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Solving `∂bar s = η` in high twists of a vector bundle

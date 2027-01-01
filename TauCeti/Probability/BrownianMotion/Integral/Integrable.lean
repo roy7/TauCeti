@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.Predictable.Measure
-public import TauCeti.MeasureTheory.Function.Lp.Iterated
+import TauCeti.MeasureTheory.Function.Lp.Iterated
 public import TauCeti.Probability.Finance.SimpleStrategy.Basic
-public import TauCeti.Probability.Process.TimeMeasure
+import TauCeti.Probability.Process.TimeMeasure
 import Mathlib.MeasureTheory.Function.LpSeminorm.Prod
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.Order.Interval.Set.LinearOrder
 import TauCeti.Probability.Finance.SimpleStrategy.Energy
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Expected and pathwise square-energy domains

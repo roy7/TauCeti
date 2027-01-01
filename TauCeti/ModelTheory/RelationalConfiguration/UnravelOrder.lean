@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Rat.Denumerable
-public import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
+import TauCeti.ModelTheory.RelationalConfiguration.GraphClass
 public import TauCeti.ModelTheory.RelationalConfiguration.OrderClass
 public import TauCeti.ModelTheory.RelationalConfiguration.Unravelling
 public import TauCeti.Order.Condensation
 import Mathlib.Order.Interval.Set.Nat
+public import TauCeti.ModelTheory.RelationalConfiguration.BorelComplete
+import TauCeti.ModelTheory.RelationalConfiguration.ClassIso
+import TauCeti.Data.List.Lex
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The linear order of an unravelled graph code

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-public import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.IsOpenUnits
+public import Mathlib.Topology.Algebra.IsOpenUnits
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Stationary iterations

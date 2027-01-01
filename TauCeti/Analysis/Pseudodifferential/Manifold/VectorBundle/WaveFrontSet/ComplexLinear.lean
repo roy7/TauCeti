@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity.ComplexLinear
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.DensityTranspose
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.MicrolocalEllipticRegularity.ComplexLinear
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.ComplexLinear
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ComplexLinear
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleMap
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CharacteristicSet
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Microlocality
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.SobolevWaveFrontSet
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `WF((P u)_ℂ) ⊆ WF(u_ℂ) ⊆ WF((P u)_ℂ) ∪ Char(P)` for complex distributional sections

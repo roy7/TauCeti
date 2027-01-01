@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.RingTheory.Ideal.Defs
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Tensoring a module with an ideal and scalar-unit equivalences

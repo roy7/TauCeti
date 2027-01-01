@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.TorusClass
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Torus classes of loops of seamed paths of the identity

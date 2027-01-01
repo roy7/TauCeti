@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.InverseKernel
+import TauCeti.Combinatorics.Tiling.Lozenge.InverseKernel
 import TauCeti.Analysis.Fourier.InvAddMulExp
 import TauCeti.Analysis.SpecialFunctions.Complex.Arg
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
+import TauCeti.Combinatorics.Tiling.Lozenge.Integrable
+public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Angles of the lozenge kernel

@@ -20,6 +20,9 @@ import Mathlib.Topology.Order.Compact
 import Mathlib.Analysis.Complex.Isometry
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Planar area of coordinate lines, graphs and rectangles

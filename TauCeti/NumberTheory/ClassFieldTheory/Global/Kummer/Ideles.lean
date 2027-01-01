@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Ray.Subgroup
 public import Mathlib.GroupTheory.Index
 import TauCeti.GroupTheory.Index.Map

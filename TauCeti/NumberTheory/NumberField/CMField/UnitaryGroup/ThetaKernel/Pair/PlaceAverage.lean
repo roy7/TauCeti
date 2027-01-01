@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair.PlaceAverage
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.InfiniteConv
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
-public import TauCeti.RingTheory.MvPolynomial.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair.PlaceAverage
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.InfiniteConv
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
+import TauCeti.RingTheory.MvPolynomial.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Lift
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.FormOfType
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
+public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import Mathlib.MeasureTheory.Integral.Pi
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Lifts by data of external products averaged over place kernels

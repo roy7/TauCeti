@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Continuous.Basic
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 public import TauCeti.RepresentationTheory.Continuous.Infinitesimal.Basic
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Geometry.Lie.InvariantVectorField.Basic
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Smooth vectors of a representation of a Lie group

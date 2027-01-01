@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.OfThomClass
+import TauCeti.Topology.VectorBundle.Orientation.OfThomClass
 import TauCeti.Geometry.Manifold.Topology
+public import TauCeti.Topology.VectorBundle.EulerClass
 
 /-!
 # Orientability and the integral Thom class of the tangent bundle

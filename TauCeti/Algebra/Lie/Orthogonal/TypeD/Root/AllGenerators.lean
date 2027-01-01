@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Root.Space
 import TauCeti.Data.Matrix.Basis
 import TauCeti.Data.Matrix.Block
 import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
+import TauCeti.Algebra.Lie.Orthogonal.TypeD.Basic
 
 /-!
 # Root generators of the split even orthogonal Lie algebra

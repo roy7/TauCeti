@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.IntegralOrder.Maximal
-public import TauCeti.RingTheory.IntegralOrder.Star.Basic
+import TauCeti.RingTheory.IntegralOrder.Maximal
+import TauCeti.RingTheory.IntegralOrder.Star.Basic
 public import Mathlib.Algebra.QuadraticAlgebra.Integral
 public import Mathlib.GroupTheory.Index
 public import Mathlib.Algebra.Module.LocalizedModule.Submodule
+public import TauCeti.RingTheory.IntegralOrder.Basic
 
 /-!
 # Star-order examples

@@ -10,6 +10,9 @@ public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Hodge.BaseChange
 import TauCeti.Algebra.Homology.Ext.YonedaPower
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Total.Weighted.Twist
 import TauCeti.CategoryTheory.Functor.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weight of the Hodge–Tate map under twists

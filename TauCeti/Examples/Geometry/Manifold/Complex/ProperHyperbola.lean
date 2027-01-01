@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.ProperEmbedding
+import TauCeti.Geometry.Manifold.Complex.ProperEmbedding
 import Mathlib.Topology.Separation.Hausdorff
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+public import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Proper holomorphic embedding of the punctured line as an affine hyperbola

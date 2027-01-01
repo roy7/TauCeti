@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.FunctionField
-public import TauCeti.FieldTheory.IntermediateField.FieldRange
-public import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+import TauCeti.FieldTheory.IntermediateField.FieldRange
+import TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental

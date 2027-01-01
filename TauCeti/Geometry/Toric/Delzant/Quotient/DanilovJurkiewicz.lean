@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.FacetRing.Duality
+import TauCeti.Geometry.Toric.Delzant.FacetRing.Duality
 public import TauCeti.Geometry.Toric.Delzant.Quotient.CohomologyRing
 import TauCeti.Geometry.Toric.Delzant.Quotient.FacetRing
 import TauCeti.Algebra.Module.Equiv.IntLinear
+public import TauCeti.Geometry.Toric.Delzant.FacetRing.TopDegree
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The facet ring map is an isomorphism once the point class generates the top cohomology

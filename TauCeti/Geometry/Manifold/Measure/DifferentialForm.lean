@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Comass
 public import TauCeti.Geometry.Manifold.Measure.AEMeasurableMap
-public import TauCeti.Geometry.Manifold.Measure.Atlas
+import TauCeti.Geometry.Manifold.Measure.Atlas
 import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
 import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
 import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff

@@ -16,6 +16,7 @@ import TauCeti.Analysis.Calculus.Deriv.QuadraticRemainder
 import TauCeti.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import TauCeti.Probability.Distributions.Gaussian.MixedMoments
 import TauCeti.Probability.Moments.Variance
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The quadratic variation of a stationary process on `[0, 1]`

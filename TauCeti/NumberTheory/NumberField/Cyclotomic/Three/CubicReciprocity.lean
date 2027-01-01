@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.JacobiSum
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.JacobiSum
 public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Basic
 import Mathlib.NumberTheory.NumberField.Cyclotomic.PID
 import Mathlib.RingTheory.Prime
@@ -14,6 +14,11 @@ import TauCeti.NumberTheory.NumberField.PrimeIdeal
 import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.Norm.NonZeroDivisors
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Primary
+import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.JacobiSum
+import TauCeti.NumberTheory.JacobiSum.Cubic
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
+public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
 
 /-!
 # The law of cubic reciprocity

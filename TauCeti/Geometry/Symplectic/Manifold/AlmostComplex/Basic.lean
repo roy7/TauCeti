@@ -12,6 +12,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
 public import TauCeti.Geometry.Symplectic.AlmostComplex
 import TauCeti.Geometry.Symplectic.Finrank
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth almost complex structures on manifolds

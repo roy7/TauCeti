@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Borel.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Borel.Subgroup
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
 public import TauCeti.RingTheory.TensorProduct.Reduced
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+public import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 
 /-!
 # Borel subgroups and reduction

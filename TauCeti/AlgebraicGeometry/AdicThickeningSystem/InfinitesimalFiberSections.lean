@@ -14,6 +14,8 @@ import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import TauCeti.AlgebraicGeometry.AdicThickeningSystem.ModuleSections
 import TauCeti.AlgebraicGeometry.Scheme.JacobsonRadical
 import TauCeti.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.AlgebraicGeometry.AdicThickeningSystem.FormalCompletion
+import TauCeti.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Completed base rings and functions on infinitesimal fibers

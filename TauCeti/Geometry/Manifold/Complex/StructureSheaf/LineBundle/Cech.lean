@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
-public import TauCeti.Algebra.Category.ModuleCat.Biproducts
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
 public import TauCeti.Topology.Sheaves.Cech.Colimit
 import TauCeti.Topology.Sheaves.GlobalSections
+public import TauCeti.Topology.Sheaves.Cech.Cocycle.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # Čech cohomology of the sheaf of holomorphic sections of a vector bundle

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecificLimits.Basic
 public import TauCeti.Topology.MetricSpace.CATZero
-public import TauCeti.Topology.MetricSpace.Length.GeodesicallyConvex
+import TauCeti.Topology.MetricSpace.Length.GeodesicallyConvex
 
 /-!
 # The quadrilateral characterization of CAT(0) spaces

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.GroupAction.Slice.Linear
-public import TauCeti.Geometry.Manifold.GroupAction.Slice.Theorem
+import TauCeti.Geometry.Manifold.GroupAction.Slice.Theorem
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.Submersion.Basic
+public import TauCeti.Geometry.Lie.Subgroup.BalancedProduct
 
 /-!
 # The tube of a linear slice

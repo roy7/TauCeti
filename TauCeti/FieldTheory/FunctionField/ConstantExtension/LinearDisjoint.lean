@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Degree
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
 import TauCeti.FieldTheory.RatFunc.Map
-import TauCeti.FieldTheory.RatFunc.Transcendental
+public import TauCeti.FieldTheory.RatFunc.Transcendental
 import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.IntermediateField
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
 
 /-!
 # Degrees and bases after a linearly disjoint extension of constants

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Projectivization.Chern.Subbundle
-public import TauCeti.Topology.VectorBundle.Projectivization.Splitting
+import TauCeti.Topology.VectorBundle.Projectivization.Splitting
+public import TauCeti.Topology.VectorBundle.Subbundle.LineSplitting
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Chern classes and the splitting principle

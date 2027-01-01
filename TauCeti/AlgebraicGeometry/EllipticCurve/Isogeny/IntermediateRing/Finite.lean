@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
 import TauCeti.RingTheory.IntegralClosure.MvPolynomial
 import TauCeti.RingTheory.IntegralClosure.Transfer
 

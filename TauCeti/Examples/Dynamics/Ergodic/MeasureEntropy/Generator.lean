@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Dynamics.Ergodic.MeasureEntropy.Bernoulli
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Generator
 import TauCeti.Probability.Ergodic.Bernoulli.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 
 /-!
 # Worked example: generators of Bernoulli shifts

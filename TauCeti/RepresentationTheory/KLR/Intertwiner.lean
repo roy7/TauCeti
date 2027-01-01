@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Coxeter
+import TauCeti.GroupTheory.Perm.Coxeter
 public import TauCeti.RepresentationTheory.KLR.DotConjugation
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Representation
 import TauCeti.Data.Fin.VecNotation
@@ -13,6 +13,7 @@ import TauCeti.GroupTheory.Coxeter.Matsumoto
 import TauCeti.LinearAlgebra.Pi.Swap
 import TauCeti.RepresentationTheory.KLR.Basis
 import Mathlib.Tactic.Ring
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Crossing intertwiners in quiver Hecke algebras

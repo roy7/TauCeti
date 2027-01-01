@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.NormalModel.Realization
-public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
-public import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Inverse
+import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
+import TauCeti.Analysis.PDE.Vortex.Sobolev.Adjoint.Inverse
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Operator.LpMultiplication
+import TauCeti.Analysis.PDE.Vortex.Fredholm
+public import TauCeti.Analysis.InnerProductSpace.OrthogonalLeftInverse
+import TauCeti.Analysis.Fredholm.Criteria
 
 /-!
 # The slow and fast blocks of the inverse of the frozen normal model

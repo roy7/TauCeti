@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Matrix
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Matrix
+public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Unitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schur multipliers on Hilbert–Schmidt operators

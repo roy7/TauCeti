@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Dagger.IntegralWashnitzer.WeaklyCompleteFG
-public import TauCeti.RingTheory.Dagger.WeakCompletion.Presentation
+import TauCeti.RingTheory.Dagger.WeakCompletion.Presentation
 import TauCeti.RingTheory.Dagger.WeakCompletion.Quotient
 import TauCeti.RingTheory.FiniteType.Generators
+public import TauCeti.RingTheory.Dagger.WeakCompletion.Map
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The universal property of the Monsky–Washnitzer weak completion

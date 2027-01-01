@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Circle.LinearODE.DeterminantLine
-public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
+import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex orientation of a loop operator with complex-linear coefficients

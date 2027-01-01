@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Arcsine.Cdf
+import TauCeti.Probability.Distributions.Arcsine.Cdf
 public import TauCeti.Probability.Quantile
+public import TauCeti.Probability.Distributions.Arcsine.Basic
 
 /-!
 # Arcsine quantiles

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.Homogeneous.Orbit
-public import TauCeti.Dynamics.Ergodic.EmpiricalMeasure.Flow.Periodic
+import TauCeti.Dynamics.Ergodic.EmpiricalMeasure.Flow.Periodic
 import TauCeti.Analysis.ODE.PeriodicAveraging.Limit
 import TauCeti.GroupTheory.Subgroup.OneParameterRange
 import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.MeasureTheory.Group.TranslationStabilizer
+public import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Equidistribution on a periodic orbit

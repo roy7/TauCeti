@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Dimension
-public import TauCeti.AlgebraicGeometry.FormalScheme.Regular
-public import TauCeti.RingTheory.AdicRing.Quotient
-public import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.AlgebraicGeometry.FormalScheme.Dimension
+import TauCeti.AlgebraicGeometry.FormalScheme.Regular
+import TauCeti.RingTheory.AdicRing.Quotient
+import TauCeti.RingTheory.Huber.Padic.Basic
 
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
+public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Carrier
+public import Mathlib.NumberTheory.Padics.PadicIntegers
 
 /-!
 # Examples of the dimension and regularity of formal schemes

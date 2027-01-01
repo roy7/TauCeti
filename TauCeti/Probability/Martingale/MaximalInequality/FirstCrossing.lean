@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.OptionalSampling
-public import TauCeti.Probability.Process.HittingTime.Basic
+import TauCeti.Probability.Martingale.OptionalSampling
+import TauCeti.Probability.Process.HittingTime.Basic
 import Mathlib.Topology.Algebra.Order.LiminfLimsup
 import Mathlib.Topology.Instances.ENNReal.Lemmas
+public import Mathlib.Probability.Martingale.Basic
+public import Mathlib.Dynamics.HittingTime
 
 /-!
 # The maximal function of a martingale stopped at its first large value

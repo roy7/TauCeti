@@ -13,6 +13,7 @@ public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ToLin
 import TauCeti.GroupTheory.BruhatTits.LatticeClass.Degree
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonzeroVectors
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Lift
 
 /-!
 # The standard vertex of the tree of `SL₂` and its neighbours

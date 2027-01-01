@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Toric.WeightedCircle.Slice.Basic
 import TauCeti.Analysis.Complex.RootsOfUnity.Quotient
+import TauCeti.RingTheory.RootsOfUnity.PowFiber
+import TauCeti.Topology.Homeomorph.Quotient
+import TauCeti.Algebra.Group.Coprime
 
 /-!
 # Cone charts of the weighted ellipsoid quotient

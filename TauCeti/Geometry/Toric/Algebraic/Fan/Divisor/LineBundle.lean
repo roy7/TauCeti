@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Sheaf
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Transition
-public import TauCeti.Geometry.Toric.Algebraic.Regular
+import TauCeti.Geometry.Toric.Algebraic.Regular
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Line-bundle structure of Cartier invariant divisors on toric schemes

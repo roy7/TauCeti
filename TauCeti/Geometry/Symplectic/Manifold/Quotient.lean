@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Quotient
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Symplectic forms on quotients by discrete groups

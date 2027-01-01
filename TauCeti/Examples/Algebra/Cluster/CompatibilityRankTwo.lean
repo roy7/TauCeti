@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Cluster.RootSystem.Compatibility.ClusterComplex
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
 import TauCeti.Algebra.Cluster.RootSystem.AlmostPositive.Rational
 import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.Algebra.Cluster.RootSystem.Compatibility.Duality
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Almost-positive roots and compatibility degrees in rank two

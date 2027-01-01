@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Models
 public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The comparison of cubical and simplicial singular chains

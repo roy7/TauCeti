@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Integral
-public import TauCeti.Geometry.Symplectic.Wirtinger
+import TauCeti.Geometry.Symplectic.Wirtinger
 
 /-!
 # Metric area between energy and symplectic area

@@ -13,6 +13,7 @@ public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.Lp.DenseSpan
+import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!
 # Coordinate evaluation and finite families of operators in sequence-valued `Lᵖ`

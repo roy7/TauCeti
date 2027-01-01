@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Probability.Distributions.Gibbs.Metropolis
-public import TauCeti.Probability.Distributions.Gibbs.Metropolis.Annealing
+import TauCeti.Probability.Distributions.Gibbs.Metropolis.Annealing
 public import TauCeti.Probability.MarkovChain.Examples.Cycle
 import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.Examples.Probability.MarkovChain.Exchange
 import TauCeti.MeasureTheory.Measure.GiryMonad
+public import TauCeti.Probability.MarkovChain.Inhomogeneous.Strong
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Simulated annealing on two and three states

@@ -16,6 +16,10 @@ import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.IteratedTen
 import TauCeti.Algebra.AlgebraicGroup.Representation.TensorProduct
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Representation
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.Equivariance
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Algebraic representations of `∏ᵢ GLₙᵢ` on tuples of matrices

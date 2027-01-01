@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Breaking
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Breaking
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 import TauCeti.Geometry.Symplectic.Floer.Gluing.End
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Compactification
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.ExponentIndependence
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Finite
 import TauCeti.Order.Filter.AtTopBot.Disjoint
+public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.ModuliSpace
 
 /-!
 # The ends of a one-dimensional moduli space of connecting trajectories

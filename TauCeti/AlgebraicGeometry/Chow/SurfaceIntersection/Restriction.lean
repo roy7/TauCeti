@@ -12,8 +12,14 @@ public import TauCeti.AlgebraicGeometry.Curves.Basic
 import TauCeti.AlgebraicGeometry.Curves.Degree.Normalization
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
-import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.AlgebraicGeometry.Normalization
+public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Surface intersection as the degree on a Cartier curve

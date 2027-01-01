@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
-public import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
 import TauCeti.Data.Set.Card
 import TauCeti.MeasureTheory.MeasurableSpace.Disjointed
 

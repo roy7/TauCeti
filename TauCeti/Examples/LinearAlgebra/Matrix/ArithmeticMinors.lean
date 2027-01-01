@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.Determinant.IdealDivisibility
+import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import TauCeti.LinearAlgebra.Matrix.Determinant.IdealDivisibility
 public import TauCeti.LinearAlgebra.Matrix.ConfluentVandermonde
-public import TauCeti.LinearAlgebra.Matrix.MaximalMinor
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.MaximalMinor
+import TauCeti.LinearAlgebra.Matrix.Rank
 import Mathlib.Tactic.NormNum
 
 /-!

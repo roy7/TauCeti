@@ -11,6 +11,7 @@ public import TauCeti.Combinatorics.Enumerative.PPartition
 public import TauCeti.Combinatorics.Young.SemistandardTableau
 public import TauCeti.Combinatorics.Young.StandardTableau.Descent
 import TauCeti.Combinatorics.Young.StandardTableau.Order
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The poset of cells of a Young diagram

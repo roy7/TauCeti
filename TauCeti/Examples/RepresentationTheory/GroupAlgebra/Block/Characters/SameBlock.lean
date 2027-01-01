@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.RepresentationTheory.CharacterTable.SameBlock
+import TauCeti.Examples.RepresentationTheory.CharacterTable.SameBlock
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.SameBlock
 public import TauCeti.RingTheory.Cyclotomic.ComplexField
 import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField

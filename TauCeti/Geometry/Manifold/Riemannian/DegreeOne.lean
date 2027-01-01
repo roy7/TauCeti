@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Metric duality of smooth one-forms on Riemannian manifolds

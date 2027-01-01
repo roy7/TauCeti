@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.SquareZero.SurgeryCone
 public import TauCeti.LowDimTopology.Heegaard.Knot.LinkSurgery.Completed
 public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.LinkSurgery
 public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.Unknot
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The completed integer surgery mapping cone of a knot

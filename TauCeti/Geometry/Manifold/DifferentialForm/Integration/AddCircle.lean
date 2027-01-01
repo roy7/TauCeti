@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Parametrization
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
 
 /-!

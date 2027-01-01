@@ -26,6 +26,7 @@ import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Existence of stabilizing target cuts

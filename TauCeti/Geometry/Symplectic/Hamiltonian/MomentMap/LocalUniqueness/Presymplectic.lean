@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Presymplectic.Orbit
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Presymplectic.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Local uniqueness of moment maps for degenerate two-forms

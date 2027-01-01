@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.ReducedMappingCone.Basic
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.Homotopic.Rel
 public import TauCeti.Topology.Category.BasedTopologicalSpace.TrackSpace
 
 /-!

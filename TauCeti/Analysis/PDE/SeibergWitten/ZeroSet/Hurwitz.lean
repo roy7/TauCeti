@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge
+import TauCeti.Analysis.PDE.SeibergWitten.HolomorphicGauge
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Complex.Conformal.Hurwitz
 import TauCeti.Analysis.Complex.Wirtinger.Similarity.Hurwitz
 import TauCeti.Analysis.PDE.SeibergWitten.RadialGauge
+public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Hurwitz's theorem for the sections of flat abelian Higgs pairs

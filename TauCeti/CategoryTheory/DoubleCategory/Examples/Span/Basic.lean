@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Iso
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Iso
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.UnitPure
 public import TauCeti.CategoryTheory.Bicategory.Span.Framed
 public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 public import Mathlib.CategoryTheory.IsoCat
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Basic
 
 /-!
 # The pseudo double category of spans: basic structure

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.Data.Finsupp.MonomialOrder.Basic
+import TauCeti.Data.Finsupp.MonomialOrder.Basic
 
 /-!
 # Leading terms of elementary symmetric polynomials

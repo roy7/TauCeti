@@ -10,6 +10,8 @@ import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Normalization.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing the end Hamiltonians of the input-exchange family

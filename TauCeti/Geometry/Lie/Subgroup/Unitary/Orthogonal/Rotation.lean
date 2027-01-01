@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.Normed
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.LieAlgebra
+import TauCeti.Geometry.Lie.Subgroup.Unitary.LieAlgebra
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.FinTwo
+public import TauCeti.Geometry.Manifold.Instances.Unitary
 
 /-!
 # The one-parameter group of rotations of `O(2)`

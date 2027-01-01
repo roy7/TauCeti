@@ -7,9 +7,9 @@ module
 
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ScalarExtension
-public import TauCeti.LinearAlgebra.JordanChevalley.Functoriality
-public import TauCeti.LinearAlgebra.JordanChevalley.ScalarExtension
+import TauCeti.Algebra.AlgebraicGroup.Representation.ScalarExtension
+import TauCeti.LinearAlgebra.JordanChevalley.Functoriality
+import TauCeti.LinearAlgebra.JordanChevalley.ScalarExtension
 import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Product.Homomorphism
 import TauCeti.Algebra.Coalgebra.Comodule.LocallyFinite
@@ -17,6 +17,11 @@ import TauCeti.Algebra.Coalgebra.Comodule.Transport
 import TauCeti.Algebra.Coalgebra.Subcomodule.PointsAction
 import TauCeti.LinearAlgebra.Eigenspace.Decomposition
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Basic
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Semisimple
+import TauCeti.LinearAlgebra.GeneralLinearGroup.Intertwining
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Semisimple points of a Hopf algebra

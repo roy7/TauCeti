@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Comparison
+import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Comparison
 public import TauCeti.Probability.Martingale.TypeCotype
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Matrix
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.Probability.Martingale.TypeCotype.Matrix
 import TauCeti.Probability.Martingale.TypeCotype.OnCover
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Real interpolation of martingale type and cotype

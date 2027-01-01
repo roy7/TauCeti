@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.CoherentHartogs.Basic
+import TauCeti.AlgebraicGeometry.Modules.CoherentHartogs.Basic
 public import TauCeti.AlgebraicGeometry.Modules.RationalFunctions
 public import TauCeti.RingTheory.SerreCondition.Basic
 import TauCeti.AlgebraicGeometry.Scheme.Depth
 import TauCeti.RingTheory.Localization.Away.AdjoinInv
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.Localization.FractionRing
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Hartogs intersection for Laurent chart families

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Hypergeometric.Basic
 public import Mathlib.Combinatorics.Enumerative.Stirling
+import TauCeti.Data.Nat.Choose.Basic
 
 /-!
 # Hypergeometric moments of arbitrary order

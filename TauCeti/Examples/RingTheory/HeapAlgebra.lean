@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Complex.Module
-public import TauCeti.RingTheory.HeapAlgebra.Basic
+import TauCeti.RingTheory.HeapAlgebra.Basic
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Example: a heap algebra without a rational point

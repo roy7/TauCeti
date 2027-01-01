@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.SheafCriterion
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Basic
 public import TauCeti.Topology.Sheaves.Adapted
+import TauCeti.CategoryTheory.Sites.IsSheafFor
+import TauCeti.CategoryTheory.Thin
 
 /-!
 # The structure presheaf is the limit of its values on rational opens

@@ -8,10 +8,12 @@ module
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
 public import Mathlib.Order.CountableSupClosed
-public import TauCeti.MeasureTheory.Constructions.Cylinder.SetSemiring
+import TauCeti.MeasureTheory.Constructions.Cylinder.SetSemiring
 import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 import TauCeti.MeasureTheory.Measure.Regular.SetAlgebra
 import TauCeti.MeasureTheory.SetSemiring
+public import Mathlib.MeasureTheory.SetSemiring
+public import Mathlib.MeasureTheory.Constructions.Cylinders
 
 /-!
 # Semi-open cylinder rectangles of a real process

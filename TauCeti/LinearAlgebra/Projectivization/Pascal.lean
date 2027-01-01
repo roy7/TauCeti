@@ -7,8 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.Projectivization.Collinear
 public import TauCeti.LinearAlgebra.Projectivization.Conic
-public import TauCeti.LinearAlgebra.Projectivization.Constructions
+import TauCeti.LinearAlgebra.Projectivization.Constructions
 import TauCeti.LinearAlgebra.Projectivization.Collinear
+public import Mathlib.LinearAlgebra.Projectivization.Constructions
 
 /-!
 # Pascal's theorem and the Braikenridge-Maclaurin theorem

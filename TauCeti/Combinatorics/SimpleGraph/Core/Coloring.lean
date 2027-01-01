@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Core.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Perfect.MinimalImperfect
 import Mathlib.Combinatorics.SimpleGraph.Finsubgraph
 import TauCeti.Combinatorics.SimpleGraph.Clique.Basic
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 
 /-!
 # Cores, colourings and cliques

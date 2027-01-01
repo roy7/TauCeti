@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.InvariantLattice
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.StableSubmodule
+import TauCeti.Algebra.Category.FrobeniusModuleCat.StableSubmodule
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Category
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Operations
+import TauCeti.Algebra.Category.FrobeniusModuleCat.Matrix.Operations
 
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Subalgebra
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Dual
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InverseTranspose
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # The matrix criterion for invariant lattices

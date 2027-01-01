@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Perturbation
 import TauCeti.Topology.Perfect
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Counting critical points

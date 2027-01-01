@@ -7,11 +7,11 @@ module
 
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
+import TauCeti.Algebra.Module.Submodule.Pointwise.SMulTop
 public import TauCeti.Algebra.Module.Submodule.Saturation
-public import TauCeti.LinearAlgebra.Finsupp.Pi
-public import TauCeti.LinearAlgebra.Quotient.Basic
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.LinearAlgebra.Finsupp.Pi
+import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.RingTheory.Ideal.Operations
 
 /-!
 # Saturated submodules cut out by the linear conditions that hold on them

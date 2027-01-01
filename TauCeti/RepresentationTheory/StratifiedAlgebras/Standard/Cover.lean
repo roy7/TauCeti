@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Trace.Reflection
+import TauCeti.Algebra.Module.Trace.Reflection
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Head
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 import TauCeti.CategoryTheory.Preadditive.Projective.Cover
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Standard modules as projective covers on lower sets

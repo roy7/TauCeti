@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
+import TauCeti.Analysis.Sobolev.WeakDeriv.Bilinear.Holder
 public import Mathlib.Analysis.InnerProductSpace.Dual
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # The scalar weak Leibniz rule in gradient form

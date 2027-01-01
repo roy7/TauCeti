@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 import TauCeti.LinearAlgebra.RootSystem.Weyl.DotAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Inversions and dominant functionals

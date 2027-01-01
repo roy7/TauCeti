@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
 
 /-!
 # The generic point of an elliptic curve has infinite order

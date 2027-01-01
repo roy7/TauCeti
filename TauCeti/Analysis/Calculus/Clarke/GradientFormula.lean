@@ -16,6 +16,7 @@ import TauCeti.Analysis.Calculus.Rademacher
 import TauCeti.Analysis.Convex.Caratheodory
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 import TauCeti.Topology.EMetricSpace.Lipschitz
+import TauCeti.Topology.Algebra.Module.NhdsProdNhdsGT
 
 /-!
 # Clarke's gradient formula

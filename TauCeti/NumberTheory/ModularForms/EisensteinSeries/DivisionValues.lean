@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Weighted
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Series
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Holomorphic division values of the Weierstrass derivative

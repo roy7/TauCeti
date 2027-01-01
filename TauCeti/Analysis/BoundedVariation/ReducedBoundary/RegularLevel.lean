@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Covering.EssentialBoundary.LevelSet
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
 import TauCeti.Topology.Frontier
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The reduced boundary of a regular superlevel set

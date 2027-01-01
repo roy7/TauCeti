@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.Away.Basic
-public import TauCeti.RingTheory.Syntomic.Composition
+import TauCeti.RingTheory.Syntomic.Composition
 import TauCeti.RingTheory.Syntomic.Smooth
+public import TauCeti.RingTheory.Syntomic.StandardSyntomic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Standard syntomic algebras and localization

@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Group.CrossedModule.Braiding
 public import TauCeti.Algebra.Group.End
-public import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+public import Mathlib.GroupTheory.GroupAction.OfQuotient
 
 /-!
 # The crossed module of fixed points

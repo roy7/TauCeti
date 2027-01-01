@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
-public import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Restrict
 public import Mathlib.AlgebraicGeometry.AffineSpace
+import TauCeti.AlgebraicGeometry.Morphisms.Syntomic.Smooth
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Check: the smooth locus of a scheme that is not pure-dimensional

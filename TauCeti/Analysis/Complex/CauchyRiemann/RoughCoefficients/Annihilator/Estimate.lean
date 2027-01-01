@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.Basic
-public import TauCeti.Analysis.Sobolev.Local.Wkp
+import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.Basic
+import TauCeti.Analysis.Sobolev.Local.Wkp
 import TauCeti.Analysis.Sobolev.Wkp.ClosedGraph
 import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The interior estimate for annihilators of real Cauchy–Riemann operators

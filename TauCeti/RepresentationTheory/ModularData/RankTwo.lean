@@ -15,6 +15,7 @@ import Mathlib.Tactic.ComputeDegree
 import TauCeti.Algebra.Field.Basic
 import TauCeti.NumberTheory.Real.GoldenRatio
 import TauCeti.NumberTheory.WeilPolynomial.TwoMulCos
+public import TauCeti.RepresentationTheory.ModularData.Verlinde
 
 /-!
 # Numerical modular data of rank two

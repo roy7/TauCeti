@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.Module.Self
-public import TauCeti.Analysis.CStarAlgebra.Module.Semidef
+import TauCeti.Analysis.CStarAlgebra.Module.Semidef
 public import TauCeti.Analysis.Normed.Operator.Completion
+public import TauCeti.Topology.Algebra.NonUnitalStarAlgebra
 
 /-!
 # Completions of pre-Hilbert and positive semidefinite C⋆-modules

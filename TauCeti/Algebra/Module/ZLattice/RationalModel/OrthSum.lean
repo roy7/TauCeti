@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Module.ZLattice.OrthSum
 public import TauCeti.Algebra.Module.ZLattice.RationalModel
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Operations
+import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # The rational model of an orthogonal direct sum

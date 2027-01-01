@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.MetricSegment
+import TauCeti.Geometry.Manifold.Riemannian.Distance.Energy
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.MetricSegment
 public import TauCeti.Topology.MetricSpace.DiscreteEnergy.Cyclic
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+public import TauCeti.Geometry.Manifold.PiecewisePath
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Discrete energy of sampled curves

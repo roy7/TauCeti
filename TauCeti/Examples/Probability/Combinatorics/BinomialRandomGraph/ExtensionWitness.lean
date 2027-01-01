@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.ExtensionWitness
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Regression examples: extension witnesses and their laws in binomial random graphs

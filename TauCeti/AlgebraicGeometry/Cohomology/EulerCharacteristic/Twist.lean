@@ -9,11 +9,11 @@ public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.Topology.KrullDimension
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.Length
-public import TauCeti.AlgebraicGeometry.LineBundle.Class
+import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.LineBundle.EulerCharacteristic
 public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.Modules.Stalk
-public import TauCeti.RingTheory.MvPolynomial.Evaluation.IntegerLattice
+import TauCeti.AlgebraicGeometry.Modules.Stalk
+import TauCeti.RingTheory.MvPolynomial.Evaluation.IntegerLattice
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.Free.Tensor
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
@@ -35,6 +35,14 @@ import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 import TauCeti.RingTheory.Artinian.FiniteLength
 import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The Euler characteristic of twists of a coherent sheaf is a numerical polynomial

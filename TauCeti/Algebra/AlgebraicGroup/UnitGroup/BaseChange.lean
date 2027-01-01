@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Points
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Scalar extension of the coordinate ring of units

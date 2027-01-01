@@ -11,7 +11,7 @@ public import Mathlib.Analysis.Normed.Ring.Basic
 public import Mathlib.Analysis.Normed.Ring.Lemmas
 public import Mathlib.RingTheory.TwoSidedIdeal.Instances
 public import TauCeti.Topology.Algebra.Ring.TwoSidedIdeal.Basic
-public import TauCeti.Topology.ApproximateUnit
+import TauCeti.Topology.ApproximateUnit
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.Normed.Ring.Lipschitz
 import TauCeti.Topology.MetricSpace.Equicontinuity

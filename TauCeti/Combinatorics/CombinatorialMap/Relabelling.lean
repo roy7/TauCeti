@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.CombinatorialMap.EulerCharacteristic
 public import TauCeti.Combinatorics.CombinatorialMap.Graph
 import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.Perm.Centralizer.Basic
 
 /-!
 # Relabelling the darts of a combinatorial map

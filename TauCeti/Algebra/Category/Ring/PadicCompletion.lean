@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Category.Ring.Basic
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.Ideal.Maps
-import TauCeti.Algebra.Algebra.Hom
+public import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # The `p`-adic completion functor on commutative rings

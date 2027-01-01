@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.ModificationChain.Coarsen
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Comparing any two bundles of a chain of modifications

@@ -5,12 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.Embedding
-public import TauCeti.Topology.MetricSpace.GromovHausdorff.Compactness
-public import TauCeti.Topology.MetricSpace.InductiveLimit
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.Embedding
+import TauCeti.Topology.MetricSpace.GromovHausdorff.Compactness
+import TauCeti.Topology.MetricSpace.InductiveLimit
 public import TauCeti.Topology.MetricSpace.Length
 import TauCeti.Topology.MetricSpace.Isometry.Restrict
 import Mathlib.Tactic.Linarith
+public import TauCeti.Topology.MetricSpace.GromovHausdorff.Marked.Basic
 
 /-!
 # Marked convergence of closed balls and proper limits

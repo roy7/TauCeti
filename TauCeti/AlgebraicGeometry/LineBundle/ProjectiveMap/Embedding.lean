@@ -5,9 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Immersion
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Immersion
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.AffineGenerators
 public import TauCeti.AlgebraicGeometry.LineBundle.Power
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 
 /-!
 # Projective immersions from affine nonvanishing covers

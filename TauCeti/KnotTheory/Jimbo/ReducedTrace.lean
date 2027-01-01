@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Jimbo.Enhancement.Laurent
+import TauCeti.KnotTheory.Jimbo.Enhancement.Laurent
 public import TauCeti.KnotTheory.Jimbo.Normalization
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 import TauCeti.KnotTheory.Markov.Skein
+public import TauCeti.Algebra.Polynomial.Laurent.Basic
 
 /-!
 # The reduced Jimbo trace

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 import Mathlib.RingTheory.IntegralDomain
 import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Range
+import TauCeti.FieldTheory.Galois.FixedField
+public import Mathlib.FieldTheory.KrullTopology
 
 /-!
 # Finite separable subextensions and open fixing subgroups

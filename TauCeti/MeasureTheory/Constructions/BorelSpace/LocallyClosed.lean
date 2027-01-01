@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.Topology.LocallyClosed
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 /-!
 # Measurable images of locally closed sets

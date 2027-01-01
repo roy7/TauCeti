@@ -16,6 +16,8 @@ import TauCeti.Algebra.Module.Submodule.Pointwise
 -- the integrality of `2 × 2` determinants with entries in `A`, `𝔞⁻¹` and `𝔞`.
 import TauCeti.RingTheory.FractionalIdeal.Basic
 import TauCeti.RingTheory.FractionalIdeal.Inverse
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The component groups `Γ₀(𝔫, 𝔞)` of `GL₂` over a fraction field

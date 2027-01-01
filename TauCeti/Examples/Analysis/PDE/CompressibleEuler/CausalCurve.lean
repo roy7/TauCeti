@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.CausalPast
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.CausalPast
+import TauCeti.Analysis.PDE.CompressibleEuler.CausalCurve.Basic
+public import TauCeti.Analysis.PDE.CompressibleEuler.CausalPast
 
 /-!
 # Causal curves and causal pasts for the static cone field

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cdf
 import Mathlib.Topology.Algebra.Module.Cardinality
 import TauCeti.Topology.Closure
+public import Mathlib.Probability.CDF
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak limits in the usual stochastic order

@@ -7,8 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Content.Scalars
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Representation
-public import TauCeti.RingTheory.Idempotents.Corner.Retract
+import TauCeti.RingTheory.Idempotents.Corner.Retract
 import TauCeti.RepresentationTheory.KLR.Basis
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The polynomial action of a fixed-content quiver Hecke algebra

@@ -16,6 +16,12 @@ import Mathlib.Algebra.DualNumber
 import TauCeti.Algebra.GCDMonoid.Finset
 import TauCeti.RingTheory.FormalGroup.SymmetricCocycle.SquareZero
 import TauCeti.RingTheory.MvPolynomial.Ideal
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The indecomposables of the Lazard ring

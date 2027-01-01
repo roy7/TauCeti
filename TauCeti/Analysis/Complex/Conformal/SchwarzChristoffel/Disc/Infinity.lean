@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Disc.Basic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.JordanPolygon
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.JordanPolygon
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Power
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Disc Schwarz--Christoffel maps with a vertex at infinity

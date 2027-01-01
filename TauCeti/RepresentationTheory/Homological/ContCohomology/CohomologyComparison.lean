@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CocycleComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The explicit model against the canonical object, in degrees one and two

@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.BaseSetChart
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
 public import TauCeti.Topology.Algebra.Module.PredualVector
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.LocalRep
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+public import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The distributional section of a section supported in one chart

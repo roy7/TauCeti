@@ -6,13 +6,22 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.CatMap
-public import TauCeti.Dynamics.TorusAutomorphism.FixedPointIndex
-public import TauCeti.Dynamics.TorusAutomorphism.Torsion.Zeta
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.FixedPointIndex
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Lefschetz
+import TauCeti.Dynamics.TorusAutomorphism.FixedPointIndex
+import TauCeti.Dynamics.TorusAutomorphism.Torsion.Zeta
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.FixedPointIndex
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Lefschetz
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.TorsionLabel.Torus
 import TauCeti.LinearAlgebra.FreeModule.Int
 import TauCeti.LinearAlgebra.Matrix.CokernelIndex
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Torus
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The orbit zeta function of the mapping torus of a linear torus automorphism

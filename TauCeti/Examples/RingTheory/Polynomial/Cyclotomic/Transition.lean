@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Transition
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Transition
 public import TauCeti.RingTheory.RootsOfUnity.Complex.CompatibleRoots
 
 /-!

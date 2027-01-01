@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
-public import TauCeti.MeasureTheory.Function.Lp.One
+import TauCeti.MeasureTheory.Function.Lp.One
 import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
-import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+public import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 
 /-!
 # The constant function `1` in the Bessel-potential spaces `H^{s,∞}`

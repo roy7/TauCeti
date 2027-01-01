@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Monoidal
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Composition
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.Covering
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Separated
-public import TauCeti.CategoryTheory.ObjectProperty.Extensions
+import TauCeti.CategoryTheory.ObjectProperty.Extensions
 public import TauCeti.RingTheory.Etale.Coordinates
 import TauCeti.CategoryTheory.Yoneda
 import TauCeti.RingTheory.FinitePresentation.MvPolynomial
 import TauCeti.RingTheory.MvPolynomial.Localization.AwayProdX.Etale
+import TauCeti.CategoryTheory.Subfunctor.Representable
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
 
 /-!
 # Étale charts, atlases and charting subfunctors

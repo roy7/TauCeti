@@ -8,11 +8,12 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Basic
 public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.MeasureTheory.Function.L2Space
-public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 import Mathlib.LinearAlgebra.SesquilinearForm.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Cutoff
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Tail weights

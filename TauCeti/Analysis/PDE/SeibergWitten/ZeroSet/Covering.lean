@@ -8,8 +8,9 @@ module
 public import Mathlib.Analysis.Real.Sqrt
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.MeasureTheory.Covering.PackingNumber
+import TauCeti.MeasureTheory.Covering.PackingNumber
 import TauCeti.Analysis.Calculus.PowerGrowth
+public import Mathlib.Topology.MetricSpace.CoveringNumbers
 
 /-!
 # Covering numbers from monotonicity estimates at large parameter

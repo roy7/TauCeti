@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
 public import TauCeti.Analysis.SpecialFunctions.Airy.Kernel
-public import TauCeti.Analysis.SpecialFunctions.Airy.Real
+import TauCeti.Analysis.SpecialFunctions.Airy.Real
 public import TauCeti.MeasureTheory.Function.L2Space.HalfLineTranslate
 import Mathlib.Analysis.Analytic.Uniqueness
 import TauCeti.Analysis.Complex.ParametricIntegralHolomorphy
@@ -23,6 +23,10 @@ import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.MeasureTheory.Integral.RankOne
+import TauCeti.Analysis.Fourier.Continuous
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Airy transform on `L²(0, ∞)`

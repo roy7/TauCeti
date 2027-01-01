@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Order.Lattice.Basic
+import TauCeti.Analysis.Normed.Order.Lattice.Basic
 public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 import TauCeti.Algebra.Order.Group.DimensionGroup.OrderIdeal
 import TauCeti.Algebra.Order.Group.Lattice
@@ -21,6 +21,8 @@ import Mathlib.Analysis.Normed.Operator.NNNorm
 import Mathlib.Analysis.Normed.Operator.Bilinear
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
+public import Mathlib.Analysis.Normed.Operator.Basic
+public import Mathlib.Analysis.Normed.Order.Lattice
 
 /-!
 # Order continuity of the dual norm

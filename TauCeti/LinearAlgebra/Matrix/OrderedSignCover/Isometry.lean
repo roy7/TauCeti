@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.OrderedSignCover
-public import TauCeti.RingTheory.Binomial
+import TauCeti.RingTheory.Binomial
+public import Mathlib.RingTheory.Binomial
 
 /-!
 # Lifting lattice isometries to the ordered sign cover

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
-public import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
+import TauCeti.Analysis.CStarAlgebra.Matrix.EuclideanCLM
+import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Matrix-unit checks for the normalized trace and 2-norm

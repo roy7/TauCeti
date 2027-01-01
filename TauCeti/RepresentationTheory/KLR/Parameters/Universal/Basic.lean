@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.BraidPolynomial
 public import TauCeti.RepresentationTheory.KLR.UniversalCoefficients.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The universal quiver Hecke parameter family

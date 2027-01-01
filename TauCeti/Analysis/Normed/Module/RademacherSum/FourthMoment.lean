@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
+import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
 public import TauCeti.Analysis.Normed.Module.RademacherSum.OptimalConstant.Basic
 import TauCeti.Analysis.Normed.Module.RademacherSum.Hypercontractive
 import TauCeti.Analysis.Fourier.BooleanCube.PowerEnergy
 import TauCeti.Analysis.Fourier.BooleanCube.Laplacian
 import Mathlib.Analysis.SpecificLimits.Basic
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 
 /-!
 # Fourth moments and sharpness of Rademacher comparison

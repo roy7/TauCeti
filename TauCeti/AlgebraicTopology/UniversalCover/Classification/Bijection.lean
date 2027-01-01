@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Regular
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Unpointed
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Existence
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Regular
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Unpointed
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pointed.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.SubgroupQuotient
 
 /-!
 # Subgroups parametrise the pointed connected covers bijectively

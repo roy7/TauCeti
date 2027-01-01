@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.RationalHomotopy.SullivanAlgebra
-public import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative.BaseChange
+import TauCeti.RingTheory.GradedAlgebra.FreeGradedCommutative.BaseChange
 import TauCeti.RingTheory.GradedAlgebra.PositivePart.BaseChange
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Scalar extension of Sullivan algebras

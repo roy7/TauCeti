@@ -5,17 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Strip.Glued.GluingMap
+import TauCeti.Analysis.Sobolev.Strip.Glued.GluingMap
 public import TauCeti.Geometry.Symplectic.Floer.Pregluing
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
-public import TauCeti.Geometry.Symplectic.Floer.Splicing
+import TauCeti.Geometry.Symplectic.Floer.Splicing
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
 import TauCeti.Topology.UniformSpace.HeineCantor
 import TauCeti.Topology.UniformSpace.UniformConvergence.Periodic
+public import TauCeti.Analysis.Gluing.Coefficient
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Analysis.Calculus.FDeriv.Prod
 
 /-!
 # The linearized Floer operator along a pre-glued map

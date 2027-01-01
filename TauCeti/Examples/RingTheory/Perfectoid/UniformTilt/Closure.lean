@@ -10,6 +10,48 @@ public import TauCeti.RingTheory.Perfectoid.Padic
 public import TauCeti.NumberTheory.Padics.Complex.Basic
 public import TauCeti.RingTheory.Huber.Prod
 public import Mathlib.Algebra.CharP.Basic
+public import TauCeti.RingTheory.Perfectoid.UniformTilt.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import Mathlib.NumberTheory.Padics.Complex
+public import TauCeti.RingTheory.Huber.Normed
+public import Mathlib.Analysis.Normed.Field.Instances
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.Perfectoid.PerfectRing
+import TauCeti.RingTheory.Huber.Perfect
+import TauCeti.RingTheory.Ideal.Flat
+import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.RingTheory.Perfectoid.FontaineTheta
+import TauCeti.RingTheory.Perfectoid.Untilt
+import TauCeti.Algebra.Ring.NonZeroDivisors
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+import TauCeti.RingTheory.AdicCompletion.Frobenius
+import TauCeti.RingTheory.WittVector.Primitive.Quotient
+import TauCeti.RingTheory.AdicCompletion.Quotient
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.WittVector.Complete
+import TauCeti.RingTheory.WittVector.Teichmuller.Coeff
+import TauCeti.RingTheory.AdicCompletion.Perfection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.Jacobson.Associated
+import TauCeti.RingTheory.WittVector.Units
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Topology.Algebra.Valued.NormedValued
+import TauCeti.RingTheory.Valuation.Integers
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.Teichmuller
+import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Algebra.Group.Submonoid.Membership
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Ideal.Quotient.PowLift
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Checks for perfectoid closures

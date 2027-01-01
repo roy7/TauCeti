@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Comp
 import TauCeti.Geometry.Manifold.NormalForm.Theorem
 import TauCeti.LinearAlgebra.LinearMap.Range
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Subimmersions and the constant rank theorem on Banach manifolds

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.MappingTorus.FiberPeriod
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Symm
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The area transgressions of a diffeomorphism and of its inverse

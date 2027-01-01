@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FaithfullyFlatPoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FaithfullyFlatPoints
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Basic
+public import Mathlib.RingTheory.RingHom.FaithfullyFlat
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unipotence under faithfully flat morphisms

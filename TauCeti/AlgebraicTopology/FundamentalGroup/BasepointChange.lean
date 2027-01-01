@@ -7,12 +7,14 @@ module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 public import TauCeti.Algebra.Group.NormalizerQuotient.Conjugation
 import Mathlib.Tactic.Group
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.Homeomorph.Basic
 import TauCeti.Topology.Homotopy.Path
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Basepoint change for fundamental groups

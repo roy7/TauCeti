@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric
 import TauCeti.MeasureTheory.Measure.LevyProkhorovMetric.Separable
 import TauCeti.Topology.EMetricSpace.MetricCoupling.Sigma
 import TauCeti.Topology.MetricSpace.HausdorffDistance
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Gromov–Hausdorff–Prokhorov convergence in one common space

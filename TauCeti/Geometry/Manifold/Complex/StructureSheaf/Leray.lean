@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Dolbeault
-public import TauCeti.Topology.Sheaves.Cech.DegreeOne
-public import TauCeti.Topology.Sheaves.Cech.Functoriality
-public import TauCeti.Topology.Sheaves.Leray.Colimit
-public import TauCeti.Topology.Sheaves.SupportedCohomology.UnderlyingAbelian
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Dolbeault
+import TauCeti.Topology.Sheaves.Cech.DegreeOne
+import TauCeti.Topology.Sheaves.Cech.Functoriality
+import TauCeti.Topology.Sheaves.Leray.Colimit
+import TauCeti.Topology.Sheaves.SupportedCohomology.UnderlyingAbelian
+public import TauCeti.Topology.Sheaves.Cech.Cofinal
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
+public import TauCeti.Topology.Sheaves.SupportedCohomology.Module
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+public import TauCeti.Algebra.Category.Grp.FilteredColimits
 
 /-!
 # Coordinate discs are acyclic for the holomorphic structure sheaf

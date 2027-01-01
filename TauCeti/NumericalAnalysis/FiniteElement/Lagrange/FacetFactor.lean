@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Element
+import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Element
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import TauCeti.Analysis.Normed.Affine.Simplex
+public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+public import TauCeti.LinearAlgebra.AffineSpace.Simplex.AffineBasis
 
 /-!
 # Factoring out a barycentric coordinate

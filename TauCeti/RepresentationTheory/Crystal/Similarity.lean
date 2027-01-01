@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Crystal.Highest
+import TauCeti.RepresentationTheory.Crystal.Highest
 import Mathlib.Tactic.Linarith
 import TauCeti.Data.Option.Basic
+public import TauCeti.RepresentationTheory.Crystal.Component
 
 /-!
 # Similarity morphisms of normal crystals

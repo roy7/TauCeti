@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Basic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Quotient
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Quotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed immersions are monomorphisms

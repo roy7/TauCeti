@@ -7,12 +7,14 @@ module
 
 public import TauCeti.Analysis.AbsoluteValue.Place
 public import TauCeti.Analysis.AbsoluteValue.ValuationSubring
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Comparison
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Comparison
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
 
 import Mathlib.RingTheory.Ideal.GoingUp
 import TauCeti.Analysis.AbsoluteValue.Frobenius
 import TauCeti.NumberTheory.NumberField.PlacesOver.ValuationSubring
+public import TauCeti.Analysis.AbsoluteValue.Inertia
+import TauCeti.RingTheory.Frobenius
 
 /-!
 # Finite places of `F^alg` and maximal ideals of the algebraic integers

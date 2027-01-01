@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecificLimits.Basic
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
-public import TauCeti.NumberTheory.NumberField.Units.Dirichlet
+import TauCeti.NumberTheory.NumberField.Units.Dirichlet
 
 /-!
 # The Koecher support theorem for coefficient families at a Hilbert cusp

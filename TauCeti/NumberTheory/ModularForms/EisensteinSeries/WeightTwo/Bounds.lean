@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Subspace
-public import TauCeti.NumberTheory.ArithmeticFunction.DivisorBounds
+import TauCeti.NumberTheory.ArithmeticFunction.DivisorBounds
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Coefficient bounds for weight-two Eisenstein series

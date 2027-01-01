@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic
+import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.Integrability
 import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.Log.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.MeanValueInequality
 import TauCeti.MeasureTheory.Integral.NormRpow
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The mean-value inequality for the logarithm of a function with zeros

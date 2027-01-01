@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Fourier.FourierTransform
-public import TauCeti.Analysis.Fourier.WeilIndex.Signature
+import TauCeti.Analysis.Fourier.WeilIndex.Signature
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import TauCeti.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import TauCeti.LinearAlgebra.QuadraticForm.Matrix
 import TauCeti.LinearAlgebra.QuadraticForm.Spectrum
 import TauCeti.Topology.Algebra.AddChar
 import TauCeti.Topology.Algebra.QuadraticForm.Continuity
+public import TauCeti.Analysis.Fourier.WeilIndex.Real
 
 /-!
 # The real Weil index as the scalar in the Fourier transform of `𝐞 ∘ Q`

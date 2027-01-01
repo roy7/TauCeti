@@ -11,6 +11,10 @@ import TauCeti.NumberTheory.ModularForms.ModularSymbols.Period.Hecke
 import TauCeti.NumberTheory.ModularForms.ModularSymbols.Period.Injective
 import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The integral Hecke algebra of the newspace

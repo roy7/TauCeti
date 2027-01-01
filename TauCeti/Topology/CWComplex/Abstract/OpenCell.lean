@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Category.TopCat.OpenEmbedding
-public import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+import TauCeti.Topology.Category.TopCat.OpenEmbedding
+import TauCeti.Topology.CWComplex.Abstract.ClosedEmbedding
+public import Mathlib.Topology.CWComplex.Abstract.Basic
+import TauCeti.AlgebraicTopology.Disk
+import TauCeti.CategoryTheory.Limits.Types.Pushouts
+import Mathlib.CategoryTheory.Limits.Types.Coproducts
 
 /-!
 # The open cells of a categorical relative CW complex

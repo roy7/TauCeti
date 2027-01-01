@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.AbelianLayer
-public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.Existence
+import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.Existence
+public import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # The local class-field correspondence

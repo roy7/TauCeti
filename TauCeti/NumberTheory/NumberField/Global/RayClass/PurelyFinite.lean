@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.QuotientGroup.KerEquiv
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.ClassNumber
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
+import TauCeti.NumberTheory.NumberField.Global.RayClass.ClassNumber
 import TauCeti.RingTheory.Ideal.Quotient.DedekindDomain
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Exact
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Moduli without archimedean conditions and their residue-unit quotients

@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lagrangian.Torsor
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.CechDeRham
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Restrict
+import TauCeti.Topology.Sheaves.Cech.Cocycle.Class
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Lagrangian class of a regular Lagrangian torus fibration in `H¹(B; Z¹/Λ)`

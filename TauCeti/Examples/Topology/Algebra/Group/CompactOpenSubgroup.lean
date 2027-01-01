@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.Padics.GeneralLinearGroup.Integral
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.CompactOpenSubgroup
 import TauCeti.NumberTheory.HeckeRing.GLn.LowerTriCosets
 import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Examples of compact open subgroups

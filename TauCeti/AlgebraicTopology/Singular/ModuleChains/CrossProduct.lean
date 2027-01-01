@@ -10,6 +10,8 @@ public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Algebra.Homology.ShortComplex.Abelian
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 public import TauCeti.AlgebraicTopology.Singular.EilenbergZilber
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The simplicial cross product of singular chains with coefficients in a ring

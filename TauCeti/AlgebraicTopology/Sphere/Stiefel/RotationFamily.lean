@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.Geometry.Manifold.Degree.StiefelRotation
+import TauCeti.Geometry.Manifold.Degree.StiefelRotation
 import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
 import TauCeti.Geometry.Manifold.Degree.Homological
 import TauCeti.Geometry.Manifold.Instances.Stiefel.Projection
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Geometry.Sphere.Equator
+public import TauCeti.Geometry.Manifold.Instances.Stiefel.Rotation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Stiefel rotation family on fundamental classes

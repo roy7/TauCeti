@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Units.Log.FiniteIndex
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+import TauCeti.NumberTheory.NumberField.Units.Log.FiniteIndex
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.NumberTheory.NumberField.Units.Log.Hyperplane
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 
 /-!
 # The units of a number field at a level of the finite ideles

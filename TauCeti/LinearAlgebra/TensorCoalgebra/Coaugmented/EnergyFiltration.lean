@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Basic.Real.Basic
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Insertion
+import TauCeti.Algebra.BigOperators.Finset.Range
 
 /-!
 # The energy filtration of tensor words

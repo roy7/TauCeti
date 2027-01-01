@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Ambient
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pushforward
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Ambient
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Pushforward
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere.CapCompactification.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
+import TauCeti.Geometry.Symplectic.Manifold.Sphere.ProductCurve
 import TauCeti.Analysis.Real.Sqrt
+import TauCeti.Geometry.Symplectic.Manifold.Opens
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Prod
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The seed spheres of the capped manifold

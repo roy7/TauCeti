@@ -11,6 +11,9 @@ import TauCeti.Analysis.Calculus.ParametricFDeriv
 import TauCeti.Analysis.Calculus.IteratedDeriv.FaaDiBruno
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.Calculus.Morse.Cerf
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Birth–death degeneracies under a change of coordinates

@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.Semilinear.Energy.Basic
 public import TauCeti.Analysis.PDE.Yamabe.Bubble.GroundState
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Energy trapping below the ground state `W`

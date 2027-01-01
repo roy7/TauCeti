@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Conjugation
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Conjugation
+public import TauCeti.LinearAlgebra.RootSystem.Alcove
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Basic
+public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Automorphism
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Flip
 
 /-!
 # The affine roots that are nonnegative on a translate of the base alcove

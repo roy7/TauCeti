@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.Length
 public import Mathlib.Data.Set.Card
 import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
 import TauCeti.LinearAlgebra.RootSystem.Weyl.CorootForm
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The admissible set of a cocharacter

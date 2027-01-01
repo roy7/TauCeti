@@ -5,7 +5,7 @@ Authors: Bryan Ehrlich
 -/
 module
 
-public import TauCeti.Algebra.Jordan.Basic
+import TauCeti.Algebra.Jordan.Basic
 public import Mathlib.Algebra.Algebra.NonUnitalSubalgebra
 public import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 public import Mathlib.Data.Fin.VecNotation
@@ -16,6 +16,8 @@ public import TauCeti.RingTheory.NonUnitalSubring.Defs
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.DirectSum.Internal
 import Mathlib.Tactic.LinearCombination
+import TauCeti.Algebra.Regular.SMul
+public import Mathlib.Algebra.Jordan.Basic
 
 /-!
 # Peirce decomposition at an idempotent

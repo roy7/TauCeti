@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SpecialLinear.Root.Brackets
+import TauCeti.Algebra.Lie.SpecialLinear.Root.Brackets
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # Generation by adjacent special linear root vectors

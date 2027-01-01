@@ -7,10 +7,13 @@ module
 
 public import Mathlib.Analysis.Calculus.FDeriv.Defs
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.Convex.SingularSet
-public import TauCeti.Analysis.InnerProductSpace.OrthogonalLine.HausdorffDimension
+import TauCeti.Analysis.Convex.SingularSet
+import TauCeti.Analysis.InnerProductSpace.OrthogonalLine.HausdorffDimension
 import TauCeti.Analysis.Convex.Separation
 import TauCeti.Analysis.Convex.Subgradient.Image
+public import TauCeti.Analysis.Convex.Subdifferential.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Topology.MetricSpace.HausdorffDimension
 
 /-!
 # Singular sets and effective-domain frontiers of convex functions in finite dimension

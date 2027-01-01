@@ -5,13 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Components
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Components
 import TauCeti.Algebra.AlgebraicGroup.Connected.Descent
 import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.Connected
 import TauCeti.Algebra.AlgebraicGroup.FiniteType.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Takeuchi.Kernel
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Etale
+import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.TrivialIdentity
+public import TauCeti.Algebra.AlgebraicGroup.Connected.ComponentGroup.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The universal property of the component group and étale quotients

@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.SpecialLinear
-public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.ArtinianLift
+import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.SpecialLinear
+import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.ArtinianLift
+public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.Completion
+public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Twist
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The affine character fibers over a varying base for `SLₙ`

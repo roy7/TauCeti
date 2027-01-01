@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Dual
+import TauCeti.Algebra.Lie.Dual
 public import TauCeti.Algebra.Lie.GeneralLinear.Basic
 public import TauCeti.Algebra.Lie.GeneralLinear.TraceForm
 public import Mathlib.Algebra.Lie.Classical

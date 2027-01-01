@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein
+import TauCeti.GroupTheory.SpecificGroups.Braid.HeckeSkein
 public import TauCeti.KnotTheory.Markov.Basic
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.MonoidAlgebra.Basis
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Skein relations determine Markov invariants

@@ -10,6 +10,11 @@ public import Mathlib.CategoryTheory.Idempotents.Basic
 import TauCeti.CategoryTheory.Preadditive.EilenbergSwindle
 import TauCeti.CategoryTheory.Triangulated.FullSubcategory
 import TauCeti.CategoryTheory.Triangulated.Karoubi.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Idempotents split in a pretriangulated category with countable coproducts

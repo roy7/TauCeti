@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Frequency.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.Frequency.Basic
 public import Mathlib.RingTheory.Binomial
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Expansion
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # The Bessel weight as a classical symbol

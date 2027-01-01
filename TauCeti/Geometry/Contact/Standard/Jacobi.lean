@@ -11,6 +11,10 @@ import TauCeti.Geometry.Contact.Rescale
 import TauCeti.Geometry.Contact.Standard.Hamiltonian
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Prod
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Jacobi bracket of the standard contact form

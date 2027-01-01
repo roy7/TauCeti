@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.Complete
-public import TauCeti.Combinatorics.ElectricalNetwork.EdgeResistance
+import TauCeti.Combinatorics.ElectricalNetwork.Complete
+import TauCeti.Combinatorics.ElectricalNetwork.EdgeResistance
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.Flow
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The lower bound for the resistance of an edge: sharpness and connectivity

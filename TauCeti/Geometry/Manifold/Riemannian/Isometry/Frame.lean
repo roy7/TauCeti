@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Ext
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import Mathlib.Topology.Connected.LocallyConnected
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Finite frame determination of Riemannian isometries

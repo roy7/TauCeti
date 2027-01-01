@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 -- Public: the statements compare the `map_values` witness with another directing measure.
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Map
 -- Public: the conclusions are consequences of almost-sure uniqueness of directing measures.
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Unique
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Unique
 -- Non-public: used to replace the mapped process by an a.e.-equal process.
 import TauCeti.Probability.Exchangeability.ConditionallyIID.Congr
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
 
 /-!
 # Compatibility of directing measures with measurable maps

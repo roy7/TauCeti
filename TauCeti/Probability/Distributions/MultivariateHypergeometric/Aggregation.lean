@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Marginal
+import TauCeti.Probability.Distributions.MultivariateHypergeometric.Marginal
 public import Mathlib.Topology.Algebra.Monoid.FunOnFinite
 public import Mathlib.Probability.HasLaw
+public import TauCeti.Probability.Distributions.Hypergeometric.Basic
+public import TauCeti.Probability.Distributions.MultivariateHypergeometric.Basic
+import TauCeti.Data.Nat.Choose.Vandermonde
 
 /-!
 # Aggregation of the multivariate hypergeometric distribution

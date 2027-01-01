@@ -7,10 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.GenericPoint
+import TauCeti.AlgebraicGeometry.IdealSheaf.GenericPoint
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Generic points of irreducible effective Cartier divisors

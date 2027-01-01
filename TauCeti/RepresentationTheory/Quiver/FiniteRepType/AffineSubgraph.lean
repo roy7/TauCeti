@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
-public import TauCeti.RepresentationTheory.Quiver.AffineE8.Zigzag
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Tree
+import TauCeti.RepresentationTheory.Quiver.AffineE8.Zigzag
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Tree
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+public import TauCeti.RepresentationTheory.Quiver.AffineD.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE6.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE7.Basic
+public import TauCeti.RepresentationTheory.Quiver.AffineE8.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graphs which are not Dynkin diagrams contain affine diagrams

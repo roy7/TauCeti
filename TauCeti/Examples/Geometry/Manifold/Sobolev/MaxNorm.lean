@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Sobolev.Map.Euclidean
+import TauCeti.Geometry.Manifold.Sobolev.Map.Euclidean
 public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
 
 /-!
 # The norm of a weak differential for the maximum norm of the plane

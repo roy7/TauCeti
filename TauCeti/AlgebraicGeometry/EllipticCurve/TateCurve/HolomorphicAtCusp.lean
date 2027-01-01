@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularForm.WeaklyHolomorphic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.QExpansion
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.QExpansion
 import TauCeti.RingTheory.Localization.Away.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Holomorphy at the cusp

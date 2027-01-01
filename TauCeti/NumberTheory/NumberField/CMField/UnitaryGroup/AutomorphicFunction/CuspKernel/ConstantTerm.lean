@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel.Radical
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel.Radical
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.FormOfType
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Radical
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.MeasurableConvolution
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Compact
+public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Basic
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Constant terms along unipotent radicals vanish

@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.SymbolAlgebra
-public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Invariant
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.SymbolAlgebra
+import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Invariant
 public import TauCeti.NumberTheory.LocalField.WorkedExamples.Padic.Teichmuller
 import Mathlib.FieldTheory.KummerPolynomial
 import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Steinberg
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Basic
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Basic
+import TauCeti.NumberTheory.LocalField.Padic
+public import TauCeti.Algebra.SymbolAlgebra.CentralSimple
+public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.CentralSimple.Basic
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The cubic norm-residue symbol of `3` and `7` over `ℚ_7`

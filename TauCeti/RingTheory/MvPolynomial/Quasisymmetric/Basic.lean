@@ -7,13 +7,14 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.Algebra.MvPolynomial.Rename
-public import TauCeti.Combinatorics.Enumerative.Composition
+import TauCeti.Algebra.MvPolynomial.Rename
+import TauCeti.Combinatorics.Enumerative.Composition
 public import TauCeti.RingTheory.MvPowerSeries.Quasisymmetric
 import TauCeti.Data.Finsupp.Weight
 import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.RingTheory.MvPowerSeries.Rename
 import Mathlib.SetTheory.Cardinal.Arithmetic
+import TauCeti.RingTheory.MvPowerSeries.Basic
 
 /-!
 # Quasisymmetric polynomials

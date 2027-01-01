@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Weyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Weyl
 public import TauCeti.LinearAlgebra.Matrix.LDU
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Word
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Triangular factors and the Weyl-representative big-cell test

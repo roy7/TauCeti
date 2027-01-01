@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.LineFrame
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Reparametrization
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Reparametrization
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator of an embedded curve in a frame of its normal line

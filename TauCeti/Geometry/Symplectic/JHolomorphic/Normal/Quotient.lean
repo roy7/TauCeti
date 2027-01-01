@@ -7,8 +7,14 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Sections
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Sections
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Quotient
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal Cauchy–Riemann operator is the quotient of the linearized operator

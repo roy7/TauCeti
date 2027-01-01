@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Coinduced.Precomp
 public import TauCeti.RepresentationTheory.Smooth.Basic
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Restricting coinduction to a supplement

@@ -7,8 +7,12 @@ module
 
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.Topology.Algebra.ValuativeRel.Completion
-public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
-public import TauCeti.Topology.Algebra.ValuativeRel.AdicTopology
+import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
+import TauCeti.Topology.Algebra.ValuativeRel.AdicTopology
+public import Mathlib.Topology.Algebra.Valued.ValuativeRel
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Arithmetic invariants of the completion of a valued field

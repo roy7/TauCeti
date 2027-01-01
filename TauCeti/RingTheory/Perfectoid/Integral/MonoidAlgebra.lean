@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Integral.Completion
+import TauCeti.RingTheory.Perfectoid.Integral.Completion
 
 import TauCeti.Algebra.MonoidAlgebra.Basic
 import TauCeti.RingTheory.Ideal.Quotient.MonoidAlgebra
 import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.Algebra.GroupWithZero.NonZeroDivisors
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Completed monoid algebras that are integral perfectoid

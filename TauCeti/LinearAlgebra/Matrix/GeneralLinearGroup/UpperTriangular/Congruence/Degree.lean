@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Co
 
 import TauCeti.GroupTheory.Coset.Card
 import TauCeti.GroupTheory.GroupAction.ConjAct
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 
 /-!
 # Diagonal double-coset degrees for triangular congruence subgroups

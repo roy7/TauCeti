@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Green.HalfPlane
+import TauCeti.Analysis.Green.HalfPlane
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Green's formula on the half-plane for `∂_s + J ∂_t + S` with variable coefficients

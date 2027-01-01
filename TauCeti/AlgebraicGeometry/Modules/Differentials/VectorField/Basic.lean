@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Restricted.Toral
+import TauCeti.Algebra.Lie.Restricted.Toral
 public import TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 public import TauCeti.AlgebraicGeometry.Scheme.Characteristic
 public import TauCeti.RingTheory.Derivation.PPow
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # The restricted Lie algebra of vector fields on a scheme

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Analysis.Meromorphic.Counting.Certificate
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.GRH
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
+public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
 
 /-!
 # Zeros on the critical line

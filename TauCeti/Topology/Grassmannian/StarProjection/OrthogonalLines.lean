@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.Grassmannian.StarProjection.Action
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Orthogonal families of lines in the projection-form Grassmannian

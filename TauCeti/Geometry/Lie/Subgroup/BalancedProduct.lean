@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 public import TauCeti.Geometry.Lie.Subgroup.Quotient
-public import TauCeti.Geometry.Manifold.GroupAction.BalancedProduct
+import TauCeti.Geometry.Manifold.GroupAction.BalancedProduct
 public import TauCeti.Topology.Covering.BalancedProduct.RightTranslation
 
 import TauCeti.Geometry.Lie.Subgroup.Conjugate
@@ -15,6 +15,8 @@ import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Prod
 
 /-!
 # The balanced product `G ×_K Z` of a Lie group with a manifold acted on by a closed subgroup

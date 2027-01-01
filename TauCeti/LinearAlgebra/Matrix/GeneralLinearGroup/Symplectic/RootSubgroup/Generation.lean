@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.EuclideanDomain.Field
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootGeneration
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootGeneration
 public import TauCeti.RingTheory.StableRange
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ColumnRowFixing
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.EntriesAndInv
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.SumRootGeneration
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Index
+import TauCeti.Data.Matrix.Basis
 
 /-!
 # Symplectic generation over a Euclidean domain or in stable range one

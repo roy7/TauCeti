@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Energy
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Energy
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
 import TauCeti.Geometry.Symplectic.Floer.Chart
 import TauCeti.Geometry.Symplectic.Floer.Compactness.EnergyDensity
@@ -14,6 +14,13 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Bubble.Tree
 import TauCeti.MeasureTheory.Integral.EnergyConcentration
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Congr
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Closed
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Capped
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bubble trees on the four pieces at the long-neck end of the capped comparison family

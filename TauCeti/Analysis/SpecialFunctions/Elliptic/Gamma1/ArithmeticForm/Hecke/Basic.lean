@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.HeckeSum.Basic
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ArithmeticForm.Basic
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.Basic
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.ArithmeticForm.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.CharZero
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.ArithmeticForm.Cusps
@@ -16,6 +16,7 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.Gamma1.HeckeSum
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.QExpansion
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.LevelSupported
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 
 /-!
 # Hecke operators on arithmetic modular forms over `ℂ`

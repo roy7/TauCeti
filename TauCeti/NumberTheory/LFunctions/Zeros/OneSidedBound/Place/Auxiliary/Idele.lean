@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Level
-public import TauCeti.NumberTheory.ModularForms.ThetaLift.WeilIdele.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Support
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+import TauCeti.NumberTheory.ModularForms.ThetaLift.WeilIdele.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel.Support
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 import TauCeti.NumberTheory.ModularForms.ThetaLift.WeilIdele.Ideal
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 
 /-!
 # The auxiliary idele and the levels at the chosen places

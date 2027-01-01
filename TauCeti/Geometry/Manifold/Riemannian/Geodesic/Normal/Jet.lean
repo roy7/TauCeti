@@ -6,10 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Coordinates
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Jet.Fourth
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Jet.Fourth
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.DifferentiatedSymmetries
 import Mathlib.Tactic.Module
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Jet
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Bianchi
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Metric
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Regularity
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Quadratic and cubic metric jets in normal coordinates

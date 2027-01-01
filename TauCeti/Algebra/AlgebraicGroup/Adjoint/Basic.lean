@@ -5,8 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Center.Isomorphism
+import TauCeti.Algebra.AlgebraicGroup.Center.Isomorphism
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 
 /-!
 # Adjoint semisimple affine groups in Hopf coordinates

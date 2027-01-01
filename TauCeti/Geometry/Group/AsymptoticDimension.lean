@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Group.QuasiIsometric
-public import TauCeti.Geometry.Group.WordMetric.Coarse
+import TauCeti.Geometry.Group.WordMetric.Coarse
 public import TauCeti.Geometry.Group.WordMetric.Prod
-public import TauCeti.Topology.MetricSpace.AsymptoticDimension.CoarseEmbedding
-public import TauCeti.Topology.MetricSpace.AsymptoticDimension.Product
+import TauCeti.Topology.MetricSpace.AsymptoticDimension.CoarseEmbedding
+import TauCeti.Topology.MetricSpace.AsymptoticDimension.Product
 public import Mathlib.GroupTheory.Schreier
 import TauCeti.Topology.MetricSpace.AsymptoticDimension.NormedSpace
+public import TauCeti.Topology.MetricSpace.AsymptoticDimension.Basic
 
 /-!
 # The asymptotic dimension of a finitely generated group

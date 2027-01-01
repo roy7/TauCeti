@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Flat.FilteredFree
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Pure
-public import TauCeti.RingTheory.Flat.Balanced.SingleObj
+import TauCeti.RingTheory.Flat.Balanced.SingleObj
 
 import Mathlib.CategoryTheory.Abelian.Exact
 import TauCeti.CategoryTheory.Presentable.CardinalPure
+public import TauCeti.RingTheory.Flat.Balanced.Basic
+public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Lazard's theorem for flat modules over a ring

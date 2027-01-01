@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.Distinguished
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.Dagger.Distinguished
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+public import TauCeti.RingTheory.Dagger.WashnitzerAlgebra
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+public import TauCeti.RingTheory.PowerSeries.MulDistinguished
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Weierstrass division and preparation for overconvergent series in one variable

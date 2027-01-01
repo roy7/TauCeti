@@ -5,7 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+public import TauCeti.CategoryTheory.Sites.Descent.PullHomMapObj
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
 
 /-!
 # Pullback of frames along a commuting square

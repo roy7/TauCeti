@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Spectrum.Basic
-public import TauCeti.Analysis.PDE.ClassicalSolution
+import TauCeti.Analysis.PDE.ClassicalSolution
 public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import TauCeti.Analysis.Calculus.FDeriv.Pi.SeparatedProduct
 import TauCeti.Analysis.Calculus.Deriv.Second
@@ -18,6 +18,7 @@ import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Orthogonality
 import TauCeti.LinearAlgebra.QuadraticForm.IntegerPoints
 import Mathlib.MeasureTheory.Integral.Pi
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 /-!
 # The Dirichlet spectrum of `-Δ` on a box

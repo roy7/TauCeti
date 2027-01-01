@@ -12,6 +12,8 @@ import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
 import TauCeti.NumberTheory.LFunctions.Data.LogDeriv
 import TauCeti.NumberTheory.LFunctions.Dirichlet.LogDeriv
+import TauCeti.NumberTheory.DirichletCharacter.Even
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Logarithmic derivatives on left-hand Dirichlet contours

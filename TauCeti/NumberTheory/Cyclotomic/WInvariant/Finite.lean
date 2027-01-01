@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.IsSepClosed
 public import Mathlib.NumberTheory.NumberField.Units.Basic
-public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
+import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
 public import TauCeti.RingTheory.RootsOfUnity.PPower
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
@@ -20,6 +20,8 @@ import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.RingTheory.RootsOfUnity.Torsion
+public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Basic
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Finiteness of `W_i(F)`

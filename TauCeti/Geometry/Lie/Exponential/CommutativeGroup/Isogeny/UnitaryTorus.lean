@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
-public import TauCeti.Geometry.Lie.Subgroup.Kernel
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isogeny
+import TauCeti.Geometry.Lie.Subgroup.Kernel
 public import TauCeti.Analysis.Matrix.UnitaryGroup.CentralIsogeny
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Period lattices under the central isogeny of the torus of `U(2)`

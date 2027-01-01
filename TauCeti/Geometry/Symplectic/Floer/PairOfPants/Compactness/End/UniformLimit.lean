@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.FloerOperator
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.FloerOperator
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Geometry.Symplectic.Floer.Compactness.UniformLimit
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Locally uniform limits of translated ends of Floer pairs of pants are limits in `C¹`

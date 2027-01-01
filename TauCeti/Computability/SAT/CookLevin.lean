@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.ComplexityClasses
-public import TauCeti.Computability.SAT.Certificate
-public import TauCeti.Computability.SAT.TableauReduction
+import TauCeti.Computability.SAT.Certificate
+import TauCeti.Computability.SAT.TableauReduction
+public import TauCeti.Computability.SAT.Language
 
 /-!
 # The Cook–Levin theorem

@@ -10,6 +10,11 @@ import TauCeti.NumericalAnalysis.FiniteElement.InverseEstimate
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global inverse estimate for Lagrange finite element functions

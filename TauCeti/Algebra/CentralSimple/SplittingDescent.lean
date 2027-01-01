@@ -12,6 +12,7 @@ public import TauCeti.Algebra.CentralSimple.Splitting
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.StdBasis
 import Mathlib.RingTheory.Flat.Basic
+import TauCeti.Algebra.Matrix.BaseChange
 
 /-!
 # Finite descent of splitting fields

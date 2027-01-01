@@ -8,11 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.SignedCheckedR
-public import TauCeti.LinearAlgebra.Finsupp.ProductDensity
+import TauCeti.LinearAlgebra.Finsupp.ProductDensity
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Tactic.Continuity
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Atomic tensor models of Markov traces on the type-A Hecke algebra

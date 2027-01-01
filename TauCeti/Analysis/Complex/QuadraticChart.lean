@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Matrix.ComplexSymmetricCongruence
+import TauCeti.Analysis.Matrix.ComplexSymmetricCongruence
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Complex.Taylor.CauchyEstimate
 import TauCeti.LinearAlgebra.Matrix.BilinearForm
 import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Analytic charts reducing a family of quadratic forms

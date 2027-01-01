@@ -9,7 +9,8 @@ public import TauCeti.RepresentationTheory.Continuous.TensorProduct
 public import TauCeti.RepresentationTheory.FDRep.Continuous.External
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous.Restriction
 public import TauCeti.RepresentationTheory.RepresentationRing.External
-public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Prod
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Prod
+import TauCeti.RepresentationTheory.FDRep.External
 
 /-!
 # The external tensor product of representation rings of continuous representations

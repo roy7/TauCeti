@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Cerf.BirthDeath.Point
-public import TauCeti.Geometry.Manifold.Morse.Cerf.Generic
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.Cerf.Generic
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 -- Private: used only inside proofs.
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.CoordChange
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import TauCeti.Geometry.Manifold.Morse.Cerf.Basic
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Birth–death points of functions on a manifold

@@ -9,7 +9,7 @@ public import TauCeti.Geometry.Contact.Contactomorphism
 public import TauCeti.Geometry.Contact.Hamiltonian
 public import TauCeti.Geometry.Contact.Moser
 public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family
-public import TauCeti.Geometry.Manifold.Flow.Transport
+import TauCeti.Geometry.Manifold.Flow.Transport
 import TauCeti.Geometry.Contact.Family
 import TauCeti.Geometry.Manifold.Flow.Parametric
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
@@ -19,6 +19,12 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Manifold.VectorField.Transverse
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The strict contact-Moser equation

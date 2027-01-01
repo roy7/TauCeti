@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Bernoulli.Values
-public import TauCeti.NumberTheory.IntegralLattice.E8Genus
+import TauCeti.NumberTheory.Bernoulli.Values
+import TauCeti.NumberTheory.IntegralLattice.E8Genus
 import TauCeti.NumberTheory.IntegralLattice.EvenUnimodular.Genus
+public import TauCeti.NumberTheory.IntegralLattice.Mass
+import TauCeti.NumberTheory.Bernoulli.Basic
+public import Mathlib.NumberTheory.Bernoulli
+public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 
 /-!
 # The Bernoulli product for the mass of even unimodular lattices

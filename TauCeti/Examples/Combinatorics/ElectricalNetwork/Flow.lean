@@ -8,9 +8,12 @@ module
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
-public import TauCeti.Combinatorics.ElectricalNetwork.Energy
-public import TauCeti.Combinatorics.ElectricalNetwork.NashWilliams
+import TauCeti.Combinatorics.ElectricalNetwork.Energy
+import TauCeti.Combinatorics.ElectricalNetwork.NashWilliams
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.EffectiveResistance
+public import TauCeti.Combinatorics.ElectricalNetwork.Flow
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Voltages, unit currents, minimizing potentials and cutsets

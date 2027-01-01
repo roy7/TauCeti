@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Probability.QueueingNetwork.Jackson.Basic
 public import TauCeti.LinearAlgebra.Matrix.Communication
-public import TauCeti.Data.Fin.Tuple.NatAntidiagonal
+import TauCeti.Data.Fin.Tuple.NatAntidiagonal
 public import TauCeti.Combinatorics.WeightedDigraph.OutLaplacian
 import TauCeti.LinearAlgebra.Matrix.StationaryLaw
 import TauCeti.Logic.Function.Update

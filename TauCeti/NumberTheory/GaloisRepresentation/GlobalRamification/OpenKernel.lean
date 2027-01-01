@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Image
+public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
 
 /-!
 # Galois representations with open kernel have finite ramification set

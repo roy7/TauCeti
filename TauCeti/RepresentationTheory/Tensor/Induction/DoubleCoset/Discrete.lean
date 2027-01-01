@@ -10,7 +10,11 @@ public import TauCeti.RepresentationTheory.Induction.Mackey.Topology
 public import TauCeti.RepresentationTheory.Tensor.Induction.DoubleCoset.Basic
 public import TauCeti.RepresentationTheory.Tensor.Induction.Smooth
 public import TauCeti.RepresentationTheory.Tensor.Pi.Discrete
-public import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Mackey formula for discrete tensor induction

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.RepresentationTheory.Rep.OfMulAction
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
 public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.RepresentationTheory.SubgroupCharSum
+import TauCeti.LinearAlgebra.Basis.SumCoords
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Specht module of the shape `(N-1, 1)` is the standard representation

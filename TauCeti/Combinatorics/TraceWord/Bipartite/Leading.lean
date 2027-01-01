@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.TraceWord.Bipartite.Basic
-public import TauCeti.Combinatorics.NoncrossingPartition.FormPerm
+import TauCeti.Combinatorics.NoncrossingPartition.FormPerm
 import TauCeti.Combinatorics.NoncrossingPartition.Geodesic
 import TauCeti.Combinatorics.TreeWalk.Leading
 import TauCeti.GroupTheory.Perm.Cycle.Colouring
 import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+public import TauCeti.Order.Partition.FormPerm
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
+import TauCeti.GroupTheory.Perm.SwapFactors
+import Mathlib.Data.Fintype.CardEmbedding
 
 /-!
 # Leading bipartite trace words

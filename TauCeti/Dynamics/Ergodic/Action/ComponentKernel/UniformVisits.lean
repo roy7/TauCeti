@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Dynamics.Ergodic.Action.ComponentKernel.Domain
 import TauCeti.Dynamics.Ergodic.Action.UniformVisits
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniform visits on a compact domain for component measures

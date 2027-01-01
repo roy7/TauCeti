@@ -8,10 +8,22 @@ module
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 public import TauCeti.Topology.Constructions.ReducedSuspension
 public import TauCeti.Topology.Constructions.UnreducedSuspension.Basic
-public import TauCeti.Topology.Homotopy.Extension.Collapse
+import TauCeti.Topology.Homotopy.Extension.Collapse
 import TauCeti.Topology.Constructions.UnreducedSuspension.Cones
 import TauCeti.Topology.Homotopy.Extension.Prod
 import TauCeti.Topology.UnitInterval.Contractible
+import TauCeti.Topology.Homotopy.Extension.Cube
+public import TauCeti.Topology.Homotopy.Extension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The reduced and the unreduced suspension are homotopy equivalent

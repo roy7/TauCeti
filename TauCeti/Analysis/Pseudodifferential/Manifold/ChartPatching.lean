@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
-public import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
+import TauCeti.Analysis.Pseudodifferential.Manifold.ChartQuantization
+import TauCeti.Analysis.Pseudodifferential.SchwartzMapping
 import TauCeti.Analysis.Distribution.SchwartzSpace.Subsingleton
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Geometry.Manifold.IsManifold.MaximalAtlas
 import TauCeti.Geometry.Manifold.Sobolev.ChartReading
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Basic
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 
 /-!
 # Patching chart estimates for classical pseudodifferential operators on a manifold

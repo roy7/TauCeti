@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Caccioppoli.LowerOrder
+import TauCeti.Analysis.PDE.Caccioppoli.LowerOrder
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.DeGiorgi
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.Order.SuccPred.IntervalSucc
 import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.Analysis.PDE.Caccioppoli.Truncation
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Decay of upper level sets of weak subsolutions (De Giorgi)

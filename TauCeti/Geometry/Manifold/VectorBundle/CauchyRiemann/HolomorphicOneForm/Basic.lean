@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.FiniteDimensional
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.FiniteDimensional
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.ConjCovector
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.LinearAlgebra.Complex.Finrank
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic `1`-forms and antiholomorphic `(0,1)`-forms

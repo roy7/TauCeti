@@ -12,6 +12,8 @@ public import TauCeti.Algebra.Module.ZLattice.Measure
 import TauCeti.Algebra.Module.ZLattice.Determinant
 import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Fourier.Poisson.Lattice
+public import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Dirac comb of a lattice

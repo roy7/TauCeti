@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Prod
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
-public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Prod
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Pullback
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
+import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Lie.Tangent.Prod
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian actions of commutative Lie groups

@@ -8,8 +8,9 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 public import Mathlib.FieldTheory.Galois.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
+import TauCeti.RingTheory.QuasiFinite.Basic
 
 /-!
 # Geometric points of a scheme locally quasi-finite over a field

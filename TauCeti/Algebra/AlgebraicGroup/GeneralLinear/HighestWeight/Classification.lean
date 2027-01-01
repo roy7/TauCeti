@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.LeadingMinor
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.BigCell.LeadingMinor
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HighestWeight.Simple
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
 import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Module
 import TauCeti.Algebra.Coalgebra.Comodule.Schur
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.LeadingMinor
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.LeadingMinor
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.Character
+public import TauCeti.Algebra.Coalgebra.Comodule.Induced.GroupLike
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.Coalgebra.Subcomodule.Cyclic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+public import TauCeti.RingTheory.Flat.TorsionFree
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The simple representations of `GLₙ` are classified by the dominant weights

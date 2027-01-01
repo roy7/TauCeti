@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Sobolev.Circle.Slobodeckij
 
 import TauCeti.Analysis.Calculus.Deriv.AddCircle
 import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
+public import TauCeti.Analysis.Sobolev.Circle.Precomp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Circle diffeomorphisms act on the fractional Sobolev spaces `H^s`, `0 < s < 1`

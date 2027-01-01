@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Curry
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Vanishing
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Critical points of families of functions

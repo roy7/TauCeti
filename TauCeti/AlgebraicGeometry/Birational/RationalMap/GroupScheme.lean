@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Birational.RationalMap.Hartogs
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.Hartogs
 public import Mathlib.AlgebraicGeometry.Geometrically.Irreducible
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
@@ -19,6 +19,13 @@ import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.AlgebraicGeometry.Birational.RationalMap.Basic
+public import Mathlib.AlgebraicGeometry.Birational.RationalMap
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyClosed
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Weil's extension theorem for rational maps into group schemes

@@ -12,6 +12,8 @@ import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Independence.Pi
 import TauCeti.Topology.UnitInterval.NNReal
 import TauCeti.Topology.UnitInterval.Ratio
+import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Markov property of the Brownian bridge

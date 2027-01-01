@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Morse functions under boundaryless model transport

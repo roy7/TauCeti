@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Basic
-public import TauCeti.NumberTheory.ModularForms.Basic
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.PositiveOdd
+import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.PositiveOdd
+import TauCeti.NumberTheory.Modular.ConjugateTranslation
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
+public import Mathlib.NumberTheory.ModularForms.SlashActions
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Slash laws on congruence subgroups from matrices with positive odd entries

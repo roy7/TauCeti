@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.TreeWalk.Leading
-public import TauCeti.Data.Nat.Factorial.NatCast
-public import TauCeti.Probability.RandomMatrix.MomentBounds
+import TauCeti.Combinatorics.TreeWalk.Leading
+import TauCeti.Data.Nat.Factorial.NatCast
+import TauCeti.Probability.RandomMatrix.MomentBounds
+import TauCeti.Probability.RandomMatrix.Wigner.Trace.Word
+public import TauCeti.Probability.RandomMatrix.Wigner.Basic
+public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-!
 # Leading trace words and expected even moments of Wigner matrices

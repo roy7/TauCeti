@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.StronglyNoetherian
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.StronglyNoetherian
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Polydisc.Basic
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.Restricted.Noetherian
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.Restricted.Noetherian
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PairOfDefinition
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.UnitWeight
+public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Adic
+import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.RationalOpen
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Closed polydiscs as adic spaces

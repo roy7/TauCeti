@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Exponential
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Analysis.ODE.Gronwall.Forcing
+import TauCeti.Analysis.ODE.Gronwall.Forcing
 public import TauCeti.Dynamics.Flow.TimeDependent
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
 import Mathlib.MeasureTheory.Measure.Prod
@@ -16,6 +16,8 @@ import TauCeti.Analysis.ODE.VariationalEquation
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
 import TauCeti.Topology.Order.ProjIcc
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flows of time-dependent vector fields on a closed interval

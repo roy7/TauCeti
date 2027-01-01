@@ -10,7 +10,7 @@ public import TauCeti.Probability.RandomWalk.Simple
 public import TauCeti.Probability.IndependentSeries.PartialSum
 import TauCeti.Analysis.Normed.Module.RademacherSum.SimpleRandomWalk
 import TauCeti.Algebra.BigOperators.Ring.Int
-public import TauCeti.Analysis.Real.Pi.Wallis
+import TauCeti.Analysis.Real.Pi.Wallis
 import Mathlib.Probability.HasLawExists
 import TauCeti.Data.Set.Pi
 import TauCeti.MeasureTheory.Group.Arithmetic

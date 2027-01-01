@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.Duality
+import TauCeti.Analysis.Fourier.Multiplier.Duality
 public import TauCeti.Analysis.Fourier.Multiplier.Norm
 import TauCeti.Analysis.Fourier.Multiplier.AffineChangeOfVariables
 import TauCeti.Analysis.Normed.Module.Dual.Functoriality
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Duality of Fourier multiplier norms

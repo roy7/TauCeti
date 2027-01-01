@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
-public import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
 public import Mathlib.Algebra.Polynomial.Monic
 import TauCeti.Algebra.MonoidAlgebra.Degree
 import TauCeti.Algebra.MonoidAlgebra.Eigenvector
 import Mathlib.Algebra.Ring.Regular
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Laurent polynomials with unit highest coefficient are regular

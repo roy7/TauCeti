@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.TStructure
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 
 /-!
 # Shifts of a single object in the derived category

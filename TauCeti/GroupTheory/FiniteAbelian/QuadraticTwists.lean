@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.Duality
+import TauCeti.GroupTheory.FiniteAbelian.Duality
 import Mathlib.Algebra.Group.Subgroup.Pointwise
+public import Mathlib.GroupTheory.FiniteAbelian.Duality
 
 /-!
 # Characters of a common kernel quotient with two quadratic twists

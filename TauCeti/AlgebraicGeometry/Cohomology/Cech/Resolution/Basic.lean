@@ -6,11 +6,15 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Restriction.Pushforward
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Basic
 import TauCeti.Algebra.Homology.Single.Kernel
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Exactness
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Coefficients
 import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+public import Mathlib.Algebra.Homology.SingleHomology
+import TauCeti.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # Čech complexes of module sheaves on a scheme

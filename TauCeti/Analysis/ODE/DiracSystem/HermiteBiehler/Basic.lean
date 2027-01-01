@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.Norm
+import TauCeti.Analysis.ODE.DiracSystem.Norm
 import TauCeti.Analysis.ODE.DiracSystem.ChainRule
 import TauCeti.Analysis.ODE.DiracSystem.Constant
 import TauCeti.Analysis.ODE.VariationOfConstants
+public import TauCeti.Analysis.ODE.DiracSystem.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Hermite–Biehler functions of a Dirac system

@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.Basic
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.FirstOrder.Basic
 public import TauCeti.Algebra.Lie.Derivation.Center
 public import TauCeti.RingTheory.Derivation.Character
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # First-order transport between strict character fibers

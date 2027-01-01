@@ -8,6 +8,7 @@ module
 import TauCeti.CategoryTheory.Sites.Limits
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Lattice.Map
+public import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # Quotients of a torsor by subgroups and extension of the structure group

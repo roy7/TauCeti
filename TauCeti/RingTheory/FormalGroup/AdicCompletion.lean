@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.LazardRing.Basic
+import TauCeti.RingTheory.FormalGroup.LazardRing.Basic
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
+public import Mathlib.RingTheory.FormalGroup.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Formal group laws over adic inverse limits

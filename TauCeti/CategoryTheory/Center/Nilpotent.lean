@@ -7,7 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.ObjectProperty.Retract
 public import Mathlib.RingTheory.Nilpotent.Basic
-public import TauCeti.CategoryTheory.Center.Linear
+import TauCeti.CategoryTheory.Center.Linear
+public import Mathlib.CategoryTheory.Center.Basic
+public import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 
 /-!
 # Objects on which a central element acts nilpotently

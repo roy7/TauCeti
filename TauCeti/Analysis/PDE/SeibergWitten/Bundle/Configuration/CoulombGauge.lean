@@ -9,6 +9,10 @@ public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Basic
 public import TauCeti.Geometry.Manifold.DeRham.Harmonic.CoulombGauge
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Configuration.Energy
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Seiberg–Witten solutions in global Coulomb gauge

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Group.Affine
-public import TauCeti.Algebra.Bialgebra.Polynomial
-public import TauCeti.AlgebraicGeometry.Over
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.ComapRegular
+import TauCeti.Algebra.Bialgebra.Polynomial
+import TauCeti.AlgebraicGeometry.Over
+import TauCeti.CategoryTheory.Monoidal.Cartesian.ComapRegular
+public import TauCeti.CategoryTheory.Monoidal.Cartesian.Action
+public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 
 /-!
 # Scaling actions on the affine line

@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Space
-public import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
 import TauCeti.Analysis.Calculus.IteratedFDeriv.InverseEstimate
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Lp
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.NumericalAnalysis.FiniteElement.AffineScaling
 import TauCeti.NumericalAnalysis.FiniteElement.Bubble.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bubble functions of the faces of a simplicial mesh

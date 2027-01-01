@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.MooreEvaluation
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
-public import TauCeti.Geometry.Manifold.Morse.Stable.LevelPath
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelPath
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Barraud–Cornea cocycle of a Morse function

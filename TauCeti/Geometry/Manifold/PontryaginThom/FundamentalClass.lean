@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.PontryaginThom.Cap
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Basic
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
 
 /-!
 # Fundamental classes along a framed tube

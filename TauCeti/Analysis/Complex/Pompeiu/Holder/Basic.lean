@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Pompeiu.Basic
-public import TauCeti.Analysis.Complex.CauchyKernel
-public import TauCeti.Analysis.Convolution.Holder
+import TauCeti.Analysis.Complex.Pompeiu.Basic
+import TauCeti.Analysis.Complex.CauchyKernel
+import TauCeti.Analysis.Convolution.Holder
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Topology.MetricSpace.Holder
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Topology.MetricSpace.Holder
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Hölder bounds for the planar Cauchy transform

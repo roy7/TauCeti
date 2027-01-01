@@ -8,6 +8,10 @@ module
 import TauCeti.Geometry.Manifold.Complex.FormPowIntegral.Laplacian
 import TauCeti.Geometry.Manifold.Complex.HessianEquation.KahlerConstant
 import TauCeti.Geometry.Manifold.DeRham.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Laplacian on a Riemann surface, and a constant Monge–Ampère equation

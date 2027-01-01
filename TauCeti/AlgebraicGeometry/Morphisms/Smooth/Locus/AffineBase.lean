@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # Smoothness at a point over an affine base

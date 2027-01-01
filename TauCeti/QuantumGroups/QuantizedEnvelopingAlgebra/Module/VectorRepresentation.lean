@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeightMatrix
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeightMatrix
 public import Mathlib.LinearAlgebra.Matrix.Notation
 
 /-!

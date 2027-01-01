@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle.IntersectionForm
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle.IntersectionForm
 public import TauCeti.Geometry.Symplectic.Manifold.ExceptionalImage
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Prod.Homological
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The product of a circle with a three-manifold has no exceptional spheres

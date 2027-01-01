@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.CellAttachment
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
-public import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.DiskBoundary
+import TauCeti.AlgebraicTopology.Cellular.CellAttachment
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
+import TauCeti.AlgebraicTopology.Homotopy.CellAttachment
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Absolute
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.DiskBoundary
 public import TauCeti.AlgebraicTopology.Homotopy.KillHomotopyGroups
 public import TauCeti.AlgebraicTopology.Homotopy.SphereWedge
 import TauCeti.AlgebraicTopology.Singular.Contractible
+public import TauCeti.AlgebraicTopology.Singular.Sphere
 
 /-!
 # Eilenberg--Mac Lane spaces `K(A, n + 2)` from a presentation

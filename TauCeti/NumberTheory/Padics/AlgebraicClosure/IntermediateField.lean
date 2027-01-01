@@ -8,8 +8,8 @@ module
 public import Mathlib.NumberTheory.Padics.Complex
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
 public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
-public import TauCeti.NumberTheory.LocalField.RealAddValuation
+import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.RealAddValuation
 
 import TauCeti.Analysis.Normed.Field.Dense
 import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm

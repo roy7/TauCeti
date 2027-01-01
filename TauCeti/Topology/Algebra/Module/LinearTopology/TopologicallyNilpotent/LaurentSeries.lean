@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Module.Lattice
+import TauCeti.RingTheory.LaurentSeries.Module.Lattice
 public import TauCeti.Topology.Algebra.Module.LinearTopology.TopologicallyNilpotent.PowerSeries
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
 import TauCeti.RingTheory.LaurentSeries.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+public import TauCeti.RingTheory.LaurentSeries.Lattice
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # The Laurent series action of a topologically nilpotent automorphism

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RingTheory.Derivation.Schwarzian
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Form
-public import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Basic
 
 import TauCeti.RingTheory.PowerSeries.HasseDeriv.Basic
 

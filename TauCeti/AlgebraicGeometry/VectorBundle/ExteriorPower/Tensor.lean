@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Sections
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
-public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
 import TauCeti.Algebra.Category.ModuleCat.ExteriorPower.Mul
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
 import TauCeti.AlgebraicGeometry.Modules.Tensor.AffineSections
+import TauCeti.AlgebraicGeometry.Modules.ExteriorPower.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!
 # Morphisms out of tensor products of exterior powers of finitely presented sheaves

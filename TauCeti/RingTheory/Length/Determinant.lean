@@ -9,14 +9,15 @@ public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 public import Mathlib.RingTheory.KrullDimension.PID
 public import Mathlib.RingTheory.OrderOfVanishing.Basic
-public import TauCeti.LinearAlgebra.Matrix.Transvection.Basic
-public import TauCeti.RingTheory.Length.Endomorphism
+import TauCeti.LinearAlgebra.Matrix.Transvection.Basic
+import TauCeti.RingTheory.Length.Endomorphism
 import Mathlib.LinearAlgebra.Matrix.Nondegenerate
 import Mathlib.RingTheory.Localization.Finiteness
 import TauCeti.Algebra.Module.Torsion.Localization
 import TauCeti.LinearAlgebra.Dimension.Localization
 import TauCeti.LinearAlgebra.Matrix.Diagonal.Length
 import TauCeti.RingTheory.OrderOfVanishing.Basic
+import TauCeti.RingTheory.Length
 
 /-!
 # Cokernel length and determinant

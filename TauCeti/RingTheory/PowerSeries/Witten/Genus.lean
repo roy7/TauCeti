@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPowerSeries.BaseChange
-public import TauCeti.RingTheory.PowerSeries.Cartier
+import TauCeti.RingTheory.PowerSeries.Cartier
 public import TauCeti.RingTheory.PowerSeries.MultiplicativeSequence
 public import TauCeti.RingTheory.PowerSeries.Witten.Series
 
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 
 /-!
 # The Witten genus in terms of Pontryagin classes

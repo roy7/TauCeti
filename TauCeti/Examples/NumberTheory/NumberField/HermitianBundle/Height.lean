@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.HermitianBundle.Height
+import TauCeti.NumberTheory.NumberField.HermitianBundle.Height
 
 /-!
 # The height of a linear map: examples

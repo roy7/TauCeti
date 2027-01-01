@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.LieAlgebra
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
 import TauCeti.Algebra.Star.Basic
@@ -22,6 +22,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The connection form of a metric connection on the orthonormal frame bundle

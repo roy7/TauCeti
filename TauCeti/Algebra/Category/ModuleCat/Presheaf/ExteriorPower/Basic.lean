@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ExteriorPower.RestrictScalars
+import TauCeti.Algebra.Category.ModuleCat.ExteriorPower.RestrictScalars
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.OfCommRing
+public import Mathlib.Algebra.Category.ModuleCat.ExteriorPower
 
 /-!
 # Exterior powers of presheaves of modules

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.String.PathAction
-public import TauCeti.RepresentationTheory.Quiver.String.Reversal
+import TauCeti.RepresentationTheory.Quiver.String.PathAction
+import TauCeti.RepresentationTheory.Quiver.String.Reversal
 public import TauCeti.RepresentationTheory.Quiver.SpecialBiserial.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.RepresentationTheory.Quiver.String.Directed
+public import TauCeti.RepresentationTheory.Quiver.String.Action
 
 /-!
 # Finite string modules

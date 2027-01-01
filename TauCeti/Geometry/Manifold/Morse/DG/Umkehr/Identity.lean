@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomotopyCategory.ShiftedConjugate
-public import TauCeti.AlgebraicTopology.DGLocalSystem.TwistedPullback
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftedConjugate
+import TauCeti.AlgebraicTopology.DGLocalSystem.TwistedPullback
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap.Signed
 public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+import TauCeti.Geometry.Manifold.Morse.DG.Continuation.Augmentation
+public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Sign
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse cochain pullback and Umkehr map along the identity

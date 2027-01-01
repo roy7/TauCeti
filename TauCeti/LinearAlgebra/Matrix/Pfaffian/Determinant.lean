@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Congruence
+import TauCeti.LinearAlgebra.Matrix.Pfaffian.Congruence
 import Mathlib.RingTheory.MvPolynomial.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.FromBlocks
 import TauCeti.LinearAlgebra.Matrix.Pfaffian.Block
+public import TauCeti.LinearAlgebra.Matrix.Pfaffian.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Cayley's Pfaffian identity

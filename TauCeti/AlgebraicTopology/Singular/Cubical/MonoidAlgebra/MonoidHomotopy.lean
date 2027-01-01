@@ -7,11 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Bimodule
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Hom
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Prism
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Prism
 public import TauCeti.Algebra.Homology.DG.Bimodule.TensorProduct.Module
 public import TauCeti.Algebra.Homology.DG.Module.Right.Derived.Restriction
-public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
-public import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
+import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
+import TauCeti.Algebra.Homology.DG.Module.TensorProduct.Differential
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Homotopy
 
 /-!

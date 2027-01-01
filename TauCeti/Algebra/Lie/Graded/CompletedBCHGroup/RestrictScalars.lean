@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Graded.CompletedBCHGroup
-public import TauCeti.Algebra.Lie.Graded.RestrictScalars
+import TauCeti.Algebra.Lie.Graded.RestrictScalars
 
 /-!
 # Scalar restriction of completed BCH groups

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
+import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.OfDim
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import Mathlib.Topology.JacobsonSpace
@@ -14,6 +14,11 @@ import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.QuasiFiniteSubscheme
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.PureRelativeDimension
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
+import TauCeti.Topology.KrullDimension.Irreducible
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Closed points on curves as effective Cartier divisors

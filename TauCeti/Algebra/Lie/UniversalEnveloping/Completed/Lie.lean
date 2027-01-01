@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors, Codex
 module
 
 public import TauCeti.Algebra.Lie.Graded.Completion
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Completed.Primitive
+import TauCeti.Algebra.Lie.UniversalEnveloping.Completed.Primitive
+public import TauCeti.RingTheory.FilteredAlgebra.Bialgebra
+public import TauCeti.Algebra.Lie.UniversalEnveloping.GradedComul
+import TauCeti.Algebra.Lie.UniversalEnveloping.Primitive
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Completed Lie algebras and primitive elements of completed enveloping algebras

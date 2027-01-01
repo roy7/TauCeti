@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.Ideal
-public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
+import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import TauCeti.LinearAlgebra.Matrix.IdealEntries
 import TauCeti.RingTheory.Jacobson.Basic
 

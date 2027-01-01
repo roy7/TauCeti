@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Probability.RandomMatrix.Wigner.Basic
 public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
-public import TauCeti.Probability.Moments.Variance
+import TauCeti.Probability.Moments.Variance
 
 /-!
 # First spectral moment of a Wigner matrix

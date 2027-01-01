@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Homology
-public import TauCeti.Topology.Sheaves.Cech.Flasque
-public import TauCeti.Topology.Sheaves.Cech.Sheafification
+import TauCeti.CategoryTheory.Sites.Homology
+import TauCeti.Topology.Sheaves.Cech.Flasque
+import TauCeti.Topology.Sheaves.Cech.Sheafification
+public import TauCeti.Topology.Sheaves.Cech.Cofinal
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.LongExactSequence
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Exact
+public import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.Algebra.Homology.HomologySequenceLemmas
+public import Mathlib.Topology.Sheaves.Flasque
+public import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-!
 # The long exact sequence of Čech cohomology for sheaves on paracompact spaces

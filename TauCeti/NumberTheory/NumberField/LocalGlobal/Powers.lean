@@ -12,6 +12,7 @@ import TauCeti.NumberTheory.Chebotarev.Density.LocalPowers
 import TauCeti.NumberTheory.Cyclotomic.PowerDescent
 import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
 
 /-!
 # Local and global `n`-th powers in a number field

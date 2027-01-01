@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Jacobson.Module.Filtration
-public import TauCeti.RingTheory.Uniserial.Basic
+import TauCeti.RingTheory.Uniserial.Basic
 
 /-!
 # Radical filtrations of quotients of uniserial modules

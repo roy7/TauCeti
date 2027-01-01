@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FreyCurve.Symbol.Divisor
 public import TauCeti.FieldTheory.FunctionField.SymbolCandidate.Certificate
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A certificate for `{v, w} + {-1, h}` on `y² = x (x + 1) (x + u²)`

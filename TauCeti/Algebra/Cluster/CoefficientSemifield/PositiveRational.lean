@@ -11,6 +11,7 @@ public import TauCeti.Algebra.MvPolynomial.Laurent.Polynomial
 
 import Mathlib.Algebra.MvPolynomial.Equiv
 import TauCeti.Data.Nat.Cast.ZeroSumFree
+public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 
 /-!
 # Subtraction-free rational functions with formal coefficients

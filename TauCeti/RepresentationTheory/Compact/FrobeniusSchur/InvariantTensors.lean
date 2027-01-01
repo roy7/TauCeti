@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Compact.FrobeniusSchur.Basic
-public import TauCeti.RepresentationTheory.Compact.Invariants
+import TauCeti.RepresentationTheory.Compact.Invariants
+import TauCeti.RepresentationTheory.Continuous.Square.Character
+public import TauCeti.RepresentationTheory.Continuous.Square.Basic
+import TauCeti.RepresentationTheory.Compact.Averaging
 
 /-!
 # The Frobenius-Schur indicator counts invariant tensors

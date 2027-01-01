@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import Mathlib.Topology.Semicontinuity.Defs
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
@@ -15,6 +15,8 @@ import TauCeti.Data.ENNReal.Inv
 import TauCeti.MeasureTheory.Integral.DyadicMaximalFunction
 import TauCeti.MeasureTheory.Integral.Average.ChangeOfVariables
 import TauCeti.MeasureTheory.Integral.Average.Oscillation
+public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # The sharp maximal function and the Fefferman–Stein inequality

@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.DuistermaatHeckman
-public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
-public import TauCeti.Geometry.Toric.Delzant.Quotient.Darboux
-public import TauCeti.Geometry.Toric.Delzant.Volume
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.DuistermaatHeckman
+import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
+import TauCeti.Geometry.Toric.Delzant.Quotient.Darboux
+import TauCeti.Geometry.Toric.Delzant.Volume
+public import TauCeti.Geometry.Toric.Delzant.Quotient.Symplectic
+public import TauCeti.Geometry.Toric.Delzant.Hirzebruch
+public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman
+public import TauCeti.Geometry.Toric.Algebraic.Lattice.Measure
+public import TauCeti.Geometry.Toric.Delzant.Interval
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman measure and the volume of the Delzant quotient

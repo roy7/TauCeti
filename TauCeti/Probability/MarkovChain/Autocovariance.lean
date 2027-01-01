@@ -16,6 +16,8 @@ import TauCeti.Probability.MarkovChain.Stationary
 import TauCeti.Probability.MarkovChain.TimeAverage
 import TauCeti.Probability.Moments.Variance
 import TauCeti.Topology.Instances.Matrix.MulVec
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The asymptotic variance as a sum of autocovariances

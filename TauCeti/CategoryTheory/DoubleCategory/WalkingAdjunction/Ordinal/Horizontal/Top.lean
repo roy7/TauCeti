@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.BotAction
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.BotLeft
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.BotAction
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.BotLeft
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal.Negative
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.TopOrdinal
+public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.OrdinalSum
 
 /-!
 # Negative-to-positive horizontal composition in ordinals

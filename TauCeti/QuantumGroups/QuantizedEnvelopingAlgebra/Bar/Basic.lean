@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.FieldExtension
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.InverseParameter
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.InverseParameter
 
 /-!
 # Lusztig's bar involution

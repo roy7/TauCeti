@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Immersion
-public import TauCeti.Geometry.Manifold.VectorField.Related
+import TauCeti.Geometry.Manifold.VectorField.Related
 import TauCeti.Geometry.Manifold.ContMDiff.LeftInverse
 import TauCeti.Topology.VectorBundle.Coordinates
+public import Mathlib.Geometry.Manifold.VectorField.LieBracket
 
 /-!
 # Restricting tangent vector fields along immersions

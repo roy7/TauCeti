@@ -16,6 +16,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import Mathlib.LinearAlgebra.Isomorphisms
 public import Mathlib.Algebra.Algebra.Subalgebra.Basic
 public import Mathlib.RingTheory.Noetherian.Basic
+import TauCeti.Algebra.Category.ModuleCat.Biproducts
 
 /-!
 # The endomorphism algebra of a fibre functor on the hull of an object

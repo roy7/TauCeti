@@ -8,8 +8,14 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.PartialLValue
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.SemilocalCharacter.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteTateIntegral
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteTateIntegral
 import TauCeti.NumberTheory.NumberField.Global.Ideles.CM
+public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.Restriction
+public import Mathlib.MeasureTheory.Measure.Haar.DistribChar
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.BorelSpace
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Tate's integral of the line factor at the finite places

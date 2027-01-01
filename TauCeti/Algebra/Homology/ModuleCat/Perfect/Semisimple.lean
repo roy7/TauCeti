@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.SimpleModule.Basic
 import Mathlib.RingTheory.FiniteLength
 import Mathlib.RingTheory.SimpleModule.InjectiveProjective
 import TauCeti.Algebra.Homology.Semisimple
+import TauCeti.Algebra.Homology.Split
 
 /-!
 # Perfect complexes over a semisimple ring

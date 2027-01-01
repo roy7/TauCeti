@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Ball
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
 public import TauCeti.Geometry.Manifold.PLGroupoid.Simplex.Boundary
 
 /-!

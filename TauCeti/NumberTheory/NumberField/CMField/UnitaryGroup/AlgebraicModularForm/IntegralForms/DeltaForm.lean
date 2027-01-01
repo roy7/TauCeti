@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.DeltaForm
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.CMField
-public import TauCeti.RepresentationTheory.Coinduced.DeltaForm.Norm
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.IntegralForms
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.CMField
+import TauCeti.RepresentationTheory.Coinduced.DeltaForm.Norm
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PadicComponents
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Weight
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The gauge and the size of class forms

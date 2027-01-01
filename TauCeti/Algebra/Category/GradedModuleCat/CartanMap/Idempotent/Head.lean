@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.PrimitiveHead
-public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.PrimitiveHead
+import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.SimpleBasis
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Idempotent.Coordinate
+public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The simple-class basis from graded idempotent heads

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Fitting
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Glue
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Refinement
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Fitting
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Glue
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Refinement
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Rectification
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.StarImmersion
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Refinement
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
 
 /-!
 # Extending an embedded complex over a polyhedron in a chart

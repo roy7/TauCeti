@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.TruncatedNormal.Basic
 import Mathlib.Probability.Kernel.MeasurableLIntegral
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # Parameter measurability of truncated normal distributions

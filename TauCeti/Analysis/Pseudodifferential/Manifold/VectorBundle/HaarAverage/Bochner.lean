@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Representation
 public import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.SmoothFamily
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 
 /-!
 # Haar averages of operators between bundles as Bochner integrals

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.CohomologyPresheafSequence.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
+import TauCeti.Algebra.Homology.Ext.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Pullback of the connecting map of cohomology presheaves

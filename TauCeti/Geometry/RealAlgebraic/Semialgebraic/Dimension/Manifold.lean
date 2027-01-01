@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Dimension.Basic
-public import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+public import Mathlib.Geometry.Manifold.ChartedSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Semialgebraic dimension of manifolds

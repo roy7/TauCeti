@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpecialLinear
 public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 
 /-!

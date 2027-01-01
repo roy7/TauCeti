@@ -5,9 +5,11 @@ Authors: Bastiaan J Braams
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.RingTheory.Polynomial.Pochhammer
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import TauCeti.Algebra.BigOperators.TriangularInversion
+public import Mathlib.RingTheory.Polynomial.Pochhammer
+public import Mathlib.Combinatorics.Enumerative.Stirling
 
 /-!
 # Signed Stirling numbers and factorial powers

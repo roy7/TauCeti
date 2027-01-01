@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.AddChar
+import TauCeti.MeasureTheory.Integral.AddChar
 public import TauCeti.RingTheory.Subring.ResidueClass
+public import Mathlib.Analysis.Complex.Circle
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Integrals of linear characters over residue classes

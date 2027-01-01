@@ -7,8 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.AlgebraicCycle
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Pullback
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.FlatPullback
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.FlatPullback
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Pullback
+public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
+public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat pullback of the cycle of a Cartier divisor

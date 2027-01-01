@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Pairing maps in the manifold weak Whitney topology

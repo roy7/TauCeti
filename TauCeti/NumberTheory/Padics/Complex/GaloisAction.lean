@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Ring.Action.Invariant
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
-public import TauCeti.FieldTheory.Galois.IsometricAction
+import TauCeti.FieldTheory.Galois.IsometricAction
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
 public import TauCeti.Topology.Algebra.UniformMulAction
@@ -22,6 +22,8 @@ import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
 import TauCeti.RingTheory.Valuation.Integral.Basic
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.Topology.Algebra.UniformRing
+public import TauCeti.Topology.Algebra.Valued.Integer
+public import TauCeti.Topology.MetricSpace.IsometricSMul
 
 /-!
 # The Galois action on `ℂ_p`

@@ -8,6 +8,11 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.ArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.CoefficientMap
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Abelianization
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Morphisms of finite normal layers between formations

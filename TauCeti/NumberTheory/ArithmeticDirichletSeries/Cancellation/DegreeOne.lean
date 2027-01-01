@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Cancellation
 import TauCeti.Analysis.Asymptotics.Sum.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Norm-twist cancellation for periodic weights in degree one

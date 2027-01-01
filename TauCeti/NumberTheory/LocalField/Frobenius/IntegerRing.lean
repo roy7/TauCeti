@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Unramified.Factorization
+public import TauCeti.NumberTheory.LocalField.Teichmuller
 
 /-!
 # Arithmetic Frobenius on the integers of an unramified extension

@@ -9,6 +9,10 @@ public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 public import Mathlib.Topology.Connected.Basic
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
 import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Decomposing semialgebraic sets into connected pieces

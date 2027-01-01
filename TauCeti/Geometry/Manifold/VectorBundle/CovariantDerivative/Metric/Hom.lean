@@ -8,9 +8,11 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.RankOne
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.RankOne
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # Induced Hom connections of metric connections

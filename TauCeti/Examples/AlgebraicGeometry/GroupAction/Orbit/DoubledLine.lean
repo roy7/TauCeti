@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Basic
-public import TauCeti.AlgebraicGeometry.Gluing.Product
+import TauCeti.AlgebraicGeometry.Gluing.Product
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Scheme
 public import TauCeti.AlgebraicGeometry.GroupAction.Scaling
-public import TauCeti.CategoryTheory.Monoidal.Mod.Colimits
+import TauCeti.CategoryTheory.Monoidal.Mod.Colimits
 import TauCeti.AlgebraicGeometry.Gluing.Double
 import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.AlgebraicGeometry.Gluing.Separated
+import TauCeti.AlgebraicGeometry.Gluing.Pushout
+public import TauCeti.AlgebraicGeometry.Over
 
 /-!
 # The multiplicative group acting on the line with a doubled origin

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.WeylGroup
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.WeylGroup
 import Mathlib.Algebra.Lie.Derivation.Killing
 import TauCeti.Algebra.Lie.AdjointAction.Matrix
 import TauCeti.Algebra.Lie.EigenbasisScale
@@ -19,6 +19,10 @@ import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RegularCentralizer
 import TauCeti.LinearAlgebra.BilinearForm.OrthonormalBasis
 import TauCeti.LinearAlgebra.Eigenspace.Split
 import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Automorphism
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.RootPairing
+public import TauCeti.Algebra.Lie.CartanInvolution.AdjointGroup
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The normalizer of `𝔞` in `K_θ` acts by the Weyl group of the restricted roots

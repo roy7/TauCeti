@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.HasseDeriv
+import TauCeti.Algebra.Polynomial.HasseDeriv
 public import TauCeti.RingTheory.AdjoinRoot.Basic
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
 public import Mathlib.RingTheory.PowerSeries.PiTopology
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
+import TauCeti.Algebra.Polynomial.Taylor
 
 /-!
 # Root evaluation and additive Taylor expansion on the cyclotomic completion

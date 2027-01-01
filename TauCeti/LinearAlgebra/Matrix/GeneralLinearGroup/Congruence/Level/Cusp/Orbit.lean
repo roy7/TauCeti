@@ -6,13 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level
-public import TauCeti.LinearAlgebra.Projectivization.Coprime
+import TauCeti.LinearAlgebra.Projectivization.Coprime
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import Mathlib.LinearAlgebra.Projectivization.Action
 import TauCeti.Algebra.Module.Torsion.Coprime
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulVec
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Level.Scalar
-import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.RingTheory.Ideal.Operations
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # When two cusps of `K₀(𝔫)` are equivalent

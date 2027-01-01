@@ -7,13 +7,18 @@ module
 
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Nef.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.BaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Ample
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Pullback
 import TauCeti.AlgebraicGeometry.LineBundle.Power
 import TauCeti.AlgebraicGeometry.LineBundle.Power.Sections
 import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.GlobalGeneration
 import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
+public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Class
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semiample line-bundle classes

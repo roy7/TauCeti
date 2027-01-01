@@ -8,9 +8,10 @@ module
 public import Mathlib.Analysis.Normed.Operator.NormedSpace
 public import TauCeti.Analysis.Normed.Module.Seminorm.Comass
 public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Along
-public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
 public import TauCeti.Geometry.Manifold.MFDeriv.Norm
 import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The pointwise norm of a differential form

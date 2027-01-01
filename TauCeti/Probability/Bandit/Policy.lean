@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.IonescuTulcea.Traj
-public import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 import Mathlib.Probability.HasLaw
+public import Mathlib.Probability.Kernel.IonescuTulcea.Traj
 
 /-!
 # Bandit policies and the law of their interaction with an environment

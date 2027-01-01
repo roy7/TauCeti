@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.KostantPartition.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.KostantPartition.Multiplicity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Kostant's formula for the Weyl character

@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Functoriality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialGroup
 import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Restriction after inflation in continuous cohomology

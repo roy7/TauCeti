@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
 public import Mathlib.LinearAlgebra.Basis.Fin
 import TauCeti.GroupTheory.FiniteAbelian.InvariantFactors
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
+public import Mathlib.FieldTheory.IsSepClosed
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # The finite-level torsion structure of an elliptic curve

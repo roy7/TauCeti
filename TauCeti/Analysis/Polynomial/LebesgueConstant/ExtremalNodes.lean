@@ -9,6 +9,7 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Extremal
 public import TauCeti.Analysis.Polynomial.LebesgueConstant
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.ExtremaInterpolation
 import TauCeti.LinearAlgebra.Lagrange
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Lebesgue function of the Chebyshev extremal points outside `[-1, 1]`

@@ -10,6 +10,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
 
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.DividedPower
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lusztig's braid operators preserve the integral form

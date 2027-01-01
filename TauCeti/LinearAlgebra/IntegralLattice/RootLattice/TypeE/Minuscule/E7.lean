@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.CosetMinimum
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.CosetMinimum
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.MinusculeWeight
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The E₇ minuscule orbit in the literal dual lattice

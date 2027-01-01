@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
 public import TauCeti.CategoryTheory.Monoidal.Rigid.OfClosed
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Dual
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 
 /-!
 # Local duality of finite locally free sheaves

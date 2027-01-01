@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Orbit.IntUnits
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.GroupTheory.GroupAction.Orbit.IntUnits
+import TauCeti.Topology.Algebra.ProperAction.Basic
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.Topology.Algebra.Group.ZPow
+public import Mathlib.Topology.Algebra.MulAction
+public import Mathlib.GroupTheory.Coset.Defs
 
 /-!
 # Unoriented wedge representatives of points in a homogeneous space

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Matched.Generators
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The refined grading of the algebra of a matching

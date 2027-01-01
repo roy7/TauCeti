@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
-public import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
-public import TauCeti.AlgebraicTopology.Cohomology.Relative
+import TauCeti.AlgebraicTopology.Cohomology.ProdThomPair.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Relative
 import TauCeti.AlgebraicTopology.Cohomology.Additivity.Basic
 import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 import TauCeti.AlgebraicTopology.Sphere.Zero
+public import TauCeti.AlgebraicTopology.Singular.ProdThomPair
 
 /-!
 # Cohomology of the Thom pair of a product line bundle

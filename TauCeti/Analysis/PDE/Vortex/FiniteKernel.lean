@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
+import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.PDE.Vortex.Gauge.Symbol
 import TauCeti.MeasureTheory.Function.Lp.FrechetKolmogorov
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The smooth `L²` kernel of the gauge-fixed vortex operator is finite-dimensional

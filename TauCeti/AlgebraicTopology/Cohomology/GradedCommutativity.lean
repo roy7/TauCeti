@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.KoszulBraiding
+import TauCeti.Algebra.Homology.Monoidal.KoszulBraiding
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
-public import TauCeti.AlgebraicTopology.Singular.KoszulBraiding
+import TauCeti.AlgebraicTopology.Singular.KoszulBraiding
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded commutativity of the cup product in singular cohomology

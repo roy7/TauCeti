@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Transport of coinduced functions along an isomorphism of groups

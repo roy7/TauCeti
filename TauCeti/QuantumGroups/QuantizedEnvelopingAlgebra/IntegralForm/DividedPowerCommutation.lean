@@ -7,6 +7,7 @@ module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Torus.Specialization
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.DividedPowerCommutation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Commutation of divided powers in the specialized integral form

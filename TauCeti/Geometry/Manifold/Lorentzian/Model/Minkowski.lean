@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Lorentzian.TimeOrientation
+import TauCeti.Geometry.Manifold.Lorentzian.TimeOrientation
 public import TauCeti.Geometry.Manifold.Lorentzian.WarpedProd
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.ModelSpace
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Minkowski spacetime

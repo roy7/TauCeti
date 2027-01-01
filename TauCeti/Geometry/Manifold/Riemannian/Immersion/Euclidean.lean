@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.SecondFundamentalForm
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
@@ -17,6 +17,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Imm
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
 import TauCeti.Geometry.Manifold.VectorField.Constant
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Analysis.Calculus.SecondDerivative
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Immersions into a Euclidean space: affine maps and the round sphere

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
-public import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Homology.Tensor
+import TauCeti.Algebra.Homology.Monoidal.Summand
+public import Mathlib.Algebra.Homology.Monoidal
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-!
 # The cross product on the homology of a tensor product of complexes

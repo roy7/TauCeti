@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.RelativeHopfModuleCat.Monoidal
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Monoidal
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Free.Basic
 import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.HopfModule.Free.Tensor
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.ScalarExtension.Monoidal
 import TauCeti.CategoryTheory.Monoidal.Functor.LiftFaithful
-import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The free relative Hopf module functor

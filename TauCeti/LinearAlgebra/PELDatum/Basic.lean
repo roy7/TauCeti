@@ -7,9 +7,12 @@ module
 
 public import TauCeti.LinearAlgebra.SymplecticOLattice.Real
 public import TauCeti.RingTheory.Semisimple.PositiveInvolution
-public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
+import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import Mathlib.Algebra.Order.Module.Rat
 import Mathlib.Algebra.Order.Star.Rat
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+public import Mathlib.LinearAlgebra.Complex.Module
 
 /-!
 # Integral PEL data

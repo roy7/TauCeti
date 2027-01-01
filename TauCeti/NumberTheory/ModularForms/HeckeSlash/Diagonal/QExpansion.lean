@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Diagonal.Basic
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.QExpansion.Order
 import TauCeti.Topology.Algebra.InfiniteSum.Basic

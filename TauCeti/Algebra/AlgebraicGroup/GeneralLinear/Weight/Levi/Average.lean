@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Valuation.ValuationRing
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Levi.Conjugation
 
 import Mathlib.Algebra.MvPolynomial.Coeff
 import Mathlib.LinearAlgebra.Dual.Lemmas
@@ -17,6 +17,11 @@ import TauCeti.RepresentationTheory.Subrepresentation.TraceCongruence
 import TauCeti.RingTheory.MvPolynomial.Finrank
 import TauCeti.RingTheory.MvPolynomial.JetPairing.Multinomial
 import TauCeti.RingTheory.Valuation.ValuationRing.Free
+public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Subst
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # An invariant average on polynomials in the entries of a matrix

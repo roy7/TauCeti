@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.AssociationScheme.PerfectSet
 public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.AssociationScheme
-public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Basic
 
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 

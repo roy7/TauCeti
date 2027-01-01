@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Rep.DirectSum.AsModule
+import TauCeti.RepresentationTheory.Rep.DirectSum.AsModule
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 public import Mathlib.Basic.Complex.Basic
 

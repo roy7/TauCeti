@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.NumberField.AdeleRing
 public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The standard Haar measure on the finite adeles of a number field

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
-public import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
+import TauCeti.Geometry.Manifold.Morse.Deformation
+public import TauCeti.Topology.Order.Sublevel
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The collar of a regular level in its sublevel

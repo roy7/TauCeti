@@ -10,6 +10,9 @@ public import TauCeti.RepresentationTheory.SurfaceGroup.SO3
 public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Algebra.PointwiseTopology.SurfaceGroup
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Group.Subgroup
+import TauCeti.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The `SO(3)` holonomy model as a quotient of the `SU(2)` relation moduli

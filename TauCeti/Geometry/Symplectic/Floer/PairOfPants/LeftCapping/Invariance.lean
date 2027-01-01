@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.LocalPerturbation
 import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Analysis.Fredholm.SemiFredholm
 import TauCeti.Geometry.Symplectic.ExistsCompatible

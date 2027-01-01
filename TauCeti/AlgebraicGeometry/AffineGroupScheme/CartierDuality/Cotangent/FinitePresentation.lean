@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.CartierDuality.Cotangent
-public import TauCeti.RingTheory.Kaehler.Section
+import TauCeti.RingTheory.Kaehler.Section
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite presentation of conormal modules of finite locally free groups

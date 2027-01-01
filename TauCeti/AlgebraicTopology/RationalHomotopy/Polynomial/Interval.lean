@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.Basic
 public import TauCeti.Algebra.Homology.DG.Algebra.TrivSqZeroExt
-public import TauCeti.Algebra.Polynomial.Derivative
+import TauCeti.Algebra.Polynomial.Derivative
+public import Mathlib.Algebra.Polynomial.Derivation
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # The polynomial interval

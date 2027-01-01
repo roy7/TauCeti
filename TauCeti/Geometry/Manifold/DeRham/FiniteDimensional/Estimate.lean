@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.FiniteDimensional
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path.Length
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path.Length
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Uniform estimates for the class coordinates of closed one-forms

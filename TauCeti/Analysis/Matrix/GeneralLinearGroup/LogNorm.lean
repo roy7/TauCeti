@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulEqZero
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.MulEqZero
 
 /-!
 # Logarithms of `ℓ²` operator norms of matrix products

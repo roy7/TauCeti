@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.ConductorDiscriminant
+import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.ConductorDiscriminant
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Rat
 import TauCeti.Algebra.Squarefree
 import TauCeti.NumberTheory.NumberField.Discriminant.Relative
@@ -14,6 +14,14 @@ import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Ramification
 import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Invariants
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt5.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.Sqrt2.Basic
+import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Ramification
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Basic
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.FieldTheory.Galois.Abelian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.Galois.Basic
 
 /-!
 # The conductor of a quadratic field

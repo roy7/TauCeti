@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.CoefficientChange
-public import TauCeti.Topology.LocallyConstant.CompactSupport.ScalarRight
+import TauCeti.Topology.LocallyConstant.CompactSupport.ScalarRight
 
 /-!
 # Base change for Hecke algebras

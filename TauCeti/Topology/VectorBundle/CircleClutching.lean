@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Moebius
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Trivialization
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Trivialization
 import TauCeti.Data.SignType.Basic
 import TauCeti.LinearAlgebra.Dimension.CardEqFinrank
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.VectorBundle.Coordinates
 import TauCeti.Topology.VectorBundle.Orientation.Atlas
+public import TauCeti.Topology.VectorBundle.Orientation.Cover.Character.Basic
 
 /-!
 # Vector bundles over the circle clutched by a linear automorphism

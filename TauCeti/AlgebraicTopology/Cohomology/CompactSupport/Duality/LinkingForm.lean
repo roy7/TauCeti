@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Linking
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The torsion linking form of a closed oriented manifold

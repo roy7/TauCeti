@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.GaugeAction.Circle
 import Mathlib.GroupTheory.NoncommCoprod
+import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev gauge group of the Seiberg–Witten equations

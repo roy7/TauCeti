@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.EnergyCount
-public import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.EnergyCount
+import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Topology.Sequences.Levels
 import TauCeti.Geometry.Symplectic.Floer.CylinderAction.WeaklyExact
@@ -18,6 +18,15 @@ import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Order.Interval.Finite
 import TauCeti.Topology.Sequences.Basic
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Level
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.CompactSet
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Floer cylinders in a closed weakly exact manifold converge to broken trajectories

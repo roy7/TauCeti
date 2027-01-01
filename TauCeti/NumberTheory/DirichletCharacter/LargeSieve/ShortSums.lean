@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LargeSieve.WindowEnergy
-public import TauCeti.NumberTheory.DirichletCharacter.LargeSieve.Basic
+import TauCeti.Analysis.Fourier.LargeSieve.WindowEnergy
+import TauCeti.NumberTheory.DirichletCharacter.LargeSieve.Basic
+import TauCeti.MeasureTheory.Integral.SlidingWindow
+public import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Short-sum energy for primitive Dirichlet characters

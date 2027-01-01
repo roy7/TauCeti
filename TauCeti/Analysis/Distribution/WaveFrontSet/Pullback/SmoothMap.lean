@@ -9,7 +9,10 @@ public import TauCeti.Analysis.Calculus.FDeriv.AddSnd
 public import TauCeti.Analysis.Distribution.TestFunction.Convolution
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Basic
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.Cone
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
+import TauCeti.Analysis.Distribution.WaveFrontSet.Submersion
+public import TauCeti.Analysis.Distribution.Submersion
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling distributions back along smooth maps

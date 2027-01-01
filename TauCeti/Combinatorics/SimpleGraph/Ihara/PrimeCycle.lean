@@ -10,7 +10,7 @@ import TauCeti.Combinatorics.SimpleGraph.WalkFrom
 import TauCeti.Data.Fin.Basic
 import TauCeti.Logic.Equiv.Fin.Rotate
 import TauCeti.Dynamics.PeriodicPts.MinimalPeriodCard
-import TauCeti.Dynamics.SymbolicDynamics.Shift
+public import TauCeti.Dynamics.SymbolicDynamics.Shift
 
 /-!
 # Cyclically reduced and primitive vertex sequences

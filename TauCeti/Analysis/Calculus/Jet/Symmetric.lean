@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Jet.HigherOrder
+import TauCeti.Analysis.Calculus.Jet.HigherOrder
 public import TauCeti.Analysis.Calculus.Jet.LinearCoordChange
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 public import TauCeti.Topology.Algebra.Module.Multilinear.Symmetrize
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
 
 /-!
 # Symmetric jets and their coordinate changes

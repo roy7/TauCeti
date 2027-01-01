@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Irreducible.Defs
-public import TauCeti.Data.Matrix.Mul
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import TauCeti.Data.Matrix.Mul
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Irreducible
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
+import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The Perron–Frobenius theorem for primitive matrices

@@ -10,13 +10,17 @@ public import Mathlib.Data.PNat.Defs
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.RingTheory.GradedAlgebra.RingHom
 public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.RingTheory.FormalGroup.ExponentTwo.Coordinates
-public import TauCeti.RingTheory.FormalGroup.ExponentTwo.Iso
+import TauCeti.RingTheory.FormalGroup.ExponentTwo.Coordinates
+import TauCeti.RingTheory.FormalGroup.ExponentTwo.Iso
 -- Proof-only: the powers-of-`b` dichotomy, graded normalised logarithms and evaluation of weighted
 -- homogeneous polynomials in graded rings.
 import TauCeti.Data.Nat.Pow
 import TauCeti.RingTheory.FormalGroup.ExponentTwo.Graded
 import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import TauCeti.RingTheory.FormalGroup.ExponentTwo.Basic
+public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Basic
+public import TauCeti.RingTheory.FormalGroup.NSMul.BaseChange
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The universal formal group law of exponent two

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Capped
 import TauCeti.Algebra.Ring.Periodic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
 
 /-!
 # The energy of a pair of pants in a manifold in terms of capped actions

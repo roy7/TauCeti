@@ -11,6 +11,8 @@ public import Mathlib.CategoryTheory.Retract
 public import Mathlib.Topology.Category.TopCat.Basic
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Topology.Algebra.Module.Equiv.Fin
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Morphisms of variable-rank bundle atlases

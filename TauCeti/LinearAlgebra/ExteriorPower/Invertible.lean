@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.Basis
-public import TauCeti.RingTheory.PicardGroup.RankOne
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import TauCeti.RingTheory.PicardGroup.RankOne
 import TauCeti.RingTheory.LocalProperties.Fiber
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import Mathlib.RingTheory.PicardGroup
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # The top exterior power of a finite projective module is invertible

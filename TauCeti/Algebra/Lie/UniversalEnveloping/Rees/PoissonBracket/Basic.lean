@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Subalgebra.Center.DividedCommutator
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.DividedCommutator.Functoriality
+import TauCeti.Algebra.Subalgebra.Center.DividedCommutator
+import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.DividedCommutator.Functoriality
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.ZeroFiber
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Derivation.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.DividedCommutator.Basic
+import TauCeti.Algebra.Subalgebra.Center.Basic
 
 /-!
 # The zero-fibre Poisson bracket of the PBW Rees algebra

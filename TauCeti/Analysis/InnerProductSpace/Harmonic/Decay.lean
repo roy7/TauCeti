@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
+import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
 public import Mathlib.Topology.MetricSpace.Holder
 import Mathlib.Analysis.Convex.Integral
 import Mathlib.Analysis.Calculus.FDeriv.Basic
@@ -20,6 +20,8 @@ import TauCeti.MeasureTheory.Integral.IntegrableOn
 import TauCeti.MeasureTheory.Measure.Haar.Average
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # Decay estimates for harmonic functions on concentric balls

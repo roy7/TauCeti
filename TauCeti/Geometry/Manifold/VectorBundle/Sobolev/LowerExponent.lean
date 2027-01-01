@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.LowerExponent
+import TauCeti.Analysis.Sobolev.BesselPotential.LowerExponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Lp.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.Lp
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lowering the exponent of the spaces `H^{s,p}` of a square chart partition

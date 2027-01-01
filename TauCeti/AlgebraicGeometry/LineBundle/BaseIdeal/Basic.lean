@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Product
-public import TauCeti.AlgebraicGeometry.LineBundle.Dual
+import TauCeti.AlgebraicGeometry.LineBundle.Dual
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
 import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus.Triviality
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Colimits
@@ -22,6 +22,8 @@ import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Coherence
 import TauCeti.AlgebraicGeometry.VectorBundle.InternalHom.Pullback
 import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 import TauCeti.Topology.Sets.Closeds
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Invertible.Dual
+import TauCeti.CategoryTheory.Monoidal.Epi
 
 /-!
 # Base ideals of sections of a line bundle

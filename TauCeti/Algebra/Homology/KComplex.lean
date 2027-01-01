@@ -10,13 +10,15 @@ public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.Algebra.Homology.Additive
 public import Mathlib.LinearAlgebra.Finsupp.LSum
 public import Mathlib.LinearAlgebra.Span.Basic
-public import TauCeti.Algebra.BigOperators.AlternatingSum
-public import TauCeti.Algebra.BigOperators.Fin
+import TauCeti.Algebra.BigOperators.AlternatingSum
+import TauCeti.Algebra.BigOperators.Fin
 public import TauCeti.Algebra.Group.Conj
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basis
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Category.ModuleCat.OfHom
 import TauCeti.Data.Fin.Tuple.Basic
+import Mathlib.Data.Nat.Totient
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # The K-complex of a module over an algebra with Hurwitz generators

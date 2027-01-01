@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.Recognition
-public import TauCeti.GroupTheory.Sylow.Basic
+import TauCeti.GroupTheory.Perm.Recognition
+import TauCeti.GroupTheory.Sylow.Basic
+import TauCeti.GroupTheory.GroupAction.Transitive
+public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import Mathlib.GroupTheory.Sylow
 
 /-!
 # Sylow `5`-subgroups of `S₅` and the orders of its transitive subgroups

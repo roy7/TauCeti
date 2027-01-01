@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal
 import TauCeti.Analysis.Fredholm.Stabilization
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Fredholm
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
 
 /-!
 # Hamiltonian variations along the input-exchange family detect the cokernel

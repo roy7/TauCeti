@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.Energy
+import TauCeti.Combinatorics.ElectricalNetwork.Energy
 
 import Mathlib.Algebra.QuadraticDiscriminant
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
 
 /-!
 # The effective resistance between two vertices from below

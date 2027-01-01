@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
-public import TauCeti.NumberTheory.LSeries.Conjugate
+import TauCeti.NumberTheory.LSeries.Conjugate
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # Conjugation of local Euler factors

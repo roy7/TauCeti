@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Gibbs.Ising.Local
-public import TauCeti.Probability.Gibbs.Tail
-public import TauCeti.Probability.Process.Tail.Subshift
+import TauCeti.Probability.Gibbs.Tail
+import TauCeti.Probability.Process.Tail.Subshift
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 import TauCeti.Data.ENNReal.Weights
+import TauCeti.Probability.Gibbs.Existence
+import TauCeti.Probability.Process.Tail.ProperAction
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Cylinder
+import Mathlib.MeasureTheory.Measure.Prokhorov
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # The plus and minus states of the Ising model

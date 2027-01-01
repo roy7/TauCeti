@@ -8,9 +8,12 @@ module
 public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
 public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.FractionField
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Quotient
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Quotient
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The function field of a projective quadric

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 public import TauCeti.Probability.Process.StopIndicator
 public import Mathlib.MeasureTheory.Measure.Stieltjes
 public import Mathlib.Topology.EMetricSpace.VariationOnFromTo
@@ -17,6 +17,7 @@ import TauCeti.Topology.EMetricSpace.BoundedVariation.LeftApproximation
 import TauCeti.Topology.EMetricSpace.BoundedVariation.RightContinuous
 import TauCeti.Topology.EMetricSpace.VariationOnFromTo
 import TauCeti.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Probability.Process.Predictable
 
 /-!
 # The variation process of a stochastic process

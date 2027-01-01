@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
-public import TauCeti.Probability.Exchangeability.MixedIID.Congr
+import TauCeti.Probability.Exchangeability.MixedIID.Congr
 
 /-!
 # Conditional i.i.d.-ness under almost-everywhere changes

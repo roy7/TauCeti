@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.LinearAlgebra.Projectivization.Veronese
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
+public import Mathlib.Topology.Algebra.Projectivization
 
 /-!
 # The Veronese map is a closed embedding

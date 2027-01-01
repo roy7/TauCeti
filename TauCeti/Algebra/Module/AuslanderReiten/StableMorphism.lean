@@ -9,7 +9,8 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import TauCeti.Algebra.Module.AuslanderReiten.Morphism
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.LinearAlgebra.Dual.FiniteProjective
+import TauCeti.Algebra.Module.Projective.Schanuel
 
 /-!
 # The transpose on stable morphisms

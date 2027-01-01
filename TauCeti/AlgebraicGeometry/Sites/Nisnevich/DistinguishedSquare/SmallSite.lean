@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Sites.MayerVietorisSquare
 public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.Affine
-public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.Sheaf
+import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare.Sheaf
+public import TauCeti.AlgebraicGeometry.Sites.Nisnevich.DistinguishedSquare
 
 /-!
 # Elementary distinguished squares on the small Nisnevich site

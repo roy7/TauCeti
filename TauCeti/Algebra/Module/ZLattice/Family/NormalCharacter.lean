@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ZLattice.Family.MultipleFiber
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
 import all TauCeti.Analysis.Complex.RootsOfUnity.Manifold
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Level
 import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Map
 import TauCeti.Geometry.Manifold.Submersion.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The normal character of a cyclic multiple fibre

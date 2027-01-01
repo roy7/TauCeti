@@ -5,9 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Convex.Lipschitz
+import TauCeti.Analysis.Convex.Lipschitz
 import Mathlib.Analysis.Normed.MulAction
 import Mathlib.Analysis.Normed.Module.Convex
+public import Mathlib.Analysis.Normed.Module.Basic
 
 /-!
 # Gluing a Lipschitz annulus to a disk

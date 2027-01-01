@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening.Density
+import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening.Density
 public import TauCeti.Combinatorics.Hypergraph.Polyad.TopRegular
 import Mathlib.Tactic.Linarith
 import Mathlib.Topology.UnitInterval
+public import TauCeti.Combinatorics.Hypergraph.Polyad.Coarsening
+public import Mathlib.Order.Interval.Set.ProjIcc
 
 /-!
 # Coarse top-regularity over a polyad from good fine children

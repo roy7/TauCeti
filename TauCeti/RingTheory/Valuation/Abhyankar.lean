@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Valuation.Height
 import TauCeti.RingTheory.Valuation.LinearIndependent
 import TauCeti.RingTheory.Valuation.Ramification.Tower
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Abhyankar inequality and the height bound

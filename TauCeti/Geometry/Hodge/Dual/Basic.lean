@@ -7,6 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Geometry.Hodge.WeilOperator
+import TauCeti.LinearAlgebra.Dimension.BaseChange
 
 /-!
 # The dual of a pure Hodge structure

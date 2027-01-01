@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.GroupSpace.Basic
 public import TauCeti.AlgebraicGeometry.GroupScheme.Constant.Sections
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.SectionAction
-public import TauCeti.CategoryTheory.Sites.Over.Yoneda
+import TauCeti.CategoryTheory.Monoidal.Cartesian.SectionAction
+import TauCeti.CategoryTheory.Sites.Over.Yoneda
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 
 /-!
 # Actions of a constant group on an algebraic space

@@ -11,11 +11,12 @@ public import TauCeti.NumberTheory.NumberField.CMType.InfinitePlace
 public import TauCeti.NumberTheory.NumberField.CMField.ConjCompletion
 public import TauCeti.NumberTheory.NumberField.CMField.FractionalIdeal
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.GaloisAction
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
 import TauCeti.Data.Matrix.Basic
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.FractionalIdeal
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.InfinitePlace
 
 /-!
 # Complex conjugation as a star structure on the adeles of a CM field

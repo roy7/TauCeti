@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Displacement
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 
 /-!
 # The systole of the principal congruence subgroup `Γ(N)`

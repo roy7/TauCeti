@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Colimit.DirectLimit
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
-public import TauCeti.Algebra.Ring.Action.End
+import TauCeti.Algebra.Ring.Action.End
 public import TauCeti.RingTheory.LaurentSeries.RamificationIndex
 
 import TauCeti.RingTheory.Flat.FaithfullyFlat.Colimit

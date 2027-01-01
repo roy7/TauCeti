@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.ProjectionFormula
@@ -27,6 +27,8 @@ import TauCeti.AlgebraicGeometry.ProjectiveBundle.RankOne
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.StructureSheaf
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Frame
 import TauCeti.CategoryTheory.Adjunction.IsoUnit
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Quasicoherent
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpectrum
 
 /-!
 # Vanishing of higher direct images along a projective bundle

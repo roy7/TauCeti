@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
 public import TauCeti.CategoryTheory.Preadditive.RingAction
 
 /-!

@@ -11,6 +11,7 @@ import TauCeti.Analysis.Complex.Euclidean.DotProduct
 import TauCeti.Analysis.Fourier.CharacterAnnihilator
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Fourier transform on `ℂ^n` in real coordinates

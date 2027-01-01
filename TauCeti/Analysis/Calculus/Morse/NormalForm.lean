@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.TaylorIntegral
 public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-public import TauCeti.Analysis.Calculus.Hadamard.Basic
+import TauCeti.Analysis.Calculus.Hadamard.Basic
 public import TauCeti.Analysis.Calculus.Morse.Basic
 public import TauCeti.Analysis.Normed.Algebra.SquareRoot
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff

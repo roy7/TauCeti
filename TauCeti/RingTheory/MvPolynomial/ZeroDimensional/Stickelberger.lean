@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Trace.Defs
 public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Multiplicity
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 import TauCeti.RingTheory.Artinian.Charpoly
+import TauCeti.RingTheory.Nullstellensatz
 
 /-!
 # Stickelberger's formula

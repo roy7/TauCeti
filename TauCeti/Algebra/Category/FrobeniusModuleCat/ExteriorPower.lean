@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Subcategory
+import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Subcategory
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.SemilinearEquiv
 public import TauCeti.Algebra.Category.ModuleCat.ExteriorPower.BaseChange
 
 public import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.Subcategory
 
 /-!
 # Exterior powers of linearized Frobenius modules

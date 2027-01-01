@@ -17,6 +17,7 @@ import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Topology.Algebra.Module.Cardinality
 import Mathlib.Analysis.Analytic.Uniqueness
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # Kummer's equation for Tricomi's function

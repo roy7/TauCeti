@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.ClosedRange
-public import TauCeti.Analysis.Fredholm.ContinuousFamily
-public import TauCeti.RepresentationTheory.Continuous.Intertwining
-public import TauCeti.RepresentationTheory.Continuous.Invariants
-public import TauCeti.RepresentationTheory.Continuous.KernelCokernel
+import TauCeti.Analysis.Fredholm.ClosedRange
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.RepresentationTheory.Continuous.Invariants
+import TauCeti.RepresentationTheory.Continuous.KernelCokernel
 public import TauCeti.RepresentationTheory.Continuous.LinHom
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.RepresentationTheory.Continuous.InvariantComplement
 
 /-!
 # Equivariant Fredholm operators on multiplicity spaces

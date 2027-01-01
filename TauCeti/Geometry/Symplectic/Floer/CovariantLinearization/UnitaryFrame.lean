@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
-public import TauCeti.Geometry.Symplectic.FrameTrivialization
-public import TauCeti.Geometry.Symplectic.QuasiPeriodicFrame
+import TauCeti.Geometry.Symplectic.FrameTrivialization
+import TauCeti.Geometry.Symplectic.QuasiPeriodicFrame
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Floer operator at a periodic orbit of a manifold, in a unitary frame

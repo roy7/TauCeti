@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Spectrum.Box
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Multiplicities of the Dirichlet eigenvalues of the square `(0, π)²`

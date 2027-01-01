@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.DifferentialOperator
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Lichnerowicz.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Lichnerowicz.Prod
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Prod
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Weitzenbock
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Harmonic sections of a graded Clifford module along a parallel field

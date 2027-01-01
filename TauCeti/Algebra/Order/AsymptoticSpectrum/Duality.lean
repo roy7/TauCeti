@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.AsymptoticSpectrum.Extension
+import TauCeti.Algebra.Order.AsymptoticSpectrum.Extension
 public import TauCeti.Algebra.Order.AsymptoticSpectrum.Spectrum
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Analysis.SpecificLimits.NatPowLe
+import TauCeti.Algebra.Order.AsymptoticSpectrum.Cancellation
+public import TauCeti.Algebra.Order.AsymptoticSpectrum.AsymptoticPreorder
 
 /-!
 # Strassen's duality theorem

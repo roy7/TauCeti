@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Basic
+import TauCeti.Geometry.Manifold.SymmetricPower.BasepointIntersection.Basic
 import TauCeti.Analysis.Analytic.IsolatedZeros
+public import TauCeti.Geometry.Manifold.SymmetricPower
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # Finiteness of basepoint intersections in a symmetric chart

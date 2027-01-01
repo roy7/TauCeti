@@ -8,12 +8,13 @@ module
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.DotOrbit
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Translation
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
+import TauCeti.RepresentationTheory.SymmetricAlgebra.FiniteType
 -- Non-public: an element of `S(H)` is determined by its values over the infinite field `K`, used
 -- only in the comparison with the invariants of the coroot representation.
 import Mathlib.Algebra.CharZero.Infinite
 import TauCeti.Algebra.Group.Subgroup.MulOpposite
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The linear Harish-Chandra projection and the Weyl invariants

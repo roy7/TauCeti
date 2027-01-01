@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.FirstArrow
+import TauCeti.RepresentationTheory.Quiver.FirstArrow
 public import Mathlib.Algebra.Algebra.NonUnitalHom
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
@@ -13,6 +13,7 @@ public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 public import Mathlib.RingTheory.Adjoin.Basic
 public import Mathlib.RingTheory.Idempotents
 import Mathlib.RingTheory.Finiteness.Small
+public import TauCeti.Combinatorics.Quiver.TotalPath
 
 /-!
 # Path algebras of quivers

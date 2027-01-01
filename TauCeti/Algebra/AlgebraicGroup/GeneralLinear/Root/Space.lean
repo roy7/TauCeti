@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Adjoint.Classification
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
+public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Tangent
 
 /-!
 # Integral root-space trivializations for the general linear group

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Group.Ultra
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.RingTheory.Polynomial.Vieta
-public import TauCeti.Algebra.Polynomial.Eval.Nonarchimedean
+import TauCeti.Algebra.Polynomial.Eval.Nonarchimedean
 
 /-!
 # Roots of monic polynomials under power-multiplicative seminorms

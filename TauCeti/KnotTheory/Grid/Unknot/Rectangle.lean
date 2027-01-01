@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Rectangle.Basic
+import TauCeti.KnotTheory.Grid.Rectangle.Basic
 public import TauCeti.KnotTheory.Grid.Unblocked
 public import TauCeti.KnotTheory.Grid.Unknot.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rectangles in the standard unknot grid

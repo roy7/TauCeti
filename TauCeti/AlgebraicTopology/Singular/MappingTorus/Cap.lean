@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Cap.Connecting
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
-public import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+import TauCeti.Algebra.Homology.Monoidal.Cap.Connecting
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.BaseCircle
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.FibreClass
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.FibreClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+import TauCeti.Algebra.Homology.Bifunctor.Basic
 
 /-!
 # The Wang connecting morphism and cap products

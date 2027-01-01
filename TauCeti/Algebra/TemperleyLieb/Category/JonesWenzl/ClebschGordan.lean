@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl
 public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Basic
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Functor
+public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
+public import TauCeti.CategoryTheory.Idempotents.Karoubi
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # The Clebsch–Gordan rule for tensoring with one strand

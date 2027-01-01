@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Cdf
+import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Cdf
 import TauCeti.Probability.Distributions.Gumbel.Max
 import TauCeti.Probability.Distributions.Relations
+public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Maxima of generalized extreme-value variables

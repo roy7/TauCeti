@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
 import Mathlib.Topology.Connected.Clopen
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Continuous selections from a delineation

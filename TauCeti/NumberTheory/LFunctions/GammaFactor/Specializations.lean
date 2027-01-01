@@ -9,6 +9,33 @@ public import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
 public import TauCeti.NumberTheory.LFunctions.Data.Normalization
 public import TauCeti.NumberTheory.LFunctions.Data.RiemannZeta
 import TauCeti.NumberTheory.LFunctions.GammaFactor.Order
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.NumberTheory.LSeries.Meromorphic
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Archimedean
+import TauCeti.Analysis.Meromorphic.Multiset
+import TauCeti.Analysis.Calculus.FDeriv.Multiset
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Vertical
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Sector
+import TauCeti.Analysis.SpecialFunctions.Gamma.Stirling.Envelope
+import TauCeti.Analysis.SpecialFunctions.Gamma.SectorialDigamma
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.HalfAngle
+import TauCeti.Analysis.Calculus.Deriv.Fract
+import TauCeti.Analysis.SpecialFunctions.Gamma.GaussSeries
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import TauCeti.Analysis.Meromorphic.Identity
+import TauCeti.Analysis.Meromorphic.Conj
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+import TauCeti.NumberTheory.LSeries.CoefficientGrowth
+import TauCeti.NumberTheory.LSeries.Conjugate
+import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Complex.Sector.Bounds
+import TauCeti.Analysis.Calculus.IteratedDeriv.Within
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+import TauCeti.Analysis.SpecificLimits.WeightedGeometric
+import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Normalization and Riemann zeta specializations for archimedean gamma asymptotics

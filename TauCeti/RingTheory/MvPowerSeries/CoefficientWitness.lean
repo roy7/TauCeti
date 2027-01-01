@@ -12,6 +12,12 @@ public import TauCeti.RingTheory.MvPowerSeries.CopySubst
 import Mathlib.Algebra.BigOperators.Fin
 import TauCeti.RingTheory.MvPowerSeries.MonomialSelection
 import TauCeti.RingTheory.MvPowerSeries.Rescale
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Coefficient witnesses in products of power series

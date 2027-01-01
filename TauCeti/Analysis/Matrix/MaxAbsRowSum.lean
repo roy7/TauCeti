@@ -9,10 +9,12 @@ public import Mathlib.Analysis.Matrix.Normed
 public import Mathlib.Analysis.Normed.Lp.Matrix
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
 import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Data.Matrix.DotProduct
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The largest absolute row sum of a matrix

@@ -7,8 +7,11 @@ module
 
 public import TauCeti.GroupTheory.Abelianization.Transfer
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Conjugation
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Maps between abelianized Galois groups of finite normal layers

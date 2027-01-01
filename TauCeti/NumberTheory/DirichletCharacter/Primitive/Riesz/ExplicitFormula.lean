@@ -12,6 +12,8 @@ import TauCeti.Analysis.MellinTransform.Uniqueness
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Growth
 import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Zeros
 import TauCeti.NumberTheory.LSeries.RiemannZeta.FirstRieszSum
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Dirichlet.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The first Riesz explicit formula and remainder bounds for Dirichlet characters

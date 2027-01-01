@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Deriv
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Map
+public import TauCeti.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Coefficient maps of classical symbols

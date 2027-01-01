@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Gonality.Basic
-public import TauCeti.FieldTheory.FunctionField.Divisor.Charpoly
+import TauCeti.FieldTheory.FunctionField.Divisor.Charpoly
 import TauCeti.FieldTheory.IntermediateField.Map
 import TauCeti.RingTheory.Algebraic.Basic
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Gonality along finite extensions

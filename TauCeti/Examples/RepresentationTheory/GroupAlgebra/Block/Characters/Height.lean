@@ -7,11 +7,12 @@ module
 
 public import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Characters
-public import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Symmetric
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.Block.Defect.Symmetric
 public import TauCeti.RepresentationTheory.Dihedral
 public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height
-public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.RepresentationTheory.Symmetric.Standard
 import TauCeti.RepresentationTheory.GroupAlgebra.Block.PGroup
+import TauCeti.Examples.RepresentationTheory.GroupAlgebra.DefectGroup.Principal
 
 /-!
 # Heights of the characters of `S₃` and of the dihedral group of order `8`

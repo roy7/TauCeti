@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Cocompact
-public import TauCeti.Topology.Algebra.Group.Covering
+import TauCeti.Topology.Algebra.Group.Cocompact
+import TauCeti.Topology.Algebra.Group.Covering
 import Mathlib.Algebra.Category.Grp.Injective
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 import Mathlib.MeasureTheory.Group.Integral
@@ -14,6 +14,9 @@ import Mathlib.Topology.Maps.OpenQuotient
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+public import Mathlib.Topology.IsLocalHomeomorph
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
+public import Mathlib.Topology.Algebra.Group.Quotient
 
 /-!
 # Real characters of central extensions of compact groups

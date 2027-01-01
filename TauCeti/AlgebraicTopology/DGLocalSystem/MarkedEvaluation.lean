@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.MooreEvaluation
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ContinuationChainSystem
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ContinuationChainSystem
 public import TauCeti.Topology.PathSpace.Moore.Track
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Prism
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Changing the collapse map of a twisting cocycle over the Moore loops

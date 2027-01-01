@@ -9,6 +9,11 @@ public import TauCeti.Geometry.Symplectic.Annulus.Block.FixedPoint
 public import TauCeti.Geometry.Symplectic.Annulus.TwistBand.ClosedStrip
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Geometry.Symplectic.Annulus.ClosingDefect
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Topology.Algebra.Module.Determinant
 
 /-!
 # Two fixed points of a chain of area-preserving twist maps

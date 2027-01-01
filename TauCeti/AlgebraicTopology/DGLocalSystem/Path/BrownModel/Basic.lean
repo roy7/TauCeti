@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Augmentation
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
+public import TauCeti.Topology.PathSpace.Moore.From
+public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Equivalence
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Brown models of the chains on the based path space

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Admissible
+import TauCeti.RepresentationTheory.Admissible
 public import TauCeti.RepresentationTheory.GL2.CompactWeight.Orthogonal
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.ZpowInjective
 import TauCeti.LinearAlgebra.End.Aeval
 import TauCeti.RepresentationTheory.Isotypic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Admissibility of the module of compact weights

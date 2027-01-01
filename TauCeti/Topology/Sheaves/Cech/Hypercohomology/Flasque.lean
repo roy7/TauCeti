@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.Embedding.CochainComplex
 public import TauCeti.CategoryTheory.Sites.Homology
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.BoundedBelow
-public import TauCeti.Topology.Sheaves.Cech.Flasque
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Total.BoundedBelow
+import TauCeti.Topology.Sheaves.Cech.Flasque
 public import TauCeti.Topology.Sheaves.Cech.Hypercohomology.Augmentation
+public import Mathlib.Topology.Sheaves.Flasque
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # Bounded-below flasque complexes compute Čech hypercohomology

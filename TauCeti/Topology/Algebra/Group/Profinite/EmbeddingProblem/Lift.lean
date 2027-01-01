@@ -8,7 +8,9 @@ module
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 public import TauCeti.Topology.Algebra.Group.Profinite.EmbeddingProblem.Compatible
-public import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Continuous lifts from compatible finite-level solutions

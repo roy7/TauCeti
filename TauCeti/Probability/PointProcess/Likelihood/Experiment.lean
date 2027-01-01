@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Calculus.Gradient.Basic
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Probability.PointProcess.Finite.Poisson.Density
+import TauCeti.Probability.PointProcess.Finite.Poisson.Density
 public import TauCeti.Probability.PointProcess.Finite.Poisson.LogLinear
 
 import Mathlib.Algebra.Order.Star.Real

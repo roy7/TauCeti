@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.BilinearForm.JordanSplitting.Basic
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.LinearAlgebra.BilinearForm.Basic
 
 /-!
 # Scaling a Jordan splitting

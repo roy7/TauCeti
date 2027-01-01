@@ -10,6 +10,8 @@ public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 import Mathlib.AlgebraicGeometry.Noetherian
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # A dominant morphism from the generic fibre of a flat base change of an integral scheme

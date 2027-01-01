@@ -18,6 +18,7 @@ import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.Normed.Field.Inversion
 import TauCeti.Analysis.RCLike.OperatorNorm
 import TauCeti.MeasureTheory.Function.Jacobian.Complex
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 
 /-!
 # Area and change of variables for a holomorphic map

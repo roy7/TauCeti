@@ -5,7 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Parabolic.Conjugate
+import TauCeti.GroupTheory.TitsSystem.Parabolic.Conjugate
+public import TauCeti.GroupTheory.TitsSystem.Parabolic.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Parabolic subgroups of a Tits system are self-normalizing

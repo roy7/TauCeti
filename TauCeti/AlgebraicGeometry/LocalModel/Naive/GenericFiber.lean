@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.LocalModel.Naive.BaseChange
 public import TauCeti.RingTheory.Grassmannian.Isotypic
 
 import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The generic fibre of a naive local model of EL type

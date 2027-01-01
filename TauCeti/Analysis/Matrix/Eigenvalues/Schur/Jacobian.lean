@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Separable
 public import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Coordinates
-public import TauCeti.Topology.Algebra.Module.Matrix
+import TauCeti.Topology.Algebra.Module.Matrix
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Analysis.Calculus.FDeriv.Unitary

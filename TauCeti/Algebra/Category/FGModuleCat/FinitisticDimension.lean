@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Abelian
-public import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Basic
+import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Basic
 public import TauCeti.CategoryTheory.Abelian.FinitisticDimension
 
-import Mathlib.RingTheory.HopkinsLevitzki
+public import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Subalgebra.Center.Basic
 import TauCeti.RingTheory.Artinian.Subalgebra
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
 
 /-!
 # Finitistic dimension of finitely generated modules over an Artin algebra

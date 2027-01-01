@@ -8,8 +8,10 @@ module
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.SpecialIsogeny
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.ReeG2.Carrier
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.HalfFrobenius
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.OddPowerSteinberg
+import TauCeti.GroupTheory.SpecificGroups.CFSG.OddPowerSteinberg
 public import TauCeti.GroupTheory.FixedPointCandidate
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Logic.Function.Iterate
 
 /-!
 # The Ree G2 Steinberg map and candidate group

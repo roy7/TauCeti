@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.FiniteExtension.IntermediateField
-public import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
+import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
 import TauCeti.GroupTheory.Elementary
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.CoprimePart
 import TauCeti.NumberTheory.LocalField.UnitFiltration.RamificationGroup
+public import TauCeti.NumberTheory.LocalField.Herbrand.Jump
+import TauCeti.GroupTheory.PGroup.Basic
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The p-primary part of upper ramification

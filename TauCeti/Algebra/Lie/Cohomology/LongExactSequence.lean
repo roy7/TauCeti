@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.Algebra.Lie.Cohomology.Map
-public import TauCeti.LinearAlgebra.Alternating.Exact
+import TauCeti.LinearAlgebra.Alternating.Exact
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The long exact sequence in Lie algebra cohomology

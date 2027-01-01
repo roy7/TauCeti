@@ -8,6 +8,7 @@ module
 public import Mathlib.GroupTheory.NoncommCoprod
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
 import TauCeti.Algebra.BigOperators.Fin
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The grading groups of two consecutive sets of points

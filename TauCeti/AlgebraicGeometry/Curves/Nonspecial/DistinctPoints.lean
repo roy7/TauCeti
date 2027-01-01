@@ -8,9 +8,9 @@ module
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.FieldTheory.IsSepClosed
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
-public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.LineBundle
-public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.LineBundle.Degree
 import TauCeti.AlgebraicGeometry.Cohomology.Genus.GeometricallyConnected
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.HighDegree.Basic
 import TauCeti.AlgebraicGeometry.Curves.Degree.Basic
@@ -20,6 +20,12 @@ import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RationalPoint
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.IdealSheaf.Section
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonspecial twists by a finite set of rational points

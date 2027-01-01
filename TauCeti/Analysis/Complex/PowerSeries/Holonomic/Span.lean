@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.PowerSeries.Holonomic.Integral
-public import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.RingTheory.LaurentSeries.RatFunc
 import TauCeti.Algebra.Algebra.Subalgebra.Adjoin
 
 /-!

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.Geometry.Manifold.Morse.Inequalities
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 import Mathlib.Algebra.Field.ULift
 import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Sphere
 import TauCeti.Geometry.Manifold.Morse.Generic.Basic
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import TauCeti.Algebra.Category.ModuleCat.Finrank
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # Euler characteristics from Morse functions

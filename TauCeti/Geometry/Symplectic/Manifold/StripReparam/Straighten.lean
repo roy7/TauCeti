@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Diffeomorph.StripReparam.Straighten
-public import TauCeti.Geometry.Symplectic.Manifold.StripReparam
+import TauCeti.Geometry.Symplectic.Manifold.StripReparam
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Straightening keeps the pulled-back symplectic form positive on the coordinate planes

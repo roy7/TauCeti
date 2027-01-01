@@ -17,6 +17,12 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Diffe
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Hom
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
+public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Cauchy–Riemann operator through a torsion-free connection

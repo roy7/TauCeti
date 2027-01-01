@@ -9,9 +9,10 @@ public import Mathlib.Algebra.GroupWithZero.Action.Regular
 public import Mathlib.Algebra.MonoidAlgebra.Grading
 public import Mathlib.Algebra.Polynomial.Degree.Support
 public import TauCeti.Algebra.Module.GradedModule.HomogeneousPart
-public import TauCeti.Algebra.MonoidAlgebra.Grading
+import TauCeti.Algebra.MonoidAlgebra.Grading
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
+import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Graded modules over a polynomial ring

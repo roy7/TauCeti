@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GammaOneThreeForm
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.GoodPrimes
 public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
@@ -16,6 +16,7 @@ import Mathlib.NumberTheory.Padics.RingHoms
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GammaOneThreeForm
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny
 import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Reduction
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Worked example: a rational `3`-isogeny with no quadratic twist good at `3`

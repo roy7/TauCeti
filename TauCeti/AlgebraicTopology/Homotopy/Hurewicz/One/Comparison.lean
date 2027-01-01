@@ -7,8 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
-public import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
+import TauCeti.AlgebraicTopology.Singular.IntervalGenerator
 import TauCeti.Algebra.Group.ZMultiples
+public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.One
 
 /-!
 # Comparison of the two Hurewicz maps in degree one

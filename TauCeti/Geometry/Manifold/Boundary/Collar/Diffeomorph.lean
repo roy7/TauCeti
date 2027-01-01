@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Local
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth local collars of a manifold with boundary

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Defs
-public import TauCeti.RingTheory.Derivation.Frobenius.Basic
+import TauCeti.RingTheory.Derivation.Frobenius.Basic
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
+public import TauCeti.Algebra.CharP.Frobenius.Image
+import TauCeti.RingTheory.Derivation.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Linearity of the exterior derivative over the image of relative Frobenius

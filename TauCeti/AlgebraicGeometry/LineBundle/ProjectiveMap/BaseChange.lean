@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.SectionAlgebra
-public import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.Functoriality
+import TauCeti.AlgebraicGeometry.RelativeProj.BaseChange.Functoriality
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.BaseChange.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Flat base change of the morphism to the relative `Proj` of the section algebra

@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.BaseChange
-public import TauCeti.NumberTheory.QuadraticForm.Global.LocalWittClass
+import TauCeti.NumberTheory.QuadraticForm.Global.LocalWittClass
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.SepClosed
 import TauCeti.NumberTheory.QuadraticForm.Global.Isotropy
+import TauCeti.NumberTheory.QuadraticForm.Global.Classification
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Witt.Basic
+public import TauCeti.NumberTheory.QuadraticForm.Global.Signature
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Signature
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 
 /-!
 # The global-to-local map of Witt rings of a number field

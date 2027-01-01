@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.CodiscreteCategory
 public import Mathlib.CategoryTheory.Products.Basic
 public import Mathlib.CategoryTheory.SingleObj
 public import Mathlib.GroupTheory.Subgroup.Center
-public import TauCeti.CategoryTheory.Center.Basic
+import TauCeti.CategoryTheory.Center.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.BandFixtures.Constant
 
 /-!

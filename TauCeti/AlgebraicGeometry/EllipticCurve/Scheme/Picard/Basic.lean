@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ConstantExtension
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PicZero
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.GenusOne
+import TauCeti.Algebra.Group.Prod
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Picard decomposition of an elliptic Weierstrass curve

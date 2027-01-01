@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint
-public import TauCeti.LowDimTopology.Heegaard.MapRegion
+import TauCeti.LowDimTopology.Heegaard.MapRegion
 import TauCeti.Algebra.BigOperators.Pi
 
 /-!

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
 public import TauCeti.Algebra.Polynomial.Indecomposable
-public import TauCeti.Algebra.Polynomial.Lifts
+import TauCeti.Algebra.Polynomial.Lifts
 import TauCeti.Algebra.Ring.GeomSum
+public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.Algebra.Polynomial.Degree.Comp
+public import Mathlib.Algebra.Polynomial.Lifts
 
 /-!
 # Descent of polynomial decompositions

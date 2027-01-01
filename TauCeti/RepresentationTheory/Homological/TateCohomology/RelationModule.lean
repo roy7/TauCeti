@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.MonoidAlgebra.RelationModule.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Augmentation
+import TauCeti.RepresentationTheory.Homological.TateCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Augmentation
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Projective.Basic
+public import TauCeti.RepresentationTheory.Homological.Augmentation.Basic
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LowDegree
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Tate cohomology of the relation module

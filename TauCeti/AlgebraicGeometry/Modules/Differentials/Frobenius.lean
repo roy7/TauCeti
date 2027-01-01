@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Relative
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.BaseChange
 import TauCeti.Algebra.Category.ModuleCat.Differentials.Presheaf
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
 
 /-!
 # Derivations kill the functions from the Frobenius twist

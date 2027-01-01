@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Induction.Inertia
 public import TauCeti.RepresentationTheory.Induction.LiesOver
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Induction from the inertia group preserves lying over

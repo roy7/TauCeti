@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Topology.Algebra.ProperAction.CompactlyGenerated
 public import Mathlib.Topology.Compactness.CountablyCompact
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Reparametrization
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Reparametrization
+import TauCeti.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Topology.ContinuousMap.UnparametrizedMap
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 
 /-!
 # Unparametrized maps of the projective line

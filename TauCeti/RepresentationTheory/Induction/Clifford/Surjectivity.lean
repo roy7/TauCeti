@@ -10,7 +10,7 @@ module
 -- `Subgroup.resFDRep`, all of which occur in the statement below, together with
 -- `FDRep.simple_indFDRep_of_inertia`, the irreducibility of the induced representation that the
 -- proof uses to upgrade a nonzero intertwiner to an isomorphism.
-public import TauCeti.RepresentationTheory.Induction.Clifford.Injectivity
+import TauCeti.RepresentationTheory.Induction.Clifford.Injectivity
 -- Non-public: `FDRep.finrank_hom_eq_sum_of_character_eq`, which reads multiplicities off an
 -- identity of characters, is used only inside the proof.
 import TauCeti.RepresentationTheory.CharacterTable.Determined
@@ -22,6 +22,10 @@ import TauCeti.RepresentationTheory.CharacterTable.VirtualCharacter
 -- Non-public: `FDRep.finrank_hom_indFDRep`, Frobenius reciprocity as an identity of intertwining
 -- dimensions, is the engine of the proof and occurs in no statement.
 import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Adjunction
+import TauCeti.RepresentationTheory.Induction.Clifford.Correspondence
+public import TauCeti.RepresentationTheory.Induction.LiesOver
+public import TauCeti.RepresentationTheory.Induction.Inertia
+import TauCeti.RepresentationTheory.Simple.Basic
 
 /-!
 # Surjectivity in the Clifford correspondence

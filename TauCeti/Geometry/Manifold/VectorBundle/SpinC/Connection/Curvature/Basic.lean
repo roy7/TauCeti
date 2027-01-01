@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
-public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Curvature
+import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection.Curvature
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Form
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
-public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
+import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 import TauCeti.Geometry.Lie.Tangent.Bracket
+public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.OrthonormalFrame.Connection
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The curvature of a `Spinᶜ` connection in a flat direction of the metric connection

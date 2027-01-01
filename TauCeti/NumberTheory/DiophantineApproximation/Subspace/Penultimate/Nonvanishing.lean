@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Auxiliary
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Auxiliary
 public import TauCeti.NumberTheory.Height.Subspace.Basic
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.NumberTheory.DiophantineApproximation.Subspace.GeneralizedRothLemma.Hyperplane
 import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Subspace
+public import TauCeti.NumberTheory.Height.MvPolynomial
+public import TauCeti.RingTheory.MvPolynomial.Block.Subst
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A nonvanishing derivative at a grid point of a chain of hyperplanes

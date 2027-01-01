@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Bernstein.LevyKhintchine.Representation
+import TauCeti.Analysis.CompletelyMonotone.Bernstein.LevyKhintchine.Representation
 import TauCeti.Analysis.CompletelyMonotone.Bernstein.OpenHalfLine
+public import TauCeti.Analysis.CompletelyMonotone.Bernstein.LevyKhintchine.Basic
 
 /-!
 # Uniqueness of the Levy--Khintchine representation

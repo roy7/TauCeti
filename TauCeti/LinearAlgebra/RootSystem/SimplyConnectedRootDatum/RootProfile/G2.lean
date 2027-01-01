@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Candidate
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.G2.Coefficient
 
 /-!
 # Adjoint root profiles in type G₂

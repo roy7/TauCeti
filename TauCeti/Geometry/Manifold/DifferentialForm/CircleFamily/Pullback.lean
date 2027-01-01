@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.CircleFamily
 public import TauCeti.Geometry.Manifold.Instances.CircleFamily.Pullback
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # The angle form and the time form of a smooth family of circles

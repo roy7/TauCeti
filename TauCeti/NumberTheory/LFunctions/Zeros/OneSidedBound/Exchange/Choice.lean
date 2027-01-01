@@ -8,13 +8,14 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Exchange.Index
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Exchange.Carrier
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus.Coefficient
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.ReductionOrder
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.MatchedPoly
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.ReductionOrder
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.OrthogonalSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Standard
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.ClassCount
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis.Standard
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Level.ClassCount
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The choices and the functions `F_i` of the third exchange

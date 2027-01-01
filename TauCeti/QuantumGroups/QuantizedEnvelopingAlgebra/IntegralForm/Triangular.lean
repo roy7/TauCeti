@@ -11,6 +11,7 @@ import Mathlib.LinearAlgebra.TensorProduct.Submodule
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.Algebra.Subalgebra.MulAdjoin
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.DividedPowerCommutation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The triangular spanning of Lusztig's integral form

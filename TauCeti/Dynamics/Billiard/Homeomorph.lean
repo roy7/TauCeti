@@ -11,6 +11,7 @@ import TauCeti.Dynamics.Billiard.Continuous
 import TauCeti.Topology.Constructions.SumProd
 import TauCeti.Topology.Instances.AddCircle.Coe
 import TauCeti.Topology.Order.Interval.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The billiard map is a homeomorphism

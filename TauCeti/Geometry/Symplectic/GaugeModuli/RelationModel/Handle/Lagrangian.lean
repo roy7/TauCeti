@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.GaugeModuli.RelationModel.Handle.Deformation
-public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 public import TauCeti.Geometry.Symplectic.Prod.Basic
 public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.GoldmanForm
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The deformations of a one-handle form a Lagrangian subspace

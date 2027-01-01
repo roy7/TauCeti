@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Lagrangian.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Descent
 public import TauCeti.Geometry.Toric.Delzant.Quotient.Manifold
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Descent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic form of the Delzant quotient

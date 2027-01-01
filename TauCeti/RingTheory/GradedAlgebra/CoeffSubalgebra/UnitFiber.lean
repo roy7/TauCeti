@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.CoeffSubalgebra.Basic
-public import TauCeti.RingTheory.Ideal.Operations
-public import TauCeti.Algebra.Polynomial.LinearFactor.Basic
+import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.Algebra.Polynomial.LinearFactor.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.TensorProduct.Basic
 import TauCeti.RingTheory.TensorProduct.BaseChange.Eval

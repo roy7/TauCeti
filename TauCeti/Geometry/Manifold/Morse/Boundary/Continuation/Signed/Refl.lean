@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Signed.Cochain
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SameFunction
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SameFunction
 import TauCeti.LinearAlgebra.Finsupp.TriangularIntMatrix
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Endpoints
+import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.SignedChainMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The continuation map along the identity and the Morse cohomology comparison map

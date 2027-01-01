@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.ApproximateUnit
-public import TauCeti.Analysis.Normed.Module.CohenFactorization.Basic
+import TauCeti.Analysis.Normed.Module.CohenFactorization.Basic
 import TauCeti.Topology.ApproximateUnit
+public import TauCeti.Topology.Algebra.Module.Essential
+public import Mathlib.Analysis.Normed.Operator.Bilinear
+public import Mathlib.Analysis.RCLike.Basic
+import Mathlib.Algebra.Order.Field.Power
 
 /-!
 # Cohen–Hewitt factorization for right modules and pseudo-unital bimodules

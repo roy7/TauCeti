@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Inflation.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Procyclic
 import TauCeti.Topology.Algebra.GroupAction.FixedPoints
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction in degree one with procyclic quotient

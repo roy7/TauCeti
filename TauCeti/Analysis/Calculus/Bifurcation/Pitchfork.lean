@@ -10,7 +10,7 @@ public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Basic.Sign.Basic
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Reduction
+import TauCeti.Analysis.Fredholm.DeterminantLine.Reduction
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
@@ -30,6 +30,7 @@ import TauCeti.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Analysis.Normed.Operator.Bordered
 import TauCeti.LinearAlgebra.Eigenspace.Involution
 import TauCeti.LinearAlgebra.LinearMap.Bordered
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Pitchfork bifurcations of the zeros of an equivariant family of maps

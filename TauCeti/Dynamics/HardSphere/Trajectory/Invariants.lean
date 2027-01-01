@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.Configurations.Contact.Invariants
-public import TauCeti.Dynamics.HardSphere.FreeFlow.Invariants
+import TauCeti.Dynamics.HardSphere.Configurations.Contact.Invariants
+import TauCeti.Dynamics.HardSphere.FreeFlow.Invariants
 public import TauCeti.Dynamics.HardSphere.Trajectory.Basic
+public import TauCeti.Dynamics.HardSphere.Configurations.Velocity
 
 /-!
 # Collision invariants along hard-sphere trajectories

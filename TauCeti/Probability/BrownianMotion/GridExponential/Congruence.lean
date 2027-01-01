@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.GridExponential.Process
-public import TauCeti.Probability.BrownianMotion.Integral.Energy.Congruence
-public import TauCeti.Probability.Finance.SimpleStrategy.Congruence
+import TauCeti.Probability.BrownianMotion.Integral.Energy.Congruence
+import TauCeti.Probability.Finance.SimpleStrategy.Congruence
+public import TauCeti.Probability.BrownianMotion.Integral.Energy.Bound
+import TauCeti.Probability.Finance.SimpleStrategy.Energy
 
 /-!
 # Grid-independent elementary exponential densities

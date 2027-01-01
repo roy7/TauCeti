@@ -8,8 +8,8 @@ module
 public import Mathlib.Data.Fintype.Sum
 public import Mathlib.Order.Sum.Order
 public import Mathlib.Tactic.DeriveFintype
-public import TauCeti.Combinatorics.Enumerative.PPartition.ChainCondition
-public import TauCeti.Order.Grade.HeightShift
+import TauCeti.Combinatorics.Enumerative.PPartition.ChainCondition
+import TauCeti.Order.Grade.HeightShift
 
 import Mathlib.Data.Fintype.Perm
 import TauCeti.Combinatorics.Enumerative.PPartition.Chain
@@ -18,6 +18,9 @@ import TauCeti.Order.Grade.Height
 import TauCeti.Order.KrullDimension
 import TauCeti.Order.Sum.Cover
 import TauCeti.Order.Sum.Decidable
+public import TauCeti.Combinatorics.Enumerative.PPartition.ComajPolynomial
+public import TauCeti.Combinatorics.Enumerative.PPartition.OrderPolynomial
+public import TauCeti.Order.Grade.ChainCondition
 
 /-!
 # Worked checks for the chain conditions on a poset

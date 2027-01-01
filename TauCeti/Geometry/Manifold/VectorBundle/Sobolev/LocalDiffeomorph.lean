@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Map
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Transfer
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Transfer
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Equiv
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pulling Sobolev sections back along a surjective local diffeomorphism

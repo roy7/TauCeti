@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.QPochhammer.Polynomial
+import TauCeti.Algebra.Ring.QPochhammer.Polynomial
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
+public import Mathlib.Algebra.Polynomial.Derivative
 
 /-!
 # The Cho–Yamauchi weight

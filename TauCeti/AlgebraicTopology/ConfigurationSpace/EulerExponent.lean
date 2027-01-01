@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.RingTheory.PowerSeries.EulerTransform
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Signed Euler exponents

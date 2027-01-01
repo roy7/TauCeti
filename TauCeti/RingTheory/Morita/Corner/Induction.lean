@@ -9,8 +9,8 @@ public import TauCeti.RingTheory.Morita.Corner.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Actions
 public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.RingTheory.Morita.Corner.Exact
-public import TauCeti.Algebra.Module.Projective.Semilinear
+import TauCeti.RingTheory.Morita.Corner.Exact
+import TauCeti.Algebra.Module.Projective.Semilinear
 
 /-!
 # Induction along a ring homomorphism into a corner ring

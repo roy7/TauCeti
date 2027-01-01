@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Basic
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Support
 import TauCeti.Algebra.Category.ModuleCat.DirectSum
 import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Kunneth
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.Basic
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.QuasiIso
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Free models of relative chains from cells of several dimensions

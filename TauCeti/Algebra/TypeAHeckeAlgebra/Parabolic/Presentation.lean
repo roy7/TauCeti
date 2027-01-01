@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Parabolic.PermutationModule
 public import Mathlib.Algebra.Module.Torsion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # A presentation of parabolic Hecke permutation modules

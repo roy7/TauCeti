@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Alcove
 import TauCeti.LinearAlgebra.LinearIndependent.Prod
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # A realization of the affine Cartan matrix

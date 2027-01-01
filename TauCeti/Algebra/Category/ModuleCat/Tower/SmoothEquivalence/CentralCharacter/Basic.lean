@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Tower.SmoothEquivalence
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.Algebra.Category.ModuleCat.Colimits
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Smooth modules with a central character of the completion

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.IntegralSpan
-public import TauCeti.RingTheory.DividedPowers.RootString.G2.ShortPair
+import TauCeti.RingTheory.DividedPowers.IntegralSpan
+import TauCeti.RingTheory.DividedPowers.RootString.G2.ShortPair
+import TauCeti.RingTheory.DividedPowers.RootString.G2.Basic
+import TauCeti.Algebra.Ring.Commutator.G2
+public import TauCeti.RingTheory.DividedPowers.Associative
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # Integral ordered spanning for the positive type-G₂ algebra

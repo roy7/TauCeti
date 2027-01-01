@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Composition
-public import TauCeti.Analysis.CompletelyMonotone.Limits
-public import TauCeti.Analysis.SpecialFunctions.Exp.Recovery
+import TauCeti.Analysis.CompletelyMonotone.Composition
+import TauCeti.Analysis.CompletelyMonotone.Limits
+import TauCeti.Analysis.SpecialFunctions.Exp.Recovery
+public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Basic
+import TauCeti.Analysis.CompletelyMonotone.OpenClosure
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Bernstein functions are the exponents of completely monotone semigroups

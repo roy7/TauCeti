@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Homogeneous
 import TauCeti.Algebra.LieRinehartAlgebra.EnvelopingAlgebra.PBW
 import TauCeti.Algebra.LieRinehartAlgebra.Trivial
+import TauCeti.Algebra.Lie.Abelian
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Poincaré--Birkhoff--Witt theorem

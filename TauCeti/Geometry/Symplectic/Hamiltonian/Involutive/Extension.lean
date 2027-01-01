@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive
+import TauCeti.Geometry.Symplectic.Hamiltonian.Involutive
 import TauCeti.Geometry.Manifold.RegularValue.Snoc
 import TauCeti.Geometry.Manifold.ContMDiff.Pi
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Geometry.Manifold.Flow.Straightening
 import TauCeti.Geometry.Symplectic.Hamiltonian.Bracket
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.PoissonBracket
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Extending involutive families of independent functions

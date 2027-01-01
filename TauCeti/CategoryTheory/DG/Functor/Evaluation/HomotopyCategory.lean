@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
-public import TauCeti.CategoryTheory.DG.Functor.Evaluation
+import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
+import TauCeti.CategoryTheory.DG.Functor.Evaluation
+public import TauCeti.CategoryTheory.DG.Functor.Category
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+public import TauCeti.Algebra.Homology.LinearHomComplex.Enrichment
+public import Mathlib.Algebra.Homology.HomotopyCategory
 
 /-!
 # Evaluation of DG functors up to homotopy

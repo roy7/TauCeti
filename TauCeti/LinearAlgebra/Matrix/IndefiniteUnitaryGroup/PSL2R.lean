@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Projective
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.RealSymplectic
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Projective
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.RealSymplectic
 import TauCeti.Data.Matrix.Block
+public import Mathlib.LinearAlgebra.Complex.Module
 
 /-!
 # `SL(2, ℝ)` inside `U(1, 1)` through the Cayley matrix

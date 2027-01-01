@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.DiscreteLaplace.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.DiscreteLaplace.Cdf
+import TauCeti.Probability.Quantile.Discrete
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.DiscreteLaplace.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of discrete Laplace laws

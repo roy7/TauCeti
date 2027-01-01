@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.TestFunction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cutoffs read in the charts of a finite bundle atlas

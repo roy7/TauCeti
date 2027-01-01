@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
+import TauCeti.Geometry.Symplectic.Floer.Curvature.CompactSupport
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Curvature
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Curvature control for independent perturbations on the compact core

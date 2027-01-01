@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Invariant.EquivalenceRelation.Basic
-public import TauCeti.RingTheory.TensorProduct.Free
+import TauCeti.RingTheory.TensorProduct.Free
 
 /-!
 # Equivalence relations with a basis coming from the base

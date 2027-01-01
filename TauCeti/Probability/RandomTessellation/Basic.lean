@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.Geometry.Convex.Tessellation.Map
+import TauCeti.Geometry.Convex.Tessellation.Map
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.NonemptyCompacts
 
 import TauCeti.MeasureTheory.Measure.Count.Basic
 import TauCeti.MeasureTheory.Measure.Count.MeasurePreserving
 import TauCeti.MeasureTheory.Measure.Measurability
+public import TauCeti.Geometry.Convex.Tessellation.Basic
 
 /-!
 # Random tessellations and stationarity

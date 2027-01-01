@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Generated.Redundant
 import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.Generation
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.Points
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Generation of the short-root type-G2 carrier over `𝔽₃` by root subgroups

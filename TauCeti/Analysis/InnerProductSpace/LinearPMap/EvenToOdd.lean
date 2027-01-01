@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.EvenToOdd
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Fredholm
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.OddBlock
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Fredholm
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.OddBlock
 import TauCeti.Analysis.Fredholm.SemiFredholm
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+public import TauCeti.LinearAlgebra.LinearPMap.Conj
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+public import TauCeti.Analysis.Normed.Lp.ProdLp
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The index of the even-to-odd part of an odd self-adjoint operator

@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Perfection.Limit
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Class
 import TauCeti.AlgebraicGeometry.LineBundle.Limit.Picard
+import TauCeti.AlgebraicGeometry.LineBundle.Limit.Basic
 
 /-!
 # Line bundles on the perfection

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ModuleCat.Bilinear
-public import TauCeti.Algebra.Homology.TotalComplex.UpNat.ModuleCat
+import TauCeti.Algebra.Homology.TotalComplex.UpNat.ModuleCat
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
+import TauCeti.Algebra.Homology.TotalComplex.ModuleCat
+public import TauCeti.Algebra.Homology.TotalComplex.UpNat
+public import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Products of bicomplexes and of their total complexes

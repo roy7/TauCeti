@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
-public import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
+import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.StrictlyPositive
+import TauCeti.Analysis.CStarAlgebra.Module.Adjointable.Self
 public import TauCeti.Analysis.CStarAlgebra.Module.CountablyGenerated
 
 /-!

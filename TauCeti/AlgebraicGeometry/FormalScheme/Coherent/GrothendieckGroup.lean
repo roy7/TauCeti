@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
 public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Pullback
 public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Pullback
 public import TauCeti.CategoryTheory.GrothendieckGroup.Abelian
 import TauCeti.CategoryTheory.GrothendieckGroup.Split.Zero
+public import TauCeti.AlgebraicGeometry.FormalScheme.Coherent.Basic
+public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
 
 /-!
 # The Grothendieck group of coherent modules on a formal scheme

@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Splitting
-public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
-public import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
+import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
+public import TauCeti.Algebra.Coalgebra.GroupLike.ScalarAut
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
 /-!
 # Characters of a descended group algebra

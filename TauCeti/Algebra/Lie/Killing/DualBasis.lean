@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Killing
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 import TauCeti.Algebra.Lie.InvariantForm.DualBasis
 import TauCeti.Algebra.Lie.Killing.Perfect

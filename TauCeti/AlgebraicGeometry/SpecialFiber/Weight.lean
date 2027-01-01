@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.ConstantField
+import TauCeti.AlgebraicGeometry.Cohomology.ConstantField
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Components
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Subscheme
+import TauCeti.AlgebraicGeometry.Cohomology.Trivial
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Weights and genera of the components of the special fibre

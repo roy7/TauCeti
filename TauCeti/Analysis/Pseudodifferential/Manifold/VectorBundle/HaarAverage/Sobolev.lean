@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Diffeomorph
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.HaarAverage
+import TauCeti.Geometry.Manifold.VectorBundle.Section.HaarAverage
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.IsometricAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Haar averages of operators between bundles on the Sobolev scale

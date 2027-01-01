@@ -14,6 +14,7 @@ import Mathlib.Algebra.Group.Units.Equiv
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import Mathlib.NumberTheory.MulChar.Lemmas
 import TauCeti.Algebra.Group.AddChar.Reduction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Determinant Gauss sums over finite commutative rings

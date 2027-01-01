@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SingleOracle.Substitution.Bounded
+import TauCeti.Computability.SingleOracle.Substitution.Bounded
 public import TauCeti.Computability.SingleOracle.Stage
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
+public import TauCeti.Computability.SingleOracle.Substitution.Basic
 
 /-!
 # Oracle substitution at normalized stages

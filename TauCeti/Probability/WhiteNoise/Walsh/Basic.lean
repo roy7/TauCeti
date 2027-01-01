@@ -10,6 +10,7 @@ import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Function.LpSeminorm.Truncation
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Walsh integral: definition, uniqueness and linearity

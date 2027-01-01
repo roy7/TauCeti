@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
 import TauCeti.AlgebraicGeometry.Fibers.ResidueField
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Dense
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Fiber
 import TauCeti.AlgebraicGeometry.Morphisms.UniversallyOpen
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-!
 # The smooth locus on the geometric fibres of a flat morphism

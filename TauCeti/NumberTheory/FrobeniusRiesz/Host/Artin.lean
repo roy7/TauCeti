@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.FrobeniusRiesz.Host.Basic
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Subfield
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Subfield
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Cyclotomic coordinates on the Galois group of a dyadic host

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
-public import TauCeti.Algebra.MonoidAlgebra.Localization
+import TauCeti.Algebra.MonoidAlgebra.Localization
+public import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!
 # Mixed polynomial and Laurent monoid algebras

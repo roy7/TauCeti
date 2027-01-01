@@ -11,6 +11,8 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.ODE.ExistUnique
 import Mathlib.Topology.Instances.Real.Lemmas
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
 
 /-!
 # The orbits of the isotropic harmonic oscillator

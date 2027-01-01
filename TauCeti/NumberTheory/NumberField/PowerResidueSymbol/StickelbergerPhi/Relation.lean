@@ -23,6 +23,7 @@ import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.Ideal.Norm.Galois
 import TauCeti.RingTheory.Ideal.Pointwise
 import TauCeti.RingTheory.RamificationInertia.Inertia
+import TauCeti.NumberTheory.NumberField.Ideal.RootsOfUnity
 
 /-!
 # Stickelberger's relation

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.FreeGroup.GenEq.PartitionTable
+import TauCeti.GroupTheory.FreeGroup.Reduce
 
 /-!
 # Alphabet constraints on solutions of generalised equations

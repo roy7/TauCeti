@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Mollification.Basic
+import TauCeti.Analysis.Sobolev.Mollification.Basic
 public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 public import Mathlib.Analysis.Calculus.BumpFunction.Normed
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
-public import TauCeti.Analysis.Distribution.TestFunction.Approximation
+import TauCeti.Analysis.Distribution.TestFunction.Approximation
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.Analysis.Convolution.Basic
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 
 /-!
 # Interior mollification of domain Sobolev functions

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Restriction
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
@@ -14,6 +14,17 @@ import TauCeti.AlgebraicGeometry.IntersectionNumber.ProjectionFormula
 import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Fibre classes on a surface

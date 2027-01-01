@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.GaussSum.HasseDavenport
 import TauCeti.NumberTheory.JacobiSum.Norm
 import TauCeti.NumberTheory.MulChar.Cyclic
 import TauCeti.RingTheory.RootsOfUnity.Lift
+import TauCeti.NumberTheory.GaussSum.Basic
 
 /-!
 # The Hasse–Davenport lifting relation for Jacobi sums

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.SepClosed
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.SepClosed
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.BaseChange
 
 /-!

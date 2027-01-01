@@ -13,6 +13,11 @@ import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import TauCeti.MeasureTheory.Integral.Kernel.Pairing
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.CategoryTheory.Category.Basic
 
 /-!
 # Cut Bessel functions and the data of the floor forms

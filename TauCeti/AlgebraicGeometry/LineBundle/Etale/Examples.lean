@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.Etale.Cohomology
 public import TauCeti.AlgebraicGeometry.LineBundle.Affine.Picard
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Étale units on affine schemes and the projective line

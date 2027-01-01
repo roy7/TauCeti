@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Operator.Banach
 public import Mathlib.Topology.Algebra.Algebra.Equiv
-public import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
 public import TauCeti.RingTheory.Huber.PowerBounded
 
 import TauCeti.Analysis.Normed.Algebra.AutomaticContinuity.Basic
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.Huber.ClosedSubmodule
 import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.OpenIdeal
 import TauCeti.Topology.Algebra.Ring.Ideal
+public import TauCeti.RingTheory.Affinoid.Basic
 
 /-!
 # Automatic continuity for affinoid algebras

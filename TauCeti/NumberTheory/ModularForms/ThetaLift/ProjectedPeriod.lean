@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.PoincareMap
-public import TauCeti.RepresentationTheory.Intertwining.ProjectedPairing
+import TauCeti.RepresentationTheory.Intertwining.ProjectedPairing
+public import TauCeti.RepresentationTheory.Subrepresentation.ProjectedTranslate
 
 /-!
 # Periods of normalized projected Poincaré maps

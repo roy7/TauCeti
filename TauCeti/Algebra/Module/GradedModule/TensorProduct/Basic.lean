@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.PiTensorProduct.Generators
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.Module.GradedModule.Coarsen
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.Algebra.Module.GradedModule.Shift
-public import TauCeti.LinearAlgebra.Graded.LinearMap
-public import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
 import TauCeti.Algebra.DirectSum.HomogeneousExtend
 import TauCeti.Algebra.Module.GradedModule.HomogeneousGenerators
+public import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-!
 # Tensor products of internally graded modules

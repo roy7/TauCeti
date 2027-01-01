@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.D.Basic
 public import TauCeti.RepresentationTheory.Spin.Weight
 import TauCeti.Data.Finset.Basic
 import TauCeti.Data.List.Involutive
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Type `D` spin weights in the simply connected character lattice

@@ -6,9 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Logistic.Basic
-public import TauCeti.Analysis.SpecialFunctions.Beta.Basic
-public import TauCeti.Analysis.SpecialFunctions.Sigmoid
-public import TauCeti.Probability.Moments.ComplexMGF
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
+import TauCeti.Probability.Moments.ComplexMGF
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.Algebra.Order.Field.Basic

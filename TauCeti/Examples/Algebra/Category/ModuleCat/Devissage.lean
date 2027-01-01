@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Devissage
 public import TauCeti.Data.ZMod.LocalRing
 public import TauCeti.Data.ZMod.Nilpotent
 public import TauCeti.RingTheory.Ideal.Span.Basic
 import TauCeti.Examples.RepresentationTheory.GrothendieckGroup.DualNumbers
+public import TauCeti.RingTheory.LocalRing.MaximalIdeal.Generator
 
 /-!
 # Dévissage over `ℤ/p²ℤ`

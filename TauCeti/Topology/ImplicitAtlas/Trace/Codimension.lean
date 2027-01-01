@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ImplicitAtlas.Trace.Reindex
-public import TauCeti.Topology.ImplicitAtlas.Trace.Restrict
+import TauCeti.Topology.ImplicitAtlas.Trace.Reindex
+import TauCeti.Topology.ImplicitAtlas.Trace.Restrict
 public import TauCeti.Topology.ImplicitAtlas.VirtualComplex.Codimension
+public import TauCeti.Topology.ImplicitAtlas.Trace.Basic
 
 /-!
 # The traces along a cut of codimension `n`

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Flux.TwoParameter
+import TauCeti.Geometry.Symplectic.Flux.TwoParameter
 public import TauCeti.Geometry.Symplectic.Manifold.SymplecticMap
 public import TauCeti.Geometry.Symplectic.Standard.Compatible
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Symplectic.Manifold.Plane
+public import TauCeti.Geometry.Manifold.Flow.Eulerian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Examples: the two-parameter flux identity for a family of shears of the plane

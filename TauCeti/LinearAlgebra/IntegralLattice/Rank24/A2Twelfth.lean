@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.A2
-public import TauCeti.InformationTheory.Coding.Equivalence
+import TauCeti.InformationTheory.Coding.A2
+import TauCeti.InformationTheory.Coding.Equivalence
 public import TauCeti.InformationTheory.Coding.RootDiscriminant
-public import TauCeti.LinearAlgebra.FiniteBilinearModule.Pi
+import TauCeti.LinearAlgebra.FiniteBilinearModule.Pi
 public import Mathlib.Data.List.GetD
-public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
-public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Naturality
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.OrthogonalGroup
+import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Naturality
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Pattern
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.GlueWord
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.GlueAlphabet.Roots
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The Niemeier lattice `A₂¹²` and the extended ternary Golay code

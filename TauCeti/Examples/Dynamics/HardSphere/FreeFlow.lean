@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.HardSphere.Configurations
-public import TauCeti.Dynamics.HardSphere.FreeFlow.Invariants
+import TauCeti.Dynamics.HardSphere.Configurations
+import TauCeti.Dynamics.HardSphere.FreeFlow.Invariants
 public import TauCeti.Dynamics.HardSphere.PositionSpace.UnitTorus
 public import TauCeti.Examples.Dynamics.HardSphere.Scattering
+public import TauCeti.Dynamics.HardSphere.FreeFlow.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples: free transport of hard spheres

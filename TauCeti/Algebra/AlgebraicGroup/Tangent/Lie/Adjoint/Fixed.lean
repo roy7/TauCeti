@@ -5,11 +5,22 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Fixed
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
+import TauCeti.Algebra.AlgebraicGroup.Representation.Fixed
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.BasePoints
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 import TauCeti.Algebra.Lie.Basic
+import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
+public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
+import Mathlib.Topology.Sheaves.Init
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The invariant vectors of the adjoint representation

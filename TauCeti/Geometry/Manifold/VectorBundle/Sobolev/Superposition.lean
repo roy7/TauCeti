@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Atlas.Transfer
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContinuousW1p
 import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Superposition operators on `W^{1,p}` sections of vector bundles

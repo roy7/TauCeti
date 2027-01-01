@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 
 import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # The holomorphic and smooth projective actions on the upper half-plane

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 public import TauCeti.AlgebraicTopology.SimplicialSet.KanComplex.HomotopyGroup
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
 
 /-!
 # The long exact homotopy sequence of a Kan fibration

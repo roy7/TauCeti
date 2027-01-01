@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.LatticeBasis
 public import TauCeti.NumberTheory.SecondMoment.ResidueGL
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # The lattice-basis finite adelic unitary group and principal level of filling data

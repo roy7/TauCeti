@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Coboundary
+import TauCeti.MeasureTheory.Integral.Lebesgue.Coboundary
 public import TauCeti.InformationTheory.ConditionalLabelEntropy
 
 /-!

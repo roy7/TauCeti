@@ -9,6 +9,12 @@ public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Basic
 public import TauCeti.Algebra.Module.AuslanderReiten.TensorCokernel
 public import TauCeti.Algebra.Module.AuslanderReiten.Morphism
 public import TauCeti.RingTheory.MatlisDuality.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Dual Hom cokernels and the Auslander–Reiten translate

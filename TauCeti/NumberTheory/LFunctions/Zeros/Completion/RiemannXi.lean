@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Calculus.LogDeriv
 public import TauCeti.NumberTheory.LFunctions.Dirichlet.Basic
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.RiemannZeta.Basic
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
 
 /-!
 # The Riemann ξ-function

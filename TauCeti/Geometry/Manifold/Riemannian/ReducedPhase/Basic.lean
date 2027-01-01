@@ -6,9 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Curve
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.ReducedPhase.SquareTime
 import Mathlib.Analysis.Calculus.MeanValue
 import TauCeti.Analysis.ODE.ExistUnique

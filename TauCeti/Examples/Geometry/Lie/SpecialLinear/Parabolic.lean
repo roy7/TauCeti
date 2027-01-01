@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.SpecialLinear.Parabolic
+import TauCeti.Geometry.Lie.SpecialLinear.Parabolic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Normalizers of standard parabolic subalgebras in `SL₂(ℝ)` and `SL₃(ℝ)`

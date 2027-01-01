@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
 public import TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Basic
 public import Mathlib.Algebra.Order.Hom.Monoid
 

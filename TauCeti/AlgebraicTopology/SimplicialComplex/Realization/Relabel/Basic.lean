@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
-public import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Map
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Subcomplex
+import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Relabeling polyhedra with unused vertices

@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Restricted.Gauss.Norm
-public import TauCeti.RingTheory.KrullDimension.Basic
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Jacobson
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.KrullDimension
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.MaximalIdeal
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Regular
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
+import TauCeti.RingTheory.KrullDimension.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Jacobson
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.KrullDimension
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.MaximalIdeal
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Regular
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniqueFactorization
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Nullstellensatz
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Ideal.Height
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Algebraic structure of the completed Tate algebras

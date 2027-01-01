@@ -10,6 +10,8 @@ public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Circle.Basic
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.One.Basic
 public import TauCeti.KnotTheory.PDCode.RotateCrossing
 import TauCeti.Algebra.Module.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Alexander module under planar isotopy and the first Reidemeister move

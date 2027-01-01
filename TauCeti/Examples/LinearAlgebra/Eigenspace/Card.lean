@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.LinearAlgebra.Eigenspace.Card
+import TauCeti.LinearAlgebra.Eigenspace.Card
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Diagonalizable `2 × 2` matrices over `𝔽₂`

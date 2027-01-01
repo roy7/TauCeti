@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.LevyProcesses.Basic
-public import TauCeti.Probability.Process.SkorokhodSpace.ReversedSupremum
+import TauCeti.Probability.Process.SkorokhodSpace.ReversedSupremum
 import TauCeti.Algebra.Order.Sub.Basic
 import TauCeti.Probability.IdentDistrib.Basic
 import TauCeti.Probability.Independence.Process.HasIndepIncrements
 import TauCeti.Probability.Process.SkorokhodSpace.Extrema
+public import TauCeti.Probability.Process.SkorokhodSpace.Reversal
+public import TauCeti.Probability.Process.SkorokhodSpace.PathInf
+public import TauCeti.Probability.Process.SkorokhodSpace.RunningSup
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Time reversal of a Lévy process

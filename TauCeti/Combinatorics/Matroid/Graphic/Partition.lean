@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Matroid.Flat.Lattice
 public import TauCeti.Combinatorics.Matroid.Graphic
-public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Setoid
+import TauCeti.Combinatorics.SimpleGraph.Connectivity.Setoid
+import TauCeti.Combinatorics.SimpleGraph.Basic
 
 /-!
 # Flats of the braid matroid

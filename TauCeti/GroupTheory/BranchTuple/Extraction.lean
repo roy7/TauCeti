@@ -9,6 +9,8 @@ public import Mathlib.GroupTheory.OrderOfElement
 public import TauCeti.GroupTheory.BranchTuple.BraidOrbitMonoid
 import Mathlib.Combinatorics.Pigeonhole
 import Mathlib.Data.Fintype.Fin
+import TauCeti.Algebra.Group.Conj
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extracting an element of a single conjugacy class

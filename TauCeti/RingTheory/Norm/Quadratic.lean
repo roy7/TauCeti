@@ -8,11 +8,11 @@ module
 public import Mathlib.RingTheory.Norm.Transitivity
 public import Mathlib.RingTheory.Trace.Basic
 public import TauCeti.Algebra.Ring.Involution
-public import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.FieldTheory.Galois.Basic
 public import TauCeti.LinearAlgebra.Dimension.IsQuadraticExtension
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
+import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 public import TauCeti.RingTheory.Norm.Units
-public import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.NormTrace.BaseChange
 
 -- Proof-only: the companion matrix computes multiplication by a quadratic generator.
 import TauCeti.LinearAlgebra.Matrix.RationalCanonicalFormFinTwo

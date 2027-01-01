@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Localization.FractionRing
 public import TauCeti.LinearAlgebra.Eigenspace.JointEigenspace
 public import TauCeti.LinearAlgebra.End.Preserving
 import TauCeti.Algebra.Module.Lattice
-import TauCeti.Algebra.Ring.Idempotent.Basic
+public import TauCeti.Algebra.Ring.Idempotent.Basic
 
 /-!
 # The algebra of an orthogonal projection preserving a submodule, and its augmentation

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.SacksSplitting.Low
+import TauCeti.Computability.SacksSplitting.Low
 public import TauCeti.Computability.Split
 public import Mathlib.Order.Comparable
+public import TauCeti.Computability.SacksSplitting.Basic
+public import TauCeti.Computability.Jump.Low
+public import TauCeti.Computability.Enumeration.Code
+import TauCeti.Computability.Enumeration.Domain
+import TauCeti.Computability.Primrec.FiniteSet
 
 /-!
 # Uniform c.e. codes for Sacks splitting

@@ -10,6 +10,8 @@ import TauCeti.LinearAlgebra.End.CyclicNorm
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.RamificationBudget
 import TauCeti.NumberTheory.ModularForms.ThetaLift.RamifiedCodimension
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.FiniteDimensional
+import TauCeti.LinearAlgebra.FixedSubmodule
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Ramifying operators on source forms

@@ -10,8 +10,9 @@ public import Mathlib.AlgebraicGeometry.Gluing
 public import Mathlib.AlgebraicGeometry.Modules.Sheaf
 public import Mathlib.CategoryTheory.Limits.FunctorCategory.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Gluing sheaves of modules along a locally directed diagram of open immersions

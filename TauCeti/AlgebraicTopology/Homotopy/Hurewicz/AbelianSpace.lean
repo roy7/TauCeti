@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Defs
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
+import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
 public import TauCeti.Topology.CWComplex.Classical.CWType
 public import TauCeti.Topology.Homotopy.HomotopyGroup.AbelianSpace
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
@@ -14,6 +14,11 @@ import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.ActionQuotient
 import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
 import TauCeti.AlgebraicTopology.Homotopy.Whitehead
 import TauCeti.AlgebraicTopology.Singular.Coefficients.Isomorphism
+import TauCeti.AlgebraicTopology.Singular.Homotopy.WeakHomotopyEquivalence
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Whitehead's theorem for abelian spaces

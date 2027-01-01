@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.TwoSidedIdeal.Heredity.Chain.Basic
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
 
 /-!
 # Heredity chains above a fixed ideal

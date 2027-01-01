@@ -5,19 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Map.InjectiveResolution
+import TauCeti.Algebra.Homology.Ext.Map.InjectiveResolution
 public import TauCeti.Algebra.Homology.LocalCohomology.RightDerived
-public import TauCeti.Algebra.Module.Torsion.PrimaryComponent
+import TauCeti.Algebra.Module.Torsion.PrimaryComponent
 public import TauCeti.AlgebraicGeometry.Cohomology.Support
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Flasque
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.SupportedKernel.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Tilde.ModuleCatSheaf
-public import TauCeti.CategoryTheory.Abelian.RightDerived.Precomp
+import TauCeti.CategoryTheory.Abelian.RightDerived.Precomp
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Derived
 public import TauCeti.Topology.Sheaves.SupportedCohomology.Resolution
 public import TauCeti.Topology.Sheaves.SupportedCohomology.UnderlyingAbelian
 
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+import TauCeti.Topology.Sheaves.Flasque.Module
+import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Local cohomology of a module is cohomology with supports on the spectrum

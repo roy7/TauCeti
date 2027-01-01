@@ -7,11 +7,11 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.NumberTheory.Cyclotomic.WInvariant.LocalField
-public import TauCeti.NumberTheory.Cyclotomic.WInvariant.OddPrimary
+import TauCeti.NumberTheory.Cyclotomic.WInvariant.LocalField
+import TauCeti.NumberTheory.Cyclotomic.WInvariant.OddPrimary
 public import TauCeti.NumberTheory.LocalField.Unramified.Basic
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Four.GaussianField
-public import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
+import TauCeti.NumberTheory.NumberField.QuadraticAlgebra
 import Mathlib.NumberTheory.Cyclotomic.Gal
 import TauCeti.Examples.NumberTheory.Cyclotomic.Exceptional
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
@@ -22,6 +22,11 @@ import TauCeti.NumberTheory.Cyclotomic.WInvariant.Gaussian
 import TauCeti.NumberTheory.Cyclotomic.WInvariant.Rat
 import TauCeti.NumberTheory.Padics.PadicVal.Int
 import TauCeti.RingTheory.RootsOfUnity.Eighth
+import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
+public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Basic
+import TauCeti.NumberTheory.LocalField.Padic
+public import Mathlib.NumberTheory.Padics.ValuativeRel
+public import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-!
 # Checks for the numbers `w_i(F)`

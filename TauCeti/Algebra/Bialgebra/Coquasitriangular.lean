@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Bialgebra.Tensor.Product
 public import TauCeti.Algebra.HopfAlgebra.SkewHopfPairing
 
 import TauCeti.Algebra.Coalgebra.Basic
+import TauCeti.Algebra.Coalgebra.Convolution
 
 /-!
 # Coquasitriangular structures on bialgebras

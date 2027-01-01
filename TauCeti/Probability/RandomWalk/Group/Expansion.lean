@@ -6,8 +6,8 @@ Authors: Bastiaan J Braams
 module
 
 public import TauCeti.GroupTheory.Amenable.Foelner
-public import TauCeti.Algebra.Group.Action.Pointwise.Finset
-public import TauCeti.Data.Finset.Basic
+import TauCeti.Algebra.Group.Action.Pointwise.Finset
+import TauCeti.Data.Finset.Basic
 public import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 

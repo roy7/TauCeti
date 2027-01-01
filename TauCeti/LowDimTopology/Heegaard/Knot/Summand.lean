@@ -8,6 +8,9 @@ module
 public import TauCeti.LowDimTopology.Heegaard.Knot.CurveHomology
 public import TauCeti.LowDimTopology.Heegaard.Knot.Infinity
 public import TauCeti.LowDimTopology.Heegaard.Summand
+import TauCeti.LinearAlgebra.Finsupp.Supported
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The summands of the infinity knot complex indexed by relative `ε`-classes

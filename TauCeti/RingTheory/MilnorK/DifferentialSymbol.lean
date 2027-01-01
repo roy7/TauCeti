@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.LogDeriv
+import TauCeti.RingTheory.Derivation.LogDeriv
 public import TauCeti.RingTheory.Kaehler.DeRham.InverseCartier
 public import TauCeti.RingTheory.MilnorK.Grading
 import Mathlib.FieldTheory.Finite.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
 import TauCeti.RingTheory.Kaehler.PBasis
 import TauCeti.RingTheory.Kaehler.UnramifiedBase
+import TauCeti.RingTheory.Derivation.Basic
 
 /-!
 # The differential symbol of Milnor K-theory

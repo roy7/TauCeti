@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.TypeTags
-public import TauCeti.RepresentationTheory.Continuous.LpKoopman.Measurable
+import TauCeti.MeasureTheory.Group.TypeTags
+import TauCeti.RepresentationTheory.Continuous.LpKoopman.Measurable
 public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Topology.Baire.LocallyCompactRegular
+public import TauCeti.RepresentationTheory.Continuous.LpKoopman
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Checks: strong continuity of the pullback representation of a measurable action

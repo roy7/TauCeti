@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Weak primitives on an interval

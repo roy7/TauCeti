@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.CompactResolvent
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.CompactResolvent
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Basic
+public import TauCeti.Analysis.Calculus.CoordinateDeriv
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The eigenform decomposition of the Hodge Laplacian

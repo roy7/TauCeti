@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
 public import TauCeti.RingTheory.Ideal.Span.LinearCombination
 public import TauCeti.RingTheory.KoszulComplex.Regular
 public import TauCeti.RingTheory.KoszulComplex.Resolution
+import TauCeti.Algebra.Homology.Ext.Projective.Resolution
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Self-`Tor` and self-`Ext` of a quotient by a weakly regular sequence

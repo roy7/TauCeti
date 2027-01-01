@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.RealReductive.Basic
-public import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 public import Mathlib.Algebra.Lie.Killing
 import TauCeti.Geometry.Lie.Adjoint.LieMap
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+import TauCeti.RepresentationTheory.Continuous.Basic
+public import TauCeti.RepresentationTheory.InvariantForm
 
 /-!
 # Reductive Cartan data

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.CompletelyMonotone
+import TauCeti.Analysis.CompletelyMonotone.Stieltjes.CompletelyMonotone
 public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Basic
 import TauCeti.Analysis.Calculus.IteratedDeriv.Leibniz
+public import TauCeti.Analysis.CompletelyMonotone.Stieltjes.Basic
 
 /-!
 # From Stieltjes functions to Bernstein functions

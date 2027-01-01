@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
+import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 public import TauCeti.QuantumGroups.HalfAlgebra.Serre.Integral.Comparison
 import TauCeti.LinearAlgebra.PerfectPairing.Basis
 import TauCeti.LinearAlgebra.PerfectPairing.Fiber

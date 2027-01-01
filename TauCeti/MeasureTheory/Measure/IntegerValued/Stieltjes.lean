@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
 public import TauCeti.MeasureTheory.Measure.IntegerValued.Basic
-public import TauCeti.MeasureTheory.Measure.Stieltjes.Basic
-public import TauCeti.Topology.Order.Cadlag
+import TauCeti.MeasureTheory.Measure.Stieltjes.Basic
+import TauCeti.Topology.Order.Cadlag
+import TauCeti.MeasureTheory.Measure.Interval
+public import Mathlib.MeasureTheory.Measure.Stieltjes
 
 /-!
 # Counting measures from Stieltjes functions

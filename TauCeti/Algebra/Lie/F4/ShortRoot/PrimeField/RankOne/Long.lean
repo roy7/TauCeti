@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.RankOne.Long
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.PointsFunctor
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Long rank-one subgroups of the short-root F4 prime-field carrier

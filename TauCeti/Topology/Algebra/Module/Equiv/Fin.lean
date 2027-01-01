@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Topology.Algebra.Module.Equiv.Pi
 public import Mathlib.Topology.Algebra.Module.Equiv.Prod
-public import TauCeti.LinearAlgebra.Pi
-public import TauCeti.Topology.Algebra.Module.Equiv.Pi
+import TauCeti.LinearAlgebra.Pi
+import TauCeti.Topology.Algebra.Module.Equiv.Pi
 
 /-!
 # Splitting and regrouping finite coordinates

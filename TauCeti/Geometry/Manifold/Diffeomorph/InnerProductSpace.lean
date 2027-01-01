@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
 import TauCeti.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-!
 # The cotangent map of a diffeomorphism of inner product spaces

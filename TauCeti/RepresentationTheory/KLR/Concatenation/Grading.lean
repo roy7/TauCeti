@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Basic
 public import TauCeti.RepresentationTheory.KLR.Grading
 public import TauCeti.RingTheory.GradedAlgebra.TensorProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Degrees under strand-block placement

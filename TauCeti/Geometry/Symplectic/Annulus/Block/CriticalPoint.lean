@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Flow.ExitTime.CupLength
-public import TauCeti.Geometry.Symplectic.Annulus.Block.ClosingBlock
-public import TauCeti.Geometry.Symplectic.Annulus.Block.QuotientFlow
+import TauCeti.Dynamics.Flow.ExitTime.CupLength
+import TauCeti.Geometry.Symplectic.Annulus.Block.ClosingBlock
+import TauCeti.Geometry.Symplectic.Annulus.Block.QuotientFlow
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Descent
+public import TauCeti.Geometry.Symplectic.Annulus.ClosingDefect
+public import TauCeti.Geometry.Symplectic.Annulus.Block
+import TauCeti.Geometry.Symplectic.Annulus.Block.Face
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Two critical points of the cyclic action in the block of a chain of twist maps

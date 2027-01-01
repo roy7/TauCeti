@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.GDelta.Basic
+import TauCeti.Topology.GDelta.Basic
 public import Mathlib.Topology.MetricSpace.Basic
 public import Mathlib.Topology.Bases
 public import Mathlib.Topology.Separation.GDelta

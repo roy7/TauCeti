@@ -7,7 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Splitting
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Splitting
+import TauCeti.Algebra.AlgebraicGroup.Torus.Splitting
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Galois descent produces a torus

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Finite
+import TauCeti.Algebra.Module.Torsion.Finite
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+public import TauCeti.RingTheory.PowerSeries.Weierstrass.DivMod
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.PowerBasis
 
 /-!
 # Weierstrass quotients of multivariable restricted series

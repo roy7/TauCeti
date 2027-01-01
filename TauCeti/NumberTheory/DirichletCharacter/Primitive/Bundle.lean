@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Nat.GCD
-public import TauCeti.NumberTheory.DirichletCharacter.Primitive
+import TauCeti.NumberTheory.DirichletCharacter.Primitive
 import Mathlib.NumberTheory.MulChar.Duality
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Primitive Dirichlet characters bundled with their conductor

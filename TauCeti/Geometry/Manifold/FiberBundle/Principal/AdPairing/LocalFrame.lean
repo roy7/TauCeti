@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.PartitionOfUnity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
 import TauCeti.Geometry.Manifold.DeRham.Integration.Surjective
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 
 /-!
 # Local frames of the adjoint bundle and functionals on tensorial top forms

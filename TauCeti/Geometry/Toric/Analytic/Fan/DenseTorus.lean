@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Orbit.Basic
+import TauCeti.Geometry.Toric.Analytic.Cone.TorusAction.Basic
 
 /-!
 # The dense torus of an analytic toric fan realization

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.Borel.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Borel.Existence
 import TauCeti.Algebra.AlgebraicGroup.Connected.Product
@@ -15,6 +15,14 @@ import TauCeti.Algebra.AlgebraicGroup.Smooth.Product
 import TauCeti.Algebra.AlgebraicGroup.Solvable.NormalProduct
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Characteristic
+public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Product.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The radical is contained in every Borel subgroup

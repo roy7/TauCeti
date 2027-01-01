@@ -5,8 +5,8 @@ Authors: Jon Crall, Claude Opus 4.8, GPT 5.6 High
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
-public import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
+import TauCeti.Analysis.InnerProductSpace.ContinuousFunctionalCalculus
+import TauCeti.Analysis.InnerProductSpace.Projection.Completeness
 public import TauCeti.Analysis.InnerProductSpace.QuadraticForm.Bounds
 
 /-!

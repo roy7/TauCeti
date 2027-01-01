@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Manifold.Orientation.Sign
 public import TauCeti.LinearAlgebra.Orientation.LinearMapSign
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
 import TauCeti.Geometry.Manifold.Morse.Stable.Orientation.Cover
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The orientation of the unstable manifold of a maximum

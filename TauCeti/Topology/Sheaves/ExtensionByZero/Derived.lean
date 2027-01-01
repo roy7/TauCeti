@@ -8,6 +8,7 @@ module
 public import TauCeti.CategoryTheory.Sites.Over.Extension
 public import TauCeti.Topology.Sheaves.ExtensionByZero
 public import TauCeti.Algebra.Homology.DerivedCategory.Adjunction
+public import TauCeti.CategoryTheory.Sites.Over.Basic
 
 /-!
 # The derived counit of extension by zero

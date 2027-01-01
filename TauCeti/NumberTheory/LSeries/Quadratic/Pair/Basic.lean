@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Nat.GCD
-public import TauCeti.NumberTheory.LSeries.Zeta.Mul
-public import TauCeti.NumberTheory.DirichletCharacter.ArithmeticFunction
+import TauCeti.NumberTheory.LSeries.Zeta.Mul
+import TauCeti.NumberTheory.DirichletCharacter.ArithmeticFunction
+public import Mathlib.NumberTheory.LSeries.Nonvanishing
 
 /-!
 # Four-factor coefficients for a pair of Dirichlet characters

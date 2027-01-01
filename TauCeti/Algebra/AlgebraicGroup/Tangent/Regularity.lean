@@ -5,8 +5,8 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.KrullDimension
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
+import TauCeti.Algebra.AlgebraicGroup.Tangent.KrullDimension
+import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import Mathlib.Algebra.Field.ULift
 import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import Mathlib.RingTheory.LocalProperties.Reduced
@@ -18,6 +18,17 @@ import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.KrullDimension.FiniteType
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.TangentSpace.Affine
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
+public import TauCeti.Algebra.Bialgebra.Augmentation
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Basic
+public import Mathlib.RingTheory.Smooth.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Smoothness detected by Lie dimension

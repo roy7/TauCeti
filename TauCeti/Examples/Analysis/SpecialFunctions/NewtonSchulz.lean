@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.NewtonSchulz
+import TauCeti.Analysis.SpecialFunctions.NewtonSchulz
 import Mathlib.Topology.Order.IntermediateValue
 
 /-!

@@ -11,6 +11,7 @@ import Mathlib.Topology.Algebra.Module.LocallyConvex
 import TauCeti.Analysis.Convex.SimplyConnected
 import TauCeti.Analysis.Complex.OpenSegment
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.Homotopy.Monodromy.PreimageComponents
 
 /-!
 # The edges of the dessin of a cover of the thrice-punctured sphere

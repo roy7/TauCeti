@@ -12,6 +12,13 @@ import Mathlib.RingTheory.SimpleRing.Field
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
 import TauCeti.FieldTheory.AlgebraicClosure
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
+import TauCeti.RingTheory.Norm.Quadratic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.Localization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The function field of a quadratic twist of a Weierstrass curve

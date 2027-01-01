@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.PrimeElement
-public import TauCeti.AlgebraicGeometry.Chow.DivisorClass
-public import TauCeti.AlgebraicGeometry.Chow.Localization
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.PrimeElement
+import TauCeti.AlgebraicGeometry.Chow.DivisorClass
+import TauCeti.AlgebraicGeometry.Chow.Localization
 public import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import TauCeti.AlgebraicGeometry.CartierDivisor.Factorial
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
+public import TauCeti.AlgebraicGeometry.Chow.Basic
+import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.RingTheory.Etale.Basic
+import Mathlib.RingTheory.KrullDimension.Field
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Codimension-one Chow groups of factorial affine schemes and of the affine line

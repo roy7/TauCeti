@@ -12,8 +12,8 @@ public import Mathlib.Order.WellFounded
 public import Mathlib.Data.List.Chain
 public import Mathlib.Data.List.Nodup
 public import TauCeti.Combinatorics.Network.Basic
-public import TauCeti.Combinatorics.Quiver.Prefunctor
-public import TauCeti.Combinatorics.Quiver.Vertices
+import TauCeti.Combinatorics.Quiver.Prefunctor
+import TauCeti.Combinatorics.Quiver.Vertices
 
 /-!
 # Directed walks along an explicit arrow family

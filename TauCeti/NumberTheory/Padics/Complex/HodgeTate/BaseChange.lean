@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
-public import TauCeti.Algebra.Module.LinearMap.CompHom
+import TauCeti.Algebra.Module.LinearMap.CompHom
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
-import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # Extension of scalars for Hodge–Tate maps and jumps

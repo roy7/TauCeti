@@ -9,9 +9,10 @@ public import Mathlib.CategoryTheory.ConcreteCategory.Basic
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Basic
 public import Mathlib.CategoryTheory.Monoidal.Closed.Basic
 public import Mathlib.Geometry.Manifold.Category.MfldCat.OfModel
-public import TauCeti.Geometry.Diffeology.Functional
+import TauCeti.Geometry.Diffeology.Functional
 public import TauCeti.Geometry.Diffeology.ContMDiffMap
 import Mathlib.CategoryTheory.Elementwise
+public import TauCeti.Geometry.Diffeology.Basic
 
 /-!
 # The Cartesian closed category of diffeological spaces

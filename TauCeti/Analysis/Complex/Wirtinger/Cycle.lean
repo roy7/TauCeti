@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.Analysis.Complex.Wirtinger.WindingWeight
-public import TauCeti.Analysis.Green.Cycle
+import TauCeti.Analysis.Complex.Wirtinger.WindingWeight
+import TauCeti.Analysis.Green.Cycle
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Normed.Module.Dual
 import TauCeti.Analysis.Complex.Wirtinger.Curl
 import TauCeti.Analysis.Contour.Cycle.Circle
+public import TauCeti.Analysis.Green.Basic
+public import TauCeti.Analysis.Contour.Cycle.Winding
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex Green–Stokes formulas on contour cycles

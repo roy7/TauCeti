@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Log.Bennett
 public import TauCeti.Order.MinCoord
-public import TauCeti.Probability.Concentration.EntropyMethod.ModifiedLogSobolev
-public import TauCeti.Probability.Moments.Basic
+import TauCeti.Probability.Concentration.EntropyMethod.ModifiedLogSobolev
+import TauCeti.Probability.Moments.Basic
 import Mathlib.Probability.Moments.MGFAnalytic
 import TauCeti.Analysis.ODE.ScalarComparison
 import TauCeti.Probability.Concentration.EntropyMethod.Herbst
 import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Probability.Moments.Poisson.Chernoff
+import TauCeti.MeasureTheory.Integral.Entropy.Exp
+public import TauCeti.MeasureTheory.Integral.Entropy.Basic
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Self-bounding functions

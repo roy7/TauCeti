@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.MvPolynomial
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Reindex
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Reindex
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
@@ -18,6 +18,14 @@ import TauCeti.Topology.Algebra.Matrix.Realify
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Algebra.SymplecticGroup
 import TauCeti.Topology.ConnectedComponents
+import TauCeti.Geometry.Lie.Exponential.Matrix.SpecialLinear
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
+public import TauCeti.LinearAlgebra.Matrix.Realify
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.GeneralLinear.Basic
 
 /-!
 # The classical self-adjoint linear groups

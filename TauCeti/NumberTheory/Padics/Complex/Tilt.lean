@@ -7,14 +7,19 @@ module
 
 public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.GaloisAction
-public import TauCeti.RingTheory.Perfectoid.Padic
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.GaloisAction
+import TauCeti.RingTheory.Perfectoid.Padic
 
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.NumberTheory.Cyclotomic.UniformAction
 import TauCeti.NumberTheory.Padics.Complex.Basic
 import TauCeti.RingTheory.Valuation.Integral.Basic
 import TauCeti.Topology.Algebra.Valued.Integer
+public import TauCeti.RingTheory.Perfectoid.PreTilt.Action
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Period.Basic
+import TauCeti.RingTheory.Perfectoid.IsAlgClosed
+public import TauCeti.RingTheory.WittVector.PadicInt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Galois action on the tilt of `ℂ_p` and on `A_inf`

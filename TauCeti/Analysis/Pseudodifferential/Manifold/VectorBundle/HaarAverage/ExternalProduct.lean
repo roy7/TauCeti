@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Invariant
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Invariant
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.IsometricAction
 public import TauCeti.Topology.VectorBundle.IsometricAction.Prod
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.ExternalProduct.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.ProductAction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Equivariant quantization of the cut-off external product

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.RepresentationFinite
+import TauCeti.Algebra.Category.FGModuleCat.RepresentationFinite
 import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.SourceSink
 import TauCeti.Algebra.Category.FGModuleCat.Generator.Cogenerator
 import TauCeti.Algebra.Category.ModuleCat.Algebra
@@ -13,6 +13,14 @@ import TauCeti.CategoryTheory.AlmostSplit.Finiteness
 import TauCeti.CategoryTheory.Generator.Biproduct
 import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Nilpotence
 import TauCeti.CategoryTheory.Preadditive.Radical.Chain
+public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.AdditiveGenerator
+import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
+import TauCeti.Algebra.Category.FGModuleCat.Generator.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # The infinite radical of an Artin algebra

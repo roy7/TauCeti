@@ -13,6 +13,8 @@ import TauCeti.Analysis.Normed.Module.Ball
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.BallPotential
 import TauCeti.MeasureTheory.Integral.Average.Ball
 import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Green potentials on a ball are superharmonic

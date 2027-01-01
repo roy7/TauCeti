@@ -8,16 +8,17 @@ module
 public import Mathlib.Algebra.Algebra.StrictPositivity
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.Analysis.InnerProductSpace.Spectrum
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 public import TauCeti.Analysis.InnerProductSpace.BasisSpan
 public import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
-public import TauCeti.Data.Fin.Tuple.Sort
-public import TauCeti.LinearAlgebra.Eigenspace.Anticommute
+import TauCeti.Data.Fin.Tuple.Sort
+import TauCeti.LinearAlgebra.Eigenspace.Anticommute
 import Mathlib.LinearAlgebra.Eigenspace.ContinuousLinearMap
 import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
 import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.LinearAlgebra.LinearIndependent.SpanEq
 import TauCeti.Order.Monotone.FiberCard
+public import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
 # Spectral decompositions of self-adjoint operators

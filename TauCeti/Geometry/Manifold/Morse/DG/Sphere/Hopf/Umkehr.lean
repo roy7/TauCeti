@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Hopf.Basic
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
+import TauCeti.Geometry.Manifold.Morse.DG.Sphere.Hopf.Basic
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.Umkehr.Representing
+public import TauCeti.Geometry.Manifold.Morse.DG.Umkehr
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Sphere.Hopf
+public import TauCeti.AlgebraicTopology.DGLocalSystem.SphereResolution
+public import TauCeti.Topology.ComplexProjectiveSpace.Sphere2
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The shriek map of a point on the Hopf fibration

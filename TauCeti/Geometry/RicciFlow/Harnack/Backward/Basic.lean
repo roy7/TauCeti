@@ -5,8 +5,10 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Harnack.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Harnack.Curvature
 public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Operator
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Backward parabolic curvature bounds

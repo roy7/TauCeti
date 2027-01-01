@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Reciprocity
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Reciprocity
 import TauCeti.GroupTheory.Index.Comap
 import TauCeti.Algebra.Group.PowMonoidHom
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The induction on the index in the proof of the existence theorem

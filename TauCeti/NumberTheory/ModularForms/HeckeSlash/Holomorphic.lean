@@ -6,6 +6,8 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Basic
+import Mathlib.NumberTheory.ModularForms.Basic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
 
 /-!
 # The slash sum preserves holomorphy

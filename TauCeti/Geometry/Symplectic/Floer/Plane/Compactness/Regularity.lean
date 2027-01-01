@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Global
-import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Bubbling
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Global
+public import TauCeti.Geometry.Symplectic.Floer.Chart
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Plane.Compactness.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Plane.CappedAction
+public import TauCeti.Analysis.Complex.RealChart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limit of PSS planes in a closed manifold is a Floer solution

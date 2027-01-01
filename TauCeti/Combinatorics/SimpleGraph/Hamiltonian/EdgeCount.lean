@@ -12,6 +12,7 @@ import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Ring
 import TauCeti.Combinatorics.SimpleGraph.Degree
 import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Basic
+import TauCeti.Data.Fintype.Fin
 
 /-!
 # Edge counts of non-Hamiltonian graphs

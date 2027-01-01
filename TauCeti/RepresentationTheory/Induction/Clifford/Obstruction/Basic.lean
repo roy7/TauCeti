@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.ProjectiveExtension
+import TauCeti.RepresentationTheory.Induction.Clifford.ProjectiveExtension
 public import TauCeti.RepresentationTheory.ProjectiveRepresentation.SchurMultiplier
+import TauCeti.RepresentationTheory.FDRep.Scalar
+public import TauCeti.RepresentationTheory.Induction.Inertia
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Clifford obstruction

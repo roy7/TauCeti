@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Frobenius.Partial.Basic
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 public import TauCeti.AlgebraicGeometry.RelativeSpec.Coequalizer
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.Pullback
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.SchemeTheoreticallyDominant

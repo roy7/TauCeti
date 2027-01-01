@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Root.Support
+import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.Root.Support
 public import TauCeti.Analysis.Polynomial.ContinuityOfRoots.RootGraph
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Localization
+public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
+import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-!
 # The zero set and the root graph over a tube

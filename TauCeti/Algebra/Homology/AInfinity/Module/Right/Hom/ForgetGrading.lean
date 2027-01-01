@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.ForgetGrading
-public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Equation
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Equation
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
 import TauCeti.Algebra.CharP.NegOnePow
 import TauCeti.LinearAlgebra.Multilinear.Comp.Split
 import TauCeti.LinearAlgebra.Multilinear.Flip
 import TauCeti.LinearAlgebra.Multilinear.Homogeneous
+public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Unsuspended
+public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Homotopy
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Suspension
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Forgetting the grading of a morphism of `A∞` modules in characteristic two

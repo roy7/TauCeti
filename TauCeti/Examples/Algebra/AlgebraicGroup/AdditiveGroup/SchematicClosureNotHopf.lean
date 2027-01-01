@@ -7,16 +7,22 @@ module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import Mathlib.RingTheory.HopfAlgebra.Primitive
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
-public import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
-public import TauCeti.Algebra.Coalgebra.Primitive.BaseChange
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Primitive
-public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.SchematicClosure
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+import TauCeti.Algebra.Bialgebra.SymmetricAlgebra.Lift
+import TauCeti.Algebra.Coalgebra.Primitive.BaseChange
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Primitive
+import TauCeti.Algebra.HopfAlgebra.HopfIdeal.SchematicClosure
 import Mathlib.Algebra.Polynomial.Bivariate
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 import Mathlib.Algebra.Polynomial.Div
 import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+public import TauCeti.RingTheory.Ideal.SchematicClosure
+public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Basic
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # A closure ideal over a non-fraction field need not be a Hopf ideal

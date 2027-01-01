@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Discriminant.Integral
+import TauCeti.NumberTheory.LocalField.Discriminant.Integral
 import TauCeti.Algebra.Order.Ring.GeomSum
 import TauCeti.Analysis.SumIntegralComparisons
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+public import TauCeti.NumberTheory.LocalField.Herbrand.Subextension
+public import TauCeti.NumberTheory.LocalField.Discriminant.Basic
 
 /-!
 # Discriminant bounds from upper ramification

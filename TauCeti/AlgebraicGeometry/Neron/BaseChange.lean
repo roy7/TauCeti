@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Neron.Model
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+public import TauCeti.CategoryTheory.Comma.Over.Pullback
 
 /-!
 # Smooth base change of Néron models

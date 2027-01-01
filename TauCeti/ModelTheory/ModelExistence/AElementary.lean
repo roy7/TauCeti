@@ -7,6 +7,7 @@ module
 
 public import TauCeti.ModelTheory.Infinitary.Fragment
 public import TauCeti.ModelTheory.Infinitary.Theory
+import TauCeti.ModelTheory.Infinitary.Equiv
 
 /-!
 # Elementarity relative to a fragment and the Tarski–Vaught criterion

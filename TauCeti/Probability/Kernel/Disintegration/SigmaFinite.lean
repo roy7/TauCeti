@@ -8,7 +8,7 @@ module
 public import Mathlib.Probability.Kernel.Disintegration.Unique
 public import Mathlib.Probability.Kernel.Composition.WithDensity
 public import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
-public import TauCeti.MeasureTheory.Measure.Prod
+import TauCeti.MeasureTheory.Measure.Prod
 
 /-!
 # Disintegration with a sigma-finite first marginal

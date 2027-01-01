@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.NumberTheory.Padics.WeightSpace.Basic
-public import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+import TauCeti.RingTheory.RootsOfUnity.Ultrametric
 import Mathlib.Analysis.Normed.Algebra.Ultra
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # Coordinates of locally algebraic weights

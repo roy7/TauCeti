@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Real
+import TauCeti.Geometry.Manifold.Riemannian.Restriction.Real
 import Mathlib.Analysis.Calculus.MeanValue
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
 
 /-!
 # No Gaffney cutoffs on a bounded interval

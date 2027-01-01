@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Submersion
 import TauCeti.Geometry.Manifold.VectorBundle.TotalSpace.MFDeriv
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Prolongations of bundle morphisms preserve the Cartan form

@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Rectangle
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Interior
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
-public import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.Geometry.Manifold.Orientation.Rectangle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Chart.Interior
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
+import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
 import Mathlib.MeasureTheory.Group.MeasurableEquiv
 import Mathlib.MeasureTheory.Group.Prod
+public import TauCeti.Geometry.Manifold.Orientation.Interval
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Orientation.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integration on the rectangle manifold with corners

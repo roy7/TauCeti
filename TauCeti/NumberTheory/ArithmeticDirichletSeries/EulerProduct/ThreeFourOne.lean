@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
-public import TauCeti.NumberTheory.LSeries.ThreeFourOne
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Basic
+import TauCeti.NumberTheory.LSeries.ThreeFourOne
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Estimates
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
 import TauCeti.NumberTheory.LSeries.Nonvanishing
+public import Mathlib.NumberTheory.NumberField.DedekindZeta
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Weight
 
 /-!
 # The 3-4-1 bound for the Euler products of unitary ideal weights

@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Compactness.ContDiff
-public import TauCeti.Analysis.Sobolev.Local.Reflection.Bound
+import TauCeti.Analysis.Sobolev.Local.Compactness.ContDiff
+import TauCeti.Analysis.Sobolev.Local.Reflection.Bound
 import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc
+import TauCeti.Analysis.Sobolev.Local.Compactness
+import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
+import TauCeti.Analysis.Sobolev.Local.Coordinates
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Complex.ReImTopology
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Classical `Cᵏ` convergence of local Rellich subsequences up to the real axis

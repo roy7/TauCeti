@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Unipotent.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Dynamic.Weight.Unipotent.Basic
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.UpperUnitriangular.Scheme
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Unipotent.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
 
 /-!
 # The upper unitriangular group and the weight-unipotent subgroups of `GLₙ`

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import TauCeti.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Topology.ContinuousMap.Ascoli
+import TauCeti.Topology.ContinuousMap.Ascoli
 public import TauCeti.Topology.ContinuousMap.Stopped
 import TauCeti.MeasureTheory.Measure.Portmanteau
 import TauCeti.MeasureTheory.Measure.Tight.Basic

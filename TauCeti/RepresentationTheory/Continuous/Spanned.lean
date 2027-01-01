@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.Topology.Algebra.Module.DualContinuity
+import TauCeti.Topology.Algebra.Module.DualContinuity
+public import Mathlib.Topology.Algebra.Monoid.Defs
 
 /-!
 # Continuity of representations spanned by an equivariant family

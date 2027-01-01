@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.Convex
-public import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
+import TauCeti.Analysis.BoundedVariation.Weighted.Convex
+import TauCeti.Analysis.BoundedVariation.Weighted.HalfSpace
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Geometry.Manifold.Instances.Real
-import Mathlib.Geometry.Euclidean.Volume.Measure
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+import TauCeti.Probability.Distributions.Gaussian.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import TauCeti.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Gaussian perimeter of the open quadrant

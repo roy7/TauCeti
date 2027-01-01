@@ -8,6 +8,8 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.Category
 public import TauCeti.AlgebraicGeometry.Curves.StableMaps.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Morphisms and isomorphisms of prestable maps

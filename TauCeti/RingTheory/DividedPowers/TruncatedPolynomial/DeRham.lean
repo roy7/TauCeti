@@ -11,6 +11,9 @@ import TauCeti.Algebra.Regular.NatCast
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Regular
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Tactic.Bound
 
 /-!
 # The graded pieces of the divided power de Rham complex of a truncated polynomial algebra

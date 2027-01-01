@@ -7,8 +7,9 @@ module
 
 public import TauCeti.KnotTheory.Foam.CircleAlgebra.Basic
 public import TauCeti.Combinatorics.Young.Rect.Basic
-public import TauCeti.Combinatorics.Young.Determinant
+import TauCeti.Combinatorics.Young.Determinant
 import Mathlib.LinearAlgebra.Matrix.Block
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Difference-alphabet Schur decorations

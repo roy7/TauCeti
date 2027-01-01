@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
 import Mathlib.Algebra.Order.Star.Rat
 import TauCeti.Data.Rat.NumDenDvd
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 
 /-!
 # `TauCeti.IsFiniteType` is Mathlib's `Matrix.IsFiniteCartan`

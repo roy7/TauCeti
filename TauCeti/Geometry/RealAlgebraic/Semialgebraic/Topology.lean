@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Geometry.RealAlgebraic.CAD.Existence
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
+import TauCeti.Geometry.RealAlgebraic.CAD.Existence
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Image
 import TauCeti.Topology.LocallyClosed
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Balls, closures and interiors of real semialgebraic sets

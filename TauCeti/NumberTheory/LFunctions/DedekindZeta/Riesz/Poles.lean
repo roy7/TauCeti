@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.Nonvanishing
+public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # Poles of the Dedekind zeta Riesz remainder Mellin expression

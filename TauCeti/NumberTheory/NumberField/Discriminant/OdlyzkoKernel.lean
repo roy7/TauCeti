@@ -6,10 +6,14 @@ Authors: Codex
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-public import TauCeti.Analysis.PositiveDefinite.Function.Autocorrelation
+import TauCeti.Analysis.PositiveDefinite.Function.Autocorrelation
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.Analysis.PositiveDefinite.AddGroup
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Convolution
 
 /-!
 # The compactly supported Odlyzko kernel

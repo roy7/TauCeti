@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
-public import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Step
-public import TauCeti.Topology.Triangulable.Vertices
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Chart.Step
+import TauCeti.Topology.Triangulable.Vertices
 import Mathlib.Geometry.Manifold.Metrizable
 import TauCeti.Analysis.Convex.SimplicialComplex.Neighborhood
+public import TauCeti.Geometry.Manifold.SmoothTriangulation.Immersion
+import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
+public import TauCeti.Topology.Triangulable.Basic
 
 /-!
 # Smooth triangulations of compact manifolds

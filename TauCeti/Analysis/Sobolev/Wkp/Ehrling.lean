@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Compact.Ehrling
-public import TauCeti.Analysis.Sobolev.Wkp.Local.Compactness
+import TauCeti.Analysis.Normed.Operator.Compact.Ehrling
+import TauCeti.Analysis.Sobolev.Wkp.Local.Compactness
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import TauCeti.Analysis.Normed.Operator.Compact.Basic
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Rellich compactness and Ehrling's inequality with a common compact support

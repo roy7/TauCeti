@@ -8,11 +8,12 @@ module
 public import TauCeti.Analysis.Convex.DirectionalDerivative
 public import Mathlib.Topology.Algebra.Module.Basic
 public import Mathlib.Topology.Instances.Real.Lemmas
-public import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
+import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
 
 import TauCeti.Analysis.Convex.Cone.Extension
 import TauCeti.Analysis.Convex.LocalUpperBound
 import TauCeti.Topology.Instances.EReal
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # The max formula

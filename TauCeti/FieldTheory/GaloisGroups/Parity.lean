@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisGroups.Orbits
+import TauCeti.FieldTheory.GaloisGroups.Orbits
 public import Mathlib.GroupTheory.SpecificGroups.Alternating
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
 
 /-!
 # The parity character of a polynomial Galois group

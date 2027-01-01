@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Defs
-public import TauCeti.Algebra.Module.ZLattice.Complex
+import TauCeti.Algebra.Module.ZLattice.Complex
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Series
 import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Transform
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Cotangent.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+public import Mathlib.Algebra.Module.ZLattice.Covolume
 
 /-!
 # The Legendre relation for the quasi-periods of `ζ`

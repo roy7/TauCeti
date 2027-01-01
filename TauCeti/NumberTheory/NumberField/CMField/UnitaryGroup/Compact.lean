@@ -12,6 +12,11 @@ import TauCeti.LinearAlgebra.Matrix.Diagonal
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
 import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Instances.Matrix
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Compactness of the archimedean unitary group of a definite form

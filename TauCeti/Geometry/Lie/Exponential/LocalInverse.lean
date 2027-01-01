@@ -4,11 +4,14 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
-public import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
+import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+import TauCeti.Geometry.Lie.Exponential.ParameterDependence
+public import TauCeti.Geometry.Lie.Exponential.Basic
 /-!
 # Local inverse of the Lie-group exponential
 

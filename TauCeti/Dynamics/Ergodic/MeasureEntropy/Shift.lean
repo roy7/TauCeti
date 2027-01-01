@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # Itineraries of the one-sided shift

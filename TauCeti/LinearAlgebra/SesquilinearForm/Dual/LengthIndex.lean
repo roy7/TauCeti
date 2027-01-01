@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice.ElementaryDivisors
-public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Lattice
+import TauCeti.Algebra.Module.Lattice.ElementaryDivisors
+import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Lattice
 import TauCeti.LinearAlgebra.SesquilinearForm.SignedHermitianSpace.Witt.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Uniformizer
+public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
+public import TauCeti.Algebra.Module.Lattice.LengthIndex
+import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The index of dual lattices

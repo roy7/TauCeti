@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Heisenberg.StoneVonNeumann
-public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Finite
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Twist
+import TauCeti.RepresentationTheory.Heisenberg.StoneVonNeumann
+import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Finite
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Twist
 import TauCeti.LinearAlgebra.PerfectPairing.Finite
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.HalfForm
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic
+public import TauCeti.RepresentationTheory.Heisenberg.Schroedinger.Basic
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.LinearAlgebra.PerfectPairing.Basic
 
 /-!
 # The finite projective Weil action

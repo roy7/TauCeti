@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.CMField
-public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Compositum
-public import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Compositum
+import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Galois
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Inertia
@@ -20,6 +20,9 @@ import TauCeti.NumberTheory.RamificationInertia.Galois
 import TauCeti.RingTheory.Ideal.LiesOver
 import TauCeti.RingTheory.RamificationInertia.Unramified
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
+import TauCeti.RingTheory.Frobenius
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
 
 /-!
 # Frobenius at a ramified prime of the quadratic base

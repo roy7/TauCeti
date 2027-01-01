@@ -7,6 +7,10 @@ module
 
 import TauCeti.Topology.MetricSpace.ContinuousRadius
 public import TauCeti.Analysis.Complex.LeviForm.Basic
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Strict plurisubharmonicity, strong `q`-pseudoconvexity and the Morse index

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Tail
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.Poisson.Tail
+import TauCeti.Probability.Quantile.Discrete
 public import Mathlib.Topology.Instances.EReal.Lemmas
 
 import TauCeti.Probability.Distributions.Dirac
 import TauCeti.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of Poisson laws

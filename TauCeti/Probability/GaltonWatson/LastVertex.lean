@@ -11,6 +11,7 @@ import TauCeti.Combinatorics.Tree.Plane.LastVertex
 import TauCeti.Probability.GaltonWatson.Extinction
 import TauCeti.Probability.GaltonWatson.KestenTree.Child
 import TauCeti.Probability.GaltonWatson.SizeConditionedLimit
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
 
 /-!
 # The depth of the last vertex of a large size-conditioned tree

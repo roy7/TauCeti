@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.SelfInjective
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.CyclicQuotient
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.D4.SelfInjective
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeD.CyclicQuotient
 import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.GraphGrading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.CyclicQuotient
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # A positive-degree cyclic class in type `D₄` in characteristic two

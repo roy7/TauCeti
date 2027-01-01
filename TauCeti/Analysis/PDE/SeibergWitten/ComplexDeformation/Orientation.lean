@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.ComplexDeformation.Basic
 public import TauCeti.Geometry.Symplectic.Complex.Module.DetLine
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complex-positive frames for the complex orientation of `δ_ω` and other complex-linear operators

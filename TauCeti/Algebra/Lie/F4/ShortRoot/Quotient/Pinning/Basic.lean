@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Action
-public import TauCeti.LinearAlgebra.RootSystem.RootLength
+import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Action
+import TauCeti.LinearAlgebra.RootSystem.RootLength
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.DividedAction
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Matrix
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Basis
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pinned coordinates on the modular F4 quotient

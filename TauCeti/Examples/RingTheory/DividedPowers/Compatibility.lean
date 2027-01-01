@@ -9,6 +9,8 @@ import TauCeti.Data.ZMod.Nilpotent
 import TauCeti.RingTheory.DividedPowers.Compatibility
 import TauCeti.RingTheory.DividedPowers.Extension
 import TauCeti.RingTheory.DividedPowers.Padic.Canonical.Comparison
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Compatibility over a base in which odd natural numbers are units

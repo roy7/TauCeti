@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DifferentiatedWeitzenbock
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DifferentiatedWeitzenbock
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Projected
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Hom
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.Hom
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Taubes's projected Ginzburg–Landau system at large parameter

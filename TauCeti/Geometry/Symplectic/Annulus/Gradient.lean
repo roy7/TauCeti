@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.DotProduct
 public import TauCeti.Geometry.Symplectic.Annulus.DiagonalQuotient
+public import TauCeti.Geometry.Symplectic.Annulus.CyclicAction
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The negative gradient of the cyclic action on the diagonal quotient

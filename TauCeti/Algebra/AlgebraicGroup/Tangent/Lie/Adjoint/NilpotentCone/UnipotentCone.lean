@@ -6,15 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Cone
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.Exponential
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.Algebra.AlgebraicGroup.QuasiUnipotentPoint.GeneralLinear
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Translation
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Adjoint.NilpotentCone.ClassFunction
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation.BaseChange
 import TauCeti.Data.Nat.Cast.Prime
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Naturality
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The exponential identifies the nilpotent cone with the unipotent cone

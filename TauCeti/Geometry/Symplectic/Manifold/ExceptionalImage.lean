@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Inters
 public import TauCeti.Geometry.Symplectic.JHolomorphic.CanonicalCycle
 public import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exceptional spheres and good classes of an almost complex structure

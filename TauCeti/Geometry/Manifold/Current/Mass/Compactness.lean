@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Current.Boundary
-public import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
+import TauCeti.Geometry.Manifold.Current.Boundary
+import TauCeti.Geometry.Manifold.Current.Mass.FormCurrent
 import TauCeti.Geometry.Manifold.Current.SmulLeft
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Analysis.InnerProductSpace.Comass
 import TauCeti.Topology.Compactness.Normed
+public import TauCeti.Geometry.Manifold.Current.FormCurrent
+public import TauCeti.Geometry.Manifold.Current.Mass
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 
 /-!
 # Weak compactness of mass-bounded currents on a manifold

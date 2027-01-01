@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.KFlat.Field
+import TauCeti.Algebra.Homology.ModuleCat.KFlat.Field
 public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.Algebra.Category.ModuleCat.Basic
 
 /-!
 # A K-flat complex over a field which is bounded on no side

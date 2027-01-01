@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Algebra.Polynomial.FieldDivision
 public import Mathlib.NumberTheory.MulChar.Basic
-public import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
+import TauCeti.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Irreducible factors of a resultant character

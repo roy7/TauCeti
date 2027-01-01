@@ -5,16 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.LadderValley
-public import TauCeti.Algebra.Algebra.NilpotentPair
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import TauCeti.Algebra.Ring.LadderValley
+import TauCeti.Algebra.Algebra.NilpotentPair
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 public import TauCeti.RepresentationTheory.Quiver.AdmissibleIdeal.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.InducedSubgraph
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Preprojective
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Admissible
+import TauCeti.RepresentationTheory.Quiver.Preprojective.InducedSubgraph
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Isomorphism
+import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Preprojective
+import TauCeti.RepresentationTheory.Quiver.Preprojective.GraphOrientation
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Signless
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless
+public import TauCeti.Combinatorics.SimpleGraph.Finite
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
 
 /-!
 # The preprojective algebras of `E₆`, `E₇`, and `E₈` are finite-dimensional

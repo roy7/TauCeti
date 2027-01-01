@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Lie.Basic
-public import TauCeti.Algebra.Group.Hom.Int
+import TauCeti.Algebra.Group.Hom.Int
 public import TauCeti.Algebra.Lie.CharacterBracket
 
 /-!

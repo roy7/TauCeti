@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.ToClass
-public import TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.ToClass
+import TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+public import TauCeti.RingTheory.ClassGroup.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The points of a Weierstrass curve are the degree-zero divisor classes of its function field

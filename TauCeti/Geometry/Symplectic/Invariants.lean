@@ -7,15 +7,20 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import Mathlib.RepresentationTheory.Subrepresentation
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Invariants
+import TauCeti.Geometry.Symplectic.AlmostComplex.Invariants
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
-public import TauCeti.Geometry.Symplectic.PolarCompatible
-public import TauCeti.RepresentationTheory.Coinvariants.Semisimple
-public import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.Geometry.Symplectic.PolarCompatible
+import TauCeti.RepresentationTheory.Coinvariants.Semisimple
+import TauCeti.RepresentationTheory.Continuous.Intertwining
 
 import TauCeti.RepresentationTheory.Coinvariants
 import TauCeti.RepresentationTheory.InvariantForm.Invariants
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import Mathlib.RepresentationTheory.Continuous.Basic
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.RepresentationTheory.Coinvariants
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Fixed vectors of symplectic representations

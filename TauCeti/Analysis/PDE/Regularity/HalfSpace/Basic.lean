@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Basic
+import TauCeti.Analysis.PDE.Regularity.Basic
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Sum
@@ -16,6 +16,11 @@ import TauCeti.Analysis.Sobolev.W1p.Symmetry
 import TauCeti.Analysis.Sobolev.W1p.TangentialDerivative
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `H²` regularity and the global `H²` estimate up to the boundary of a half-space

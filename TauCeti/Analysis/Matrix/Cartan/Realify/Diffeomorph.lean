@@ -7,12 +7,17 @@ module
 
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Analysis.Matrix.Cartan.Closed.Diffeomorph
-public import TauCeti.Analysis.Matrix.Cartan.Realify.Basic
+import TauCeti.Analysis.Matrix.Cartan.Closed.Diffeomorph
+import TauCeti.Analysis.Matrix.Cartan.Realify.Basic
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Connected
 import TauCeti.Analysis.Matrix.SymplecticGroup.Connected
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Topology.Algebra.SymplecticGroup
+public import TauCeti.Analysis.Matrix.Polar.GLSymplectic
+public import TauCeti.Topology.Algebra.Matrix.Realify
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+public import TauCeti.Analysis.Matrix.Cartan.Closed.Basic
+public import TauCeti.Geometry.Manifold.Instances.Unitary
 
 /-!
 # Smooth Cartan decompositions of the real symplectic group and of the realified `GL(n, ℂ)`

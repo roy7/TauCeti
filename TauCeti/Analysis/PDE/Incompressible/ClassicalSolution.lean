@@ -18,6 +18,7 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Deriv
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Classical solutions of the Navier–Stokes equations are Leray–Hopf solutions

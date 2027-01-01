@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Decay
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 public import Mathlib.LinearAlgebra.QuadraticForm.Basic
-public import TauCeti.Analysis.PDE.Regularity.Classical
+import TauCeti.Analysis.PDE.Regularity.Classical
 import TauCeti.Analysis.PDE.Regularity.HarmonicReplacement
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.PDE.Ellipticity.ConstantCoefficient
@@ -20,6 +20,10 @@ import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Average.InnerProduct
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Decay estimates for elliptic equations with constant coefficients

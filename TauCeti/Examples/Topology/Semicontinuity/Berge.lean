@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Semicontinuity.Berge
+import TauCeti.Topology.Semicontinuity.Berge
 import TauCeti.Data.Real.Supremum
 import TauCeti.Topology.Algebra.GroupWithZero.Order
 import TauCeti.Topology.Piecewise
 import TauCeti.Topology.Semicontinuity.Hemicontinuity
 import TauCeti.Examples.Topology.Semicontinuity.ClosedGraph
+public import TauCeti.Order.Filter.Extr
+public import Mathlib.Topology.Semicontinuity.Defs
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Examples for Berge's maximum theorem

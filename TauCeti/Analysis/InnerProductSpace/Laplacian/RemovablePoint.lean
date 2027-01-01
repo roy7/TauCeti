@@ -15,6 +15,9 @@ import TauCeti.MeasureTheory.Integral.Bochner.MeanZero
 import TauCeti.MeasureTheory.Integral.Bochner.ShrinkingBall
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.Topology.Algebra.Support
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # A point is removable for the distributional Laplacian of a continuous function

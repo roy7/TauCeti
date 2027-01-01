@@ -11,6 +11,7 @@ public import TauCeti.Topology.PathSpace.CollaredTrans
 import TauCeti.Topology.Homotopy.Path
 import TauCeti.Topology.Path.Map
 import TauCeti.Topology.PathSpace.Loop
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # Gluing caps along a pair of pants

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
+import TauCeti.Algebra.BigOperators.Finset.WeightedCauchySchwarz
 public import TauCeti.Combinatorics.Hypergraph.Polyad.Density
 import TauCeti.Data.Fintype.Card.Embedding
 import Mathlib.Data.Rat.BigOperators
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # The polyad energy of a coloring of triples

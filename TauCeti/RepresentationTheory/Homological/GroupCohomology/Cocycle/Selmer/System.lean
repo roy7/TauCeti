@@ -9,8 +9,13 @@ public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import TauCeti.Algebra.MvPolynomial.PolynomialTwist
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Selmer.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.KernelLength
+import TauCeti.RingTheory.DiscreteValuationRing.KernelLength
 import TauCeti.LinearAlgebra.Matrix.Module
+public import TauCeti.LinearAlgebra.Matrix.RowLattice
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Selmer modules of all specialisations as kernels of one matrix

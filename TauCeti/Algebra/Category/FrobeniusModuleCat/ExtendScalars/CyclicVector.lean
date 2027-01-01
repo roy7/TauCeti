@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.ExtendScalars.Basic
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Presentation
 public import TauCeti.Algebra.Ring.Action.Int
+import TauCeti.Algebra.Category.FrobeniusModuleCat.CyclicVector
+public import TauCeti.Algebra.SkewMonoidAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Scalar extension of cyclic vectors

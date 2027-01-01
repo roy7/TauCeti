@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import TauCeti.RingTheory.PolynomialLaw.Determinant.Continuous
-public import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Basic
+import TauCeti.RingTheory.PolynomialLaw.Determinant.Quotient.Basic
 import Mathlib.GroupTheory.GroupAction.ConjAct
 import Mathlib.GroupTheory.SemidirectProduct
 import TauCeti.Algebra.MonoidAlgebra.Exactness
 import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.RingTheory.PolynomialLaw.Determinant.Reconstruction
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.RingTheory.PolynomialLaw.Determinant.Kernel
+public import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 
 /-!
 # Determinants on a quotient group and continuity

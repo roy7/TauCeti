@@ -8,6 +8,31 @@ module
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.GroupDuality
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Spherical
 public import TauCeti.Examples.CategoryTheory.Monoidal.CocycleZModTwo
+import TauCeti.Data.ZMod.Two
+import TauCeti.CategoryTheory.Monoidal.Pivotal.SplitSimpleFamily
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Dimension
+import TauCeti.CategoryTheory.Monoidal.NatIsoSplitSimple
+import TauCeti.CategoryTheory.Linear.NatIsoSplitSimple
+import TauCeti.CategoryTheory.Pi.NatTransSplitSimple
+import TauCeti.CategoryTheory.Monoidal.FSymbols.InversePentagon
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.PentagonCoefficients
+import TauCeti.CategoryTheory.GradedObject.Bilinear
+import TauCeti.CategoryTheory.Monoidal.Pivotal.ScalarTrace
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
+import TauCeti.CategoryTheory.Linear.Biproduct
+import TauCeti.CategoryTheory.Preadditive.IdentityDecomposition
+import TauCeti.LinearAlgebra.Matrix.Trace.TransposeMul
+import TauCeti.CategoryTheory.Monoidal.Scalar
+import TauCeti.CategoryTheory.Pi.Basic
+import TauCeti.CategoryTheory.Monoidal.Rigid.Biproduct
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.Algebra.Homology.ShortComplex.PreservesHomology
+import TauCeti.CategoryTheory.Functor.RingEquivEnd
+import TauCeti.CategoryTheory.Endomorphism
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Checks for duality and pivotal structures of the group of order two

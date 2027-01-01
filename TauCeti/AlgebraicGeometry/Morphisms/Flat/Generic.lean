@@ -5,13 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
+import TauCeti.RingTheory.Spectrum.Prime.GenericFreeness
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GenericFlatness
 import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
+import TauCeti.RingTheory.Spectrum.Prime.Topology
 
 /-!
 # Generic flatness

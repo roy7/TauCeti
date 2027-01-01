@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 public import TauCeti.MeasureTheory.Function.Lp.Product
-public import TauCeti.MeasureTheory.Function.Lp.VanishingOn
+import TauCeti.MeasureTheory.Function.Lp.VanishingOn
 public import TauCeti.Probability.Process.TimeMeasure
 import TauCeti.Analysis.InnerProductSpace.L2.Product
 import TauCeti.MeasureTheory.Function.LpSeminorm.Support

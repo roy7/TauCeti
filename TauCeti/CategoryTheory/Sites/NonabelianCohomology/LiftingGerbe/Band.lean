@@ -7,7 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Conj
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.LiftingGerbe.Fiber
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Map
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Map
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Automorphisms
 
 /-!
 # The positive band of the groupoid of lifts

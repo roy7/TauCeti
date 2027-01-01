@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.NoncentralBeta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
 
 /-!
 # Moments of noncentral Beta laws

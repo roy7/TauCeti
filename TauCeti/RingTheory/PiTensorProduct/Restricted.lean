@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Colimit.DirectLimit
 public import TauCeti.Algebra.Group.Idempotent
 public import TauCeti.LinearAlgebra.PiTensorProduct.Restricted
-public import TauCeti.RingTheory.PiTensorProduct.Basic
+import TauCeti.RingTheory.PiTensorProduct.Basic
+public import Mathlib.RingTheory.PiTensorProduct
 
 /-!
 # Restricted tensor products of algebras stabilized by idempotents

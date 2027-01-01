@@ -13,6 +13,8 @@ import TauCeti.Analysis.Variational.MinimizingSequence
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Rellich
 import TauCeti.MeasureTheory.Integral.AbsRpow
 import TauCeti.Order.Filter.Extr
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Abs
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Subcritical Yamabe quotients and their infima

@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Data.ZMod.Basic
 public import TauCeti.Algebra.CharP.Frobenius.Fixed
-public import TauCeti.Algebra.CharP.ZModCast
-public import TauCeti.RingTheory.Idempotents.Combination
+import TauCeti.Algebra.CharP.ZModCast
+import TauCeti.RingTheory.Idempotents.Combination
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.RingTheory.Idempotents
 
 /-!
 # The idempotent decomposition of a Frobenius-fixed element

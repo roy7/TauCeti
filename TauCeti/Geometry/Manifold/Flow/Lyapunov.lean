@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.IntegralCurve.Flow
+import TauCeti.Geometry.Manifold.IntegralCurve.Flow
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Geometry.Manifold.IntegralCurve.Interval
 import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Dynamics.Flow
+public import Mathlib.Geometry.Manifold.IntegralCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Flows of vector fields with a strict Lyapunov function

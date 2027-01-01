@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Laurent.Regular
+import TauCeti.Algebra.Polynomial.Laurent.Regular
 public import Mathlib.Algebra.Regular.Pow
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 import TauCeti.Algebra.MonoidAlgebra.Degree
+import TauCeti.Algebra.MonoidAlgebra.Basic
+public import Mathlib.Algebra.Polynomial.Laurent
 
 /-!
 # Intersections of separated Laurent principal ideals

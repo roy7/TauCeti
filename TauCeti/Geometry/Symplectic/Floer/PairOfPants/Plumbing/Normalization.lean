@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Asymptotic
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Symplectic.Complex.Line
 import TauCeti.Topology.Instances.Real.Periodic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normalizing the Hamiltonians of the plumbed four-punctured sphere

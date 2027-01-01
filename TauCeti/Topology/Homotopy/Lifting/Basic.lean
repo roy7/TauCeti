@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Lifting
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # The homotopy lifting property

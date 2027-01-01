@@ -11,6 +11,7 @@ public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import TauCeti.MeasureTheory.Function.ContinuousApproximation
 import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # The local `L¹` norm by duality with test vector fields

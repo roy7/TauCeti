@@ -9,6 +9,9 @@ public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Riccati
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Integral.Exp.TailL2
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # An exponential bound for the Dirac reflection tail

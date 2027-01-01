@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Model.Basic
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.RegularModel
 public import TauCeti.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The numerical type of a proper regular model over a discrete valuation ring

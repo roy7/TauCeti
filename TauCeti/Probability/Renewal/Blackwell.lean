@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Renewal.Compactness
-public import TauCeti.Probability.Renewal.Translate.Limit
-public import TauCeti.Probability.Renewal.HarmonicMeasure
-public import TauCeti.Probability.Renewal.VagueLimit
-public import TauCeti.Probability.Renewal.LimitCoefficient
+import TauCeti.Probability.Renewal.Compactness
+import TauCeti.Probability.Renewal.Translate.Limit
+import TauCeti.Probability.Renewal.HarmonicMeasure
+import TauCeti.Probability.Renewal.VagueLimit
+import TauCeti.Probability.Renewal.LimitCoefficient
+import TauCeti.Probability.Renewal.LocalBound
+public import TauCeti.Probability.Renewal.Lattice.Basic
+public import TauCeti.Probability.Renewal.Measure
 
 /-!
 # The nonlattice Blackwell renewal theorem

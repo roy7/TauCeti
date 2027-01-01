@@ -12,6 +12,7 @@ import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.Sobolev.Embedding
 import TauCeti.Analysis.Sobolev.WeakDeriv.NormRpow
 import TauCeti.MeasureTheory.Integral.NormRpow
+import TauCeti.Data.ENNReal.Holder
 
 /-!
 # Norm powers in `W^{1,p}` and the sharpness of the Sobolev exponent

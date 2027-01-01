@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinIdeal.WeightTwo
-public import TauCeti.NumberTheory.ModularForms.Fricke.PrimeLevel
+import TauCeti.NumberTheory.ModularForms.Fricke.PrimeLevel
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.NumberTheory.ArithmeticFunction.Sigma.Basic
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Recurrence
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Scalar
 
 /-!
 # Mazur's Hecke algebra of prime level

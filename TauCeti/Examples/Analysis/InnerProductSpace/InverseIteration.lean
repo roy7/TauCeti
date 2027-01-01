@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.InverseIteration
+import TauCeti.Analysis.InnerProductSpace.InverseIteration
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.FinCases
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Checks for inverse iteration with a fixed shift

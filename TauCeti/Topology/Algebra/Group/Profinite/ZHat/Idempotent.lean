@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.PrimeCounting
-public import TauCeti.RingTheory.Idempotents.Corner.Basic
+import TauCeti.RingTheory.Idempotents.Corner.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+import TauCeti.Algebra.CharZero.Idempotent
 
 /-!
 # The idempotents of the profinite integers

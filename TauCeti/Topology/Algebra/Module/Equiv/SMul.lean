@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.Equiv.Basic
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 
 /-!
 # Rescaling continuous linear equivalences

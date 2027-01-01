@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.HardSphere.Configurations
-public import TauCeti.Dynamics.HardSphere.PositionSpace.Packing
-public import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Dynamics.HardSphere.PositionSpace.Packing
+import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Dynamics.HardSphere.PositionSpace.Measure
+public import TauCeti.Dynamics.HardSphere.PositionSpace
+public import TauCeti.Geometry.Euclidean.Volume.UnitBall
 
 /-!
 # The near-triple estimate

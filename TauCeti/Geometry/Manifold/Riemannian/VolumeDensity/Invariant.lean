@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Invariant
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
+import TauCeti.Geometry.Manifold.Riemannian.Invariant
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.Algebra.SMul
 
 /-!
 # Invariant smooth positive densities of compact group actions

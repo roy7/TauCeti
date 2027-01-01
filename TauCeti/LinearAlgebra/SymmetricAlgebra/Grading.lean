@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import Mathlib.RingTheory.Nilpotent.Lemmas
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import TauCeti.Algebra.WordFiltration.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The grading of a symmetric algebra

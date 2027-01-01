@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.ContinuousAmbientIsotopy.Basic
-public import TauCeti.Topology.Homotopy.AmbientIsotopic.Naturality
+import TauCeti.Topology.Homotopy.AmbientIsotopic.Naturality
 
 /-!
 # Naturality of continuous ambient isotopy for smooth embeddings

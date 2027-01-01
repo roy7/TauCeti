@@ -6,12 +6,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Parallel.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.JointRegularity
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.JointRegularity
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearMap
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Analysis.ODE.SecondOrder.ParameterJets
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.RadialFrame
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Parameter jets of the exponential Jacobi families

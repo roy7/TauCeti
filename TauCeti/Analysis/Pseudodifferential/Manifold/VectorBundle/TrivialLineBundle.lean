@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame.Trivial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators on functions as operators on the trivial line bundle

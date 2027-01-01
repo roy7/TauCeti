@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Embedding
+import TauCeti.Analysis.Sobolev.Embedding
 public import TauCeti.Data.ENNReal.Inv
 import Mathlib.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.Sobolev.GagliardoNirenberg.Parabolic
@@ -17,6 +17,9 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Curry
 import TauCeti.MeasureTheory.Function.Lp.Integral.Functional
 import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
+public import TauCeti.Analysis.FunctionalSpaces.SobolevInequality
+import TauCeti.Data.ENNReal.Holder
+public import TauCeti.Analysis.Sobolev.W1p.Zero
 
 /-!
 # The `L²`-based Gagliardo–Nirenberg inequality in dimension two

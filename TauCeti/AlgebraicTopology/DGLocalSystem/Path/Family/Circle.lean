@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Family.Regular
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
 public import TauCeti.AlgebraicTopology.UniversalCover.Circle.HigherHomotopy
+import TauCeti.RepresentationTheory.LeftRegular
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pulling the regular DG local system of the circle back along a map of degree `d`

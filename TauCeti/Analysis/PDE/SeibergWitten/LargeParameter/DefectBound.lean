@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Bounds
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.CoarseBounds
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Bounds
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
 import TauCeti.Analysis.InnerProductSpace.Covector
@@ -16,6 +16,13 @@ import TauCeti.Geometry.Manifold.DeRham.Harmonic
 import TauCeti.Geometry.Manifold.Riemannian.FormMetric
 import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Measure
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ScalarOneForm
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Taubes's `L¹` defect bound for solutions of the large-parameter equations

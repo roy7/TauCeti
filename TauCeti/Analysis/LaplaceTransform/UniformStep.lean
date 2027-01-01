@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LaplaceTransform.Truncated
+import TauCeti.Analysis.LaplaceTransform.Truncated
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Algebra.Order.Floor.UniformMesh
 import TauCeti.Analysis.SpecialFunctions.Exp.Decay
 import TauCeti.Analysis.SpecificLimits.Normed
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
 
 /-!
 # Laplace transforms of uniform step functions

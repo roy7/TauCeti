@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Bound
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Unramified
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Bound
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Unramified
 -- Proof-only: Bézout coefficients for coprime multiples.
 import TauCeti.Algebra.Group.Coprime
 -- Proof-only: `𝒪[L]` is Henselian.
 import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.TateAlgorithm
+public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Valuation
+public import TauCeti.NumberTheory.LocalField.Unramified.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The index of `E₀` over an unramified extension

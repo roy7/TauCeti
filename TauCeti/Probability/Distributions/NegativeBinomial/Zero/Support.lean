@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.NegativeBinomial.Support
-public import TauCeti.Probability.Distributions.Zero.Hurdle
+import TauCeti.Probability.Distributions.NegativeBinomial.Support
+import TauCeti.Probability.Distributions.Zero.Hurdle
+public import TauCeti.MeasureTheory.Measure.AtomMixture
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+import TauCeti.Probability.ConditionalProbability
 
 /-!
 # Supports of zero-modified negative-binomial laws

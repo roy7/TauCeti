@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.Basic
+import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.Basic
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.CartanCompanion
+public import TauCeti.Algebra.Cluster.ExchangeMatrix.Word.Basic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
 
 /-!
 # Finite-type Cartan companions in rank at most two

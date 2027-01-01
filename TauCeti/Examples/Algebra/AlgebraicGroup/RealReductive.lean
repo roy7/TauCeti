@@ -7,12 +7,17 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.RealForm.Basic
 public import TauCeti.Algebra.AlgebraicGroup.RealReductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.LinearlyReductive
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Semisimple
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
-public import TauCeti.Algebra.Bialgebra.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.ProjectiveGeneralLinear.Semisimple
+import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
+import TauCeti.Algebra.Bialgebra.BaseChange
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Examples of real reductive data and real forms

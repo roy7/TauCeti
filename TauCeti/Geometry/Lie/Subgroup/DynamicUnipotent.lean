@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Dynamic
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Geometry.Lie.Subgroup.Units
 import TauCeti.Analysis.Normed.Algebra.Logarithm.Naturality
 import TauCeti.Geometry.Lie.Subgroup.Conjugation
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of the dynamic unipotent subgroup

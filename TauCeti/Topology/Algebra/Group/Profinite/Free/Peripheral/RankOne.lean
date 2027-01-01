@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Topology
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+import TauCeti.Topology.Algebra.Group.Profinite.Free.ProP
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Topology
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Procyclic
+import TauCeti.Topology.Algebra.Group.ContinuousAut.Profinite
+public import TauCeti.Topology.Algebra.Group.Profinite.Free.Peripheral.Group
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
 
 /-!
 # Peripheral automorphisms in rank one

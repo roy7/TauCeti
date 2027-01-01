@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
+import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.MeasureTheory.Group.ProperlyDiscontinuous
 import TauCeti.MeasureTheory.Group.Action
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
+import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # Fundamental domains, covolume, and cofinite Fuchsian groups

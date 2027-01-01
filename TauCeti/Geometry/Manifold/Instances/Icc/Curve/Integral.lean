@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Icc.Curve.Basic
+import TauCeti.Geometry.Manifold.Instances.Icc.Curve.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 /-!
 # Integrals weighted by the speed of a curve in a closed interval

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.GeneratorPerturbation
-public import TauCeti.Analysis.Normed.Field.TopologicalTrdeg.Basic
+import TauCeti.Analysis.Normed.Field.GeneratorPerturbation
+import TauCeti.Analysis.Normed.Field.TopologicalTrdeg.Basic
 public import TauCeti.Analysis.Normed.Field.TopologicalTrdeg.Modified.Basic
 import Mathlib.Analysis.Normed.Algebra.Ultra
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Temkin's comparison of the independence and generating degrees

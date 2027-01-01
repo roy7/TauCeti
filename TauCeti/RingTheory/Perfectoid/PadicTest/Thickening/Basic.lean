@@ -12,6 +12,9 @@ public import TauCeti.RingTheory.Perfectoid.Integral.Pi
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
 
 import TauCeti.RingTheory.Perfectoid.Integral.Tilt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The square-zero thickening of the generic ring of a `p`-adic test

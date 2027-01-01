@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Unitary.Connected
-public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Order
+import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Order
 import TauCeti.MeasureTheory.Function.BoundedBorel.Exponential
+public import TauCeti.Analysis.InnerProductSpace.BorelCalculus.Basic
 
 /-!
 # Putnam–Wintner Borel logarithms and norm-path-connectedness of `unitary (H →L[ℂ] H)`

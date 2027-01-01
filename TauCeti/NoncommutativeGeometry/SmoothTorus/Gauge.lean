@@ -9,6 +9,7 @@ public import TauCeti.NoncommutativeGeometry.SmoothTorus.ContinuousCocycle
 public import Mathlib.Algebra.Star.StarAlgHom
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Topology.Algebra.Group.ZPow
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The gauge action on the smooth noncommutative torus

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SignCut
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.UnitAction
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Finite
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SignCut
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.UnitAction
+public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
+public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.FundamentalCone
 
 /-!
 # Fundamental domains for congruence subgroups of number-field units

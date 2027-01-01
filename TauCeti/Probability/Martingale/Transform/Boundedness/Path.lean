@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.Boundedness
+import TauCeti.Probability.Martingale.Transform.Boundedness
 public import TauCeti.Probability.Martingale.Transform.OperatorField.Path
 import TauCeti.Probability.Martingale.Convergence.Tail
 import TauCeti.Probability.Martingale.MaximalInequality.HardySpace

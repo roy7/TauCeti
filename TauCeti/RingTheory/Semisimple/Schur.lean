@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
 public import Mathlib.RepresentationTheory.AlgebraRepresentation.Basic
-public import TauCeti.Algebra.Module.Equiv.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
 -- Proof-only: inverses `(x - a)⁻¹` of a transcendental element are linearly independent.
 import Mathlib.RingTheory.Algebraic.LinearIndependent
 

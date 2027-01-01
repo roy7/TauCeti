@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Derivation
+import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Derivation
 public import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.DividedPowers
 public import TauCeti.RingTheory.FilteredAlgebra.Mul
 public import Mathlib.Algebra.Polynomial.Derivation
@@ -16,6 +16,8 @@ import TauCeti.Data.Nat.Factorial.Basic
 import TauCeti.RingTheory.Derivation.Ideal
 import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Basis
 import TauCeti.RingTheory.TensorProduct.Basic
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The divided power envelope of a truncated polynomial algebra

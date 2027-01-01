@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RBounded.WeakLimit
+import TauCeti.Analysis.Normed.Operator.RBounded.WeakLimit
+public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Weak sums of operator families

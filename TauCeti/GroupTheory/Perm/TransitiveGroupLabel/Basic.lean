@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.FinRotate
-public import TauCeti.GroupTheory.Perm.PermCongr
-public import TauCeti.GroupTheory.Solvable.Basic
+import TauCeti.GroupTheory.GroupAction.FinRotate
+import TauCeti.GroupTheory.Perm.PermCongr
+import TauCeti.GroupTheory.Solvable.Basic
 public import Mathlib.GroupTheory.Perm.Cycle.Concrete
 public import Mathlib.GroupTheory.Perm.List
 public import Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour
@@ -15,6 +15,8 @@ import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.GroupAction.Orbit.Finset
 import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.GroupAction.Transitive
+public import Mathlib.GroupTheory.GroupAction.Primitive
+public import Mathlib.GroupTheory.Solvable
 
 /-!
 # Reference transitive permutation groups in degree at most seven

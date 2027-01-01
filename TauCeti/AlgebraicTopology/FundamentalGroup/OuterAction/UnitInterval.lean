@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.FundamentalGroup.OuterAction
-public import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.LinearOrder
+import TauCeti.Topology.Homotopy.Isotopy.MappingClassGroup.LinearOrder
 public import TauCeti.Topology.UnitInterval.Contractible
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The outer action of the mapping classes of the unit interval is not injective

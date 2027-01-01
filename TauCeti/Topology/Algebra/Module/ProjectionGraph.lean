@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
-public import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Topology.Homeomorph.SetCongr
 public import Mathlib.Topology.OpenPartialHomeomorph.Defs
 
 /-!

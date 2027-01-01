@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
-public import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.SlashActions
 
 /-!
 # Primitives and the modular slash action

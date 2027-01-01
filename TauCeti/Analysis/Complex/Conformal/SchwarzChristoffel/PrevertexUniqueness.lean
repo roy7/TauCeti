@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.CrossRatio
+import TauCeti.Analysis.Complex.Conformal.Jordan.CrossRatio
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of Schwarz--Christoffel prevertices

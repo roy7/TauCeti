@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors, Jon Crall, GPT-6
 module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
-public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Representation.DiagonalMeasure
+import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Representation.DiagonalMeasure
+public import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # The diagonal measure of a normal operator

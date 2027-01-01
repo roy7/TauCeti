@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.EMetricSpace.BoundedVariation
-public import TauCeti.Data.Finset.Sort
+import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.Data.Finset.Sort
 public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # Partitions recovering total variation

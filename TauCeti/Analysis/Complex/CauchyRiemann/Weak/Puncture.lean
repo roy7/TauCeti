@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of the nonlinear Cauchy–Riemann equation across a point

@@ -7,9 +7,15 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.RingTheory.MvPolynomial.Basic
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCofiber
 public import TauCeti.KnotTheory.Grid.Chain.Complex
-public import TauCeti.KnotTheory.Grid.Stabilization.Unblocked
+import TauCeti.KnotTheory.Grid.Stabilization.Unblocked
+public import TauCeti.KnotTheory.Grid.Stabilization.Basic
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+public import TauCeti.Algebra.Homology.OneObject
+public import Mathlib.Algebra.Homology.HomotopyCofiber
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The unblocked complex of a stabilized grid as a mapping cone

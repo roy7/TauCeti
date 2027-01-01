@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Convex.ConvexSpace.Defs
 public import Mathlib.Probability.Martingale.Centering
 public import TauCeti.Probability.Martingale.ClassD
-public import TauCeti.Probability.Process.Filtration.Comp
+import TauCeti.Probability.Process.Filtration.Comp
 
 import TauCeti.Analysis.Convex.ForwardCombination
 import TauCeti.Data.Set.FiniteExhaustion

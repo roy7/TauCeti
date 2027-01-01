@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.Perfect.TensorModule
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.BaseChange
-public import TauCeti.Algebra.Category.CommAlgCat.Perfect.TensorProduct
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.Relative.Vanishing
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push.BaseChange
+import TauCeti.Algebra.Category.CommAlgCat.Perfect.TensorProduct
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.Relative.Vanishing
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Comparison
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Tensor.Push
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.BaseChange.Relative.Basic
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-!
 # Faithfully flat vanishing of relative cohomology with tensor coefficients

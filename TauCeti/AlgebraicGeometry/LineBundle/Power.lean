@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Endomorphisms
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 public import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.Tensor.GlobalSections
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Functor
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.MonoidalFunctor
 public import Mathlib.CategoryTheory.Core
 import TauCeti.AlgebraicGeometry.LineBundle.InvertibleObject
+import TauCeti.CategoryTheory.Monoidal.EqToHom
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Identity
 
 /-!
 # Tensor powers of line bundles

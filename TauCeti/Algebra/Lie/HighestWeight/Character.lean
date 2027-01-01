@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Module
+import TauCeti.Algebra.Lie.HighestWeight.Module
 public import TauCeti.Algebra.Lie.Weights.FormalCharacter
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IntegralDetermination
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IntegralDetermination
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Invariant
 -- `Invertible (2 : K)`, which the alternating-element API asks of the coefficient ring.
 public import Mathlib.Algebra.CharP.Invertible
+public import TauCeti.Algebra.Lie.HighestWeight.Basic
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The formal character of a highest weight module against the Weyl denominator

@@ -9,6 +9,8 @@ public import TauCeti.Probability.Gibbs.Potential.APriori
 public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.LocalConvergence.Basic
 import TauCeti.Probability.Gibbs.LocalLimit
 import TauCeti.Probability.Gibbs.Potential.Quasilocal
+public import TauCeti.Probability.Gibbs.Closed
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The Gibbs correspondence has closed graph

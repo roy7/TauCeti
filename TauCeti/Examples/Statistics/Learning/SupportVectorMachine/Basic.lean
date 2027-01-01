@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Reproducing
-public import TauCeti.Analysis.PositiveDefinite.Kernel.Linear
-public import TauCeti.Analysis.PositiveDefinite.Kernel.Polynomial
+import TauCeti.Analysis.InnerProductSpace.Reproducing
+import TauCeti.Analysis.PositiveDefinite.Kernel.Linear
+import TauCeti.Analysis.PositiveDefinite.Kernel.Polynomial
 public import TauCeti.Statistics.Learning.SupportVectorMachine.Basic
 
 /-!

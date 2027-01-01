@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.SemiFredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.SemiFredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Operator
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 
 /-!
 # The linearized operator along the input-exchange family on `W^{1,2}`

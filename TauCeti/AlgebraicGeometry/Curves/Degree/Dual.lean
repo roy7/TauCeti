@@ -6,11 +6,18 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Degree
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback.Dual
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
 import TauCeti.AlgebraicGeometry.Curves.Cohomology.Disconnected.Basic
 import TauCeti.AlgebraicGeometry.Fibers.Composition
+public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import Mathlib.AlgebraicGeometry.Fiber
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Fibre degrees of dual line bundles

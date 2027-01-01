@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Homotopy
-public import TauCeti.Algebra.Homology.ModuleCat.Subobject
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
 public import Mathlib.Algebra.Homology.Homotopy
 
 /-!

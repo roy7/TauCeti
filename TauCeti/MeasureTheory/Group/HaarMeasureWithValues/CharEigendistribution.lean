@@ -7,12 +7,17 @@ module
 
 public import Mathlib.MeasureTheory.Group.Integral
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.InvariantDistribution
+import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.InvariantDistribution
 public import TauCeti.RepresentationTheory.LinearCharacter.Eigenspace
 public import TauCeti.Topology.Algebra.Group.SmoothCharacter
 import TauCeti.Topology.Algebra.Group.NoSmallSubgroups.Nonarchimedean
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 import TauCeti.Topology.LocallyConstant.Distribution.Basic
+public import TauCeti.RepresentationTheory.Smooth.CompactSupport
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Eigendistributions of a smooth character are unique up to a scalar

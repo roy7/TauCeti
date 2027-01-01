@@ -10,7 +10,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 public import Mathlib.SetTheory.Cardinal.ENat
 public import Mathlib.Topology.Algebra.Algebra.Equiv
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.AlgebraicIndependent
+import TauCeti.FieldTheory.IntermediateField.Adjoin.AlgebraicIndependent
 import Mathlib.FieldTheory.AlgebraicClosure
 import Mathlib.RingTheory.AlgebraicIndependent.AlgebraicClosure
 import Mathlib.RingTheory.Finiteness.Small

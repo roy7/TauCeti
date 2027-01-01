@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
-public import TauCeti.LinearAlgebra.Matrix.DotProduct
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FirstMinimum
+import TauCeti.LinearAlgebra.Matrix.DotProduct
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ShortBasis
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Hyperbolic
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
-public import TauCeti.Analysis.SpecialFunctions.Log.Base
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Analysis.SpecialFunctions.Log.Base
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Dual bases for framed Hermitian spaces, and dyadic profiles in the definite case

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
 public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Examples.Sphere
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The closed ball of radius `√c` as a regular domain

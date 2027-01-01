@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import TauCeti.Algebra.Ring.Periodic
@@ -22,6 +22,12 @@ import TauCeti.Analysis.Calculus.FDeriv.WithLp
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
 import TauCeti.Topology.ContinuousMap.Ascoli
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Bounded derivatives and broken-off orbits of Floer solutions on cylindrical ends

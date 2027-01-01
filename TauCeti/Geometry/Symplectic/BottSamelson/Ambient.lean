@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.BottSamelson.Image
+import TauCeti.Geometry.Symplectic.BottSamelson.Image
 public import TauCeti.Geometry.Symplectic.Coadjoint.ComplexProjectiveSpace.Hyperplane
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Prod
-public import TauCeti.Geometry.Symplectic.Manifold.Prod
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Prod
+import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Symplectic.BottSamelson.Moment
+public import TauCeti.Geometry.Symplectic.Coadjoint.ComplexProjectiveSpace
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The ambient Hamiltonian `U(3)`-space of the word `121` Bott–Samelson variety

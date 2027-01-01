@@ -8,11 +8,15 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.BilinearForm.Properties
 public import Mathlib.LinearAlgebra.SesquilinearForm.Basic
-public import TauCeti.LinearAlgebra.Complex.Finrank
-public import TauCeti.LinearAlgebra.Complex.Module
+import TauCeti.LinearAlgebra.Complex.Finrank
+import TauCeti.LinearAlgebra.Complex.Module
 public import TauCeti.LinearAlgebra.Complex.Orientation
-public import TauCeti.LinearAlgebra.Dimension.Submodule
-public import TauCeti.LinearAlgebra.TotallyReal.QuadraticForm
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import TauCeti.LinearAlgebra.TotallyReal.QuadraticForm
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Levi form of a real bilinear form on a complex vector space

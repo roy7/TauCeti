@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Yu.Elimination
-public import TauCeti.NumberTheory.Transcendental.Yu.Extrapolation
+import TauCeti.NumberTheory.Transcendental.Yu.Elimination
+import TauCeti.NumberTheory.Transcendental.Yu.Extrapolation
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import TauCeti.NumberTheory.Transcendental.Baker.Padic.Delta
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Polynomial.Tower
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Yu's analytic upper bound for the auxiliary functions

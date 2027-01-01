@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.TargetChange
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.TargetChange
 public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Analysis.Calculus.ContDiff.Slice
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Calculus.ParametricFDeriv
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The weak Cauchy–Riemann equation in coordinates depending on the real parameter

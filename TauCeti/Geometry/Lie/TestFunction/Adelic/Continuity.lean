@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.TestFunction.Adelic.Convolution
+import TauCeti.Geometry.Lie.TestFunction.Adelic.Convolution
 public import TauCeti.Geometry.Lie.TestFunction.Adelic.Involution
 public import TauCeti.Geometry.Lie.TestFunction.Adelic.Topology
-import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 import TauCeti.Geometry.Lie.TestFunction.Convolution.Continuity
 import TauCeti.Geometry.Lie.TestFunction.RightDeriv.Continuity
 

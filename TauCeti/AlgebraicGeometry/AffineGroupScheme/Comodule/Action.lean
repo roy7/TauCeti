@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Group.Affine
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.ModObj
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.ModObj
 import TauCeti.CategoryTheory.Monoidal.Mod.Faithful
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Mod
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
 
 /-!
 # Scheme actions from comodule algebras

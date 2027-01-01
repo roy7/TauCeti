@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Geometry
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Homeomorph
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Geometry
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Homeomorph
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.PL.Basic
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
-public import TauCeti.Topology.PL.FiniteInf
-public import TauCeti.Topology.PL.Inverse
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Relabel.PL
+import TauCeti.Topology.PL.FiniteInf
+import TauCeti.Topology.PL.Inverse
 import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Realization
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Equivalence
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Coordinates
 
 /-!
 # Piecewise-linear transport across a stellar subdivision

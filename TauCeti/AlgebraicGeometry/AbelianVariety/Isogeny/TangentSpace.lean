@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Image
+import TauCeti.AlgebraicGeometry.AbelianVariety.TangentSpace
+import TauCeti.AlgebraicGeometry.AbelianVariety.Image
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Dimension
+public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
 
 /-!
 # Isogenies detected by the differential at the identity

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Tensor.Product
 import TauCeti.LinearAlgebra.TensorProduct.Basis
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct
 
 /-!
 # Detecting tensor intertwiners by matrix coefficients

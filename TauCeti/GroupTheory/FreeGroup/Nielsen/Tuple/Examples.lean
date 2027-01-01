@@ -7,7 +7,10 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.GroupTheory.Perm.Fin
-public import TauCeti.GroupTheory.FreeGroup.Nielsen.Tuple
+import TauCeti.GroupTheory.FreeGroup.Nielsen.Tuple
+import TauCeti.GroupTheory.FreeGroup.Basic
+public import TauCeti.GroupTheory.GroupAction.ConjAct
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # Representations of the free group of rank two in `S₃`

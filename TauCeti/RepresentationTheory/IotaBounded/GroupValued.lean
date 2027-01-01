@@ -9,7 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
 public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
 public import TauCeti.RepresentationTheory.IotaBounded.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Charpoly
@@ -23,6 +23,8 @@ import TauCeti.Analysis.Normed.Field.ZPowers
 import TauCeti.Analysis.Polynomial.Monic.RootBound
 import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
 import TauCeti.RepresentationTheory.Intertwining.Conj
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphisms into an affine group bounded at a complex embedding

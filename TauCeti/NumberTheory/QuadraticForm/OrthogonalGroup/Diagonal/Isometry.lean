@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.AwayAdelic
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.AwayAdelic
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Away
-public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Finite
+import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Finite
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Diagonal.Full
-public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
+import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Isometric transport of rational adelic diagonals

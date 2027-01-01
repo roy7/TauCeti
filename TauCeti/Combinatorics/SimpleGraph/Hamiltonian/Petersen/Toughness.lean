@@ -14,6 +14,8 @@ import TauCeti.Combinatorics.SimpleGraph.Kneser.Petersen
 import TauCeti.Combinatorics.SimpleGraph.Spectrum.Petersen
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Finite
 import Mathlib.Tactic.NormNum
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Petersen.Basic
+import TauCeti.Combinatorics.SimpleGraph.Hamiltonian.Toughness
 
 /-!
 # The toughness of the Petersen graph

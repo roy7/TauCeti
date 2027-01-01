@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.ChevalleyRelations
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Commuting simple-root subgroups of the short-root F₄ carrier

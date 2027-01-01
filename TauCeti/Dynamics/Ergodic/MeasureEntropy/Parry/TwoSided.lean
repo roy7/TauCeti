@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Parry
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.NaturalExtension
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.NaturalExtension
 public import TauCeti.Dynamics.Ergodic.NaturalExtension.Markov
 public import TauCeti.Dynamics.SymbolicDynamics.FiniteType.TwoSided
 public import TauCeti.Dynamics.Entropy.Pressure.Equilibrium.Basic
 import TauCeti.Dynamics.Entropy.FiniteType.TwoSided
 import TauCeti.MeasureTheory.Constructions.FullShift.Shift
 import Mathlib.Dynamics.TopologicalEntropy.Semiconj
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Factor
 
 /-!
 # The two-sided Parry process

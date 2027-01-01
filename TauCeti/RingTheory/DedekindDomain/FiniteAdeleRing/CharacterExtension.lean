@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 
 /-!

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.SobolevCoefficient
 import TauCeti.Analysis.Fredholm.CompactPerturbation
 import TauCeti.Analysis.Fredholm.PairedAdjoint
@@ -13,6 +13,10 @@ import TauCeti.Analysis.Normed.Operator.Compact.Composite
 import TauCeti.LinearAlgebra.LinearMap.PairedAdjoint
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich.BesselPotential
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Laplacian and the splitting for coefficients of Sobolev class

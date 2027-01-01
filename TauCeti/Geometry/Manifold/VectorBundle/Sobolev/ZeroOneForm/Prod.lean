@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Prod
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Sobolev `(0,1)`-forms with values in a product bundle

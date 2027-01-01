@@ -14,6 +14,9 @@ import TauCeti.Analysis.Matrix.Contraction.LpNorm
 import TauCeti.Analysis.Sobolev.Wkp.Density
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
 import TauCeti.Analysis.Sobolev.Trace.OddReflection
+import TauCeti.Analysis.Sobolev.Wkp.Classical
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Density for the shifted operator

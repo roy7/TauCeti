@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
 public import TauCeti.Geometry.Manifold.SmoothGoodCover.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The homotopy operator of a smooth good cover

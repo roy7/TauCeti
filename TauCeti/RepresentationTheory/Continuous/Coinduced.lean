@@ -7,13 +7,13 @@ module
 
 public import Mathlib.RepresentationTheory.Continuous.Basic
 public import Mathlib.Topology.Algebra.Group.Quotient
-public import TauCeti.GroupTheory.Coset.Basic
+import TauCeti.GroupTheory.Coset.Basic
 public import TauCeti.RepresentationTheory.Continuous.Invariants
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 public import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.RepresentationTheory.Continuous.Intertwining
 import TauCeti.Topology.Algebra.Group.Quotient.Section
-import TauCeti.Topology.ContinuousMap.Precomp
+public import TauCeti.Topology.ContinuousMap.Precomp
 
 /-!
 # Maps into and out of coinduced representations, and invariants of coinduced representations

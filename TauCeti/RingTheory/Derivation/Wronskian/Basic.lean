@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.BigOperators.Field
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
-public import TauCeti.RingTheory.Derivation.Basic
+import TauCeti.RingTheory.Derivation.Basic
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # Wronskians and linear independence

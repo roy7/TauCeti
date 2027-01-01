@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
-public import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+import TauCeti.Geometry.Manifold.Morse.Boundary.OneDimensional
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
 public import TauCeti.Geometry.Manifold.Morse.Circle
 public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
 public import TauCeti.Geometry.Manifold.Orientation.AddCircle
@@ -16,6 +16,10 @@ import Mathlib.Topology.Homotopy.Lifting
 import TauCeti.Algebra.AddCircle
 import TauCeti.Geometry.Manifold.Morse.Boundary.AddCircle
 import TauCeti.Topology.Order.IntermediateValue
+public import TauCeti.Geometry.Manifold.Morse.Boundary.GradedIntegral
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The Morse complex of `δ cos (2 (θ - r))` on the circle

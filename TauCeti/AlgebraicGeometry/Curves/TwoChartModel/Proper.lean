@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Regular
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Separated
-public import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.UniversallyClosed
-public import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
-public import TauCeti.FieldTheory.FunctionField.Place.Map
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.Separated
+import TauCeti.AlgebraicGeometry.Curves.TwoChartModel.UniversallyClosed
+import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
+import TauCeti.FieldTheory.FunctionField.Place.Map
+import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-chart model of a function field is proper, and its points are the places

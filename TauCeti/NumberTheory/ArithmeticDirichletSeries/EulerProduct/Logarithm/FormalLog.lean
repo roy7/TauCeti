@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PowerSeries.Log.Basic
+import TauCeti.Analysis.Complex.PowerSeries.Log.Basic
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Analytic
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Eval
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Eval
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.Coeff
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # Evaluating the logarithm of a local Euler factor

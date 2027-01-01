@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Sl2.Centralizer
-public import TauCeti.Algebra.Lie.Sl2.Principal
+import TauCeti.Algebra.Lie.Sl2.Principal
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
 import TauCeti.Algebra.Lie.Submodule.Finrank
 import TauCeti.Data.Multiset.Count.LE
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Bases
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+public import TauCeti.Algebra.Lie.Weights.Borel
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The exponents of a semisimple Lie algebra

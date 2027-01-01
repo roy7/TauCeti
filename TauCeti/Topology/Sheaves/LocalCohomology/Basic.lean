@@ -10,6 +10,8 @@ public import TauCeti.Topology.Sheaves.SupportedCohomology
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Topology.Sheaves.LocallySurjective
 import TauCeti.CategoryTheory.Sites.EpiMono
+import TauCeti.Topology.Sheaves.Flasque.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Local cohomology sheaves

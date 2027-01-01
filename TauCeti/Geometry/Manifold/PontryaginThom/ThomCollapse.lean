@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Contractible
+import TauCeti.AlgebraicTopology.Singular.Contractible
 public import TauCeti.AlgebraicTopology.Singular.Fibration.FramedTube
-public import TauCeti.Topology.Compactification.OnePoint.Collapse
-public import TauCeti.Topology.Compactification.OnePoint.ZeroSection
+import TauCeti.Topology.Compactification.OnePoint.Collapse
+import TauCeti.Topology.Compactification.OnePoint.ZeroSection
 
 /-!
 # The shriek map of a framed submanifold through its Thom space

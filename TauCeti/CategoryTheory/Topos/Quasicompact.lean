@@ -12,9 +12,9 @@ public import Mathlib.CategoryTheory.Filtered.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import Mathlib.CategoryTheory.Limits.Shapes.StrictInitial
 public import Mathlib.CategoryTheory.MorphismProperty.Limits
-public import TauCeti.CategoryTheory.EffectiveEpi.Types
+import TauCeti.CategoryTheory.EffectiveEpi.Types
 import TauCeti.CategoryTheory.EffectiveEpi.Colimit
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
 import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Connected
 import Mathlib.CategoryTheory.Filtered.Connected
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono

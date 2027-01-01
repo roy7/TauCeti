@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Basic
+import TauCeti.RepresentationTheory.Induction.Basic
 public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
-public import TauCeti.RepresentationTheory.Intertwining
-public import TauCeti.RepresentationTheory.Semisimple.Restriction
+import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Semisimple.Restriction
 public import TauCeti.RepresentationTheory.Semisimplification
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+import TauCeti.RepresentationTheory.Subrepresentation.RelativeMaschke
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Semisimplicity of induced representations

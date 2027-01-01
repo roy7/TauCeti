@@ -8,9 +8,10 @@ module
 -- Proof-only: fractional ideals appear in the private rank-one helper, not in any statement.
 import Mathlib.Algebra.Ring.Hom.InjSurj
 import Mathlib.RingTheory.FractionalIdeal.Operations
-public import TauCeti.RingTheory.Length
+import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.Endomorphism
 import TauCeti.LinearAlgebra.Dual.Lemmas
+public import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-!
 # Krull–Akizuki: an integral closure that is Noetherian without separability

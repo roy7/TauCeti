@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.AdicCompletion.Filtered
+import TauCeti.RingTheory.AdicCompletion.Filtered
 
 import TauCeti.RingTheory.AdicCompletion.Finite
+public import TauCeti.RingTheory.FilteredAlgebra.ExtendedIdeal
 
 /-!
 # Extended-ideal completions under finite projective base change

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.MeasureTheory.Group.Measure
 public import TauCeti.Topology.Algebra.NonemptyCompacts
-public import TauCeti.Topology.Sets.VietorisTopology
+import TauCeti.Topology.Sets.VietorisTopology
 
 import TauCeti.MeasureTheory.Group.Measure
+public import Mathlib.Topology.Sets.VietorisTopology
 
 /-!
 # The Borel structure of the nonempty compact sets, and sets of translates hitting a closed set

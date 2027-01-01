@@ -6,10 +6,11 @@ Authors: Codex
 module
 
 public import Mathlib.FieldTheory.NormalizedTrace
-public import TauCeti.Analysis.Normed.Operator.Completion
+import TauCeti.Analysis.Normed.Operator.Completion
 public import TauCeti.Topology.Algebra.UniformRing
 public import TauCeti.FieldTheory.Trace
 import TauCeti.Analysis.Normed.Field.NormalizedTrace.Bound
+public import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # Bounded normalized traces on completions

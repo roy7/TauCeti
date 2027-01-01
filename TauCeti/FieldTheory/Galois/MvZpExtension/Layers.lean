@@ -9,6 +9,8 @@ public import TauCeti.FieldTheory.Galois.MvZpExtension
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.OpenSubgroup
 import TauCeti.FieldTheory.Galois.Quotient
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.FieldTheory.KrullTopology
 
 /-!
 # Galois groups and degrees of uniform layers

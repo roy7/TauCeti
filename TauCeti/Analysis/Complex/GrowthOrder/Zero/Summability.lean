@@ -5,9 +5,13 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.Complex.GrowthOrder.Zero.Count
-public import TauCeti.Analysis.PSeries
+import TauCeti.Analysis.Complex.GrowthOrder.Zero.Count
+import TauCeti.Analysis.PSeries
 import TauCeti.Analysis.Complex.DivisorFactorization
+public import TauCeti.Analysis.Complex.GrowthOrder
+import TauCeti.Analysis.Meromorphic.Divisor
+public import Mathlib.Analysis.Meromorphic.Divisor
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Summability over zeros of an entire function of finite order

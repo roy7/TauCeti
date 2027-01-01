@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.SimplicialComplex.EulerPoincare
 public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Basic
 import Mathlib.Data.Nat.Choose.Sum
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Euler characteristics of a simplex and its boundary

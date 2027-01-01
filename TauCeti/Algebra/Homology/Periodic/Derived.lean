@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Periodic.Acyclic
-public import TauCeti.Algebra.Homology.Periodic.QuasiIso
+import TauCeti.Algebra.Homology.Periodic.QuasiIso
 public import Mathlib.Algebra.Homology.Localization
 public import Mathlib.CategoryTheory.Localization.Triangulated
 

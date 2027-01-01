@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.FirstReturn
-public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Oscillation
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.FirstReturn
+import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Oscillation
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.RotationAngle
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SphericalPendulum.Motion
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The period lattice of the spherical pendulum

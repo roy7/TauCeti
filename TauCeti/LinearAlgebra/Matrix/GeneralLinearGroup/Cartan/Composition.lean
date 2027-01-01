@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.Exponents
-public import TauCeti.Algebra.Order.BigOperators.Majorization.Monotone
+import TauCeti.Algebra.Order.BigOperators.Majorization.Monotone
 public import TauCeti.LinearAlgebra.Matrix.Compound
 public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 import TauCeti.LinearAlgebra.Matrix.Valuation.Compound
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.RingTheory.DiscreteValuationRing.FractionRing
+public import TauCeti.Algebra.Order.BigOperators.Majorization
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Cartan exponents of a composition

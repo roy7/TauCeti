@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Continuous.Coinduced
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
+import TauCeti.RepresentationTheory.Continuous.Coinduced
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Contraction
 import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Ideal.Int
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.Graded.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CompactDiscrete
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Coboundary shifts of the coinduced resolution by chain endomorphisms

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Basic.Complex.Basic
 public import Mathlib.NumberTheory.Zsqrtd.GaussianInt
-public import TauCeti.RingTheory.RootsOfUnity.Adjacency
+import TauCeti.RingTheory.RootsOfUnity.Adjacency
 
 import Mathlib.Algebra.Algebra.Rat
 import TauCeti.RingTheory.AdicCompletion.Basic

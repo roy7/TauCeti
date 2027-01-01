@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.LSeries.DirichletContinuation
 public import Mathlib.NumberTheory.Real.GoldenRatio
-public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.OfSquarefree
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Realization
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds

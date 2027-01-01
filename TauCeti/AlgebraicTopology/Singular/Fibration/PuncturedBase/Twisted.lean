@@ -7,9 +7,10 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Fibration.LocalHomology.Twisted
 public import TauCeti.AlgebraicTopology.Singular.Fibration.PuncturedBase
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton.Twisted
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton.Twisted
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LivesOver.Relative
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
+import TauCeti.AlgebraicTopology.Singular.Twisted.Triple
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
 
 /-!
 # Local homology along a fibre over a base punctured onto a subspace, with local coefficients

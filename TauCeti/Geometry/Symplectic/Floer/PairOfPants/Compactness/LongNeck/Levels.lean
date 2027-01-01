@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Neck
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck.Tree
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Neck
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Compactness.Neck.Tree
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Chains of levels with bubble trees along the necks of the comparison family

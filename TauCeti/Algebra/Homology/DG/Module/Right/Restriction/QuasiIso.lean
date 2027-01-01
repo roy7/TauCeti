@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Localization.LocalizerMorphism
-public import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
-public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Cohomology
+import TauCeti.Algebra.Homology.DG.Module.Right.QuasiIso
+import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Cohomology
 public import TauCeti.Algebra.Homology.DG.Module.Right.Restriction.Functor
 
 /-!

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup
-public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Generation
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Subgroup
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Generation
+import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.DeterminantOne
+public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.Basic
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 
 /-!
 # All root subgroups of the type A full-weight carrier

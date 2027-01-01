@@ -7,12 +7,14 @@ module
 
 public import TauCeti.RingTheory.FractionalIdeal.Projective
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.StableEquivalent
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Ring
 import Mathlib.Algebra.Module.StablyFree.FreeOfInvertible
 import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 import TauCeti.RingTheory.PicardGroup.RankOne
 import TauCeti.RingTheory.PicardGroup.Submodule
+public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Monoidal
 
 /-!
 # Projective classes of invertible modules

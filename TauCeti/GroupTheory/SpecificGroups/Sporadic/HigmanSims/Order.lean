@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Orbits
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Orbits
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.HigmanSims.Basic
 
 /-!
 # The order of the Higman--Sims permutation model

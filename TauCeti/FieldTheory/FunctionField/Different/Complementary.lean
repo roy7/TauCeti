@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Different.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
-public import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+import TauCeti.RingTheory.DedekindDomain.Different.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.FieldTheory.FunctionField.Place.Approximation
+import Mathlib.RingTheory.Valuation.LocalSubring
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The complementary module of a place, by valuations

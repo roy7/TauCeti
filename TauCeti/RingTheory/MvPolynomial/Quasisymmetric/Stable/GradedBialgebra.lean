@@ -8,6 +8,9 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.GradedBialgebra
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Bialgebra
 import TauCeti.Algebra.Coalgebra.Convolution
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The map from a connected graded bialgebra with a character to the quasisymmetric functions

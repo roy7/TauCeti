@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Basic
 public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.PDE.Regularity.Hessian.ZeroOrderShift.Agmon
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Sobolev.Wkp.Interpolation
 import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.VanishingMeanOscillation
 import TauCeti.Analysis.Sobolev.Trace.OddReflection
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
+public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `W^{2,p}` estimate with a zero-order shift, for VMO coefficients

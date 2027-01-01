@@ -15,6 +15,8 @@ import TauCeti.RepresentationTheory.Iwahori.Basic
 import TauCeti.RepresentationTheory.Smooth.Iwahori.QuadraticRelation
 import TauCeti.RepresentationTheory.Smooth.Iwahori.SwapAverage
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Valuation
 
 /-!
 # Bijectivity of a strictly dominant `U_t` operator at pro-`p` Iwahori level

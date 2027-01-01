@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Derivative
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Derivative
 public import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.ScaledExp
@@ -13,6 +13,11 @@ import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Normal coordinates of stable manifolds and frames of unstable manifolds

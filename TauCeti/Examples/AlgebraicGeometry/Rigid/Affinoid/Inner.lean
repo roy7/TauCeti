@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Rigid.Affinoid.Inner
 public import TauCeti.RingTheory.Affinoid.Subdomain.Laurent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Inner subdomains of the closed unit disc

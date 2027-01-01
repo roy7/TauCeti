@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Algebra.Homology.Embedding.ExtendSubobject
+public import TauCeti.Algebra.Homology.SpectralObject.Abutment
+public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.SpectralObject
+public import Mathlib.Algebra.Homology.Embedding.Extend
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The critical-value filtration of a Morse complex

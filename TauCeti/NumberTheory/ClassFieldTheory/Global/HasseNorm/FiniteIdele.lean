@@ -13,6 +13,8 @@ import TauCeti.NumberTheory.ClassFieldTheory.Global.HasseNorm.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Global.Ideles.Hilbert90
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Galois
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.LocalNorm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Cyclic Hasse norm and Hilbert 90 for finite ideles

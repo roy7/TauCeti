@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Component.BaseChange.Rationalization
+import TauCeti.LinearAlgebra.RootSystem.Component.BaseChange.Rationalization
 import TauCeti.LinearAlgebra.Matrix.Dual.Basic
 import TauCeti.LinearAlgebra.RootSystem.PairingInvariance
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+public import TauCeti.LinearAlgebra.RootSystem.Component.Basic
 
 /-!
 # Rational components of A₁ × A₁

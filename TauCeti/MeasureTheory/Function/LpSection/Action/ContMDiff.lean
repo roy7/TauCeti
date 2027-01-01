@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.IsometricAction
 public import TauCeti.MeasureTheory.Function.LpSection.Action
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 
 /-!
 # Strong continuity of the `Lᵖ`-section representation of a smooth action

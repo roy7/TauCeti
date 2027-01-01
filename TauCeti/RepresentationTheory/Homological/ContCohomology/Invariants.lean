@@ -8,8 +8,11 @@ module
 public import TauCeti.RepresentationTheory.Continuous.Invariants
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.FiniteQuotient.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.SmoothDiscrete.Basic
-public import TauCeti.Topology.Algebra.GroupAction.FixedPoints
+import TauCeti.Topology.Algebra.GroupAction.FixedPoints
 import TauCeti.RepresentationTheory.Continuous.TopRep.Discrete
+public import TauCeti.GroupTheory.GroupAction.FixedPoints
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Invariant coefficients for continuous cohomology

@@ -10,6 +10,19 @@ public import TauCeti.RingTheory.Flat.Balanced.UpperTriangular
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Module.Projective.Rat
 import TauCeti.RingTheory.Flat.NonZeroDivisors
+import TauCeti.LinearAlgebra.Matrix.UpperTriangular.Quotient
+import TauCeti.LinearAlgebra.Matrix.UpperTriangular.OffDiagonalIdeal
+import TauCeti.RingTheory.Flat.Balanced.Closure
+import TauCeti.RingTheory.Flat.Balanced.SingleObj
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Preadditive.Mono
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Unit
+import TauCeti.Algebra.Module.GradedModule.Quotient
+import TauCeti.Data.List.ProdOfFn
+import TauCeti.LinearAlgebra.TensorProduct.Decomposition
+import TauCeti.LinearAlgebra.Submodule.Independent
 
 /-!
 # Flat and non-flat modules over `ℤ` and over upper triangular matrices

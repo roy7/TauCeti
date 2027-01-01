@@ -11,9 +11,10 @@ public import Mathlib.FieldTheory.SeparableClosure
 public import Mathlib.RingTheory.RingHom.PurelyInseparable
 public import TauCeti.AlgebraicGeometry.Fibers
 public import TauCeti.AlgebraicGeometry.Fibers.FieldTower
-public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 import TauCeti.AlgebraicGeometry.Frobenius.Basic
 import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.CharP
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # The small étale site and purely inseparable field extensions

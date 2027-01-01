@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
+import TauCeti.Algebra.Homology.AInfinity.Bimodule.Taylor
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Concat
+public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Basic
+import TauCeti.Algebra.BigOperators.Finset.Range
 
 /-!
 # An `A∞` algebra as a bimodule over itself

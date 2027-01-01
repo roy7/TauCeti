@@ -7,6 +7,7 @@ module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.AlgEquiv
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ComplexConjugation
+import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # Embeddings over a real place with a prescribed complex conjugation

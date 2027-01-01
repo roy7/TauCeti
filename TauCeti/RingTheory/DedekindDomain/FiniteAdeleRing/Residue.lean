@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 /-!
 # Reduction of an integral finite idele

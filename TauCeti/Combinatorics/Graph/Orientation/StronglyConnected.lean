@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Connectivity.Bridge.OfSimpleGraph
 public import TauCeti.Combinatorics.Graph.Connectivity.EdgeConnectivity
-public import TauCeti.Combinatorics.Graph.Orientation.OfSimpleGraph
-public import TauCeti.Combinatorics.Graph.Orientation.Walk
+import TauCeti.Combinatorics.Graph.Orientation.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Orientation.Walk
 public import TauCeti.Combinatorics.Network.DirectedCycle
+public import TauCeti.Combinatorics.Graph.Orientation.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Strong orientations and edge connectivity

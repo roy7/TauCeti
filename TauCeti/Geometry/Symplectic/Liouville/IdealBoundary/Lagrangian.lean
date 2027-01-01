@@ -11,6 +11,9 @@ public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Contact.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Cylindrical
 import TauCeti.Geometry.Manifold.MFDeriv.OfCompLeft
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The boundary at infinity of a cylindrical Lagrangian is Legendrian

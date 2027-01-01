@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.Algebra.Group.End
 import TauCeti.GroupTheory.SemidirectProduct.TwistedRoot
+import TauCeti.GroupTheory.SemidirectProduct
 
 /-!
 # Shintani twisted norms in general linear groups

@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 public import TauCeti.CategoryTheory.Monoidal.TensorZeroDivisor.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Tensor products of linear maps over a field

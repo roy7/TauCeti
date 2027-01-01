@@ -7,11 +7,14 @@ module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.KatzMazurQuotient.Basic
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Sections
-public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.FreeLocus
+import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.FreeLocus
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.SurjectiveDescent
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.SourceDescent
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.SourceDescent
 import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quotients of moduli problems by free actions of finite groups

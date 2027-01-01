@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
 public import TauCeti.RepresentationTheory.Continuous.MatrixCoefficient.Basic
 public import TauCeti.RepresentationTheory.Tensor.External
+public import Mathlib.Analysis.InnerProductSpace.TensorProduct
 
 /-!
 # The tensor product of continuous representations

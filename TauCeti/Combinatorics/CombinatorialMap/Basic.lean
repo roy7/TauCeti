@@ -11,6 +11,8 @@ public import TauCeti.Combinatorics.PermutationTriple.Basic
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Combinatorial maps and their cells

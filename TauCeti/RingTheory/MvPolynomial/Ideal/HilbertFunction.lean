@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Order.Filter.AtTopBot.Defs
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.RingTheory.MvPolynomial.MultiWeightFiltration
-public import TauCeti.RingTheory.Regular.RegularSequence
+import TauCeti.RingTheory.Regular.RegularSequence
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.Algebra.Polynomial.Roots
@@ -21,6 +21,9 @@ import TauCeti.LinearAlgebra.Dimension.Intersection
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.HilbertFunction
 import TauCeti.RingTheory.Regular.Finrank
 import TauCeti.Topology.Algebra.Order.Polynomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Multidegree Hilbert functions and Philippon's upper bound

@@ -8,6 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Basis.Prod
 public import TauCeti.LinearAlgebra.TotallyReal.Basic
 import TauCeti.Data.Fin.Sum
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Logic.Equiv.PartialEquiv
+public import Mathlib.Tactic.Continuity
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Doubled frames for totally real subspaces

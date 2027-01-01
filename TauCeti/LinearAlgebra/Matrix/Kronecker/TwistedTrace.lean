@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.CyclicTrace
+import TauCeti.LinearAlgebra.Matrix.Kronecker.CyclicTrace
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 
 /-!
 # Twisted traces of Kronecker products of iterates

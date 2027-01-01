@@ -8,12 +8,16 @@ module
 public import TauCeti.Geometry.Symplectic.Complex.Module.Hom
 public import TauCeti.Geometry.Symplectic.Prod.Basic
 public import TauCeti.LinearAlgebra.Determinant.Augmentation
-public import TauCeti.LinearAlgebra.Determinant.Complex.Complement
-public import TauCeti.LinearAlgebra.Determinant.Complex.Prod
+import TauCeti.LinearAlgebra.Determinant.Complex.Complement
+import TauCeti.LinearAlgebra.Determinant.Complex.Prod
 public import TauCeti.LinearAlgebra.Determinant.Sign
-import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+public import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.Geometry.Symplectic.Finrank
+public import TauCeti.LinearAlgebra.Determinant.Complement
+public import TauCeti.LinearAlgebra.Determinant.Complex.LinearMap
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex orientations of real maps intertwining almost complex structures

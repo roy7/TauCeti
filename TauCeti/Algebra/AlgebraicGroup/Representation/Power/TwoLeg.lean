@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Power.Excursion.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
+import TauCeti.CategoryTheory.Monoidal.Rigid.Braided
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 public import TauCeti.LinearAlgebra.Trace.Projective
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Projective.Trace
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 
 /-!
 # Excursion operators of a pair of representations

@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Group.Subgroup.Pointwise
-public import TauCeti.RepresentationTheory.Unipotent.Solvable
+import TauCeti.RepresentationTheory.Unipotent.Solvable
 import TauCeti.RepresentationTheory.Unipotent.Quotient
 import Mathlib.RepresentationTheory.Invariants
 import Mathlib.RingTheory.Nilpotent.Lemmas
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
+public import TauCeti.LinearAlgebra.Matrix.Triangular
+public import Mathlib.RepresentationTheory.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Joins of normal unipotent linear groups

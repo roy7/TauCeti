@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
 public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 
 /-!
 # The strong exchange condition and the identity criterion for inversion sets

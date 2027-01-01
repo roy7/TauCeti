@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Fredholm
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 import TauCeti.Analysis.Sobolev.Cylinder.ExponentIndependence
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.TrajectoryIndex
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.W1pFredholm
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Floer operator does not depend on the Sobolev exponent

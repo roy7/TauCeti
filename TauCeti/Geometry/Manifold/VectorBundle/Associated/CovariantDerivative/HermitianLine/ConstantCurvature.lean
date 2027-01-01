@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine.Unitary
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine.Unitary
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.HermitianLine
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection
+public import TauCeti.Topology.VectorBundle.Associated.Circle.Character
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The value of a constant central curvature is fixed by the degree

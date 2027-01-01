@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Clique
-public import TauCeti.Combinatorics.SimpleGraph.Maps
+import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Cliques: vertices lying in them, enumerated cliques and edges

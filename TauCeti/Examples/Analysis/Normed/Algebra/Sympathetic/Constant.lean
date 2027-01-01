@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
 public import TauCeti.Analysis.Normed.Algebra.Sympathetic.Constant
 public import TauCeti.CategoryTheory.Preadditive.Projective.FunctorCategory
+public import Mathlib.NumberTheory.Padics.PadicNumbers
 
 /-!
 # The constant sympathetic Vector Space `ℚ_p` is projective

@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.Endpoint
+import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.Endpoint
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import TauCeti.MeasureTheory.OptimalTransport.ContinuityEquation.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+import TauCeti.Analysis.Convolution.Basic
+public import Mathlib.MeasureTheory.Measure.FiniteMeasure
 
 /-!
 # Hamilton–Jacobi subsolutions along the continuity equation

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Finite
-public import TauCeti.AlgebraicGeometry.Curves.StableMaps.DualGraph.Iso
+import TauCeti.AlgebraicGeometry.Curves.DualGraph.Finite
+import TauCeti.AlgebraicGeometry.Curves.StableMaps.DualGraph.Iso
+public import TauCeti.AlgebraicGeometry.Curves.StableMaps.DualGraph.Basic
+public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Iso
 
 /-!
 # Finitely many combinatorial types of stable maps

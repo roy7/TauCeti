@@ -7,7 +7,13 @@ module
 
 import Mathlib.RingTheory.MvPolynomial.Basic
 import Mathlib.Tactic.Linarith
-public import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import TauCeti.KnotTheory.Grid.Differential.Square.Zero
+import TauCeti.KnotTheory.Grid.Differential.Square.DoubleTransposition
+public import TauCeti.KnotTheory.Grid.Differential.Square.Count
+public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
+import TauCeti.KnotTheory.Grid.Grading.MarkingCount
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The `X`-marking homotopy on the unblocked grid complex

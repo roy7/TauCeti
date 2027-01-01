@@ -23,6 +23,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Bilinear
 import TauCeti.Geometry.Manifold.VectorField.Constant
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 
 /-!
 # Local solutions of the conformal flattening equation

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
 public import TauCeti.Analysis.Normed.Lp.Indicator
 public import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.Topology.MetricSpace.Equicontinuity
+public import Mathlib.Algebra.Module.LinearMap.FiniteRange
 
 /-!
 # Coordinate projections in a Hilbert basis

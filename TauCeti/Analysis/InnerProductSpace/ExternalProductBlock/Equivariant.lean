@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ExternalProductBlock.Basic
-public import TauCeti.Analysis.Normed.Lp.ProdLp
+import TauCeti.Analysis.Normed.Lp.ProdLp
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct
-public import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
+import TauCeti.RepresentationTheory.Continuous.Unitary.Basic
 public import TauCeti.RepresentationTheory.Continuous.WithLpProd
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 

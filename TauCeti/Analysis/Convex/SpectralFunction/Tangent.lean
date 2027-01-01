@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.Function
-public import TauCeti.Analysis.Matrix.Eigenvalues.SpectralFunction.Basic
+import TauCeti.Analysis.Matrix.Eigenvalues.SpectralFunction.Basic
 import TauCeti.Analysis.Convex.Strong
 import TauCeti.Analysis.Convex.Symmetric
 import TauCeti.Analysis.InnerProductSpace.SchurHorn
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+public import Mathlib.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The tangent inequality for concave spectral functions

@@ -7,8 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Character
-public import TauCeti.RepresentationTheory.Induction.LinearCharacter
-public import TauCeti.RepresentationTheory.Induction.Mackey.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.LinearCharacter
+import TauCeti.RepresentationTheory.Induction.Mackey.LinearCharacter
+public import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
 
 /-!
 # Inducing a linear character from a quaternion rotation subgroup

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.ConnectedComponents
+import TauCeti.NumericalAnalysis.FiniteElement.Neighbor
+import TauCeti.Analysis.Sobolev.LipschitzDomain.ConnectedComponents
 import TauCeti.Topology.Frontier
+public import TauCeti.NumericalAnalysis.FiniteElement.Mesh
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+public import TauCeti.Topology.ClusterSet
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Facet chains and connected stars of a simplicial mesh

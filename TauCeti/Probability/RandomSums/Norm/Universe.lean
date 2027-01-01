@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Basic
-public import TauCeti.Probability.RandomSums.Norm.Map
+import TauCeti.Probability.RandomSums.Norm.Map
+public import TauCeti.Probability.RandomSums.Norm
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Universe transport for real and complex random norms

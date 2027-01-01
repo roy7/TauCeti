@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Topology.Algebra.Module.Alternating.Topology
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 import TauCeti.LinearAlgebra.Determinant.LinearIndependent
 
 /-!

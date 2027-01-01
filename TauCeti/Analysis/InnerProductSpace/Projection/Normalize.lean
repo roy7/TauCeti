@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Normalize
-public import TauCeti.Analysis.InnerProductSpace.Projection.Trace
+import TauCeti.Analysis.InnerProductSpace.Projection.Trace
 import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Analysis.Calculus.FDeriv.Smul
 import Mathlib.Analysis.Calculus.Deriv.Inv
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # Divergence of the normalized orthogonal projection

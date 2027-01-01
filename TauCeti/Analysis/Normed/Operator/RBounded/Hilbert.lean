@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.RBounded.Basic
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Kwapien
+import TauCeti.Analysis.Normed.Module.TypeCotype.Kwapien
 import TauCeti.Analysis.Normed.Operator.RBounded.GaussianBall
+import TauCeti.Analysis.Normed.Operator.RBounded.TypeCotype
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hilbert spaces and R-bounds of the operator ball

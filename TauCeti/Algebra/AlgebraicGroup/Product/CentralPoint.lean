@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
-public import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.Product
 import TauCeti.Algebra.AlgebraicGroup.Product.Homomorphism
+public import TauCeti.Algebra.Bialgebra.Tensor.Product
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Central points of a product of affine groups

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Comp
+import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Comp
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Map
+import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback.Unit
 
 /-!
 # Pullback of étale cohomology along a morphism over a fixed base

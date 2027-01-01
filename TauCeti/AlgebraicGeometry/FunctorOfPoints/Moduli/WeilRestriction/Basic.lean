@@ -10,8 +10,9 @@ public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.CategoryTheory.Yoneda
 public import TauCeti.Algebra.Category.CommAlgCat.BaseChange
 public import TauCeti.Algebra.DualNumber.TensorProduct
-public import TauCeti.Algebra.MvPolynomial.Lift
+import TauCeti.Algebra.MvPolynomial.Lift
 public import TauCeti.RingTheory.WeilRestriction.Functor
+public import TauCeti.Algebra.DualNumber.Basic
 
 /-!
 # Weil restriction of presheaves on algebraic affine sites

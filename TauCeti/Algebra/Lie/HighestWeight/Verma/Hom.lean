@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Lie.HighestWeight.Verma
 -- Non-public: `U(n⁻)` is a domain, which is used only in the proof of injectivity.
 import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Domain
 import TauCeti.Algebra.Lie.UniversalEnveloping.Subalgebra
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homomorphisms between Verma modules

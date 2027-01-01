@@ -13,6 +13,7 @@ public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.SignTwist
 import TauCeti.Algebra.CharP.Two
 import TauCeti.Algebra.Ring.Int.Units
 import TauCeti.Algebra.Ring.Int.Units.MonoidHom
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
 
 /-!
 # Signed modules over the quantized enveloping algebra

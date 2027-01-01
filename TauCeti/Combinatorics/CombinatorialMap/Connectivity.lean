@@ -14,6 +14,8 @@ import TauCeti.Combinatorics.SimpleGraph.Connectivity.Connected
 import TauCeti.GroupTheory.GroupAction.Closure
 import TauCeti.GroupTheory.GroupAction.Orbit.Basic
 import TauCeti.GroupTheory.Perm.SwapFactors
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Connectedness and bridges of a combinatorial map

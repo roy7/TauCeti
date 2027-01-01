@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Operator.ComplexSmulI
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.AlongMap
 import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.Pullback
 import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Limit
+import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 
 /-!
 # The linearized Floer operator along a holomorphic end chart

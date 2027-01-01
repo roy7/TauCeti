@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.PrimeDecomposition
-public import TauCeti.NumberTheory.HeckeRing.Multiplication
+import TauCeti.NumberTheory.HeckeRing.Multiplication
 import TauCeti.LinearAlgebra.Matrix.ChainConjugate
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Equivalence
+import TauCeti.NumberTheory.HeckeRing.Multiplicity.Support
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The leading coefficient of a product of diagonal double cosets

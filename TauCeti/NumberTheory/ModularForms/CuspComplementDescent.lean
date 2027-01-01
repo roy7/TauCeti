@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
-public import TauCeti.NumberTheory.ModularForms.CuspFormSubmodule
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.CuspFormSubmodule
 public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 import Mathlib.NumberTheory.ModularForms.NormTrace
+public import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # Descending complements of the cusp forms from `Γ(N)`

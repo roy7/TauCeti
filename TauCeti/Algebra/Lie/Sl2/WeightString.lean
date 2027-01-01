@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.Semisimple.Defs
 public import TauCeti.Algebra.Lie.Sl2.Basic
-public import TauCeti.LinearAlgebra.End.LocallyNilpotent
+import TauCeti.LinearAlgebra.End.LocallyNilpotent
 import Mathlib.Data.Nat.Factorial.BigOperators
 
 /-!

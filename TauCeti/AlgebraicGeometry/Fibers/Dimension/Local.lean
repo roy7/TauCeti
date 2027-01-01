@@ -9,6 +9,8 @@ public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
 import TauCeti.AlgebraicGeometry.Fibers.Composition
 import TauCeti.AlgebraicGeometry.Scheme.LocalDimension
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+public import TauCeti.Topology.KrullDimension.Local
 
 /-!
 # Local dimension of a fibre

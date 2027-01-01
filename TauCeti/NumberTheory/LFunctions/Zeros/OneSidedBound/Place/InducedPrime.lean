@@ -7,13 +7,15 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Host
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.OfInt
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 public import TauCeti.NumberTheory.NumberField.CMField.FinitePlace
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
-public import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
+import TauCeti.RingTheory.DedekindDomain.HeightOneSpectrumAction
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.FrobeniusOrbit
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.SignedFrobenius
 import TauCeti.RingTheory.Frobenius
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Induced primes of cyclotomic place labels

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame.Chart.Coefficient
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.UnitaryFrame.Orbit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame.Chart.Coefficient
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.UnitaryFrame.Orbit
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Frame
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Frame.Chart
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Unitary exponential charts along a pair of pants with bounded coefficients

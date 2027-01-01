@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.Stable.Triangulation
+import TauCeti.CategoryTheory.Exact.Stable.Presentation
 
 /-!
 # Rotation of triangles in a Frobenius stable category

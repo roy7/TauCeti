@@ -5,9 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.IntegralReparametrization
+import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature.IntegralReparametrization
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Topology.Order.IntermediateValue
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.OrientedNormal
+public import TauCeti.Geometry.Manifold.Riemannian.Curve.GeodesicCurvature
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Cancellation of signed geodesic curvature on a shared chart edge

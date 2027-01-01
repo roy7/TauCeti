@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Jon Crall, Claude Opus 5
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Analysis.Semigroups.Group.ComplexLinear
+import TauCeti.Analysis.Semigroups.Group.ComplexLinear
 public import TauCeti.Analysis.Semigroups.Group.InverseSemigroups
 -- Non-public: differentiation of the inner product turns preservation by the group into
 -- skew-symmetry of the generator.
@@ -14,6 +14,11 @@ import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Semigroups.Dissipative.Basic
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+public import TauCeti.Analysis.Semigroups.Group.Generator
+public import TauCeti.Analysis.Semigroups.Generator.ComplexLinear
+import TauCeti.Analysis.Semigroups.Generator.OrbitDerivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unitary strongly continuous groups

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
-public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Quotient
+import TauCeti.Analysis.Complex.Fuchsian.Cusp.Quotient
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # The q-coordinate chart at a cusp of the compactified quotient

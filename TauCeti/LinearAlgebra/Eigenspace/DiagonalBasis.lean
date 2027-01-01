@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import Mathlib.LinearAlgebra.Basis.Basic
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.LinearAlgebra.Basis.Basic
-public import TauCeti.LinearAlgebra.Basis.Diagonal
+import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.LinearAlgebra.Basis.Diagonal
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import TauCeti.LinearAlgebra.End.Aeval

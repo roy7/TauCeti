@@ -17,6 +17,7 @@ import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Normed.Operator.Basic
 import TauCeti.Topology.Instances.Real.TSupport
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
 
 /-!
 # The linearized Floer operator under holomorphic changes of domain coordinates

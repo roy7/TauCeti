@@ -7,11 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Neg
-public import TauCeti.RingTheory.Kaehler.BaseChange
+import TauCeti.RingTheory.Kaehler.BaseChange
 public import TauCeti.RingTheory.Kaehler.MapSemilinear
 import TauCeti.FieldTheory.IntermediateField.FieldRange
 import TauCeti.LinearAlgebra.Dimension.FinrankOne
 import Mathlib.RingTheory.Unramified.Field
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
 
 /-!
 # The pullback of differentials along an isogeny, and separability

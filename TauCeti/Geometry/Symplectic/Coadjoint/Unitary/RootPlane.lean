@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.Height
-public import TauCeti.Algebra.Lie.Unitary.Killing
+import TauCeti.Algebra.Lie.Unitary.Killing
 public import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
 public import TauCeti.GroupTheory.Perm.Parabolic
 import TauCeti.Data.Finset.Inversions
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Algebra.Lie.CartanInvolution.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The root-plane decomposition of `𝔲(n)` and the Morse indices of heights

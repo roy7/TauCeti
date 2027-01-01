@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.DirectSum.Decomposition
 public import Mathlib.RepresentationTheory.Basic
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Internal
-public import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Shear
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Internal
+import TauCeti.Algebra.Coalgebra.Comodule.TensorProduct.Shear
 
 /-!
 # The braiding of a graded module past a representation

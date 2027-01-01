@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.TangentCone.Preimage
 import TauCeti.Geometry.Manifold.TangentCone.Prod
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Tree slices are manifolds away from length zero

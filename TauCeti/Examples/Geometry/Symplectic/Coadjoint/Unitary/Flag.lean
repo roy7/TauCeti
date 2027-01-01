@@ -6,6 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.Flag
+import TauCeti.Geometry.Symplectic.Coadjoint.Unitary
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: the regular coadjoint orbit of `U(3)` through `diag(1, 0, -1)`

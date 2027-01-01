@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.ContinuationQuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.ContinuationQuasiIso
 public import TauCeti.Geometry.Manifold.Morse.DG.Cochain
-public import TauCeti.Geometry.Manifold.Morse.DG.DirectMap
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Identity
+import TauCeti.Geometry.Manifold.Morse.DG.DirectMap
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Identity
 import TauCeti.Algebra.HopfAlgebra.Antipode
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse continuation maps, direct maps and cochain pullbacks along the identity

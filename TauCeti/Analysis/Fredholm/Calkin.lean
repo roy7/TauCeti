@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.CompactPerturbation
+import TauCeti.Analysis.Fredholm.CompactPerturbation
 public import TauCeti.Analysis.Normed.Operator.Compact.Calkin
+import TauCeti.Analysis.Fredholm.ContinuousFamily
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # Fredholm operators are the units of the Calkin algebra

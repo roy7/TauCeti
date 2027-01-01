@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.MinimalResolution
 public import TauCeti.Algebra.Category.GradedModuleCat.Ext.Finite
 public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Poincare.PowerSeries
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Simple
+import TauCeti.Algebra.Category.GradedModuleCat.LinearResolution.Basic
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Homology.Ext.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Unbounded Ext Poincaré series detect linear resolutions

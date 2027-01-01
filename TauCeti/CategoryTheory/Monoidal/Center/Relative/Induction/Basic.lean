@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Center.Induction.Basic
-public import TauCeti.CategoryTheory.Monoidal.Center.Relative.OfHom
+import TauCeti.CategoryTheory.Monoidal.Center.Relative.OfHom
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Preadditive
 
 /-!

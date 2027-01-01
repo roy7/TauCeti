@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Dynamics.BirkhoffSum.BowenProperty
 public import TauCeti.Dynamics.Entropy.Pressure
-public import TauCeti.Dynamics.SymbolicDynamics.Shift
+import TauCeti.Dynamics.SymbolicDynamics.Shift
 public import Mathlib.Topology.ContinuousMap.Defs
 public import Mathlib.Topology.MetricSpace.PiNat
 import TauCeti.Dynamics.Entropy.Pressure.Specification
 import TauCeti.Dynamics.SymbolicDynamics.Expansive
 import TauCeti.Examples.Dynamics.Specification.FullShift
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
 
 /-!
 # Uniform bounds for pressure sums on the one-sided full shift

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.MvPolynomial.Eval
 public import TauCeti.RingTheory.Grassmannian.Chart.Basic
+import TauCeti.LinearAlgebra.Basis.Basic
 
 /-!
 # Polynomial coordinates on the charts of the Grassmannian

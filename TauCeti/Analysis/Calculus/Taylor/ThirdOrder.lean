@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
+import TauCeti.Analysis.Calculus.Taylor.LipschitzDeriv
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Tactic.IntervalCases
 import TauCeti.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Third-order Taylor residuals of curves with a Lipschitz third derivative

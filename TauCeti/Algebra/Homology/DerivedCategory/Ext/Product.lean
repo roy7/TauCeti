@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
-public import TauCeti.Algebra.Homology.DerivedCategory.Product
+import TauCeti.Algebra.Homology.DerivedCategory.Product
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # `Ext` commutes with products in the second variable

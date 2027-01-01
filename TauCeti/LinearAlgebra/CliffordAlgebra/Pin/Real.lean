@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Range
+import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Range
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.FullCover
 public import Mathlib.Basic.Real.Basic
 import Mathlib.FieldTheory.IsRealClosed.Real
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
 import TauCeti.FieldTheory.SquareClassGroup.Real
 import TauCeti.Algebra.Order.Ring.Square
+import TauCeti.LinearAlgebra.QuadraticForm.CartanDieudonne.Basic
 
 /-!
 # The orthogonal image of the real Pin group

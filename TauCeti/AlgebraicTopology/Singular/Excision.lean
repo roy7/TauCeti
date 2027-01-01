@@ -7,10 +7,19 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Excision
 public import TauCeti.AlgebraicTopology.Singular.Subdivision.Small.Relative
-public import TauCeti.AlgebraicTopology.Singular.Triple
-public import TauCeti.Topology.Category.TopPair
+import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.Topology.Category.TopPair
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Topology.Closure
+public import TauCeti.Topology.Category.TopTriple
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Excision for relative singular homology

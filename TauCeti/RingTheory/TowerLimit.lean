@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Ring.Subring.Basic
-public import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RingTheory.Jacobson.Basic
 import TauCeti.RingTheory.LocalRing.RingHom.Basic
+public import Mathlib.RingTheory.Jacobson.Radical
 
 /-!
 # Limits of towers of rings

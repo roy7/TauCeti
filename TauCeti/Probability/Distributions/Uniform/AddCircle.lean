@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Uniform.Basic
-public import TauCeti.MeasureTheory.Measure.AddCircle
+import TauCeti.MeasureTheory.Measure.AddCircle
+public import Mathlib.Analysis.Fourier.AddCircle
 
 /-!
 # Uniform interval laws and Haar-uniform angles

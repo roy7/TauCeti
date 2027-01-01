@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.MeasureTheory.Rectifiable.Tangent.Plane.Field
-public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialCoarea
+import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialCoarea
 import TauCeti.Analysis.Calculus.FDeriv.Antilipschitz
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
 import TauCeti.Geometry.MeasureTheory.Rectifiable.Rademacher
 import TauCeti.MeasureTheory.Function.Coarea.Eilenberg
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Coarea.Basic
+public import TauCeti.Geometry.MeasureTheory.Rectifiable.TangentialFDeriv
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Tangent planes of the fibres of a map on a rectifiable set

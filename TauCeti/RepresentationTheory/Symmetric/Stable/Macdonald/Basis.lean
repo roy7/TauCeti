@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Symmetric.Stable.Macdonald.SelfAdjoint
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Eigenpolynomial
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Stable
+import TauCeti.RepresentationTheory.Symmetric.Stable.Macdonald.SelfAdjoint
+import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Eigenpolynomial
+import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.Stable
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import TauCeti.LinearAlgebra.Matrix.Triangular
 import TauCeti.LinearAlgebra.Matrix.Triangular.Eigenvector
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.MacdonaldDifference.StableOperator
+public import TauCeti.RepresentationTheory.Symmetric.Stable.WeightedHallInner
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Macdonald symmetric functions `P_λ(q, t)`

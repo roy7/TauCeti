@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Orientation.ShortExact
+import TauCeti.LinearAlgebra.Orientation.ShortExact
 public import TauCeti.LinearAlgebra.Orientation.Transverse
 public import TauCeti.LinearAlgebra.Prod.FiberProduct
 import TauCeti.LinearAlgebra.Exact
 import TauCeti.LinearAlgebra.Prod
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Orientations of transverse fibre products of vector spaces

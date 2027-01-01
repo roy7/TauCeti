@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.Immersion
-public import TauCeti.Geometry.Manifold.Riemannian.Cone.MeanCurvature
+import TauCeti.Geometry.Manifold.Riemannian.Cone.Immersion
+import TauCeti.Geometry.Manifold.Riemannian.Cone.MeanCurvature
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Minimal
+public import TauCeti.Geometry.Manifold.Riemannian.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Minimality of a spherical cone

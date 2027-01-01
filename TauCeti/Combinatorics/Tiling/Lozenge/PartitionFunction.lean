@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Tiling.Lozenge.Tiling
 public import Mathlib.Algebra.BigOperators.Finprod
-public import TauCeti.Data.Set.BoolIndicator
+import TauCeti.Data.Set.BoolIndicator
 public import TauCeti.MeasureTheory.Measure.Dirac
 
 /-!

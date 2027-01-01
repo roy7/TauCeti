@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
+import TauCeti.AlgebraicTopology.Singular.Twisted.Small.QuasiIso
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
+import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Excisive families and couples with local coefficients

@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Measure.Tilted
 public import Mathlib.Probability.CDF
 public import Mathlib.Probability.Martingale.Basic
 public import TauCeti.Probability.BrownianMotion.Filtered
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 import Mathlib.Probability.ConditionalExpectation
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 import Mathlib.Probability.Moments.Basic

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Basic
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.ActingGroup
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Basic
+import TauCeti.Topology.Covering.Quotient
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # A regular covering is a quotient covering map for its deck group

@@ -11,6 +11,8 @@ import TauCeti.LinearAlgebra.Matrix.PosSemidef.LDL
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # A worked LipSDP certificate for a two-neuron ReLU network

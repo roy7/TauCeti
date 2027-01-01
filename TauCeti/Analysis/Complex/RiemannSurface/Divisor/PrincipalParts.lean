@@ -7,9 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
 public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Germ
-public import TauCeti.Analysis.Meromorphic.OrderFiltration
+import TauCeti.Analysis.Meromorphic.OrderFiltration
 public import Mathlib.LinearAlgebra.DFinsupp
-import TauCeti.Data.DFinsupp.Basic
+public import TauCeti.Data.DFinsupp.Basic
 
 /-!
 # Mittag-Leffler principal parts relative to a divisor

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
-public import TauCeti.Analysis.BoundedVariation.IntervalIntegral
+import TauCeti.Analysis.BoundedVariation.IntervalIntegral
 public import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Convergents
 import TauCeti.Algebra.BigOperators.ModEq
 import TauCeti.Data.Int.DivMod
 import TauCeti.Topology.EMetricSpace.BoundedVariation
+import TauCeti.NumberTheory.DiophantineApproximation.ContinuedFractions.Basic
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 /-!
 # The Denjoy–Koksma inequality

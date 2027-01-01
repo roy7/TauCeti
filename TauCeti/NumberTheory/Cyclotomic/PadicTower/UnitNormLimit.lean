@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Cyclotomic.PadicTower.RelativeNorm
-public import TauCeti.Topology.Algebra.Group.Tower
+import TauCeti.Topology.Algebra.Group.Tower
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import Mathlib.Topology.Algebra.Group.Units
+import TauCeti.NumberTheory.Cyclotomic.PadicTower.Norm
+public import TauCeti.Algebra.Group.Tower
+import Mathlib.GroupTheory.Nilpotent
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Topology.Separation.Connected
 
 /-!
 # Norm-compatible units of the local cyclotomic tower

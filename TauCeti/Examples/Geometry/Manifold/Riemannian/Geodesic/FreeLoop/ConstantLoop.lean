@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.FlatTorus.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FreeLoop.Approximation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Segment.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Examples: approximating a constant loop of the flat circle by broken geodesics

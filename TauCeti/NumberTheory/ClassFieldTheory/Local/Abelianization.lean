@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Coordinates
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Coordinates
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
 public import TauCeti.RingTheory.RootsOfUnity.PPower
 import TauCeti.GroupTheory.Torsion.Basic
@@ -15,6 +15,12 @@ import TauCeti.NumberTheory.LocalField.UnitFiltration.Structure
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
+public import TauCeti.NumberTheory.LocalField.Henselian
+public import Mathlib.FieldTheory.AbsoluteGaloisGroup
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The structure of the abelianized absolute Galois group of a `p`-adic field

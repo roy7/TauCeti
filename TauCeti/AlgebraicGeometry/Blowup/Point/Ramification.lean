@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RegularLocalRing.Defs
-public import TauCeti.AlgebraicGeometry.Blowup.Ramification
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.Blowup.Ramification
+import TauCeti.AlgebraicGeometry.IdealSheaf.Stalk
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 
 import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
@@ -16,6 +16,11 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal.Regular
 import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
 import TauCeti.RingTheory.KrullDimension.Basic
 import TauCeti.RingTheory.RegularLocalRing.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Ramification
+public import TauCeti.AlgebraicGeometry.Blowup.IdealSheaf
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The Jacobian ideal of a point blowup

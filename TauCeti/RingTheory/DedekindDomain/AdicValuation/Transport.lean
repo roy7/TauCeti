@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Ring.Aut
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 public import Mathlib.RingTheory.Localization.FractionRing
 public import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
-public import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 public import TauCeti.Topology.Algebra.Valued.WithVal
 
 /-!

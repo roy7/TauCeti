@@ -12,6 +12,7 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Cotangent
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Gauss
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ConjugationWeight
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The root groups of a Chevalley group scheme

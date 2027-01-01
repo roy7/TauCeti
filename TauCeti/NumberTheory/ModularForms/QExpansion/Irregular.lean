@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Order.AtCusp
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.Analysis.Complex.Periodic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fourier parity and orders at irregular cusps

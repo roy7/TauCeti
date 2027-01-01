@@ -9,9 +9,11 @@ public import Mathlib.Order.Filter.Ultrafilter.Basic
 public import Mathlib.RingTheory.Henselian
 public import Mathlib.RingTheory.Valuation.ValuationRing
 public import TauCeti.RingTheory.Localization.EventuallyOne
-public import TauCeti.RingTheory.KrullDimension.LocalRing
+import TauCeti.RingTheory.KrullDimension.LocalRing
 import TauCeti.RingTheory.Henselian.Product
 import TauCeti.RingTheory.Henselian.Quotient
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.KrullDimension.Basic
 
 /-!
 # Ultraproducts of valuation domains

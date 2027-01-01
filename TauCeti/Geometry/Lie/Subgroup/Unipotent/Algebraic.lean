@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Matrix.Logarithm
+import TauCeti.RingTheory.MvPolynomial.Matrix.Logarithm
 public import TauCeti.RingTheory.MvPolynomial.Matrix.Unipotent.Separation
-public import TauCeti.Geometry.Lie.Subgroup.Unipotent.PolynomialPath
-public import TauCeti.Geometry.Lie.Subgroup.Unipotent.Logarithm
+import TauCeti.Geometry.Lie.Subgroup.Unipotent.PolynomialPath
+import TauCeti.Geometry.Lie.Subgroup.Unipotent.Logarithm
 public import Mathlib.Analysis.Matrix.Normed
+public import TauCeti.Geometry.Lie.Subgroup.Units
+public import TauCeti.RingTheory.Nilpotent.Log
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Algebraicity of closed connected unipotent subgroups

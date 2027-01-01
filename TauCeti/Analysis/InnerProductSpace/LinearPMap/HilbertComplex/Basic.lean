@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
+import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # The Hodge decomposition of a Hilbert complex

@@ -7,9 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Level
-public import TauCeti.LinearAlgebra.IntegralLattice.Signature
-public import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
+import TauCeti.LinearAlgebra.IntegralLattice.Signature
+import TauCeti.LinearAlgebra.IntegralLattice.StandardCoordinates
 import TauCeti.Data.Int.MulPred
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The standard unit integral lattice

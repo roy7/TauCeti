@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Interval
+import TauCeti.Geometry.Toric.Delzant.Interval
 public import TauCeti.Geometry.Toric.Delzant.Level
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Freeness of the kernel torus and labelled facet presentations

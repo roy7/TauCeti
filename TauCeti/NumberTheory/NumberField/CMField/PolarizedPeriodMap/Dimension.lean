@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
 
 /-!
 # The relative dimension of an abelian scheme uniformised by a polarized period map

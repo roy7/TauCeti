@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.DifferentialForm.Zero
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
+import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Topology.Closure
+public import Mathlib.Topology.Algebra.Module.LinearPMap
 
 /-!
 # Closed exterior derivatives on Lᵖ forms

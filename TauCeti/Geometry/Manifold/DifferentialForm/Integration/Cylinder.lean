@@ -8,8 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
-public import TauCeti.Geometry.Manifold.ContMDiff.Curve
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Path
+import TauCeti.Geometry.Manifold.ContMDiff.Curve
 public import TauCeti.Topology.PathSpace.CollaredTrans
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
@@ -19,6 +19,7 @@ import TauCeti.Analysis.Calculus.DifferentialForm.Stokes
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 import TauCeti.Geometry.Manifold.DifferentialForm.Regularity
 import TauCeti.Geometry.Manifold.ContMDiff.Fract
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 
 /-!
 # Gluing and reparametrization of integrals over rectangles

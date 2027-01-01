@@ -8,14 +8,17 @@ module
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Basic
 public import TauCeti.Geometry.Lie.FundamentalVectorField
 public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
-public import TauCeti.Geometry.Manifold.GroupAction.TangentRepresentation
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Geometry.Manifold.GroupAction.TangentRepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
 import TauCeti.RepresentationTheory.Continuous.Basic
 import TauCeti.RepresentationTheory.Invariants.Semisimple
 import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import TauCeti.Geometry.Lie.Interior
+public import Mathlib.RepresentationTheory.Stabilizer
+public import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Fundamental vector fields in fixed tangent subspaces

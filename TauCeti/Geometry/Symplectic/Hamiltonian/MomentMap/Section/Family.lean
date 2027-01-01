@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.RegularValue.Section
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 import TauCeti.LinearAlgebra.LinearMap.Coprod
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # Families of sections of a torus moment map through free orbits

@@ -7,9 +7,14 @@ module
 
 public import TauCeti.MeasureTheory.Function.Lp.Biorthogonal.Dual
 public import TauCeti.Probability.RandomSums.Norm.Double
-public import TauCeti.Probability.RandomSums.Norm.Sign
+import TauCeti.Probability.RandomSums.Norm.Sign
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.Probability.RandomSums.Norm.Map
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Finite coefficient spaces for product laws

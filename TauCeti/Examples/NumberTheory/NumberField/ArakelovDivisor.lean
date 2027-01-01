@@ -7,6 +7,15 @@ module
 
 import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Basic
 import TauCeti.NumberTheory.NumberField.Ideal.IntegersRat
+import TauCeti.NumberTheory.Height.NumberField
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import TauCeti.NumberTheory.NumberField.Global.Places.Height
+import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.Algebra.Epi
 
 /-!
 # Tests of Arakelov divisors over `ℚ`

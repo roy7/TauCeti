@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Marking
-public import TauCeti.Geometry.Manifold.ModelWithCorners.Small
+import TauCeti.Geometry.Manifold.ModelWithCorners.Small
 import Mathlib.Topology.Instances.Shrink
 import TauCeti.Geometry.Manifold.Complex.Diffeomorph
 import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.ContMDiff.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Changing the target universe of a marked Riemann surface

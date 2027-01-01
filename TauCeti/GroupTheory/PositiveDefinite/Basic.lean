@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Order.Filter.Cofinite.Basic
+import TauCeti.Order.Filter.Cofinite.Basic
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
 
 /-!

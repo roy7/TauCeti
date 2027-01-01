@@ -17,6 +17,8 @@ import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.GraphSpace
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Spectrum
 import TauCeti.Topology.Algebra.Module.LinearPMap.CommonDomain
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 
 /-!
 # The self-adjoint operator `[[0, P*], [P, 0]]` of an elliptic operator between bundles

@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Group.Conj
 public import TauCeti.Algebra.MonoidAlgebra.Augmentation.Basic
 public import TauCeti.Algebra.MonoidAlgebra.CyclicQuotient
 import TauCeti.Algebra.Group.Conj
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cyclic quotient of a group ring in conjugacy-class coordinates

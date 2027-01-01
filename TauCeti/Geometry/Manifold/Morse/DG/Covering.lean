@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Covering
-public import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
-public import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
+import TauCeti.AlgebraicTopology.DGLocalSystem.Covering
+import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
+import TauCeti.Geometry.Manifold.Morse.DG.LocalSystem
+public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Complex
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
+public import TauCeti.AlgebraicTopology.LocalCoefficient.Covering
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # DG Morse homology with coefficients in the fibre chains of a covering

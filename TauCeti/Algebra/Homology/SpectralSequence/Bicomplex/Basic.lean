@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.Embedding.ExtendHomology.Sequence
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Convergence
 public import TauCeti.Algebra.Homology.TotalComplex.Basic
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
+public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The spectral sequence of a first-quadrant bicomplex filtered by rows

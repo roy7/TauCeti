@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.lpHolder
-public import TauCeti.Analysis.Normed.Module.BoundedCoefficients
+import TauCeti.Analysis.Normed.Module.BoundedCoefficients
 public import Mathlib.MeasureTheory.Function.LpSpace.Complete
-import Mathlib.Analysis.Normed.Operator.Mul
+public import Mathlib.Analysis.Normed.Operator.Mul
 import TauCeti.MeasureTheory.Function.Lp.Basic
 
 /-!

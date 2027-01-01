@@ -8,8 +8,10 @@ module
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 import TauCeti.AlgebraicGeometry.Cohomology.ConstantField
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Cohomology of the structure sheaf at a field-valued point

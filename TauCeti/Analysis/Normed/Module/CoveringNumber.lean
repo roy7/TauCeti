@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Seminorm.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-public import TauCeti.MeasureTheory.Covering.PackingNumber
+import TauCeti.MeasureTheory.Covering.PackingNumber
 
 import Mathlib.LinearAlgebra.Dimension.DivisionRing
 import Mathlib.Topology.Algebra.SeparationQuotient.FiniteDimensional
 import TauCeti.Analysis.Normed.Group.Cover
+import TauCeti.Topology.MetricSpace.CoveringNumbers
+public import Mathlib.Topology.MetricSpace.CoveringNumbers
 
 /-!
 # Volumetric bounds on covering and packing numbers

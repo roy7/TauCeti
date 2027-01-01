@@ -8,12 +8,15 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Group
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Comodule.Yoneda
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import TauCeti.Algebra.Coalgebra.Comodule.Yoneda
 import Mathlib.Algebra.DualNumber
 import Mathlib.Algebra.Ring.Ext
 import TauCeti.Algebra.Coalgebra.Subcomodule.PointSeparation
 import TauCeti.RingTheory.TensorProduct.MulRight
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The standard representation of the unit group of an algebra

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Sobolev.Sharp
+import TauCeti.Analysis.BoundedVariation.Sobolev.Sharp
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 import TauCeti.Analysis.BoundedVariation.W1p
 import TauCeti.Analysis.Sobolev.W1p.LevelSet
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The sharp Sobolev inequality in `W^{1,1}`

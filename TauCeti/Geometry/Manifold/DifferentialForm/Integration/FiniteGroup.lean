@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OpenSubset
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.ChangeOfVariables
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OpenSubset
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
 public import Mathlib.GroupTheory.GroupAction.Blocks
+public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 
 /-!
 # Integrals of invariant top forms under finite group actions

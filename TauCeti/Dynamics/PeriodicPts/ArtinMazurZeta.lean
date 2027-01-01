@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Dynamics.FixedPoints.Defs
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
+public import Mathlib.RingTheory.PowerSeries.Log
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Artin–Mazur zeta function of a self-map

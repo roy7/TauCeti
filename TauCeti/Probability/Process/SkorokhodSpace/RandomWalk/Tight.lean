@@ -18,6 +18,7 @@ import TauCeti.Probability.Process.Filtration.Comp
 import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 import TauCeti.Probability.Process.SkorokhodSpace.Modulus
 import TauCeti.Probability.Process.SkorokhodSpace.Tight
+import TauCeti.Probability.Independence.Stopping
 
 /-!
 # Tightness of the paths of random walks

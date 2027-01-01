@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
 public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
-public import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
-public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Product
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.ClosedImmersion
 import TauCeti.AlgebraicGeometry.Modules.Pullback.ProjectionMorphism
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Restriction
+import TauCeti.AlgebraicGeometry.VectorBundle.Dual.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 
 /-!
 # Tensoring the exact sequence of a closed subscheme

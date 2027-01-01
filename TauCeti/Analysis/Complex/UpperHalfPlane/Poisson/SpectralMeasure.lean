@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.PositiveHarmonic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.PositiveHarmonic
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Uniqueness
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Spectral measures of families of functions on the upper half-plane

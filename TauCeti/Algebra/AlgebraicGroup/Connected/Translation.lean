@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Connected.IdentityComponent
+import TauCeti.Algebra.AlgebraicGroup.Connected.IdentityComponent
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Translation
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.Topology.ConnectedComponents
 import TauCeti.AlgebraicGeometry.AugmentationPoint.ConnectedComponent
+public import TauCeti.RingTheory.Idempotents.Connected.Component
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Translations of the identity component

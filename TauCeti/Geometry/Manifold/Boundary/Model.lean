@@ -8,7 +8,7 @@ module
 public import Mathlib.Geometry.Manifold.Diffeomorph
 public import Mathlib.Geometry.Manifold.Instances.Real
 public import Mathlib.Topology.Perfect
-public import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.Geometry.Manifold.ModelWithCorners.ContMDiff
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 

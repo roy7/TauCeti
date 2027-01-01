@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.DomainDependent.Gluing
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Section
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
 
 /-!
 # Glued solutions at the output end of the pair of pants capped at `1`

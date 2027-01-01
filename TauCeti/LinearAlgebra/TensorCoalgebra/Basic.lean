@@ -10,8 +10,8 @@ public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.Data.Stream.Defs
 public import Mathlib.LinearAlgebra.TensorProduct.Map
 public import Mathlib.Order.Interval.Finset.Nat
-public import TauCeti.Algebra.BigOperators.Finset.Range
-public import TauCeti.LinearAlgebra.DirectSum.TensorProduct
+import TauCeti.Algebra.BigOperators.Finset.Range
+import TauCeti.LinearAlgebra.DirectSum.TensorProduct
 public import TauCeti.LinearAlgebra.TensorPower.Basic
 
 /-!

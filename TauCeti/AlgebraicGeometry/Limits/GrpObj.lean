@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Localization
-public import TauCeti.AlgebraicGeometry.Limits.Descent
-public import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact.Over
-public import TauCeti.CategoryTheory.Filtered.Basic
-public import TauCeti.CategoryTheory.Monoidal.Grp.OfMap
+import TauCeti.AlgebraicGeometry.Limits.Affine.Localization
+import TauCeti.AlgebraicGeometry.Limits.Descent
+import TauCeti.AlgebraicGeometry.Morphisms.QuasiCompact.Over
+import TauCeti.CategoryTheory.Filtered.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.OfMap
 import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import TauCeti.AlgebraicGeometry.Morphisms.OverTensorUnit
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
+import Mathlib.CategoryTheory.ExtremalEpi
+public import TauCeti.CategoryTheory.Comma.Over.Pullback
+import Mathlib.AlgebraicGeometry.QuasiAffine
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-!
 # Spreading out group schemes along cofiltered limits

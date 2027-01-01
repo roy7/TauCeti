@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.AlternatingForm
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+public import TauCeti.Topology.Algebra.Module.Alternating.Complex
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The complexified Gram metric on complex-valued forms

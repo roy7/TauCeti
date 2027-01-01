@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.Stiefel.DegreeRaising
+import TauCeti.AlgebraicTopology.Sphere.Stiefel.DegreeRaising
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
 import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Sphere.Pontryagin
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
@@ -17,6 +17,9 @@ import TauCeti.AlgebraicTopology.Sphere.Stiefel.MeridianProduct
 import TauCeti.AlgebraicTopology.Sphere.Stiefel.RotationFamily
 import TauCeti.Geometry.Manifold.Instances.Stiefel.Projection
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.AlgebraicTopology.Sphere.Stiefel.DoubleLoop
+public import TauCeti.Topology.Homotopy.IteratedLoopSpace.Basic
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # The Stiefel class of an even-dimensional sphere is nonzero

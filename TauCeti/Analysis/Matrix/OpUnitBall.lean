@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Analysis.Matrix.Normed
-public import TauCeti.Analysis.Matrix.EuclideanLin
+import TauCeti.Analysis.Matrix.EuclideanLin
 import Mathlib.Analysis.Normed.Module.Convex
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
 import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Schatten
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The operator-norm unit ball of real matrices

@@ -11,6 +11,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.Surjective
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
 import TauCeti.LinearAlgebra.Matrix.IdealEntries
 import TauCeti.RingTheory.StableRange.Relative
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Surjective stability for relative `K₁`

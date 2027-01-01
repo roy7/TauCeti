@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.Prod
-public import TauCeti.Algebra.Lie.Symplectic.IsSimple
-public import TauCeti.Algebra.Lie.Symplectic.Automorphism.Unipotent
+import TauCeti.Algebra.Lie.Symplectic.IsSimple
+import TauCeti.Algebra.Lie.Symplectic.Automorphism.Unipotent
 import TauCeti.LinearAlgebra.FixedSubmodule
 import TauCeti.Algebra.Lie.Subalgebra.Goursat
 import TauCeti.Algebra.Lie.Symplectic.Automorphism.Realization
+import TauCeti.LinearAlgebra.Eigenspace.Unipotent
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
+public import Mathlib.Algebra.Lie.SkewAdjoint
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
+public import Mathlib.LinearAlgebra.FixedSubmodule
 
 /-!
 # Unipotent pairs with unequal fixed-space dimensions

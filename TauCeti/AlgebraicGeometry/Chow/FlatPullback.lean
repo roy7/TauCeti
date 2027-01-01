@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.FlatPullback
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal.FlatPullback
 public import TauCeti.AlgebraicGeometry.Chow.Localization
 public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
-public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.PreimmersionBaseChange
 import TauCeti.AlgebraicGeometry.Fibers.Dimension.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Over
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.Topology.Sober
+public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Pullback
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
 
 /-!
 # Flat pullback on cycles and Chow groups

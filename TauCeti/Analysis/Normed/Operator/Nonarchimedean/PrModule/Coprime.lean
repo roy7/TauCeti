@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Coleman
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Spectrum
 import TauCeti.Analysis.Polynomial.Coleman.Coprime
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Resolvent
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coprime polynomial factors of the Fredholm series and invertibility

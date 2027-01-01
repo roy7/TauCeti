@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.HermitianLine
+import TauCeti.RingTheory.FractionalIdeal.LinearEquiv
 
 /-!
 # Isometric hermitian lines of Arakelov divisors

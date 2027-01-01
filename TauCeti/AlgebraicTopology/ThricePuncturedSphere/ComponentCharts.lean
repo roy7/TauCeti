@@ -11,6 +11,8 @@ public import TauCeti.Topology.Covering.Punctured.Disc
 import TauCeti.GroupTheory.Perm.Partition
 import TauCeti.Topology.Covering.Finite.Basic
 import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The power-map charts of the components over the punctures

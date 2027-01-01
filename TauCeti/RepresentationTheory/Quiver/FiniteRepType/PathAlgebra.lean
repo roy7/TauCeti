@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
 public import TauCeti.Algebra.Category.ModuleCat.RepresentationFinite
-public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Gabriel
+import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Gabriel
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite representation type of a quiver and of its path algebra

@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer.Topology
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer.Topology
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.HomotopySmoothing
 import TauCeti.Geometry.Symplectic.Flux.DiagonalChart.PathSmoothing
 import TauCeti.Topology.Homotopy.Path
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Stabilizer
+public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.InductiveLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Homotopy.Path
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Continuous paths and homotopies in `Symp_(c,0)` have smooth representatives

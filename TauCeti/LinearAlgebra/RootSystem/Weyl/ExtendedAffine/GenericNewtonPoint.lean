@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.NewtonPoint
 import TauCeti.Analysis.Convex.Orbit
 import TauCeti.Geometry.Convex.Cone.FiniteDuality
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Dominance
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.TwistedReduction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The generic Newton point of an element of the extended affine Weyl group

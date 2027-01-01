@@ -10,6 +10,7 @@ import TauCeti.LinearAlgebra.Basis.LinearMap
 import TauCeti.LinearAlgebra.Basis.Semilinear
 import TauCeti.LinearAlgebra.LinearMap.Semiconj
 import TauCeti.RingTheory.Isocrystal.DecentBasis.Subquotient
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weakly admissible filtrations from weights on an eigenbasis of an iterate

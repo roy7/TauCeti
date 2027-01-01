@@ -7,8 +7,11 @@ module
 
 public import Mathlib.Analysis.Real.Sqrt
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.ReflectionPair
-public import TauCeti.Topology.Algebra.CliffordAlgebra.RealForm
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.RealForm
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Dimension
 
 /-!
 # A local section of the compact Spin sphere action

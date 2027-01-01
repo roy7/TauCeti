@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Block.Subst
+import TauCeti.NumberTheory.Height.Block.Subst
 import TauCeti.Algebra.MvPolynomial.Coeff
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.NumberTheory.NumberField.House
 import TauCeti.NumberTheory.NumberField.SiegelsLemma
 import TauCeti.RingTheory.MvPolynomial.Block.Support.Count
 import TauCeti.RingTheory.MvPolynomial.HasseDeriv.BlockSubst
+import TauCeti.RingTheory.MvPolynomial.Abv.LinearSubst
+public import TauCeti.NumberTheory.Height.MvPolynomial
+public import TauCeti.RingTheory.MvPolynomial.Block.Subst
 
 /-!
 # The multihomogeneous auxiliary polynomial for the Subspace Theorem

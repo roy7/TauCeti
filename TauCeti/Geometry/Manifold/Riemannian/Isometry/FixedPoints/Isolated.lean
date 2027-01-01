@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Invariant
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
+import TauCeti.Geometry.Manifold.Riemannian.Invariant
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.FixedPoints
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Isolated fixed points have no invariant tangent vectors

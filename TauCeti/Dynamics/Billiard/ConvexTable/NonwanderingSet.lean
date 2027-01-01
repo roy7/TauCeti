@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Billiard.ConvexTable.ClosedCylinder
-public import TauCeti.Dynamics.Billiard.ConvexTable.InvariantMeasure
+import TauCeti.Dynamics.Billiard.ConvexTable.InvariantMeasure
 public import TauCeti.Dynamics.NonwanderingSet
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard ball map of a convex table has no wandering points

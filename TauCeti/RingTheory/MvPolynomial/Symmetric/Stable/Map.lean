@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.Map
+import TauCeti.Algebra.MvPolynomial.Map
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Generators
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # Change of coefficients for the symmetric functions

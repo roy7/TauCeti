@@ -10,6 +10,8 @@ import TauCeti.Probability.Distributions.Poisson.FactorialMoments
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.MeasureTheory.Integral.Bind
 import Mathlib.Combinatorics.Enumerative.Stirling
+import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Mixed factorial moments of negative-multinomial counts

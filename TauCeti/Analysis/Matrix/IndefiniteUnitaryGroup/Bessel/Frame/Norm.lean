@@ -14,6 +14,8 @@ import TauCeti.Analysis.Matrix.Hermitian.IsotropicFrame
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Frame.Bounds
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Graded
 import TauCeti.Data.Fin.Rev
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Gram–Schmidt residual norm bounds for Bessel frames

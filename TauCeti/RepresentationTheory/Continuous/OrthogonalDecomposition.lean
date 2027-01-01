@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
-public import TauCeti.RepresentationTheory.Continuous.InvariantComplement
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.RepresentationTheory.Continuous.InvariantComplement
 public import TauCeti.RepresentationTheory.Continuous.Transport
-public import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Irreducible
 
 import TauCeti.Order.CompleteLattice.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The orthogonal decomposition of a unitary representation into irreducibles

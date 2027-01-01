@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Lie.FundamentalVectorField
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import Mathlib.RingTheory.SimpleModule.Rank
 
 /-!
 # The differential and the rank of the orbit map of a Lie group action

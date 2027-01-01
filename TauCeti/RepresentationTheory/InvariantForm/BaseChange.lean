@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
 public import TauCeti.RepresentationTheory.BaseChange
 public import TauCeti.RepresentationTheory.InvariantForm
+public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Base change of an invariant bilinear form

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Young.RobinsonSchensted
-public import TauCeti.Data.List.SortedSublist
+import TauCeti.Data.List.SortedSublist
 
 import Mathlib.Data.List.MinMax
 import Mathlib.Data.List.Pairwise
 import TauCeti.Data.List.Sort
 import TauCeti.Data.List.TakeDrop
+public import Mathlib.Order.Bounds.Defs
+import Mathlib.Tactic.SetLike
 
 /-!
 # Schensted's longest increasing subsequence theorem

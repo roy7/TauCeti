@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Defect
 public import TauCeti.Combinatorics.SimpleGraph.LapMatrix.Signless.Basic
 import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
+import TauCeti.Combinatorics.SimpleGraph.LapMatrix.QuadraticForm
+import TauCeti.Analysis.Matrix.Frobenius
 
 /-!
 # Connection energies, vertex degrees and graph Laplacians

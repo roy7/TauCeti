@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Localization
 import TauCeti.CategoryTheory.ObjectProperty.Reflective
+import Mathlib.CategoryTheory.Monad.Adjunction
 
 /-!
 # Derived completion along a finitely generated ideal

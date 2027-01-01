@@ -17,6 +17,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Dynamics.Circle.RotationNumber.Displacement
 import TauCeti.Geometry.Symplectic.Annulus.Collar
 import TauCeti.Geometry.Symplectic.Annulus.Collar.Normalization
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Reducing a diffeomorphism of the strip to one equal to the identity near the boundary

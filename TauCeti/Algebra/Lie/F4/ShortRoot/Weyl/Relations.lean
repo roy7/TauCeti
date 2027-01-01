@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Weyl.Basic
 public import Mathlib.GroupTheory.Coxeter.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Braid relations for the short-root F₄ Weyl representatives

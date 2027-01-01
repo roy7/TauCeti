@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.CondExp
+import TauCeti.Probability.Independence.CondExp
 public import Mathlib.Probability.Process.Filtration
 import TauCeti.Probability.Independence.Sup
+public import Mathlib.Probability.Independence.Basic
 
 /-!
 # Lexicographic revelation of independent experiments

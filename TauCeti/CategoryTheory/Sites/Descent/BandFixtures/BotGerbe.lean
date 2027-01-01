@@ -7,11 +7,11 @@ module
 
 public import Mathlib.CategoryTheory.CodiscreteCategory
 public import Mathlib.CategoryTheory.Groupoid
-public import TauCeti.CategoryTheory.Codiscrete
+import TauCeti.CategoryTheory.Codiscrete
 public import Mathlib.CategoryTheory.SingleObj
-public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
+import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
-public import TauCeti.CategoryTheory.Sites.Descent.IsStack
+import TauCeti.CategoryTheory.Sites.Descent.IsStack
 
 /-!
 # Constant gerbes for the bottom topology

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.AbsRpow
+import TauCeti.Analysis.Holder.AbsRpow
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.HeatEquation
 public import TauCeti.Analysis.PDE.Parabolic.Holder.Iterated.Solvability
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The initial datum `|x|^{3+β}`: the data space of the Cauchy problem is sharp

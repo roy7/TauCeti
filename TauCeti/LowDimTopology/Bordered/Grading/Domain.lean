@@ -8,13 +8,15 @@ module
 public import Mathlib.Algebra.Group.Subgroup.Pointwise
 public import Mathlib.GroupTheory.Coset.Defs
 public import TauCeti.LowDimTopology.Bordered.Domain
-public import TauCeti.LowDimTopology.Heegaard.CrossingPairing
+import TauCeti.LowDimTopology.Heegaard.CrossingPairing
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import TauCeti.Algebra.BigOperators.Finset.Fiber.Basic
 import TauCeti.Data.Int.MulPred
+import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The grading of domains in bordered Heegaard diagrams

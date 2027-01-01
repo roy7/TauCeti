@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Sphere
 public import TauCeti.Geometry.Manifold.Instances.Icc.CollaredSmoothTransition
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
+import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
 public import TauCeti.Geometry.Symplectic.Floer.Cap.PairOfPants
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Capped
-public import TauCeti.Topology.PathSpace.CollaredTrans
+import TauCeti.Topology.PathSpace.CollaredTrans
 import TauCeti.Algebra.Order.ToIntervalMod
 import TauCeti.Geometry.Manifold.Instances.Icc
-import TauCeti.Topology.Homotopy.Path
+public import TauCeti.Topology.Homotopy.Path
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
 
 /-!
 # The symplectic area of raw caps

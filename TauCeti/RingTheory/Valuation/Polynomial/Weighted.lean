@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.Eval.Defs
-public import TauCeti.RingTheory.Valuation.Sum
+import TauCeti.RingTheory.Valuation.Sum
 import Mathlib.Algebra.Polynomial.Eval.Coeff
+public import Mathlib.RingTheory.Valuation.Basic
 
 /-!
 # Weighted coefficient bounds for polynomial valuations

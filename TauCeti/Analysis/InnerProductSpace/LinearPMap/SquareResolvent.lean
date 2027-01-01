@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
+import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
 public import TauCeti.LinearAlgebra.LinearPMap.DomainPow
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
 import Mathlib.Analysis.Real.Cardinality

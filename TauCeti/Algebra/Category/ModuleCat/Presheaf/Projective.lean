@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Presheaf.Generator
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.Flat
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.Flat
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
+public import Mathlib.Algebra.Category.ModuleCat.Presheaf.OfCommRing
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # Projective presheaves of modules

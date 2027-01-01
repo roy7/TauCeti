@@ -10,13 +10,17 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Module.Connected
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import TauCeti.AlgebraicTopology.Sphere.Puncture
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Stereographic
+import TauCeti.AlgebraicTopology.Sphere.Puncture
+import TauCeti.Analysis.InnerProductSpace.Sphere.Stereographic
 import Mathlib.Analysis.Convex.Combination
 import TauCeti.Analysis.SpecialFunctions.Hat
 import TauCeti.Topology.ContinuousMap.Interpolate
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 import TauCeti.Topology.UnitInterval
+import TauCeti.Analysis.Normed.Module.Normalize
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+public import Mathlib.Analysis.Normed.Module.Normalize
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Spheres are simply connected above rank two

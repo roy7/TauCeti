@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.Root.Automorphisms
 public import TauCeti.AlgebraicGeometry.Sites.Big.Kummer
 public import TauCeti.CategoryTheory.Sites.Descent.Banding
+import TauCeti.CategoryTheory.Endomorphism
 
 /-!
 # The roots-of-unity band of the root pseudofunctor

@@ -16,10 +16,13 @@ import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.ContMDiff.PartialDeriv
 import TauCeti.Geometry.Manifold.ContMDiff.InverseFunctionTheorem
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
-import TauCeti.RepresentationTheory.Compact.Haar
+public import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.RepresentationTheory.Continuous.Average
 import TauCeti.Topology.Algebra.ConstMulAction
 import TauCeti.Topology.OpenPartialHomeomorph.MulAction
+import TauCeti.Geometry.Manifold.GroupAction.GermKernel
+import TauCeti.RepresentationTheory.Continuous.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # Smooth linearization of compact group actions at fixed points

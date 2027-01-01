@@ -11,7 +11,7 @@ module
 -- degree-two relation) and the instances making `L ⊗[K] A` and `Aᵐᵒᵖ` central simple.
 public import Mathlib.LinearAlgebra.Determinant
 public import Mathlib.RingTheory.Norm.Defs
-public import TauCeti.Algebra.CentralSimple.ReducedCharpoly
+import TauCeti.Algebra.CentralSimple.ReducedCharpoly
 public import TauCeti.Algebra.CentralSimple.ReducedTrace
 -- Used only in proofs: the coefficients of the characteristic polynomial, the determinant of a
 -- base-changed map and of left multiplication on matrices, the value of an algebra map out of
@@ -24,6 +24,7 @@ import TauCeti.RingTheory.TensorProduct.MulRight
 -- Used only by the worked examples: the real numbers and the centrality of the real quaternions.
 import Mathlib.Basic.Real.Basic
 import TauCeti.Algebra.Central.Quaternion
+import TauCeti.Algebra.CentralSimple.BaseChange
 
 /-!
 # The reduced norm of a central simple algebra

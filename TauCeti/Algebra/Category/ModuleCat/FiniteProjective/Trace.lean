@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Rigid
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Symmetric
 public import TauCeti.LinearAlgebra.Trace.Projective
 

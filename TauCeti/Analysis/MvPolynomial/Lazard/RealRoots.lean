@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Lazard.PreparedRoots
+import TauCeti.Analysis.MvPolynomial.Lazard.PreparedRoots
 import TauCeti.Analysis.Polynomial.Puiseux.Nonmonic.RealRoots
+import TauCeti.Analysis.Polynomial.Puiseux.Nonmonic.Basic
+public import TauCeti.RingTheory.MvPolynomial.Lazard.Evaluation
+import TauCeti.Topology.Covering.PowerSubstitution
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Constructing ordered analytic roots of Lazard evaluations

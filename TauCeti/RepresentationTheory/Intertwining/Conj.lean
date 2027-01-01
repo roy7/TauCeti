@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+public import Mathlib.RepresentationTheory.Semisimple
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # Restriction along conjugate homomorphisms

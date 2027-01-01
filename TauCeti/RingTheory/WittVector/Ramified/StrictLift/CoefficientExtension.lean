@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.WittVector.Ramified.StrictLift.BaseChange
-public import TauCeti.RingTheory.WittVector.Ramified.StrictLift.Unramified
+import TauCeti.RingTheory.WittVector.Ramified.StrictLift.BaseChange
+import TauCeti.RingTheory.WittVector.Ramified.StrictLift.Unramified
 
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.AdicCompletion.Regular.Basis
 import TauCeti.RingTheory.Flat.NonZeroDivisors
+public import TauCeti.RingTheory.WittVector.Ramified.StrictLift.Map
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Strict lifts under finite extensions of coefficients

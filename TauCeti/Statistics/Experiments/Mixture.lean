@@ -8,6 +8,8 @@ module
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 public import TauCeti.Statistics.Experiments.Density
 import TauCeti.Probability.Kernel.Disintegration.Map
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Countable mixtures and the Halmos–Savage lemma

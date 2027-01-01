@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Computability.SingleOracle.BitString
-public import TauCeti.Computability.Jump.Decide
+import TauCeti.Computability.Jump.Decide
 import TauCeti.Computability.RecursiveIn
+public import TauCeti.Computability.Jump.Basic
 
 /-!
 # The Kleene–Post theorem

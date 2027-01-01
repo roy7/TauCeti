@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Action.TwistedConj
-public import TauCeti.Topology.Algebra.IsUniformGroup.InfiniteProduct
+import TauCeti.Topology.Algebra.IsUniformGroup.InfiniteProduct
+public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
+public import Mathlib.Topology.UniformSpace.Cauchy
 
 /-!
 # Successive approximation for twisted conjugation

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Continuity
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Extension
-public import TauCeti.RingTheory.Norm.Units
+import TauCeti.RingTheory.Norm.Units
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.GroupTheory.QuotientGroup.Index
 import TauCeti.NumberTheory.NumberField.Global.Ideles.LocallyCompact
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The norm map of ideles and idele classes

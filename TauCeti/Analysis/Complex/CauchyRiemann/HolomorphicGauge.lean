@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
+import TauCeti.Analysis.Complex.CauchyRiemann.Similarity
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Bootstrap
 import TauCeti.Analysis.Complex.Pompeiu.Weak
 import TauCeti.Analysis.Complex.Wirtinger.Beurling.Lp
 import TauCeti.Analysis.Complex.Wirtinger.Inverse
+public import TauCeti.Analysis.Complex.Wirtinger.Weak
+import TauCeti.Analysis.Sobolev.Local.Basic
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local holomorphic gauges for a complex-linear Cauchy–Riemann equation

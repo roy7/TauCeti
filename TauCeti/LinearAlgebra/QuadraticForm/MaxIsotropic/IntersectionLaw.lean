@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.MaxIsotropic.Card
+import TauCeti.LinearAlgebra.QuadraticForm.MaxIsotropic.Card
 public import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.BigOperators.Field
-public import TauCeti.LinearAlgebra.Submodule.Basic
+import TauCeti.LinearAlgebra.Submodule.Basic
 import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
+public import TauCeti.LinearAlgebra.QuadraticForm.MaxIsotropic.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The finite quadratic intersection law

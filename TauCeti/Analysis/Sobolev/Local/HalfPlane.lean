@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 public import TauCeti.Analysis.Complex.ReImTopology
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Calculus.TangentCone.Basic
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Sobolev.Trace.Reflection.HalfSpace
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth functions on relatively open subsets of the closed upper half-plane

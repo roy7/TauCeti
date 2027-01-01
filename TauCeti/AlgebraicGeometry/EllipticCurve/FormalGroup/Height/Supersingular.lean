@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Order
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Order
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RelativeFrobenius.Supersingular
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Hom
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
+public import TauCeti.RingTheory.FormalGroup.Height.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Formal-group height and supersingularity of elliptic curves at every prime

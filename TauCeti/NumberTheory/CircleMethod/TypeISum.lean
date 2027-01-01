@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Harmonic.Bounds
 public import TauCeti.NumberTheory.CircleMethod.AdditiveCharacter
-public import TauCeti.NumberTheory.Harmonic.Basic
+import TauCeti.NumberTheory.Harmonic.Basic
 import TauCeti.Analysis.Normed.Group.AddCircle.Basic
 
 /-!

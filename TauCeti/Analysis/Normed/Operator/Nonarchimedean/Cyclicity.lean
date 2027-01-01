@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.CharPowerSeries
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.CharPowerSeries
 import Mathlib.Topology.Instances.Matrix
+public import TauCeti.Analysis.Normed.Operator.RowCompact
+import TauCeti.Analysis.Matrix.FiniteCompression
+import TauCeti.Analysis.Matrix.CharPowerSeries.Continuity
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Reverse
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cyclicity of Fredholm determinants of row-compact operators

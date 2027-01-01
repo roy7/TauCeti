@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
-public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
-public import TauCeti.Topology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.MayerVietoris.Relative
+import TauCeti.Topology.MayerVietoris
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Mayer–Vietoris for local homology

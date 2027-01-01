@@ -7,9 +7,11 @@ module
 
 public import TauCeti.RingTheory.Perfectoid.UniformTilt.Tate
 public import TauCeti.RingTheory.Huber.Subring
-public import TauCeti.RingTheory.Huber.Perfect
+import TauCeti.RingTheory.Huber.Perfect
 public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 public import Mathlib.Algebra.CharP.Subring
+import TauCeti.RingTheory.Perfectoid.PerfectRing
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Perfectoid closures inside a tilt

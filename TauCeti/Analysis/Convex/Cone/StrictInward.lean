@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Convex
+import TauCeti.Analysis.Normed.Module.Convex
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Tactic.Module

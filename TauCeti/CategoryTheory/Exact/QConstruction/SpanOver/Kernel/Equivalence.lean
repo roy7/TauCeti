@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
 public import TauCeti.CategoryTheory.Abelian.SerreClass.MorphismProperty
 public import TauCeti.CategoryTheory.Exact.QConstruction.SpanOver.Kernel.Basic
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.TheoremA
@@ -15,6 +15,19 @@ import TauCeti.CategoryTheory.Abelian.Subobject
 import TauCeti.CategoryTheory.FiberedCategory.Fibered.CostructuredArrow
 import TauCeti.CategoryTheory.ObjectProperty.Kernels
 import TauCeti.CategoryTheory.Subobject.Image
+public import TauCeti.CategoryTheory.Exact.QConstruction.Factorization
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import TauCeti.CategoryTheory.FiberedCategory.Cartesian.Basic
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The kernel functor is a homotopy equivalence

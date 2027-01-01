@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.RibbonGraph.Contraction
 public import TauCeti.KnotTheory.PDCode.Planar
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Planarity of PD-codes through chord diagrams

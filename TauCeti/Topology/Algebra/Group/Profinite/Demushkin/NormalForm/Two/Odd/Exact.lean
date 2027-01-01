@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupSquare
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.NeTwo
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Approximation
-public import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupSquare
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.NeTwo
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Approximation
+import TauCeti.Topology.Algebra.Group.Profinite.Free.Automorphism
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Criterion
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Criterion
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Basic
 
 /-!
 # Labute's normal form for the dyadic Demushkin groups of odd rank

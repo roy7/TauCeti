@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.CategoricalFibration
-public import TauCeti.AlgebraicTopology.Quasicategory.Isom
-public import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.KanComplex
+import TauCeti.AlgebraicTopology.Quasicategory.Isom
+import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.KanComplex
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Categorical fibrations, cores and restriction of functors

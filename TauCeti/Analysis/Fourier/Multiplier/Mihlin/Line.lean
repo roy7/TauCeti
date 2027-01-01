@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.OpenLocalization
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.OpenLocalization
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Normed.Module.SteinhausSum.Continuity
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Randomized dyadic localization of line Mihlin symbols

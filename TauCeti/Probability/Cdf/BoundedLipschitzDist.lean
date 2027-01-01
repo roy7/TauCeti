@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.BoundedLipschitzDist
-public import TauCeti.Probability.Cdf.Polya
+import TauCeti.Probability.Cdf.Polya
+public import TauCeti.Probability.Cdf.KolmogorovDist
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # Comparing the Kolmogorov and bounded Lipschitz distances

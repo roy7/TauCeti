@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors, PDEAtlas Team
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
-public import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+import TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
@@ -19,6 +19,8 @@ import TauCeti.MeasureTheory.Function.Lp.IntermediateExponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.ChebyshevMarkov
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The Gagliardo–Nirenberg inequality in dimension one

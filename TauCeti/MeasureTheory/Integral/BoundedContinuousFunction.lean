@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
 public import Mathlib.Analysis.SpecialFunctions.Exp
-public import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import Mathlib.Probability.Moments.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Integrating bounded continuous functions against an integrable weight

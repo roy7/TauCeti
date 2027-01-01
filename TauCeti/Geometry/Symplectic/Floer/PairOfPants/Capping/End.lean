@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
 import TauCeti.MeasureTheory.Function.Jacobian.Plane
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping.Perturbation
+public import TauCeti.Geometry.Symplectic.Floer.Manifold
 
 /-!
 # The negative plane datum in the end coordinates of its end at `∞`

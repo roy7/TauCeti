@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Plus.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.PresentationLimit
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Plus.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The integral sections of the presentation-limit pre-adic space

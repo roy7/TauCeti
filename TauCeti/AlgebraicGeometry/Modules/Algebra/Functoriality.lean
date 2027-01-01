@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Algebra.RegularFunctions
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
-public import TauCeti.AlgebraicGeometry.RelativeSpec.Basic
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.RelativeSpec.Basic
 import TauCeti.CategoryTheory.Monoidal.CommMon
+import TauCeti.CategoryTheory.Adjunction.Mates
 
 /-!
 # Functoriality of the algebra of regular functions

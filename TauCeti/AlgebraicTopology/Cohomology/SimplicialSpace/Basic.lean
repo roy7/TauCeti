@@ -7,6 +7,8 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialObject.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The cohomology of a simplicial space

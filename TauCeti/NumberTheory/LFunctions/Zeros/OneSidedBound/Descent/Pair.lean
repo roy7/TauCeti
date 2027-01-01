@@ -8,7 +8,8 @@ module
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Descent.Space
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.TwistModulus
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.DescentPair.Basic
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.Restriction
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The descent pairs of admissible data

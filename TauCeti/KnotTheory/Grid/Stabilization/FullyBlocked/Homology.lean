@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Algebra.Bigraded.Stabilization
 public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Bigraded
-public import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Grading
+import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Grading
+public import TauCeti.KnotTheory.Grid.Stabilization.FullyBlocked.Basic
+public import TauCeti.KnotTheory.Grid.Stabilization.Grading
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bigraded fully blocked stabilization factor

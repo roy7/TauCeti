@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Basic
 public import TauCeti.MeasureTheory.Function.BoundedBorel.Basic
-public import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
+import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
 public import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
 public import Mathlib.Analysis.Normed.Operator.Extend
@@ -17,6 +17,7 @@ public import Mathlib.MeasureTheory.Integral.DominatedConvergence
 public import Mathlib.MeasureTheory.Integral.FinMeasAdditive
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
 
 /-!
 # Integration of bounded Borel symbols against a projection-valued measure

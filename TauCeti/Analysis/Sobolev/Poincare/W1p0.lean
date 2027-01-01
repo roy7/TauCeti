@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Poincare.Slab
+import TauCeti.Analysis.Sobolev.Poincare.Slab
 public import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Poincaré inequality on `W^{1,p}_0(Ω)`

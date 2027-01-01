@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Basic
-public import TauCeti.LinearAlgebra.Span.Basic
+import TauCeti.LinearAlgebra.Span.Basic
 
 /-!
 # Pseudo-bases of lattices over a Dedekind domain

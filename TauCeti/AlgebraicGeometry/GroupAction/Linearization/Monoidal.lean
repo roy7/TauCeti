@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Linearization
-import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Monoidal
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Categorical.Monoidal
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tensor products of linearized modules

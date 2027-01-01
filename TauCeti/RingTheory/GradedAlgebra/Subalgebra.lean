@@ -10,7 +10,7 @@ public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 public import Mathlib.RingTheory.Ideal.Over
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Internal
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Subsemiring
 
 /-!

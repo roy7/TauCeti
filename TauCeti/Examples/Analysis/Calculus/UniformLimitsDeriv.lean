@@ -10,6 +10,10 @@ public import TauCeti.Analysis.Calculus.UniformLimitsDeriv.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Normed.Operator.Prod
 import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Analysis.Calculus.Deriv.Add
+import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import TauCeti.Analysis.Calculus.UniformLimitsDeriv
 
 /-!
 # Checks of uniform jet limits at boundary and corner points

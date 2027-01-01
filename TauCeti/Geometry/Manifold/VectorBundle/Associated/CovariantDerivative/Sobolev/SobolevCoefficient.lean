@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.InfinitesimalAction
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.SobolevCoefficient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The linear Coulomb slice at a principal connection of Sobolev class

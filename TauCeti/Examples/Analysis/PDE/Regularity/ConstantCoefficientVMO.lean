@@ -6,6 +6,24 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Analysis.PDE.Regularity.Hessian.VanishingMeanOscillation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Analysis.PDE.Regularity.Hessian.SmallMeanOscillation
+import TauCeti.Analysis.PDE.Ellipticity.AlmostEverywhere
+import TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+import TauCeti.MeasureTheory.Function.Lp.Precomposition
+import TauCeti.Analysis.Calculus.SegmentIncrement
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.Topology.Instances.ENNReal
+import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
+import TauCeti.Topology.Algebra.Support
+import TauCeti.Analysis.Calculus.Gradient
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Checks: the VMO `W^{2,p}` estimates for constant coefficients

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.OpenSet.Basic
+import TauCeti.Analysis.Holder.OpenSet.Basic
 public import TauCeti.Analysis.Holder.OpenSet.Const
 public import Mathlib.Topology.ExtendFrom
 import Mathlib.Analysis.Calculus.MeanValue

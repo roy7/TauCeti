@@ -7,7 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 import TauCeti.CategoryTheory.Monoidal.Mono
-public import TauCeti.CategoryTheory.Monoidal.ZeroMorphisms
+import TauCeti.CategoryTheory.Monoidal.ZeroMorphisms
+public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Zero
 
 /-!
 # Splittings after tensoring with a fixed object

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Coordinates
-public import TauCeti.Analysis.Sobolev.Local.Wkp
+import TauCeti.Analysis.Sobolev.Local.Coordinates
+import TauCeti.Analysis.Sobolev.Local.Wkp
 import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
 import TauCeti.Analysis.Sobolev.WeakDeriv.Chain
 import TauCeti.Analysis.Sobolev.Wkp.Chain
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import TauCeti.Analysis.Sobolev.Wkp.Restriction
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.Analysis.Complex.ReImTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Sobolev classes on half-discs and the scalar spaces `W^{k,p}`

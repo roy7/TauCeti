@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Degeneracy
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.ModularForm
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.ModularForm
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.QExpansion
 import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Sum
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # The depletion of a modular form

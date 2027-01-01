@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Multinomial.Basic
-public import TauCeti.Probability.Distributions.Poisson.Sum
-public import TauCeti.Probability.HasLaw
+import TauCeti.Probability.Distributions.Poisson.Sum
+import TauCeti.Probability.HasLaw
 import TauCeti.Geometry.Convex.ConvexSpace.NNReal
 import TauCeti.Probability.Distributions.Poisson.MeanMass
+public import Mathlib.Probability.Distributions.Poisson.Basic
 
 /-!
 # Poisson allocation and conditioning

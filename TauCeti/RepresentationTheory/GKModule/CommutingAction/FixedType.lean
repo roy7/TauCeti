@@ -10,6 +10,7 @@ public import TauCeti.RepresentationTheory.GKModule.CommutingAction.Multiplicity
 public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
 import TauCeti.RepresentationTheory.GKModule.CommutingAction.CentralTranslation
 import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
+import TauCeti.RepresentationTheory.Irreducible
 
 /-!
 # Finite multiplicities from fixed-type finiteness

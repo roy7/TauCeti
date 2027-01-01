@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Normed.Module.Ball.Opens
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 /-!
 # The inclusion of the open unit ball into the closed ball

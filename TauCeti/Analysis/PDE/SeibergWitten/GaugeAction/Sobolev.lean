@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Normed.Operator.AffineExponential
 public import TauCeti.Analysis.PDE.SeibergWitten.GaugeLaplacian.Sobolev
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Series
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.PointwiseLimit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The gauge action on Seiberg–Witten configurations of Sobolev class

@@ -12,6 +12,11 @@ import TauCeti.RingTheory.Huber.Normed
 import TauCeti.RingTheory.Huber.Restricted.OneVariable
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Ideal
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+import TauCeti.RingTheory.PowerSeries.Restricted
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The points of the closed unit disc with nonzero support

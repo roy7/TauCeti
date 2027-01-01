@@ -21,6 +21,7 @@ import TauCeti.Analysis.SpecialFunctions.Choose
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Log.Factorial
 import TauCeti.RingTheory.MvPowerSeries.LowestJet
+import TauCeti.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # The arithmetic rank bound of Calegari, Dimitrov and Tang

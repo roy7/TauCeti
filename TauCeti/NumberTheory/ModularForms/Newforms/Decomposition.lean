@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
+import TauCeti.NumberTheory.ModularForms.CharacterDecomp
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Operators
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Level-raised newforms span the cusp forms

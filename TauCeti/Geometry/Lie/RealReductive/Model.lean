@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Basic
 public import TauCeti.Analysis.Matrix.Cartan.Closed.FiniteModel
-public import TauCeti.Geometry.Lie.Adjoint.Units.Basic
+import TauCeti.Geometry.Lie.Adjoint.Units.Basic
 public import TauCeti.Geometry.Lie.Adjoint.Units.LieMap
-public import TauCeti.Geometry.Lie.ContinuousFunctor
+import TauCeti.Geometry.Lie.ContinuousFunctor
 import TauCeti.Algebra.Lie.CartanInvolution.Reductive.Matrix
 import TauCeti.Geometry.Lie.Adjoint.Units.StarInverse
+import TauCeti.Geometry.Lie.Exponential.Classification
+import TauCeti.Geometry.Lie.Exponential.OneParameter
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of a Lie group with a global matrix-cover model

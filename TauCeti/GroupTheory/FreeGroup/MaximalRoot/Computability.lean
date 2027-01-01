@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Primrec.List
-public import TauCeti.GroupTheory.FreeGroup.Conjugacy.Computability
-public import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
-public import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
-public import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.Computability.Primrec.List
+import TauCeti.GroupTheory.FreeGroup.Conjugacy.Computability
+import TauCeti.GroupTheory.FreeGroup.CyclicallyReduced
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.FreeGroup.Reduce
 import Mathlib.Tactic.Linarith
 import TauCeti.Data.List.Commutation
 import TauCeti.GroupTheory.FreeGroup.ProperPower.Word
+import TauCeti.GroupTheory.FreeGroup.Computability
+public import Mathlib.Computability.Primrec.List
+public import Mathlib.GroupTheory.FreeGroup.Reduce
+public import TauCeti.Algebra.Group.ProperPower
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Order.Lattice.Nat
 
 /-!
 # Primitive-recursive maximal roots in free groups

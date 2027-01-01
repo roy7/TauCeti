@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.GreenFunction.Greenian
 public import TauCeti.Analysis.PDE.GreenFunction.HalfSpace.Basic
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Subharmonic
+import TauCeti.Analysis.InnerProductSpace.Reflection
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Green function of a half-space

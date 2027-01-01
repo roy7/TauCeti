@@ -5,7 +5,8 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Principal
+import TauCeti.AlgebraicGeometry.CartierDivisor.Principal
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
 
 /-!
 # Units on an open subset and boundary Cartier divisors

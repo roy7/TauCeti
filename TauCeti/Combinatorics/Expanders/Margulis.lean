@@ -13,6 +13,9 @@ import TauCeti.GroupTheory.PropertyT.Permutation
 import TauCeti.GroupTheory.PropertyT.SpecialLinear
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Action
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
+import TauCeti.Analysis.Matrix.Eigenvalues.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Margulis expanders

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Basic
-public import TauCeti.Analysis.Complex.Fuchsian.ProperAction
+import TauCeti.Analysis.Complex.Fuchsian.ProperAction
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Elliptic
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Manifold
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 
 /-!
 # The coarse quotient of a Fuchsian group is a Riemann surface

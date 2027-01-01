@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence.Configuration
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TaubesCount
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The sign of a configuration in Taubes's count

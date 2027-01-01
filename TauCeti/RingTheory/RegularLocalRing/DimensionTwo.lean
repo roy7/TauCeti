@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.Basic
 public import Mathlib.RingTheory.Regular.RegularSequence
 public import Mathlib.RingTheory.UniqueFactorizationDomain.Defs
 public import Mathlib.LinearAlgebra.Dual.Defs
@@ -22,6 +22,7 @@ import TauCeti.RingTheory.Regular.Pair
 import TauCeti.Algebra.Module.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Regular.RegularSequence
 import TauCeti.RingTheory.Regular.Kernel
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Regular local rings of dimension two

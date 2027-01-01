@@ -5,11 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Faithful
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Faithful
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.BaseChange
 import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Semisimple
+public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Semisimple points under base change

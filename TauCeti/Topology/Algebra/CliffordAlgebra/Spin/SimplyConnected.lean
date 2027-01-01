@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Field.UnitBall
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Three
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Compact
 public import TauCeti.Topology.Algebra.Quaternion.Unitary
 
 import Mathlib.Analysis.Complex.Polynomial.Basic
@@ -23,6 +23,10 @@ import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Polar
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.Orbit.Bundle
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Two
 import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Simple-connectedness of compact and complex Spin groups

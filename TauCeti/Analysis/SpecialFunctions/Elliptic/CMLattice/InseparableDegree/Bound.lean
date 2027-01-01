@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.InseparableDegree
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.SigmaSquare
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.SigmaSquare
 public import TauCeti.NumberTheory.ComplexMultiplication.NumbersAtPrime
 import TauCeti.NumberTheory.ComplexMultiplication.SplitGenerator
 import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.IntegralParameter
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Integrality
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The inseparable degree of a multiplier is at most its norm

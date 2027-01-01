@@ -8,7 +8,9 @@ module
 public import Mathlib.Algebra.BigOperators.Intervals
 public import Mathlib.CategoryTheory.Endomorphism
 public import TauCeti.Algebra.Homology.Homotopy
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coproduct
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Chains of a simplicial subset as a deformation retract, by iterated subdivision

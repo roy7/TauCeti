@@ -13,6 +13,9 @@ import TauCeti.Algebra.TensorProduct.SimpleModule
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.OfModule
 import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.RepresentationTheory.Subrepresentation
+public import TauCeti.Algebra.TensorProduct.Module
 
 /-!
 # Irreducible representations of a product of monoids

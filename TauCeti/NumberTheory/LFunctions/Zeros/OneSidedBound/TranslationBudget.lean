@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.AdmissibleData
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Host
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Host
 public import TauCeti.NumberTheory.ThetaLift.TranslationCoefficients
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.GenusBudget
 

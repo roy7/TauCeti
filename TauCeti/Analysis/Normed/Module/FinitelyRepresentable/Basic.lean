@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Module.Completion
 public import TauCeti.Analysis.Normed.Module.BanachMazur
-public import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+import TauCeti.Analysis.Normed.Operator.FiniteDimensional
 
 /-!
 # Finite representability

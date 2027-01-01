@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMa
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Riemannian
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
+public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # Metric properties of the pullback connection

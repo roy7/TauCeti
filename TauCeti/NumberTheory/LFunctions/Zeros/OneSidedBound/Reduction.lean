@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.ZeroFree
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Parameters
 import Mathlib.NumberTheory.LSeries.PrimesInAP
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+public import TauCeti.Analysis.Meromorphic.ZeroFree
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+import TauCeti.Data.Nat.ModEq
 
 /-!
 # Reduction to the moduli of the one-sided prime sum bound

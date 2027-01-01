@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
-public import TauCeti.MeasureTheory.Function.L2Space.FiniteDimensionalMoments
-public import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+import TauCeti.MeasureTheory.Function.L2Space.FiniteDimensionalMoments
+import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.AEEqOfLIntegral.Mul
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Geometry.Euclidean.Volume.Simplex
+import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+public import TauCeti.Analysis.Normed.Affine.Simplex
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Polynomial evaluation by moments on simplices

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.SphereBundle.LocallyTrivial
+import TauCeti.Topology.VectorBundle.SphereBundle.LocallyTrivial
 import TauCeti.Topology.Covering.Pullback
 import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.VectorBundle.Riemannian.Pullback
 import TauCeti.Topology.VectorBundle.SphereBundle.TautologicalSection
 import TauCeti.Topology.VectorBundle.UnitSection
+public import TauCeti.Topology.VectorBundle.SphereBundle.Basic
+public import Mathlib.Topology.Covering.Basic
 
 /-!
 # The signed radial cover of a real line bundle

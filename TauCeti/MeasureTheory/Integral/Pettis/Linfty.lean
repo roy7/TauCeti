@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.DoubleDual
-public import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
-public import TauCeti.MeasureTheory.Integral.Pettis.Basic
+import TauCeti.Analysis.Normed.Module.DoubleDual
+import TauCeti.MeasureTheory.Function.SimpleFunc.Dense
+import TauCeti.MeasureTheory.Integral.Pettis.Basic
 public import TauCeti.MeasureTheory.Integral.Pettis.DunfordLp
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Pettis integrals against essentially bounded multipliers

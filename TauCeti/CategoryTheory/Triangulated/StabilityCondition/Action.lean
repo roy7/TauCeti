@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Slicing.Shift
+import TauCeti.CategoryTheory.Triangulated.Slicing.Shift
 public import TauCeti.CategoryTheory.Triangulated.StabilityCondition.SupportProperty
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GL2PlusCover
 

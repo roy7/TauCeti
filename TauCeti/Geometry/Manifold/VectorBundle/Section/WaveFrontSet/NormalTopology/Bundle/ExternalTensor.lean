@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Extern
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.TensorProduct
 import TauCeti.Geometry.Manifold.BumpFunction
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.SmulLeft
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the external tensor product of distributional sections in the normal topology

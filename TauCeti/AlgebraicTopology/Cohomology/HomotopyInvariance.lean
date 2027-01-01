@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
 public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import Mathlib.Topology.Homotopy.Path
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy invariance of singular cohomology

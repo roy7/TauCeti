@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MatlisDuality.Finite
+import TauCeti.RingTheory.MatlisDuality.Finite
 import TauCeti.Algebra.Module.Dual.Bidual
+import TauCeti.RingTheory.MatlisDuality.Artinian
+import TauCeti.Algebra.Module.Injective.Cogenerator.LocalRing
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.RingTheory.Artinian.Defs
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Matlis duality for Artinian modules over a complete local ring

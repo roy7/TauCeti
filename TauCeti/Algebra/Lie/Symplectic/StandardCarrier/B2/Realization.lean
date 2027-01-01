@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.B2.Datum
 public import TauCeti.Algebra.Lie.Symplectic.StandardCarrier.Frobenius
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.OperatorCongr
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Torus.Restriction
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Realizing the pinned B₂ Chevalley datum on the rank-two symplectic carrier

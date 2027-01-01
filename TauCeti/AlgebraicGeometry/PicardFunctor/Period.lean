@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
 
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.Index
+import TauCeti.AlgebraicGeometry.GroupScheme.Torsor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The period and the index of a curve

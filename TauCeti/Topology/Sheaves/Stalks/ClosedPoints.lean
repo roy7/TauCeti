@@ -9,8 +9,10 @@ public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
 public import Mathlib.Topology.Sheaves.Abelian
 public import Mathlib.Topology.Sheaves.Points
-public import TauCeti.Topology.JacobsonSpace
-public import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.Topology.JacobsonSpace
+import TauCeti.Topology.Sheaves.Stalks
+import TauCeti.CategoryTheory.Limits.ConcreteCategory.ZeroObjects
+public import Mathlib.Topology.JacobsonSpace
 
 /-!
 # Sheaves on Jacobson spaces are detected at closed points

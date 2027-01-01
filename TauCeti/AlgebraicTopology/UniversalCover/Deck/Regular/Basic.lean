@@ -7,7 +7,7 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.Transitive
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Connected.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Fiber.Transport
 
 /-!
 # Regular deck actions on fibres

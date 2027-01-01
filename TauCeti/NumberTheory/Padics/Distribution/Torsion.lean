@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Normed.Group.Quotient
 public import TauCeti.NumberTheory.Padics.Distribution.AnalyticStage
 import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.Normed.Ring.Units
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Torsion and analytic-stage transitions

@@ -16,6 +16,7 @@ import TauCeti.Analysis.Normed.Field.FilledHull
 import TauCeti.Analysis.Normed.Field.Inversion
 import TauCeti.Analysis.Normed.Module.FilledHull
 import TauCeti.LinearAlgebra.Complex.Finrank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Riemann-sphere rational Runge approximation

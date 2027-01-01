@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.NeuralNetwork.Conv2d.SamePadding
-public import TauCeti.Analysis.NeuralNetwork.Conv2d.SupNorm
+import TauCeti.Analysis.NeuralNetwork.Conv2d.SamePadding
+import TauCeti.Analysis.NeuralNetwork.Conv2d.SupNorm
 public import TauCeti.Analysis.NeuralNetwork.Conv2d.Torus
 import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Worked examples: convolution layers and transposed convolutions

@@ -7,9 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.DirectSum.Finite
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Homology
-public import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Homology
+import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Chains
+import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
+import TauCeti.Algebra.Homology.ShortComplex.ModuleCat
+import Mathlib.RingTheory.HopkinsLevitzki
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Finiteness and Euler--Poincaré for homology with local coefficients

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Functor
-public import TauCeti.Geometry.Lie.Exponential.Generation
+import TauCeti.Geometry.Lie.Exponential.Generation
 public import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 import TauCeti.Geometry.Lie.Subgroup.Differential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Images of connected Lie groups

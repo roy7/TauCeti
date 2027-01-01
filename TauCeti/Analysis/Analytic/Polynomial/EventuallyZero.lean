@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 public import Mathlib.Topology.Algebra.Module.PerfectSpace
-public import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
+public import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!
 # Polynomials vanishing along a submersion

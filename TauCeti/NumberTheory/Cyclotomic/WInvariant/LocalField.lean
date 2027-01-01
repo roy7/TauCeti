@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Basic
-public import TauCeti.NumberTheory.LocalField.Padic
+import TauCeti.NumberTheory.LocalField.Padic
 public import TauCeti.RingTheory.RootsOfUnity.PPower
 import TauCeti.Algebra.CharP.Lemmas
 import TauCeti.Algebra.CharP.LocalRing
@@ -19,6 +19,11 @@ import TauCeti.NumberTheory.LocalField.NatCastValuation
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Torsion
 import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 import TauCeti.RingTheory.RootsOfUnity.Torsion
+import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
+import TauCeti.NumberTheory.LocalField.Teichmuller
+public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # The numbers `w_i(F)` of a local field

@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Data.Nat.Squarefree
 public import Mathlib.GroupTheory.Exponent
-public import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
+import TauCeti.GroupTheory.NormalSubgroup.MinimalNormal
+public import TauCeti.GroupTheory.NormalSubgroup.Lattice
+public import Mathlib.GroupTheory.Solvable
+public import Mathlib.Order.SupIndep
 
 /-!
 # The socle of a group

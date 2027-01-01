@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Contraction
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Contraction
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 /-!
 # Iterated Laplacians

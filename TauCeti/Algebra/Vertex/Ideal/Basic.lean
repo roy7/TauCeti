@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Hom
+import TauCeti.Algebra.Vertex.Hom
 public import TauCeti.Algebra.Vertex.Module.Restrict
 import TauCeti.Algebra.Vertex.SkewSymmetry
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Ideals of formal vertex algebras

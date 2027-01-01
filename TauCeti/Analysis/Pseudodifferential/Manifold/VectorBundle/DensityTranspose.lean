@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SchwartzKernel
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DensityTranspose
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.DensityTranspose
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.PairingDensity
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.DoubleDual
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Density transposes of pseudodifferential operators between bundles

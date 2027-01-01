@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm.SelfDual
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SelfDualQuadraticTwoForm
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.DifferentialOperator
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Seiberg–Witten map

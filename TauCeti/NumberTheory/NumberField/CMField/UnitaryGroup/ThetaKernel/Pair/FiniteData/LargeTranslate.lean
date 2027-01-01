@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.FiniteData
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.LocalDatum.WeilAction
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.LocalDatum.WeilAction
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IntegralOn
+public import TauCeti.RepresentationTheory.Smooth.CompactSupport
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Translating the large theta integral by finite points

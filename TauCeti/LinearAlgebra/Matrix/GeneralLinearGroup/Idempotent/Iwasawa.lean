@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.Algebra.Group.Submonoid.Units
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Idempotent
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Idempotent
 public import TauCeti.LinearAlgebra.Matrix.Idempotent.Basic
 public import TauCeti.RingTheory.Valuation.Pair
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Indicator
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.LinearAlgebra.Matrix.Rank.Idempotent
 import TauCeti.LinearAlgebra.Matrix.SmithNormalForm.ValuationPair
+public import TauCeti.RingTheory.Idempotents.Radical
 
 /-!
 # The Iwasawa decomposition along an idempotent

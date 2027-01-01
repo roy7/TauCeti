@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Iwasawa.PseudoIsomorphism
 import TauCeti.RingTheory.Iwasawa.StructureTheorem
 import TauCeti.RingTheory.PowerSeries.Weierstrass.HeightOne
 import TauCeti.RingTheory.RegularLocalRing.PowerSeries
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The structure theorem for Iwasawa modules

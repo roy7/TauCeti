@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.QuotientGroup.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Normal
-public import TauCeti.Algebra.AlgebraicGroup.Connected.Translation
-public import TauCeti.Algebra.AlgebraicGroup.FiniteType.ConnectedComponents
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Projection
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.Algebra.AlgebraicGroup.Connected.GroupScheme
+import TauCeti.Algebra.AlgebraicGroup.Connected.Normal
+import TauCeti.Algebra.AlgebraicGroup.Connected.Translation
+import TauCeti.Algebra.AlgebraicGroup.FiniteType.ConnectedComponents
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Projection
+import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Algebra.AlgebraicGroup.Connected.Comultiplication
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The component group of an affine group

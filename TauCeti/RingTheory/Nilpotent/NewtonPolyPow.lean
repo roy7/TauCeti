@@ -7,6 +7,11 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Pochhammer
 public import TauCeti.RingTheory.Nilpotent.BinomialPow
+import TauCeti.RingTheory.Binomial
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Newton polynomials for powers of a unipotent element

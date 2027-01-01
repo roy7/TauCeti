@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.QuarterPeriods
+import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.QuarterPeriods
 public import Mathlib.Analysis.Meromorphic.Order
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
+public import TauCeti.Analysis.SpecialFunctions.JacobiElliptic.Neville
+public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Modulus
 
 /-!
 # Zeros, poles, residues and special values of the Jacobian elliptic functions

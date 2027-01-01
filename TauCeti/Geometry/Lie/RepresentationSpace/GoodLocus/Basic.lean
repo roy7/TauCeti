@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Conjugation
+import TauCeti.Geometry.Lie.Adjoint.Conjugation
 public import TauCeti.Geometry.Lie.RepresentationSpace.SurfaceGroup
 public import TauCeti.GroupTheory.GroupAction.ConjAct.GoodHom
 import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
@@ -13,6 +13,7 @@ import TauCeti.Geometry.Lie.Subgroup.Center
 import TauCeti.Geometry.Manifold.GroupAction.Slice.OrbitType
 import TauCeti.Geometry.Manifold.Instances.Comap.Basic
 import TauCeti.Topology.Algebra.ProperAction.SubMulAction
+import TauCeti.GroupTheory.GroupAction.ConjAct.HomStabilizer
 
 /-!
 # The good locus of the representations of a surface group is a manifold

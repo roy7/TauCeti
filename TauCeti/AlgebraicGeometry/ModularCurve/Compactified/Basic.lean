@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.JMap
-public import TauCeti.AlgebraicGeometry.Normalization.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Nagata
+import TauCeti.AlgebraicGeometry.Normalization.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Nagata
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Normalization.Nagata
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
+public import TauCeti.RingTheory.Nagata
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+public import Mathlib.AlgebraicGeometry.Normalization
 
 /-!
 # The compactified coarse moduli scheme of a moduli problem

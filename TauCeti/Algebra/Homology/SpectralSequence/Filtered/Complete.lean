@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Subobject
+import TauCeti.Algebra.Homology.ModuleCat.Subobject
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
 public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Exhaustive
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Convergence for complete filtrations

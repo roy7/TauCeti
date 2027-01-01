@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 public import TauCeti.Geometry.Symplectic.Lagrangian.Manifold
 public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Exact Lagrangian maps

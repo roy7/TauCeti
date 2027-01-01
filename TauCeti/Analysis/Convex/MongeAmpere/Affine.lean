@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Convex.MongeAmpere.Basic
 import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import TauCeti.Data.EReal.Operations
 
 /-!
 # Affine renormalization of the Monge–Ampère measure

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Determinant
+import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Determinant
 public import TauCeti.NumberTheory.ModularForms.Newforms.Fields
 public import TauCeti.NumberTheory.ModularForms.Newforms.Satake
+public import TauCeti.NumberTheory.HeckeRing.GLn.HeckePolynomial.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RingTheory.PolynomialLaw.Determinant
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # The `GL₂` Hecke polynomial of a newform

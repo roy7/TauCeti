@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.Basic
-public import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
+import TauCeti.Probability.Exchangeability.PathSpace.ContractableLaw
 public import Mathlib.Order.Fin.Basic
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving

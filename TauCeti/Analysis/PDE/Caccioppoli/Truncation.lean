@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Caccioppoli.Basic
+import TauCeti.Analysis.PDE.Caccioppoli.Basic
 public import TauCeti.Analysis.Sobolev.W1p.ChainRule
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import TauCeti.Analysis.Sobolev.W1p.CompactSupport
+import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Caccioppoli inequality for truncations of weak subsolutions

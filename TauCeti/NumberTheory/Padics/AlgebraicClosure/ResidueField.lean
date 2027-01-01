@@ -10,7 +10,7 @@ public import Mathlib.NumberTheory.Padics.Complex
 public import Mathlib.NumberTheory.Padics.RingHoms
 public import Mathlib.RingTheory.Henselian
 public import TauCeti.NumberTheory.Padics.Complex.Basic
-public import TauCeti.Topology.Algebra.Valued.ResidueField
+import TauCeti.Topology.Algebra.Valued.ResidueField
 import Mathlib.Topology.Algebra.Valued.LocallyCompact
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.Henselian.Integral

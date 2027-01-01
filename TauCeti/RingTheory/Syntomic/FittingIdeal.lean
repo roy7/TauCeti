@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Smooth.CotangentRank
-public import TauCeti.RingTheory.Syntomic.Localization
+import TauCeti.RingTheory.Smooth.CotangentRank
+import TauCeti.RingTheory.Syntomic.Localization
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 import TauCeti.RingTheory.Smooth.KrullDimension
+public import TauCeti.RingTheory.Syntomic.StandardSyntomic
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.Smooth.Locus
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The smooth locus of a standard syntomic algebra

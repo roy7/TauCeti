@@ -8,6 +8,8 @@ module
 public import TauCeti.LowDimTopology.Bordered.TypeA.Morphism
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Basic
 import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The box tensor product of a type `DA` bimodule with morphisms of type `D` structures

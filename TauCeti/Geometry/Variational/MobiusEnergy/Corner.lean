@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Integrability.Rpow
+import TauCeti.Analysis.SpecialFunctions.Integrability.Rpow
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Möbius energy at a polygon corner

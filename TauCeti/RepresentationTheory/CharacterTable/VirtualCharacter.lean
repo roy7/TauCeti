@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Span.IntegralDescent
+import TauCeti.LinearAlgebra.Span.IntegralDescent
 public import TauCeti.RepresentationTheory.CharacterTable.Table
-public import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.FDRep.Basic
 import Mathlib.RingTheory.IntegralDomain
 import Mathlib.RepresentationTheory.Maschke
 import TauCeti.Algebra.Order.BigOperators.Ring.Finset
 import TauCeti.RepresentationTheory.Intertwining
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.SetTheory.Cardinal.Finite
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Algebra
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # The virtual-character lattice

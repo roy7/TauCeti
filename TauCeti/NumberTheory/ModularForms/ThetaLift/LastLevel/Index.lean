@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.FieldIndex
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.FieldIndex
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Index
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.LevelIndex
 
 /-!
 # The last-level index of a theta-lift chain

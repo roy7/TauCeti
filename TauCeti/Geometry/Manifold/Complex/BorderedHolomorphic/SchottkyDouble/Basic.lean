@@ -7,12 +7,15 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Double
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Interior
-public import TauCeti.Topology.Constructions.DoubleAlong.Separation
-public import TauCeti.Geometry.Manifold.Boundary.Derivative
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import TauCeti.Topology.Constructions.DoubleAlong.Separation
+import TauCeti.Geometry.Manifold.Boundary.Derivative
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 public import TauCeti.Geometry.Manifold.VectorField.StrictInward
+public import TauCeti.Topology.Constructions.DoubleAlong.Basic
+public import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 
 /-!
 # The Schottky double of a Riemann surface with boundary

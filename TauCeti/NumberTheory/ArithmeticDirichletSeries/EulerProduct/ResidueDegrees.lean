@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Basic
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Basic
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import Mathlib.NumberTheory.ArithmeticFunction.LFunction
 
 /-!
 # Local Euler factors and Dedekind zeta coefficients from residue degrees

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Star.StarProjection
-public import TauCeti.Algebra.Star.SelfAdjoint
+import TauCeti.Algebra.Star.SelfAdjoint
 import Mathlib.Tactic.NoncommRing
 import TauCeti.Algebra.Ring.Invertible
 

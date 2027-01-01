@@ -8,6 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.Boundary.Collar.ClosedBall.Smooth
 public import TauCeti.Geometry.RicciFlow.StandardCap.Truncation.Basic
 public import TauCeti.Geometry.RicciFlow.StandardCap.CylindricalEnd
+public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Boundary
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The round boundary collar of a compact standard cap

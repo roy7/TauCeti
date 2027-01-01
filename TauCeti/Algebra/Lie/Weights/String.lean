@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Weights.FormalCharacter
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Dimension.DirectSum
 
 /-!
 # The `α`-string of weights above a weight

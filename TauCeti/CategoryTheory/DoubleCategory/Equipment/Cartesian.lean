@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.LooseArrow.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.Opposite
+import TauCeti.CategoryTheory.FiberedCategory.Opposite
+public import Mathlib.CategoryTheory.FiberedCategory.Cocartesian
+import TauCeti.CategoryTheory.FiberedCategory.Fibered.Basic
+public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 
 /-!
 # Cartesian and opcartesian cells in pseudo double categories

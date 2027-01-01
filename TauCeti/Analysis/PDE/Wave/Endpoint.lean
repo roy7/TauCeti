@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Strichartz.Admissible
-public import TauCeti.Analysis.PDE.Wave.Strichartz
+import TauCeti.Analysis.PDE.Strichartz.Admissible
+import TauCeti.Analysis.PDE.Wave.Strichartz
 import TauCeti.Analysis.Fourier.LittlewoodPaley
 import TauCeti.Analysis.PDE.Strichartz.Retarded
 import TauCeti.Data.ENNReal.Inv
@@ -15,6 +15,10 @@ import TauCeti.MeasureTheory.Function.Lp.MixedNorm.Bounded
 import TauCeti.MeasureTheory.Function.Lp.Star
 import TauCeti.MeasureTheory.Integral.Dilation
 import TauCeti.MeasureTheory.Integral.Kernel.Pairing
+import TauCeti.Analysis.PDE.Wave.Dispersive
+public import TauCeti.Analysis.PDE.Wave.HalfWave
+import TauCeti.Analysis.PDE.Strichartz.Endpoint
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley
 
 /-!
 # The endpoint Strichartz estimate for the frequency-localized wave equation

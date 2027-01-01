@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Adjoint
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Patching semi-Fredholm estimates on punctured domains

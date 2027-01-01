@@ -10,13 +10,14 @@ public import Mathlib.GroupTheory.Torsion
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.Neat
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import Mathlib.LinearAlgebra.Eigenspace.Matrix
 import TauCeti.Examples.LinearAlgebra.Matrix.Neat
 import TauCeti.GroupTheory.OrderOfElement.InfiniteOrder
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Neat
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Neat.Basic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Examples around Selberg's lemma

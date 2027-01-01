@@ -19,6 +19,8 @@ import TauCeti.Probability.GeneratingFunction.Complex
 import TauCeti.Probability.LocalLimit.LargestProbability
 import TauCeti.Probability.LocalLimit.Stable.NormalAttraction
 import TauCeti.Probability.RandomWalk.PassageTime
+import TauCeti.Probability.Distributions.Stable.NormalAttraction
+import TauCeti.Probability.Distributions.Levy.CharFun
 
 /-!
 # Stable limit theorems for passage times of the simple random walk

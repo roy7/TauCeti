@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Reflection
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Reflection
 public import Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate
 public import Mathlib.LinearAlgebra.RootSystem.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Indivisible
 import TauCeti.LinearAlgebra.RootSystem.Weyl.PositiveSystem
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Decomposition
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Sl2
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The restricted root pairing

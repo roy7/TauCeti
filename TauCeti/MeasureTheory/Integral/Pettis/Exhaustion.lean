@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.Pettis.VectorMeasure
-public import TauCeti.MeasureTheory.VectorMeasure.Exhaustion
+import TauCeti.MeasureTheory.VectorMeasure.Exhaustion
 import TauCeti.MeasureTheory.Integral.Pettis.SigmaFinite
+public import TauCeti.MeasureTheory.Measure.FiniteMeasuredSets
 
 /-!
 # Finite-measure approximation of Pettis set integrals

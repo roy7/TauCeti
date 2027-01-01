@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.Algebra.MvPolynomial.PDeriv
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Infinitesimal.InfinitesimallyLinear
-public import TauCeti.RingTheory.Derivation.Ideal
-public import TauCeti.RingTheory.Derivation.Quotient.Basic
+import TauCeti.RingTheory.Derivation.Ideal
+import TauCeti.RingTheory.Derivation.Quotient.Basic
 public import TauCeti.RingTheory.MvPolynomial.Jacobian.Basic
 
 /-!

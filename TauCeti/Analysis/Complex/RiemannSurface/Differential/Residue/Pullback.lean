@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Pullback
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Basic
+import TauCeti.Analysis.Contour.Residue.ChangeOfVariables
+import TauCeti.Geometry.Manifold.Complex.Chart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Residues of pulled-back `1`-forms

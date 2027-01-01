@@ -8,12 +8,17 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.QuarterPinching
 public import TauCeti.Geometry.Manifold.Complex.Ball.Connection
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.FourTensor.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
 import TauCeti.Analysis.Complex.NegLogOneSubNormSq
 import TauCeti.Analysis.InnerProductSpace.Projection.OrthogonalVector
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
+import TauCeti.Analysis.InnerProductSpace.Gram.Pair
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The curvature of the complex unit ball

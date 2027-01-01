@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SimpleMapping
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SimpleMapping
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.SimpleBoundary
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Compactification
+public import TauCeti.Topology.FilledHull
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The filled interior of a simple Schwarz--Christoffel polygon

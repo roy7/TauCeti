@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.Gray.Distribution
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Opens
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.LocalDiffeomorph
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Opens
 import TauCeti.Geometry.Contact.Gray.Stationary
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.MFDeriv
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+public import Mathlib.Geometry.Manifold.BumpFunction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Relative Gray stability for families of contact structures

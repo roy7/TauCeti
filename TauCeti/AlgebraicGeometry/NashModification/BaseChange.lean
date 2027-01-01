@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Functor
 public import TauCeti.AlgebraicGeometry.NashModification.Basic
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Classified
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
 
 /-!
 # Restriction and flat base change of the Nash modification

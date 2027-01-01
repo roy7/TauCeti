@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Semiclassical.Trace
+import TauCeti.Analysis.Sobolev.Semiclassical.Trace
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
+public import TauCeti.Analysis.Sobolev.Semiclassical.UniformlyLocal.Mixed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Traces of the mixed semiclassical Sobolev norms on the fibres of a tube

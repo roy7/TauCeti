@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Order.Interval.Set.UnorderedInterval
+import TauCeti.Order.Interval.Set.UnorderedInterval
 
 /-!
 # Lebesgue measure of intervals and centered interval differences

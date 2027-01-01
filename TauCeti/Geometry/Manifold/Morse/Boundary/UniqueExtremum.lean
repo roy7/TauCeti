@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
 import TauCeti.Geometry.Manifold.Morse.Stable.Embedding
 import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The mod-two Morse boundary at a unique maximum and a unique minimum

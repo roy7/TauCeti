@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.PointsFunctor.Charted
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Separated
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
 
 /-!

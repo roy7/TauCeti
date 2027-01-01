@@ -5,16 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Tamagawa
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MinimalRealPeriod
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Tamagawa
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MinimalRealPeriod
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.DefectIdeal
-public import TauCeti.RingTheory.FractionalIdeal.Norm
+import TauCeti.RingTheory.FractionalIdeal.Norm
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 -- Proof-only: existence of a reduced global minimal equation over `ℚ` in every variable-change
 -- orbit, and the finite-place product formula for normalized absolute values.
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Reduced
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ProductFormula
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Isogeny.Ratio
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Tamagawa.Product
+public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.RealPeriod
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.RealPeriod
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Cokernel
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InvariantDifferential
+public import Mathlib.RingTheory.FractionalIdeal.Norm
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The global product formula for local Kummer ratios

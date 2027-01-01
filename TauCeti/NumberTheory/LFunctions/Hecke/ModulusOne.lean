@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
-public import TauCeti.NumberTheory.LFunctions.Hecke.ChangeModulus
-public import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Cancellation
+import TauCeti.NumberTheory.LFunctions.DedekindZeta.Completed
+import TauCeti.NumberTheory.LFunctions.Hecke.ChangeModulus
+import TauCeti.NumberTheory.NumberField.Global.RayClass.Character.Cancellation
 import TauCeti.NumberTheory.LFunctions.DedekindZeta.WeightedClassSum
 import TauCeti.NumberTheory.LFunctions.Hecke.Orthogonality
+public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Cancellation
+import TauCeti.Analysis.Complex.HalfPlane.Identity
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Trivial
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Continuation for characters of the ordinary ideal class group

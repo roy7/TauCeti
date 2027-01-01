@@ -8,13 +8,14 @@ module
 public import Mathlib.Probability.Distributions.Uniform
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.MarkovChain.Examples.RandomTransposition.Basic
-public import TauCeti.Probability.MarkovChain.Mixing
-public import TauCeti.Probability.MarkovChain.RandomWalk
+import TauCeti.Probability.MarkovChain.Mixing
+import TauCeti.Probability.MarkovChain.RandomWalk
 import TauCeti.Analysis.SpecialFunctions.Exp.BinomialApproximation
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.Probability.Approximation.Poisson.EmptyBoxes
 import TauCeti.Probability.Distributions.Uniform.Permutation
 import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
 
 /-!
 # A lower bound for the mixing time of random transpositions

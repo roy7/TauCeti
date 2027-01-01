@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Bound
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.Bound
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.SingularReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Invariance
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.TateAlgorithm
+public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.LocalIndex
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Local Tamagawa numbers

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Equivariance
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Equivariance
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finite place orbits under algebraic extension of constants

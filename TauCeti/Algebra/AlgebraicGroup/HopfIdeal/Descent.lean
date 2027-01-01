@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange.Free
 public import Mathlib.FieldTheory.Galois.Basic
 import TauCeti.Algebra.TensorProduct.Galois
 public import Mathlib.FieldTheory.Galois.IsGaloisGroup
+import TauCeti.LinearAlgebra.TensorProduct.Basis
 
 /-!
 # Descent of Hopf ideals

@@ -8,7 +8,7 @@ module
 public import Mathlib.Combinatorics.Enumerative.Partition.Glaisher
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
 public import Mathlib.RingTheory.PowerSeries.Derivative
-public import TauCeti.Combinatorics.Enumerative.Partition.Basic
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
 import TauCeti.Combinatorics.Enumerative.Partition.Conjugate
 import TauCeti.Data.Nat.Interval
 import TauCeti.RingTheory.PowerSeries.Basic

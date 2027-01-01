@@ -15,6 +15,7 @@ import TauCeti.Probability.LocalLimit.CharFun
 import TauCeti.Probability.LocalLimit.Norming
 import TauCeti.Probability.LocalLimit.RealLattice
 import TauCeti.Probability.LocalLimit.Stable.CharFun
+import TauCeti.Probability.InfinitelyDivisible.DomainOfAttraction.Basic
 
 /-!
 # Gnedenko's lattice local limit theorem in a stable domain of attraction

@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.ERealExp
 public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Reduced volume of an evolving Riemannian metric

@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Matching
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Matching
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Matching the levels along the input ends of the input-exchange family with its end orbits

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.DifferentialForm.Wp
 import Mathlib.MeasureTheory.Function.Holder
 import TauCeti.Analysis.Sobolev.DifferentialForm.Leibniz
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Scalar multiplication of Sobolev differential forms

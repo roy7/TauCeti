@@ -8,9 +8,11 @@ module
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import Mathlib.RingTheory.HopfAlgebra.Convolution
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Topology.Algebra.PointTopology.Separation
 import TauCeti.Topology.Separation.Hausdorff
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Prime-units of an affine group over `ℚ`

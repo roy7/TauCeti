@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.InfinitelyDivisible.Affine
-public import TauCeti.Probability.LevyProcesses.Poisson.Basic
-public import TauCeti.Probability.LevyProcesses.SpectrallyPositive.Triplet
+import TauCeti.Probability.LevyProcesses.Poisson.Basic
+import TauCeti.Probability.LevyProcesses.SpectrallyPositive.Triplet
+public import TauCeti.Probability.LevyProcesses.SpectrallyPositive.Basic
+public import TauCeti.Probability.Process.Poisson.Filtered
+public import TauCeti.Probability.InfinitelyDivisible.Poisson
 
 /-!
 # Examples: spectral positivity through the triplet

@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
-public import TauCeti.Algebra.Homology.ModuleCat.Finrank
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
+import TauCeti.Algebra.Homology.EulerCharacteristic.MorseInequalities
+import TauCeti.Algebra.Homology.ModuleCat.Finrank
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Singular
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+public import TauCeti.AlgebraicTopology.Cellular.Chains
+import TauCeti.Algebra.Category.ModuleCat.AB
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
+import Mathlib.Algebra.Polynomial.Coeff
+public import Mathlib.Algebra.Polynomial.Basic
 
 /-!
 # The Morse inequalities for CW complexes

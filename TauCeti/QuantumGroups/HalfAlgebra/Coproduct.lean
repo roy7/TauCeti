@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 public import TauCeti.Algebra.FreeAlgebra.BraidedCoproduct
-public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+import TauCeti.QuantumGroups.HalfAlgebra.Basic
 public import TauCeti.QuantumGroups.HalfAlgebra.Normalization
 
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
@@ -17,6 +17,7 @@ import TauCeti.Algebra.Star.Free
 import TauCeti.Algebra.Coalgebra.Contraction
 import TauCeti.LinearAlgebra.BilinearForm.TensorProduct
 import TauCeti.LinearAlgebra.BilinearForm.TensorProduct.BilinMap
+import TauCeti.Algebra.FreeAlgebra
 
 /-!
 # The free braided coproduct for Lusztig's half

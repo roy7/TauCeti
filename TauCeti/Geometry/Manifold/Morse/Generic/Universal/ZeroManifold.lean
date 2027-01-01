@@ -7,10 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Manifold.Morse.Generic.Universal.Differential
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothZero
 import Mathlib.Topology.Algebra.Module.Equiv.Submodule
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Banach
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Geometry.Manifold.Morse.Generic.Universal.Linearization
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Covector
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
+public import TauCeti.Analysis.Fredholm.Parametric
+import TauCeti.Analysis.Fredholm.Basic
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 /-!
 # The universal zero manifold of the universal differential

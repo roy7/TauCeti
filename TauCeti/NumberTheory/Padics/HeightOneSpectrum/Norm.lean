@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.InfiniteSum.Defs
-public import TauCeti.NumberTheory.Padics.HeightOneSpectrum
-public import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import TauCeti.NumberTheory.Padics.HeightOneSpectrum
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.Topology.Algebra.InfiniteSum.Basic
+public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 
 /-!
 # Absolute norms of ideals in a ring of integers of the rationals

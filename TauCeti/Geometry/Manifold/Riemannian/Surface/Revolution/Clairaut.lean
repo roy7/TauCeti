@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Basic
 public import Mathlib.Analysis.Calculus.Deriv.Pow
-public import TauCeti.Analysis.Calculus.MeanValue
+import TauCeti.Analysis.Calculus.MeanValue
 public import Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic
 
 /-!

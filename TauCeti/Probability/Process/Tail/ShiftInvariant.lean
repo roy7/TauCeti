@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Shift
 public import TauCeti.Probability.Process.Tail.Basic
 public import Mathlib.MeasureTheory.MeasurableSpace.Invariants
 public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 public import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Function.FactorsThrough
+public import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!
 # The shift-invariant σ-algebra: its place below the path tail, and its stability under reindexing

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Normalization.UniversalProperty
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Normal
+public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+public import Mathlib.AlgebraicGeometry.Normalization
 
 /-!
 # Checks for the universal property of normalization

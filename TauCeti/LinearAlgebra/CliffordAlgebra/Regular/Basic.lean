@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
+import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 public import TauCeti.LinearAlgebra.CliffordAlgebra.ScalarTrace.Basic
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Isometry
 import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
 
 /-!
 # The opposite-sign Clifford action on the regular module

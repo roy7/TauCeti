@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.DiscCharge.SliceMeasure
-public import TauCeti.MeasureTheory.Integral.Tent
+import TauCeti.MeasureTheory.Integral.Tent
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.Polynomial.SimpleRoots.Lipschitz
 import TauCeti.Topology.Algebra.Support.Prod
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lower density of the normalized current from its slices

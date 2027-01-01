@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-import TauCeti.CategoryTheory.Preadditive.Endomorphism
+public import TauCeti.CategoryTheory.Preadditive.Endomorphism
 public import TauCeti.Algebra.Category.FrobeniusModuleCat.Abelian
 public import TauCeti.LinearAlgebra.End.SemilinearCentralizer
+import TauCeti.LinearAlgebra.LinearIndependent.Semilinear
 
 /-!
 # Endomorphisms, automorphisms, and fixed-ring linearity of Frobenius modules

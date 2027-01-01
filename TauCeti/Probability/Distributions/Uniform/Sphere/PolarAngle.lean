@@ -11,6 +11,8 @@ import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Probability.Distributions.Beta.Symmetric
 import TauCeti.Probability.Distributions.Uniform.Sphere.Coordinate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The polar-angle density of the uniform law on the sphere

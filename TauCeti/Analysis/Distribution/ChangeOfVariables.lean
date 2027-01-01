@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.LinearEquiv
-public import TauCeti.Analysis.Distribution.Restriction
+import TauCeti.Analysis.Distribution.Restriction
 public import TauCeti.Analysis.Distribution.TemperedDistribution.ChangeOfVariables
 public import TauCeti.Analysis.Distribution.TemperedDistribution.Cutoff
 public import TauCeti.Analysis.Distribution.TestFunction.ChangeOfVariables

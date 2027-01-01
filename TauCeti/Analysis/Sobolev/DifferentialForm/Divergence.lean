@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.DifferentialForm.Duality
+import TauCeti.Analysis.Sobolev.DifferentialForm.Duality
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.Analysis.InnerProductSpace.Dual
+public import TauCeti.Analysis.Sobolev.DifferentialForm.WeakExtDeriv
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Covector
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Weak divergence as exterior differentiation

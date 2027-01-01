@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Grading
 import TauCeti.RepresentationTheory.KLR.Cyclotomic.BaseChange.Grading
 import TauCeti.LinearAlgebra.TensorProduct.Decomposition
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 
 /-!
 # Scalar extension of graded cyclotomic blocks

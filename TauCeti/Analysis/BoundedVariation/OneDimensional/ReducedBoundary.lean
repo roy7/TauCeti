@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
-public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
+import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
 import TauCeti.Analysis.BoundedVariation.ReducedBoundary.LowDimension
+public import TauCeti.Analysis.BoundedVariation.VariationMeasure
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+public import TauCeti.Analysis.BoundedVariation.Perimeter
 
 /-!
 # The perimeter measure on the line

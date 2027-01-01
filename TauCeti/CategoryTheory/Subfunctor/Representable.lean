@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.MorphismProperty.Representable
 public import Mathlib.CategoryTheory.Subfunctor.Image
 public import Mathlib.CategoryTheory.Subfunctor.Sieves
 public import Mathlib.CategoryTheory.Yoneda
-public import TauCeti.CategoryTheory.Subfunctor.Image
+import TauCeti.CategoryTheory.Subfunctor.Image
 
 import TauCeti.CategoryTheory.Subfunctor.Pullback
 

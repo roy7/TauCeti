@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TestFunction.Lp
+import TauCeti.Analysis.Distribution.TestFunction.Lp
 public import TauCeti.Analysis.Fourier.Laplacian.Symbol
-public import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.Analysis.Fourier.LpSpace
 public import TauCeti.Analysis.Fourier.PhaseGroup
 public import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakLaplacianLp
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Bottom
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.EssentialSpectrum
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
+import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
 public import TauCeti.MeasureTheory.Function.Lp.MaximalMultiplication.Basic
 public import Mathlib.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TestFunction.Schwartz

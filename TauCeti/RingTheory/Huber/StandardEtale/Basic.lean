@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.QuotientMapping
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Polydisc
 import Mathlib.Topology.Algebra.Group.Neighborhood
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
 import TauCeti.Topology.Algebra.IsUniformGroup.Quotient
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Basic
+public import TauCeti.RingTheory.Huber.WeightedEval.Map
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Topology.Algebra.Ring.Ideal
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Standard étale presentations of Huber pairs over complete Tate pairs

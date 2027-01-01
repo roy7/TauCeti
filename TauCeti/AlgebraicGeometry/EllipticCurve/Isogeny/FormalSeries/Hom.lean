@@ -5,18 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.MvPowerSeries
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Neg
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Neg
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Order
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.BaseChange
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
-public import TauCeti.RingTheory.FormalGroup.Hom.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+import TauCeti.RingTheory.FormalGroup.Hom.Basic
 public import TauCeti.RingTheory.FormalGroup.ZSMul
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic
 import TauCeti.RingTheory.MvPowerSeries.Substitution
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Formal power series of morphisms and formal-group homomorphisms

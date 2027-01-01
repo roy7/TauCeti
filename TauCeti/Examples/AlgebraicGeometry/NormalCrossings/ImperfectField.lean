@@ -8,14 +8,16 @@ module
 public import Mathlib.FieldTheory.Finite.Basic
 public import Mathlib.FieldTheory.RatFunc.Degree
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-public import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
-public import TauCeti.AlgebraicGeometry.NormalCrossings.AlgebraicChart
+import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
+import TauCeti.AlgebraicGeometry.NormalCrossings.AlgebraicChart
 import Mathlib.FieldTheory.KummerPolynomial
 import TauCeti.Algebra.Polynomial.XPow.SubC
 import TauCeti.AlgebraicGeometry.IdealSheaf.Extension
 import TauCeti.AlgebraicGeometry.NormalCrossings.AffineLine
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.FieldTheory.RatFunc.Valuation
+public import TauCeti.AlgebraicGeometry.NormalCrossings.Relative
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Normal crossings versus relative normal crossings over imperfect fields

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Triangulation.Chains
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The ordered triangulation and the cubical–simplicial comparison

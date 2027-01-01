@@ -8,8 +8,9 @@ module
 public import TauCeti.RingTheory.DifferentialPolynomial.LambdaBracket.Basic
 public import TauCeti.RingTheory.DifferentialPolynomial.Mode
 public import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.CompletedLaurentSeries.Derivation
-public import TauCeti.RingTheory.Poisson.LaurentCoordinateAlgebra
+import TauCeti.RingTheory.Poisson.LaurentCoordinateAlgebra
 import TauCeti.RingTheory.LaurentSeries.CoordinateAlgebra.CompletedLaurentSeries.Topology
+public import TauCeti.RingTheory.Poisson.Basic
 
 /-!
 # λ-brackets and Poisson brackets of modes

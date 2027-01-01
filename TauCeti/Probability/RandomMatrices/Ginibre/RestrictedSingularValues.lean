@@ -15,6 +15,7 @@ import TauCeti.Probability.Concentration.Poincare.Gaussian.LogSobolev.Multivaria
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.RandomMatrices.Ginibre.Gordon
 import TauCeti.Probability.RandomMatrices.Ginibre.OperatorNorm
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restricted singular values of a Gaussian matrix

@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.Padics.PrincipalUnits
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.NumberTheory.Padics.DyadicUnits
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Serre's sign functions on `ℤ_2ˣ` and the square classes of `2`-adic units

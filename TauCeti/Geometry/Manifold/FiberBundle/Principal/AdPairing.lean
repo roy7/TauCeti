@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
-public import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm
-public import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.Submersion.Basic
 
 /-!
 # Invariant pairings of tensorial forms

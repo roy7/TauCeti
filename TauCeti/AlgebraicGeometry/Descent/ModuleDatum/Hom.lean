@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Inserter.Basic
 public import TauCeti.AlgebraicGeometry.Descent.ModuleDatum.Effective
 public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of descent data on sheaves of modules, and their descent

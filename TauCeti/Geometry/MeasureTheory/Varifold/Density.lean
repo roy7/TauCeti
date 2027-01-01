@@ -13,6 +13,8 @@ import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Measure
 import TauCeti.Geometry.MeasureTheory.Varifold.FirstVariation.Restrict
 import TauCeti.Geometry.MeasureTheory.Varifold.Monotonicity.Identity
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Monotonicity of the mass ratio and densities of Euclidean varifolds

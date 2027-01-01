@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Norm.Limit
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
+public import Mathlib.Topology.LocallyConstant.Basic
+import Mathlib.RingTheory.Norm.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Galois action on norm-compatible principal units

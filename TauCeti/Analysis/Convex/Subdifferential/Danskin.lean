@@ -17,6 +17,9 @@ import TauCeti.Analysis.Convex.Subdifferential.MaxFormula
 import TauCeti.Analysis.Convex.Subgradient.Image
 import TauCeti.Topology.Algebra.Module.AddSMul
 import TauCeti.Topology.Semicontinuity.CompactInfimum
+import TauCeti.Analysis.Convex.Subdifferential.InnerProduct
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Danskin's theorem

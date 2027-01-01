@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Coefficients
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Filtration
 public import TauCeti.Algebra.Homology.DG.Twisted.Continuation
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination

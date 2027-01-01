@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Poisson.Characterization
-public import TauCeti.Probability.Process.Poisson.Simplicity
-public import TauCeti.Probability.Independence.Process.HasIndepIncrements
+import TauCeti.Probability.Process.Poisson.Characterization
+import TauCeti.Probability.Process.Poisson.Simplicity
+import TauCeti.Probability.Independence.Process.HasIndepIncrements
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.IdentDistrib
 
 /-!
 # The microscopic characterization of Poisson counts

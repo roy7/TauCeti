@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.BaseChange.Invariants
-public import TauCeti.RepresentationTheory.BaseChange.Noetherian
+import TauCeti.RepresentationTheory.BaseChange.Invariants
+import TauCeti.RepresentationTheory.BaseChange.Noetherian
 public import TauCeti.RepresentationTheory.OfGL
+public import TauCeti.RepresentationTheory.BaseChange
+import TauCeti.RepresentationTheory.Invariants
 
 /-!
 # Scalar extension of a matrix representation

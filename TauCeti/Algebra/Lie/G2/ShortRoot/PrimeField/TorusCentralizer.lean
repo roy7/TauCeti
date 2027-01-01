@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
-public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Diagonal
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Diagonal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # The centralizer of the short-root G₂ weight torus

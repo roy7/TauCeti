@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
-public import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
 public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.Cohomology.ConstantField
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Genus and Euler characteristic of geometrically connected schemes

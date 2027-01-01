@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Transforms
-public import TauCeti.Probability.Distributions.Gaussian.Quantile
+import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Transforms
+import TauCeti.Probability.Distributions.Gaussian.Quantile
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import TauCeti.Probability.Quantile
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Quantiles of proper complex Gaussian real projections

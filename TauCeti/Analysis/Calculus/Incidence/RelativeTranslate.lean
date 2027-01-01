@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Incidence.FiniteDimensional
+import TauCeti.Analysis.Calculus.Incidence.FiniteDimensional
 public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.Deriv.Pow
@@ -14,6 +14,9 @@ import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Measure.OpenPos
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+public import TauCeti.Analysis.Calculus.Incidence.Basic
+public import Mathlib.MeasureTheory.Group.Measure
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Relative translation families and small transverse perturbations

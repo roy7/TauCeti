@@ -13,6 +13,10 @@ public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Complex
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Concat
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Yoneda lemma for right A-infinity modules

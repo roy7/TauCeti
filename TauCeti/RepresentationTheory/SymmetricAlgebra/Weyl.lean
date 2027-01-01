@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Pseudoreflection
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Coinvariant.HilbertSeries
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Jacobian
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Pseudoreflection
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Coinvariant.HilbertSeries
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Hyperplane.Jacobian
 public import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Invariants
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.ActsBy
@@ -16,6 +16,20 @@ import TauCeti.RepresentationTheory.SymmetricAlgebra.CoprimeExponents
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Degrees
 import TauCeti.RepresentationTheory.SymmetricAlgebra.Free
 import TauCeti.RepresentationTheory.SymmetricAlgebra.ShephardTodd
+import TauCeti.RepresentationTheory.Weyl.Reflections
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Flat
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.HilbertIdeal
+public import TauCeti.RingTheory.GradedAlgebra.Quotient
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.RingTheory.PowerSeries.WellKnown
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # Polynomial invariants, degrees, and Jacobian of a Weyl group: complements

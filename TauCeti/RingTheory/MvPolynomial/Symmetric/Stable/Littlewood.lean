@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Partitions
-public import TauCeti.Combinatorics.Young.VerticalStrip
+import TauCeti.Combinatorics.Young.Partitions
+import TauCeti.Combinatorics.Young.VerticalStrip
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Completion
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Pieri
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Pieri
 import TauCeti.Algebra.BigOperators.Finset.Filter
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Specialization
 import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+import TauCeti.RingTheory.PowerSeries.Rescale
 
 /-!
 # Littlewood's identities for sums of Schur functions

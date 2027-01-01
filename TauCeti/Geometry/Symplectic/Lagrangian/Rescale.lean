@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
 public import TauCeti.Geometry.Symplectic.Lagrangian.SymplecticTangent
 public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Lagrangian maps under constant rescaling

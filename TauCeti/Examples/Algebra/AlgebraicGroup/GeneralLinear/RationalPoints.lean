@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.RootGroups
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Vanishing
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.RootGroups
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.RootGroups.RationalPoints
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Density of rational points of `GL_n` from its root groups

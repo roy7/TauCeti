@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
-public import TauCeti.GroupTheory.Perm.DistErr.Invariance
+import TauCeti.Combinatorics.CoboundaryExpansion.CheegerConstant
+import TauCeti.GroupTheory.Perm.DistErr.Invariance
 import TauCeti.Combinatorics.CoboundaryExpansion.StarBound
 import Mathlib.Tactic.Linarith
+public import TauCeti.GroupTheory.Perm.DistErr.Basic
+public import TauCeti.Combinatorics.CoboundaryExpansion.Cochain.Basic
 
 /-!
 # The cross-degree coboundary Cheeger constant

@@ -11,7 +11,8 @@ public import Mathlib.CategoryTheory.Bicategory.Modification.Pseudo
 public import Mathlib.CategoryTheory.Sites.Descent.IsPrestack
 public import TauCeti.CategoryTheory.Groupoid.ActionCategory.TwoTermComplex.Basic
 public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
-public import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Sites.Whiskering
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The prestack of quotient groupoids of a presheaf of two-term complexes

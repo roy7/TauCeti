@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.AEStabilizer
+import TauCeti.MeasureTheory.Group.AEStabilizer
 public import TauCeti.Topology.Algebra.Group.ContinuousAut.ContractingSubgroup
+public import Mathlib.MeasureTheory.Group.AEStabilizer
 
 /-!
 # The Mautner phenomenon for a single event

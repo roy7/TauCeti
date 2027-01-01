@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CStarAlgebra.State.Pure
+import TauCeti.Analysis.CStarAlgebra.State.Pure
 public import TauCeti.Analysis.CStarAlgebra.Matrix.VectorState
 public import Mathlib.Topology.UnitInterval
 import TauCeti.Examples.Analysis.CStarAlgebra.State.Extension
 import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extensions of the pure state `δ₀` of `C[0,1]` to `M₂(C[0,1])`

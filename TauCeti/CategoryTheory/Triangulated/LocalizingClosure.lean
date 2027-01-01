@@ -7,9 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 public import Mathlib.CategoryTheory.Triangulated.Generators
-public import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
-public import TauCeti.CategoryTheory.Preadditive.EilenbergSwindle
-public import TauCeti.CategoryTheory.Triangulated.Opposite.Subcategory
+import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+import TauCeti.CategoryTheory.Preadditive.EilenbergSwindle
+import TauCeti.CategoryTheory.Triangulated.Opposite.Subcategory
 import TauCeti.CategoryTheory.Triangulated.FullSubcategory
 
 /-!

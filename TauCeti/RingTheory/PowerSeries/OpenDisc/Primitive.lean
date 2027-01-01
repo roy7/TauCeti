@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Derivative
-public import TauCeti.RingTheory.PowerSeries.OpenDisc.Radius
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Radius
 public import TauCeti.RingTheory.PowerSeries.Primitive
 import TauCeti.RingTheory.MvPowerSeries.Primitive.GaussNorm
 import TauCeti.RingTheory.PowerSeries.TateAlgebra
+public import TauCeti.RingTheory.PowerSeries.Radius
 
 /-!
 # Primitives of series on an open disc

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Limits.Types.Pushouts
-public import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import TauCeti.CategoryTheory.Limits.Types.Pushouts
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+import Mathlib.Topology.Category.TopCat.Limits.Basic
+public import Mathlib.Topology.Category.TopCat.Basic
+public import Mathlib.CategoryTheory.Limits.Shapes.Products
+public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Open embeddings from pushouts and coproducts in `TopCat`

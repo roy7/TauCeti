@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Padics.Complex
-public import TauCeti.NumberTheory.LocalField.IwasawaLog.Decomposition
+import TauCeti.NumberTheory.LocalField.IwasawaLog.Decomposition
+public import TauCeti.NumberTheory.Padics.IwasawaLog
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Field.Instances
 
 /-!
 # The Iwasawa logarithm on the p-adic complex numbers

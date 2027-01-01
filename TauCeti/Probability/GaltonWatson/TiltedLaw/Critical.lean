@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.GaltonWatson.TiltedLaw.Mean
+import TauCeti.Probability.GaltonWatson.TiltedLaw.Mean
 import TauCeti.Analysis.Analytic.ENNRealSeries
+public import TauCeti.Probability.GaltonWatson.TiltedLaw.Basic
 
 /-!
 # The critical tilt of a weight sequence

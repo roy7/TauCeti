@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Cocycle
+import TauCeti.Algebra.Polynomial.Laurent.Coeff
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The group of grading cocycles up to cohomology

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.SerreGraph
-public import TauCeti.Combinatorics.Graph.Serre.Leaf
+import TauCeti.Combinatorics.Graph.Serre.Leaf
 
 /-!
 # Marks on the contracted components of a tree of components

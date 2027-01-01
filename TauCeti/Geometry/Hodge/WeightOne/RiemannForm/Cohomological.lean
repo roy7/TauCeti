@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Hodge.Dual.Polarization
+import TauCeti.Geometry.Hodge.Dual.Polarization
 public import TauCeti.Geometry.Hodge.WeightOne.Cohomological
-public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Homological
+import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Homological
+public import TauCeti.Geometry.Hodge.WeightOne.RiemannForm.Basic
+public import TauCeti.LinearAlgebra.BilinearForm.Dual.Form
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The polarization of the cohomological Hodge structure by a Riemann form

@@ -14,6 +14,8 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.ShellPotential
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Gauss's law for the Newtonian potential on spheres

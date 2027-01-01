@@ -21,6 +21,8 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
 import TauCeti.MeasureTheory.Function.LpSeminorm.Reflection
 import TauCeti.Probability.Distributions.Gaussian.LpSpan
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The Gaussian norm on the complexification of a real normed space

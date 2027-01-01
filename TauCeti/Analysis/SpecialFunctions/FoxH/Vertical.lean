@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.FoxH.Basic
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Affine
+import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Affine
 import TauCeti.Analysis.Complex.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Basic.Complex.BigOperators
 import TauCeti.MeasureTheory.Integral.Exp.Decay
 import TauCeti.Topology.Compactness.Normed
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Fox `H` kernels on vertical strips and lines

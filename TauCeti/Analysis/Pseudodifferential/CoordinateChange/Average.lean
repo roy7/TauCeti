@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Amplitude.Integral
-public import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Basic
+import TauCeti.Analysis.Pseudodifferential.Amplitude.Integral
+import TauCeti.Analysis.Pseudodifferential.CoordinateChange.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Calculus.ApproximatesLinearOn.Extension
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Map
 import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.SmulLeft
 import TauCeti.Analysis.Calculus.ContinuousLinearMapInverse
+public import TauCeti.Analysis.Pseudodifferential.Amplitude.Classical
+public import TauCeti.Analysis.Calculus.Hadamard.Basic
+public import TauCeti.Analysis.Normed.Operator.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Averages of pseudodifferential operators over families of changes of coordinates

@@ -6,12 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Category.Cat
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.ULift
-public import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.ULift
+import TauCeti.AlgebraicTopology.SimplicialSet.Realization.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Preorder
 import TauCeti.CategoryTheory.Category.ULift
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
+import TauCeti.Geometry.Convex.ConvexSpace.ContractibleSpaceStdSimplex
+public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+public import Mathlib.Combinatorics.Quiver.ReflQuiver
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Further properties and examples of classifying spaces of categories

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.DilationPerturbation
-public import TauCeti.Geometry.Manifold.Flow.Locality
-public import TauCeti.Geometry.Manifold.Flow.NondegenerateOrbit
+import TauCeti.Geometry.Manifold.Flow.DilationPerturbation
+import TauCeti.Geometry.Manifold.Flow.Locality
+import TauCeti.Geometry.Manifold.Flow.NondegenerateOrbit
 import TauCeti.Geometry.Manifold.Flow.LeastPeriod
 import TauCeti.Geometry.Manifold.Flow.RestPoint
+import TauCeti.Geometry.Manifold.Flow.Return.FixedPoint
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Making the closed orbits of bounded period near a closed orbit nondegenerate

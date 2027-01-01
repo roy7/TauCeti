@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.Isoperimetric
+import TauCeti.Analysis.Complex.PlaneSeparation.Isoperimetric
 public import TauCeti.Analysis.Green.Examples.CurveArea.Ellipse
 import TauCeti.Analysis.Complex.PlaneSeparation.Inside
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The isoperimetric inequality for ellipses

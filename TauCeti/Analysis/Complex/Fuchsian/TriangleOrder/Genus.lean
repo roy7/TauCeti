@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.CellStructure
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Signature
 public import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Group
+import TauCeti.Analysis.Complex.Fuchsian.TriangleOrder.Signature
 
 /-!
 # Triangle groups have genus zero

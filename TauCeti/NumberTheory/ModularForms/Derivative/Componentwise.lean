@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Derivative.Basic
+import TauCeti.NumberTheory.ModularForms.Derivative.Basic
 public import Mathlib.Data.Matrix.Mul
+public import Mathlib.NumberTheory.ModularForms.Derivative
 
 /-!
 # Componentwise Serre differentiation

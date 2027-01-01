@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Continuation.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The limit of the pair-of-pants continuation family in a closed manifold is a Floer solution

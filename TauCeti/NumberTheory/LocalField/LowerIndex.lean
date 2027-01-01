@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.Restriction
-public import TauCeti.NumberTheory.LocalField.Monogenic
+import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.NumberTheory.LocalField.Monogenic
 public import TauCeti.NumberTheory.LocalField.RamificationGroup
 import TauCeti.RingTheory.DiscreteValuationRing.LowerIndex
+public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
 
 /-!
 # Lower indices in a coset of a Galois group

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Compression
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Compression
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Homotopy.Relative.SerreFibration
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Relative
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
 
 /-!
 # Acyclic preimage pairs of a Serre fibration, with local coefficients

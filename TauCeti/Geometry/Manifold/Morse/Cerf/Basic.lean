@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Cerf.Coordinates
+import TauCeti.Analysis.Calculus.Morse.Cerf.Coordinates
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 -- Private: used only inside proofs.
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.CoordChange
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+public import TauCeti.Analysis.Calculus.Morse.Cerf.Persistence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Families with only birth–death degeneracies on a manifold

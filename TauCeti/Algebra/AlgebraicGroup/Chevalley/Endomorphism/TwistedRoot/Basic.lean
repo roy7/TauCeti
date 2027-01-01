@@ -15,6 +15,7 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
 import TauCeti.Algebra.Group.Hom.TwistedNorm.Commute
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Twisted root groups of commuting classes of roots

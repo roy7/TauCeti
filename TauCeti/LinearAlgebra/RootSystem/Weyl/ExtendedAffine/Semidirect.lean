@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Alcove
 
 /-!

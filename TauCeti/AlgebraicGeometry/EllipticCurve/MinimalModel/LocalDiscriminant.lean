@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
 # The local minimal discriminant ideal

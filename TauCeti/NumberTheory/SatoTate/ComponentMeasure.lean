@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Set
-public import TauCeti.Probability.ConditionalProbability
+import TauCeti.Probability.ConditionalProbability
 public import TauCeti.NumberTheory.SatoTate.IdentityComponent
+import TauCeti.Geometry.Lie.Subgroup.Unitary.IdentityComponent
+import TauCeti.MeasureTheory.Group.Measure
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Measure.Haar.Unique
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Haar measure on the components of a closed subgroup of `U(d)`

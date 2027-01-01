@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Simple
+import TauCeti.CategoryTheory.FinitelyPresentedFunctor.Simple
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Category.FGModuleCat.AlmostSplit.SourceSink
 import TauCeti.Algebra.Category.FGModuleCat.KrullSchmidt
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Basic
+public import Mathlib.RingTheory.Artinian.Defs
 
 /-!
 # Simple functors on finitely generated modules over an Artin algebra

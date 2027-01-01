@@ -12,6 +12,9 @@ import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 import TauCeti.RingTheory.Flat.FaithfullyFlat.Reduction
 import TauCeti.RingTheory.Ideal.Operations
+public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flat maps of prisms

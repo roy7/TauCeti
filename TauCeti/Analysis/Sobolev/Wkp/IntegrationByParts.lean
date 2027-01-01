@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
+import TauCeti.Analysis.Calculus.IteratedFDeriv.DirectionList
 public import TauCeti.Analysis.Calculus.IteratedGradient.RankOne
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import TauCeti.Analysis.Calculus.IteratedGradient.Integral
 import TauCeti.Analysis.Sobolev.WeakDeriv.IntegrationByParts
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Higher-order weak integration by parts on `W^{k,p}`

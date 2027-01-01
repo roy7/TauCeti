@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Unitary.IdentityComponent
+import TauCeti.Geometry.Lie.Subgroup.Unitary.IdentityComponent
 public import TauCeti.NumberTheory.SatoTate.Ambient
 
 import TauCeti.NumberTheory.SatoTate.Torus
+public import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The identity component and the component group of a closed subgroup of `U(d)`

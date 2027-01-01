@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.SpectralSequence.ExactCouple.Power
 public import TauCeti.Algebra.Homology.SpectralSequence.LimitPage
 import TauCeti.CategoryTheory.Subobject.Image
 import TauCeti.Data.Int.Interval
+import TauCeti.CategoryTheory.Abelian.Subobject
 
 /-!
 # The cycle and boundary towers of an exact couple

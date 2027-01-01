@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.Quotient.NormalExtension
 import TauCeti.AlgebraicGeometry.Rigidity.SurjectiveBaseChange
 import TauCeti.CategoryTheory.Comma.Over.Pullback
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Descent of morphisms to a group scheme along a normal field extension

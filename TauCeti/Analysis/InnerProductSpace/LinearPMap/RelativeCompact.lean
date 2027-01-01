@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Compact
 import Mathlib.Analysis.InnerProductSpace.Dual
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.KatoRellich
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-!
 # Relatively compact perturbations on Hilbert space

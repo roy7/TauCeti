@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Integration.Pullback
-public import TauCeti.Geometry.Manifold.Degree.Global
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Manifold.DeRham.Integration.Pullback
+import TauCeti.Geometry.Manifold.Degree.Global
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.AddCircle
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
+import TauCeti.Geometry.Manifold.Sard.EqualDimension
+public import TauCeti.Geometry.Manifold.Degree.Basic
+import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # Pseudoholomorphic maps from compact surfaces onto a torus

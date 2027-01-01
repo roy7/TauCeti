@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.Label
-public import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
+import TauCeti.Geometry.Symplectic.JHolomorphic.TorusWeight
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The label and the weights of a torus in a four-manifold

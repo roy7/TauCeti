@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Order.Interval.Finset.Nat
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Logarithmic weight of primes with a power in a narrow band

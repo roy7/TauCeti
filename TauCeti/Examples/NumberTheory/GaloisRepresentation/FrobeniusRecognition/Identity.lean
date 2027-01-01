@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition.Identity
+import TauCeti.NumberTheory.GaloisRepresentation.FrobeniusRecognition.Identity
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Charpoly
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Check: a nontrivial scalar character fails the Frobenius identity for the trivial representation

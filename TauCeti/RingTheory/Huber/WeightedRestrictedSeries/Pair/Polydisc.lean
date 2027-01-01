@@ -8,12 +8,13 @@ module
 public import TauCeti.RingTheory.Huber.WeightedEval.Map
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Complete
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Completion
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Rename
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Rename
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.TateSeries.Basic
 
 import TauCeti.RingTheory.Huber.WeightedEval.Completion
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.GaussValuation
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 /-!
 # The relative closed unit polydisc over a Huber pair

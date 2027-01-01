@@ -5,9 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.ClassifyingMap
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.ClassifyingMap
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Ext
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Classifying
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Universal property of a projective bundle

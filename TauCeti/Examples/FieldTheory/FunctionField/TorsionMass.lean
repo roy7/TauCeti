@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import TauCeti.FieldTheory.FunctionField.Zeta.TorsionMass
 import TauCeti.FieldTheory.FunctionField.Zeta.RatFunc
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Masses of torsion sheaves on the projective line over `𝔽₂`

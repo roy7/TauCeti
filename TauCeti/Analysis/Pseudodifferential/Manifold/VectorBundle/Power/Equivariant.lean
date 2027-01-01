@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
-public import TauCeti.RepresentationTheory.Continuous.FunctionalCalculus
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
+import TauCeti.RepresentationTheory.Continuous.FunctionalCalculus
+public import TauCeti.MeasureTheory.Function.LpSection.Action
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power.Complex
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 
 /-!
 # The spectral and complex powers of an invariant elliptic operator on a vector bundle

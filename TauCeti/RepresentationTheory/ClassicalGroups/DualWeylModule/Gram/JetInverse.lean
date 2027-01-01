@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Poly
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Product.Poly
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.JetPairing.Basic
-public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
+import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.MultiPlace
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Denominator
 import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Unitary.Irreducible
 

@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.PrescribedDerivative
-public import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Equivariant
+import TauCeti.Geometry.Symplectic.Manifold.PrescribedDerivative
+import TauCeti.Geometry.Symplectic.Manifold.RelativeMoser.Equivariant
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
 import TauCeti.Geometry.Manifold.GroupAction.Restrict
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Symplectic.Manifold.Opens
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Manifold.SmoothEmbedding.LocalDiffeomorph
+public import TauCeti.Geometry.Manifold.TwoForm.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # Equivariant symplectic neighbourhood germs with a prescribed ambient derivative

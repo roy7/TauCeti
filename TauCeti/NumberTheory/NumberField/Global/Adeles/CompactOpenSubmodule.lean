@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Lattice
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Lattice
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.Topology.Algebra.Module.Quotient
+public import Mathlib.NumberTheory.NumberField.FiniteAdeleRing
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Basic
 
 /-!
 # Bases of compact open adelic submodules

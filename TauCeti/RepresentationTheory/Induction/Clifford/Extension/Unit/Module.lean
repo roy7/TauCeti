@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Unit.Basic
+import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Unit.Basic
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.FiniteDimensional
 public import TauCeti.RepresentationTheory.Induction.Clifford.Extension.Module
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The crossed-product-linear Clifford unit

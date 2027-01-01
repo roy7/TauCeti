@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Topology.Algebra.Algebra
 public import TauCeti.NumberTheory.Padics.Measure.Multiples
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.NumberTheory.Padics.UnitLocus
 import TauCeti.Algebra.Group.Units.Basic
+public import Mathlib.NumberTheory.Padics.ProperSpace
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dividing measures on `ℤ_p` by the coordinate on the units

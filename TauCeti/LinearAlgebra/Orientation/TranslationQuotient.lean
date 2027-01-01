@@ -9,6 +9,8 @@ public import TauCeti.LinearAlgebra.Orientation.Transverse
 import TauCeti.LinearAlgebra.Basis.Exact
 import TauCeti.LinearAlgebra.Dimension.RankNullity
 import TauCeti.LinearAlgebra.Ray
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.LinearAlgebra.Basis.Fin
 
 /-!
 # Orientations of quotients by a translation direction, and their sign at a breaking

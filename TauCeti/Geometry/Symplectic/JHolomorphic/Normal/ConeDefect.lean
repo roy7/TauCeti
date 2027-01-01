@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Taming
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Taming
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Rescaling
 import Mathlib.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.InnerProductSpace.Comass
 import TauCeti.Analysis.Normed.Operator.Bilinear
 import TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Taming
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.ComplexLineCone
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Cone defects for the normal dilations and the normal linearization

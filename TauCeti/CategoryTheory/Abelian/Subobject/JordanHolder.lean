@@ -14,6 +14,7 @@ import Mathlib.Order.OrderIsoNat
 import TauCeti.CategoryTheory.Abelian.Subobject.Coatom
 import TauCeti.CategoryTheory.Abelian.Subobject.SecondIsomorphism
 import TauCeti.Order.ModularLattice.Basic
+import TauCeti.CategoryTheory.Abelian.SubquotientPresentation
 
 /-!
 # The Jordan–Hölder theorem for subobjects

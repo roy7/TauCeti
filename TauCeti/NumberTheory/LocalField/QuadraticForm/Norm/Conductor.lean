@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Sharpness
+import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Sharpness
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Norm.Index
 import TauCeti.NumberTheory.LocalField.QuadraticForm.OddValuation
 import TauCeti.NumberTheory.LocalField.QuadraticForm.Ramification.Dictionary
+public import TauCeti.NumberTheory.LocalField.QuadraticForm.Defect.Basic
+public import TauCeti.NumberTheory.HilbertSymbol.Norm.Subgroup
+import TauCeti.NumberTheory.LocalField.QuadraticForm.UnramifiedClass
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Quadratic norm conductors for arbitrary radicands

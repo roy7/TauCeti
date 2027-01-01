@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Projective
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Projective
 public import TauCeti.RingTheory.Grassmannian.DeterminantLocus
+public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Pairing
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.PointIdeals
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Naive local models

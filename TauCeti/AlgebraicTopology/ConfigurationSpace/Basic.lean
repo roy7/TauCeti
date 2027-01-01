@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Covering.Quotient
-public import TauCeti.Topology.Constructions.Pi
+import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Constructions.Pi
 public import Mathlib.Topology.Homeomorph.Quotient
+public import TauCeti.Topology.Covering.IsFiniteCover
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # Ordered and unordered configuration spaces

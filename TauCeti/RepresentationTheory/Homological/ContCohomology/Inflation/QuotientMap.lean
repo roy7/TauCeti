@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Unramified
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Descent of continuous `1`-cocycles along a quotient map

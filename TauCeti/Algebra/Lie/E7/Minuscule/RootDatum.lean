@@ -6,7 +6,8 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
-public import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
+import TauCeti.Algebra.Lie.E7.Minuscule.Root.Coordinates
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus characters of the type-E7 minuscule carrier in its named root datum

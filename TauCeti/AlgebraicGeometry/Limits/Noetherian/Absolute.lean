@@ -5,12 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Affine.OpensDiagram
-public import TauCeti.AlgebraicGeometry.Limits.Noetherian.Approximation
-public import TauCeti.AlgebraicGeometry.AffineScheme.QuasiAffineChart
+import TauCeti.AlgebraicGeometry.Limits.Affine.OpensDiagram
+import TauCeti.AlgebraicGeometry.Limits.Noetherian.Approximation
+import TauCeti.AlgebraicGeometry.AffineScheme.QuasiAffineChart
 import TauCeti.AlgebraicGeometry.Gluing.Pushout
 import TauCeti.AlgebraicGeometry.Gluing.Separated
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
+import TauCeti.AlgebraicGeometry.Scheme.LocallyDirected
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.AlgebraicGeometry.Noetherian
+public import Mathlib.AlgebraicGeometry.Noetherian
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Absolute Noetherian approximation

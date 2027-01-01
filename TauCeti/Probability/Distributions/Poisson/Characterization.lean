@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecificLimits.Multiplicative
+import TauCeti.Analysis.SpecificLimits.Multiplicative
 public import TauCeti.Probability.Distributions.Poisson.Basic
 
 /-!

@@ -8,8 +8,11 @@ module
 public import Mathlib.RepresentationTheory.Character
 public import Mathlib.RingTheory.Finiteness.Descent
 public import TauCeti.LinearAlgebra.Complex.Conjugation
-public import TauCeti.RepresentationTheory.InvariantForm.BaseChange
+import TauCeti.RepresentationTheory.InvariantForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+public import TauCeti.RepresentationTheory.InvariantForm
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Real forms of a complex representation

@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Solvable
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Solvable
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Semisimple affine groups are reductive

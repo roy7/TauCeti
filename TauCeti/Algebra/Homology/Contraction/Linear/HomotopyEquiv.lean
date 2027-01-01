@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Contraction.Linear.Homology.Equiv
-public import TauCeti.Algebra.Homology.Contraction.Linear.Normalization
-public import TauCeti.Algebra.Homology.SquareZero.Cone
+import TauCeti.Algebra.Homology.Contraction.Linear.Normalization
+import TauCeti.Algebra.Homology.SquareZero.Cone
 public import TauCeti.Algebra.Homology.SquareZero.HomotopyEquiv
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.LinearAlgebra.Graded.Prod
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Contractions as homotopy equivalences, and the mapping cone of a homotopy equivalence

@@ -9,6 +9,11 @@ public import TauCeti.Combinatorics.Young.Rect.Basic
 public import TauCeti.Combinatorics.Young.BetaNumbers
 import TauCeti.Combinatorics.Young.OfRowLens
 import Mathlib.Data.Fintype.Powerset
+public import Mathlib.SetTheory.Cardinal.Finite
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Partitions in a rectangle

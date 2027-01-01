@@ -12,6 +12,7 @@ import TauCeti.Analysis.Asymptotics.CircleMethod
 import TauCeti.Analysis.Complex.Asymptotics
 import TauCeti.Combinatorics.Enumerative.Partition.DistinctParts.Basic
 import TauCeti.Combinatorics.Enumerative.Partition.ModularTransformation
+import TauCeti.Analysis.Complex.Sqrt
 
 /-!
 # The number of partitions into distinct parts

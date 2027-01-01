@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.CellMap
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.StandardResolution
-public import TauCeti.RepresentationTheory.Homological.ChangeOfGroups
+import TauCeti.RepresentationTheory.Homological.ChangeOfGroups
+public import TauCeti.RepresentationTheory.Homological.Resolution
 
 /-!
 # Naturality of the join-to-standard comparison

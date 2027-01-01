@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovModule.Basic
-public import TauCeti.Algebra.BigOperators.Finprod
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Linear maps of completed combinations given by supported kernels

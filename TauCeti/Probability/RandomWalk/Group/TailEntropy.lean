@@ -8,7 +8,7 @@ module
 public import Mathlib.Probability.ProductMeasure
 public import TauCeti.InformationTheory.CondExpPartitionEntropy.Countable
 public import TauCeti.Probability.MarkovChain.RandomWalk
-public import TauCeti.Probability.Process.PathLaw.Filtration
+import TauCeti.Probability.Process.PathLaw.Filtration
 public import TauCeti.Probability.Process.Tail.Basic
 public import TauCeti.Probability.RandomWalk.Group.AvezEntropy
 import TauCeti.Algebra.BigOperators.Group.List

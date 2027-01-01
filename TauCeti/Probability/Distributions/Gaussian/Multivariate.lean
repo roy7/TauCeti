@@ -9,9 +9,9 @@ public import Mathlib.MeasureTheory.Constructions.Projective
 public import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Basic
 public import Mathlib.MeasureTheory.Group.Convolution
 public import Mathlib.Probability.Distributions.Gaussian.Multivariate
-public import TauCeti.Probability.Moments.Covariance.Basic
+import TauCeti.Probability.Moments.Covariance.Basic
 public import TauCeti.Probability.Moments.CrossCovariance
-public import TauCeti.Probability.Moments.CenteredCovariance
+import TauCeti.Probability.Moments.CenteredCovariance
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
 
@@ -21,6 +21,7 @@ import Mathlib.Probability.Kernel.MeasurableLIntegral
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
 import TauCeti.MeasureTheory.Function.RankOne
 import Mathlib.Analysis.InnerProductSpace.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The covariance matrix of a multivariate Gaussian

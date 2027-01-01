@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.ZerothOrderMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.ZerothOrderMaximumPrinciple
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Sqrt
@@ -17,6 +17,10 @@ import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 import TauCeti.Topology.MetricSpace.Pseudo.Lemmas
+import TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Exponential decay of subsolutions of `-Δ + c²` outside and into a ball

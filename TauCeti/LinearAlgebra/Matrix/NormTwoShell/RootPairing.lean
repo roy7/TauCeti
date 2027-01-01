@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.Irreducible
-public import TauCeti.LinearAlgebra.Matrix.Dual.Basic
+import TauCeti.LinearAlgebra.Matrix.Dual.Basic
 public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.Basic
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Pi
-public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
-public import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Pi
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
+import TauCeti.LinearAlgebra.RootSystem.Reduced
 import TauCeti.Algebra.Algebra.Pi
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
 
 /-!
 # The root system of the norm-two shell

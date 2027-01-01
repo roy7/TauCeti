@@ -7,7 +7,7 @@ module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ProP
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.KernelSubgroup
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.KernelSubgroup
 
 /-!
 # Finite extensions inside the maximal pro-`p` extension

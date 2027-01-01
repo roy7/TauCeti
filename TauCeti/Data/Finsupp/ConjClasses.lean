@@ -10,6 +10,7 @@ public import Mathlib.Data.Finsupp.Basic
 public import Mathlib.GroupTheory.Coset.Defs
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 import TauCeti.Algebra.Group.Conj
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Pushing a finitely supported function forward to the conjugacy classes of a group

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.Fredholm
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2.Fredholm
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology
 public import TauCeti.Topology.VectorBundle.ContinuousSection
 import TauCeti.Analysis.Fredholm.ContinuousFamily
@@ -13,6 +13,10 @@ import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Compac
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Topology.Localization
 import TauCeti.MeasureTheory.Function.LpSection.ContinuousSection
 import TauCeti.Topology.Algebra.Module.RealAdditive
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Lp
+import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operator-norm continuity on the `Lᵖ` sections

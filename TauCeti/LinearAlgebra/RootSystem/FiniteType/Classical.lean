@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Order.SuccPred.Fin
 public import Mathlib.Algebra.Order.Star.Rat
-public import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.LinearAlgebra.Matrix.Triangular
 public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Basic
 import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
 import TauCeti.LinearAlgebra.Matrix.PosDef.Basic

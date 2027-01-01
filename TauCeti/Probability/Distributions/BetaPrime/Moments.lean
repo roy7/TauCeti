@@ -9,6 +9,8 @@ public import TauCeti.Probability.Distributions.BetaPrime.Basic
 public import Mathlib.Probability.Moments.Variance
 import TauCeti.Probability.Distributions.FisherSnedecor.Moments
 import TauCeti.Probability.Distributions.Affine
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Moments of the beta-prime distribution

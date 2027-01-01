@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet
 import TauCeti.Geometry.Symplectic.Floer.Compactness.NoBubbling.Family
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of continuation cylinders for families of data

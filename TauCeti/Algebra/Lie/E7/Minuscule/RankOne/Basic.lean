@@ -5,17 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
-public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Containment
+import TauCeti.Algebra.Lie.E7.Minuscule.Carrier
+import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Containment
 public import TauCeti.Algebra.Lie.E7.Minuscule.PointsFunctor
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Scheme
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Weyl
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Borel
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 import TauCeti.GroupTheory.DoubleCoset.Map
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.RankOne
+public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.RankOne.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Rank-one subgroups of the E7 minuscule carrier

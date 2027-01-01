@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Presentation
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Presentation
+public import TauCeti.AlgebraicGeometry.AlgebraicSpace.QuotientSheaf.Space
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
 
 /-!
 # The presentation of a scheme by its identity atlas

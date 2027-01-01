@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.NormalizerQuotient.Basic
+import TauCeti.Algebra.Group.NormalizerQuotient.Basic
 public import TauCeti.Algebra.Lie.SpecialLinear.StandardCarrier.PointsFunctor
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Weyl
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Weyl
 import TauCeti.Algebra.Algebra.Hom
 import TauCeti.RingTheory.Nilpotent.Exp.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Weyl.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Points
 
 /-!
 # Simple Weyl representatives in the type-`A` carrier

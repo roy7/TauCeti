@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Product
 public import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Abelian schemes as presheaves of groups of points

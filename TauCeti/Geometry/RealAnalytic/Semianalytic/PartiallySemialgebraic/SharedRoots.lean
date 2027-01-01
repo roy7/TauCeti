@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Polynomial
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.SharedRoots
+import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic.Polynomial
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.SharedRoots
 import Mathlib.FieldTheory.IsRealClosed.Real
+public import TauCeti.Geometry.RealAnalytic.Semianalytic.PartiallySemialgebraic
 
 /-!
 # Shared root regions of analytic polynomial families

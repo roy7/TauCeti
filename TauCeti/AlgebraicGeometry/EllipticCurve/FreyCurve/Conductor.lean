@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Co
 import Mathlib.RingTheory.Radical.NatInt
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.Radical.Ideal
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The algorithmic conductor of the Frey–Hellegouarch curve

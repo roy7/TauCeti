@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Perm.BadTransitive
-public import TauCeti.NumberTheory.NumberField.Frobenius.CycleType
+import TauCeti.NumberTheory.NumberField.Frobenius.CycleType
 import TauCeti.GroupTheory.Perm.PermCongr
+public import TauCeti.GroupTheory.Perm.EqualPartMerging
+public import TauCeti.RingTheory.UniqueFactorizationDomain.MaxFactorMultiplicity
+public import TauCeti.RingTheory.Polynomial.FactorDegrees
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.FieldTheory.GaloisGroups.Orbits
+public import Mathlib.FieldTheory.PolynomialGaloisGroup
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A merging certificate for Galois images that are neither alternating nor symmetric

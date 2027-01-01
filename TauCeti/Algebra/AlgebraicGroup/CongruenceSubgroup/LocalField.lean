@@ -7,11 +7,16 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
-public import TauCeti.Topology.Algebra.PointTopology.IntegralPoints
+import TauCeti.Topology.Algebra.PointTopology.IntegralPoints
 import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.ProP
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.CongruenceSubgroup.Topology
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.Topology.Algebra.PointTopology.Group
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
 
 /-!
 # Compact open pro-`p` subgroups over nonarchimedean local fields

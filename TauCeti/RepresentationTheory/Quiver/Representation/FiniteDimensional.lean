@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.ExtensionClosed
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import TauCeti.RepresentationTheory.Quiver.Representation.AsModule
 public import Mathlib.Algebra.Category.FGModuleCat.EssentiallySmall
 public import Mathlib.Algebra.Category.ModuleCat.Abelian

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.TwoDim
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 public import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Complex
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Basic
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Opens.Wedge
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.LinearAlgebra.Determinant.Basic
+public import TauCeti.Analysis.InnerProductSpace.Orientation
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.LinearAlgebra.Complex.Orientation
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 
 /-!
 # Planar differential calculus on open subsets of `ℂ`

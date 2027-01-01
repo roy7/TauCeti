@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Bochner.Orbit
+import TauCeti.MeasureTheory.Integral.Bochner.Orbit
 public import TauCeti.MeasureTheory.Function.Lp.RightTranslation
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import TauCeti.MeasureTheory.Function.Lp.LocallyCompact
@@ -13,6 +13,11 @@ import TauCeti.MeasureTheory.Function.Lp.Order
 import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Group.Convolution.Support
 import TauCeti.MeasureTheory.Integral.Bochner.Set
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.InnerRegular
+import TauCeti.MeasureTheory.Group.ModularCharacter
+public import TauCeti.Topology.Instances.RealVectorSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Convolution by `L¹` on `Lᵖ` of a locally compact group

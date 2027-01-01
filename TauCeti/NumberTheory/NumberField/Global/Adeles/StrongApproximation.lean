@@ -8,13 +8,14 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.Global.Approximation.Strong
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.Topology.Instances.Matrix.Prod
+public import Mathlib.NumberTheory.NumberField.AdeleRing
 
 /-!
 # Strong approximation in the adele ring, omitting finite places

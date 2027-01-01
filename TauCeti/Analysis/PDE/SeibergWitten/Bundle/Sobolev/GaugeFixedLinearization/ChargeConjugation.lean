@@ -8,7 +8,10 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.ChargeConjugation
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Sobolev.GaugeFixedLinearization.Basic
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.ChargeConjugation
-public import TauCeti.Analysis.PDE.SeibergWitten.ConjugationSign.Orientation
+import TauCeti.Analysis.PDE.SeibergWitten.ConjugationSign.Orientation
+import TauCeti.Geometry.Manifold.DeRham.DegreeZero
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The conjugation sign of the gauge-fixed linearized Seiberg–Witten equations

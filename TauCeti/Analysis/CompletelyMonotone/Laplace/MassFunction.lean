@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CompletelyMonotone.Laplace.Representation
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.MeasureTheory.Measure.Dirac

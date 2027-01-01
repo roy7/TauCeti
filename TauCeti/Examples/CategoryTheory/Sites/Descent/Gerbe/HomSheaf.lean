@@ -9,6 +9,9 @@ public import Mathlib.CategoryTheory.SingleObj
 public import Mathlib.Data.ZMod.Defs
 public import TauCeti.CategoryTheory.Sites.Descent.Gerbe.HomSheaf
 public import TauCeti.CategoryTheory.Sites.Descent.IsGerbe
+public import Mathlib.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Checks for the sheaves of morphisms of a band-preserving morphism of gerbes

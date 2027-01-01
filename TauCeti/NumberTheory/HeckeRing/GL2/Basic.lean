@@ -5,10 +5,15 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
-public import TauCeti.NumberTheory.HeckeRing.GLn.ScalarMul
+import TauCeti.NumberTheory.HeckeRing.GLn.CoprimeMul
+import TauCeti.NumberTheory.HeckeRing.GLn.ScalarMul
 
 import Mathlib.Data.Finset.NatDivisors
+public import TauCeti.NumberTheory.HeckeRing.Associativity
+public import TauCeti.NumberTheory.HeckeRing.GLn.Diagonal.Cosets
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `GL₂` Hecke operators `T(a, d)` and `T(m)`

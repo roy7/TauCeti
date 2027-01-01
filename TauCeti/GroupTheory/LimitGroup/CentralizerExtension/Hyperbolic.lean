@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Centralizer
-public import TauCeti.GroupTheory.PushoutI.Centralizer
+import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Centralizer
+import TauCeti.GroupTheory.PushoutI.Centralizer
+public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+public import TauCeti.GroupTheory.TrivialIntersection
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Centralizers of hyperbolic elements of an extension of a centralizer

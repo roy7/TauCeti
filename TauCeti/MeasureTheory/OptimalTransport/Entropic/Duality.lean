@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Matrix.Scaling.Basic
-public import TauCeti.InformationTheory.KullbackLeibler.Variational
-public import TauCeti.MeasureTheory.OptimalTransport.Entropic.SchroedingerSystem
+import TauCeti.InformationTheory.KullbackLeibler.Variational
+import TauCeti.MeasureTheory.OptimalTransport.Entropic.SchroedingerSystem
 import TauCeti.Topology.Instances.ENNReal
+public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Basic
+import TauCeti.MeasureTheory.Integral.Prod.Basic
 
 /-!
 # Duality for entropic optimal transport

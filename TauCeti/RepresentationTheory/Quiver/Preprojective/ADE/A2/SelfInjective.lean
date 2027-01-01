@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Frobenius.Basic
-public import TauCeti.LinearAlgebra.PerfectPairing.Basis
+import TauCeti.LinearAlgebra.PerfectPairing.Basis
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.A2.Basic
 
 /-!

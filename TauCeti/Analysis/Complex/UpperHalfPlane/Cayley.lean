@@ -12,13 +12,14 @@ public import Mathlib.Analysis.Calculus.Deriv.Inv
 public import Mathlib.Analysis.Calculus.LogDeriv
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
-public import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Analysis.Complex.UnitDisc.Basic
 import TauCeti.Analysis.Complex.RealDeriv
 import TauCeti.Analysis.SpecialFunctions.Complex.Arctan
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Normed.Field.Lemmas
 import Mathlib.Topology.Bornology.BoundedOperation
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
 
 /-!
 # The Cayley transform of the closed upper half-plane

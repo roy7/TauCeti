@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.HyperbolicPair
 import Mathlib.GroupTheory.NoncommCoprod
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Restrict
+import TauCeti.LinearAlgebra.QuadraticForm.SpecialOrthogonal.FixingSubgroup
 
 /-!
 # The flag stabilizer and Levi subgroup of an orthogonal Bessel datum

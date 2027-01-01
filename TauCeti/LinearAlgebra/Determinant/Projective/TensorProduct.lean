@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.ConstantRank
-public import TauCeti.LinearAlgebra.Determinant.TensorProduct
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.Determinant.ConstantRank
+import TauCeti.LinearAlgebra.Determinant.TensorProduct
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
+public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
+public import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-!
 # The determinant of a tensor product of finite projective modules

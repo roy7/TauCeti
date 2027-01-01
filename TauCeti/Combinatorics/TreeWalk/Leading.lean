@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Combinatorics.TreeWalk.Basic
 public import TauCeti.Combinatorics.TreeWalk.Canonical
-public import TauCeti.Combinatorics.TreeWalk.Relabeling
-public import TauCeti.Combinatorics.TraceWord.Counting
+import TauCeti.Combinatorics.TreeWalk.Relabeling
+import TauCeti.Combinatorics.TraceWord.Counting
 import TauCeti.Logic.Equiv.Fin.Rotate
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # Leading trace words as canonical tree walks

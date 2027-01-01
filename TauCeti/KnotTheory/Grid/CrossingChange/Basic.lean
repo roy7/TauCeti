@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Move
+import TauCeti.KnotTheory.Grid.Commutation.Move
 public import TauCeti.KnotTheory.Grid.Diagram.Components
 
 import TauCeti.KnotTheory.Grid.CyclicInterval.Rotate
+import TauCeti.KnotTheory.Grid.Commutation.Relabeling
+public import TauCeti.KnotTheory.Grid.Commutation.Basic
 
 /-!
 # Cross-commutations of grid diagrams

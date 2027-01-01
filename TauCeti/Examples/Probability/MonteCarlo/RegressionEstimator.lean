@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Uniform.Basic
-public import TauCeti.Probability.MonteCarlo.RegressionEstimator
+import TauCeti.Probability.Distributions.Uniform.Basic
+import TauCeti.Probability.MonteCarlo.RegressionEstimator
 
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.Probability.Distributions.Uniform.Moments

@@ -8,8 +8,8 @@ module
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.MovingEnds
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
-public import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
+import TauCeti.Geometry.Symplectic.JHolomorphic.RealChart
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Complex.ThricePuncturedSphere.Exchange
@@ -17,6 +17,7 @@ import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Integral
 import TauCeti.Topology.Separation.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The end charts of a sphere with moving input ends

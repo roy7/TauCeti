@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Probability.HasLaw
 public import TauCeti.Probability.LittlewoodOfford.Concentration
-public import TauCeti.Probability.RandomMatrix.LeastSingularValue.Net
-public import TauCeti.Probability.RandomMatrix.LeastSingularValue.PoorVectors
+import TauCeti.Probability.RandomMatrix.LeastSingularValue.Net
+import TauCeti.Probability.RandomMatrix.LeastSingularValue.PoorVectors
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Independence.Matrix
+public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # Poor and rich vectors for a deterministic matrix plus a matrix with i.i.d. rows

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
-public import TauCeti.RingTheory.Node.Flat
+import TauCeti.RingTheory.Node.Flat
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.RingTheory.Flat.NonZeroDivisors
+public import TauCeti.RingTheory.Node.Basic
 
 /-!
 # Blowing up the origin of the node `xy = π²a`

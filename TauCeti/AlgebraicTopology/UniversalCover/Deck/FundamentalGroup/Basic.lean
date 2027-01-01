@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.MulOpposite
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Covering
+import TauCeti.Algebra.Group.MulOpposite
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Quotient.Covering
 public import Mathlib.Topology.Homotopy.Lifting
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
 
 /-!
 # The fundamental group of the base of a regular cover and its deck group

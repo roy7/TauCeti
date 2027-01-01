@@ -16,6 +16,7 @@ import TauCeti.Topology.Algebra.Group.Quotient.Periodic
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Theta functionals on a reproducing model

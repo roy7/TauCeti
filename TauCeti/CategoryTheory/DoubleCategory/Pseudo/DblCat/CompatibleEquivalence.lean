@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Doctrinal
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Doctrinal
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Equivalence
 public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Equivalence.Basic
 import TauCeti.CategoryTheory.Adjunction.HEq
 import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 import TauCeti.CategoryTheory.Equivalence.HEq
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Adjunction.Prelax
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Unpacked equivalences in `DblCat`

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.Coding.Elementary.Operations
+import TauCeti.InformationTheory.Coding.Elementary.Operations
 public import TauCeti.InformationTheory.Coding.MinimumDistance.Basic
+public import TauCeti.InformationTheory.Coding.Elementary.Basic
+public import TauCeti.InformationTheory.Coding.Puncture.Basic
 
 /-!
 # Minimum distance of repetition codes

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.LFunction
-public import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.LFunction
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Nebentypus
 import TauCeti.NumberTheory.ArithmeticFunction.Defs
 import TauCeti.NumberTheory.ArithmeticFunction.Misc
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Shift
@@ -14,6 +14,11 @@ import TauCeti.NumberTheory.DirichletCharacter.PrimeValues
 import TauCeti.NumberTheory.LSeries.DilateSq
 import TauCeti.NumberTheory.ModularForms.LevelOne.Newform
 import TauCeti.NumberTheory.ModularForms.Newforms.Conductor
+import TauCeti.NumberTheory.ModularForms.Newforms.StrongMultiplicityOne.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
+import TauCeti.NumberTheory.DirichletCharacter.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Strong multiplicity one across levels from the coefficients at the primes

@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Variation
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Variation
 public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
 
 /-!
 # Variation of the squared Riemann curvature norm under Ricci flow

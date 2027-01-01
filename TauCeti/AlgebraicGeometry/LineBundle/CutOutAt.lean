@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
-public import TauCeti.AlgebraicGeometry.Scheme.SectionValue
+import TauCeti.AlgebraicGeometry.Scheme.SectionValue
 public import TauCeti.RingTheory.MvPolynomial.CutOut
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Ideals cut out at a point by linear systems

@@ -8,7 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Algebra.ProperAction.CompactlyGenerated
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
-public import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Compactness.LocallyCompact
 
 /-!

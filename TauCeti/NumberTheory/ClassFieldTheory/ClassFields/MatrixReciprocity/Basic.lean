@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.Tower
 public import TauCeti.NumberTheory.QuadraticOrder.LevelMatrix.Quotient
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Multiplication-matrix Galois actions on ray class fields

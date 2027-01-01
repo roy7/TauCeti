@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
 import TauCeti.Topology.UniformSpace.UniformConvergence.Bounded
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Bounds along a Floer cylinder between two orbits

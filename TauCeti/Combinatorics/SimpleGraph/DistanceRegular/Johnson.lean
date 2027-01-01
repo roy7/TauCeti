@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.SimpleGraph.DistanceRegular.Basic
 public import TauCeti.Combinatorics.SimpleGraph.Johnson.Basic
+import TauCeti.Combinatorics.SimpleGraph.Metric
 
 /-!
 # Johnson graphs are distance-regular

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Mertens
+import TauCeti.NumberTheory.LFunctions.Mertens
+public import Mathlib.RingTheory.Ideal.Norm.AbsNorm
+public import Mathlib.NumberTheory.NumberField.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Defs
+public import Mathlib.Topology.Order.Real
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Convergence factors for a number field

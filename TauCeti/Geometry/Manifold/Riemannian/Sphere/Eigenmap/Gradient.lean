@@ -5,11 +5,14 @@ Authors: Giada Franz, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Eigenmap.Basic
 import TauCeti.Analysis.InnerProductSpace.Trace.Basic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
+import TauCeti.Geometry.Manifold.Instances.Sphere.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The derivatives of an orthonormal basis of a spherical harmonic subspace

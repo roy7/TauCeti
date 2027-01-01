@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Basic
-public import TauCeti.Topology.Algebra.Group.Transfer
+import TauCeti.Topology.Algebra.Group.Transfer
 import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.MaximalProP
+import TauCeti.GroupTheory.Transfer.Basic
+public import TauCeti.GroupTheory.TransversalWord
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+public import Mathlib.GroupTheory.Transfer
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Transfer to the pro-p class module

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Units.Basic
+import TauCeti.Algebra.Group.Units.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.JucysMurphy.Basic
 public import TauCeti.Combinatorics.Young.Addable
 public import TauCeti.QuantumGroups.QuantumInteger.Basic
@@ -13,6 +13,10 @@ public import Mathlib.Algebra.Ring.GeomSum
 public import Mathlib.Topology.Algebra.Field
 public import Mathlib.Topology.Instances.Real.Lemmas
 public import Mathlib.Tactic.LinearCombination
+import Mathlib.Data.Nat.Factorial.BigOperators
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Field.IsField
 
 /-!
 # Additive quantum contents

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Interpolation.KFunctional
 public import TauCeti.Analysis.Sobolev.GraphStep.Iterated
 import TauCeti.Analysis.Normed.Interpolation.RealMethod.Contraction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The couple of `Lᵖ` and the Sobolev graph

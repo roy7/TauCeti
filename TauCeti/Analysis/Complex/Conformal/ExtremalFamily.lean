@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.DiscInjection
+import TauCeti.Analysis.Complex.Conformal.DiscInjection
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 import TauCeti.Analysis.Complex.AbsMax
 import TauCeti.Analysis.Complex.Conformal.Hurwitz
@@ -13,6 +13,8 @@ import TauCeti.Analysis.Complex.Conformal.LocalDegree
 import TauCeti.Analysis.Complex.HolomorphicFunctions.Montel.Basic
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import Mathlib.Topology.Order.IsLUB
+public import TauCeti.Analysis.Complex.Conformal.SquareRoots
+import TauCeti.Analysis.Complex.HolomorphicFunctions.NormalFamilies
 
 /-!
 # The extremal problem of the Riemann mapping theorem

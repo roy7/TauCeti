@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Integral.DyadicMaximalFunction
 public import TauCeti.MeasureTheory.Integral.UncenteredMaximalFunction
 public import TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube.Shifted
+import TauCeti.MeasureTheory.Integral.Average
 
 /-!
 # Dyadic maximal functions of the shifted grids

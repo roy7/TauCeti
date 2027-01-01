@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Data.Fin.Tuple.OrderStatistic
-public import TauCeti.MeasureTheory.MeasurableSpace.StrictMono
+import TauCeti.MeasureTheory.MeasurableSpace.StrictMono
 public import TauCeti.Probability.Distributions.Uniform.Basic
 import TauCeti.Probability.Independence.InfinitePi
 import TauCeti.Data.Fin.StrictAnti

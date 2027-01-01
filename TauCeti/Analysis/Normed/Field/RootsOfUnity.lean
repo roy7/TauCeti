@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.RingTheory.RootsOfUnity.Ultrametric
 public import Mathlib.Analysis.Normed.Ring.Finite
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 public import Mathlib.Topology.Algebra.Valued.NormedValued

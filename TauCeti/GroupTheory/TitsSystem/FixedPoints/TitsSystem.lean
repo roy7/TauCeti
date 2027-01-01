@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Map
+import TauCeti.GroupTheory.DoubleCoset.Map
 public import TauCeti.GroupTheory.TitsSystem.Coxeter
 public import TauCeti.GroupTheory.TitsSystem.FixedPoints.Basic
-public import TauCeti.GroupTheory.TitsSystem.Parabolic.DoubleCoset
+import TauCeti.GroupTheory.TitsSystem.Parabolic.DoubleCoset
 public import TauCeti.GroupTheory.TitsSystem.Subgroup
 
 /-!

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Executable class sums for Dixon class data

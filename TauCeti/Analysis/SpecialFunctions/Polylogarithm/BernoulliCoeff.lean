@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-public import TauCeti.NumberTheory.Bernoulli.Polynomials
+import TauCeti.NumberTheory.Bernoulli.Polynomials
+public import TauCeti.RingTheory.PowerSeries.CharacteristicSeries
+public import Mathlib.NumberTheory.BernoulliPolynomials
 
 /-!
 # Bernoulli coefficients and parity cancellations for single-valued polylogarithms

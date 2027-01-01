@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.Topology.MetricSpace.RealTree.CodedTree
-public import TauCeti.Topology.MetricSpace.RealTree.Reroot
+import TauCeti.Topology.MetricSpace.RealTree.Reroot
 import TauCeti.Topology.UnitInterval.Quarter
 
 /-!

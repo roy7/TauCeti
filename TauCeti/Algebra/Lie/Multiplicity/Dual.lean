@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Dual.Transpose
+import TauCeti.Algebra.Lie.Dual.Transpose
 public import TauCeti.Algebra.Lie.Multiplicity
 -- Non-public: a finite-dimensional module is reflexive.
 import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The multiplicity of an irreducible module in a dual module

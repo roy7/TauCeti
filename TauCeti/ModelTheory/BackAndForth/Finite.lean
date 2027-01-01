@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.BackAndForth.Countable
-public import TauCeti.ModelTheory.BackAndForth.Karp
+import TauCeti.ModelTheory.BackAndForth.Countable
+import TauCeti.ModelTheory.BackAndForth.Karp
+public import TauCeti.ModelTheory.BackAndForth.PotentialIso
 
 /-!
 # Potential isomorphism of finite structures

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OpenSubset
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.OpenSubset
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 
 /-!
 # Integration over a finite open partition

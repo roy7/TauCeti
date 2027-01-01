@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.EulerClass
+import TauCeti.Geometry.Manifold.Distribution.EulerClass
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Isotopy
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Orientation
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Vertical
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.EulerClass
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.EulerClass
 public import TauCeti.Geometry.Manifold.VectorField.MappingTorus
-public import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
-public import TauCeti.Topology.VectorBundle.Orientation.Transverse
+import TauCeti.Topology.VectorBundle.Orientation.FiberwiseEquiv
+import TauCeti.Topology.VectorBundle.Orientation.Transverse
+public import TauCeti.LinearAlgebra.Orientation.Transverse
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+public import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Euler class of the vertical bundle of a mapping torus

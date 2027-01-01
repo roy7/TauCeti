@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Semisimple.Basic
 public import TauCeti.MeasureTheory.Group.Lattice
-public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SArithmetic.RealPoints
+import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SArithmetic.RealPoints
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.GroupTheory.Commensurable
 import TauCeti.MeasureTheory.Group.Conjugation
@@ -15,11 +15,15 @@ import TauCeti.MeasureTheory.Group.Lattice.Commensurable
 import TauCeti.MeasureTheory.Group.Lattice.Map
 import TauCeti.MeasureTheory.Measure.Haar.ContinuousMulEquiv
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
-import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Basic
 import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteComponents
 import TauCeti.Topology.Algebra.Group.Strict
 import TauCeti.Topology.Algebra.PointTopology.Separation
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.SArithmetic
+public import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Topology.Sheaves.Presheaf
+public import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Arithmetic lattices in real Lie groups

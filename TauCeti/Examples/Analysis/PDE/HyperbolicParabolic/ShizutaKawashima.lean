@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HyperbolicParabolic.ShizutaKawashima
+import TauCeti.Analysis.PDE.HyperbolicParabolic.ShizutaKawashima
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
 

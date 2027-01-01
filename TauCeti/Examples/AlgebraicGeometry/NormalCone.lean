@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.NormalCone.OpenImmersion
+import TauCeti.AlgebraicGeometry.NormalCone.OpenImmersion
 
 /-!
 # Examples: normal cones of the identity and of an empty source

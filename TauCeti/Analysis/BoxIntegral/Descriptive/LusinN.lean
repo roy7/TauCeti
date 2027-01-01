@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Function.LusinN.Basic
 import TauCeti.MeasureTheory.Function.Jacobian.ImageBound
 import TauCeti.MeasureTheory.Measure.ConnectedComponents
 import TauCeti.Topology.ConnectedComponents
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # ACG* functions have Lusin's property (N)

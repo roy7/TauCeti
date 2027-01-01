@@ -9,6 +9,7 @@ public import TauCeti.GameTheory.CorrelatedEquilibrium.Defs
 public import TauCeti.GameTheory.PureNash
 import TauCeti.GameTheory.MatrixGame
 import TauCeti.GameTheory.PureNash.Existence
+import TauCeti.Analysis.Convex.StdSimplex.DotProduct
 
 /-!
 # Mixed Nash equilibria of finite games

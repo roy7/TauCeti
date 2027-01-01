@@ -10,6 +10,9 @@ public import TauCeti.Topology.Algebra.Nonarchimedean.FinalTopology
 
 import TauCeti.Analysis.Normed.Ring.UnitBall
 import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The inductive limit topology on locally analytic functions on `ℤ_pⁿ`

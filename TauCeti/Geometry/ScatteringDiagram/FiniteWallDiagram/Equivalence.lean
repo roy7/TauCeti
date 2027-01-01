@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.PolyhedralComplex.Subdivision
+import TauCeti.Geometry.Convex.PolyhedralComplex.Subdivision
 public import TauCeti.Geometry.ScatteringDiagram.FiniteWallDiagram.Basic
 import TauCeti.Combinatorics.Quiver.Vertices
 import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Coarsening

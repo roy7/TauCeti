@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.MvPolynomial.Coeff
 public import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
-public import TauCeti.Algebra.Module.Submodule.Lattice
+import TauCeti.Algebra.Module.Submodule.Lattice
 
 /-!
 # Coefficients of multivariate polynomials

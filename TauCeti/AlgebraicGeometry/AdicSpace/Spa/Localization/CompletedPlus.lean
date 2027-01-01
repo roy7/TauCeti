@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.CompletedHomeomorph
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # `A_U⁺` is the sub-unit locus of the rational subset

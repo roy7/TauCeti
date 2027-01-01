@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
-public import TauCeti.Analysis.Complex.AppellHumbert.Positive
+import TauCeti.Analysis.Complex.AppellHumbert.Positive
 public import TauCeti.Analysis.Complex.AppellHumbert.Restrict
 public import TauCeti.NumberTheory.NumberField.CMField.PELData
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor
@@ -21,6 +21,7 @@ import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Integral
 import TauCeti.NumberTheory.NumberField.CMField.Basic
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Polarized period maps and their lattices over groups of torsion classes

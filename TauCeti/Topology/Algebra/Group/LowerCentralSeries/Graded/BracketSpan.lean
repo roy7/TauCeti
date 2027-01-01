@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.Submodule.Bilinear
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
-public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Span
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Pow
+import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Span
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The bracket span of the graded pieces of the lower `p`-series

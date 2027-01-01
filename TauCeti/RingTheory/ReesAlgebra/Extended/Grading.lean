@@ -9,6 +9,7 @@ public import Mathlib.Algebra.MonoidAlgebra.Grading
 public import TauCeti.RingTheory.GradedAlgebra.Subalgebra
 public import TauCeti.RingTheory.ReesAlgebra.Extended
 import TauCeti.Algebra.MonoidAlgebra.Grading
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The grading of the extended Rees algebra

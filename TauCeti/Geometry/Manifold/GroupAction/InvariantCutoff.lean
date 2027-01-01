@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import TauCeti.RepresentationTheory.Compact.Haar
 import TauCeti.Topology.Algebra.ConstMulAction
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Invariant smooth cutoffs for compact group actions

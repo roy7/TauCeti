@@ -5,15 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Closed
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.PureKSheaf
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Closed
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.PureKSheaf
 public import TauCeti.Topology.Compactification.OnePoint.Compacts
-public import TauCeti.Topology.Sheaves.Cech.ExtensionByZero
-public import TauCeti.Topology.Sheaves.Cech.Supports.Pullback
-public import TauCeti.Topology.Sheaves.KSheaf.OpenCoverCech.Basic
-public import TauCeti.Topology.Sheaves.KSheaf.Pullback
-public import TauCeti.Topology.Sheaves.KSheaf.Pure.Cech
+import TauCeti.Topology.Sheaves.Cech.ExtensionByZero
+import TauCeti.Topology.Sheaves.Cech.Supports.Pullback
+import TauCeti.Topology.Sheaves.KSheaf.OpenCoverCech.Basic
+import TauCeti.Topology.Sheaves.KSheaf.Pullback
+import TauCeti.Topology.Sheaves.KSheaf.Pure.Cech
 import TauCeti.Topology.Sheaves.KSheaf.Equivalence
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.HomotopyKSheaf
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.KSheaf
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.HalfSpace
+public import TauCeti.Topology.Sheaves.Cech.Supports
+public import TauCeti.Topology.Sheaves.KSheaf.Pure.Basic
+public import TauCeti.Topology.Sheaves.KSheaf.Cech.Basic
+import TauCeti.Analysis.Normed.Module.HalfSpace
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # Local homology along a closed set as Čech cohomology

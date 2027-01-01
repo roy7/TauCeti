@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Rams
 public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Residual
+import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The ordered residual polynomials of an Eisenstein generator

@@ -8,12 +8,20 @@ module
 public import Mathlib.Algebra.Lie.Semisimple.Defs
 public import Mathlib.Algebra.Module.Lattice.Full
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Straightening
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.Weight
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Chevalley.Straightening
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Orbit.Weight
 public import TauCeti.LinearAlgebra.RootSystem.Positive
 import TauCeti.Algebra.Lie.Submodule.Atom
 import TauCeti.Algebra.Lie.UniversalEnveloping.Module
 import TauCeti.RepresentationTheory.Lie.AdNilpotent
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.Weight.Basis
+import TauCeti.LinearAlgebra.Eigenspace.Binomial
+public import TauCeti.Algebra.Module.IntegralOrbit
+import TauCeti.RingTheory.Binomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The admissible lattice of a highest-weight vector over the full cocharacter lattice

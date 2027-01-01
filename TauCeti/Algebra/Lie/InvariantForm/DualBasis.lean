@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.InvariantForm
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 import TauCeti.Algebra.Lie.InvariantForm.Basic
 
 /-!

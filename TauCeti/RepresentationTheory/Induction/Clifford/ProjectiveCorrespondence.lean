@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Induction.Clifford.TensorFactorization
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Representations over `A` from projective representations of the inertia quotient

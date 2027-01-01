@@ -10,12 +10,13 @@ public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 public import Mathlib.CategoryTheory.Monoidal.Subcategory
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Dualizable
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
-public import TauCeti.CategoryTheory.GradedObject.Module
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.CategoryTheory.GradedObject.Module
 import TauCeti.CategoryTheory.GradedObject.Monoidal
 public import TauCeti.CategoryTheory.GradedObject.Twisted.Rigid
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.CategoryTheory.Linear.FullSubcategory
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Finitely supported cocycle-twisted graded modules

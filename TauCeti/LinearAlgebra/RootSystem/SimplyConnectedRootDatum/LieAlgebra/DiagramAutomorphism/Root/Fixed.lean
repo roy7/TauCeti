@@ -9,6 +9,11 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgeb
 import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.NonSimplyLaced
 import TauCeti.LinearAlgebra.RootSystem.OrbitSum.FixedWeylGroup
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.DiagramAutomorphism.Orbit
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Weyl
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Root vectors fixed by a pinned diagram automorphism

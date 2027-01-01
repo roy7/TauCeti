@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.SerreCondition.Localization
-public import TauCeti.RingTheory.CohenMacaulay.Normal
-public import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
-public import TauCeti.RingTheory.IntegralClosure.LocalRing
-public import TauCeti.RingTheory.RegularLocalRing.Basic
+import TauCeti.RingTheory.SerreCondition.Localization
+import TauCeti.RingTheory.CohenMacaulay.Normal
+import TauCeti.RingTheory.DiscreteValuationRing.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.Ideal.Quotient.Colon
 import TauCeti.RingTheory.Localization.Normal
+public import TauCeti.RingTheory.SerreCondition.Basic
+import TauCeti.RingTheory.Depth.Basic
 
 /-!
 # Serre's criterion for normality

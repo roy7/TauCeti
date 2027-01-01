@@ -16,6 +16,8 @@ import TauCeti.Combinatorics.Enumerative.Stirling.Setoid
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.LinearAlgebra.Matrix.Permutation
+import TauCeti.Data.Setoid.Finite
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # Permutation-equivariant linear layers on tensors

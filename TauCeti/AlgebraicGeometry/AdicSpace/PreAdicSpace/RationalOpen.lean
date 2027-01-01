@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Comap
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.LocallyAffinoid
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.OpenImmersion
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Pair
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.KanExtension
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Rational subsets are open affinoid subspaces

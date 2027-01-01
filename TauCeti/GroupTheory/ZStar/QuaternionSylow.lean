@@ -7,10 +7,11 @@ module
 
 public import Mathlib.GroupTheory.Transfer
 public import TauCeti.GroupTheory.PiCore
-public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Subgroup
+import TauCeti.GroupTheory.SpecificGroups.Quaternion.Subgroup
 public import TauCeti.GroupTheory.TrivialIntersection
 import TauCeti.GroupTheory.Hall
 import TauCeti.GroupTheory.Sylow.Basic
+public import TauCeti.GroupTheory.SpecificGroups.Quaternion.Basic
 
 /-!
 # The order-four subgroup of a generalized quaternion Sylow `2`-subgroup

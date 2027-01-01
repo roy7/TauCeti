@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Area.HoledDisc
+import TauCeti.Geometry.Symplectic.Area.HoledDisc
 public import TauCeti.Analysis.Complex.ThricePuncturedSphere.End.Coordinate
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import TauCeti.Geometry.Symplectic.Area.PuncturedDisc
+public import TauCeti.Geometry.Symplectic.Area.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Symplectic area on truncated punctured spheres

@@ -8,9 +8,11 @@ module
 public import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 public import Mathlib.AlgebraicTopology.SimplicialSet.NonDegenerateSimplices
 public import Mathlib.CategoryTheory.Sites.ConstantSheaf
-public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
 import Mathlib.AlgebraicTopology.SimplicialSet.FundamentalGroupoid.Homotopy
+public import Mathlib.AlgebraicTopology.SimplicialSet.Homotopy
+public import Mathlib.AlgebraicTopology.SimplicialSet.PiZero
 
 /-!
 # Discrete simplicial sets

@@ -7,6 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Points.Basic
 public import Mathlib.FieldTheory.Normal.Defs
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Points of an abelian variety over a normal extension are defined at a finite level

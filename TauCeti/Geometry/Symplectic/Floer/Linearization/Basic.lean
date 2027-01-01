@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Energy
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 public import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Calculus.ContDiff.Prod
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Calculus.FDeriv.Measurable
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Geometry.Symplectic.Hamiltonian.Variation.CompactSupport
 import TauCeti.Topology.Constructions.SumProd
+import TauCeti.Geometry.Symplectic.Duality
+import TauCeti.Analysis.Calculus.ParametricFDeriv
 
 /-!
 # Local-coordinate linearization of the inhomogeneous Floer equation

@@ -10,6 +10,11 @@ public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.First
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Relative.Oper.Fiber
 public import TauCeti.Algebra.Lie.Current.Sugawara.Anchor.Basic
 import TauCeti.Algebra.Ring.Invertible
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # First-order transport of the critical categories of opers

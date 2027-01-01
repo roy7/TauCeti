@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.Dual
-public import TauCeti.LinearAlgebra.Dual.Lemmas
-public import TauCeti.LinearAlgebra.QuadraticForm.Radical
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.Dual.Lemmas
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import Mathlib.LinearAlgebra.QuadraticForm.Basis
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.RingTheory.Finiteness.Prod
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The hyperbolic form on a module and its dual

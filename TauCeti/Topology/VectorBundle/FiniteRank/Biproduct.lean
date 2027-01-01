@@ -10,6 +10,8 @@ public import TauCeti.Topology.Algebra.Module.Equiv.Fin
 public import Mathlib.Analysis.Normed.Operator.Prod
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.Topology.VectorBundle.Constructions
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Whitney sums of finite-rank bundle cores

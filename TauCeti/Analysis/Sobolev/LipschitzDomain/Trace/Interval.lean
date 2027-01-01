@@ -8,10 +8,11 @@ module
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Slab
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Frontier
 public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
-public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
+import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import TauCeti.LinearAlgebra.Dimension.Prod
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.MeasureTheory.OuterMeasure.AE
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The trace of a Lipschitz domain on an interval is the endpoint map

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.TrajectoryOperator.Neck
-public import TauCeti.Analysis.ODE.TrajectoryOperator.Tanh
+import TauCeti.Analysis.ODE.TrajectoryOperator.Tanh
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Index
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Index
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.Calculus
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Analysis.Sobolev.Cylinder.Slice.ZeroMode
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Kernel and cokernel cancellation on a neck, for Cauchy–Riemann operators on the cylinder

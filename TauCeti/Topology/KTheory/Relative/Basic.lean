@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.GrothendieckGroup.Relative
 public import TauCeti.Topology.KTheory.Basic
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.HomotopyInvariance
 public import Mathlib.Topology.UnitInterval
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The relative topological `K⁰` group of a pair

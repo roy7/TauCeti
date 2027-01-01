@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.SeparatedSets
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.SeparatedSets
 public import TauCeti.Combinatorics.SimpleGraph.MooreBound
 import TauCeti.Analysis.Real.Sqrt.NatCastSubOne
 import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.Combinatorics.SimpleGraph.Metric
 import Mathlib.Analysis.SpecificLimits.Basic
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
 
 /-!
 # The Alon–Boppana bound

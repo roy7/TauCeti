@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Stalk
-public import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Stalk
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
+import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-!
 # Codimension-one unramifiedness under étale localization

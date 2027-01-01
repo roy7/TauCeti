@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Matrix.CharPowerSeries.RowHodge
 public import TauCeti.Analysis.Normed.Operator.RowCompact
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Row Hodge lower polygons of row-compact operators

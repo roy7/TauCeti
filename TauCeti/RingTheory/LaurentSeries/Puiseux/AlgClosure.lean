@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.LaurentSeries.Level.Basis
-public import TauCeti.RingTheory.LaurentSeries.NewtonPuiseux
+import TauCeti.RingTheory.LaurentSeries.Level.Basis
+import TauCeti.RingTheory.LaurentSeries.NewtonPuiseux
+public import TauCeti.RingTheory.LaurentSeries.Puiseux.Basic
 
 /-!
 # The Puiseux field is an algebraic closure of the Laurent-series field

@@ -8,6 +8,11 @@ module
 public import TauCeti.CategoryTheory.Sites.CoversTop
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Leray.Basic
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Functor
+import Mathlib.Algebra.Category.Grp.Zero
+public import TauCeti.CategoryTheory.Limits.Final
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Naturality of Čech cohomology under pullback

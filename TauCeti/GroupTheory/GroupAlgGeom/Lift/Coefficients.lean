@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAlgGeom.CoeffExtension
+import TauCeti.GroupTheory.GroupAlgGeom.CoeffExtension
 public import TauCeti.GroupTheory.GroupAlgGeom.Discrimination
 public import TauCeti.GroupTheory.GroupAlgGeom.Lift.Basic
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lifts under a change of the coefficient group and of the further variables

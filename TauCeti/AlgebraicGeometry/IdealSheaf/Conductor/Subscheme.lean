@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
+import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The canonical map between conductor subschemes

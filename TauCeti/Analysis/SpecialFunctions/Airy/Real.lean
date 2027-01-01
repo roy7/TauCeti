@@ -14,6 +14,7 @@ import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.Analysis.ODE.Wronskian
 import TauCeti.Analysis.SpecialFunctions.Airy.Equation
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # The Airy functions on the real line

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Algebra.Ring.Hom
+import TauCeti.ModelTheory.Algebra.Ring.Hom
 public import TauCeti.ModelTheory.Algebra.ValuedField.Language
 public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 public import Mathlib.RingTheory.Valuation.ValuationRing

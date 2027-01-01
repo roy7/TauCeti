@@ -16,6 +16,7 @@ import TauCeti.Analysis.Distribution.TemperateGrowth
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Weighted bounds and integrability of Schwartz functions

@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.CurveSystem
-public import TauCeti.LowDimTopology.Heegaard.Grid.Basic
+import TauCeti.LowDimTopology.Heegaard.Grid.Basic
 public import Mathlib.Topology.Instances.AddCircle.Real
 import Mathlib.GroupTheory.Perm.Fin
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Algebra.Order.ToIntervalMod
+public import TauCeti.KnotTheory.Grid.Diagram.Basic
+import Mathlib.Algebra.EuclideanDomain.Basic
+import Mathlib.Algebra.EuclideanDomain.Field
 
 /-!
 # The grid circles on the torus

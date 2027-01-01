@@ -9,8 +9,9 @@ public import Mathlib.Topology.Bases
 public import Mathlib.Topology.ClusterPt
 public import Mathlib.Topology.GDelta.Basic
 public import Mathlib.Topology.Separation.Hausdorff
-public import TauCeti.Topology.Continuum
+import TauCeti.Topology.Continuum
 import TauCeti.Topology.Compactness.Compact
+public import Mathlib.Topology.Connected.Basic
 
 /-!
 # Sets of cluster points

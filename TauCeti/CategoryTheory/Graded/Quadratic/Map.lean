@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Graded.Quadratic.Dual
+import TauCeti.LinearAlgebra.TensorProduct.Dual
 
 /-!
 # Maps on composable squares

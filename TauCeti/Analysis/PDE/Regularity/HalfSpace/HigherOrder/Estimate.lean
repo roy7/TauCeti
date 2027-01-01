@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.HalfSpace.HigherOrder.Basic
+import TauCeti.Analysis.PDE.Regularity.HalfSpace.HigherOrder.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
 import TauCeti.Analysis.InnerProductSpace.OrthogonalSpanSingleton
@@ -15,6 +15,10 @@ import TauCeti.Analysis.PDE.Regularity.Interior.SobolevCoefficients
 import TauCeti.Analysis.Sobolev.Wkp.InfinityMultiplication
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Assembly
 import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Classical
+import TauCeti.Analysis.PDE.Regularity.HalfSpace.Basic
+public import TauCeti.Analysis.PDE.DirichletProblem
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `H^{m+2}` estimate up to a flat boundary, uniformly in the coefficients

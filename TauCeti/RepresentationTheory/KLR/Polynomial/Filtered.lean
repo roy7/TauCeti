@@ -7,8 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Braid
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Factors
-public import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
+import TauCeti.RepresentationTheory.KLR.Parameters.Homogeneous
 public import TauCeti.RepresentationTheory.KLR.Filtered
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Symbols of filtered polynomial crossings

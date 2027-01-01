@@ -15,6 +15,7 @@ import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Minpoly
 import TauCeti.Algebra.Polynomial.HasseDeriv
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Polynomials at a Jordan block and the index

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Regular
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Regular
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Nontrivial
@@ -14,6 +14,17 @@ import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
 import TauCeti.FieldTheory.FunctionField.Place.Existence
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.FractionField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.LinearDisjoint
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import TauCeti.FieldTheory.FunctionField.Place.OfValuationSubring
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Basis
+public import TauCeti.FieldTheory.FunctionField.GeometricDegree
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Places under arbitrary constant field extensions

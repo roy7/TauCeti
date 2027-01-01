@@ -8,13 +8,14 @@ module
 public import Mathlib.RepresentationTheory.Homological.Resolution
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.RetractHull
 public import TauCeti.RepresentationTheory.Rep.Ihom
-public import TauCeti.RepresentationTheory.Rep.LeftRegularTensor
+import TauCeti.RepresentationTheory.Rep.LeftRegularTensor
 public import TauCeti.RepresentationTheory.Rep.DirectSum.Biproduct
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 import TauCeti.Algebra.Category.ModuleCat.Generator
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 import TauCeti.RepresentationTheory.Homological.Resolution
 import TauCeti.RepresentationTheory.Rep.Trivial.Basic
+public import TauCeti.RepresentationTheory.Rep.TensorShortExact
 
 /-!
 # Resolutions by the regular representation

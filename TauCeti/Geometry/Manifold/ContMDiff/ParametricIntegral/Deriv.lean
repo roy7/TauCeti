@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
-public import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.MFDeriv
+import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Differentiating an integral over a manifold under the integral sign

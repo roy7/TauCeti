@@ -9,6 +9,10 @@ public import TauCeti.NumberTheory.ModularForms.Newforms.Fields
 public import TauCeti.NumberTheory.ModularForms.Newforms.Satake
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.NumberTheory.ModularForms.Newforms.Embedding.Nebentypus
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Galois conjugation of Satake parameters

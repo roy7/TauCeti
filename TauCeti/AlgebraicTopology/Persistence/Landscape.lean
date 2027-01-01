@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Persistence.Bottleneck
 public import TauCeti.Analysis.SpecialFunctions.BarTent
-public import TauCeti.Data.List.GetD
+import TauCeti.Data.List.GetD
 public import Mathlib.Data.Multiset.Sort
 
 /-!

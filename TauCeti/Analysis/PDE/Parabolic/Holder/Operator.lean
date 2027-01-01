@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Interpolation.Basic
-public import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
-public import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
-public import TauCeti.Analysis.Holder.Bilinear
-public import TauCeti.Analysis.Holder.Coefficient
+import TauCeti.Analysis.PDE.Parabolic.Holder.Interpolation.Basic
+import TauCeti.Analysis.PDE.Parabolic.Holder.Trace
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.WholeSpace
+import TauCeti.Analysis.Holder.Bilinear
+import TauCeti.Analysis.Holder.Coefficient
 import TauCeti.Analysis.Matrix.Contraction
 import TauCeti.Analysis.Matrix.QuadraticBounds
+public import TauCeti.Analysis.PDE.Parabolic.Holder.Restriction
+import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.Calculus.Deriv.Shift
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Second-order parabolic operators on order-two parabolic Hölder spaces

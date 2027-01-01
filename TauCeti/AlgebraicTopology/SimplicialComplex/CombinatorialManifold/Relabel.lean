@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homotopy
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Relabel
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Stellar.Relabel
+import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Map
+public import TauCeti.AlgebraicTopology.SimplicialComplex.CombinatorialManifold.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Combinatorial balls, spheres and manifolds under injective relabeling

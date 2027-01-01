@@ -13,6 +13,8 @@ public import TauCeti.LinearAlgebra.BilinearForm.Trace.Free
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.NondegenerateMetric
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Smul
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The null second fundamental form and the expansion of a null hypersurface

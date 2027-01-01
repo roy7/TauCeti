@@ -8,6 +8,11 @@ module
 public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Steinberg.Values
 public import TauCeti.RepresentationTheory.CharacterTable.GL2.Steinberg
 import TauCeti.Algebra.BigOperators.Finset.Powerset
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Steinberg.Basic
+import TauCeti.RepresentationTheory.Induction.Character
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rank-two Steinberg character over a finite field

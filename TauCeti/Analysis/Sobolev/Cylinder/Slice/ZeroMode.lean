@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.GraphStep.Basic
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Analysis.Sobolev.GraphStep.Density
 import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The zero mode of the cylinder is the Sobolev space of the line

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
-public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Subbundle
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Geometry.Manifold.VectorBundle.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Subbundle
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 
 /-!
 # The differential image of a smooth embedding as a `C^m` vector subbundle

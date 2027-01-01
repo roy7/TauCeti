@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Pullback
 public import TauCeti.AlgebraicTopology.LocalCoefficient.Exact
 public import Mathlib.Algebra.Homology.HomologicalComplexAbelian

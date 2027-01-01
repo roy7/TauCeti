@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Disc
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Capped
+import TauCeti.Geometry.Symplectic.Floer.Cap.Loop
+import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Capped
+import TauCeti.Algebra.Torsor.Sigma
 
 /-!
 # The capped action of raw caps and cap classes

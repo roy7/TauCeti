@@ -7,9 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.PrimeIdeal
 public import TauCeti.NumberTheory.NumberField.NarrowClassGroup.Basic
-public import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
+import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
 import Mathlib.Algebra.GroupWithZero.Torsion
 import Mathlib.NumberTheory.NumberField.ClassNumber
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The class of a ramified prime is 2-torsion

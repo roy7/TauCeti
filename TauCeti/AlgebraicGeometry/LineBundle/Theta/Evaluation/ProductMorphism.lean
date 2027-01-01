@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.ZeroLocus
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.ProductCoordinates
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.ZeroLocus
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.ProductCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Morphisms through theta coordinates of product type

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
-public import TauCeti.Analysis.Normed.Ring.Units
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Analysis.Normed.Ring.Units
 public import TauCeti.Geometry.Lie.Exponential.Units.Basic
 import TauCeti.Algebra.Group.Subgroup.Closure
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exponentials and the identity component of the unit group of a Banach algebra

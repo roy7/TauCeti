@@ -9,6 +9,8 @@ public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
 public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
 import TauCeti.Topology.VectorBundle.Hom
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # The determinant line and the half-spinors of a twisted `Spinᶜ` structure

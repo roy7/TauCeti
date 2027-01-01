@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Fibre
 public import TauCeti.FieldTheory.FunctionField.Divisor.Conorm
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+import TauCeti.FieldTheory.FunctionField.ConstantExtension.Unramified
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisor degrees under algebraic extension of constants

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
 public import TauCeti.Geometry.ScatteringDiagram.Path.Basic
-public import TauCeti.LinearAlgebra.AffineSpace.Simplex.Conormal
+import TauCeti.LinearAlgebra.AffineSpace.Simplex.Conormal
 import TauCeti.LinearAlgebra.AffineSpace.Triangle.Basic
 import TauCeti.Analysis.Convex.OpenSimplex
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
+public import TauCeti.LinearAlgebra.Alternating.Conormal.Basic
 
 /-!
 # Small meridians of polyhedral complexes

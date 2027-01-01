@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.WarpedProd
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.WarpedProd
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Coordinate.Frame
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Basic
-import TauCeti.Geometry.Manifold.VectorField.Prod
+public import TauCeti.Geometry.Manifold.VectorField.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 
 /-!
 # The Levi-Civita connection of a product metric

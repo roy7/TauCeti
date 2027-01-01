@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.DualNumber
 public import Mathlib.Algebra.QuadraticAlgebra.Basic
 public import Mathlib.RingTheory.Nilpotent.Defs
-public import TauCeti.Algebra.DualNumber.Basic
+import TauCeti.Algebra.DualNumber.Basic
 import Mathlib.RingTheory.DualNumber
 
 /-!

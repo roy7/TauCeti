@@ -8,10 +8,12 @@ module
 public import Mathlib.Probability.ConditionalProbability
 public import Mathlib.Probability.Moments.Variance
 public import TauCeti.MeasureTheory.OptimalTransport.Coupling
-public import TauCeti.Probability.Distributions.Poisson.Stein.TotalVariation
+import TauCeti.Probability.Distributions.Poisson.Stein.TotalVariation
 import TauCeti.MeasureTheory.Integral.Bool
 import TauCeti.Probability.ConditionalProbability
 import TauCeti.Probability.Distributions.Poisson.Basic
+public import TauCeti.Probability.Distributions.Poisson.Stein.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # The Chen-Stein method for counts of indicators

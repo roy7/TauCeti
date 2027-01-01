@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Empty
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate
+public import TauCeti.AlgebraicTopology.Singular.Relative
 
 /-!
 # Relative singular homology of totally disconnected pairs

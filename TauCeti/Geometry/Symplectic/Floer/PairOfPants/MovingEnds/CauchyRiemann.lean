@@ -15,6 +15,7 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Height
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Transfer
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+import TauCeti.Geometry.Symplectic.Floer.EndLinearization
 
 /-!
 # The linearized operator on spheres with moving input ends is a Cauchy–Riemann operator

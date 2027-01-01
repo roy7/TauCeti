@@ -5,11 +5,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Covering.Deck
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Covering.Deck
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Distance
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.MetricSegment
 import TauCeti.Topology.MetricSpace.IsometricSMul
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Distance
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import Mathlib.Topology.Covering.Quotient
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Injectivity radii of Riemannian coverings

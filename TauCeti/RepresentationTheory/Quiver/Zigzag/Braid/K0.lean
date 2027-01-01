@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Equiv.AutCongr
+import TauCeti.Algebra.Module.Equiv.AutCongr
 public import TauCeti.GroupTheory.Coxeter.DeformedReflection
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.ProjectiveTensor
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.ProjectiveTensor
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.K0
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.BimoduleTensor.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The zigzag braid complexes on the graded Grothendieck group

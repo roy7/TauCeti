@@ -8,7 +8,7 @@ module
 public import TauCeti.LowDimTopology.Heegaard.AddBasepoint.Summand
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Basic
 public import TauCeti.LowDimTopology.Heegaard.MapRegion.CurveHomology
-public import TauCeti.LowDimTopology.Heegaard.PointStabilization
+import TauCeti.LowDimTopology.Heegaard.PointStabilization
 
 /-!
 # The connected sum with `S¹ × S²` does not change curve homology or the `ε`-classes

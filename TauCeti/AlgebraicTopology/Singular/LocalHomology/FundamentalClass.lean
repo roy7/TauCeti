@@ -6,16 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.HasGroupoid
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.OpenEmbedding
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coefficients
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coefficients
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.RestrictScalars
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.ULift
 public import TauCeti.Topology.Compactness.Compact
 public import TauCeti.Topology.Sets.Opens
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Basic
+public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars
 
 /-!
 # Integral and rational fundamental classes of an oriented manifold

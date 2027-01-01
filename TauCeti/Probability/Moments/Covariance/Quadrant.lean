@@ -10,6 +10,7 @@ import TauCeti.Probability.Cdf
 import TauCeti.Probability.Cdf.Joint
 import TauCeti.Probability.Independence.Basic
 import TauCeti.Probability.Moments.Covariance.Hoeffding
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Independence under positive quadrant dependence

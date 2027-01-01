@@ -10,6 +10,7 @@ import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Level.Four
 import TauCeti.AlgebraicGeometry.ModularCurve.YOne.Smooth
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.CategoryTheory.Limits.Shapes.BinaryProducts
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
 
 /-!
 # `Y₁(N)` over a scheme `B` is the base change of `Y₁(N)` over `ℤ`

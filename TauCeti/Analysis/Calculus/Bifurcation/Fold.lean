@@ -9,7 +9,7 @@ public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.Basic.Sign.Basic
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Reduction
+import TauCeti.Analysis.Fredholm.DeterminantLine.Reduction
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
@@ -23,6 +23,8 @@ import TauCeti.LinearAlgebra.LinearMap.Bordered
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.MetricSpace.Pseudo.Prod
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
+import TauCeti.Analysis.Normed.Operator.Banach
 
 /-!
 # Fold bifurcations of the zeros of a one-parameter family of maps

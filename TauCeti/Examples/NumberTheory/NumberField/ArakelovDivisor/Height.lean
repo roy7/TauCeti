@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Height
+import TauCeti.NumberTheory.NumberField.ArakelovDivisor.Height
 
 /-!
 # The Arakelov divisor of a point of projective space: examples

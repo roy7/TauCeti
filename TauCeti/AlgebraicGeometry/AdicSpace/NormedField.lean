@@ -7,10 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.CompleteAffinoidOpen
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.NormedField
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.StronglyNoetherian
 public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.Pair.PowerBounded
+import TauCeti.RingTheory.Huber.Pair.PowerBounded
 public import TauCeti.RingTheory.Huber.Restricted.Noetherian
+import Mathlib.RingTheory.Henselian
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The affinoid adic space of a complete ultrametric field

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Matrix
+import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Matrix
+public import TauCeti.Algebra.Lie.F4.ShortRoot.Modular.Basis
+public import TauCeti.Algebra.Lie.F4.ShortRoot.AdmissibleLattice
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Divided adjoint squares on the modular F₄ short-root ideal

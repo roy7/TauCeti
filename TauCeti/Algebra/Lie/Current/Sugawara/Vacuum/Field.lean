@@ -6,10 +6,11 @@ Authors: Leonardo Rastelli, Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.Sugawara.Field
+import TauCeti.Algebra.Lie.Current.Sugawara.Field
 public import TauCeti.Algebra.Lie.Current.Sugawara.Vacuum.Basic
 public import TauCeti.Algebra.Lie.Current.Vacuum.Mode.Basic
 public import TauCeti.Algebra.Lie.Killing.Basic
+import TauCeti.Algebra.Vertex.StateFieldProduct
 
 /-!
 # The vertex field of the quadratic Sugawara state

@@ -15,6 +15,7 @@ import Mathlib.Tactic.NoncommRing
 import TauCeti.Data.Fin.Rev
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.PairsOppositeWeights
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Graded hermitian forms, the shift and the string map

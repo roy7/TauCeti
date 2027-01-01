@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.FarguesFontaine.Window
-public import TauCeti.Analysis.SpecialFunctions.Pow.NNRat
+import TauCeti.Analysis.SpecialFunctions.Pow.NNRat
 public import TauCeti.RingTheory.WittVector.GaussValuation
 public import Mathlib.Analysis.SpecialFunctions.Log.Base
 import TauCeti.Analysis.SpecialFunctions.Log.Base
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Gauss points of `𝒴 = D(p) ∩ D([ϖ])`

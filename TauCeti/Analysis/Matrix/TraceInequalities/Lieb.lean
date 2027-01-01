@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Kronecker
+import TauCeti.Analysis.Matrix.Kronecker
 public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.OperatorMean
 import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.Matrix.OperatorMonotone.Rpow
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Matrix.Rpow
 import TauCeti.Analysis.Matrix.WeightedGeometricMean
 import TauCeti.LinearAlgebra.Matrix.Vec
 import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Analysis.Matrix.Order
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Lieb's concavity and Ando's convexity theorems, tensor and trace forms

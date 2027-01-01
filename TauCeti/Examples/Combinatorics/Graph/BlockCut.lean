@@ -8,9 +8,11 @@ module
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 public import TauCeti.Combinatorics.Graph.Connectivity.Block
 public import TauCeti.Combinatorics.Graph.Connectivity.Bridge.Examples
-public import TauCeti.Combinatorics.Graph.Union
+import TauCeti.Combinatorics.Graph.Union
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.BlockCut.Basic
 import Mathlib.Tactic.FinCases
+import TauCeti.Combinatorics.Graph.Incidence.Basic
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The block–cut tree of two triangles sharing a vertex

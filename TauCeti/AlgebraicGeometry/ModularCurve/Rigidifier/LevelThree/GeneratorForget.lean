@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Comparison
+import TauCeti.AlgebraicGeometry.ModularCurve.Comparison
 public import TauCeti.AlgebraicGeometry.ModularCurve.Rigidifier.LevelThree.Cyclic.Action
+public import TauCeti.CategoryTheory.Aut.Representable
 
 /-!
 # Forgetting the generator on the marked level-three family

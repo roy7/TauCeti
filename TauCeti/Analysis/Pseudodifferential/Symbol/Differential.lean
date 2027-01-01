@@ -7,10 +7,10 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
 public import TauCeti.Analysis.Pseudodifferential.DifferentialSymbol
-public import TauCeti.Analysis.Pseudodifferential.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Elliptic
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Remainder
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Remainder
+import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
 import TauCeti.Algebra.Order.Antidiag.Pi
 import TauCeti.Analysis.Distribution.TemperedDistribution.Deriv
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
@@ -19,6 +19,10 @@ import TauCeti.Analysis.Distribution.TemperedDistribution.SmulLeft
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Polynomial
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Bounds
+public import TauCeti.RingTheory.Derivation.Coordinates
+public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+public import TauCeti.Algebra.BigOperators.Fin
 
 /-!
 # Differential operators as classical pseudodifferential operators

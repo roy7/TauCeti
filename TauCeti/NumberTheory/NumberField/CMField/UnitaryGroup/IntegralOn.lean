@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Set.Image
+import TauCeti.Data.Set.Image
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 import Mathlib.Topology.Algebra.Group.Matrix
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 
 /-!
 # Levels at a set of places and representatives of their cosets

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Presheaf.InternalHom
+import TauCeti.Algebra.Category.ModuleCat.Presheaf.InternalHom
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Restriction.Monoidal
+public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
+public import Mathlib.Algebra.Category.Grp.Abelian
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Internal Hom and restriction of sheaves of modules

@@ -5,7 +5,7 @@ Authors: Bastiaan J Braams, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Bessel.ComplexI
+import TauCeti.Analysis.SpecialFunctions.Bessel.ComplexI
 public import TauCeti.Analysis.SpecialFunctions.Bessel.K.Basic
 public import TauCeti.Analysis.SpecialFunctions.Bessel.PositiveAxisK
 import Mathlib.Analysis.Complex.RealDeriv

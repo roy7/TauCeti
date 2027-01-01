@@ -8,10 +8,10 @@ module
 public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.Homogeneous
-public import TauCeti.Algebra.DirectSum.Internal
-public import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
-public import TauCeti.Algebra.TensorProduct.MapLinear
+import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.Coalgebra.Comodule.MonoidAlgebra.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Basic
+import TauCeti.Algebra.TensorProduct.MapLinear
 
 /-!
 # Homogeneous degree and the scalar matrices

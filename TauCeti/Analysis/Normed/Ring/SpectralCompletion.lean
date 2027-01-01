@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.Analysis.Normed.Ring.Completion
 public import TauCeti.Analysis.Normed.Ring.IsBounded
 public import TauCeti.Analysis.Normed.Unbundled.SmoothingSeminorm
 
 import TauCeti.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.Normed.Module.Completion
+public import Mathlib.Algebra.Ring.TransferInstance
 
 /-!
 # The uniform completion of a seminormed commutative ring

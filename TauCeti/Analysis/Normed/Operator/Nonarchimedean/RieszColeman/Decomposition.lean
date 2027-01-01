@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Coprime
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Coprime
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Multiplicity
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Multiplicity
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Coleman
 import TauCeti.Analysis.Polynomial.Coleman.Coprime
@@ -16,6 +16,14 @@ import TauCeti.RingTheory.PowerSeries.Entire.Coprime
 import TauCeti.RingTheory.PowerSeries.Entire.Division
 import TauCeti.Topology.Algebra.Algebra.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Idempotent
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import Mathlib.RingTheory.Henselian
+public import TauCeti.LinearAlgebra.Charpoly.Projective
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.LinearAlgebra.End.Aeval
+import TauCeti.Algebra.Polynomial.Reverse
 
 /-!
 # The Riesz–Coleman decomposition on model spaces

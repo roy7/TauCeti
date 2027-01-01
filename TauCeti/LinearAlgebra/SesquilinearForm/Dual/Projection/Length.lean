@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Lattice.LengthIndex
-public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Localization
+import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Localization
 public import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Submodule
 import TauCeti.Algebra.Module.Lattice.BaseChange
 import TauCeti.LinearAlgebra.Projection
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # The dual index of a projected lattice

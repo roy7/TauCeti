@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeFundamentalClass
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import TauCeti.Algebra.Homology.Semisimple
 
 /-!
 # Classes living over the fundamental class of a base with boundary

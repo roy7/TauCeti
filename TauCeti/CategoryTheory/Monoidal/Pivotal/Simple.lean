@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Monoidal.Pivotal.ScalarTrace
+import TauCeti.CategoryTheory.Monoidal.Pivotal.ScalarTrace
 public import TauCeti.CategoryTheory.Preadditive.Schur
+public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 
 /-!
 # Traces of endomorphisms of simple objects

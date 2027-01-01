@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
-public import TauCeti.LinearAlgebra.Unimodular.Polynomial
+import TauCeti.LinearAlgebra.Unimodular.Polynomial
 import Mathlib.RingTheory.Localization.Algebra
 import TauCeti.RingTheory.Localization.IntegerMultiple
+public import TauCeti.LinearAlgebra.Unimodular.Extension
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # Quillen patching and Horrocks' theorem over an integral domain

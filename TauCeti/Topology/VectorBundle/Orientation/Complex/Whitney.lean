@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
-public import TauCeti.Topology.VectorBundle.Orientation.Whitney
+import TauCeti.Topology.VectorBundle.Orientation.Whitney
 public import TauCeti.Topology.VectorBundle.Riemannian.DirectSum
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import TauCeti.Topology.VectorBundle.RestrictScalars
+public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Whitney product formula for Euler classes of complex vector bundles

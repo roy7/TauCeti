@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.LinearizedTransversality
+import TauCeti.Analysis.Calculus.Morse.LinearizedTransversality
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
 import TauCeti.Analysis.Calculus.Morse.RegularLevel
 import TauCeti.Analysis.Calculus.Morse.Transversality
+import TauCeti.Analysis.Calculus.Morse.Fredholm
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+import TauCeti.Analysis.Calculus.Morse.Stable
+public import TauCeti.Analysis.Calculus.Morse.Linearization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Morse–Smale condition is surjectivity of the linearized operators

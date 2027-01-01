@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.QuasiReflection
 import TauCeti.Algebra.Ring.Units
 import TauCeti.Algebra.Star.SelfAdjoint
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.RowCol
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Levi lifts of quasi-reflections as products of unipotent elements

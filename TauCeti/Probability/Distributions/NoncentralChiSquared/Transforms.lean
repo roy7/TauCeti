@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.NoncentralChiSquared.Basic
 public import TauCeti.Probability.Distributions.Poisson.Basic
+import TauCeti.Probability.Distributions.Dirac
 
 /-!
 # Exponential moments of noncentral chi-squared laws

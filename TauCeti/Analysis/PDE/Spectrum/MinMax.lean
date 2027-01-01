@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.MinMax
-public import TauCeti.Analysis.PDE.Spectrum.Sequence
-public import TauCeti.Analysis.PDE.EnergyForm.Restriction
+import TauCeti.Analysis.InnerProductSpace.Variational.MinMax
+import TauCeti.Analysis.PDE.Spectrum.Sequence
+import TauCeti.Analysis.PDE.EnergyForm.Restriction
 import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+public import TauCeti.Analysis.PDE.Spectrum.Basic
+import TauCeti.Analysis.Normed.Operator.Coercive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The min–max principle for the Dirichlet eigenvalues

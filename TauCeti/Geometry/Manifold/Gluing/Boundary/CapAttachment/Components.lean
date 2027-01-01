@@ -6,6 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Gluing.Boundary.CapAttachment
+import Mathlib.Analysis.Normed.Module.Connected
 
 /-!
 # Connected components after attaching caps

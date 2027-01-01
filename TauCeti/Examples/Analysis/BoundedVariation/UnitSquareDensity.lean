@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.BlowUp
+import TauCeti.Analysis.BoundedVariation.BlowUp
 public import TauCeti.Examples.Analysis.BoundedVariation.QuarterDisc
-public import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
+import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+import TauCeti.MeasureTheory.Measure.OpenPos
 
 /-!
 # Check: densities of the unit square at a corner and at an edge

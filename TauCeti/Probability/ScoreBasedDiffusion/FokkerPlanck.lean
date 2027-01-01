@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
+import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
 public import TauCeti.Probability.ScoreBasedDiffusion.NoisingPath
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Normed.Operator.Prod
@@ -14,6 +14,10 @@ import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Trace
 import TauCeti.Analysis.PDE.HeatKernel.Derivatives
 import TauCeti.Analysis.PDE.HeatKernel.HeatEquation
+import TauCeti.Analysis.PDE.HeatKernel.Bounds
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The Fokker–Planck equation of a Gaussian noising path

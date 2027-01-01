@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
+import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Topology.Metrizable.CompletelyMetrizable
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Sections with prescribed values on a set

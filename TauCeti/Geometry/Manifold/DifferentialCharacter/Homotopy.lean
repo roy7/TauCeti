@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialCharacter.Basic
-public import TauCeti.Geometry.Manifold.SmoothSingular.Prism
+import TauCeti.Geometry.Manifold.SmoothSingular.Prism
+public import TauCeti.Geometry.Manifold.DifferentialForm.HomotopyOperator
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Homology.Homotopy
 
 /-!
 # The homotopy formula for differential characters

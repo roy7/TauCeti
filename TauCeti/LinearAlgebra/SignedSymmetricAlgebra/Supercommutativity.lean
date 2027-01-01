@@ -7,11 +7,12 @@ module
 
 public import TauCeti.GroupTheory.Perm.KoszulSign
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Grading
-public import TauCeti.RingTheory.GradedAlgebra.Coarsen
+import TauCeti.RingTheory.GradedAlgebra.Coarsen
 import Mathlib.GroupTheory.GroupAction.Ring
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Basic
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Generators
 import TauCeti.RingTheory.GradedAlgebra.Supercommutativity.Permutation
+import TauCeti.Algebra.CharP.Invertible
 
 /-!
 # Supercommutativity of the signed symmetric algebra

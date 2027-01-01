@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Analysis.Matrix.PartialCorrelation.Basic
-public import TauCeti.Probability.Distributions.Beta.Symmetric
+import TauCeti.Probability.Distributions.Beta.Symmetric
+import TauCeti.Probability.Distributions.Beta.Basic
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Determinant moments of independent Beta partial correlations

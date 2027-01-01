@@ -6,10 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Stable.Approximation.Basic
-public import TauCeti.Probability.Distributions.CompoundPoisson.Moments
-public import TauCeti.Probability.Distributions.Pareto.Basic
+import TauCeti.Probability.Distributions.CompoundPoisson.Moments
+import TauCeti.Probability.Distributions.Pareto.Basic
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.Probability.Distributions.Affine
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Absolute moments of large stable jumps

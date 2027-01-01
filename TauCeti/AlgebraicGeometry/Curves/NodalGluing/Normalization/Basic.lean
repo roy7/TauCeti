@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.NodalGluing.RingedSpace
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.RingedSpace
 public import Mathlib.Geometry.RingedSpace.OpenImmersion
+import TauCeti.AlgebraicGeometry.Curves.NodalGluing.StructureSheaf
 
 /-!
 # The normalization map of a glued nodal curve

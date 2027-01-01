@@ -9,6 +9,7 @@ public import TauCeti.Probability.DenoisingDiffusion.ForwardChain
 
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Kernel.Randomization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The posterior of the forward noising chain

@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Group.Subgroup.Basic
 public import Mathlib.GroupTheory.QuotientGroup.Defs
 public import TauCeti.LowDimTopology.Bordered.Domain
 import Mathlib.Tactic.Abel
+import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The class `ε(x, y)` of a pair of generators of a bordered Heegaard diagram

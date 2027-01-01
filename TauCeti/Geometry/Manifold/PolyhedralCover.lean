@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
-public import TauCeti.Topology.OpenPartialHomeomorph.Polyhedral
+import TauCeti.Topology.OpenPartialHomeomorph.Polyhedral
 import Mathlib.Topology.MetricSpace.ProperSpace.Real
+import TauCeti.Analysis.Convex.Polyhedron.Pi.Basic
 
 /-!
 # Polyhedral chart patches and their overlaps

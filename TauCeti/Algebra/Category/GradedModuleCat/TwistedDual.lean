@@ -11,6 +11,10 @@ public import TauCeti.LinearAlgebra.Dual.RightAction
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Module.GradedModule.Dual.Pairing
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Graded duals twisted by an anti-homomorphism

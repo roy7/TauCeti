@@ -10,6 +10,8 @@ public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
 
 import TauCeti.CategoryTheory.Preadditive.MapBijective
 import TauCeti.CategoryTheory.Triangulated.MapBijective.Basic
+import Mathlib.Tactic.NormNum.Ineq
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Triangulated functors that are fully faithful on compact generators

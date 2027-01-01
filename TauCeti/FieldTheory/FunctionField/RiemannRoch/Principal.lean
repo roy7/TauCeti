@@ -9,6 +9,11 @@ public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
 public import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
 import TauCeti.RingTheory.Algebraic.LinearIndependent
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Riemann–Roch spaces and principal divisors

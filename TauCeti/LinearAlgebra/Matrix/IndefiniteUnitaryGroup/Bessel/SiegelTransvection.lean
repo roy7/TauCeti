@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.B
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.FramePerp
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.SiegelTransvection
 import TauCeti.Algebra.Star.Pi
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Siegel transformations along the hyperbolic basis in the unipotent Bessel group

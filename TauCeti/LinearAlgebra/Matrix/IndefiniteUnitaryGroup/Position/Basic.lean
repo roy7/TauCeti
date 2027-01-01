@@ -16,6 +16,11 @@ import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positions of a smaller unitary group in a larger one

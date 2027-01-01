@@ -12,6 +12,7 @@ import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.Algebra.Polynomial.Div
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Twisted Teichmüller lifts in equal characteristic

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.TimeIndependent.Sobolev
 import TauCeti.Analysis.Calculus.Morse.NormSq
 import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.Sobolev.Cylinder.Slice.NonzeroMode
@@ -13,6 +13,14 @@ import TauCeti.Geometry.Symplectic.Floer.Sobolev.UnitaryFrame
 import TauCeti.Geometry.Symplectic.Hamiltonian.ConstantOrbit
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Hamiltonian.Hessian
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Analysis.Sobolev.Cylinder.Slice.ZeroMode
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The range of the linearized operator along a time-independent cylinder

@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Prism
+import TauCeti.AlgebraicTopology.Singular.Cubical.Prism
 public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
-public import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
+import TauCeti.Topology.Homotopy.HomotopyGroup.TransAt
 
 /-!
 # The cubical Hurewicz homomorphism

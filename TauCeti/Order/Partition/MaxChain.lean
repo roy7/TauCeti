@@ -7,12 +7,13 @@ module
 
 public import Mathlib.Data.Set.Card
 public import Mathlib.Order.Preorder.Chain
-public import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Finpartition
 
 import TauCeti.Order.Chain.Maximal
 import TauCeti.Order.Grade.MaxChain
 import TauCeti.Order.Partition.Equiv
 import TauCeti.Order.Partition.Grade
+public import Mathlib.Order.Partition.Finpartition
 
 /-!
 # Maximal chains of the partition lattice

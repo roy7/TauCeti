@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Neuromanifold.MLP.Parameters
 public import TauCeti.Geometry.Neuromanifold.Polynomial.Constructors
+import TauCeti.Algebra.MvPolynomial.Polynomial
 
 /-!
 # MLPs with polynomial activations are jointly polynomial models

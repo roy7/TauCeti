@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.ConleyZehnder
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
 import TauCeti.Analysis.Sobolev.Conformal.Compact
 import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Cylinder
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Orbit
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.SemiFredholm
 import TauCeti.Geometry.Symplectic.Hamiltonian.Quadratic.Loop
+public import TauCeti.Geometry.Symplectic.ConleyZehnder
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a Cauchy–Riemann operator on the pair of pants with nondegenerate asymptotics

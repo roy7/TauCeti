@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.GradientHolder
-public import TauCeti.Analysis.PDE.Regularity.HigherOrder
+import TauCeti.Analysis.PDE.Regularity.GradientHolder
+import TauCeti.Analysis.PDE.Regularity.HigherOrder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
 
 /-!
 # Hölder continuity of the second derivatives for `-Δu = f`

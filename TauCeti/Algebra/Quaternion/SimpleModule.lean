@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Quaternion
-public import TauCeti.RingTheory.SimpleModule.EndOpposite
+import TauCeti.RingTheory.SimpleModule.EndOpposite
 import TauCeti.LinearAlgebra.Complex.Finrank
 
 /-!

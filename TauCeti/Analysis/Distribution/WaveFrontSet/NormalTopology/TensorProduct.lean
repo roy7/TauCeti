@@ -29,6 +29,71 @@ import TauCeti.Analysis.Normed.Module.Cone
 import TauCeti.Analysis.Normed.Module.Seminorm.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
 import TauCeti.Topology.Sets.Opens
+import Mathlib.Algebra.Order.Star.Real
+import TauCeti.Analysis.Distribution.WaveFrontSet.LineDeriv
+import TauCeti.Analysis.LocallyConvex.WithSeminorms
+import TauCeti.Analysis.PositiveDefinite.Continuity
+import TauCeti.Analysis.PositiveDefinite.Function.Closure
+import TauCeti.Analysis.PositiveDefinite.Limits
+import TauCeti.Analysis.PositiveDefinite.Normalize
+import TauCeti.Analysis.PositiveDefinite.Function.Kernel
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Fourier.Poisson.Lattice
+import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
+import TauCeti.Algebra.Module.ZLattice.ChangeOfVariables
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Analysis.Matrix.PosSemidef.Basic
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+import TauCeti.Topology.Algebra.Support
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
+import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.GroupAction.Quotient
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Discrete
+import TauCeti.Data.Setoid.Basic
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.LinearAlgebra.Quotient.Basic
+public import TauCeti.Analysis.Distribution.WaveFrontSet.LineDeriv
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
+public import TauCeti.Analysis.PositiveDefinite.Continuity
+public import TauCeti.Analysis.PositiveDefinite.Function.Closure
+public import TauCeti.Analysis.PositiveDefinite.Limits
+public import TauCeti.Analysis.PositiveDefinite.Normalize
+public import TauCeti.Analysis.PositiveDefinite.Function.Kernel
+public import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+public import TauCeti.Analysis.Fourier.Poisson.Lattice
+public import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
+public import TauCeti.Algebra.Module.ZLattice.ChangeOfVariables
+public import TauCeti.Algebra.Module.ZLattice.Determinant
+public import TauCeti.Algebra.Module.ZLattice.Covolume
+public import TauCeti.MeasureTheory.Group.FundamentalDomain
+public import TauCeti.Algebra.Module.ZLattice.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+public import TauCeti.Analysis.Matrix.PosSemidef.Basic
+public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import TauCeti.Analysis.Calculus.FDeriv.Smul
+public import TauCeti.Topology.Algebra.Support
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.LinearAlgebra.Matrix.BilinearForm
+public import TauCeti.Topology.Algebra.Module.Quotient
+public import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.GroupTheory.QuotientGroup.Basic
+public import TauCeti.Algebra.BigOperators.Group.List
+public import TauCeti.Algebra.Group.Subgroup.Pointwise
+public import TauCeti.Topology.Discrete
+public import TauCeti.Data.Setoid.Basic
+public import TauCeti.LinearAlgebra.Matrix.Block
+public import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Continuity of the tensor product in the normal topology

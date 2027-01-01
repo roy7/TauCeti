@@ -8,7 +8,14 @@ module
 public import Mathlib.Algebra.MonoidAlgebra.Basic
 public import Mathlib.RingTheory.Finiteness.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Basic
-public import TauCeti.Topology.Algebra.Module.GroupAction
+import TauCeti.Topology.Algebra.Module.GroupAction
+public import TauCeti.Algebra.Module.Submodule.GroupAction
+public import TauCeti.Topology.Algebra.Module.Compact
+import TauCeti.Topology.Algebra.Module.Quotient
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Compact modules over the completed group algebra

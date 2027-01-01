@@ -7,6 +7,14 @@ module
 
 public import TauCeti.Topology.Algebra.Group.PValuation
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Uniform
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentral.Powerful
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The canonical valuation of a uniform pro-`p` group

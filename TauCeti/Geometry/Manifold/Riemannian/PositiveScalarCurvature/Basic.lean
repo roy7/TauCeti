@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.Sum
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sum
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sum
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Descent
-public import TauCeti.Geometry.Manifold.Riemannian.Scaling
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Scaling
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Prod
+public import TauCeti.Geometry.Manifold.Riemannian.Sum.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 
 /-!
 # Positive scalar curvature

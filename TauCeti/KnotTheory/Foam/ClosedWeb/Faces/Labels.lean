@@ -6,6 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.KnotTheory.Foam.ClosedWeb.Faces.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Labels and orientations along small web faces

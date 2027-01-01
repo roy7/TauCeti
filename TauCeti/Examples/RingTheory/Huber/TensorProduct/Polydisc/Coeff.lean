@@ -7,6 +7,36 @@ module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Restricted.Coeff
 public import TauCeti.RingTheory.Huber.Padic.Field
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PDeriv
+import TauCeti.RingTheory.Huber.Padic.Basic
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Rename
+import TauCeti.RingTheory.Huber.Adic
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Monomial
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.PowerBounded
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.WeightedEval.Continuous
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.AdicCompletion.Topology
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Localization.Away.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # Check: the algebraic tensor product of two Tate algebras is not complete

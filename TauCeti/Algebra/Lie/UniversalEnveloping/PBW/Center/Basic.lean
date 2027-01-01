@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Symmetrization.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
+import TauCeti.Algebra.Lie.UniversalEnveloping.Basic
 
 /-!
 # The PBW symbols of central elements

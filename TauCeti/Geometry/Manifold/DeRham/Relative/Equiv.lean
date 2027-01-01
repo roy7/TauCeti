@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Relative.SingularCohomology
-public import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
+import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Equiv
 import TauCeti.Algebra.Homology.DerivedCategory.MappingCone
 import TauCeti.Geometry.Manifold.Metrizable
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The relative de Rham theorem

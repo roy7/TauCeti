@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.SpinStructure.AlmostComplex.CanonicalLine
-public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.FirstChernClass
+import TauCeti.Topology.VectorBundle.SpinStructure.Twist.FirstChernClass
+public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Spinor
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The determinant line of the twisted canonical `Spinᶜ` structure

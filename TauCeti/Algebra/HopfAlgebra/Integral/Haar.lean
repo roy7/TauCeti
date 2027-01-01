@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Integral.Positive
+import TauCeti.Algebra.HopfAlgebra.Integral.Positive
+public import TauCeti.Analysis.StarAlgebra.GNS.Basic
+public import TauCeti.Algebra.HopfAlgebra.Integral
 
 /-!
 # Algebraic Haar functionals on Hopf star algebras

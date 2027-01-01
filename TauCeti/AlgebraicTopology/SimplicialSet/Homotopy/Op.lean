@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Op.Faces
+import TauCeti.AlgebraicTopology.SimplicialSet.Op
 
 /-!
 # Opposites of composites of simplicial homotopies

@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.Control.Riccati
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.LinearAlgebra.Matrix.Control.InfiniteHorizon
 import TauCeti.LinearAlgebra.Matrix.Control.Regulator.Stability
+import TauCeti.LinearAlgebra.Matrix.Control.ValueIteration
 
 /-!
 # The steady-state Kalman filter

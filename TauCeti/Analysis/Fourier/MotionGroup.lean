@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import TauCeti.GroupTheory.SpecificGroups.MotionGroup.Basic
 import TauCeti.Analysis.Fourier.ChangeOfVariables
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # The Fourier transform and Euclidean motions

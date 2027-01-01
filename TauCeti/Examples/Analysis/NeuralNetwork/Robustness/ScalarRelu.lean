@@ -10,6 +10,8 @@ public import TauCeti.Analysis.NeuralNetwork.Robustness.LipSDP.Basic
 public import TauCeti.Geometry.Neuromanifold.MLP.Basic
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Tactic.NormNum
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # LipSDP for the scalar ReLU network

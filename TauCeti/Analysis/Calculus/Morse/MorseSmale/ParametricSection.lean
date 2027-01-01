@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.MetricGradient.Basic
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.MetricVariation
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.MetricVariation
 public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Perturbation
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.PotentialVariation
-public import TauCeti.Analysis.ODE.TrajectoryOperator.ParametricSection
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.PotentialVariation
+import TauCeti.Analysis.ODE.TrajectoryOperator.ParametricSection
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.InnerProductSpace.Coercive
 import TauCeti.LinearAlgebra.Submodule.Quotient
+import TauCeti.Analysis.Calculus.Morse.Fredholm
+public import TauCeti.Analysis.ODE.TrajectoryOperator
+public import TauCeti.Analysis.Sobolev.GraphStep.ZeroAtInfty
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local parametric transversality of gradient trajectories under potential and metric variations

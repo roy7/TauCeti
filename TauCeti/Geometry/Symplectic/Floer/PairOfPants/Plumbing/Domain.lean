@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RealChart
-public import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing
+import TauCeti.Analysis.Complex.RealChart
+import TauCeti.Analysis.Complex.ThricePuncturedSphere.Plumbing
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 

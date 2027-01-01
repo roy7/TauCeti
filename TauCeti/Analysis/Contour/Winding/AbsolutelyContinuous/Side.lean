@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Jordan.Basic
 import Mathlib.Topology.Algebra.Group.Order
 import TauCeti.Analysis.Calculus.Deriv.TraceNearTangent
 import TauCeti.Order.Interval.Set.Injective
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The side of a Jordan curve entered by a transverse curve

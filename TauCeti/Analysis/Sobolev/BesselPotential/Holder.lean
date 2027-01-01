@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Holder.CompLinear
-public import TauCeti.Analysis.Holder.Inclusion
-public import TauCeti.Analysis.Holder.LowOrder
-public import TauCeti.Analysis.Holder.Zygmund.Basic
-public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+import TauCeti.Analysis.Holder.CompLinear
+import TauCeti.Analysis.Holder.Inclusion
+import TauCeti.Analysis.Holder.LowOrder
+import TauCeti.Analysis.Holder.Zygmund.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
-public import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+public import TauCeti.Analysis.Holder.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
+public import TauCeti.MeasureTheory.Function.Lp.BoundedContinuous
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 /-!
 # Hölder embeddings of Bessel-potential spaces

@@ -13,6 +13,7 @@ import TauCeti.LinearAlgebra.Matrix.Gram.Basic
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
 import TauCeti.LinearAlgebra.Matrix.Symmetric
 import TauCeti.LinearAlgebra.Matrix.ZMatrix
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The norm-two shell of a simply laced Gram matrix

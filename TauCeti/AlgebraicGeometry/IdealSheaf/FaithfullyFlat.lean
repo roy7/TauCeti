@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.Morphisms.Flat.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.IdealSheaf.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Locality
+public import Mathlib.AlgebraicGeometry.Morphisms.Flat
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Inverse images of ideal sheaves along flat surjective morphisms

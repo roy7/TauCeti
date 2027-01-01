@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Universal
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Flat.Basic
-public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 import TauCeti.AlgebraicGeometry.Cohomology.BaseChange.FlatHigherCohomology
 import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.BaseChange.Affine
 import TauCeti.AlgebraicGeometry.Morphisms.Separated

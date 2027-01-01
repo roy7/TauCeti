@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Combinatorics.Hypergraph.Triadic.EnergyGap
 public import TauCeti.Combinatorics.Hypergraph.Triadic.TopRegularization
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Algebra.CharP.Defs
 
 /-!
 # Strong top regularization

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
+import TauCeti.Analysis.HeisenbergModel.Fock.Tensor
 public import Mathlib.Algebra.MvPolynomial.Supported
+public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 
 /-!
 # Polynomial vectors in some of the variables

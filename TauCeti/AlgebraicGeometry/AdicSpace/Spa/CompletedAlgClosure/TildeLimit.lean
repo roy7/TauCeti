@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.CompletedAlgClosure
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.FiniteSubextension
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 /-!
 # The geometric point as a tilde-limit of finite separable extensions

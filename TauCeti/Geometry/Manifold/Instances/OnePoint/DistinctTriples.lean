@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
+import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
 public import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
 public import TauCeti.Topology.Constructions.Pi
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Baire.LocallyCompactRegular
 import TauCeti.Topology.Algebra.Group.SigmaCompact
 import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # `PSL(2, ℂ)` is the space of ordered triples of distinct points of the Riemann sphere

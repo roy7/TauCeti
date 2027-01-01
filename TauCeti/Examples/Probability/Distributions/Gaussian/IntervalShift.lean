@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 import TauCeti.Analysis.SpecialFunctions.Gaussian.DecimalBounds
 import TauCeti.Probability.Distributions.Gaussian.Basic
 import TauCeti.Probability.Distributions.Gaussian.DecimalBounds
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Decimal checks for shifting intervals under the standard Gaussian measure

@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
-public import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Complexification
+import TauCeti.Geometry.Manifold.DifferentialOperator.PrincipalSymbol.Complexification
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
+import TauCeti.Algebra.Module.Equiv.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Principal symbols of complexified operators between real bundles

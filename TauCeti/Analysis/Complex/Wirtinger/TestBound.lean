@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Mollification
-public import TauCeti.Analysis.Complex.Wirtinger.InteriorEstimate
-public import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Mollification
+import TauCeti.Analysis.Complex.Wirtinger.InteriorEstimate
+import TauCeti.Analysis.Sobolev.TestFunctionLp.Basic
 import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Algebra.Order.Ring.MaxOneMul
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+public import Mathlib.Analysis.Distribution.TestFunction
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Interior test bounds for a distributional Cauchy–Riemann equation

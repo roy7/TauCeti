@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.E7.Minuscule.PointsFunctor
+import TauCeti.Algebra.Lie.E7.Minuscule.PointsFunctor
 public import TauCeti.Algebra.Lie.E7.Minuscule.Weyl
 public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Braid
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Braid relations in the E₇ minuscule carrier

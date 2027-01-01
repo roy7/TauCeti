@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Torsion.Int
-public import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.Basic
+import TauCeti.Algebra.Module.Torsion.Int
+import TauCeti.LinearAlgebra.IntegralLattice.AntipodalPairs.Basic
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.AntipodalPairs
-public import TauCeti.RingTheory.QuotSMulTop
+import TauCeti.RingTheory.QuotSMulTop
 import TauCeti.LinearAlgebra.BilinearForm.PairwiseOrthogonal
 
 /-!

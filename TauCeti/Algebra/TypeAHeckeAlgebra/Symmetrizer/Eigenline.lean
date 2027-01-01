@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
 public import Mathlib.RingTheory.SimpleModule.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The full symmetrizer eigenline and a semisimplicity obstruction

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p.Convergence
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
+public import TauCeti.Analysis.Sobolev.Conformal.BandChart.W1p
 
 /-!
 # Glued coefficient fields on the pair of pants, read through the `W^{1,p}` transfer

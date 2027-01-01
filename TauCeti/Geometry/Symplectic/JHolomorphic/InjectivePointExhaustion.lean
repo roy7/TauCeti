@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Geometry.Manifold.Riemannian.InjectivePoint
-public import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
+import TauCeti.Geometry.Manifold.Riemannian.InjectivePoint
+import TauCeti.Geometry.Symplectic.JHolomorphic.SomewhereInjective
 public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Manifold.Riemannian.MetricBridge
 import TauCeti.Geometry.Symplectic.Manifold.Energy.Exact
+import TauCeti.Analysis.Complex.RiemannSurface.SomewhereInjective
+public import TauCeti.Geometry.Manifold.MFDeriv.InjectivePoint
+public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Topology.MetricSpace.Antilipschitz.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Quantitative injective points of closed curves away from a fixed region

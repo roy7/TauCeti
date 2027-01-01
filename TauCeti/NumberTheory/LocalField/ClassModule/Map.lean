@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.ClassModule.Basic
+import TauCeti.NumberTheory.LocalField.ClassModule.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.Naturality
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.ClassModule.ClassIdentification
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Second cohomology of maps to local Galois class modules

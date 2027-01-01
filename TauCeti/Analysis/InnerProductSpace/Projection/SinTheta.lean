@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Semisimple
-public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
-public import TauCeti.Analysis.InnerProductSpace.Projection.Block
+import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
+import TauCeti.Analysis.InnerProductSpace.Projection.Block
 public import TauCeti.Analysis.InnerProductSpace.Projection.Gap.Basic
-public import TauCeti.Analysis.InnerProductSpace.Sylvester.Basic
+import TauCeti.Analysis.InnerProductSpace.Sylvester.Basic
 
 /-!
 # The dimension-free Davis–Kahan `sin Θ` theorem

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Differential.Square.Support
-public import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
 public import TauCeti.KnotTheory.Grid.TwoStepDecomposition
 
 /-!

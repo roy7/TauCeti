@@ -8,8 +8,8 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
-public import TauCeti.AlgebraicGeometry.Geometrically.Reduced
-public import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
+import TauCeti.AlgebraicGeometry.Geometrically.Reduced
+import TauCeti.AlgebraicGeometry.GroupAction.LocallyClosed
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.Fibers.MorphismProperties
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.ComapRegular
 import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Surjective homomorphisms of algebraic groups are flat

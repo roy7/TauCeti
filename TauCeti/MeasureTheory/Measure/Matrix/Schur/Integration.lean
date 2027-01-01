@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Constructions.Pi
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 public import TauCeti.Analysis.Complex.LexChamber
-public import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Jacobian
+import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Jacobian
 public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Schur.Patch
@@ -22,6 +22,8 @@ import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Algebra.Module.Determinant
 import TauCeti.Topology.Algebra.UnitaryGroup
 import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Module.Matrix
+public import TauCeti.Algebra.BigOperators.Finset.Pairs
 
 /-!
 # Schur integration on complex matrices

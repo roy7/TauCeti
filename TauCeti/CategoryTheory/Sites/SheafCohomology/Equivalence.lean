@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction
 public import Mathlib.CategoryTheory.Sites.Equivalence
-public import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
+import TauCeti.Algebra.Homology.Ext.Map.AcyclicResolution
 public import TauCeti.CategoryTheory.Sites.Preadditive
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
 
 /-!
 # Sheaf cohomology along an equivalence of sites

@@ -9,10 +9,11 @@ public import Mathlib.Algebra.Category.ModuleCat.Products
 public import Mathlib.CategoryTheory.Abelian.SerreClass.MorphismProperty
 public import Mathlib.Data.Rat.Init
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
-public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
+import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
 public import TauCeti.AlgebraicTopology.SerreClass.SubmonoidTorsion
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 import TauCeti.Algebra.Module.Torsion.Localization
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-!
 # The Serre class of torsion abelian groups

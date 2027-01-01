@@ -8,9 +8,10 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import Mathlib.CategoryTheory.Monoidal.Tor
-public import TauCeti.AlgebraicTopology.SerreClass.Torsion
-public import TauCeti.CategoryTheory.Abelian.LeftDerived
-public import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.AlgebraicTopology.SerreClass.Torsion
+import TauCeti.CategoryTheory.Abelian.LeftDerived
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
+public import TauCeti.AlgebraicTopology.SerreClass.PowerTorsion
 
 /-!
 # Tensor and Tor closure of torsion classes

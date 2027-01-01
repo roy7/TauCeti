@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
-public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.EtaleAlgebra
+import TauCeti.NumberTheory.LocalField.EtaleMassFormula.EtaleAlgebra
 public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.SplittingSymbol
 public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Transitive
 import Mathlib.Algebra.BigOperators.Fin
@@ -14,6 +14,8 @@ import TauCeti.Combinatorics.Enumerative.Partition.DivisorSum
 import TauCeti.Data.Fintype.Fiber.Basic
 import TauCeti.Logic.Equiv.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.EtaleWeight
+import TauCeti.Combinatorics.Enumerative.Partition.Basic
 
 /-!
 # Bhargava's mass formulas for étale algebras over a local field

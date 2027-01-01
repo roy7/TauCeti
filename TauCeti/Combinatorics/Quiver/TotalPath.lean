@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Quiver.Symmetric
+import TauCeti.Combinatorics.Quiver.Symmetric
 public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Combinatorics.Quiver.Symmetric
 
 /-!
 # Indexed quiver paths, concatenation, and reversal

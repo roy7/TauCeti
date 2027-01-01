@@ -9,10 +9,11 @@ public import Mathlib.Topology.Connected.Basic
 public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.InductiveDimension.Classes
 
-import Mathlib.Topology.Homeomorph.Lemmas
+public import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Topology.Piecewise
 import Mathlib.Topology.Separation.Regular
 import TauCeti.Topology.LocallyConstant.ConnectedComponents
+import Mathlib.Algebra.Order.AbsoluteValue.Basic
 
 /-!
 # Continuous extension from a compact subset of a zero-dimensional space

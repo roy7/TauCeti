@@ -7,6 +7,34 @@ module
 
 public import TauCeti.RingTheory.Dagger.WashnitzerAlgebra
 public import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.RingTheory.Huber.PowerBounded
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.MvPowerSeries.Primitive.GaussNorm
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Coefficients
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Sum
+import TauCeti.RingTheory.Huber.WeightedEval.Mul
+import TauCeti.Order.Filter.ZeroAndBoundedAtFilter
+import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Topology.ContinuousMap.Bounded.FiniteSupport
+import TauCeti.RingTheory.Huber.RingOfDefinition
+import TauCeti.Algebra.Ring.Submonoid
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import TauCeti.Analysis.Normed.Ring.MulUnit
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Data.Finsupp.Weight
+import TauCeti.Data.Finsupp.Order
+import TauCeti.Data.Finsupp.MapDomain
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # The Gauss norm on overconvergent series

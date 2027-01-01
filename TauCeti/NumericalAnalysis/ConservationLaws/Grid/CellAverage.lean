@@ -22,6 +22,8 @@ import TauCeti.MeasureTheory.Measure.Haar.SmulAdd
 import TauCeti.MeasureTheory.Measure.IntegerSlabs
 import TauCeti.NumericalAnalysis.ConservationLaws.Grid.Variation
 import TauCeti.Order.Interval.Set.RealGrid
+public import TauCeti.Topology.ContinuousMap.SmulAdd
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Cell averages and piecewise constant reconstructions

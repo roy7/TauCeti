@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.BassK1
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.ScalarChange
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.Free.ScalarChange
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.ScalarChange
 
 /-!
 # Naturality of the comparison of Bass's `K₁` with algebraic `K₁`

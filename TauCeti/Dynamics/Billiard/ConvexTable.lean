@@ -8,15 +8,16 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 public import TauCeti.Dynamics.Billiard.Circle
-public import TauCeti.Dynamics.Billiard.NextCollision
+import TauCeti.Dynamics.Billiard.NextCollision
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Dynamics.Billiard.Inverse
-public import TauCeti.Topology.JordanCurve.Basic
+import TauCeti.Topology.JordanCurve.Basic
 import Mathlib.Analysis.Calculus.DerivativeTest
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Analysis.Calculus.Deriv.Norm.Sq
 import TauCeti.Analysis.Calculus.PeriodicDeriv
 import TauCeti.Analysis.Complex.Circle.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convex billiard tables of class `C^k`

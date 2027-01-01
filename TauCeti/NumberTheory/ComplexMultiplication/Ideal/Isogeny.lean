@@ -14,6 +14,9 @@ import TauCeti.RingTheory.FractionalIdeal.Operations
 import TauCeti.RingTheory.FractionalIdeal.Projective
 import TauCeti.RingTheory.PicardGroup.Quotient
 import Mathlib.Algebra.Order.Monoid.Unbundled.Units
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.ScalarMap
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Cyclic level structures on CM ideal lattices

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import Mathlib.Topology.Algebra.Module.Complement
 public import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
-public import TauCeti.Analysis.Sobolev.Strip.Jet
+import TauCeti.Analysis.Sobolev.Strip.Jet
 import TauCeti.Analysis.Fredholm.VanishingStabilizer
 import TauCeti.MeasureTheory.Function.Lp.VanishingOn
 

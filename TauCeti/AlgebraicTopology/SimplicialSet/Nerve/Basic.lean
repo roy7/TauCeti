@@ -9,7 +9,8 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.Nerve
 public import Mathlib.CategoryTheory.Discrete.Basic
 public import Mathlib.CategoryTheory.Elements
 public import TauCeti.CategoryTheory.ComposableArrows.Basic
-public import TauCeti.CategoryTheory.FiberedCategory.HomLift
+import TauCeti.CategoryTheory.FiberedCategory.HomLift
+public import Mathlib.CategoryTheory.FiberedCategory.HomLift
 
 /-!
 # Arrows and faces of simplices of the nerve, and the images of its degeneracies

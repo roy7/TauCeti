@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.Hom
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Comap
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Transport
 public import TauCeti.Geometry.RingedSpace.PresheafedSpace.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Morphisms of presentation-limit pre-adic spaces

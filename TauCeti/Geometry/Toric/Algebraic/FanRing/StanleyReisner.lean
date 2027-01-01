@@ -8,9 +8,12 @@ module
 public import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Ray
 public import TauCeti.Geometry.Toric.Algebraic.FanRing.Cone
-public import TauCeti.RingTheory.MvPolynomial.Ideal.SquarefreeMonomial
+import TauCeti.RingTheory.MvPolynomial.Ideal.SquarefreeMonomial
 
 import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Geometry.Toric.Algebraic.Ray.Face
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # The monoid ring of a regular fan is a Stanley–Reisner ring

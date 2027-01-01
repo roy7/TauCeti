@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Tilted
-public import TauCeti.Probability.LargeDeviations.Varadhan
+import TauCeti.Probability.LargeDeviations.Varadhan
 import Mathlib.Topology.Instances.EReal.Lemmas
 import Mathlib.Topology.Semicontinuity.Basic
 import TauCeti.Data.EReal.Operations
 import TauCeti.MeasureTheory.Measure.Tilted
 import TauCeti.Probability.LargeDeviations.RateFunction
 import TauCeti.Topology.Instances.EReal
+public import TauCeti.Probability.LargeDeviations.Basic
 
 /-!
 # Exponential tilting of a large deviation principle

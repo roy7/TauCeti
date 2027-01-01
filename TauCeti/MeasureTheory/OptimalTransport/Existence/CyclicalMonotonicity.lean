@@ -10,6 +10,8 @@ import TauCeti.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.OptimalTransport.Existence.Finite
 import TauCeti.MeasureTheory.OptimalTransport.Stability
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.MeasureTheory.OptimalTransport.Existence.Basic
+import TauCeti.MeasureTheory.OptimalTransport.Compactness
 
 /-!
 # Existence of couplings with cyclically monotone support

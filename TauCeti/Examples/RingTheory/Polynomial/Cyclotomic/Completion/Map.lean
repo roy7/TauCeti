@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Map
 
 /-!
 # Reduction modulo two on the cyclotomic completion

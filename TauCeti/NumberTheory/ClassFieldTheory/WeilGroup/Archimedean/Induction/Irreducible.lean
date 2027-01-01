@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.RepresentationTheory.Irreducible
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Induction.Basic
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Irreducibility of the two-dimensional inductions to `W_ℝ`

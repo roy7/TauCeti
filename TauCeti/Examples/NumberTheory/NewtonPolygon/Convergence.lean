@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NewtonPolygon.Convergence
-public import TauCeti.NumberTheory.Padics.Complex.Valuation
+import TauCeti.NumberTheory.NewtonPolygon.Convergence
+import TauCeti.NumberTheory.Padics.Complex.Valuation
 public import TauCeti.NumberTheory.Padics.LogGauge
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.NumberTheory.NewtonPolygon.Radius
+public import TauCeti.RingTheory.PowerSeries.Convergence
+public import TauCeti.NumberTheory.NewtonPolygon.Basic
+import TauCeti.Analysis.Convex.Sequence.Asymptotic
+public import Mathlib.Analysis.Asymptotics.LinearGrowth
+public import Mathlib.NumberTheory.Padics.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Explicit radii and pointwise convergence of `p`-adic power series

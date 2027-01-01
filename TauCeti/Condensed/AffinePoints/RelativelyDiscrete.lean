@@ -9,6 +9,7 @@ public import TauCeti.Algebra.AlgebraicGroup.CondensedFamily
 public import TauCeti.Condensed.AffinePoints
 public import TauCeti.Condensed.RelativelyDiscrete
 public import TauCeti.Condensed.TopComparison
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Condensed points with relatively discrete coefficients

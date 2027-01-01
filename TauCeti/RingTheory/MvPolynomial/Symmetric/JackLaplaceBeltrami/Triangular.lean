@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Young.Partitions.JackContentSum
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.JackLaplaceBeltrami.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Monomial
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basis
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Laplace–Beltrami operator is triangular on monomial symmetric polynomials

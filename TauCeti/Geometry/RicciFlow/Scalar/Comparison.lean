@@ -5,11 +5,16 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Scalar.Evolution
-public import TauCeti.Geometry.RicciFlow.Scalar.CurvatureComparison
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Family
-public import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
+import TauCeti.Geometry.RicciFlow.Scalar.Evolution
+import TauCeti.Geometry.RicciFlow.Scalar.CurvatureComparison
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Family
+import TauCeti.Geometry.Manifold.Riemannian.MaximumPrinciple
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.RicciBounds
+public import TauCeti.Geometry.RicciFlow.Equation
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.QuadraticReaction
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Geometric scalar comparison for Ricci flow

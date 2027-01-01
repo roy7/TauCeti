@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
-public import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
 
 /-!
 # Completed localisations of a discrete ring

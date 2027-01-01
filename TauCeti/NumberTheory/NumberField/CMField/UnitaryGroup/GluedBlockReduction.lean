@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ResidueLevel.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Conjugate
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
 
 /-!
 # Reduction of a block unitary group in a glued lattice basis

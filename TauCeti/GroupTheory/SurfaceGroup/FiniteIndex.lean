@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Schreier
+import TauCeti.GroupTheory.FreeGroup.Schreier
 public import TauCeti.GroupTheory.SurfaceGroup.Free
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.GroupTheory.Schreier
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Finite-index subgroups of surface groups with boundary

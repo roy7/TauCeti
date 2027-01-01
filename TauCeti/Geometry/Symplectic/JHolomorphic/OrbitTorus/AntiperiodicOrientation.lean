@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
+import TauCeti.Analysis.Fredholm.DeterminantLine.Complex
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.SkewCover
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The determinant sign of the orbit-torus operators twisted along the circle factor

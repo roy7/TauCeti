@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # The second singular value off a top singular vector

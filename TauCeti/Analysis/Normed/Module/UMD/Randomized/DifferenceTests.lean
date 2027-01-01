@@ -5,12 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
-public import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Symmetrization
+import TauCeti.MeasureTheory.Measure.Typeclasses.NoAtoms
 import TauCeti.MeasureTheory.Function.LpSeminorm.ConditionalProbability
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.Probability.Martingale.Difference.Localization
 import TauCeti.Probability.Martingale.Difference.Lp.Basic
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.OnCover
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+import TauCeti.Probability.Martingale.Difference.OnCover
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.Probability.Martingale.Difference.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # One-sided randomized tests with an initial value

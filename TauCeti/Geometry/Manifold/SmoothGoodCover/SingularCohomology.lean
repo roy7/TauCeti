@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cech.LocallyConstantSheaf
-public import TauCeti.Geometry.Manifold.SmoothGoodCover.ConstantSheaf
+import TauCeti.Geometry.Manifold.SmoothGoodCover.ConstantSheaf
+public import TauCeti.Geometry.Manifold.SmoothGoodCover.Basic
+public import TauCeti.Topology.Sheaves.Cech.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Čech cohomology of a smooth good cover and singular cohomology

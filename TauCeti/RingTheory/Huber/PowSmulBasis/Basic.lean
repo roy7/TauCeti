@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RingTheory.Huber.Basic
 import TauCeti.Topology.Algebra.Nonarchimedean.SubmodulesBasis
-public import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Algebra.Module.Submodule.Pointwise
 
 /-!
 # The `ϖⁿ • M₀` submodules basis, and the `A`-module topology it induces

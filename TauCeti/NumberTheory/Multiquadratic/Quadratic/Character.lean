@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.QuadraticField.Basic
 public import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Character
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
 public import TauCeti.NumberTheory.NumberField.IntegralSqrt
 import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Values
 import TauCeti.NumberTheory.Multiquadratic.Prime.Discriminant.Field
@@ -15,6 +15,12 @@ import TauCeti.NumberTheory.Multiquadratic.Quadratic.GenusCharacter.SplitPrime
 import TauCeti.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.Quadratic.Splitting
 import TauCeti.NumberTheory.RamificationInertia.Inert
+import TauCeti.NumberTheory.NumberField.Quadratic.TotalRamification
+import TauCeti.NumberTheory.Multiquadratic.FundamentalDiscriminant.Factorization
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Discriminant
+import TauCeti.NumberTheory.NumberField.Quadratic.Basic
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.Basic
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The quadratic character of a quadratic field decides how primes decompose

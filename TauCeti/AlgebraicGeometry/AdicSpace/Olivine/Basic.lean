@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
-public import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 
 import Mathlib.GroupTheory.ArchimedeanDensely
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.Microbial

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.HeckeAlgebra.DoubleCoset
+import TauCeti.RepresentationTheory.HeckeAlgebra.DoubleCoset
 import TauCeti.Algebra.Group.Subgroup.Conjugates
 import TauCeti.GroupTheory.DoubleCoset.Inv
+public import TauCeti.RepresentationTheory.HeckeAlgebra.GelfandTrick
 
 /-!
 # Supports of Hecke functions and the commensurator

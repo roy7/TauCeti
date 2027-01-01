@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
-public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Weierstrass
+import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.Weierstrass
 import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.Coprime
 import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.FiniteFlat
 import TauCeti.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restriction of multiplicative markings to a divisor of the level

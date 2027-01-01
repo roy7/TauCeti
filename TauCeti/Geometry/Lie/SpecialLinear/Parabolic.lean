@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Lie.Adjoint.Normalizer
 public import TauCeti.Geometry.Lie.SpecialLinear.Basic
 import TauCeti.Data.Matrix.Basis
 import TauCeti.LinearAlgebra.Matrix.Block
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The normalizers of the standard parabolic subalgebras of `𝔰𝔩ₙ(ℝ)`

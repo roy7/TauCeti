@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.BesselFunction
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Length
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Basic
 public import TauCeti.MeasureTheory.Group.DecayMajorant
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cut pairs of Bessel functions

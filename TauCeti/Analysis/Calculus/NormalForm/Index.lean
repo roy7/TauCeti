@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Calculus.NormalForm.Abstract
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The kernel, cokernel and index of an abstract normal form

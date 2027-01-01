@@ -11,6 +11,7 @@ import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The height function of a PSS plane

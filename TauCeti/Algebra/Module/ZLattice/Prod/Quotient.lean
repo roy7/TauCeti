@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
-public import TauCeti.Topology.Algebra.Group.Quotient.Prod
+import TauCeti.Topology.Algebra.Group.Quotient.Prod
 public import TauCeti.Topology.Algebra.Module.Submodule
 import TauCeti.Algebra.Module.ZLattice.Quotient
 import TauCeti.Topology.Algebra.Group.Quotient.Basic

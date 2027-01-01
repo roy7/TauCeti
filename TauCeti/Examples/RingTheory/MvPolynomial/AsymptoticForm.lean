@@ -9,6 +9,9 @@ public import TauCeti.RingTheory.MvPolynomial.AsymptoticForm
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
 import TauCeti.Examples.RingTheory.MvPolynomial.FlatnessVector
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Asymptotic discriminants of three quadrics

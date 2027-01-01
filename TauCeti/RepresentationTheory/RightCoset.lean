@@ -12,6 +12,7 @@ import Mathlib.GroupTheory.GroupAction.DomAct.Basic
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.LinearAlgebra.End.FiniteOrder
 import TauCeti.RepresentationTheory.FunLeft
+import TauCeti.GroupTheory.Index.Map
 
 /-!
 # Linear representations on right-coset spaces

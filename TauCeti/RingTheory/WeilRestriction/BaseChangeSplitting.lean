@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.TotallySplit
+import TauCeti.RingTheory.TotallySplit
 public import TauCeti.RingTheory.WeilRestriction.Basic
-public import TauCeti.RingTheory.PiTensorProduct.Map
+import TauCeti.RingTheory.PiTensorProduct.Map
 public import TauCeti.Algebra.Algebra.Hom.RingHom
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.RingTheory.PiTensorProduct
+public import Mathlib.RingTheory.TotallySplit
 
 /-!
 # Splitting the coordinate algebra of a Weil restriction

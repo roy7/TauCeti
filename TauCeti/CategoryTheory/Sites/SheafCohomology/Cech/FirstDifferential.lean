@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.FirstDifferential
+import TauCeti.Algebra.Homology.SpectralSequence.Bicomplex.FirstDifferential
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.SpectralSequence
 
 /-!

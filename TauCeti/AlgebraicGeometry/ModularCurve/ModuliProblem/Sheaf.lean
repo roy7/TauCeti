@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.ModularCurve.Ell.Coproduct
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Descent
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem.Rep
 public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Relatively representable moduli problems are sheaves

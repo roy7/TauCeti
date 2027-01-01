@@ -10,6 +10,11 @@ public import TauCeti.NumberTheory.ModularForms.Newforms.Dimension
 public import TauCeti.NumberTheory.ModularForms.Newforms.MartinValue
 import TauCeti.NumberTheory.ArithmeticFunction.DedekindPsi
 import TauCeti.NumberTheory.LegendreSymbol.Three
+import TauCeti.NumberTheory.ArithmeticFunction.Moebius
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The dimension of the trivial-nebentypus newspace in closed form

@@ -7,9 +7,13 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Projective
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.InnerAut
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.InnerAut
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The conjugation representation of `PU(p, q)` is a closed embedding

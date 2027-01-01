@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicRing.CompletedTensorProduct
-public import TauCeti.RingTheory.AdicCompletion.CofinalLimit
+import TauCeti.RingTheory.AdicCompletion.CofinalLimit
 public import TauCeti.RingTheory.TensorProduct.Quotient
+public import TauCeti.RingTheory.AdicCompletion.Limit
 
 /-!
 # The completed tensor product as a limit of simultaneous thickenings

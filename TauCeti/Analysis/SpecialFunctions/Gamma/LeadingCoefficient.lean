@@ -5,9 +5,11 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
-public import TauCeti.Analysis.SpecialFunctions.Gamma.Order
+import TauCeti.Analysis.SpecialFunctions.Gamma.Archimedean
+import TauCeti.Analysis.SpecialFunctions.Gamma.Order
 import TauCeti.Analysis.Meromorphic.TrailingCoefficient
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+public import Mathlib.Analysis.Meromorphic.TrailingCoefficient
 
 /-!
 # Leading coefficients of the archimedean gamma factors at nonpositive integers

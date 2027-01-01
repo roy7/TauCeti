@@ -9,7 +9,8 @@ public import TauCeti.Algebra.Lie.Graded.Ray.Abelian
 public import TauCeti.Geometry.ScatteringDiagram.KS.Basic
 import TauCeti.LinearAlgebra.AffineSpace.Span
 import TauCeti.LinearAlgebra.Dual.Lemmas
-public import TauCeti.Algebra.PositiveDegrees.Ray.Commensurable
+import TauCeti.Algebra.PositiveDegrees.Ray.Commensurable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Label groups of KS walls are supported-ray groups

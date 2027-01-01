@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 public import TauCeti.Analysis.Fredholm.Adjoint
 public import TauCeti.Analysis.Fredholm.Parametric
-public import TauCeti.LinearAlgebra.Determinant.Dual
+import TauCeti.LinearAlgebra.Determinant.Dual
 public import TauCeti.LinearAlgebra.Determinant.Exact
 import TauCeti.LinearAlgebra.Exact
 

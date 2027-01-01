@@ -10,8 +10,9 @@ public import Mathlib.CategoryTheory.Linear.FunctorCategory
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import Mathlib.CategoryTheory.Sites.Abelian
 public import Mathlib.CategoryTheory.Sites.GlobalSections
-public import TauCeti.CategoryTheory.Sites.ConstantSheaf
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.CategoryTheory.Sites.ConstantSheaf
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Global sections: additivity, linearity and the terminal restriction

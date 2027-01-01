@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf
 public import Mathlib.CategoryTheory.Sites.GlobalSections
-public import TauCeti.Topology.Sheaves.Cohomology.Forget
+import TauCeti.Topology.Sheaves.Cohomology.Forget
 public import TauCeti.Topology.Sheaves.Godement.Basic
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.CategoryTheory.Limits.Constructions.LimitsOfProductsAndEqualizers
@@ -18,6 +18,13 @@ import TauCeti.Topology.Sheaves.Cohomology.Restriction
 import TauCeti.Topology.Sheaves.Exact
 import TauCeti.Topology.Sheaves.Flasque.Basic
 import TauCeti.Topology.Sheaves.Gluing
+public import TauCeti.Topology.Sheaves.Cohomology.Instances
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Sites.Continuous
+public import TauCeti.CategoryTheory.Sites.GlobalSections
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Fine sheaves are acyclic

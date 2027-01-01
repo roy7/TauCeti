@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Noetherian.Basic
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Antipode
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Noetherian.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Antipode
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Right Noetherian universal enveloping algebras

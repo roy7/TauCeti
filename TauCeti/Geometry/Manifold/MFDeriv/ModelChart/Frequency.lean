@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import Mathlib.Analysis.Normed.Module.Normalize
 import Mathlib.Order.Filter.AtTopBot.Field
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.InnerProductSpace.Dual
 
 /-!
 # Frequencies of covectors in charts

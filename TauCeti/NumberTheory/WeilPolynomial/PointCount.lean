@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.WeilPolynomial.Symmetric
+import TauCeti.NumberTheory.WeilPolynomial.Symmetric
 public import TauCeti.NumberTheory.WeilPolynomial.Power
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Normed.Ring.Multiset

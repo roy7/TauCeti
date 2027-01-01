@@ -5,7 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
+import TauCeti.Geometry.Symplectic.Lagrangian.Opens
+public import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Symplectic.Lagrangian.Prod
+import TauCeti.Geometry.Symplectic.Lagrangian.Rescale
+public import TauCeti.Geometry.Symplectic.Lagrangian.SymplecticTangent
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+public import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Manifold.Immersion.LocalDiffeomorph
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Embeddings of symplectic submanifolds

@@ -12,6 +12,9 @@ import TauCeti.AlgebraicGeometry.Descent.Fppf
 import TauCeti.AlgebraicGeometry.Descent.QuasiFinite.Representable
 import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Diagonal
+import TauCeti.AlgebraicGeometry.Descent.QuasiFinite.Basic
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 
 /-!
 # Étale atlases and étale equivalence relations

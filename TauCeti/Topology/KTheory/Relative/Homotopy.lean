@@ -9,6 +9,7 @@ public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Topology.KTheory.Relative.Pullback
 
 import TauCeti.Topology.Homotopy.RelativeCylinder
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Homotopy invariance of the relative topological `K⁰` group

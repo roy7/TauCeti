@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Combinatorics.Enumerative.Composition.Complement
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Ribbon
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.JacobiTrudi
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.JacobiTrudi
 public import TauCeti.RingTheory.NoncommSymmetricFunction.Ribbon
 public import TauCeti.RingTheory.NoncommSymmetricFunction.SymmetricFunction
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Schur
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Ribbon Schur functions

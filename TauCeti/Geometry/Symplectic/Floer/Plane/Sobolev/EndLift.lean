@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.JetOperator
-public import TauCeti.Analysis.Sobolev.Strip.Jet
+import TauCeti.Analysis.Sobolev.JetOperator
+import TauCeti.Analysis.Sobolev.Strip.Jet
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev.Transfer
 import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Basic
 public import TauCeti.Geometry.Lie.RestrictScalars
 import TauCeti.Geometry.Lie.Exponential.Derivative.Basic
 import TauCeti.Geometry.Manifold.Complex.Analytic
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Exponential.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The exponential map of a commutative complex Lie group is holomorphic

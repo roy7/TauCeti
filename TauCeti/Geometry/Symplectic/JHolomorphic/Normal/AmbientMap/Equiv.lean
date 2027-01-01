@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.AmbientMap
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineFrame
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.AmbientMap
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineFrame
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Operator
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.LineFrame
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex normal bundle under pseudoholomorphic maps of the target

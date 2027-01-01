@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Globular.OfBicategory.Functor
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Recovering a strict 2-category from its globular double presentation

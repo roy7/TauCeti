@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Young.StandardTableau.Order
 public import TauCeti.Combinatorics.Young.StandardTableau.Corner.Basic
 import TauCeti.Combinatorics.Young.StandardTableau.Reading
 import TauCeti.Data.List.OfFn
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Standard tableaux and lattice recording words

@@ -6,7 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveAction.Translation
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.FamilyNaturality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.FamilyNaturality
+public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Section
+public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!
 # Specialization of universal projective translation

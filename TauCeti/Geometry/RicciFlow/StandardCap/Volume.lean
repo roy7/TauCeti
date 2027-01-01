@@ -6,7 +6,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.StandardCap.Metric
-public import TauCeti.Geometry.Manifold.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.Riemannian.Conformal
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Restriction
 import TauCeti.Geometry.Manifold.Riemannian.WarpedProd.Volume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
 
 /-!
 # Riemannian volume of a standard cap

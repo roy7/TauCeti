@@ -6,14 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Free
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Division
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Torsion.Free
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Division
 import TauCeti.Algebra.Module.Torsion.Map
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 -- Proof-only: carrying points of `W` to the completion.
-import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
 -- Proof-only: the torsion of the nonsingular points of a singular cubic.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Singular
 -- Proof-only: integers outside `u` are nonzero in the residue field.
@@ -26,6 +26,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
 import TauCeti.RingTheory.Valuation.Integral.Basic
 import TauCeti.RingTheory.Valuation.ResidueCharacteristic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.KerReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Range
+import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
 
 /-!
 # Torsion and reduction

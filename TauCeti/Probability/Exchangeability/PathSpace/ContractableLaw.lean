@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.PathLaw.FiniteMarginals
-public import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
+import TauCeti.Probability.Process.PathLaw.FiniteMarginals
+import TauCeti.Probability.Exchangeability.PathSpace.Law.Basic
 import TauCeti.Data.Fin.StrictMono
+public import TauCeti.Probability.Process.PathLaw.Basic
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 
 /-!
 # Contractable laws on path space

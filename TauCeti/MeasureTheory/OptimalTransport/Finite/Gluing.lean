@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
+import TauCeti.MeasureTheory.OptimalTransport.Finite.TransportMatrix
+import TauCeti.Probability.ProbabilityMassFunction.Finite
+public import Mathlib.Probability.ProbabilityMassFunction.Constructions
 
 /-!
 # Finite coupling gluing

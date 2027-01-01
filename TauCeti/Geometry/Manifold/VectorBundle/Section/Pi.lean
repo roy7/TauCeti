@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Pi
+import TauCeti.Geometry.Manifold.VectorBundle.Pi
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
 public import TauCeti.LinearAlgebra.Pi.Decomposition
+public import TauCeti.Topology.VectorBundle.Pi
 
 /-!
 # Sections of a finite direct sum of vector bundles

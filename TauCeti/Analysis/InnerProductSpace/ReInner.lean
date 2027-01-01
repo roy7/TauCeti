@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
-public import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 /-!
 # The real part of an inner product

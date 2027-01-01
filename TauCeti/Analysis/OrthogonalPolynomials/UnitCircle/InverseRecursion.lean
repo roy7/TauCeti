@@ -10,6 +10,7 @@ public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
 import TauCeti.Analysis.Complex.Conformal.PseudoHyperbolic
 import TauCeti.Analysis.Complex.Polynomial.Circle
 import TauCeti.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The inverse Szegő recursion and Geronimus' uniqueness theorem

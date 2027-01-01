@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Graph.BoundedExtension
+import TauCeti.ModelTheory.Graph.BoundedExtension
 public import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Extension
 public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 public import Mathlib.Probability.HasLaw
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.Basic
+public import Mathlib.ModelTheory.Graph
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import TauCeti.ModelTheory.Complexity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Combinatorics.SimpleGraph.Maps
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Joint almost-sure stabilization of binomial random graphs

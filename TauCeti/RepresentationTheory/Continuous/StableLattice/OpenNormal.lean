@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.NumberTheory.LocalField.Lattice
+import TauCeti.NumberTheory.LocalField.Lattice
 import TauCeti.Topology.Algebra.ValuativeRel.Nonarchimedean
+public import Mathlib.Topology.Algebra.ValuativeRel.ValuativeTopology
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Open subgroups normal in a larger group separate the image of a representation

@@ -8,10 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Measure
 public import TauCeti.Geometry.Manifold.Measure.PositiveDensity
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
-public import TauCeti.MeasureTheory.Measure.Glue
+import TauCeti.MeasureTheory.Measure.Glue
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+import TauCeti.Geometry.Manifold.Measure.Chart.Basic
 
 /-!
 # The Riemannian volume measure

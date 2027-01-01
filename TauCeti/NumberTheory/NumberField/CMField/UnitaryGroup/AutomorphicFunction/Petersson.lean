@@ -10,6 +10,9 @@ public import TauCeti.Analysis.InnerProductSpace.PairingSpace
 public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction
 public import TauCeti.RepresentationTheory.Smooth.Averaging
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import TauCeti.Analysis.InnerProductSpace.SesquilinearForm
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The Petersson product on adelic unitary groups

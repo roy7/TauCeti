@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Basic
-public import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import TauCeti.Analysis.Calculus.ContDiff.Even.Smooth
 import TauCeti.Analysis.Complex.BranchLogRoot
 import TauCeti.Analysis.Calculus.Hadamard.Basic
 import TauCeti.Topology.Algebra.Module.AddSMul
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment twists of the weight model

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
-public import TauCeti.GroupTheory.DoubleCoset.Identity
+import TauCeti.NumberTheory.RamificationInertia.SeparableDegree
+import TauCeti.GroupTheory.DoubleCoset.Identity
 public import TauCeti.GroupTheory.DoubleCoset.Map
-public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
-public import TauCeti.RingTheory.Ideal.Pointwise
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
+import TauCeti.RingTheory.Ideal.Pointwise
+import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.NumberTheory.RamificationInertia.Galois
+import TauCeti.GroupTheory.DoubleCoset.Finite
+import TauCeti.GroupTheory.DoubleCoset.Orbits
+public import Mathlib.FieldTheory.Galois.IsGaloisGroup
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The double-coset splitting law over invariant rings

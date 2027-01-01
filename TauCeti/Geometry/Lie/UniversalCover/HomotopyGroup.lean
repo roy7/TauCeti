@@ -12,6 +12,9 @@ import Mathlib.Topology.Separation.Connected
 import TauCeti.AlgebraicTopology.EilenbergMacLane.QuotientProd
 import TauCeti.Geometry.Lie.ThirdHomotopyGroup
 import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Topology.Spectral.Prespectral
 
 /-!
 # Higher homotopy groups of a compact connected Lie group through its semisimple factor

@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.LocallyClosed
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.LocallyClosed
 import TauCeti.AlgebraicGeometry.AugmentationPoint.Dense
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Translation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degeneration into the boundary of a projective orbit

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.SplitHecke.Edge.Injective
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.SplitHecke.Edge.Injective
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.EdgeHecke
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.SplitHecke
+public import TauCeti.RepresentationTheory.Induction.Mackey.Subgroup
 
 /-!
 # Edge coordinates of a split Hecke operator

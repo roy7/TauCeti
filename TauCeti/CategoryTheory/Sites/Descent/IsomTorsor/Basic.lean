@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Torsor.Defs
 public import Mathlib.CategoryTheory.Sites.Descent.IsPrestack
 public import TauCeti.CategoryTheory.Sites.Descent.Banding
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # The torsor of isomorphisms of a banded pseudofunctor

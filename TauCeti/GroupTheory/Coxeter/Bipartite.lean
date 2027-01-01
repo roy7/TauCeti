@@ -8,11 +8,12 @@ module
 public import Mathlib.Data.Finset.NoncommProd
 public import Mathlib.GroupTheory.Coxeter.Basic
 public import Mathlib.GroupTheory.OrderOfElement
-public import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
+import TauCeti.Combinatorics.SimpleGraph.Bipartite.Basic
 public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
 public import TauCeti.GroupTheory.Coxeter.Graph
 import TauCeti.Algebra.Group.Basic
 import TauCeti.GroupTheory.OrderOfElement.Basic
+public import Mathlib.Logic.Equiv.Bool
 
 /-!
 # The bipartite Coxeter element

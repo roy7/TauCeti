@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PointSeparation
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PointSeparation
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.ResidueSequence.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Skyscraper
+public import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The point-residue connecting map in positive genus

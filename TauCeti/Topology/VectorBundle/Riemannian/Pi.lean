@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Pi
+import TauCeti.Topology.VectorBundle.Pi
 public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+public import TauCeti.Topology.FiberBundle.Pi
 
 /-!
 # Orthogonal direct sums of finitely many Hermitian vector bundles

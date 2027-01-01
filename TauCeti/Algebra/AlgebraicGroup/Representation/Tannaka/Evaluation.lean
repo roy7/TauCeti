@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Group.Submonoid.Units
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.GroupFunctor
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarExtension
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.ScalarExtension
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+import TauCeti.Algebra.AlgebraicGroup.Representation.Tannaka.Equivalence
 
 /-!
 # Evaluating tensor automorphisms in a faithful representation

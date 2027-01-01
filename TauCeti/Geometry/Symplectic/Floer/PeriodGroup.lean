@@ -10,7 +10,7 @@ public import Mathlib.GroupTheory.QuotientGroup.Basic
 public import Mathlib.Algebra.Ring.NegOnePow
 public import Mathlib.Algebra.EuclideanDomain.Int
 public import Mathlib.RingTheory.PrincipalIdealDomain
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Int
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Int
 
 /-!
 # The period group of spherical classes

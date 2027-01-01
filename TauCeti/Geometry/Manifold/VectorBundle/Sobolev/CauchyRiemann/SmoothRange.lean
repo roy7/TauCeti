@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.AEEq
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Deriv
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Smooth preimages under a real Cauchy–Riemann operator

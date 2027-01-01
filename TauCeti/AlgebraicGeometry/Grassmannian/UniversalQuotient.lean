@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 public import TauCeti.AlgebraicGeometry.Grassmannian.BaseChange
-public import TauCeti.RingTheory.Grassmannian.EvalIdeal
+import TauCeti.RingTheory.Grassmannian.EvalIdeal
 public import TauCeti.RingTheory.Grassmannian.QuotientHopfAlgebra
 
 import Mathlib.AlgebraicGeometry.Pullbacks
@@ -20,6 +20,7 @@ import TauCeti.AlgebraicGeometry.Scheme.Opens
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
 
 /-!
 # The universal quotient closed subscheme over the Grassmannian

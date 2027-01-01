@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LinearNormalForm
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Presymplectic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LinearNormalForm
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocalUniqueness.Presymplectic
 import TauCeti.Topology.Algebra.ConstMulAction
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Slice
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian actions are locally determined by their linear data at an orbit

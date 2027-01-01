@@ -7,11 +7,11 @@ module
 
 public import Mathlib.GroupTheory.NoncommPiCoprod
 public import TauCeti.Geometry.Diffeomorphism.Action
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.TimeDependent
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.TimeDependent
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Complete
+import TauCeti.Geometry.Symplectic.Hamiltonian.Complete
 public import TauCeti.Geometry.Symplectic.Manifold.Opens
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.Geometry.Manifold.ContMDiff.Pi
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.Flow.Locality
@@ -20,6 +20,14 @@ import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
 import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import TauCeti.Geometry.Symplectic.Hamiltonian.Bracket
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow
+public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian flows are symplectic, and Poisson-commuting flows commute

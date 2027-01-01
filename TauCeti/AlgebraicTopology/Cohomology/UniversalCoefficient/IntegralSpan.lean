@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
 public import TauCeti.AlgebraicTopology.Singular.ModuleChains.Basic
 import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
 import TauCeti.Algebra.Module.Equiv.IntLinear
 import TauCeti.GroupTheory.FiniteAbelian.IntegralDual
+public import TauCeti.AlgebraicTopology.Cohomology.Kronecker
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integral classes span the homomorphisms out of homology

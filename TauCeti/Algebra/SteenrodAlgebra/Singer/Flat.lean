@@ -10,6 +10,7 @@ public import TauCeti.Algebra.SteenrodAlgebra.Singer.Basic
 public import TauCeti.RingTheory.Flat.Balanced.Basic
 import TauCeti.Algebra.Module.NilpotentAction
 import TauCeti.RingTheory.Flat.Balanced.Projective
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Flatness of the Singer construction: the steps which do not depend on the prime

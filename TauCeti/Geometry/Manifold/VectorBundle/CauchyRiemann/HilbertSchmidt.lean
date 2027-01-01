@@ -8,8 +8,10 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
 public import Mathlib.Topology.VectorBundle.Riemannian
-public import TauCeti.Geometry.Symplectic.Complex.HilbertSchmidt
+import TauCeti.Geometry.Symplectic.Complex.HilbertSchmidt
 import Mathlib.Topology.Instances.RealVectorSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hilbert–Schmidt pairing of native zero-one forms

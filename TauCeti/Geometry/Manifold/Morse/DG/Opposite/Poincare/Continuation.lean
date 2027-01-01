@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Continuation
 public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Duality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Poincaré duality for DG Morse homology is natural under continuation

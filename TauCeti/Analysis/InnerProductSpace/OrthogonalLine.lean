@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+import TauCeti.Analysis.InnerProductSpace.LinearIsometry
+public import Mathlib.Analysis.InnerProductSpace.Orthogonal
 
 /-!
 # Covectors and graphs over an orthogonal hyperplane

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Category.Sign
-public import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 import TauCeti.CategoryTheory.Monoidal.Functor
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+public import Mathlib.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # The even part of the Temperley–Lieb category

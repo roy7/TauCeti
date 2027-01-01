@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuartic.Eligible
+import TauCeti.NumberTheory.BinaryQuartic.Eligible
 import Mathlib.Data.ZMod.Basic
+public import TauCeti.NumberTheory.BinaryQuartic.Basic
 
 /-!
 # Checks for binary quartic invariants and eligible pairs

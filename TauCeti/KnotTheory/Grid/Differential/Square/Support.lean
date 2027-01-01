@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Support.Cardinality
+import TauCeti.KnotTheory.Grid.Differential.Support.Cardinality
+public import TauCeti.KnotTheory.Grid.Chain.Basic
 
 /-!
 # Two-step support for the fully blocked grid differential

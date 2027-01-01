@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
 public import TauCeti.GroupTheory.SemidirectProduct.Action
 public import TauCeti.GroupTheory.TrivialIntersection
 

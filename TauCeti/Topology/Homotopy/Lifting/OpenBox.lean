@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Lifting.Relative
-public import TauCeti.Topology.Homotopy.Cube.OpenBox
+import TauCeti.Topology.Homotopy.Lifting.Relative
+import TauCeti.Topology.Homotopy.Cube.OpenBox
+public import TauCeti.Topology.Homotopy.Lifting.Basic
+public import TauCeti.Topology.Homotopy.Extension.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # Relative lifting on parameterized cube cylinders

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.QuadraticDiscriminant
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import TauCeti.Algebra.QuadraticDiscriminant
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.PosDef
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The negative index of a binary quadratic form

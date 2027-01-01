@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.UpperTriangular.Quotient
-public import TauCeti.RingTheory.Flat.Balanced.Closure
+import TauCeti.LinearAlgebra.Matrix.UpperTriangular.Quotient
+import TauCeti.RingTheory.Flat.Balanced.Closure
+import TauCeti.LinearAlgebra.Matrix.UpperTriangular.OffDiagonalIdeal
+public import TauCeti.RingTheory.Flat.Balanced.Basic
+public import Mathlib.LinearAlgebra.Matrix.Block
 
 /-!
 # A simple module over upper triangular matrices which is not flat

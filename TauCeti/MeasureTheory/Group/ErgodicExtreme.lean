@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Dynamics.Ergodic.Action.Basic
 public import Mathlib.Dynamics.Ergodic.Extreme
-public import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.Action
 public import Mathlib.Probability.Kernel.Composition.MeasureComp
 import Mathlib.Dynamics.Ergodic.RadonNikodym
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Coding
+public import Mathlib.Probability.ConditionalProbability
 
 /-!
 # Ergodic group actions and extreme invariant measures

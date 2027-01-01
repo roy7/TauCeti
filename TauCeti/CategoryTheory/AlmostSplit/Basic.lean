@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
 public import Mathlib.CategoryTheory.Preadditive.Projective.Basic
 public import Mathlib.CategoryTheory.Retract
 public import Mathlib.RingTheory.LocalRing.Basic
-public import TauCeti.CategoryTheory.IrreducibleMorphism
+import TauCeti.CategoryTheory.IrreducibleMorphism
 public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 import TauCeti.CategoryTheory.EpiMono
 

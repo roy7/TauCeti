@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Fredholm.DeterminantLine.AlmostComplex
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.ComplexStructure
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical orientation of an elliptic operator with complex-linear leading part

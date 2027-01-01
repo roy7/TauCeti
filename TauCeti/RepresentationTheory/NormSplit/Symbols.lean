@@ -7,9 +7,12 @@ module
 
 public import Mathlib.Algebra.Module.ZMod
 public import Mathlib.Algebra.Ring.Action.Submonoid
-public import TauCeti.RepresentationTheory.NormSplit.EquivariantCount
+import TauCeti.RepresentationTheory.NormSplit.EquivariantCount
 
 import TauCeti.Algebra.Module.ZMod.Extend
+public import TauCeti.RepresentationTheory.NormSplit.Higman
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Equivariant maps given by symbols

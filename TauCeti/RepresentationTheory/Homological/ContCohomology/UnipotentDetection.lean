@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.Evaluation
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.MapGL
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Perfect
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.OfGL.SpecialLinear
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Unipotent subgroups detect continuous adjoint classes of an image `SL(2, 𝔽_p)`

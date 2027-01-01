@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Alternative
-public import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
+import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # An error bound for homogeneous linear inequalities

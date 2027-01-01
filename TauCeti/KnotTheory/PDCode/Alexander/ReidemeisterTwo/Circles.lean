@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.Alexander.Invariance
-public import TauCeti.KnotTheory.PDCode.Alexander.DisjointUnion
+import TauCeti.KnotTheory.PDCode.Alexander.Invariance
+import TauCeti.KnotTheory.PDCode.Alexander.DisjointUnion
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Two.Circles
 public import TauCeti.KnotTheory.PDCode.Alexander.ReidemeisterTwo.Clasp
+public import TauCeti.KnotTheory.PDCode.Alexander.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Alexander invariance of the second Reidemeister move on two circles

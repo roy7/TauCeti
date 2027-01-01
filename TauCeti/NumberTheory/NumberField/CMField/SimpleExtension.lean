@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.CMField
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealSubfield
 import TauCeti.NumberTheory.NumberField.ComplexConjugation.MaximalRealOrCMSubfield
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
 import TauCeti.Algebra.Star.Basic
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import Mathlib.NumberTheory.NumberField.CMField
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Simple extensions of CM fields by roots on a circle

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary.Linearization
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import Mathlib.Analysis.Calculus.FDeriv.Star
 import TauCeti.LinearAlgebra.Matrix.SpecialUnitaryGroup.Basic
+public import TauCeti.RepresentationTheory.SurfaceGroup.SpecialUnitary
+public import Mathlib.Analysis.CStarAlgebra.Matrix
 
 /-!
 # The commutator product is a submersion along the coprime relation set

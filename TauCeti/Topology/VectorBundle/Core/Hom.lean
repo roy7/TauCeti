@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Topology.VectorBundle.Core.Basic
 public import TauCeti.Topology.VectorBundle.Descent
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Morphisms in point-indexed bundle coordinates

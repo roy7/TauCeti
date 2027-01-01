@@ -7,11 +7,13 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Disintegration
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Discriminant
-public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Discriminant
+import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Measure.MvPolynomialZeroLocus
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Disc
 
 /-!
 # Almost everywhere nonzero matrix discriminant

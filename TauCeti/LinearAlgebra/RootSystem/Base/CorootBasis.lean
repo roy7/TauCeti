@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 public import TauCeti.LinearAlgebra.Basis.NonnegRepr.Incidence
-public import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 import TauCeti.LinearAlgebra.Basis.Basic
 import TauCeti.LinearAlgebra.Basis.NonnegRepr.Basic
 import TauCeti.LinearAlgebra.RootSystem.Flip

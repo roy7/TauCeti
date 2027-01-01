@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Limits.Forget
+import TauCeti.Algebra.Category.ModuleCat.Limits.Forget
 public import TauCeti.CategoryTheory.Sites.LocallyConstant.Basic
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.ContractedProduct
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.MulActionSheaf.Linear

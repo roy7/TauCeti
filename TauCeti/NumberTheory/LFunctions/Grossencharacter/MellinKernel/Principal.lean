@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Grossencharacter.MellinKernel.Basic
-public import TauCeti.NumberTheory.LFunctions.Grossencharacter.Theta.Scaling
+import TauCeti.NumberTheory.LFunctions.Grossencharacter.Theta.Scaling
 import TauCeti.Algebra.Group.Units.Countable
 import TauCeti.NumberTheory.LFunctions.Theta.Surface.FundamentalDomain
 import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.LFunctions.Theta.Surface.Invariance
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Changing the ideal in a Hecke Mellin kernel

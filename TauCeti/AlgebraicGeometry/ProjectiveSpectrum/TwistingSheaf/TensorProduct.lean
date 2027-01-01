@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTr
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
 public import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 import all TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Monoidal
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 
 /-!
 # Tensor products of twisting sheaves

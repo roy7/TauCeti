@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Sign.Basic
-public import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
+import TauCeti.Analysis.Convex.Polyhedron.SignCell.Basic
 public import TauCeti.GroupTheory.BruhatTits.AffineRoot
 import Mathlib.Algebra.Module.Submodule.Union
 import TauCeti.LinearAlgebra.AffineSpace.Ordered
 import TauCeti.Order.Interval.Finite
+public import TauCeti.Data.SignType.Specializes
 
 /-!
 # Walls, alcoves and facets of the apartment

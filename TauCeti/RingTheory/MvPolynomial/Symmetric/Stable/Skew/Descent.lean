@@ -11,6 +11,9 @@ import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.SkewSchur
 import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Reverse
 import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.SkewSchur
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Skew.Symmetric
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Symmetries of the descents of standard skew tableaux

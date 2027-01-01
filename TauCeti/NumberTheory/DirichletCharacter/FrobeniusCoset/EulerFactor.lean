@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FiniteAbelian.EulerFactor
+import TauCeti.GroupTheory.FiniteAbelian.EulerFactor
 public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset
 import TauCeti.NumberTheory.DirichletCharacter.Conductor
+public import TauCeti.GroupTheory.FiniteAbelian.CharacterOrthogonality
 
 /-!
 # Local Euler factors from a cyclotomic quotient

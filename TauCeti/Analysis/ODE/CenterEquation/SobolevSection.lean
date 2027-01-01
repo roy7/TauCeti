@@ -11,6 +11,8 @@ import TauCeti.Analysis.Sobolev.Morrey.Line
 import TauCeti.MeasureTheory.Function.Lp.ContinuousRepresentative
 import TauCeti.MeasureTheory.Function.Lp.Integral.IntervalIntegral
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
+import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
+import TauCeti.Analysis.Calculus.LineDeriv.Basic
 
 /-!
 # Sections of the weighted space of a degenerate end

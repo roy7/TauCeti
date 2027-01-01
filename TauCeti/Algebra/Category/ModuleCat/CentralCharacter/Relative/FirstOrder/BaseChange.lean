@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.BaseChange
+import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.BaseChange
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.FirstOrder.Mixed
 public import TauCeti.Algebra.Category.ModuleCat.CentralCharacter.Relative.FirstOrder.Twist
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.FirstOrder.BaseChange

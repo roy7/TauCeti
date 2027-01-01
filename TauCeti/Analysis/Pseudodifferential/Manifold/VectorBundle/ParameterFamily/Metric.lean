@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily.Conj
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Unitary
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.InducedMetric.Lp
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ParameterFamily.Conj
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Unitary
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.InducedMetric.Lp
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.InducedMetric
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Multiplication
+public import TauCeti.MeasureTheory.Function.LpSection.InducedMetric
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.InducedMetric.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Powers of continuous families of elliptic operators for varying Hermitian metrics

@@ -6,15 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CubicDiscriminant
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.DoubleRoot
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Reduction.Symbol
-public import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.TripleRoot
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.TripleRoot
 import TauCeti.Algebra.Polynomial.Cubic.RepeatedRoot
 import TauCeti.Algebra.Polynomial.Cubic.TripleRoot
 import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Discriminant
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.LateDiscriminant
+import TauCeti.AlgebraicGeometry.EllipticCurve.TateAlgorithm.Additive
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Tactic.ArithMult.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tate's algorithm: the stopping conditions, and termination

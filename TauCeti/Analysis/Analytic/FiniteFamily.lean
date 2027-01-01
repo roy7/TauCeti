@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.ChangeOrigin
-public import TauCeti.Topology.Order.FiniteFamily
+import TauCeti.Topology.Order.FiniteFamily
 
 /-!
 # Distinct ordered analytic branches

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Reduction
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Reduction
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.AuxiliaryModulus
 import TauCeti.RingTheory.Ideal.Quotient.LocalHom
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.Basic
 
 /-!
 # Support of the first-column point data

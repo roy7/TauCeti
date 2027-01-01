@@ -11,6 +11,8 @@ public import TauCeti.NumberTheory.LocalField.Tame.Quotient
 import TauCeti.Algebra.Group.Semiconj
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.OpenSubgroup
 import TauCeti.GroupTheory.Index.Map
+import TauCeti.GroupTheory.PGroup.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
 
 /-!
 # The discretized Weil group of a local field

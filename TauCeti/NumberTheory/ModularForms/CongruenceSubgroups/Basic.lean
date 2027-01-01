@@ -9,7 +9,7 @@ public import Mathlib.GroupTheory.Index
 public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 public import TauCeti.Algebra.Group.Subgroup.ZPowers
 public import TauCeti.GroupTheory.Index.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
 
 import Mathlib.Algebra.Field.ZMod
@@ -18,7 +18,7 @@ import TauCeti.Data.Int.ChineseRemainder
 import TauCeti.Data.ZMod.ChineseRemainder
 import TauCeti.LinearAlgebra.Matrix.RationalVector
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Conj.Act
-import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 

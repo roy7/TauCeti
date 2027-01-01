@@ -7,9 +7,14 @@ module
 
 public import TauCeti.GroupTheory.LimitGroup.CentralizerExtension.Basic
 public import TauCeti.GroupTheory.CSA
-public import TauCeti.GroupTheory.FreeGroup.CSA
-public import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
-public import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.MaximalRoot.Basic
+import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.HNNExtension.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Centralizers in an extension of centralizers

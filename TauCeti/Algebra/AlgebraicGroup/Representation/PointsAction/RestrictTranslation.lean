@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.RestrictTranslation
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.Corestrict
 import TauCeti.Algebra.Bialgebra.Hom.Basic
 
 /-!

@@ -12,6 +12,7 @@ import Mathlib.Topology.Algebra.Module.PerfectSpace
 import TauCeti.RingTheory.QuasiFinite.Basic
 import TauCeti.Topology.Algebra.MvPolynomial.Nonvanishing
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Basic
+import TauCeti.Topology.Algebra.PointTopology.Functoriality
 
 /-!
 # Neighbourhoods of a smooth point are Zariski dense

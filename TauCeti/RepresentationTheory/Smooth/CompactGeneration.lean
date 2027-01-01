@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
 public import TauCeti.CategoryTheory.Triangulated.LocalizingClosure
-public import TauCeti.RepresentationTheory.Smooth.Grothendieck
+import TauCeti.RepresentationTheory.Smooth.Grothendieck
 public import TauCeti.RepresentationTheory.Smooth.Invariants
 public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 import Mathlib.CategoryTheory.Generator.Preadditive
@@ -16,6 +16,8 @@ import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Compact
 import TauCeti.Algebra.Homology.DerivedCategory.LocalizingGenerator
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 import TauCeti.RepresentationTheory.Smooth.Projective
+import TauCeti.RepresentationTheory.Smooth.Invariants.Representable
+public import TauCeti.RepresentationTheory.Smooth.Abelian
 
 /-!
 # Compact generation of the derived category of smooth representations

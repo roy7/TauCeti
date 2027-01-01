@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-public import TauCeti.Topology.Algebra.Order.Floor
+import TauCeti.Topology.Algebra.Order.Floor
 import TauCeti.Geometry.Diffeomorphism.Group
+import TauCeti.Topology.Homeomorph.Semiconj
 
 /-!
 # Smoothness of periodizations

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.Algebra.MonoidAlgebra.CharEval.TorusCharacter
+import TauCeti.Algebra.MonoidAlgebra.CharEval.TorusCharacter
 public import TauCeti.RepresentationTheory.DiscreteSeries.Flag.OffOrbit
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Asymptotics.LaurentCoeffVanishing
 import TauCeti.Analysis.Matrix.UnitaryGroup.PrincipalMinor
 import TauCeti.Analysis.Matrix.UnitaryGroup.PrincipalMinor.DiagonalConj
 import TauCeti.RepresentationTheory.DiscreteSeries.Flag.Orbit.Separation
+import TauCeti.RepresentationTheory.DiscreteSeries.LowestKType.Order
+public import TauCeti.Algebra.MonoidAlgebra.CharEval.Basic
 
 /-!
 # The off-orbit integral at positive diagonal matrices

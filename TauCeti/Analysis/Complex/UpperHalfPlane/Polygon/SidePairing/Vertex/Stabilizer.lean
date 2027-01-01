@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.CycleOrder
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Sector
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.CycleOrder
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Tessellation
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Vertex.Sector
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.SidePairing.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Polygon.Convex.Sides
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
 
 /-!
 # Stabilizers of the finite vertices of a fundamental polygon

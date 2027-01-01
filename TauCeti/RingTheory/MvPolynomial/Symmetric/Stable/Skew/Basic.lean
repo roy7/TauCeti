@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.SelfDual
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.SelfDual
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Comul
 import TauCeti.LinearAlgebra.BilinearForm.Dual.Family
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Bialgebra
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.HallInner
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Monomial
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.JacobiTrudi
+public import Mathlib.RingTheory.Bialgebra.Primitive
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The adjoint of multiplication on the symmetric functions

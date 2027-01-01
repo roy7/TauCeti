@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Ruin.Basic
-public import TauCeti.Probability.Ruin.ExponentialMartingale
+import TauCeti.Probability.Ruin.ExponentialMartingale
 public import Mathlib.MeasureTheory.Integral.Average
 import TauCeti.Probability.Ruin.AdjustmentCoefficient
 import Mathlib.Probability.Martingale.OptionalSampling
 import TauCeti.Probability.Process.StoppedValue.Basic
+public import Mathlib.Probability.Moments.Basic
+import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # The overshoot identity

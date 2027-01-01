@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Face.Simplicial
+import TauCeti.Geometry.Convex.Cone.Face.Simplicial
 public import TauCeti.Geometry.Convex.Cone.LatticePoints
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
 
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Geometry.Convex.Cone.Basis
 import TauCeti.Geometry.Toric.Algebraic.Cone.Finiteness
+public import TauCeti.Geometry.Toric.Algebraic.Regular
+import TauCeti.Geometry.Convex.Cone.Face.Finite
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
 
 /-!
 # The faces of a regular cone are indexed by subsets of its rays

@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FundamentalChainSystem
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.OrientedChainSystem
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FaceGluing
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.FundamentalChainSystem
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.OrientedChainSystem
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
-public import TauCeti.Geometry.Manifold.Corners.Boundary
+import TauCeti.Geometry.Manifold.Corners.Boundary
 import TauCeti.Geometry.Manifold.Boundary.Interior
 import TauCeti.Geometry.Manifold.Boundary.Invariance
 import TauCeti.Geometry.Manifold.Corners.Collar
 import TauCeti.Geometry.Manifold.ModelWithCorners.Boundaryless
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.Orientation
+public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Prod
+public import TauCeti.Topology.ContinuousMap.CodRestrict
 
 /-!
 # Fundamental chains of compact manifolds with corners

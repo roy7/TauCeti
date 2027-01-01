@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Hadamard.RealPart
-public import TauCeti.Analysis.Complex.Hadamard.VerticalStrip
+import TauCeti.Analysis.Complex.Hadamard.RealPart
+import TauCeti.Analysis.Complex.Hadamard.VerticalStrip
 public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
-public import TauCeti.NumberTheory.LFunctions.Zeros.Divisor
+import TauCeti.NumberTheory.LFunctions.Zeros.Divisor
+import TauCeti.Analysis.Complex.Hadamard.OrderOne
+public import TauCeti.Analysis.Complex.GrowthOrder
 
 /-!
 # Real-part Hadamard expansions for completed L-function records

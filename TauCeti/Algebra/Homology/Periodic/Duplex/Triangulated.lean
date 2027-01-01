@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Triangulated.Adjunction
 public import TauCeti.Algebra.Homology.Curved.Cone.Triangle
 public import TauCeti.Algebra.Homology.Periodic.ParityShift
 public import TauCeti.Algebra.Homology.Periodic.Triangulated
+public import TauCeti.CategoryTheory.Shift.Intertwining
 
 /-!
 # The triangle equivalence between duplexes and two-periodic complexes

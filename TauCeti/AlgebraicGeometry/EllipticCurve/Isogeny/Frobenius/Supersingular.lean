@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Dual
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Supersingular
 -- Proof-only: the Hasse bound `a_q² ≤ 4q`.
@@ -28,6 +28,12 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Units
 -- Proof-only: `[n] = n • 1` and `deg [p ^ k] = p ^ (2k)`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Supersingularity over a finite field

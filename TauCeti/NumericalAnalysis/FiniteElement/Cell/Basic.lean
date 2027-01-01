@@ -9,7 +9,7 @@ public import Mathlib.Topology.Sets.Opens
 public import Mathlib.Geometry.Euclidean.Volume.Measure
 public import TauCeti.Analysis.Normed.Affine.Simplex
 public import TauCeti.Geometry.Convex.FullSimplex
-public import TauCeti.Geometry.Euclidean.Incenter
+import TauCeti.Geometry.Euclidean.Incenter
 public import Mathlib.MeasureTheory.Measure.Hausdorff
 public import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import Mathlib.Geometry.Euclidean.Volume.Basic
@@ -25,8 +25,11 @@ import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import TauCeti.Analysis.Convex.Topology
 import TauCeti.Geometry.Euclidean.Altitude
 import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
-public import TauCeti.LinearAlgebra.AffineSpace.Simplex.AffineBasis
+import TauCeti.LinearAlgebra.AffineSpace.Simplex.AffineBasis
 import TauCeti.LinearAlgebra.AffineSpace.Basis
+public import Mathlib.Geometry.Euclidean.Incenter.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Simplicial cells

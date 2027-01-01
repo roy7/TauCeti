@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.F4.ShortRoot.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Torus characters of the type-F4 short-root carrier in its named root datum

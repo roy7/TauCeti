@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Data.ZMod.QuotientGroup
 public import Mathlib.RingTheory.Ideal.Span
-public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Cyclic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.Cyclic
 
 import Mathlib.Algebra.Group.Subgroup.ZPowers.Lemmas
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.LinearAlgebra.Span.Basic
 import TauCeti.Data.ZMod.Quotient.Group
 import TauCeti.RingTheory.Ideal.Span.Basic
+public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 
 /-!
 # Tests: balanced tensor products of cyclic abelian groups

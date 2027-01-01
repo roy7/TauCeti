@@ -7,8 +7,9 @@ module
 
 public import TauCeti.KnotTheory.SmoothLink.Isotopy
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.SmoothAmbientIsotopy.Basic
-public import TauCeti.Topology.Homotopy.AmbientIsotopic.Complement
-public import TauCeti.Topology.Homotopy.AmbientIsotopic.Naturality
+import TauCeti.Topology.Homotopy.AmbientIsotopic.Complement
+import TauCeti.Topology.Homotopy.AmbientIsotopic.Naturality
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Ambient isotopy of smooth link presentations

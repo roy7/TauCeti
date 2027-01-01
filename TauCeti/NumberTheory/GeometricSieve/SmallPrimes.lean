@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.NumberTheory.Chebyshev.PowerTail
-public import TauCeti.NumberTheory.GeometryOfNumbers.ResidueClassCount
+import TauCeti.NumberTheory.Chebyshev.PowerTail
+import TauCeti.NumberTheory.GeometryOfNumbers.ResidueClassCount
 import Mathlib.Data.Set.Card.Arithmetic
 
 /-!

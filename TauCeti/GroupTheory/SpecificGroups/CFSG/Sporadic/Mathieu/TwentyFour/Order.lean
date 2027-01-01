@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
+import TauCeti.GroupTheory.GroupAction.Stabilizer.Sift
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.PermutationModel
+public import TauCeti.GroupTheory.GroupAction.Stabilizer.Chain
 
 /-!
 # The order of the permutation model of `M₂₄`

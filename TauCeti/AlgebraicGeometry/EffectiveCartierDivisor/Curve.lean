@@ -5,13 +5,14 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Multiplicities
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Multiplicities
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Smooth
 public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
 import TauCeti.RingTheory.DiscreteValuationRing.Length
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Stalk
 
 /-!
 # Effective Cartier divisors on smooth curves

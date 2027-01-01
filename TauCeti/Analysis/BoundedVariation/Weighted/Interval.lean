@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
+import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
 import TauCeti.Analysis.BoundedVariation.Convex
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.BoundedVariation.OneDimensional.Interval
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
 
 /-!
 # Weighted perimeter of an interval

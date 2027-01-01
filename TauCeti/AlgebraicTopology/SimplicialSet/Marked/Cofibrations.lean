@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.Marked.Anodyne
-public import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
+import TauCeti.AlgebraicTopology.SimplicialSet.Factorization
 import Mathlib.CategoryTheory.LiftingProperties.Adjunction
 import TauCeti.CategoryTheory.MorphismProperty.LiftingProperty
 

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.ComplexPairing
+import TauCeti.Analysis.Distribution.ComplexPairing
 public import TauCeti.Analysis.Distribution.Restriction
-public import TauCeti.Analysis.Distribution.SmulLeft
-public import TauCeti.Analysis.Distribution.Support
+import TauCeti.Analysis.Distribution.SmulLeft
+import TauCeti.Analysis.Distribution.Support
 public import TauCeti.Analysis.Distribution.TestFunction.Homotopy
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.ContDiff.Compact
 import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.Distribution.Mass.Support
 
 /-!
 # Pushforward of compactly supported currents and distributions along smooth maps

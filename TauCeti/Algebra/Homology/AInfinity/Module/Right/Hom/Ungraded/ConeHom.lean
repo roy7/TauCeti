@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Ungraded
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bounded mapping cones and homotopies from morphisms into mapping cones

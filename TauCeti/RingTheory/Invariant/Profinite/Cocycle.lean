@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Invariant.Profinite.Frobenius
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+import TauCeti.RingTheory.Invariant.Profinite.Frobenius
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Topology
+public import Mathlib.RingTheory.Frobenius
+public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Algebra.MulAction
 
 /-!
 # Cocycles vanishing on inertia and at a Frobenius, for profinite actions

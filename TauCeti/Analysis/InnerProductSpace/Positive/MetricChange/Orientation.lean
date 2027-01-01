@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Positive.MetricChange.Composition
 public import TauCeti.Analysis.InnerProductSpace.SpecialOrthogonal
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.Spectrum
 public import Mathlib.LinearAlgebra.Orientation
 
 /-!

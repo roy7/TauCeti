@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Linearization
 public import TauCeti.Analysis.Sobolev.JetOperator.DetLine
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Coefficient
 
 /-!
 # Gluing a cylinder into an end of the pair of pants: determinant lines for any stabilizers

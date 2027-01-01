@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Probability.Distributions.Gaussian.Density
 public import TauCeti.Probability.Kernel.AuxiliaryVariable
 public import TauCeti.Probability.Kernel.Metropolis.Hastings
 public import TauCeti.Statistics.Bayes.Leapfrog.Basic
 import TauCeti.Probability.Kernel.Invariance
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hamiltonian Monte Carlo kernel

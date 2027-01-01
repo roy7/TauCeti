@@ -9,10 +9,12 @@ public import Mathlib.AlgebraicTopology.SingularHomology.Basic
 public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import Mathlib.RingTheory.Regular.Category
 public import TauCeti.Algebra.Category.ModuleCat.AB
-public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coefficients
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Coefficients
 import Mathlib.Algebra.GroupWithZero.Action.Regular
 import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Basic
 import TauCeti.AlgebraicTopology.Singular.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # The coefficient long exact sequence in singular homology

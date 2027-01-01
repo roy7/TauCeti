@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Algebra.Group.Commutator
 public import Mathlib.GroupTheory.FinitelyPresentedGroup
-public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.NormalForm
+import TauCeti.GroupTheory.SpecificGroups.ThompsonF.NormalForm
 import Mathlib.GroupTheory.Commutator.Basic
 import Mathlib.Tactic.FinCases
 import TauCeti.GroupTheory.PresentedGroup
 import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Generation
+public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Relations
+public import TauCeti.GroupTheory.SpecificGroups.ThompsonF.Generators
 
 /-!
 # Presentations of Thompson's group `F`

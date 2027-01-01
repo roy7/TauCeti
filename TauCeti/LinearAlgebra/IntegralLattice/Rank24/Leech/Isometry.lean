@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.NormShell
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.AntipodalPairs
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The minimal-vector and antipodal-pair actions of the Leech isometry group

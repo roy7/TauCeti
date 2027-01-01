@@ -7,12 +7,14 @@ module
 
 public import Mathlib.NumberTheory.Padics.Measure.AmiceTransform
 public import TauCeti.NumberTheory.Padics.Measure.CompletedGroupAlgebra.Basic
-public import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import TauCeti.NumberTheory.Padics.PadicInt.Basic
 public import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.PowerSeries
 import TauCeti.NumberTheory.Padics.Measure.Moments
 import TauCeti.NumberTheory.Padics.Measure.Pushforward
 import TauCeti.NumberTheory.Padics.Measure.Topology.Amice
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Units.TotallyDisconnected
 
 /-!
 # The Amice transform in the completed group algebra

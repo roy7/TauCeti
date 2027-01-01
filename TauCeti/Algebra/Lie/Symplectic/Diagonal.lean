@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-public import TauCeti.Algebra.Lie.Symplectic.Basic
+import TauCeti.Algebra.Lie.Symplectic.Basic
 public import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
+public import Mathlib.Algebra.Lie.Classical
 
 /-!
 # The diagonal Cartan subalgebra of the symplectic Lie algebra

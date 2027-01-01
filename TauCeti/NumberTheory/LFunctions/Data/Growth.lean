@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Data.Comparison
-public import TauCeti.NumberTheory.LSeries.CoefficientGrowth
+import TauCeti.NumberTheory.LSeries.CoefficientGrowth
 import TauCeti.NumberTheory.LSeries.Continuity
+public import Mathlib.NumberTheory.LSeries.Convergence
 
 /-!
 # Average coefficient growth of analytic L-function cards

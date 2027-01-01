@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.BinaryQuartic.FiniteField
-public import TauCeti.NumberTheory.BinaryQuartic.Dehomogenize
+import TauCeti.NumberTheory.BinaryQuartic.FiniteField
+import TauCeti.NumberTheory.BinaryQuartic.Dehomogenize
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Tactic.NormNum.Prime
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Checks for quartic discriminants and nonsingular quartics over finite fields

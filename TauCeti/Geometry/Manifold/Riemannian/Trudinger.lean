@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-public import TauCeti.Analysis.Sobolev.Trudinger
-public import TauCeti.Geometry.Manifold.Riemannian.ChartCutoff
+import TauCeti.Analysis.Sobolev.Trudinger
+import TauCeti.Geometry.Manifold.Riemannian.ChartCutoff
 import TauCeti.MeasureTheory.Integral.Lebesgue.BiUnion
+import TauCeti.Geometry.Manifold.ContMDiff.Chart.Cutoff
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
 
 /-!
 # Trudinger's inequality on a closed Riemannian manifold

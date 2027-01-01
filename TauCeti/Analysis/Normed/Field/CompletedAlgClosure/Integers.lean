@@ -6,8 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Field.CompletedAlgClosure.Basic
-public import TauCeti.RingTheory.Huber.Integers
+import TauCeti.RingTheory.Huber.Integers
 import TauCeti.Analysis.Normed.Algebra.Completion
+public import TauCeti.Analysis.Normed.Field.IntermediateField
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
+public import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Topology.MetricSpace.Ultra.Completion
+public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
 
 /-!
 # Integers of the completed algebraic closure at finite separable levels

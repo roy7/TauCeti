@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.TwoPointNormalization
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Uniqueness
+import TauCeti.Analysis.Complex.Conformal.Jordan.TwoPointNormalization
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Uniqueness
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Power
 import TauCeti.Analysis.Complex.UpperHalfPlane.Affine
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Vertex
+public import TauCeti.Topology.JordanCurve.Basic
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness of Schwarz--Christoffel representations with a vertex at infinity

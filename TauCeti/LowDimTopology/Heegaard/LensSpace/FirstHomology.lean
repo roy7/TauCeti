@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.DehnFilling.Diagram
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.StraightDiagram
+public import TauCeti.LowDimTopology.DehnSurgery.LensSpace
+public import TauCeti.Geometry.Manifold.Instances.LensSpace
+public import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
 
 /-!
 # The curve homology of the lens space diagram is the first homology of the lens space

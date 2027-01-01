@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.SmoothSingular.Cross.Loop
+import TauCeti.Geometry.Manifold.SmoothSingular.Cross.Loop
 public import TauCeti.Geometry.Manifold.SmoothSingular.Torus
 import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Smooth.Assoc
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+public import TauCeti.Geometry.Manifold.DeRham.Wedge
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Periods on products with a torus

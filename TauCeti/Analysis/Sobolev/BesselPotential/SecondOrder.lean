@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Fourier.Laplacian.Symbol
 import TauCeti.Analysis.Fourier.RieszDerivative.L2
 import TauCeti.Analysis.Sobolev.BesselPotential.NormEquivalence.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Four descriptions of the Sobolev space `H²`

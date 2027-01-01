@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.WeakEmbeddedness
+import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.WeakEmbeddedness
 
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Bases
+import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.LocalUniqueness
+import TauCeti.Geometry.Manifold.Distribution.FlatChart
+public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Basic
+public import TauCeti.Geometry.Manifold.Distribution
+import Mathlib.Analysis.LocallyConvex.HahnBanach
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Second countability of connected integral manifolds

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.LyapunovPerron.Local
+import TauCeti.Analysis.ODE.LyapunovPerron.Local
 import TauCeti.Analysis.ODE.LyapunovPerron.Convergence
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
@@ -14,6 +14,11 @@ import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 import TauCeti.Analysis.ODE.ExponentialDichotomy
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Calculus.FDeriv.Remainder
+public import Mathlib.Analysis.ODE.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Local invariant graphs for differentiable vector fields

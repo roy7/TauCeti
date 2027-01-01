@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.Quadratic.Pair.SmoothedShift
+import TauCeti.NumberTheory.LSeries.Quadratic.Pair.SmoothedShift
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.ChangeLevel
@@ -13,6 +13,8 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.Primitive
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 import TauCeti.NumberTheory.LSeries.Quadratic.Character
 import TauCeti.NumberTheory.LSeries.Quadratic.Pair.Sign
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import TauCeti.Data.Nat.GCD
 
 /-!
 # Siegel's theorem on `L(1, χ)` for quadratic characters

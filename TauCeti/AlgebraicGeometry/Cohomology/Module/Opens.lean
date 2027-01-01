@@ -7,9 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
-public import TauCeti.AlgebraicGeometry.Modules.GlobalSections
+import TauCeti.AlgebraicGeometry.Modules.GlobalSections
 public import TauCeti.AlgebraicGeometry.Modules.Sheaf
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
+import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
 import TauCeti.CategoryTheory.Sites.SheafCohomology.MayerVietoris
 
 /-!

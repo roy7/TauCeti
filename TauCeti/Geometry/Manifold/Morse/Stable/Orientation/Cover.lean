@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.Orientation.Cover.Chart
 import TauCeti.Geometry.Manifold.PullbackGroupoid
 import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Frame orientations along stable and unstable manifolds in the orientation double cover

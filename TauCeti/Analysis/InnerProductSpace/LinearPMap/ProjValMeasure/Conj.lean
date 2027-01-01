@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.Conj
 import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 
 /-!
 # Unitary conjugation of the spectral measure of a self-adjoint operator

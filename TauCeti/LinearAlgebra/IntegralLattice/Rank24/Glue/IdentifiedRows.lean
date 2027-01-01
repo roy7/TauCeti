@@ -8,8 +8,12 @@ module
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A11D7E6
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.A2Twelfth
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.D4Six.Glue
-public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.TableRow.A1TwentyFour.Basic
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.TableRow.A1TwentyFour.Basic
 import TauCeti.Algebra.Ring.GeomSum
+public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.GolayRows
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The table glue subgroups of the separately identified rows

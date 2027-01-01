@@ -6,11 +6,25 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Multisection.Normalization
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Compact
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Multisection.Compact
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.RootMultigraph
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.LineBundle
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Geometry.Manifold.Algebra.Structures
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Topology.Sheaves.Presheaf
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The closed normalization of the root multigraph in a normal bundle

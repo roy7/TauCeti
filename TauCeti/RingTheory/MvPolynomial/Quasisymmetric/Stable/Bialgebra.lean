@@ -14,6 +14,9 @@ import Mathlib.LinearAlgebra.TensorProduct.Basis
 import TauCeti.Data.Fin.Tuple.Basic
 import TauCeti.Order.Sum.Fin
 import TauCeti.RingTheory.MvPolynomial.Basic
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The bialgebra of quasisymmetric functions

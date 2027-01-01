@@ -15,6 +15,7 @@ import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Analysis.Sobolev.Poincare.Slab
 import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Poincaré inequality at infinity in the plane

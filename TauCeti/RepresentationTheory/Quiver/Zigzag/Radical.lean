@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.SemisimpleQuotient
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
-public import TauCeti.RingTheory.Jacobson.Basic
+import TauCeti.RepresentationTheory.Quiver.SemisimpleQuotient
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import TauCeti.RingTheory.Jacobson.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basis
+public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.TrivialCoeff
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.RingTheory.Jacobson.Radical
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The radical filtration of a zigzag algebra

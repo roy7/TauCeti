@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.RangeProjection
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Analysis.InnerProductSpace.RangeProjection
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
+import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 /-!
 # Smooth local normal coordinates

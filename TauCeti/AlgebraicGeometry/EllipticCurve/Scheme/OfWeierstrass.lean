@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.GroupLaw
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.JInvariant
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Addition.MonObj
 
 /-!
 # The elliptic curve of a Weierstrass equation

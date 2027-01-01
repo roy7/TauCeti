@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.SymbolicDynamics.Subshift
-public import TauCeti.Probability.Process.Tail.ProperAction
+import TauCeti.Probability.Process.Tail.ProperAction
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import TauCeti.MeasureTheory.Function.SuperlevelVersion
 import TauCeti.MeasureTheory.Group.Action

@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicTopology.Quasicategory.Core
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.Basic
 import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
 
 /-!
 # Products of quasicategories

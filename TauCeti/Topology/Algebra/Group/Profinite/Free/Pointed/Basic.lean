@@ -9,7 +9,10 @@ public import Mathlib.Topology.Compactification.OnePoint.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
 public import TauCeti.Topology.Algebra.Group.Profinite.Free.ProC
 public import TauCeti.Topology.Algebra.Group.Profinite.Generation
-public import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-!
 # The free pro-`C` group on a pointed topological space

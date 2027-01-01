@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Pompeiu.Basic
-public import TauCeti.Analysis.Complex.CauchyKernel
-public import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Basic
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Complex.CauchyKernel
+import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import TauCeti.MeasureTheory.Integral.SchurTest
 import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import TauCeti.MeasureTheory.Function.MemLpLoc
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cauchy transform on fixed input and output discs

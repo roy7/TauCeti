@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Bernoulli.Cdf
-public import TauCeti.Probability.Distributions.Bernoulli.Support
+import TauCeti.Probability.Distributions.Bernoulli.Cdf
+import TauCeti.Probability.Distributions.Bernoulli.Support
 public import TauCeti.Probability.Quantile
-public import TauCeti.Probability.Quantile.Map
+import TauCeti.Probability.Quantile.Map
+public import Mathlib.Probability.Distributions.Bernoulli
 
 /-!
 # Lower and upper quantiles of Bernoulli laws

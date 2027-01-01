@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Regularity
 public import TauCeti.Geometry.Symplectic.Floer.Rescaling.Tree
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Global
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Exchange.Limit
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Exchange.Global
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # A bubble tree at every bubbling point of the input-exchange family

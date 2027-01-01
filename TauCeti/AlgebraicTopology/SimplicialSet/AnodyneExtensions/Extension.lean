@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RankNat
 public import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.RelativeCellComplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Pairing
 
 /-!
 # Extending maps along a regular pairing

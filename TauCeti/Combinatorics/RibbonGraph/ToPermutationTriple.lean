@@ -8,6 +8,7 @@ module
 public import TauCeti.Combinatorics.PermutationTriple.Basic
 public import TauCeti.Combinatorics.RibbonGraph.Basic
 import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The permutation triple of a bipartite ribbon graph

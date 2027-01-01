@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Galois.GaloisClosure
-public import TauCeti.FieldTheory.Galois.Restriction
+import TauCeti.FieldTheory.Galois.Restriction
 import Mathlib.Algebra.AlgebraicCard
 import Mathlib.FieldTheory.PurelyInseparable.Basic
 import Mathlib.Order.PartialSups

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Analysis.Calculus.Morse.NormalForm
 import TauCeti.Topology.Algebra.Module.BilinearForm
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # Local frames in which a field of bilinear forms has constant coefficients

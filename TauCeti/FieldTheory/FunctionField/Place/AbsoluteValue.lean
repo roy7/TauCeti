@@ -11,9 +11,9 @@ public import Mathlib.Data.Int.WithZero
 public import TauCeti.Analysis.AbsoluteValue.Discrete
 public import TauCeti.Analysis.AbsoluteValue.ResidueField
 public import TauCeti.FieldTheory.FunctionField.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Basic
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
-public import TauCeti.RingTheory.Valuation.AbsoluteValue
+import TauCeti.RingTheory.Valuation.AbsoluteValue
 import TauCeti.Data.Int.WithZero
 import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 import TauCeti.FieldTheory.FunctionField.Place.Approximation

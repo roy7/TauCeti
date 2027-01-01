@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.LeviForm
-public import TauCeti.Topology.LocallyFinite.Basic
+import TauCeti.Topology.LocallyFinite.Basic
+import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+public import Mathlib.Topology.Compactness.Paracompact
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Global perturbation tolerances for strong pseudoconvexity

@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.MvPowerSeries.Basic
 import Mathlib.LinearAlgebra.Dimension.Finite
 import TauCeti.RingTheory.MvPowerSeries.Ideal.LocalOrder
 import TauCeti.RingTheory.MvPowerSeries.Order
+import TauCeti.RingTheory.MvPowerSeries.Ideal.Basic
 
 /-!
 # The cotangent module at the origin of a formal power series ring

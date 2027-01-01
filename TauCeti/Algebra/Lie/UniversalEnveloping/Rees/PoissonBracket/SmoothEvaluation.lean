@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.PoissonBracket.Evaluation
-public import TauCeti.Geometry.Manifold.Algebra.SymmetricAlgebra.Deriv
+import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.PoissonBracket.Evaluation
+import TauCeti.Geometry.Manifold.Algebra.SymmetricAlgebra.Deriv
+public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+public import TauCeti.Geometry.Manifold.Algebra.SymmetricAlgebra.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.Rees.PoissonBracket.Basic
 
 /-!
 # Smooth Kirillov–Kostant–Souriau evaluation of the PBW Rees zero-fibre bracket

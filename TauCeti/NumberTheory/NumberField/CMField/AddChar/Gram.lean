@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.AddChar
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.MulVec.Uncurry
 import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Gram phase and the norm phase of a self-adjoint adele

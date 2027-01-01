@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.Coupling.Convergence
-public import TauCeti.Probability.MarkovChain.Product.Basic
-public import TauCeti.Probability.MarkovChain.Product.Limits
-public import TauCeti.Probability.MarkovChain.Occupation.Bounds
-public import TauCeti.Probability.MarkovChain.Occupation
-public import TauCeti.Probability.Process.Occupation
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
-public import TauCeti.Analysis.SpecificLimits.MovingAverage
+import TauCeti.Probability.MarkovChain.Coupling.Convergence
+import TauCeti.Probability.MarkovChain.Product.Basic
+import TauCeti.Probability.MarkovChain.Product.Limits
+import TauCeti.Probability.MarkovChain.Occupation.Bounds
+import TauCeti.Probability.MarkovChain.Occupation
+import TauCeti.Probability.Process.Occupation
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+import TauCeti.Analysis.SpecificLimits.MovingAverage
+public import TauCeti.Probability.MarkovChain.Recurrence
+import TauCeti.Probability.Kernel.Composition.Power
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Pointwise decay at states with infinite mean return time

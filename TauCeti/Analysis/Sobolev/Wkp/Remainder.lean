@@ -10,6 +10,8 @@ import TauCeti.Analysis.Sobolev.PolynomialApproximation.Remainder
 import TauCeti.Analysis.Sobolev.Wkp.Classical
 import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
 import TauCeti.MeasureTheory.Function.Lp.TendstoExponentTop
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The order-zero Sobolev estimate for the averaged Taylor remainder

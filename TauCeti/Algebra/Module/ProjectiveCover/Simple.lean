@@ -6,10 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.ProjectiveCover.Basic
-public import TauCeti.Algebra.Module.LinearMap.EndQuotient
-public import TauCeti.Algebra.Module.Projective.Local
-public import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.Algebra.Module.LinearMap.EndQuotient
+import TauCeti.Algebra.Module.Projective.Local
+import TauCeti.RingTheory.Jacobson.Semiprimary
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+public import TauCeti.RingTheory.Jacobson.Semilocal
+import TauCeti.LinearAlgebra.End.Basic
+import TauCeti.Algebra.Module.Submodule.Superfluous
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Simple heads of indecomposable projective modules

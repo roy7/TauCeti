@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.BigPowers
-public import TauCeti.GroupTheory.FreeGroup.BigPowers
-public import TauCeti.GroupTheory.FreeGroup.CSA
+import TauCeti.GroupTheory.FreeGroup.BigPowers
+import TauCeti.GroupTheory.FreeGroup.CSA
 public import TauCeti.GroupTheory.GroupAlgGeom.AlgebraicSet
 import Mathlib.GroupTheory.CoprodI
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Free `G`-groups are discriminated by `G`

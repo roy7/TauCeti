@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.SchemeLocal
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.AlgebraicGeometry.Stack.Representable.Comp
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.AlgebraicGeometry.Stack.Representable.Equivalence
+public import TauCeti.AlgebraicGeometry.Stack.Representable.Property
+import TauCeti.AlgebraicGeometry.AlgebraicSpace.Pullback
 
 /-!
 # Composites of morphisms with a property representable by algebraic spaces

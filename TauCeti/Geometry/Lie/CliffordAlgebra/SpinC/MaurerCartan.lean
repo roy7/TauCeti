@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Determinant
-public import TauCeti.Geometry.Lie.MaurerCartan.Circle
+import TauCeti.Geometry.Lie.MaurerCartan.Circle
+public import TauCeti.Geometry.Lie.MaurerCartan
+public import TauCeti.Geometry.Manifold.DifferentialForm.LogDeriv
 
 /-!
 # The Maurer–Cartan form of `Spinᶜ(n)` along the central circle

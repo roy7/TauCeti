@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Little.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.HolderEmbedding
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morrey's embedding into the little Hölder spaces of sections

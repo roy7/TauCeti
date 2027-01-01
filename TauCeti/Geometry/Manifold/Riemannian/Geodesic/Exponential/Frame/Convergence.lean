@@ -10,6 +10,7 @@ public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
 import Mathlib.Topology.MetricSpace.Thickening
 import TauCeti.Topology.UniformSpace.HeineCantor
 import TauCeti.Topology.UniformSpace.UniformConvergence.Comp
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Convergence of exponential maps in moving orthonormal frames

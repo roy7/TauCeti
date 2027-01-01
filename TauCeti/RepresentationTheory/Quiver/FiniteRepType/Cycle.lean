@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.CycleGraph
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Tree
+import TauCeti.Combinatorics.SimpleGraph.CycleGraph
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Tree
 import TauCeti.CategoryTheory.Preadditive.Indecomposable
 import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Embedding
 import TauCeti.RepresentationTheory.Quiver.Representation.DimensionVector
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Polynomial.Truncated.Basic
+public import TauCeti.RepresentationTheory.Quiver.EulerForm
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Cycles in the underlying graph obstruct finite representation type

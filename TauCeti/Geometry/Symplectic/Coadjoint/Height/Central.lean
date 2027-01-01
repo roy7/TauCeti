@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Intrinsic
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
-public import TauCeti.Geometry.Manifold.Morse.Index
-public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+import TauCeti.Geometry.Manifold.Morse.Index
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Heights of central elements and heights on central orbits

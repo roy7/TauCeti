@@ -8,6 +8,8 @@ module
 public import Mathlib.LinearAlgebra.StdBasis
 public import TauCeti.Algebra.MonoidAlgebra.CharEval.Basic
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Laurent polynomials evaluated at points of the split torus

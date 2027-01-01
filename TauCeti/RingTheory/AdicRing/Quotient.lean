@@ -9,6 +9,7 @@ public import TauCeti.RingTheory.AdicRing.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Noetherian
 
 import TauCeti.RingTheory.AdicCompletion.Finite
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # Quotients of noetherian complete adic rings

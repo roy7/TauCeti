@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.DirectSum.Internal
 public import TauCeti.Algebra.Module.GradedModule.Opposite
-public import TauCeti.RingTheory.GradedAlgebra.Internal
+import TauCeti.RingTheory.GradedAlgebra.Internal
 
 /-!
 # Multiplication actions on homogeneous pieces

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint
 -- Both `ΨSq ≠ 0` lemmas are used only inside proofs below, so both imports are private:
 -- Mathlib's `ΨSq_ne_zero` for the characteristic-conditional discharge, and this repository's
@@ -13,6 +13,9 @@ public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint
 import Mathlib.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Degree
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Coprimality
+public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Omega
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
 
 /-!
 # The coordinate pullback of multiplication by `n`, for every nonzero `n`

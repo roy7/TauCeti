@@ -13,6 +13,7 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Int
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.KashiwaraIdentity
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.LocallyNilpotent
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Verma.SingularVector
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.Basic
 
 /-!
 # Integral vectors of negative weight at `i`

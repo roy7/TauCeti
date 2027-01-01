@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Adapted.MixedModel
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm.Fourier
 import TauCeti.Analysis.HeisenbergModel.Fock.PrescribedSlices
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Real zero terms of splittings adapted at `1`

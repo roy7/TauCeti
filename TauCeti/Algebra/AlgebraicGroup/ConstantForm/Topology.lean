@@ -9,7 +9,9 @@ public import Mathlib.Topology.Algebra.Group.Units
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.Algebra.AlgebraicGroup.ConstantForm.PointsSubgroup
 public import TauCeti.Topology.Algebra.Algebra.FixedInvertedUnits
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The topology of the matrix group preserving a constant form

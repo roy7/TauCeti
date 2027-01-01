@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Group.Bounded
-public import TauCeti.Topology.ContinuousMap.CompactConvergence.Basic
+import TauCeti.Topology.ContinuousMap.CompactConvergence.Basic
+public import Mathlib.Topology.UniformSpace.CompactConvergence
 
 /-!
 # Local boundedness of families on compact sets

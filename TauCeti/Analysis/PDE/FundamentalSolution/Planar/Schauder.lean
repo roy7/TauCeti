@@ -5,13 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Holder
-public import TauCeti.Analysis.Complex.Pompeiu.Newtonian
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Complex
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Holder
+import TauCeti.Analysis.Complex.Pompeiu.Newtonian
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Complex
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Normed.Operator.Holder
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Potential
+public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Convolution
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import TauCeti.Topology.MetricSpace.Holder
+public import Mathlib.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Uniform smooth-data Schauder bounds for the planar Newtonian potential

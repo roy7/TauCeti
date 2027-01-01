@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Geometry.Convex.ConvexSpace.Topology
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.Algebra.Order.GroupWithZero.Pi
-public import TauCeti.LinearAlgebra.Eigenspace.Matrix
-public import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
-public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
+import TauCeti.Algebra.Order.GroupWithZero.Pi
+import TauCeti.LinearAlgebra.Eigenspace.Matrix
+import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.CollatzWielandt
 import TauCeti.LinearAlgebra.Matrix.Connected
+import TauCeti.Analysis.Matrix.MulVecNorm
+public import Mathlib.Analysis.Normed.Algebra.Spectrum
 
 /-!
 # The Perron–Frobenius theorem for positive matrices

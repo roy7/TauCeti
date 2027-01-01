@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.NegativeBinomial.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.NegativeBinomial.Cdf
+import TauCeti.Probability.Quantile.Discrete
 public import Mathlib.Topology.Instances.EReal.Lemmas
 
 import TauCeti.Probability.Distributions.Dirac
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of negative-binomial laws

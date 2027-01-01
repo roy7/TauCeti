@@ -9,7 +9,9 @@ public import Mathlib.Analysis.CStarAlgebra.Unitization
 public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Abs
 public import TauCeti.Algebra.Algebra.Unitization
 public import TauCeti.Analysis.CStarAlgebra.Trace.Basic
-public import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.SemiconjBy
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.SemiconjBy
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Unitary and adjoint invariance of traces

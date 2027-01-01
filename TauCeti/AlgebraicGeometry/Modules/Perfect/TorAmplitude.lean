@@ -12,6 +12,8 @@ import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Comparison
 import TauCeti.AlgebraicGeometry.VectorBundle.Flat
 import TauCeti.Topology.Sets.OpenCover
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 /-!
 # Perfect complexes are the pseudo-coherent complexes of locally finite Tor amplitude

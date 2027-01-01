@@ -10,6 +10,7 @@ import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Combinatorics.SimpleGraph.Counting
 import TauCeti.Combinatorics.SimpleGraph.CycleGraph
 import TauCeti.Combinatorics.SimpleGraph.WalkFrom
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Homomorphisms of cycles and powers of the adjacency matrix

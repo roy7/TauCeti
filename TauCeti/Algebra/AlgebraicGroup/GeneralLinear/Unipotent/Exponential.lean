@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.OneParameter
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.Tangent
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.OneParameter
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Antipode
 import TauCeti.Algebra.AlgebraicGroup.Tangent.GroupLike
 import TauCeti.RingTheory.Derivation.LocallyNilpotent
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Unipotent.OneParameter
+import TauCeti.LinearAlgebra.Matrix.Exponential.Polynomial
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Tangent
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Invariant-vector-field exponentials on `GLₙ` are matrix exponentials

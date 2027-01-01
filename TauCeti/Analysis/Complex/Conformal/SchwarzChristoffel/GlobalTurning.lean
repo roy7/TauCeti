@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Edge
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Global turning of the Schwarz--Christoffel boundary

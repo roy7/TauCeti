@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Intersection
+import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Intersection
 public import TauCeti.AlgebraicGeometry.Grassmannian.Isotropic.Prod
 import TauCeti.LinearAlgebra.BilinearForm.Lagrangian.FourSubspaces
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.Isotropic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Isotropic subspaces meeting a tuple of Lagrangians

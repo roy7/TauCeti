@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LagrangianVectorField
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Velocity
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LagrangianVectorField
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Velocity
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Legendre.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lagrangian vector field of a Lagrangian with a potential

@@ -12,6 +12,7 @@ import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Commutator
 import TauCeti.Algebra.Group.Subgroup.OrderedProduct
 import TauCeti.GroupTheory.Commutator.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Root-set subgroups of Steinberg's presented group

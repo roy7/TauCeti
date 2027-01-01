@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Finite.PrimitivePolynomial.Basic
-public import TauCeti.RingTheory.Polynomial.Order
+import TauCeti.RingTheory.Polynomial.Order
 import TauCeti.RingTheory.AdjoinRoot.Card
 import TauCeti.RingTheory.Finite.Order
+public import TauCeti.Algebra.Polynomial.Order
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Primitive polynomials and maximal order

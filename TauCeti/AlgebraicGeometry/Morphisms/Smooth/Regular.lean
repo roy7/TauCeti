@@ -6,14 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
+import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
 public import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
-public import TauCeti.RingTheory.Smooth.Regular
+import TauCeti.RingTheory.Smooth.Regular
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
 import TauCeti.RingTheory.RegularLocalRing.Locus
 import TauCeti.RingTheory.RegularLocalRing.Smooth
 import TauCeti.RingTheory.Smooth.Field
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.RegularLocalRing.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+public import Mathlib.RingTheory.HopkinsLevitzki
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Smooth schemes over regular schemes are regular

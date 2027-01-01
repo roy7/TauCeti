@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Continuation
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Invariance
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Invariance
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
 
 /-!
 # The linearized operator of a pair of pants with continuation necks is Fredholm

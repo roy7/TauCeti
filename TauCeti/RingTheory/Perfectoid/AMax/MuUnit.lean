@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.AMax.AwayPeriod
+import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The cyclotomic period of `A_max` is `μ` times a unit

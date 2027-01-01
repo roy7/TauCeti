@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.PointCentralizer
 public import Mathlib.RingTheory.Smooth.Basic
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Smooth
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The centralizer of a value of a cocharacter

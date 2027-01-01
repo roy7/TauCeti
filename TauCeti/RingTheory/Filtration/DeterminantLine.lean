@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.ProjectiveDeterminant.ShortExact
-public import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
 public import TauCeti.RingTheory.Filtration.ReducedSubquotient
-public import TauCeti.RingTheory.PicardGroup.TensorPower
+import TauCeti.RingTheory.PicardGroup.TensorPower
 
 /-!
 # The determinant line of a filtration

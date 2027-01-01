@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Duality
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Duality
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.AdPairing.Nondegenerate
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.ParallelSection
 import TauCeti.LinearAlgebra.SesquilinearForm.Separating
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Integration
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Center.Cohomology
 
 /-!
 # The top cohomology of the central local system `𝔷_P`

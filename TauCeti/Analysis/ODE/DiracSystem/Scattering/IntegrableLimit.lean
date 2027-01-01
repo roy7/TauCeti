@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracSystem.Scattering.NumeratorLimit
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Integrable
-public import TauCeti.Analysis.ODE.DiracSystem.Scattering.UniformLimit
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Reflection.Integrable
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.UniformLimit
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Analysis.ODE.DiracSystem.Scattering.Bound
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Infinite-time transmission and reflection numerator of an integrable potential

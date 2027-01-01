@@ -10,6 +10,9 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Corestrict.Surjective
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.LinearlyReductive
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Corestriction to a linearly reductive coalgebra

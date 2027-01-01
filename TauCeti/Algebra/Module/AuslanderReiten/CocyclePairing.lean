@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.AuslanderReiten.InjectivelyTrivial
+import TauCeti.Algebra.Module.AuslanderReiten.InjectivelyTrivial
 public import TauCeti.Algebra.Module.HomCocycle.Basic
+public import TauCeti.Algebra.Module.Nakayama.Hom
+public import TauCeti.Algebra.Module.AuslanderReiten.Kernel
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Auslander–Reiten pairing on Hom cocycles

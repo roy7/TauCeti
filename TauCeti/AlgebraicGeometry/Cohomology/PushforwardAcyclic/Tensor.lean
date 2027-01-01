@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Affine
-public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
+import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Affine
+import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
 import TauCeti.AlgebraicGeometry.VectorBundle.ProjectionFormula
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-!
 # Cohomology of twists along an affine morphism

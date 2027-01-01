@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Saturation
+import TauCeti.Algebra.Module.Submodule.Saturation
 public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
-public import TauCeti.LinearAlgebra.IntegralLattice.Gram
+import TauCeti.LinearAlgebra.IntegralLattice.Gram
 public import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 
 import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
 
 import TauCeti.Algebra.Module.Lattice
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Orthogonal complements and saturation of integral sublattices

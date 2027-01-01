@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.LocalHom
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Basic
-public import TauCeti.RingTheory.LocalRing.RingHom.Basic
-public import TauCeti.RingTheory.Perfectoid.PadicTest.ZariskiDescent
-public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Restrict
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.LocalHom
+import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Basic
+import TauCeti.RingTheory.LocalRing.RingHom.Basic
+import TauCeti.RingTheory.Perfectoid.PadicTest.ZariskiDescent
+import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.Restrict
+public import TauCeti.RingTheory.Perfectoid.PadicTest.HodgeTatePair.PairAlg
+import TauCeti.RingTheory.Perfectoid.PadicTest.Partitions
+import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Partitions
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Zariski.Descent
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Zariski descent for the generic rings of Hodge–Tate pairs

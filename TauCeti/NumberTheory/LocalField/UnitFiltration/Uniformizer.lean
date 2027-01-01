@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.UnitFiltration
+import TauCeti.RingTheory.DiscreteValuationRing.UnitFiltration
+public import TauCeti.RingTheory.DiscreteValuationRing.Uniformizer
 
 /-!
 # Uniformizer coordinates on unit-filtration graded pieces

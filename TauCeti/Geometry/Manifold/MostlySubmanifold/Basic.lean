@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.EmbeddedSubmanifold.Stratification
 public import TauCeti.Geometry.Manifold.LowerDimensional
 import TauCeti.Geometry.Manifold.Baire
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
+import Mathlib.Geometry.Manifold.Algebra.Monoid
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Closed sets which are submanifolds off a lower-dimensional subset

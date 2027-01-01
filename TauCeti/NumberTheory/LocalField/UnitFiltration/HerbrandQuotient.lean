@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.TateCohomology
-public import TauCeti.NumberTheory.LocalField.UnitFiltration.ValuationSequence
+import TauCeti.NumberTheory.LocalField.UnitFiltration.TateCohomology
+import TauCeti.NumberTheory.LocalField.UnitFiltration.ValuationSequence
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+public import Mathlib.NumberTheory.LocalField.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # The Herbrand quotient of the units of a local field

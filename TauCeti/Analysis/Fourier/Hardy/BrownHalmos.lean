@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
-public import TauCeti.Analysis.Fourier.LaurentOperator
+import TauCeti.Analysis.Fourier.LaurentOperator
 import TauCeti.Analysis.InnerProductSpace.Projection.ExtendByZero
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
 
 /-!
 # The Brown–Halmos characterization of Toeplitz operators

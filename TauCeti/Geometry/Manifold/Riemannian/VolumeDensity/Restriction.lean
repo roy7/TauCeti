@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
 
 /-!
 # Relative volume density under pullback and restriction

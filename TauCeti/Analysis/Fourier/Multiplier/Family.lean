@@ -11,6 +11,7 @@ import TauCeti.Analysis.Fourier.Multiplier.Limit
 import TauCeti.Analysis.Normed.Operator.RBounded.Algebra
 import TauCeti.Analysis.Normed.Operator.RBounded.Dense
 import TauCeti.Analysis.Normed.Operator.RBounded.Pointwise
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Families of Fourier multiplier operators

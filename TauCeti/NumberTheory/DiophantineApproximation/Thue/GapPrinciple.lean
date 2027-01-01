@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.Height.House
 import TauCeti.NumberTheory.DiophantineApproximation.Thue.AnalyticBound
 import TauCeti.NumberTheory.DiophantineApproximation.Thue.ArithmeticBound
 import TauCeti.NumberTheory.DiophantineApproximation.Thue.Auxiliary
+import TauCeti.RingTheory.Algebraic.Denominator
 
 /-!
 # Thue's gap principle and Thue's approximation theorem

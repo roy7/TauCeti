@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Spectral.Limits.Basic
+import TauCeti.Topology.Spectral.Limits.Basic
 public import Mathlib.Topology.Category.TopCat.Limits.Cofiltered
+import TauCeti.Topology.Spectral.SpectralMap
+public import Mathlib.Topology.Constructible
+public import Mathlib.Topology.Spectral.Basic
 
 /-!
 # Descent of compact opens and constructible subsets in spectral limits

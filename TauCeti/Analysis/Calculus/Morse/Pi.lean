@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.FDeriv.DiagonalQuadratic
-public import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Pi.Basic
 public import TauCeti.Analysis.Calculus.Morse.Index
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import TauCeti.Analysis.Calculus.SecondDerivative
 
 /-!
 # Nondegenerate critical points of separated sums of functions of one variable

@@ -11,6 +11,7 @@ public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Coherence
 public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Map
 public import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.FiberBundle.Pullback.Atlas
+public import TauCeti.Geometry.Manifold.FiberBundle.Pullback.Basic
 
 /-!
 # Pullbacks of smooth principal-bundle isomorphisms

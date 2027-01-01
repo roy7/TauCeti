@@ -6,10 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Immersion
+import TauCeti.AlgebraicGeometry.Morphisms.Immersion
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import TauCeti.CategoryTheory.Thin
+import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Projective immersions from section ratios

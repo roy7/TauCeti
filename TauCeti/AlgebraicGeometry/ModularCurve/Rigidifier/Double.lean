@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Projections
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Projections
 import TauCeti.CategoryTheory.Yoneda
+public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The scheme of two rigidifications

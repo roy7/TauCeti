@@ -7,11 +7,13 @@ module
 
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.GradedAlgebra.AlgHom
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import TauCeti.RingTheory.Ideal.AssociatedGraded
 public import TauCeti.RingTheory.Regular.RegularSequence
 
 import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Grading
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 
 /-!
 # The associated graded ring of a weakly regular sequence

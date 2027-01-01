@@ -5,19 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.F4.WeightLattice
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.F4.WeightLattice
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.SimplyConnected
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.QuotientSpecialIsogeny
-public import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.Basic
+import TauCeti.Algebra.Lie.F4.ShortRoot.Quotient.Pinning.Basic
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Special
-public import TauCeti.LinearAlgebra.RootSystem.RootLength
+import TauCeti.LinearAlgebra.RootSystem.RootLength
 public import TauCeti.LinearAlgebra.RootSystem.SpecialNodePermutations
 import Mathlib.Algebra.Algebra.ZMod
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Endomorphism.Restriction
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Comparison
 import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.CharacterMap
 import TauCeti.Algebra.Lie.F4.ShortRoot.Realization
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The exceptional isogeny of the Chevalley group of type `F₄` in characteristic two

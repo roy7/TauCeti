@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Evaluation
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Restriction
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Strong
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.Geometry.Manifold.Instances.Sphere

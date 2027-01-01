@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.Compact.Character.Projection
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.Compact.Character.Projection
 public import TauCeti.RepresentationTheory.Continuous.Representative
 public import Mathlib.RingTheory.SimpleModule.Isotypic
 import TauCeti.RepresentationTheory.Compact.Semisimple
 import TauCeti.RepresentationTheory.Irreducible
+public import TauCeti.RepresentationTheory.Compact.Integrated
+import TauCeti.RepresentationTheory.Continuous.Schur
+import TauCeti.RepresentationTheory.Continuous.Intertwining
+import TauCeti.RepresentationTheory.Continuous.Transport
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Isotypic projections for compact-group representations

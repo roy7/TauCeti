@@ -11,6 +11,9 @@ public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.TypeDA
 public import TauCeti.Topology.Covering.BalancedProduct.Biset
 import TauCeti.Algebra.BigOperators.Fin
 import TauCeti.Algebra.Group.Action.Pow
+import TauCeti.Algebra.BigOperators.Group.List
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gradings of box tensor products with type `DA` bimodules

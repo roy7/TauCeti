@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.MvPolynomial.JetInterpolation
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Algebra.MvPolynomial.Funext
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The universal first-jet matrix and its maximal minors

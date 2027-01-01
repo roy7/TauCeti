@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.RootRelations.LongGauss
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.RootRelations.LongGauss
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Long-root Gauss factorization in the G₂ carrier over 𝔽₃

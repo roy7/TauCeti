@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal
-public import TauCeti.Geometry.Contact.Levi
-public import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
-public import TauCeti.Geometry.Manifold.VectorBundle.ConstantRank
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Contact.Levi
+import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
+import TauCeti.Geometry.Manifold.VectorBundle.ConstantRank
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Quotient
-public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Subbundle
-public import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Subbundle
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+public import TauCeti.Geometry.Manifold.Distribution.VectorBundle
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # The conformal symplectic normal bundle of an isotropic immersion

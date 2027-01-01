@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.Frobenius.Basic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Power
 import TauCeti.AlgebraicGeometry.IdealSheaf.Reduced
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.RingTheory.WittVector.Defs
 
 /-!
 # Frobenius-inverted Witt vectors do not see nilpotents

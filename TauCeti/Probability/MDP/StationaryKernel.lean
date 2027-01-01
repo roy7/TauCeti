@@ -8,6 +8,8 @@ module
 public import TauCeti.Probability.MDP.Bellman
 public import TauCeti.Probability.MDP.PolicyGradient.Value
 public import TauCeti.Probability.Kernel.Matrix.Transition
+import TauCeti.MeasureTheory.Integral.BoundedFn
+public import TauCeti.Probability.Kernel.PMF
 
 /-!
 # The state kernel of a stationary policy and the matrix form of its value

@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Regular
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Invariants
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Element.Regular
+import TauCeti.RepresentationTheory.SymmetricAlgebra.Weyl.Invariants
+public import TauCeti.GroupTheory.Coxeter.Bipartite
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Invariant degrees and the eigenvalues of the bipartite Coxeter element

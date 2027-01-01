@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Chain
+import TauCeti.Combinatorics.CombinatorialMap.SuccessorClosure.Chain
 public import TauCeti.Examples.Combinatorics.CombinatorialMap.SuccessorClosure.Successor
+public import TauCeti.Combinatorics.CombinatorialMap.LabelledTree
 
 /-!
 # Examples of distances read from the chains of successors

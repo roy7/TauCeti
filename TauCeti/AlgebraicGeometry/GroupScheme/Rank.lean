@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
-public import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
-public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import TauCeti.AlgebraicGeometry.GroupScheme.Kernel.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # The rank of a homomorphism of group schemes

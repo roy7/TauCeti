@@ -19,6 +19,9 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mellin–Barnes integrals for the Gauss hypergeometric function

@@ -5,10 +5,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.FieldExtension.TensorSquare
+import TauCeti.AlgebraicGeometry.Limits.FieldExtension.TensorSquare
 public import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 public import TauCeti.CategoryTheory.Category.Basic
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.DescentDatum
+public import TauCeti.FieldTheory.IntermediateField.FilteredColimit
+import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
+import Mathlib.AlgebraicGeometry.QuasiAffine
+public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Finite-stage invariance for descent actions

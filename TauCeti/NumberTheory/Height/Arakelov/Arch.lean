@@ -23,6 +23,8 @@ import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.NumberTheory.Height.Arakelov.Extension
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The archimedean part of the Euclidean height

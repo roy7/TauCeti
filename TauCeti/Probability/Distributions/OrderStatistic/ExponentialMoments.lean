@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Probability.Distributions.Exponential
 public import TauCeti.Probability.Distributions.Logistic.Basic
-public import TauCeti.Probability.Distributions.OrderStatistic.Basic
-public import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Distributions.OrderStatistic.Basic
+import TauCeti.Probability.Moments.IntegrableExpMul
 import TauCeti.Probability.Distributions.Beta.Basic
 import TauCeti.Probability.Distributions.Exponential.Quantile
+public import TauCeti.Data.Fin.Tuple.OrderStatistic
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # Exponential moments of iid order statistics

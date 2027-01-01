@@ -10,6 +10,9 @@ import TauCeti.GroupTheory.FreeGroup.Commuting
 import TauCeti.GroupTheory.FreeGroup.Vaught
 import TauCeti.GroupTheory.GroupAlgGeom.Irreducible.FreeGroup
 import TauCeti.GroupTheory.GroupAlgGeom.SingleEquation
+import TauCeti.GroupTheory.FreeGroup.CSA
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Discrimination does not give lifts: the commutator equation

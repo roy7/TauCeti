@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.House
-public import TauCeti.NumberTheory.NumberField.Units.Basic
-public import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.Units.Basic
+import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+public import Mathlib.NumberTheory.NumberField.Units.Regulator
+import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # The house of a unit and exponent bounds

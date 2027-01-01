@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.Analysis.InnerProductSpace.Spectrum
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Constructions
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.OneAddSq
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Shift
 
 /-!
 # Self-adjoint operators with compact resolvent

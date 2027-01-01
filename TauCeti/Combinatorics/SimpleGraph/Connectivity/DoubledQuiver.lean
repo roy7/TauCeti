@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Bidirected
-public import TauCeti.Combinatorics.Network.Isomorphism.Connectivity
-public import TauCeti.Combinatorics.Network.Isomorphism.Walk
+import TauCeti.Combinatorics.Graph.Connectivity.Bidirected
+import TauCeti.Combinatorics.Network.Isomorphism.Connectivity
+import TauCeti.Combinatorics.Network.Isomorphism.Walk
 public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Flow
 public import TauCeti.Combinatorics.SimpleGraph.Walk.MinimumWeight
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Connected
 import Mathlib.Algebra.Group.PUnit
+public import TauCeti.Combinatorics.Network.Isomorphism.Basic
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.Vertex.Connectivity
+public import TauCeti.Combinatorics.Network.Connectivity.Basic
+import TauCeti.Combinatorics.Graph.Delete
+public import TauCeti.Combinatorics.SimpleGraph.Connectivity.ArrowWalk
+import TauCeti.Combinatorics.Quiver.Prefunctor
 
 /-!
 # The bidirected network of a simple graph as its capacitated doubled quiver

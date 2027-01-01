@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Basic
-public import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.PTypical
+import TauCeti.RingTheory.WittVector.Ramified.GaussNorm.PTypical
 public import TauCeti.RingTheory.WittVector.IntervalRing.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Reciprocal radii on integral Witt vectors

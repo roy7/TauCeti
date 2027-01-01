@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.DualNumber
 public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
-public import TauCeti.AlgebraicGeometry.Blowup.Section.Basic
+import TauCeti.AlgebraicGeometry.Blowup.Section.Basic
+public import TauCeti.AlgebraicGeometry.Blowup.Pullback
 
 /-!
 # Base change of the blowup of affine space along its zero section

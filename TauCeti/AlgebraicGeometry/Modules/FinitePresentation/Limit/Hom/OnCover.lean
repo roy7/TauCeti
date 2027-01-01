@@ -5,9 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Hom.Basic
-public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Hom.Basic
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Limit.Hom.AffinePresheaf
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.BaseChange
 import TauCeti.CategoryTheory.Filtered.Basic
@@ -17,6 +17,9 @@ import TauCeti.CategoryTheory.Sites.Over.Basic
 import Mathlib.AlgebraicGeometry.Cover.Open
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 import Mathlib.CategoryTheory.Sites.IsSheafFor
+public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Basic
+import Mathlib.AlgebraicGeometry.QuasiAffine
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Morphisms of quasi-coherent modules on inverse limits over quasi-compact bases

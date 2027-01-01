@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
-public import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 public import TauCeti.AlgebraicGeometry.TangentSpace.Map
 
 /-!

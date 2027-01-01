@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Monoidal
 public import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
-public import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # Extension of scalars of graded modules

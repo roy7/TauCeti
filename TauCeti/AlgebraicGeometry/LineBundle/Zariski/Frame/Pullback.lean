@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Zariski.Frame.Torsor
 public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Pullback
+public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pullback of local frames

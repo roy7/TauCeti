@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
+import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
 import TauCeti.NumberTheory.QuadraticForm.Global.NormForm
 import TauCeti.NumberTheory.NumberField.CMField.Basic
@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.LocalNorm
 import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.CM
 import TauCeti.RingTheory.Norm.Quadratic
 import TauCeti.NumberTheory.QuadraticForm.Global.QuinaryIsotropy
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # The Hasse principle for representing `1` by a hermitian form over a CM field

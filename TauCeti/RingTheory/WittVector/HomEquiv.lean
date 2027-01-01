@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.WittVector.MapEquiv
-public import TauCeti.RingTheory.WittVector.PadicConstants
+import TauCeti.RingTheory.WittVector.PadicConstants
 import TauCeti.Algebra.Algebra.Hom.ZMod
 import TauCeti.Algebra.CharP.RingHom
 import TauCeti.RingTheory.WittVector.AdicLift
+public import Mathlib.RingTheory.WittVector.Teichmuller
+public import Mathlib.RingTheory.WittVector.Frobenius
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.Finite.Basic
 
 /-!
 # Homomorphisms between rings of Witt vectors

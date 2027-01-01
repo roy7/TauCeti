@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent.CurvatureComparison
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DBarBound
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.EnergyBound
+import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent.CurvatureComparison
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DBarBound
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.EnergyBound
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine.Trivial
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
@@ -15,6 +15,20 @@ import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
 import TauCeti.Geometry.Manifold.VectorBundle.Trivial
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
+public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.CutoffCurrent
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DefectBound
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Bounds
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.Pairing
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The curvature comparison for solutions of the large-parameter equations

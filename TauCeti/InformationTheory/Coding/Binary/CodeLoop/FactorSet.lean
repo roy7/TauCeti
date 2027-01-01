@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Binary.Basic
-public import TauCeti.InformationTheory.Coding.EuclideanDual
+import TauCeti.InformationTheory.Coding.EuclideanDual
 public import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.Algebra.Module.ZMod
 import TauCeti.LinearAlgebra.QuadraticForm.CubicDiagonal

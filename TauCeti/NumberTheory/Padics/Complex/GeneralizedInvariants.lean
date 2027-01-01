@@ -18,6 +18,12 @@ import TauCeti.NumberTheory.Padics.Complex.FrobeniusResidue
 import TauCeti.NumberTheory.Padics.Complex.PreTilt.Basic
 import TauCeti.RepresentationTheory.Invariants
 import TauCeti.RingTheory.WittVector.ArtinSchreier.Basic
+public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+import TauCeti.RingTheory.Perfectoid.Padic
+public import TauCeti.Topology.MetricSpace.IsometricSMul
+import TauCeti.RingTheory.Perfectoid.Untilt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Generalized invariants of the p-adic complex numbers

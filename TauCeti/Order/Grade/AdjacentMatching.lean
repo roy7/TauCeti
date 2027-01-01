@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Grade
+import TauCeti.Order.Grade
 public import Mathlib.LinearAlgebra.Finsupp.Defs
 public import Mathlib.LinearAlgebra.InvariantBasisNumber
 
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
 import TauCeti.Combinatorics.Hall.SupportMatching
+public import Mathlib.Order.Grade
 
 /-!
 # Adjacent grade matchings

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.ClosedImmersion
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
 import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 
 /-!
 # Maximality of the diagonal torus in the general linear group

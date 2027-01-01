@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Orthogonal.TypeD.Serre.Equiv
-public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Serre.Comparison
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Serre.Comparison
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.RootGenerators
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Serre.Relations
+public import TauCeti.RepresentationTheory.Spin.Polarization.TypeD.Basic
+import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.SimplyLaced
+import TauCeti.Algebra.Lie.Subalgebra.LieSpan
 
 /-!
 # The type-D Serre presentation of the quadratic Clifford Lie algebra

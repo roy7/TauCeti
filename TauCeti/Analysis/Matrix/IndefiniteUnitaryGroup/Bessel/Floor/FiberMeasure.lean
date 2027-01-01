@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Disintegration
-public import TauCeti.MeasureTheory.Measure.HermitianPlace.FiberMeasure
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Disintegration
+import TauCeti.MeasureTheory.Measure.HermitianPlace.FiberMeasure
 import Mathlib.Analysis.Matrix.Hermitian
 import TauCeti.MeasureTheory.Constructions.Pi
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Volume
+public import TauCeti.MeasureTheory.Measure.FiberMeasure
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.Floor.Quadric
+public import TauCeti.MeasureTheory.Measure.HermitianPlace.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Floor quadric measures below fiber measures

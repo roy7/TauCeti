@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Measure.Decomposition.Lebesgue
 public import TauCeti.Statistics.Experiments.Density
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.Lebesgue.DiagonalSlices
+import TauCeti.MeasureTheory.Measure.WithDensity
 
 /-!
 # Location laws and likelihoods

@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.Basic
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
-public import TauCeti.NumberTheory.LocalField.NormalizedValuation
+import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
+import TauCeti.NumberTheory.LocalField.NormalizedValuation
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import TauCeti.NumberTheory.LocalField.Uniformizer
 import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The valuation shells of the units of a nonarchimedean local field

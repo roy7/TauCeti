@@ -9,6 +9,8 @@ public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Immer
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.Manifold.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Vanishing
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Immersions into the manifold of points of a smooth scheme

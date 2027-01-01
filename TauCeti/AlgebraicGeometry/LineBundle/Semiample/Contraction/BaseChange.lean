@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Contraction.Flat
+import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Contraction.Flat
 import TauCeti.AlgebraicGeometry.Morphisms.Contraction.BaseChange.Fiber
+public import TauCeti.AlgebraicGeometry.LineBundle.Semiample.Contraction
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Fiber.Relative
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Base change of the contraction of an invertible sheaf

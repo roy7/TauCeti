@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
+import TauCeti.Algebra.AlgebraicGroup.BaseChange.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Action
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
-public import TauCeti.Algebra.Bialgebra.BaseChange
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.Algebra.Bialgebra.BaseChange
+import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+public import Mathlib.GroupTheory.SemidirectProduct
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Algebraic conjugation in a semidirect product after base change

@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.RingHom.PurelyInseparable
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.OverBase
-public import TauCeti.AlgebraicGeometry.Sites.Etale.Galois.Functoriality
+import TauCeti.AlgebraicGeometry.Sites.Etale.Galois.Functoriality
 import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.Cohomology
 import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance.PurelyInseparable
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Galois.Cohomology
 
 /-!
 # Étale cohomology over the separable and over the algebraic closure

@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Perfect
+import TauCeti.Geometry.Manifold.Morse.Perfect
 import Mathlib.Algebra.Field.ULift
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.AlgebraicTopology.Singular.Coefficients.PrimeField
 import TauCeti.Geometry.Manifold.Morse.CWModel
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Integral homology from a Morse function with even indices

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.ConstrainedPositivity
+import TauCeti.LinearAlgebra.BilinearForm.ConstrainedPositivity
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples of constrained positivity

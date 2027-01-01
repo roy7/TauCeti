@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.W1p.Restriction
-public import TauCeti.Analysis.Sobolev.W1p.Zero
+import TauCeti.Analysis.Sobolev.W1p.Zero
 import Mathlib.MeasureTheory.Group.LIntegral
 import Mathlib.MeasureTheory.Measure.Prod
 import TauCeti.Analysis.InnerProductSpace.HalfSpace
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Sobolev.Poincare.TransverseBoundary
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Measure.Haar.Slab
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousLinearMap
 
 /-!
 # The Poincaré inequality near a hyperplane

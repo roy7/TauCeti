@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Neg
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Even
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Even
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
 
 /-!
 # The Spin groups of a quadratic form and of its negative as topological groups

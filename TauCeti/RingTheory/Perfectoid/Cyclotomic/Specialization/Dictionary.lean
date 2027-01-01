@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Perfectoid.BDeRham.Valuation
-public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Basic
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Basic
 public import TauCeti.RingTheory.Perfectoid.Cyclotomic.RootSystem
 public import TauCeti.RingTheory.Perfectoid.PreTilt.Residue
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The specialization dictionary of `A_inf`

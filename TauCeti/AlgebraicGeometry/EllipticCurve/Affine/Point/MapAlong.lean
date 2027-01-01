@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 public import TauCeti.Algebra.Module.Torsion.Basic
-public import TauCeti.Algebra.Module.Torsion.Map
+import TauCeti.Algebra.Module.Torsion.Map
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic
 
 /-!

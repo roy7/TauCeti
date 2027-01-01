@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Counting.Scattered.Concentration
-public import TauCeti.ModelTheory.RelationalConfiguration.Separation
-public import TauCeti.ModelTheory.Counting.Classes
+import TauCeti.ModelTheory.RelationalConfiguration.Separation
+import TauCeti.ModelTheory.Counting.Classes
 import TauCeti.ModelTheory.RelationalConfiguration.Saturation
+public import TauCeti.ModelTheory.RelationalConfiguration.ModelsOf
+import TauCeti.Data.Setoid.Countable
+import TauCeti.MeasureTheory.Constructions.Polish.Analytic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Analytic splits of concentrated classes

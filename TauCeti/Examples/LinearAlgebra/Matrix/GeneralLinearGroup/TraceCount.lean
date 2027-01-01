@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Field.ZMod
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.TraceCount
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.TraceCount
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Invertible matrices of trace zero over `𝔽₂` and `𝔽₃`

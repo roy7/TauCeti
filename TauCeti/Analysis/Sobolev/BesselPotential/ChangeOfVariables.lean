@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.ChangeOfVariables
+import TauCeti.Analysis.Distribution.TemperedDistribution.ChangeOfVariables
 public import TauCeti.Analysis.Distribution.TemperedDistribution.LinearEquiv
-public import TauCeti.Analysis.Sobolev.BesselPotential.Basic
-public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+import TauCeti.Analysis.Sobolev.BesselPotential.Basic
+import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
-public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
+import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
@@ -19,6 +19,8 @@ import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
 import TauCeti.Analysis.Sobolev.BesselPotential.OrderInterpolation
 import TauCeti.Analysis.Sobolev.BesselPotential.SmoothMultiplier
 import TauCeti.MeasureTheory.Function.Lp.CastMeasure
+import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.MeasureTheory.Measure.Restrict
 
 /-!
 # Changes of variables in Bessel-potential spaces

@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.Coinvariants
 public import TauCeti.LinearAlgebra.RootSystem.DualAction
 import TauCeti.LinearAlgebra.RootSystem.RootSpan
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!
 # The action on the algebraic fundamental group of a root datum

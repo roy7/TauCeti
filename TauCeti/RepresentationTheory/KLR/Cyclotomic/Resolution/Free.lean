@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Polynomial
 public import TauCeti.RepresentationTheory.KLR.Concatenation.Basis
+import TauCeti.RepresentationTheory.KLR.OneStrand
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The cyclotomic resolution terms are free over polynomial scalars

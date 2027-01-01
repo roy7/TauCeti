@@ -8,9 +8,10 @@ module
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 public import Mathlib.Probability.Martingale.OptionalSampling
 public import Mathlib.Probability.Martingale.OptionalStopping
-public import TauCeti.Probability.Martingale.OnCover.Stopping
+import TauCeti.Probability.Martingale.OnCover.Stopping
 public import TauCeti.Probability.Process.TwoSidedStopping
 import TauCeti.Probability.Martingale.Basic
+public import TauCeti.Probability.Martingale.OnCover
 
 /-!
 # Norm bounds for bounded optional sampling

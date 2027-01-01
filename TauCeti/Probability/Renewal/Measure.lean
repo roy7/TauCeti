@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Sub
-public import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
 public import TauCeti.Probability.Renewal.Count
-public import TauCeti.Probability.Renewal.Moments
+import TauCeti.Probability.Renewal.Moments
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.Probability.Independence.InfinitePi
 

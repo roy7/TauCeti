@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.Lebesgue.Cumulative
-public import TauCeti.MeasureTheory.Integral.Lebesgue.CumulativeRepair
-public import TauCeti.MeasureTheory.Measure.NNReal
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.MeasureTheory.Integral.Lebesgue.Cumulative
+import TauCeti.MeasureTheory.Integral.Lebesgue.CumulativeRepair
+import TauCeti.MeasureTheory.Measure.NNReal
+import TauCeti.Probability.Process.Predictable.Basic
 public import TauCeti.Probability.Process.TimeMeasure
 public import Mathlib.Probability.Process.Stopping
 import TauCeti.MeasureTheory.Function.Lp.Norm
@@ -16,6 +16,7 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.SquaredNorm
 import TauCeti.MeasureTheory.Integral.Bochner.UniformInMeasure
 import TauCeti.Probability.Process.StochasticInterval
 import TauCeti.Probability.Process.Stopping
+public import Mathlib.Probability.Process.Predictable
 
 /-!
 # Predictable accumulated energy and finite-energy cutoffs

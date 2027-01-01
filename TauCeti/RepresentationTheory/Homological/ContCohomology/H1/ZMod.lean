@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
 public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
 public import TauCeti.Topology.Algebra.ContinuousZModDual
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The `ZMod n`-module structure on `H¹` and its continuous-dual interpretation

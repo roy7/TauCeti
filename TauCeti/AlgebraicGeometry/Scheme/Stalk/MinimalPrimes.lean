@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Topology.Sober
 public import Mathlib.AlgebraicGeometry.Noetherian
-public import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
+import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 public import TauCeti.RingTheory.SerreCondition.Basic
 
 import TauCeti.Topology.Sober
+public import Mathlib.AlgebraicGeometry.Stalk
+public import Mathlib.AlgebraicGeometry.Properties
 
 /-!
 # Minimal primes of a local ring of a scheme

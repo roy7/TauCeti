@@ -7,13 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Analysis.Complex.UnitDisc.AdjointBoundary
-public import TauCeti.Analysis.Complex.UnitDisc.RiemannHilbert
+import TauCeti.Analysis.Complex.UnitDisc.RiemannHilbert
 import Mathlib.Analysis.Complex.CauchyIntegral
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Complex.PowerSeries.FourierCoeff
 import TauCeti.Analysis.Complex.Wirtinger.Green
 import TauCeti.Analysis.Complex.Wirtinger.Holomorphic
 import TauCeti.LinearAlgebra.ExtendByZero
+public import TauCeti.Analysis.Complex.Wirtinger.Basic
+public import Mathlib.Analysis.Fourier.AddCircle
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
 
 /-!
 # The cokernel of the Cauchy–Riemann operator on the disc with a rotating-line boundary condition

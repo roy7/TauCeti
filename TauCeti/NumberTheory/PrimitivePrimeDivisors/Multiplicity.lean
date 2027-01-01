@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.PrimitivePrimeDivisors.Cyclotomic
+import TauCeti.NumberTheory.PrimitivePrimeDivisors.Cyclotomic
+public import TauCeti.RingTheory.Polynomial.Cyclotomic.Homogeneous
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Exact multiplicities of homogeneous cyclotomic values

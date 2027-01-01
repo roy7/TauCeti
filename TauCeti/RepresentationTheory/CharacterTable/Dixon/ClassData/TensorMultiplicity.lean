@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
-public import TauCeti.RepresentationTheory.CharacterTable.Values
+import TauCeti.RepresentationTheory.CharacterTable.Values
 import TauCeti.RepresentationTheory.FDRep.TensorMultiplicity
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Tensor product multiplicities from class data

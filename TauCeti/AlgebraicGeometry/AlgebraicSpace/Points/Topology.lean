@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.AlgebraicSpace.Points.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 public import Mathlib.Topology.Category.TopCat.ULift
 public import Mathlib.Topology.Maps.OpenQuotient
+import TauCeti.CategoryTheory.MorphismProperty.Representable.Basic
 
 /-!
 # The topological space of an algebraic space

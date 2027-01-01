@@ -5,9 +5,14 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Positive
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Over
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Positive
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Reductive.Over
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.UpperTriangular.Borel
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Space
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Over
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Base
+public import TauCeti.Algebra.AlgebraicGroup.Pinning.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The standard pinning of the general linear group

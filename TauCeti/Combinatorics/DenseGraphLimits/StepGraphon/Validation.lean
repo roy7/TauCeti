@@ -5,9 +5,11 @@ Authors: √2
 -/
 module
 
-public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Regularity
+import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Regularity
 import TauCeti.Combinatorics.DenseGraphLimits.Graphon.OfMatrix
 public import Mathlib.Probability.Distributions.Bernoulli
+public import TauCeti.Combinatorics.DenseGraphLimits.StepGraphon.Energy
+public import TauCeti.Combinatorics.DenseGraphLimits.Kernel.CutNorm
 
 /-!
 # Block averaging with a nonempty null cell

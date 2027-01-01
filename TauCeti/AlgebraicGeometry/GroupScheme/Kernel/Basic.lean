@@ -12,7 +12,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 public import TauCeti.AlgebraicGeometry.GroupScheme.BaseChange
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Kernel
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Kernel
 import TauCeti.AlgebraicGeometry.GroupScheme.Separated
 
 /-!

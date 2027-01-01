@@ -7,7 +7,12 @@ module
 
 public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Basic
 public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.Lift
-public import TauCeti.Topology.Algebra.Group.Transfer
+import TauCeti.Topology.Algebra.Group.Transfer
+import TauCeti.GroupTheory.Transfer.Basic
+import TauCeti.Topology.Algebra.Group.Basic
+public import Mathlib.GroupTheory.Transfer
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The continuous transfer between topological abelianizations

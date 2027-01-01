@@ -10,6 +10,8 @@ public import TauCeti.NumberTheory.LocalField.QuadraticForm.Excess
 import TauCeti.NumberTheory.HilbertSymbol.Archimedean
 import TauCeti.NumberTheory.Padics.PadicVal.Rat
 import TauCeti.NumberTheory.QuadraticForm.Global.ProductFormula
+import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Padic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The oddity formula for diagonal forms over `ℚ`

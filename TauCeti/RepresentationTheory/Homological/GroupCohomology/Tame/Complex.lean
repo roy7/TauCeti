@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearYoneda
+import TauCeti.Algebra.Homology.LinearYoneda
 public import TauCeti.Algebra.Homology.ModuleCat.LengthTwo
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Resolution
-public import TauCeti.RingTheory.Flat.Pi
+import TauCeti.RingTheory.Flat.Pi
 import Mathlib.RingTheory.Finiteness.Prod
+public import Mathlib.RingTheory.Flat.Basic
 
 /-!
 # The tame complex as a cochain complex

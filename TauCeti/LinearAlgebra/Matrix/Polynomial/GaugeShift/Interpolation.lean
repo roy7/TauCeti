@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Polynomial.GaugeShift.Basic
-public import TauCeti.LinearAlgebra.Matrix.Rank.Kernel.Interpolation
+import TauCeti.LinearAlgebra.Matrix.Rank.Kernel.Interpolation
 
-public import TauCeti.LinearAlgebra.Matrix.Polynomial.LeftFactor
+import TauCeti.LinearAlgebra.Matrix.Polynomial.LeftFactor
 import TauCeti.LinearAlgebra.Matrix.Range
 import Mathlib.LinearAlgebra.Matrix.Diagonal
+import TauCeti.LinearAlgebra.Matrix.Rank.Kernel.Row
 
 /-!
 # Interpolation for the inverse right-factor gauge shift

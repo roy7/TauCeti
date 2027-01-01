@@ -10,6 +10,8 @@ public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Topology.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Coordinates of vector-bundle sections along maps

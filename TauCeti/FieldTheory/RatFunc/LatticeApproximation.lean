@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.Laurent.RatFunc
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 public import TauCeti.FieldTheory.RatFunc.Specialization
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.Basic
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.FieldTheory.RatFunc.Laurent.Regular
+import TauCeti.Algebra.Polynomial.Laurent.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Laurent approximation in rational-function lattices

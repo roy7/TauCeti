@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.GlobalSolution
-public import TauCeti.Analysis.ODE.SmoothParameter
+import TauCeti.Analysis.ODE.SmoothParameter
 import Mathlib.Analysis.ODE.ExistUnique
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Smooth dependence of an ODE solution on its initial condition

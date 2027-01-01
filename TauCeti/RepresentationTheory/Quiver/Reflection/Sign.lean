@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Quiver.Reflection.Coxeter
 import Mathlib.Algebra.Field.ULift
 import TauCeti.RepresentationTheory.Quiver.Reflection.EulerForm
 import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
 
 /-!
 # Signs along admissible reflection words

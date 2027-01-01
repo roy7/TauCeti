@@ -8,7 +8,8 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 public import TauCeti.Algebra.Group.AddChar.Int
 public import TauCeti.CategoryTheory.Monoidal.Grading.Projection
-public import TauCeti.CategoryTheory.Monoidal.Linear
+import TauCeti.CategoryTheory.Monoidal.Linear
+public import Mathlib.CategoryTheory.Monoidal.Linear
 
 /-!
 # Correcting a braiding by a bicharacter of the degrees

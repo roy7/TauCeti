@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Matrix.Coherence
 public import TauCeti.Analysis.Matrix.RestrictedIsometry
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restricted isometry constants from coherence

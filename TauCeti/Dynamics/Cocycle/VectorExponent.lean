@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.VectorExponent
-public import TauCeti.Dynamics.Cocycle.FurstenbergKesten
+import TauCeti.Dynamics.Cocycle.FurstenbergKesten
 public import TauCeti.Dynamics.Cocycle.SlowSubspace
 import TauCeti.Analysis.Asymptotics.ExpGrowth
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.ERealExp
+public import TauCeti.Dynamics.Cocycle.LyapunovExponent
+import TauCeti.Dynamics.Cocycle.Measure
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Vector and maximal exponents of linear cocycles

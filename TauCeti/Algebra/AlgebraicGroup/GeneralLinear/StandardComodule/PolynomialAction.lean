@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation
-public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Polynomial
+import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Polynomial
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Dual
+public import Mathlib.RingTheory.MvPolynomial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The comodule of polynomials over `O(GLₙ)`

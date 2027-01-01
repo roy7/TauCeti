@@ -5,12 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Moment.Transfer
+import TauCeti.Analysis.Normed.Module.GaussianSum.CentralLimit
+import TauCeti.MeasureTheory.Function.LpSeminorm.Moment.Transfer
 public import TauCeti.Probability.IndependentSeries.PartialSum
 public import TauCeti.Probability.Distributions.Rademacher.Basic
-public import TauCeti.Probability.RandomSums.Realization
+import TauCeti.Probability.RandomSums.Realization
 import TauCeti.Probability.Distributions.Rademacher.Realization
+public import TauCeti.Probability.RandomSums.MomentBound.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment convergence of sign and Gaussian series

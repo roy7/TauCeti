@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.NonDynkin
+import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.NonDynkin
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.ADE.Basic
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Koszul.NonDynkin
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Koszul.NonDynkin
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.CartanMap
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.NonDynkin
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.InfiniteDimensional
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Resolution
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Koszulity of the affine `E₈` example

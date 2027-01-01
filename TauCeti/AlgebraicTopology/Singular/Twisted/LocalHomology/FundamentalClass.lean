@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Pairing
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Pairing
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.CoefficientExtension
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.Section
 import TauCeti.Algebra.Category.ModuleCat.SpanSingleton

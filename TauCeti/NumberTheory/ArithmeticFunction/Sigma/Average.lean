@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.Order.Floor.Semifield
 public import Mathlib.NumberTheory.ArithmeticFunction.Misc
-public import TauCeti.NumberTheory.Harmonic.Remainder
+import TauCeti.NumberTheory.Harmonic.Remainder
 public import TauCeti.Order.Northcott.Basic
 import Mathlib.Order.Interval.Finset.SuccPred
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.NumberTheory.ArithmeticFunction.Misc
 import TauCeti.NumberTheory.Harmonic.FloorSum
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 
 /-!
 # The average order of the divisor function

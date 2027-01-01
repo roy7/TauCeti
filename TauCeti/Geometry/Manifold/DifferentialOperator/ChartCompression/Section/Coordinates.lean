@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Coordinates
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Coordinates
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
@@ -15,6 +15,8 @@ import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalFrameCoeff
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+public import TauCeti.Algebra.BigOperators.Fin
 
 /-!
 # Differential operators between vector bundles in local coordinates

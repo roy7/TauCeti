@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Splitting
+import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Splitting
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.TopColumn
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import Mathlib.Algebra.Homology.HomologySequence
@@ -13,6 +13,8 @@ import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import TauCeti.Algebra.Category.ModuleCat.Range
 import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.TopIndex
 import TauCeti.Algebra.Homology.Subobject
+public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence
+public import TauCeti.Algebra.Homology.DG.Twisted.SpectralSequence.Splitting
 
 /-!
 # The top column of the index spectral sequence of a row-finite twisted complex

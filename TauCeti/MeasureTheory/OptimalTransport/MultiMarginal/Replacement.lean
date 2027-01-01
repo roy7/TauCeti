@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Gluing
+import TauCeti.MeasureTheory.OptimalTransport.Gluing
 public import TauCeti.MeasureTheory.OptimalTransport.MultiMarginal.Basic
 
 /-!

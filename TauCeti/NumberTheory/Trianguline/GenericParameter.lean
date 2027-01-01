@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.Padics.NormUnitPartCharacter
 public import TauCeti.RingTheory.AlgebraicCharacter
 import TauCeti.NumberTheory.Padics.AlgebraicCharacter
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Generic and regular parameters of trianguline representations

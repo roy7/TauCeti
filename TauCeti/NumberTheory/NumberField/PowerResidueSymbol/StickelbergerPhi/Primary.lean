@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Unit
+import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Unit
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.EisensteinPrimary
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
+public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.StickelbergerPhi.Relation
 
 /-!
 # Stickelberger's relation for primary cyclotomic integers

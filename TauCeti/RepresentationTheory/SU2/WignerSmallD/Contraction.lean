@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Bessel
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Jacobi
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
@@ -15,6 +15,8 @@ import TauCeti.Analysis.SpecialFunctions.Bessel.J.Basic
 import TauCeti.Analysis.SpecialFunctions.Choose
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Limits
 import TauCeti.Analysis.SpecificLimits.Basic
+public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Basic
+public import TauCeti.RingTheory.Polynomial.Jacobi.Basic
 
 /-!
 # Contraction of Wigner's small `d`-functions to Bessel functions

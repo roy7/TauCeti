@@ -13,6 +13,10 @@ public import TauCeti.CategoryTheory.Preadditive.Pi
 public import TauCeti.FieldTheory.FunctionField.Zeta.TorsionMass
 import TauCeti.Algebra.Algebra.Subalgebra.Matrix
 import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.Place.Zeros
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coherent sheaves on the curve of a function field, by stalks

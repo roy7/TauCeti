@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Groupoid.Action.Codiscrete
 public import TauCeti.Geometry.Manifold.Groupoid.Action
 import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Smooth actions of the pair groupoid are smooth trivialisations

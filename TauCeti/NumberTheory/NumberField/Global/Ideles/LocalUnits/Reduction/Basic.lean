@@ -7,13 +7,16 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalUnits.Basic
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Residue.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal
 public import TauCeti.RingTheory.Ideal.PrincipalUnitGroup
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CompletedIdeal.Units
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Divisibility
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
 import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Topology.Algebra.ValuationSubring
+import TauCeti.Topology.Algebra.Algebra.Subalgebra
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Reduction of local units above a rational integer

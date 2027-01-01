@@ -10,8 +10,11 @@ public import Mathlib.CategoryTheory.Bicategory.LocallyDiscrete
 public import Mathlib.CategoryTheory.Bicategory.Modification.Pseudo
 public import Mathlib.CategoryTheory.Sites.Over
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
-public import TauCeti.CategoryTheory.Sites.Whiskering
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Sites.Whiskering
+public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Abelian bandings of gerbes and band-preserving transformations

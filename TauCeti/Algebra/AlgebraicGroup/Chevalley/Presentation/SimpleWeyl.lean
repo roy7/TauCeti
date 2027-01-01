@@ -9,6 +9,9 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Negative
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Positive
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Positive.Parabolic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Weyl
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Presentation.Subsystem
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.Group.Subgroup.Pointwise
 
 /-!
 # Simple Weyl elements of Steinberg's presented group

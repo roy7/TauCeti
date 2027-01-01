@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Linear.OddPart
 public import TauCeti.CategoryTheory.Monoidal.DoubleTwist
-public import TauCeti.CategoryTheory.Monoidal.Linear
+import TauCeti.CategoryTheory.Monoidal.Linear
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.CategoryTheory.Monoidal.Category

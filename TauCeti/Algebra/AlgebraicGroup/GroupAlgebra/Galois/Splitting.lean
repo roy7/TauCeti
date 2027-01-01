@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Hopf
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
+public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.BaseChange
 
 /-!
 # Splitting the descended group algebra

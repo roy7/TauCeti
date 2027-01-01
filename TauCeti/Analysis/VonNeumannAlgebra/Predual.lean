@@ -7,7 +7,9 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import Mathlib.Analysis.VonNeumannAlgebra.Basic
-public import TauCeti.Analysis.Normed.Module.Predual.ContinuousMap
+import TauCeti.Analysis.Normed.Module.Predual.ContinuousMap
+public import Mathlib.Topology.ExtremallyDisconnected
+public import TauCeti.Analysis.Normed.Module.Predual.Basic
 
 /-!
 # Preduals of W⋆-algebras

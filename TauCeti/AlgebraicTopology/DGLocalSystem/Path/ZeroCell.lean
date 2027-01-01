@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BasepointChange
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Skeleton
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ZeroSkeleton
-public import TauCeti.Topology.CWComplex.Classical.Zero
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.ZeroSkeleton
+import TauCeti.Topology.CWComplex.Classical.Zero
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
 
 /-!
 # The chains on the based path space over the zero-skeleton

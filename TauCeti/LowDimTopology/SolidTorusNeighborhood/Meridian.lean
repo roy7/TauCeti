@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
+import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 public import TauCeti.AlgebraicTopology.Singular.Torus.FirstHomology
 public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Basic
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance

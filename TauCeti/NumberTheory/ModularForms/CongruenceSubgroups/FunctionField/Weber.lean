@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QuadraticPoint
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ArithmeticValue
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.QuadraticPoint
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.ArithmeticValue
 import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Meromorphic
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair.Invariants
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Separation
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.QuadraticPoint
+public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.FunctionField.GeneralLinear
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FunctionField
+public import TauCeti.Algebra.QuadraticAlgebra.PeriodMatrix
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # Regularized products and powers of Fricke functions

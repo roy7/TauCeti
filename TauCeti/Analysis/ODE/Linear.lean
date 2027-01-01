@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import TauCeti.Analysis.InnerProductSpace.Spectrum
-public import TauCeti.Analysis.Semigroups.Group.Flow
-public import TauCeti.Analysis.Semigroups.Group.Generator
+import TauCeti.Analysis.Semigroups.Group.Flow
+import TauCeti.Analysis.Semigroups.Group.Generator
 public import TauCeti.Analysis.Normed.Lp.ProdLp
 public import TauCeti.Dynamics.Flow.Stable
 import Mathlib.Analysis.Calculus.Deriv.MeanValue

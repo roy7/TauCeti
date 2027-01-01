@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Finite
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.NakayamaRim
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.SplittingModule
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Finite
+import TauCeti.RepresentationTheory.Homological.TateCohomology.NakayamaRim
+import TauCeti.RepresentationTheory.Homological.TateCohomology.SplittingModule
 import Mathlib.NumberTheory.Padics.LocalField
 import TauCeti.Algebra.Module.Projective.Semilinear
 import TauCeti.Algebra.MonoidAlgebra.Exactness
@@ -15,6 +15,12 @@ import TauCeti.LinearAlgebra.LinearEquiv.Basic
 import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Basic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Rep.TensorShortExact
+public import Mathlib.GroupTheory.PGroup
 
 /-!
 # The Tate module of a finite layer

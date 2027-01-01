@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Basic
-public import TauCeti.Data.ZMod.ProductGCD
+import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.StageTwo.Basic
+import TauCeti.Data.ZMod.ProductGCD
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Coordinates
+import TauCeti.Data.ZMod.GCD
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Batched stage-2 detection

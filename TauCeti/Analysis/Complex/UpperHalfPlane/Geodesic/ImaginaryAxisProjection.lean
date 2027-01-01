@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
-public import TauCeti.Topology.MetricSpace.HausdorffDistance
+import TauCeti.Topology.MetricSpace.HausdorffDistance
 
 /-!
 # Nearest-point projection onto the imaginary axis

@@ -5,14 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Index.Basic
+import TauCeti.NumberTheory.NumberField.Index.Basic
 public import TauCeti.NumberTheory.NumberField.IntrinsicLabel
 public import TauCeti.NumberTheory.NumberField.Monogenic
-public import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
+import TauCeti.NumberTheory.NumberField.WorkedExamples.GaussianRationals.Basic
 public import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.NumberTheory.NumberField.ClassNumber.SmallDiscriminant
 import TauCeti.NumberTheory.NumberField.Quadratic.InfinitePlace
 import TauCeti.NumberTheory.NumberField.Quadratic.RingOfIntegers
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # Invariants of `ℚ(i)`

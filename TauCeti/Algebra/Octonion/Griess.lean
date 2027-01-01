@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Octonion.FixedVector
-public import TauCeti.Algebra.Octonion.Normalizer
+import TauCeti.Algebra.Octonion.FixedVector
+import TauCeti.Algebra.Octonion.Normalizer
 public import TauCeti.RepresentationTheory.ClassicalGroups.Restriction
-public import TauCeti.RepresentationTheory.Intertwining.DualSum
+import TauCeti.RepresentationTheory.Intertwining.DualSum
+public import TauCeti.Algebra.Octonion.Representation
+import TauCeti.RepresentationTheory.Intertwining.Cancellation
+import TauCeti.RepresentationTheory.Dual
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # Griess's conjugacy theorem for `G₂` with a fixed vector

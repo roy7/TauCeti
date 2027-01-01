@@ -14,6 +14,8 @@ import TauCeti.FieldTheory.Finite.Minpoly.BaseChange
 import TauCeti.FieldTheory.Finite.Minpoly.Orbit
 import TauCeti.RingTheory.Adjoin.Polynomial.Basic
 import TauCeti.RingTheory.TensorProduct.BaseChange.Eval
+import TauCeti.FieldTheory.Minpoly.BaseChange
+import Mathlib.Tactic.Continuity
 
 /-!
 # Base change of a finite field extension along a finite field extension

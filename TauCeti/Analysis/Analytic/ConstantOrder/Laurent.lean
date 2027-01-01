@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Constructions
+import TauCeti.Analysis.Analytic.Constructions
 public import Mathlib.Analysis.Meromorphic.Order
 
 /-!

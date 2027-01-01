@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.Restriction.Basic
+import TauCeti.Algebra.Homology.Embedding.Restriction.Basic
 public import TauCeti.Algebra.Homology.LinearHomComplex.ExactPairing
 public import TauCeti.Algebra.Homology.LinearHomComplex.Regrade
-public import TauCeti.Algebra.Homology.ModuleCat.Single
+import TauCeti.Algebra.Homology.ModuleCat.Single
 public import TauCeti.Algebra.Homology.Monoidal.Tensor.Regrade
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.CategoryTheory.Monoidal.Preadditive
 
 /-!
 # The evaluation of a chain complex of modules and its regrading

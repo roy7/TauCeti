@@ -9,13 +9,14 @@ public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 public import Mathlib.RingTheory.Flat.Basic
-public import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
-public import TauCeti.LinearAlgebra.ExteriorPower.RestrictScalars
+import TauCeti.LinearAlgebra.ExteriorPower.BaseChange
+import TauCeti.LinearAlgebra.ExteriorPower.RestrictScalars
 
 import Mathlib.RingTheory.DedekindDomain.Basic
 import Mathlib.RingTheory.Flat.Stability
 import Mathlib.RingTheory.Flat.TorsionFree
 import TauCeti.Algebra.Module.Torsion.GenericRankOne
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # `ℂ` as an algebra over a number field through a complex embedding

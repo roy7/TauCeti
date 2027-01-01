@@ -6,11 +6,14 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import TauCeti.Topology.Algebra.InfiniteSum.DiscreteConvolution
 import TauCeti.Algebra.MonoidAlgebra.Order
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Data.Finsupp.Order
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import Mathlib.Topology.Algebra.InfiniteSum.DiscreteConvolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Random walks on groups: convolution powers, return probabilities and the spectral radius

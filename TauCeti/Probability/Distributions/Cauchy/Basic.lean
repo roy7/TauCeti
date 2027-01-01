@@ -16,8 +16,12 @@ public import Mathlib.Probability.Distributions.Cauchy
 public import Mathlib.Probability.HasLaw
 public import Mathlib.Probability.Independence.CharacteristicFunction
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Analysis.Fourier.ExpNegAbs
-public import TauCeti.Probability.Distributions.Dirac
+import TauCeti.Analysis.Fourier.ExpNegAbs
+import TauCeti.Probability.Distributions.Dirac
+public import Mathlib.Probability.Moments.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
+import TauCeti.MeasureTheory.Integral.Exp.Decay
+public import Mathlib.Probability.CDF
 
 /-!
 # Elementary theory of the Cauchy law

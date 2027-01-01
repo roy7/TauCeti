@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SierpinskiGasket.CellSeparation
-public import TauCeti.Analysis.SierpinskiGasket.LevelGraph
+import TauCeti.Analysis.SierpinskiGasket.CellSeparation
+import TauCeti.Analysis.SierpinskiGasket.LevelGraph
 public import TauCeti.Analysis.SierpinskiGasket.Network
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 import TauCeti.Analysis.SierpinskiGasket.EdgeDecomposition

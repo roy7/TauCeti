@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Probability.PointProcess.Poisson.Hyperplane
 import TauCeti.Analysis.Convex.SublinearSupport
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The associated zonoid of a stationary hyperplane process

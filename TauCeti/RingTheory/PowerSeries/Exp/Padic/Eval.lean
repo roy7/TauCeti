@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
-public import TauCeti.RingTheory.PowerSeries.Exp.Eval
+import TauCeti.RingTheory.PowerSeries.Exp.Padic.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Eval
 import Mathlib.Analysis.Normed.Algebra.Ultra
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.RingTheory.PowerSeries.Exp
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Evaluation of p-adic exponential polynomials and their Hasse derivatives

@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Manifold
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Manifold
 public import TauCeti.Geometry.Manifold.Morse.CWModel
-public import TauCeti.Geometry.Manifold.Morse.PoincareHopf
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
-public import TauCeti.Geometry.Manifold.VectorField.Chart.Linearization
+import TauCeti.Geometry.Manifold.Morse.PoincareHopf
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
+import TauCeti.Geometry.Manifold.VectorField.Chart.Linearization
 import TauCeti.Geometry.Manifold.Morse.Generic.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+public import TauCeti.Geometry.Manifold.VectorField.Chart.Derivative
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Euler number of the tangent bundle is the Euler characteristic

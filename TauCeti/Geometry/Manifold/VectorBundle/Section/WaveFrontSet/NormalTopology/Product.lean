@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Product
+import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology.Product
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product.Cone
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the product of scalar distributions on a manifold in the normal topology

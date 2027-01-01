@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.FittingIdeal.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.PairingDual
 import TauCeti.LinearAlgebra.Matrix.Compound
 import TauCeti.RingTheory.FittingIdeal.Determinant
+import TauCeti.LinearAlgebra.ExteriorPower.Basis
+import Mathlib.Data.Rat.Floor
+import Mathlib.LinearAlgebra.TensorProduct.Quotient
 
 /-!
 # Fitting ideals and exterior-power cokernels

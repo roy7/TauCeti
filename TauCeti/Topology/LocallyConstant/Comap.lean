@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Topology.LocallyConstant.Fiber
+public import TauCeti.Topology.Sets.Clopens
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Injectivity and surjectivity of pullback on locally constant functions

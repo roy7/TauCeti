@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.BrownianMotion.Basic
-public import TauCeti.Probability.InfinitelyDivisible.Gaussian
-public import TauCeti.Probability.LevyProcesses.Basic
+import TauCeti.Probability.InfinitelyDivisible.Gaussian
+import TauCeti.Probability.LevyProcesses.Basic
 public import TauCeti.Probability.LevyProcesses.Jump.Measure
 public import TauCeti.Probability.LevyProcesses.LargeJumpSum
 public import TauCeti.Probability.LevyProcesses.ShellSum

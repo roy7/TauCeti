@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.ContinuousFunctor
 public import TauCeti.Geometry.Lie.UniversalCover
+public import TauCeti.AlgebraicTopology.UniversalCover.Descent
 
 /-!
 # Lie-map descent through a universal covering

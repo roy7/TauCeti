@@ -10,6 +10,8 @@ import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.Complex.Harmonic.Conjugate
 import TauCeti.Analysis.Convex.SimplyConnected
 import TauCeti.Basic.Complex.OfRealSub
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Nonnegative harmonic functions on the upper half-plane

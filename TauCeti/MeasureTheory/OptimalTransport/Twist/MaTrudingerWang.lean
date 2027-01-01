@@ -12,6 +12,7 @@ import TauCeti.Analysis.Calculus.Deriv.Second
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Analysis.Calculus.Taylor.Integral
 import TauCeti.Analysis.InnerProductSpace.CompleteSquare
+import TauCeti.MeasureTheory.OptimalTransport.Twist.Basic
 
 /-!
 # The Ma–Trudinger–Wang tensor and conditions

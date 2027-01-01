@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Sphere.Orientation
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Sphere.Orientation
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capped.SemiFredholm
+import TauCeti.Analysis.Fredholm.DeterminantLine.Homotopy
+public import TauCeti.Analysis.Fredholm.DeterminantLine.Transport
 
 /-!
 # Orientation transport along the capped comparison family

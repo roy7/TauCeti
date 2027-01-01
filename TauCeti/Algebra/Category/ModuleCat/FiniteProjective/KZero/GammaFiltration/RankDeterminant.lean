@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.GammaFiltration.Picard
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.GammaFiltration.Picard
 public import TauCeti.Algebra.TrivSqZeroExt.Semilinear
 import TauCeti.Topology.LocallyConstant.Algebra
+public import TauCeti.RingTheory.LambdaRing.Gamma.Basic
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Lambda
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Determinant
 
 /-!
 # The rank–determinant quotient of projective `K₀`

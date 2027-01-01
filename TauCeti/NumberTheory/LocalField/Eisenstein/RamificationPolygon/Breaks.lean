@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Rams
-public import TauCeti.NumberTheory.LocalField.Herbrand.Embeddings
-public import TauCeti.NumberTheory.LocalField.Herbrand.TransitionFunction
+import TauCeti.NumberTheory.LocalField.Herbrand.Embeddings
+import TauCeti.NumberTheory.LocalField.Herbrand.TransitionFunction
 import TauCeti.Data.Multiset.Count.LE
 import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.NumberTheory.LocalField.Eisenstein.TotallyRamified
 import TauCeti.RingTheory.Polynomial.Eisenstein.LocalRing
 import TauCeti.RingTheory.Polynomial.Eisenstein.Minpoly
+import TauCeti.NumberTheory.LocalField.Eisenstein.RamificationPolygon.Basic
+public import TauCeti.NumberTheory.LocalField.Herbrand.Means
+public import TauCeti.NumberTheory.LocalField.Herbrand.SwanSlope
 
 /-!
 # Ramification polygon slopes and lower ramification orbits

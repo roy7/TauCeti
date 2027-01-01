@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.ConvexDetection
 import TauCeti.MeasureTheory.Integral.Bochner.RelativelyCompact
+public import Mathlib.MeasureTheory.Function.Holder
 
 /-!
 # Operators on scalar `L¹` represented by essentially bounded densities

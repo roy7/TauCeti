@@ -7,6 +7,10 @@ module
 
 public import TauCeti.GroupTheory.LimitGroup.NTQ.Basic
 import TauCeti.GroupTheory.FreeGroup.Centralizer
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Fundamental points of triangular quasi-quadratic systems

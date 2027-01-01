@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
-public import TauCeti.Geometry.Symplectic.Manifold.Torus.RiemannSurface
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
+import TauCeti.Geometry.Symplectic.Manifold.Torus.RiemannSurface
 import TauCeti.Geometry.Manifold.Immersion.Basic
 import TauCeti.Geometry.Symplectic.Manifold.Torus.FundamentalClass
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Orbit tori as embedded pseudoholomorphic curves

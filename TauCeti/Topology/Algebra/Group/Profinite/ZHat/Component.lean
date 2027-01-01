@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.NumberTheory.Padics.RingHoms
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.PadicInt
 public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.ZMod
 

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Chernoff
-public import TauCeti.Probability.Distributions.Binomial.ConvolutionPower
-public import TauCeti.Probability.Distributions.Poisson.ConvolutionPower
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Distributions.Binomial.Chernoff
+import TauCeti.Probability.Distributions.Binomial.ConvolutionPower
+import TauCeti.Probability.Distributions.Poisson.ConvolutionPower
+import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Moments.Poisson.Chernoff
+public import Mathlib.Probability.Distributions.Binomial
+import TauCeti.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # Exponential tails of subcritical exploration walks

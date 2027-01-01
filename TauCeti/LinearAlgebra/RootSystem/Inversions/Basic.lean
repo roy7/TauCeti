@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Set.Card
 public import TauCeti.LinearAlgebra.RootSystem.Positive
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Inversion sets in a Weyl group

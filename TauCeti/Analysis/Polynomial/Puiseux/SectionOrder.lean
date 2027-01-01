@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.Puiseux.Contact
-public import TauCeti.Analysis.Polynomial.Puiseux.Order
+import TauCeti.Analysis.Polynomial.Puiseux.Contact
+import TauCeti.Analysis.Polynomial.Puiseux.Order
 import TauCeti.Topology.LocallyConstant.Preconnected
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Constant plane order on Puiseux root sections

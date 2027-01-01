@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import Mathlib.RingTheory.Nilpotent.Defs
 public import Mathlib.RingTheory.PrincipalIdealDomain
-public import TauCeti.Algebra.GroupWithZero.Basic
+import TauCeti.Algebra.GroupWithZero.Basic
 import Mathlib.Data.Int.GCD
 import TauCeti.Algebra.Module.Submodule.Saturation
 import TauCeti.LinearAlgebra.Quotient.Basic

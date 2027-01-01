@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Module.SignTwisted
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import TauCeti.Algebra.Order.Ring.Square
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Twisted kernels of the normal operator of a torus on its double covers

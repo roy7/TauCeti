@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.ToLin
-public import TauCeti.Analysis.Matrix.Determinant.TaylorSeries
+import TauCeti.Analysis.Matrix.Determinant.TaylorSeries
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.LinearAlgebra.Matrix.Divisibility
+public import TauCeti.Analysis.Analytic.TaylorSeries
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Jordan chains of analytic matrix functions

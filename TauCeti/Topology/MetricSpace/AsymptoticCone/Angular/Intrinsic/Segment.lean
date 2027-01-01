@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Intrinsic.Basic
-public import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Segment
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Intrinsic.Basic
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Segment
+import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Chord
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Radial
+public import TauCeti.Topology.MetricSpace.AsymptoticCone.Angular.Basic
+public import TauCeti.Topology.MetricSpace.Intrinsic.Basic
 
 /-!
 # Angular length of a normalized cone segment

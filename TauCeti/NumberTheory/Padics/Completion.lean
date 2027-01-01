@@ -7,10 +7,13 @@ module
 
 public import Mathlib.NumberTheory.Padics.ProperSpace
 public import TauCeti.NumberTheory.Padics.PadicInt.AdicCompletion
-public import TauCeti.NumberTheory.Padics.RingHoms
-public import TauCeti.RingTheory.AdicCompletion.InitialTopology
+import TauCeti.NumberTheory.Padics.RingHoms
+import TauCeti.RingTheory.AdicCompletion.InitialTopology
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Module
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # The p-adic completion of an abelian group as a topological module

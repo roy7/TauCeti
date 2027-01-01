@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Idempotents.Basic
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
-public import TauCeti.Topology.VectorBundle.FiniteRank.Bundle.Atlas
-public import TauCeti.Topology.VectorBundle.FiniteRank.Bundle.Range
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Complement
+import TauCeti.Topology.VectorBundle.FiniteRank.Bundle.Atlas
+import TauCeti.Topology.VectorBundle.FiniteRank.Bundle.Range
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Trivial
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.IdempotentRange
+import Mathlib.Analysis.Complex.Order
+public import Mathlib.Analysis.RCLike.Basic
 
 /-!
 # Idempotent endomorphisms of bundles split

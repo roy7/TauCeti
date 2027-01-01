@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FilteredAlgebra.TensorProduct.Exp
+import TauCeti.RingTheory.FilteredAlgebra.TensorProduct.Exp
 public import Mathlib.RingTheory.Bialgebra.GroupLike
 public import Mathlib.RingTheory.Bialgebra.Primitive
+import TauCeti.RingTheory.FilteredAlgebra.Exp.Map
+public import TauCeti.RingTheory.FilteredAlgebra.Exp.Basic
+public import TauCeti.RingTheory.FilteredAlgebra.TensorProduct.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Completed comultiplication of a filtered bialgebra

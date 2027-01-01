@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.Cohomology.Skyscraper
+import TauCeti.AlgebraicGeometry.Cohomology.Skyscraper
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Space
 import Mathlib.Topology.Sheaves.LocallySurjective
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Germ
+import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+public import TauCeti.AlgebraicGeometry.Modules.Skyscraper
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The residue sequence `0 ⟶ 𝒪_X(D) ⟶ 𝒪_X(D + y) ⟶ κ(y)_y ⟶ 0`

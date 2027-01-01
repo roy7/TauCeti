@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.BigOperators.Finprod
-public import TauCeti.RepresentationTheory.Character.Basic
-public import TauCeti.RepresentationTheory.HeckeOperator.Inflate
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.HeckeOperator.Inflate
 public import TauCeti.RepresentationTheory.Subrepresentation.NonzeroTrace
-public import TauCeti.RepresentationTheory.WeightSpace
+import TauCeti.RepresentationTheory.WeightSpace
 import TauCeti.RepresentationTheory.Coset
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+public import Mathlib.RepresentationTheory.Character
+import TauCeti.RepresentationTheory.Subrepresentation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Labels of vectors and Hecke operators of inflated characters

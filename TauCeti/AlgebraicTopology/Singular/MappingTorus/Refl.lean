@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Wang
-public import TauCeti.Topology.MappingTorus.Refl
+import TauCeti.Topology.MappingTorus.Refl
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The homology of a product with a circle

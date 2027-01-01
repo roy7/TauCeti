@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Basic
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.Calculus.InverseFunctionTheorem
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The second-kind partial Legendre transform

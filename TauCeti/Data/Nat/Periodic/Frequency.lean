@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.Real.Lemmas
-public import TauCeti.Data.Nat.Periodic.Card
+import TauCeti.Data.Nat.Periodic.Card
 import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Data.Nat.Count
 
 /-!
 # Frequency of a periodic predicate

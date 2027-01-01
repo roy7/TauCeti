@@ -9,10 +9,11 @@ public import Mathlib.NumberTheory.LocalField.Basic
 public import Mathlib.Topology.Algebra.Group.Quotient
 public import Mathlib.Topology.Instances.Matrix
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
-public import TauCeti.NumberTheory.HeckeRing.GLn.LocalField
+import TauCeti.NumberTheory.HeckeRing.GLn.LocalField
 import TauCeti.LinearAlgebra.Matrix.HermiteNormalForm.Valuation.Pair
 import TauCeti.NumberTheory.HeckeRing.GLn.ValuationSubring
 import TauCeti.Topology.Algebra.GroupAction.Quotient
+public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
 
 /-!
 # Compactness of the partial flag varieties of `GL m` over a nonarchimedean local field

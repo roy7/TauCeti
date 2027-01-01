@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Scheme.Characteristic
 public import Mathlib.Algebra.DualNumber
+import TauCeti.AlgebraicGeometry.Scheme.ToSpecZMod
+import TauCeti.AlgebraicGeometry.Frobenius.Basic
 
 /-!
 # Checks for intrinsic scheme characteristic

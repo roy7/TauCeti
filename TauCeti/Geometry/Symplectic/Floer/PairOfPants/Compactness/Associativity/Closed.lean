@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Associativity
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Integral
 import TauCeti.Topology.Separation.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of the associativity family in a closed manifold

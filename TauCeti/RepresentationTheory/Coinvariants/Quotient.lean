@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.RepresentationTheory.Coinvariants
 public import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+public import Mathlib.RepresentationTheory.Coinvariants
 
 /-!
 # The kernel on coinvariants of a quotient

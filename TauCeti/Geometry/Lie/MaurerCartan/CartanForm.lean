@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.MaurerCartan
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.Trivial
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.ChernWeil.Trivial
 import TauCeti.Geometry.Lie.MaurerCartan.Equation
+public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Transgression
 
 /-!
 # The Cartan form of an invariant polynomial

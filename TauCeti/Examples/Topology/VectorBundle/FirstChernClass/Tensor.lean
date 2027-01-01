@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Tensor
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Clients of the naturality of `c₁` of a tensor product

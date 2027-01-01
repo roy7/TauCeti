@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.FunctionalCalculus
+import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
 
 /-!
 # Trace functions of the two Gram matrices of a rectangular matrix

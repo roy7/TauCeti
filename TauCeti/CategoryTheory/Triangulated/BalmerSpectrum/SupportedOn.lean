@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Map
-public import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Spectral
+import TauCeti.CategoryTheory.Triangulated.BalmerSpectrum.Spectral
 public import TauCeti.Topology.Spectral.InverseTopology
 
 /-!

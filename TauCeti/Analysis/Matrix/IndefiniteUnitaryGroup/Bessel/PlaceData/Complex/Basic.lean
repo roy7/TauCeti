@@ -17,6 +17,12 @@ import TauCeti.MeasureTheory.Group.Convolution.MeasureSupport
 import TauCeti.MeasureTheory.Measure.Haar.DistribChar
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
+import TauCeti.MeasureTheory.Constructions.Polish.Units
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The place datum at the complex place

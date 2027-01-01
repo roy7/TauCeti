@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Malliavin.Chaos.Basic
-public import TauCeti.Probability.Malliavin.Exponential
+import TauCeti.Probability.Malliavin.Exponential
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Analysis.InnerProductSpace.OrthogonalFamily
 import TauCeti.Analysis.InnerProductSpace.Projection.Approximation
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Wiener–Itô chaos decomposition

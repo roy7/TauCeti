@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
-public import TauCeti.Analysis.Normed.Module.GaussianSum.ComplexCovariance
+import TauCeti.Analysis.Normed.Module.GaussianSum.ComplexCovariance
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Kahane
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.Probability.CentralLimitTheorem
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Probability.Independence.InfinitePi
+import TauCeti.Probability.RandomSums.Realization
+public import TauCeti.Probability.Distributions.Gaussian.ProperComplex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Gaussian sums as limits of Rademacher block sums

@@ -13,6 +13,8 @@ public import TauCeti.CategoryTheory.Sites.VTopology
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import Mathlib.CategoryTheory.Sites.LocallyInjective
 import TauCeti.Topology.Spectral.CompactOpenCovered
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Descent of continuous maps

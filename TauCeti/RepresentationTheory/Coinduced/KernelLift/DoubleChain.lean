@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.PiTensorProduct.Chain.Pairs
+import TauCeti.LinearAlgebra.PiTensorProduct.Chain.Pairs
 public import TauCeti.RepresentationTheory.Coinduced.KernelLift.Chain
+public import TauCeti.LinearAlgebra.PiTensorProduct.Pairs
+public import TauCeti.LinearAlgebra.TensorProduct.Comp
 
 /-!
 # Double-lift chains of kernel lifts

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
+import TauCeti.Analysis.Pseudodifferential.Composition.Expansion
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Map
 public import TauCeti.Analysis.Pseudodifferential.Symbol.FormalComposition
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.Analysis.Pseudodifferential.Composition.SharpTerm
+public import TauCeti.Analysis.Pseudodifferential.AsymptoticSum
+public import TauCeti.Analysis.Pseudodifferential.Composition.Basic
 
 /-!
 # Composition and commutators of classical symbols

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Infinitary.Sublanguage
+import TauCeti.ModelTheory.Infinitary.Sublanguage
 public import Mathlib.Order.CompleteLattice.Basic
 public import Mathlib.Basic.SetLike.Basic
 import Mathlib.Order.GaloisConnection.Basic
+public import TauCeti.ModelTheory.Sublanguage
+public import TauCeti.ModelTheory.Infinitary.Symbols
 
 /-!
 # Fragments of `L_{ω₁ω}`

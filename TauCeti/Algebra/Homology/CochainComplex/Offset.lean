@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+import TauCeti.Algebra.Homology.HomologicalComplex.HomologyIsoOfScMap
+public import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-!
 # Cochain complexes indexed by `ℕ` and by `ℤ` matched with an offset

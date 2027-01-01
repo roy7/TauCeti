@@ -15,6 +15,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
 import TauCeti.AlgebraicGeometry.Normalization.Normal
 import TauCeti.AlgebraicGeometry.Scheme.IntegrallyClosed
+import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.CategoryTheory.Comma.Over.Pullback
 
 /-!
 # Restriction of finite étale schemes to a dense open is Zariski local

@@ -12,6 +12,8 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PointLattice.Basic
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.TraceCoordinates
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Discrete
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Short isotropic subspaces of adelically framed Hermitian spaces

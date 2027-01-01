@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.PDCode.Kauffman
+import TauCeti.KnotTheory.PDCode.Kauffman
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Adequate
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Data.Fin.Tuple.Reflection
 
 /-!
 # A trefoil PD-code and its Kauffman bracket

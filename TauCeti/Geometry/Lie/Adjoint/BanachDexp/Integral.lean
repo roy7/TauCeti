@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Adjoint.BanachDexp.Basic
-public import TauCeti.Analysis.Normed.Algebra.OneSubExpNegDivSelf.Integral
+import TauCeti.Analysis.Normed.Algebra.OneSubExpNegDivSelf.Integral
 import TauCeti.Analysis.Normed.Algebra.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # The integral action formula for the Banach dexp factor

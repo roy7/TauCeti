@@ -6,7 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Relative.Basic
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Extension
+import TauCeti.AlgebraicGeometry.IdealSheaf.Extension
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Open charts of relative effective Cartier divisors

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Charts
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
-public import TauCeti.Geometry.Manifold.Corners.Boundary
+import TauCeti.Geometry.Manifold.Boundary.Charts
+import TauCeti.Geometry.Manifold.Boundary.Collar.Topological
+import TauCeti.Geometry.Manifold.Corners.Boundary
+import TauCeti.Topology.Order.MinCoord
+public import TauCeti.Order.MinCoord
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+public import Mathlib.Geometry.Manifold.Instances.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The collar of the boundary of a manifold with corners

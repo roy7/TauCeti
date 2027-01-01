@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Complex.Hadamard.Riesz
 public import TauCeti.Analysis.Meromorphic.ZeroFree
-public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.ContinuedL
+import TauCeti.NumberTheory.LFunctions.Zeros.Completion.ContinuedL
+public import TauCeti.NumberTheory.LFunctions.Continued.Basic
+public import TauCeti.NumberTheory.LFunctions.Zeros.Completion.Basic
 
 /-!
 # Riesz zero-series bounds for L-function records

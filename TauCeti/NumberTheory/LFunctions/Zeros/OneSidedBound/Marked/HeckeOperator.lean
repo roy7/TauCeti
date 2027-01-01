@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Marked.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Commute
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Commute
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The scaled Hecke operators of a marked set

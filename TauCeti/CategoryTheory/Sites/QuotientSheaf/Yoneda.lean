@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+import TauCeti.CategoryTheory.Sites.QuotientSheaf.Represented
+public import TauCeti.CategoryTheory.Sites.QuotientSheaf
 
 /-!
 # The quotient sheaf as a quotient of the functor of points

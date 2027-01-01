@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
+import TauCeti.Combinatorics.Graph.Connectivity.Walk.OfSimpleGraph
+public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Basic
+public import Mathlib.Combinatorics.Graph.Simple
+public import Mathlib.Combinatorics.SimpleGraph.Paths
 
 /-!
 # Basic multigraph walk examples

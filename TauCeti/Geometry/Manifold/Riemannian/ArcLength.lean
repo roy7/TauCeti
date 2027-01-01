@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
 public import TauCeti.Geometry.Manifold.PiecewisePath
-public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Energy
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
-public import TauCeti.Analysis.Calculus.IntervalIntegral.Inverse
+import TauCeti.Analysis.Calculus.IntervalIntegral.Inverse
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.CauchySchwarz
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Arc-length reparametrization of regular Riemannian curves

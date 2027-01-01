@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Constructions
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Verma
 import TauCeti.Algebra.Module.Submodule.Map
 import TauCeti.QuantumGroups.HalfAlgebra.RankOne
 import TauCeti.QuantumGroups.HalfAlgebra.Serre.Comparison
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Indecomposability and non-integrability of Verma modules

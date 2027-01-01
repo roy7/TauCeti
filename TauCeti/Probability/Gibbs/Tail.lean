@@ -14,6 +14,7 @@ import TauCeti.Probability.Martingale.Convergence
 import TauCeti.Probability.Process.Tail.Subshift
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Gibbs measures and the tail σ-algebra

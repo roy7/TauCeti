@@ -6,27 +6,27 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Index
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.BabyMonster
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.BabyMonster
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Conway.One
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Conway.Three
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Conway.Two
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Fischer.TwentyFour
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Fischer.TwentyThree
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Fischer.TwentyFour
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Fischer.TwentyThree
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Fischer.TwentyTwo
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.HaradaNorton
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.HaradaNorton
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Held
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.HigmanSims
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.Four
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.One.Presentation.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.Three
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Janko.Two
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Lyons
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Lyons
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyFour.Presentation
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Mathieu.TwentyThree
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.McLaughlin
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Monster
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.ONan
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Monster
+import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.ONan
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Rudvalis
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Suzuki
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Thompson

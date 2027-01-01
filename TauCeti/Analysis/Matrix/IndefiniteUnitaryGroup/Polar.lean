@@ -7,13 +7,20 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Matrix.Order
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 public import TauCeti.Analysis.Matrix.L2OpNorm
-public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
+import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Cartan
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 import TauCeti.Analysis.Matrix.Exponential.Log
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
+public import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Polar and Cartan decomposition in indefinite unitary groups

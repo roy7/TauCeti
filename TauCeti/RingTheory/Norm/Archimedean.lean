@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Norm.Character
-public import TauCeti.RingTheory.Norm.Complex
+import TauCeti.RingTheory.Norm.Complex
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.Order.Ring.Units
+import TauCeti.RingTheory.Norm.Equiv
+public import Mathlib.LinearAlgebra.Complex.Module
 
 /-!
 # Norm groups of finite real extensions

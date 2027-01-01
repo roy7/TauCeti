@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.Padics.UnitsCharacter
 public import TauCeti.RingTheory.AlgebraicCharacter
 import TauCeti.NumberTheory.Padics.UnitsDecomposition.Logarithm
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Algebraic characters of `ℚ_pˣ`

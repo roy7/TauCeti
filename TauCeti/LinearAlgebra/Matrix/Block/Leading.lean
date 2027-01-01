@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.ExtendByZero
+import TauCeti.LinearAlgebra.ExtendByZero
 public import TauCeti.LinearAlgebra.Matrix.LDU
 import Mathlib.Logic.Embedding.Set
 import TauCeti.Data.Matrix.Mul
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
 import TauCeti.Order.Fin.Basic
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Successive leading blocks of matrices

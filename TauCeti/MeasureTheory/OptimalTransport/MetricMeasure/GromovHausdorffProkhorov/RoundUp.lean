@@ -9,6 +9,7 @@ public import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdor
 public import TauCeti.Topology.MetricSpace.RoundUp
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Parametrization
 import TauCeti.Topology.EMetricSpace.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Rounding distances up and the Gromov–Hausdorff–Prokhorov distance

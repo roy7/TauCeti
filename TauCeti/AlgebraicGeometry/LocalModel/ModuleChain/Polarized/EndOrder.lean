@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.EndOrder
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.Adjoint
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.Polarized.Chain
+import TauCeti.Algebra.Module.Lattice
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The involution of the order of endomorphisms preserving the lattices of a PEL datum

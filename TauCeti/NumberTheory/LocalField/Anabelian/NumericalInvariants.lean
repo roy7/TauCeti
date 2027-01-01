@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Data.Nat.Log
 public import TauCeti.Algebra.Group.PowerClassGroup.Torsion
-public import TauCeti.GroupTheory.Torsion.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
+import TauCeti.GroupTheory.Torsion.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Decomposition
 import TauCeti.Algebra.Group.Primary.Basic
 import TauCeti.Algebra.Group.Primary.Card
 import TauCeti.Algebra.Group.Primary.Coprime
@@ -18,6 +18,8 @@ import TauCeti.Data.Nat.GCD
 import TauCeti.GroupTheory.Index.NSmul
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Multiples
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.ZHat.Basic
 
 /-!
 # Numerical invariants of local Galois abelianizations

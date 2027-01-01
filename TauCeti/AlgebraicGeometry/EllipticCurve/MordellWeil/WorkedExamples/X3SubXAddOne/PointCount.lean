@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MordellWeil.WorkedExamples.X3SubXAddOne.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 import Mathlib.Algebra.Field.ZMod
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # Point counts of `y² = x³ - x + 1` modulo small primes

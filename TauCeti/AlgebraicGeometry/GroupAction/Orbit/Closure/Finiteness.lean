@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Closure.Bounds
+import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Closure.Bounds
 public import Mathlib.Topology.KrullDimension
+public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Finiteness from a dimension gap and finitely many orbits

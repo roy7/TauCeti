@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.GroupCohomology
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.GroupCohomology
 import TauCeti.CategoryTheory.Monoidal.Closed.Unit
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Resolution
 
 /-!
 # Trivial coefficients in the cohomology comparison for a quotient cover

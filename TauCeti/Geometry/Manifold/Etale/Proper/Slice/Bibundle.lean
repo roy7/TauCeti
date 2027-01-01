@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Groupoid.Bibundle
+import TauCeti.CategoryTheory.Groupoid.Bibundle
 public import TauCeti.Geometry.Manifold.Etale.Proper.Slice.PrincipalBundle
 public import TauCeti.Geometry.Manifold.GroupAction.ActionGroupoid.Lie.Basic
 public import TauCeti.Geometry.Manifold.Groupoid.Bibundle
 import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Manifold.GroupAction.TransverseSlice
 
 /-!
 # The Morita bibundle of a slice presentation

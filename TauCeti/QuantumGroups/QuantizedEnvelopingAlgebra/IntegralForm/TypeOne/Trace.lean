@@ -7,11 +7,16 @@ module
 
 public import Mathlib.LinearAlgebra.Trace
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Graded
 import Mathlib.Algebra.DirectSum.LinearMap
 import TauCeti.LinearAlgebra.Trace.Basic
 import TauCeti.LinearAlgebra.Trace.Semilinear
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.Reflection
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne.DividedPower
+public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.TypeOne
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Traces on type-1 modules and the Weyl group

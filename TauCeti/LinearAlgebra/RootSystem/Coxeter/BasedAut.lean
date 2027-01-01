@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.BasedAut
 import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism.Length
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Based automorphisms as diagram automorphisms of the Weyl group

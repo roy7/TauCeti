@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Polynomial.Laurent.Basic
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Scaling
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.SplitEpi
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
 
 /-!

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.LieAlgebra
 public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Lie algebra of the orthogonal group

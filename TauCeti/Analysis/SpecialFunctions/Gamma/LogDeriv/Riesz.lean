@@ -5,11 +5,12 @@ Authors: OpenAI Codex
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
+import TauCeti.Analysis.SpecialFunctions.Gamma.LogDeriv
 public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Analysis.SpecialFunctions.Gamma.GaussSeries
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 
 /-!
 # The gamma contribution to the first Riesz explicit formula

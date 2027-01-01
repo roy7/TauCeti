@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Group.Pi.Basic
 public import Mathlib.Algebra.Group.Subgroup.Defs
 public import Mathlib.Algebra.Group.Units.Hom
-public import TauCeti.GroupTheory.Divisible.FactorialRoots
+import TauCeti.GroupTheory.Divisible.FactorialRoots
+public import Mathlib.Data.Nat.Factorial.Basic
 
 /-!
 # Coherent systems of factorial roots of unity

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Process.Filtration.Optional
 import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Process.Progressive
 
 /-!
 # Optional sets and stopping-time graphs

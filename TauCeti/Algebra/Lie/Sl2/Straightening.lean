@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Associative
+import TauCeti.Algebra.Lie.Sl2.Associative
 public import Mathlib.RingTheory.Binomial
 public import TauCeti.Algebra.Module.Rat
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Algebra.Polynomial.Semiconj
 import TauCeti.RingTheory.Binomial
 import Mathlib.Tactic.NoncommRing
+public import Mathlib.Algebra.Lie.UniversalEnveloping
+public import TauCeti.RingTheory.DividedPowers.Associative
+import TauCeti.Algebra.Ring.Commutator
 
 /-!
 # Rank-one Kostant straightening

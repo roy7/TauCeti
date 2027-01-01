@@ -11,6 +11,7 @@ public import Mathlib.Basic.Real.ENatENNReal
 public import Mathlib.Order.Interval.Finset.Nat
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Summing twisted lengths on cyclotomic windows

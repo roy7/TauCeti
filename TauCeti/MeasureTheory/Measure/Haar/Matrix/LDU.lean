@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.Haar.Matrix.Complex
-public import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.MeasureTheory.Measure.Haar.Matrix.Complex
+import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.Algebra.BigOperators.Finset.Pairs
 import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Constructions.Pi.Sum
 import TauCeti.MeasureTheory.MeasurableSpace.Pi.Basic
+public import TauCeti.MeasureTheory.Measure.Lebesgue.Matrix
 
 /-!
 # Lebesgue integration in complex LDU coordinates

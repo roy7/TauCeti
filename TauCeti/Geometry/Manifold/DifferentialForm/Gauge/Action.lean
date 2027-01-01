@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
-public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 public import Mathlib.Analysis.SpecialFunctions.Exponential
 import TauCeti.Analysis.Normed.Algebra.Exponential
 import TauCeti.Geometry.Manifold.DifferentialForm.Squared
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.DifferentialForm.Wedge.Leibniz
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The gauge action on connections of a trivial bundle

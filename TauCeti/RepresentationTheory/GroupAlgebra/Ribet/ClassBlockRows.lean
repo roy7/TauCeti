@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GroupAlgebra.BlockRows
+import TauCeti.RepresentationTheory.GroupAlgebra.BlockRows
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle.Vanishing
+public import TauCeti.RepresentationTheory.GroupAlgebra.TieIdeal
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Tied rows on the block, bounded by Ribet classes

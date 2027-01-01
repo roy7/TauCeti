@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Basic
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.Induction
 public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ExtEuler.Basic
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Functors
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Frobenius reciprocity for the cyclotomic functors on graded classes

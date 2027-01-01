@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
-public import TauCeti.FieldTheory.Galois.Basic
+import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.FixedField
 import Mathlib.FieldTheory.Galois.Profinite
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
 import Mathlib.Topology.Baire.LocallyCompactRegular
+public import Mathlib.FieldTheory.Galois.Basic
 
 /-!
 # Cyclic Galois extensions

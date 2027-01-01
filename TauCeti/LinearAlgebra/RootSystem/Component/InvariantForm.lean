@@ -7,7 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Component.Pairing
 public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.Hom
-public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.UniqueScale
+import TauCeti.LinearAlgebra.RootSystem.InvariantForm.UniqueScale
 
 /-!
 # Invariant forms of a root system, component by component

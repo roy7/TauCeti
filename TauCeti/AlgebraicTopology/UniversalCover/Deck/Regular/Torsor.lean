@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Connected.Torsor
+import TauCeti.AlgebraicTopology.UniversalCover.Deck.Connected.Torsor
 public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Basic
+public import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Fibres of regular connected covers as deck torsors

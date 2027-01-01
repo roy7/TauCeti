@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.ProjValMeasure.OfSpectralFamily.Basic
-public import TauCeti.Analysis.InnerProductSpace.PolarizedMeasure
+import TauCeti.Analysis.InnerProductSpace.PolarizedMeasure
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Order
+import TauCeti.MeasureTheory.VectorMeasure.WithDensity
+import TauCeti.Analysis.InnerProductSpace.OperatorIdentities
+public import Mathlib.MeasureTheory.Measure.Complex
+public import Mathlib.MeasureTheory.VectorMeasure.WithDensity
 
 /-!
 # The polarized measures of a spectral family

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Hodge.Mixed.Category
-public import TauCeti.Geometry.Hodge.Polarization
+import TauCeti.Geometry.Hodge.Polarization
 
 /-!
 # The category of polarizable rational Hodge structures

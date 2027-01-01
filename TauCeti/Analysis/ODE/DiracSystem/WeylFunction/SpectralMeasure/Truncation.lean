@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.CircleMeasure
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.CircleMeasure
 public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.SpectralMeasure.CompactSupport
 public import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.CompactSupport
+import TauCeti.Analysis.ODE.DiracSystem.WeylFunction.Holomorphic
+public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.CircleMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Weak convergence of the spectral measures of truncated potentials

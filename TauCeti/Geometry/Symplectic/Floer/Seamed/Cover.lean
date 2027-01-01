@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.PathComponent
+import TauCeti.AlgebraicTopology.PathComponent
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Seamed.TorusClass
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.AdditiveKer
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.AdditiveKer
 public import TauCeti.AlgebraicTopology.UniversalCover.Map
+public import TauCeti.AlgebraicTopology.UniversalCover.Deck.Regular.Torsor
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.PathComponent
 
 /-!
 # The reference-cylinder cover of a space of seamed paths

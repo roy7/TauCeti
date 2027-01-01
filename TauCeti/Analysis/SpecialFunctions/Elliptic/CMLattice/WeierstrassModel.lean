@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.OrderTwoForm
-public import TauCeti.Analysis.Analytic.TaylorSeries
+import TauCeti.Analysis.Analytic.TaylorSeries
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedCoordinates
 public import TauCeti.RingTheory.PowerSeries.Cubic.Parametrization
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
 import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Weierstrass model `y² + a₁xy = x³ + x` of a normalised pointed lattice

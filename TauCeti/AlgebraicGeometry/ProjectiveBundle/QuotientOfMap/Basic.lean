@@ -6,6 +6,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Pulling back the universal quotient of a projective bundle

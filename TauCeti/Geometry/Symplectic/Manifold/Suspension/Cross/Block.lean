@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.BlockCurve
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Class
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Basic
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.BlockCurve
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Cross.Class
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Seam.Family
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Horizontal
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Homology
+public import TauCeti.Geometry.Manifold.Degree.Basic
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Curves in the cross summand for `Ω`-tame block structures

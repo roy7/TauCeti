@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.GlobalRamification
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.DenseRecognition
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Chebotarev
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.DenseRecognition
+public import Mathlib.NumberTheory.NumberField.DirichletDensity
+public import TauCeti.RepresentationTheory.Semisimplification
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Recognition of global Galois representations by Frobenius polynomials

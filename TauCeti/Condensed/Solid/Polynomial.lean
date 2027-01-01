@@ -8,12 +8,16 @@ module
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.RingTheory.Finiteness.Defs
 public import TauCeti.Condensed.RestrictScalars
-public import TauCeti.Condensed.Solid
+import TauCeti.Condensed.Solid
 
 import Mathlib.RingTheory.Polynomial.Basic
 import TauCeti.Condensed.Solid.Discrete
 import TauCeti.Condensed.Solid.RestrictScalars
 import TauCeti.RingTheory.Noetherian.ULift
+public import Mathlib.Condensed.Solid
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Sites.Limits
+public import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-!
 # Solid condensed modules over a general ring

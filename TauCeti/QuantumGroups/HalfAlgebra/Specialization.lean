@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.QuantumGroups.HalfAlgebra.GramMatrix
+import TauCeti.QuantumGroups.HalfAlgebra.GramMatrix
 public import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Generator
+public import TauCeti.QuantumGroups.HalfAlgebra.Basic
+public import TauCeti.RingTheory.GradedAlgebra.Generators
 
 /-!
 # Specialization of the Cartan half algebra

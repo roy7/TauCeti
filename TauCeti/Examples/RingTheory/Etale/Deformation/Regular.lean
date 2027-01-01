@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.Deformation.Regular
+import TauCeti.RingTheory.Etale.Deformation.Regular
 
 /-!
 # Checks for completed étale lifts along a regular principal ideal

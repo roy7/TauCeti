@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
 import TauCeti.Algebra.DualNumber.Convolution
 

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic
 import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.DifferentialOperator
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BundleDistribution.Surjective
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Elliptic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity for elliptic equations with a quadratic term of lower order

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.Restricted
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coefficient maps on restricted power series

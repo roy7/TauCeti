@@ -9,13 +9,18 @@ public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Projection
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Curvature.Central.Circle
 public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 import TauCeti.Analysis.Normed.Module.Basic
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.DifferentialForm
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Metric.Connection
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.TwoFormEquations
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Circle
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The coarse bounds for solutions of the large-parameter Seiberg–Witten equations

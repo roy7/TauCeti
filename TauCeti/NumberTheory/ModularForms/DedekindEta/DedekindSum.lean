@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DedekindSum
+import TauCeti.NumberTheory.DedekindSum
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.Transformation
 import TauCeti.Analysis.Complex.Sqrt
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic

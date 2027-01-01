@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
 import TauCeti.AlgebraicGeometry.ResidueDegree
 import TauCeti.Topology.KrullDimension.Basic
+public import Mathlib.AlgebraicGeometry.AlgebraicCycle.Basic
 
 /-!
 # Composition of cycle pushforwards along specializing maps

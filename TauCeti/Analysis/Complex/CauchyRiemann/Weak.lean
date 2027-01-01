@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Complex.RealDeriv
 import TauCeti.Analysis.Complex.RealDeriv
 import Mathlib.MeasureTheory.Measure.OpenPos
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # The weak Cauchy–Riemann equation on planar domains and half-discs

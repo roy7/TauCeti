@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.RootRelations.Nested
+import TauCeti.Algebra.Lie.G2.ShortRoot.IntegralToralClosure.RootRelations.Nested
 public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # A highest-root commutator in the characteristic-three G₂ carrier

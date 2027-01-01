@@ -7,6 +7,8 @@ module
 
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 import Mathlib.Tactic.NormNum.IsSquare
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restriction of the character lattice of a represented torus

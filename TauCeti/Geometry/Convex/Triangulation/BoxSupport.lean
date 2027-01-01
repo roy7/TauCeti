@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Convex.SimplicialComplex.Basic
-public import TauCeti.Geometry.Convex.BoxSupport
+import TauCeti.Geometry.Convex.BoxSupport
 import TauCeti.Analysis.Convex.SimplicialComplex.Basic
+public import TauCeti.Geometry.Convex.LatticeIndex
 
 /-!
 # Faces of maximal prime index in a lattice triangulation

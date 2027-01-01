@@ -6,13 +6,14 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.Unipotent
+import TauCeti.LinearAlgebra.Eigenspace.Unipotent
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Basic
-public import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
+import TauCeti.LinearAlgebra.Matrix.SkewAdjoint
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Long
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.RootSubgroup.Short
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
 
 /-!
 # The center of the symplectic group

@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Geometry.Shimura.ShimuraData.ReflexField.CMType
 public import TauCeti.Geometry.Shimura.ShimuraData.ReflexNorm
-public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
+import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.BaseChange
 public import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.Idelic.Finite
 import Mathlib.Algebra.Algebra.Hom.Rat
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Coordinate
 import TauCeti.NumberTheory.NumberField.CMType.Reflex.Norm.ReflexType
 import TauCeti.RingTheory.FiniteType.PointSeparation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The reflex norm of a CM torus datum

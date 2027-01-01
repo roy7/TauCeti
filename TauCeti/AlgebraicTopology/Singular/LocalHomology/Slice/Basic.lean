@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cross.Left
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenPartialHomeomorph
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenPartialHomeomorph
 public import TauCeti.Topology.OpenPartialHomeomorph.ZeroSlice
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Linear
 

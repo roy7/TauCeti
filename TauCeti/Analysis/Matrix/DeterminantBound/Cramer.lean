@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Unbundled.RingSeminorm
-public import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
+import TauCeti.LinearAlgebra.Matrix.AbsoluteValue
 
 /-!
 # Coefficients through a block of determinant one

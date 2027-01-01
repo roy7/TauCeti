@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
-public import TauCeti.Analysis.Polynomial.DominantTerm
-public import TauCeti.RingTheory.RootsOfUnity.Ultrametric
+import TauCeti.Analysis.Polynomial.DominantTerm
+import TauCeti.RingTheory.RootsOfUnity.Ultrametric
 import TauCeti.Data.Nat.Totient
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Values of polynomials at `ζ - 1` for roots of unity of a well-chosen order

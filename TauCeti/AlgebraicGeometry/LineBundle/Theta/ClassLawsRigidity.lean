@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw.PELData
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Pullback
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Structure
 
 /-!
 # Theta structures matched by homomorphisms that respect the class-law pairings

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.Basic
-public import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.ResidueDegree
-public import TauCeti.RingTheory.Ideal.GoingUp
+import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.Basic
+import TauCeti.NumberTheory.RamificationInertia.HilbertTheory.ResidueDegree
+import TauCeti.RingTheory.Ideal.GoingUp
 import Mathlib.RingTheory.Finiteness.Quotient
+public import Mathlib.RingTheory.IsGaloisGroup.Defs
+public import Mathlib.RingTheory.RamificationInertia.Inertia
+public import Mathlib.RingTheory.RamificationInertia.Ramification
 
 /-!
 # The prime of the decomposition ring in the inertia ring

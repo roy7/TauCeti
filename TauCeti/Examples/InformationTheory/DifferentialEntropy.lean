@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.DifferentialEntropy.Basic
+import TauCeti.InformationTheory.DifferentialEntropy.Basic
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.MeasureTheory.Measure.Dirac
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Worked examples: differential entropy of uniform laws and point masses

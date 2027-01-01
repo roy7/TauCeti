@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
 public import Mathlib.Algebra.Polynomial.Laurent
 import TauCeti.Algebra.AlgebraicGroup.Torus.Quotient
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The image of a cocharacter is a torus

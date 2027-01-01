@@ -5,12 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
-public import TauCeti.Topology.Homotopy.MappingPath.PathFibration
-public import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
+import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+import TauCeti.Topology.Homotopy.MappingPath.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
 public import TauCeti.Topology.Homotopy.SerreFibration.Exact
-public import TauCeti.Topology.Homotopy.SerreFibration.FundamentalGroup
+import TauCeti.Topology.Homotopy.SerreFibration.FundamentalGroup
 import TauCeti.Algebra.Exact.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
@@ -19,6 +19,10 @@ import TauCeti.AlgebraicTopology.FundamentalGroup.WeakHomotopyEquivalence
 import TauCeti.Topology.Homeomorph.SetCongr
 import TauCeti.Topology.Homotopy.MappingPath.LiftingFunction
 import TauCeti.Topology.Homotopy.MappingPath.Transport
+public import TauCeti.Topology.Homotopy.MappingPath.Functoriality
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.Cube.Basic
 
 /-!
 # The exact homotopy sequence of a map

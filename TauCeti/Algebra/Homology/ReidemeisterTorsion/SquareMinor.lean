@@ -12,6 +12,8 @@ import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import TauCeti.Data.Fin.Sum
 import TauCeti.LinearAlgebra.Quotient.Basic
+import TauCeti.LinearAlgebra.Basis.Exact
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # The square-minor formula for Reidemeister torsion

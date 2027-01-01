@@ -12,6 +12,8 @@ import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.Probability.Kernel.Invariance
 import TauCeti.Probability.MarkovChain.Filtered.Path
 import TauCeti.Probability.Process.Stopping
+import TauCeti.Probability.Kernel.Composition.Power
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Strong stationary times

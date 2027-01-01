@@ -11,6 +11,9 @@ public import TauCeti.AlgebraicGeometry.PicardFunctor.Pullback
 import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.LocallyConstant
 public import TauCeti.CategoryTheory.Monoidal.Cartesian.Grp.RepresentableBy
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degree-zero Picard pullback along curve morphisms

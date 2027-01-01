@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenspace
+import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Eigenspace
+public import TauCeti.Algebra.TypeAHeckeAlgebra.Symmetrizer.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Parabolic Hecke permutation modules

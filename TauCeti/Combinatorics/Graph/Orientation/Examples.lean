@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Graph.Orientation.Hakimi
+import TauCeti.Combinatorics.Graph.Orientation.Hakimi
 public import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
+public import TauCeti.Combinatorics.Graph.Orientation.Indegree
+public import TauCeti.Combinatorics.Graph.Simple
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of prescribed and bounded indegree orientations

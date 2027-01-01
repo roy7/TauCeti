@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Topology.Category.CompHaus.Pushout
-public import TauCeti.Topology.Circle.Degree.Disc
+import TauCeti.Topology.Circle.Degree.Disc
 public import TauCeti.Topology.ComplexProjectiveSpace.Charts
 import Mathlib.Analysis.Complex.Tietze
+import TauCeti.Topology.Circle.AddCircle
 
 /-!
 # The projective line glued from two closed discs

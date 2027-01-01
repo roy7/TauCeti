@@ -5,16 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Representation
+import TauCeti.Analysis.BoundedVariation.Representation
 public import TauCeti.Analysis.BoundedVariation.Space
-public import TauCeti.Analysis.Green.Jordan
-public import TauCeti.MeasureTheory.Function.AreaFormula.Curve
-public import TauCeti.Topology.JordanCurve.Length
-public import TauCeti.Topology.MetricSpace.Arclength.SimpleClosed
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Analysis.Green.Jordan
+import TauCeti.MeasureTheory.Function.AreaFormula.Curve
+import TauCeti.Topology.JordanCurve.Length
+import TauCeti.Topology.MetricSpace.Arclength.SimpleClosed
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import TauCeti.Geometry.Euclidean.Volume.Measure
 import TauCeti.MeasureTheory.Measure.Subtype
+import TauCeti.Topology.EMetricSpace.CurveLength
+public import TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Jordan.Basic
+public import TauCeti.Analysis.BoundedVariation.ReducedBoundary.Basic
+import TauCeti.Analysis.Normed.Module.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import TauCeti.MeasureTheory.Function.MetricDerivative.ConstantSpeed
+import TauCeti.Analysis.ConstantSpeed
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Perimeter, variation measure, and outer normal of planar Jordan domains

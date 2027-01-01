@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Stable
 import TauCeti.AlgebraicGeometry.PerfectoidSpace.SpaTilt
 import TauCeti.RingTheory.Perfectoid.RationalLocalization.Basic
 import TauCeti.RingTheory.Perfectoid.UniformTilt.OfHom
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Rational localizations of perfectoid Tate rings

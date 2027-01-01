@@ -10,8 +10,8 @@ public import Mathlib.Algebra.Category.Grp.Limits
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.CategoryTheory.Sites.LocallyBijective
 public import Mathlib.Topology.Compactness.Paracompact
-public import TauCeti.CategoryTheory.Limits.Lattice
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Refinement
+import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Refinement
 public import TauCeti.Topology.Sheaves.Cech.Colimit
 import Mathlib.Algebra.Category.Grp.EpiMono
 

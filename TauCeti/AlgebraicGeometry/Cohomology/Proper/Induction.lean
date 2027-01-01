@@ -5,7 +5,7 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
+import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
 public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 public import Mathlib.AlgebraicGeometry.Noetherian
@@ -19,6 +19,10 @@ import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
 import TauCeti.AlgebraicGeometry.Modules.SchemeTheoreticSupport
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Pushforward
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import Mathlib.CategoryTheory.ExtremalEpi
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Noetherian induction for coherent cohomology

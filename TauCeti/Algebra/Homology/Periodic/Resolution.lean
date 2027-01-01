@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Augment
+import TauCeti.Algebra.Homology.Augment
 public import TauCeti.Algebra.Homology.Periodic.Unfold
 public import Mathlib.Algebra.Homology.Augment
 public import Mathlib.Algebra.Homology.Embedding.RestrictionHomology

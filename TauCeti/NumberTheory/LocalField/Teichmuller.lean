@@ -11,6 +11,11 @@ public import TauCeti.NumberTheory.LocalField.GaloisAction
 public import TauCeti.RingTheory.Henselian.Teichmuller.Basic
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.Algebra.GroupWithZero.Units.Finite
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.FieldTheory.PurelyInseparable.Basic
 
 /-!
 # The zero-preserving Teichmüller lift of a nonarchimedean local field

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Monogenic
-public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Shape
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Monogenic
+import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Shape
 import Mathlib.Tactic.ComputeDegree
 import Mathlib.Tactic.Ring
+public import TauCeti.RingTheory.MvPolynomial.ZeroDimensional.Multiplicity
+public import TauCeti.RingTheory.MvPolynomial.Groebner.Reduced
 
 /-!
 # Examples of ideals in shape position

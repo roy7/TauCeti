@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlbertAlgebra.Derivation.Basic
-public import TauCeti.Algebra.AlbertAlgebra.Jordan
-public import TauCeti.Algebra.Jordan.Derivation
+import TauCeti.Algebra.AlbertAlgebra.Derivation.Basic
+import TauCeti.Algebra.AlbertAlgebra.Jordan
+import TauCeti.Algebra.Jordan.Derivation
 import Mathlib.LinearAlgebra.BilinearForm.Properties
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.Algebra.Lie.Derivation.Basic
+public import TauCeti.Algebra.AlbertAlgebra.Basic
 
 /-!
 # The derivation algebra of the split Albert algebra has dimension `52`

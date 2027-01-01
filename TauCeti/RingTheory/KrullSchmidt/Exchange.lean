@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Projection
+import TauCeti.LinearAlgebra.Projection
 public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
+import TauCeti.LinearAlgebra.End.Basic
+import Mathlib.RingTheory.LocalRing.Basic
 
 /-!
 # Azumaya's exchange lemma

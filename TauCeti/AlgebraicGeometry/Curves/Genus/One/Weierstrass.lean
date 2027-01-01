@@ -17,6 +17,15 @@ import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
 import TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular
 import TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation
 import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.AlgebraicGeometry.Curves.Smooth.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Regular
+import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # A pointed Weierstrass model of a genus-one curve

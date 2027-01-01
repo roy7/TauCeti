@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.FilterBasis
-public import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
+import TauCeti.GroupTheory.GroupExtension.FactorSetOfSection
 public import TauCeti.Topology.Algebra.GroupExtension.LocallyContinuous
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The topological extension of a locally continuous factor set

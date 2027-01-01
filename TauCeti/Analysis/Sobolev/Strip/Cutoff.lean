@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.JetOperator
 public import TauCeti.Analysis.Sobolev.Strip.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
+import TauCeti.MeasureTheory.Function.Lp.Multiplication.Basic
 import TauCeti.Analysis.Sobolev.Strip.Frame
 
 /-!

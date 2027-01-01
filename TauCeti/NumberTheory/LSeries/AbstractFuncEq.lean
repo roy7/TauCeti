@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.AbstractFuncEq
-public import TauCeti.Analysis.Meromorphic.Order
+import TauCeti.Analysis.Meromorphic.Order
 import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.Meromorphic.Order
 
 /-!
 # Meromorphic continuation and exact poles of Mellin pairs

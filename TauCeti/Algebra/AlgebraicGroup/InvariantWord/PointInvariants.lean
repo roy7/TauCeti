@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Basic
 public import TauCeti.Algebra.AlgebraicGroup.PointsFunctor
 import TauCeti.GroupTheory.SemidirectProduct
 import TauCeti.GroupTheory.SemidirectProduct.Coordinates
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The two forms of invariant functions on tuples of points

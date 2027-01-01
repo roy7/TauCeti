@@ -12,7 +12,7 @@ public import Mathlib.Algebra.Module.Lattice.Full
 public import Mathlib.Algebra.MonoidAlgebra.Module
 public import Mathlib.Data.Matrix.Basis
 public import Mathlib.RingTheory.DedekindDomain.IntegralClosure
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 public import TauCeti.RingTheory.Trace.Regular
 import TauCeti.Algebra.Algebra.Subalgebra.Lattice
 import TauCeti.Algebra.Module.LocalizedModule.Submodule
@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Unimodular.Basis
 import TauCeti.RingTheory.IntegralClosure.TensorProduct
 import TauCeti.RingTheory.Localization.Module.Basis
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # Orders in finite-dimensional algebras

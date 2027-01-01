@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Group.Finsupp
 public import Mathlib.Algebra.Group.Subgroup.Ker
 public import Mathlib.Algebra.Order.Group.Int
 
-import Mathlib.Algebra.Order.Monoid.Submonoid
+public import Mathlib.Algebra.Order.Monoid.Submonoid
 
 /-!
 # Exponent constraints at two cluster coordinates

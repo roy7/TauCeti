@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.Basic
 public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Support
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Integral
+import TauCeti.RingTheory.Huber.Henselian.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basic
 
 /-!
 # The geometric universal property of a rational localisation

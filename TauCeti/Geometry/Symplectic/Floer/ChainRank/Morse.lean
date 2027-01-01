@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedMatrix
 public import TauCeti.Geometry.Symplectic.Floer.ChainRank.Monotone
+import TauCeti.Geometry.Symplectic.Floer.ChainRank
+import TauCeti.Data.Int.Interval
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The auxiliary Morse comparison complex of the PSS comparisons

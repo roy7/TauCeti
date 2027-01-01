@@ -11,7 +11,7 @@ public import Mathlib.Topology.Compactness.CompactlyGeneratedSpace
 import Mathlib.CategoryTheory.Monoidal.ExternalProduct.Basic
 import Mathlib.CategoryTheory.Monoidal.Types.Basic
 public import TauCeti.AlgebraicTopology.BranchComplex.Basic
-public import TauCeti.Geometry.Convex.ConvexSpace.Topology
+import TauCeti.Geometry.Convex.ConvexSpace.Topology
 
 /-!
 # The dual complex of a branch complex

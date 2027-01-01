@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Kaehler.Polynomial
 public import Mathlib.RingTheory.MvPolynomial.Basic
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
 import TauCeti.RingTheory.Kaehler.MvPolynomial
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
 
 /-!
 # Algebraic de Rham coordinate formulas over multivariate polynomial algebras

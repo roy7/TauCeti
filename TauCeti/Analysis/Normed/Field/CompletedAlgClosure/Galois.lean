@@ -9,8 +9,8 @@ public import Mathlib.FieldTheory.AbsoluteGaloisGroup
 public import Mathlib.Topology.Algebra.Algebra.Equiv
 public import TauCeti.Analysis.Normed.Field.CompletedAlgClosure.Basic
 public import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Completion
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.AlgEquiv
-public import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.AlgEquiv
+import TauCeti.Topology.Algebra.UniformRing
 
 import TauCeti.FieldTheory.KrullTopology
 import TauCeti.Analysis.Normed.Unbundled.SpectralNorm.Basic

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.ContinuousPath
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.ContinuousPath
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.Analysis.Sobolev.Circle.LinearODE.Eigenbasis
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.SpectralFlow
+public import TauCeti.Geometry.Symplectic.ConleyZehnder
+public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Basic
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.WeightCrossing
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exponential weights at degenerate ends

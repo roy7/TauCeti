@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Compactness
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Compactness
 public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Cusp
 import Mathlib.NumberTheory.Modular
 import Mathlib.NumberTheory.ModularForms.Cusps
+public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Basic
+public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup
 
 /-!
 # Compactness of the level-one modular compactification

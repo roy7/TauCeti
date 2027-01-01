@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Sides
-public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
 
 /-!
 # Separation by a normal collar

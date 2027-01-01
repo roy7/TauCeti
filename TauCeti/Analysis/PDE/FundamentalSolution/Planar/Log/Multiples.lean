@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DensePoles
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DensePoles
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import TauCeti.Analysis.SpecialFunctions.Integrability.Log
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.NormSub
 import TauCeti.Probability.Distributions.Uniform.Ball.LogarithmicPotential
+public import TauCeti.Analysis.InnerProductSpace.Harmonic.Superharmonic
+public import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLog
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Multiples of the logarithmic kernel and the two alternatives of Hartogs' lemma

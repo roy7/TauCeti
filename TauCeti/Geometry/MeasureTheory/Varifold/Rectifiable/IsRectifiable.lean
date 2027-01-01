@@ -9,6 +9,8 @@ public import TauCeti.Geometry.MeasureTheory.Varifold.Rectifiable.Varifold
 
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.MeasureTheory.Function.Jacobian.Decomposition
+import TauCeti.Geometry.MeasureTheory.Rectifiable.Bilipschitz
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Rectifiable and integral Euclidean varifolds

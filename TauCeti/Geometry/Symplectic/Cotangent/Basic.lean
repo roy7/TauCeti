@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.PolarizationForm
+import TauCeti.LinearAlgebra.BilinearForm.PolarizationForm
 
 /-!
 # The canonical symplectic form on a cotangent space

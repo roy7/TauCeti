@@ -8,6 +8,10 @@ module
 public import TauCeti.Combinatorics.Network.Connectivity.Basic
 public import Mathlib.Data.Set.Card
 import Mathlib.SetTheory.Cardinal.NatCard
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Data.ENat.Lattice
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Loop-free degree bounds for directed connectivity

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.OperatorMonotone.LoewnerCriterion
+import TauCeti.Analysis.Matrix.OperatorMonotone.LoewnerCriterion
 import TauCeti.Analysis.MeanInequalities.LogMean
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import TauCeti.Analysis.Matrix.OperatorMonotone.Basic
 
 /-!
 # Failure of matrix monotonicity for the exponential

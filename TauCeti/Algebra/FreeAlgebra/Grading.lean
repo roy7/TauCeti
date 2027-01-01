@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Algebra.FreeAlgebra
 public import Mathlib.Algebra.Star.Free
-public import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.LinearAlgebra.FreeAlgebra
 public import TauCeti.RingTheory.GradedAlgebra.Generators
 
 import TauCeti.Algebra.FreeAlgebra.Rescale
 import TauCeti.Algebra.Star.Free
 import TauCeti.LinearAlgebra.LinearIndependent.SpanEq
 import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Basic
+public import Mathlib.LinearAlgebra.FreeAlgebra
 
 /-!
 # Gradings of free algebras by generator degrees

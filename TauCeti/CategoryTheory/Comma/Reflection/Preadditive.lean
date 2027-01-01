@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Comma.Reflection.Basic
-public import TauCeti.CategoryTheory.Preadditive.Comma
+import TauCeti.CategoryTheory.Preadditive.Comma
+public import Mathlib.CategoryTheory.Preadditive.Comma
 
 /-!
 # Additivity of reflection

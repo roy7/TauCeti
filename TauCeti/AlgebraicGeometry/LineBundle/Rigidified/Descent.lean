@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Trivializatio
 public import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
 import TauCeti.CategoryTheory.Sites.Descent.DescentData
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.Prestack
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Descent of section rigidifications

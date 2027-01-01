@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Opposite
-public import TauCeti.CategoryTheory.Equivalence.Trans
-public import TauCeti.CategoryTheory.Linear.DeligneProduct.Functoriality
-public import TauCeti.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.CategoryTheory.Preadditive.SingleObj
+import TauCeti.CategoryTheory.Equivalence.Trans
+import TauCeti.CategoryTheory.Linear.DeligneProduct.Functoriality
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+import TauCeti.CategoryTheory.Preadditive.SingleObj
+public import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear tensor products of one-object categories

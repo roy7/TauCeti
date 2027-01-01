@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Topology.Sheaves.Module
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Pullback.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.FinitePresentationDescent
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.FinitePresentationDescent
 public import TauCeti.Topology.Sheaves.Functors
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # Restriction of sheaves of modules to open subspaces

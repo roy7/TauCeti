@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Laplace.Localization
-public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.ZeroWeight
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Laplace.Localization
+import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen.ZeroWeight
+public import TauCeti.RepresentationTheory.DiscreteSeries.FlenstedJensen
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Laplace.Datum
 
 /-!
 # Localization of the discrete-series Laplace integrand

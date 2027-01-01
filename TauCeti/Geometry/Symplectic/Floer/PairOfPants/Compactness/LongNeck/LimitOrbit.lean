@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Global
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.PairOfPantsDatum
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Global
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.PairOfPantsDatum
 import TauCeti.MeasureTheory.Integral.EnergyConcentration
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.LongNeck.Closed
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Capped
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The pair of pants at the long-neck end of the capped comparison family: energy and end orbits

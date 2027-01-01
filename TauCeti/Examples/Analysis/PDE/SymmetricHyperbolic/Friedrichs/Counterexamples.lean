@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Energy
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Energy
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Tactic.IntervalCases
 import TauCeti.Data.Matrix.DotProduct
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Friedrichs.Scheme
 
 /-!
 # Checks: symmetry is needed for the one-step energy inequality; Lax–Friedrichs beyond CFL

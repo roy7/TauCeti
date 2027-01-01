@@ -20,6 +20,7 @@ import TauCeti.Probability.BrownianMotion.Version
 import TauCeti.Probability.Distributions.Chi.Gaussian
 import TauCeti.Probability.Distributions.Gaussian.Moments
 import TauCeti.Topology.Instances.NNReal
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The graph of linear Brownian motion has dimension three halves

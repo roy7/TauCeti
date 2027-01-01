@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.Analysis.ODE.Complex.LinearEquation
-public import TauCeti.Analysis.Analytic.OfScalars
+import TauCeti.Analysis.Analytic.OfScalars
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.Analytic.Constructions
 import TauCeti.Analysis.Analytic.TaylorSeries

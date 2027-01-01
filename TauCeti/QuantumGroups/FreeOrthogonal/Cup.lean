@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import TauCeti.Analysis.InnerProductSpace.Category.Antilinear
 public import TauCeti.Analysis.Matrix.EuclideanLin.ConjLin
-public import TauCeti.CategoryTheory.Dagger.SignedCup
-public import TauCeti.CategoryTheory.Dagger.Standard
+import TauCeti.CategoryTheory.Dagger.SignedCup
+import TauCeti.CategoryTheory.Dagger.Standard
 import TauCeti.CategoryTheory.Linear.FullSubcategory
 import TauCeti.QuantumGroups.FreeOrthogonal.Admissible
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # The signed cup of a free orthogonal quantum group

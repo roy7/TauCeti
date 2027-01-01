@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.PathClass
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Reparam
-public import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Reparam
+import TauCeti.Geometry.Diffeomorphism.FixingSubgroup.Basic
 public import TauCeti.Geometry.Manifold.DeRham.CompactSupport
 public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
+import TauCeti.Geometry.Symplectic.Flux.Flow
+import TauCeti.Geometry.Symplectic.Flux.Trans
+public import TauCeti.Geometry.Symplectic.Hamiltonian.SymplecticVectorField
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The compactly supported flux of a diffeotopy

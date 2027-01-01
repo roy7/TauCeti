@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.CartesianMonoidal
-public import TauCeti.CategoryTheory.Sites.LocallyBijective
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Basic
 
 /-!

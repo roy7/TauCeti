@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.Algebra.Module.Submodule.Pointwise
 public import TauCeti.Algebra.Module.ZLattice.Determinant
 import TauCeti.Analysis.Normed.Group.DiscreteSubgroup
 import TauCeti.MeasureTheory.Group.FundamentalDomain.Trivial
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Scaling a lattice

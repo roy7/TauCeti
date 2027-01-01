@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Basic
 public import Mathlib.CategoryTheory.Adjunction.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 public import TauCeti.RingTheory.Patching.ExactSquare
 
 /-!

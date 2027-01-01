@@ -8,9 +8,13 @@ module
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.GroupTheory.Complement
 public import TauCeti.GroupTheory.Index.Basic
-public import TauCeti.GroupTheory.Index.Two
+import TauCeti.GroupTheory.Index.Two
 import Mathlib.GroupTheory.IndexNormal
 import Mathlib.Tactic.Group
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The transversal word of a subgroup

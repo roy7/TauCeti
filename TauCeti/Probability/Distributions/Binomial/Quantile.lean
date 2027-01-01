@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Binomial.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.Binomial.Cdf
+import TauCeti.Probability.Quantile.Discrete
 public import Mathlib.Topology.Instances.EReal.Lemmas
+public import TauCeti.Analysis.SpecialFunctions.IncompleteBeta.Basic
+public import Mathlib.Probability.Distributions.Binomial
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of binomial laws

@@ -13,6 +13,7 @@ import Mathlib.Topology.Baire.CompleteMetrizable
 import Mathlib.Topology.Baire.Lemmas
 import TauCeti.MeasureTheory.Measure.Ball.Semicontinuity
 import TauCeti.MeasureTheory.Measure.Regular
+import TauCeti.MeasureTheory.Measure.OpenPos
 
 /-!
 # The density topology is not normal

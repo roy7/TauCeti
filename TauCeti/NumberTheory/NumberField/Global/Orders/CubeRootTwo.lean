@@ -9,6 +9,8 @@ public import TauCeti.NumberTheory.NumberField.Global.Orders.IdealClassMonoid
 import Mathlib.RingTheory.AdjoinRoot
 import Mathlib.Tactic.LinearCombination
 import TauCeti.FieldTheory.GaloisGroups.Cubic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # A proper noninvertible ideal in a cubic order

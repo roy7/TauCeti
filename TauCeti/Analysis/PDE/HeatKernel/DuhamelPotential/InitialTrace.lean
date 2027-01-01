@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.HeatKernel.DuhamelPotential.Basic
-public import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
+import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Holder
+public import TauCeti.Analysis.PDE.Parabolic.SpaceTime.Basic
+public import TauCeti.Analysis.PDE.HeatKernel.Derivatives
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The initial time derivative of the Duhamel heat potential

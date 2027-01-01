@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.Lie.F4.ShortRoot.PrimeField.QuotientSpecialIsogeny
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
 public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Special
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullback of the short-root F₄ special isogeny

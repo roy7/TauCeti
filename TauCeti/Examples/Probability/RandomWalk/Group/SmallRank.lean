@@ -14,6 +14,9 @@ import TauCeti.Examples.Probability.RandomWalk.Group.FundamentalInequality
 import TauCeti.Probability.RandomWalk.Group.FreeGroup.SmallTime
 import TauCeti.Probability.RandomWalk.Group.Irreducible
 import TauCeti.Probability.RandomWalk.Group.TailEntropy
+public import TauCeti.Probability.MarkovChain.RandomWalk
+import TauCeti.Probability.Process.Tail.ShiftInvariant
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The simple random walk on free groups of rank one and two

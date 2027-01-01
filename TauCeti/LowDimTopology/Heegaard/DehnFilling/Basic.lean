@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.FundamentalGroup.Product
-public import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
+import TauCeti.AlgebraicTopology.FundamentalGroup.Product
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.NotSimplyConnected
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
-public import TauCeti.LowDimTopology.DehnSurgery.Unknot
-public import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
+import TauCeti.LowDimTopology.DehnSurgery.Unknot
+import TauCeti.LowDimTopology.Heegaard.FundamentalGroup
+public import TauCeti.LowDimTopology.Heegaard.Splitting
+public import TauCeti.LowDimTopology.DehnSurgery.Filling
+public import TauCeti.LowDimTopology.SolidTorusNeighborhood.Unknot
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Genus-one Heegaard splittings of Dehn fillings

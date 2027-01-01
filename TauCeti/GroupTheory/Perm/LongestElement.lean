@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism
 public import TauCeti.GroupTheory.Coxeter.LongestElement
 public import TauCeti.GroupTheory.Perm.Coxeter
 import TauCeti.GroupTheory.Coxeter.DiagramAutomorphism.Length
+import TauCeti.GroupTheory.Coxeter.Matrix
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Order reversal as the longest element of the symmetric group

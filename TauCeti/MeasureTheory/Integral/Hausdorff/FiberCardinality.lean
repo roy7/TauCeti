@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Integral.FiberCardinality
-public import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+import TauCeti.MeasureTheory.Integral.FiberCardinality
+import TauCeti.MeasureTheory.Measure.Haar.Lipschitz
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Hausdorff measure counted with multiplicity

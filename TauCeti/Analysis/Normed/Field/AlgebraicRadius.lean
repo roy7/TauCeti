@@ -17,6 +17,7 @@ import TauCeti.Analysis.Normed.Field.Approximation
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.Analysis.Normed.Ring.Ultra
 import TauCeti.Analysis.Polynomial.Ultra
+import TauCeti.FieldTheory.IntermediateField.Adjoin.AlgebraicIndependent
 
 /-!
 # The radius of an element over a subfield

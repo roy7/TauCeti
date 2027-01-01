@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Data.Nat.Choose.Central
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
+import TauCeti.Analysis.Normed.Module.RademacherSum.Signs
 import Mathlib.Data.Fin.Tuple.Basic
 import TauCeti.Algebra.BigOperators.Ring.Int
 import TauCeti.Algebra.Order.Ring.Int.Basic
 import TauCeti.Data.Nat.Choose.Central
+import TauCeti.Algebra.Ring.Int.Units
+public import Mathlib.Algebra.GroupWithZero.Units.Fintype
 
 /-!
 # The mean absolute value of a sum of signs

@@ -15,6 +15,8 @@ import TauCeti.Analysis.Normed.Module.TypeCotype.SecondMoment
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Data.ENNReal.Mul
 import TauCeti.Probability.RandomSums.CoefficientLaw.Unit
+import TauCeti.Probability.Distributions.Rademacher.Realization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Finite cotype from a strict gain at one length

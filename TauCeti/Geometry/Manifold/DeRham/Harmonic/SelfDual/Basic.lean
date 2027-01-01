@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Hodge
+import TauCeti.Geometry.Manifold.DeRham.Harmonic.HodgeTheorem
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Hodge
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Projection
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The Poisson equation for self-dual forms

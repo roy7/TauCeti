@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Connected
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.OrbitDecomposition
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Connected
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.OrbitDecomposition
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.CyclicCover
+public import TauCeti.AlgebraicTopology.UniversalCover.Classification.ActionCover.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.GroupTheory.QuotientGroup.KerEquiv
 
 /-!
 # Adapted cyclic covers for a nonprimitive integral homomorphism

@@ -8,6 +8,26 @@ module
 import Mathlib.Algebra.Order.Group.OrderIso
 import Mathlib.Topology.Instances.Rat
 import TauCeti.ModelTheory.Ramsey.LinearOrder
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import TauCeti.ModelTheory.Order
+import TauCeti.Algebra.Order.Module.PositiveLinearMap
+import TauCeti.Analysis.Normed.Order.PositiveLinearMap
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.Neighborhood
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import TauCeti.Algebra.BigOperators.Group.List
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
+import TauCeti.Topology.Algebra.Group.Units
+import TauCeti.Algebra.Group.Submonoid.Units
+import TauCeti.GroupTheory.GroupAction.FixedPoints
+import TauCeti.Algebra.Group.Prod
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Regression examples: Pestov's theorem needs the discrete topology

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Idempotented.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Extending a nondegenerate module to a ring that acts on the algebra

@@ -7,10 +7,14 @@ module
 
 public import Mathlib.NumberTheory.PrimeCounting
 public import TauCeti.NumberTheory.FrobeniusRiesz.PrimeSide
-public import TauCeti.NumberTheory.NumberField.Ideal.RamifiedLogWeight
+import TauCeti.NumberTheory.NumberField.Ideal.RamifiedLogWeight
 import TauCeti.NumberTheory.FrobeniusRiesz.MissedTops
 import TauCeti.NumberTheory.FrobeniusRiesz.NetGainBound
 import TauCeti.NumberTheory.FrobeniusRiesz.ShortOrbitBudget
+public import TauCeti.NumberTheory.NumberField.ResidueDegree
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RingTheory.RamificationInertia.Ramification
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Frobenius Riesz loss of a served-prime ledger

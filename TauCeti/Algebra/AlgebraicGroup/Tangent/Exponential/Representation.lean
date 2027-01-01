@@ -7,7 +7,11 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Comodule
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.OneParameter
-public import TauCeti.LinearAlgebra.End.Exp
+import TauCeti.LinearAlgebra.End.Exp
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Action of exponential one-parameter subgroups and locally nilpotent exponentials

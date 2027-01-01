@@ -9,6 +9,10 @@ public import Mathlib.Algebra.Polynomial.GroupRingAction
 public import Mathlib.RingTheory.PolynomialAlgebra
 public import TauCeti.RingTheory.WeilRestriction.FixedPoints
 import TauCeti.RingTheory.TensorProduct.Polynomial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tame Galois descent of the affine line under Weil restriction

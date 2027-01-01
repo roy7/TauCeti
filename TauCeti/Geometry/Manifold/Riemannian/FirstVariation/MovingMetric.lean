@@ -5,15 +5,20 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VariationField
-public import TauCeti.Geometry.Manifold.Riemannian.Curve.MetricVariation
+import TauCeti.Geometry.Manifold.Riemannian.VariationField
+import TauCeti.Geometry.Manifold.Riemannian.Curve.MetricVariation
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.Prod
-public import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
-public import TauCeti.Analysis.Calculus.ParametricFDeriv
+import TauCeti.Geometry.Manifold.MFDeriv.Parametric.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import TauCeti.Analysis.Calculus.ParametricIntegral.Basic
+import TauCeti.Analysis.Calculus.ParametricFDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import TauCeti.Analysis.Calculus.IntervalIntegral.ParametricPrimitive
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
+import Mathlib.Analysis.Calculus.ContDiff.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # First variation of an intrinsic action for a moving metric

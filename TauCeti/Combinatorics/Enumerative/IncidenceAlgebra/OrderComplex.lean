@@ -11,6 +11,9 @@ import Mathlib.Data.Fintype.WithTopBot
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 import TauCeti.Data.Finset.Powerset
 import TauCeti.Order.WithBotTop
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Philip Hall's theorem for order complexes

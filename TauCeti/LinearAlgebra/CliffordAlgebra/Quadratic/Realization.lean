@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.SkewAdjoint
-public import TauCeti.LinearAlgebra.BilinearForm.ExteriorSquare
-public import TauCeti.LinearAlgebra.CliffordAlgebra.CliffordExteriorSquare
+import TauCeti.Algebra.Lie.SkewAdjoint
+import TauCeti.LinearAlgebra.BilinearForm.ExteriorSquare
+import TauCeti.LinearAlgebra.CliffordAlgebra.CliffordExteriorSquare
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 public import TauCeti.LinearAlgebra.QuadraticForm.SkewAdjoint
 import TauCeti.LinearAlgebra.CliffordAlgebra.Vectors.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Basic
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Subalgebra
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # The quadratic realization of a skew-adjoint Lie algebra

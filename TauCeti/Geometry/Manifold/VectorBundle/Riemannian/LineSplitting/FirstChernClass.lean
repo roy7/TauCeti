@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.LineSplitting
-public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.LineSplitting
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Prod
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.OrthogonalComplement
+public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The first Chern class of the line summand of a smooth splitting

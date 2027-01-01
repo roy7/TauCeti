@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 public import TauCeti.GroupTheory.BranchTuple.Basic
 public import TauCeti.GroupTheory.SpecificGroups.Braid.Basic
 import Mathlib.Tactic.Group
 import TauCeti.Data.List.ProdOfFn
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Hurwitz action of the braid group on branch tuples

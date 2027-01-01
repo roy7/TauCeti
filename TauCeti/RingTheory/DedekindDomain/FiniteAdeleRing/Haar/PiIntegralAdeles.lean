@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Haar
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegralAdeles
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Means over the integral vectors `Ôⁿ`

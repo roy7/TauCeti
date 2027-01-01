@@ -9,13 +9,14 @@ public import Mathlib.FieldTheory.AlgebraicClosure
 public import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 public import Mathlib.RingTheory.Valuation.Integral
 public import Mathlib.RingTheory.Valuation.IsTrivialOn
-public import TauCeti.RingTheory.Valuation.Discrete.UnitPart
-public import TauCeti.RingTheory.Valuation.IsTrivialOn
+import TauCeti.RingTheory.Valuation.Discrete.UnitPart
+import TauCeti.RingTheory.Valuation.IsTrivialOn
 import Mathlib.FieldTheory.Finiteness
 import TauCeti.Algebra.GroupWithZero.Range
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
 import TauCeti.RingTheory.Valuation.Surjective
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.RingTheory.Valuation.Discrete.Order
 
 /-!
 # Places of an algebraic function field

@@ -8,9 +8,9 @@ module
 public import TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables
 public import TauCeti.Analysis.Sobolev.Wkp.Exponent
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Linear
-public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Precomposition
-public import TauCeti.Topology.Algebra.Module.Trace
+import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
+import TauCeti.MeasureTheory.Function.Lp.Precomposition
+import TauCeti.Topology.Algebra.Module.Trace
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
 import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.Analysis.Normed.Operator.Extend
@@ -29,6 +29,11 @@ import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.TendstoExponentTop
 import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin
+import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.Analysis.Sobolev.Wkp.Classical
+import TauCeti.MeasureTheory.Measure.AbsolutelyContinuous
+import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
 
 /-!
 # Changes of variables in higher-order Sobolev spaces `W^{k,p}`

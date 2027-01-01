@@ -17,6 +17,10 @@ import TauCeti.Analysis.InnerProductSpace.Spectral.Projection
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.IndepSet
 import TauCeti.Combinatorics.WeightedGraph.Laplacian.Basic
+import TauCeti.Analysis.Matrix.EuclideanLin
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.LinearAlgebra.Dimension.Submodule
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The sign lemma of Bai on split graphs

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.BinaryQuadraticForm.GenusCharacter.Basic
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Composition
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.PicEquivalence
-public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Composition
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Composition
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.PicEquivalence
+import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Composition
 public import TauCeti.NumberTheory.BinaryQuadraticForm.Ideal.Narrow.Equivalence
 
 /-!

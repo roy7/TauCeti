@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Integral.Trace.Basic
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Dimension
+import TauCeti.NumberTheory.ModularForms.Integral.Trace.Basic
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Dimension
 
 import TauCeti.Analysis.Fourier.ZMod
 import TauCeti.NumberTheory.LSeries.ZMod
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.QExpansion
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Span
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Congruence
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Subspace
+public import TauCeti.NumberTheory.ModularForms.Integral.Basic
+public import Mathlib.Analysis.Fourier.ZMod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Eisenstein series are integral at every cusp

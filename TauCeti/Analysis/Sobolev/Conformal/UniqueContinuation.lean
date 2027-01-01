@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Function.L2Space
 import TauCeti.Analysis.Sobolev.Conformal.Orthogonal
 import TauCeti.Analysis.Complex.CauchyRiemann.RoughCoefficients.Annihilator.UniqueContinuation
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Unique continuation for the cokernel of a Cauchy–Riemann operator on conformal jets

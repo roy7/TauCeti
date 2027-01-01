@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Resultant.WeightedHomogeneous
+import TauCeti.RingTheory.Polynomial.Resultant.WeightedHomogeneous
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.RingTheory.Polynomial.Resultant.FreeMonic
 import TauCeti.RingTheory.Polynomial.Resultant.RootCoordinates
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # The generic depressed polynomial and its discriminant

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 import TauCeti.Algebra.DirectSum.Component
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Functoriality
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+public import Mathlib.Algebra.Module.Projective
 
 /-!
 # Projectivity of symmetric algebras

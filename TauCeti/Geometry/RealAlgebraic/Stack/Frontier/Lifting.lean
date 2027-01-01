@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Stack.Frontier.Basic
-public import TauCeti.Geometry.RealAlgebraic.Stack.Selection
+import TauCeti.Geometry.RealAlgebraic.Stack.Frontier.Basic
+import TauCeti.Geometry.RealAlgebraic.Stack.Selection
 public import TauCeti.Topology.ClusterSet
 import TauCeti.Topology.Algebra.Polynomial.Root.Extension
 import TauCeti.Topology.Constructions.Basic
 import TauCeti.Topology.ContinuousOn.Extension
 import TauCeti.Topology.Order.OrderClosed
+import TauCeti.Geometry.RealAlgebraic.Stack.Analytic
+public import TauCeti.Analysis.Analytic.Submanifold.Basic
+public import TauCeti.Geometry.RealAlgebraic.Stack.Delineation
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.InnerProductSpace.Basic
+import Mathlib.Analysis.Normed.Group.AddTorsor
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Approach-region lifting and frontier compatibility for delineated stacks

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.ObjectProperty.Approximation.Perpendicular
+import TauCeti.CategoryTheory.ObjectProperty.Approximation.Perpendicular
 public import TauCeti.CategoryTheory.ObjectProperty.CotorsionPair.Basic
-public import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.OrthogonalDimension
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.OrthogonalDimension
+import TauCeti.CategoryTheory.ObjectProperty.HasFiniteResolution.ExtOrthogonal
+public import Mathlib.CategoryTheory.Abelian.Injective.Dimension
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+public import Mathlib.CategoryTheory.ObjectProperty.HasFiniteResolution.Basic
 
 /-!
 # Cotorsion pairs from bounded relative resolutions

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 import TauCeti.Analysis.Distribution.TemperateGrowth
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre
 import TauCeti.Analysis.SpecialFunctions.Pow.Scaling
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Real powers of the shifted Laplacian on the `L²` Bessel-potential scale

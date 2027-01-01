@@ -14,6 +14,8 @@ import TauCeti.LinearAlgebra.Lagrange
 import TauCeti.Order.Fin.Interlacing
 import TauCeti.RingTheory.Polynomial.Roots
 import TauCeti.RingTheory.Polynomial.Vieta
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Interlacing points and positive Lagrange weights

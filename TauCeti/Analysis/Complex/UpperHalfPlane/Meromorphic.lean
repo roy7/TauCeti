@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Manifold
 public import TauCeti.Analysis.Complex.RiemannSurface.Meromorphic
-public import TauCeti.Analysis.Meromorphic.BivariatePolynomial
+import TauCeti.Analysis.Meromorphic.BivariatePolynomial
 import TauCeti.Algebra.Polynomial.Bivariate.Evaluation
+public import TauCeti.Analysis.Meromorphic.Germ
+public import Mathlib.Algebra.Polynomial.Bivariate
 
 /-!
 # Meromorphic functions on the upper half-plane

@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.RingTheory.LocalRing.Pullback
-public import TauCeti.RingTheory.Pullback
+import TauCeti.RingTheory.Pullback
 
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.LinearAlgebra.Isomorphisms
@@ -19,6 +19,7 @@ import Mathlib.RingTheory.Finiteness.Finsupp
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.Tactic.Algebraize
 import TauCeti.RingTheory.Localization.Away.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Fiber products along a surjection

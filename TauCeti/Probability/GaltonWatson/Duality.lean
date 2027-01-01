@@ -14,6 +14,8 @@ import TauCeti.Probability.GaltonWatson.PoissonExtinction
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.MarkovChain.StrongMarkov.Basic
 import TauCeti.Probability.MarkovChain.Reachability
+import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.Probability.Process.PathLaw.Filtration
 
 /-!
 # The duality principle for Galton–Watson processes

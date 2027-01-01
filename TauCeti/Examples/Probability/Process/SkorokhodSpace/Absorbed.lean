@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.SkorokhodSpace.Absorbed
+import TauCeti.Probability.Process.SkorokhodSpace.Measurable
 
 /-!
 # Examples: a deterministic absorbed family

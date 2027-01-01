@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Algebra.Module.TransferInstance
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
-public import TauCeti.Algebra.Category.EquivariantModuleCat.Finite
-public import TauCeti.LinearAlgebra.Graded.LinearMap
+import TauCeti.Algebra.Category.EquivariantModuleCat.Finite
+import TauCeti.LinearAlgebra.Graded.LinearMap
 public import TauCeti.RepresentationTheory.GaloisGerb.Category
+public import TauCeti.Algebra.Category.EquivariantModuleCat.Abelian
 
 /-!
 # Linear structure on representations of a Galois gerb

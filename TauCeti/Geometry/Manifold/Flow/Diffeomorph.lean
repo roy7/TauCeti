@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Diffeomorph.Basic
-public import TauCeti.Geometry.Manifold.Flow.Related
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.Flow.Related
+public import TauCeti.Geometry.Manifold.Flow.Basic
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Diffeomorphisms intertwine maximal flows

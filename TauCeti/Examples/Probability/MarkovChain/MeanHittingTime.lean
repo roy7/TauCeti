@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.Probability.MarkovChain.Absorbing
-public import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+import TauCeti.Examples.Probability.MarkovChain.Absorbing
+import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+public import TauCeti.Probability.MarkovChain.Examples.Absorbing
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: mean hitting times and the first-step equations

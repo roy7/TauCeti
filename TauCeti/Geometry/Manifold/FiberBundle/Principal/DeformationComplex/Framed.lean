@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.DeformationComplex
-public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.Pointwise
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.CovariantDerivative.Parallel.Holonomy
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.RingTheory.Finiteness.Finsupp

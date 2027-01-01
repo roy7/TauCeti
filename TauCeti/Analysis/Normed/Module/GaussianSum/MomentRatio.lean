@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.GaussianSum.Basic
-public import TauCeti.Probability.Distributions.Gaussian.Norm.SingleCrossing
+import TauCeti.Probability.Distributions.Gaussian.Norm.SingleCrossing
+import TauCeti.Probability.Distributions.Gaussian.SInequality
+public import Mathlib.Probability.CDF
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # A width–perimeter test for Gaussian moment ratios

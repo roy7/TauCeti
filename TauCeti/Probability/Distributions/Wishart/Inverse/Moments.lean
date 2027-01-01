@@ -5,7 +5,7 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Probability.Distributions.InverseGamma.Moments
+import TauCeti.Probability.Distributions.InverseGamma.Moments
 public import TauCeti.Probability.Distributions.Wishart.Inverse.Basic
 
 import TauCeti.Analysis.Matrix.PosSemidef.Basic
@@ -16,6 +16,9 @@ import TauCeti.Probability.Distributions.Wishart.Bartlett
 import TauCeti.Probability.HasLaw
 import Mathlib.LinearAlgebra.Matrix.Swap
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
+public import TauCeti.Probability.Distributions.InverseGamma.Basic
+import TauCeti.Probability.Distributions.Gamma.Sqrt
+import TauCeti.Analysis.Matrix.MeasurableSpace
 
 /-!
 # Moments of the inverse-Wishart family

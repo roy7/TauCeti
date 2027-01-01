@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteOpenSubgroup
+import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteOpenSubgroup
 import Mathlib.GroupTheory.OrderOfElement
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 
 /-!
 # Principal powers of finite ideles modulo an open subgroup

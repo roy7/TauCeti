@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Antipode
+import TauCeti.Algebra.MonoidAlgebra.Antipode
 public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.BaseChange
-public import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
+import TauCeti.Topology.Algebra.Group.Profinite.CompletedGroupAlgebra.Map
+public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
+import Mathlib.RingTheory.HopfAlgebra.Convolution
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The antipode of a completed group algebra

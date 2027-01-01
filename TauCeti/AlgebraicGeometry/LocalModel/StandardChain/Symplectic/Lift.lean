@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.SesquilinearForm.Separating
 import TauCeti.Order.Fin.Neg
 import TauCeti.RingTheory.Grassmannian.Dual
 import TauCeti.RingTheory.LocalRing.Localization
+import TauCeti.RingTheory.Grassmannian.Chart.Locus
 
 /-!
 # Lifting points of the symplectic incidence scheme to local domains

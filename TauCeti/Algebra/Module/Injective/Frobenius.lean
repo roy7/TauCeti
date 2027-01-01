@@ -8,8 +8,9 @@ module
 public import Mathlib.LinearAlgebra.Contraction
 public import Mathlib.RingTheory.TensorProduct.Free
 public import TauCeti.Algebra.Algebra.Frobenius.Basic
-public import TauCeti.Algebra.Module.Injective.Dual
+import TauCeti.Algebra.Module.Injective.Dual
 import TauCeti.Algebra.Module.Injective.DivisionRing
+import TauCeti.Algebra.Module.Injective.SelfInjective
 
 /-!
 # Projective and injective modules over a Frobenius algebra coincide

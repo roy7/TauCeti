@@ -16,6 +16,7 @@ import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Analysis.Normed.Algebra.GelfandRadius
 import TauCeti.Analysis.Normed.Algebra.Logarithm.Inverse
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
 
 /-!
 # The Banach algebra logarithm under a spectral radius condition

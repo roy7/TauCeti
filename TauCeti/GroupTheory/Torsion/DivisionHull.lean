@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Module.Submodule.Saturation
 
 import TauCeti.Algebra.Module.LocalizedModule.Saturation
 import TauCeti.Algebra.Module.Submodule.Lattice
+public import Mathlib.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The division hull of a subgroup

@@ -5,10 +5,17 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CharacterLattice
-public import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.CharacterLattice
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Torsion
 import TauCeti.Algebra.Group.Equiv.Pow
+import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
+public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Detecting tori by geometric characters

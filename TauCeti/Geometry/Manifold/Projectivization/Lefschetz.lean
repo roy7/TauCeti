@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Cell.Connectivity
-public import TauCeti.Geometry.Manifold.RegularValue.Polynomial
+import TauCeti.Geometry.Manifold.Morse.Cell.Connectivity
+import TauCeti.Geometry.Manifold.RegularValue.Polynomial
 public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
-public import TauCeti.Topology.Algebra.Projectivization
+import TauCeti.Topology.Algebra.Projectivization
 
 import TauCeti.Geometry.Manifold.Complex.ReciprocalExhaustion
 import TauCeti.Topology.Algebra.Projectivization.AffineDistance
 import TauCeti.Topology.Algebra.Projectivization.ZeroLocus
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import Mathlib.Topology.Algebra.Projectivization
+public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lefschetz hyperplane theorems in homotopy and homology

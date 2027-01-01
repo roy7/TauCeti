@@ -13,6 +13,7 @@ public import TauCeti.NumberTheory.ModularForms.DiamondOperators
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Units
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # Twisting modular forms by functions modulo `M`

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Complexification
-public import TauCeti.LinearAlgebra.Complex.Conjugation
+import TauCeti.LinearAlgebra.Complex.Conjugation
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Complex conjugation on the Hilbert-space complexification

@@ -15,6 +15,10 @@ import TauCeti.CategoryTheory.Sites.Over.Pullback
 import TauCeti.CategoryTheory.Comma.Over.ChosenPullback
 import TauCeti.AlgebraicGeometry.LineBundle.Rigidified.Automorphisms
 import Mathlib.CategoryTheory.Sites.Descent.DescentDataPrime
+import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Fpqc descent of rigidified Picard classes

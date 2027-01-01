@@ -7,9 +7,9 @@ module
 
 public import TauCeti.MeasureTheory.Measure.HermitianPlace.Finite
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
-public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt.HaarChar
+import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt.HaarChar
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Data
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
 import Mathlib.Topology.Algebra.Valued.WithZeroMulInt
 import TauCeti.Algebra.Star.SelfAdjoint
@@ -23,6 +23,9 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.Borel
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegers
 import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.RingTheory.DedekindDomain.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The completions of a CM field at finitely many places as a finite place

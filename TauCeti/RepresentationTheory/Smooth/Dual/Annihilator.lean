@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Smooth.Dual.Biduality
+import TauCeti.RepresentationTheory.Smooth.Dual.Biduality
 import TauCeti.RepresentationTheory.Subrepresentation.Quotient
+public import TauCeti.RepresentationTheory.Smooth.Admissible
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
+public import TauCeti.RepresentationTheory.Smooth.Dual.Basic
 
 /-!
 # Annihilators in the smooth dual, and the smooth dual of an irreducible representation

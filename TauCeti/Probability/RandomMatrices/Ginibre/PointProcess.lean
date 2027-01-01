@@ -14,6 +14,9 @@ import Mathlib.Analysis.Complex.Isometry
 import TauCeti.Probability.Determinantal.Correlation
 import TauCeti.Probability.Determinantal.Map
 import TauCeti.Probability.RandomMatrices.Ginibre.Eigenvalues
+public import TauCeti.Probability.Determinantal.Count
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The point process of complex Ginibre eigenvalues

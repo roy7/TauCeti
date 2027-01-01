@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Sylvester.Basic
+import TauCeti.Analysis.InnerProductSpace.Sylvester.Basic
 public import Mathlib.Analysis.InnerProductSpace.Positive
 public import Mathlib.Algebra.Algebra.StrictPositivity
 public import Mathlib.Analysis.Calculus.FDeriv.Mul
 public import Mathlib.Topology.Algebra.Module.Equiv.Submodule
+public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
 
 /-!
 # Positive Sylvester equations and the derivative of squaring

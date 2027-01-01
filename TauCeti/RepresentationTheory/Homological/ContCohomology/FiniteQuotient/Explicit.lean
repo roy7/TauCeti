@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Invariants
+public import TauCeti.Topology.Algebra.GroupAction.FixedPoints
 
 /-!
 # The explicit low-degree finite-quotient systems

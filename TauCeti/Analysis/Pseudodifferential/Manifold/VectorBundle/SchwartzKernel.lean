@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothin
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.BundleDistribution
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.ProperSupport
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Restriction
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Schwartz kernel of a pseudodifferential operator between vector bundles

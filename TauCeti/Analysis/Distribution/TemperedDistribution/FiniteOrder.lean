@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.Duality
-public import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+import TauCeti.Analysis.Sobolev.BesselPotential.Duality
+import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Analysis.Distribution.TemperedDistribution.Seminorm
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding.Schwartz
 import TauCeti.Analysis.Sobolev.BesselPotential.Multiplication
 import TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Deriv
+public import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Tempered distributions have finite weighted Sobolev order

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Chebyshev
-public import TauCeti.NumberTheory.Height.Arakelov.PolynomialValues
-public import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import TauCeti.NumberTheory.Height.Arakelov.PolynomialValues
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
 import TauCeti.Algebra.Order.Antidiag.Finsupp.Equiv
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.Analysis.MvPolynomial.L1Norm
@@ -16,6 +16,11 @@ import TauCeti.Data.ZMod.Count
 import TauCeti.NumberTheory.Height.FiniteOrder
 import TauCeti.NumberTheory.Height.NumberField
 import TauCeti.NumberTheory.LcmUpto
+import Mathlib.NumberTheory.Height.Projectivization
+public import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.RingTheory.Binomial
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The integer coefficients of Yu's auxiliary function

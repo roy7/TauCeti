@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors, Chris Birkbeck, David Kurniadi Angdinata
 module
 
 public import Mathlib.Algebra.CubicDiscriminant
-public import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Discriminant
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Discriminant
 -- Proof-only, and not reachable transitively: `Torsion/Discriminant.lean` imports this
 -- module non-publicly, so `evalEval_ψ₂_of_isCharNeTwoNF` is not re-exported through it.
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 -- Proof-only: `sq_dvd_cubic_discr`.
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.CubicDiscriminant
-public import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
+import TauCeti.AlgebraicGeometry.EllipticCurve.NormalForms
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NagellLutz
+public import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 
 /-!
 # The Nagell–Lutz theorem for a short Weierstrass model

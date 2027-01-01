@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Character
+import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Character
 public import TauCeti.RepresentationTheory.LinearCharacter.Basic
-public import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
+import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
 public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
 import TauCeti.Topology.Homotopy.Monodromy.Functoriality
 import TauCeti.Topology.VectorBundle.Orientation.Cover.FundamentalGroup
+public import TauCeti.Topology.Homotopy.Monodromy.SignCharacter
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.InducedMaps
 
 /-!
 # The orientation character of a real vector bundle

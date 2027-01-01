@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-public import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Algebra.Lie.Orthogonal.Basic
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnitaryTransvection
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Isometry.Basic
@@ -18,6 +18,8 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Adjugate
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+public import Mathlib.Algebra.Lie.Classical
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # The indefinite unitary group `U(p, q)`

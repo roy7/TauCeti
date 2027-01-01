@@ -17,6 +17,8 @@ import TauCeti.Analysis.Sobolev.Dilation
 import TauCeti.Analysis.Distribution.TestFunction.Dilation
 import TauCeti.Analysis.Distribution.TestFunction.Translation
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
+import TauCeti.Data.ENNReal.Holder
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Concentrating bumps and the critical Sobolev embedding

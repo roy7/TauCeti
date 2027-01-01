@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Component
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.Representability
+import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.Injective
+import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.ConstRepresentability
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The degree components of the projective-line Picard sheaf

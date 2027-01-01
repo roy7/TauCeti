@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Approximation.Poisson.IsolatedCount
+import TauCeti.Probability.Approximation.Poisson.IsolatedCount
 import Mathlib.Analysis.Complex.ExponentialBounds
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
 import TauCeti.MeasureTheory.Measure.TotalVariation.Countable
 import TauCeti.Probability.Combinatorics.BinomialRandomGraph.LogTime
 import TauCeti.Probability.Distributions.Poisson.Basic
+import TauCeti.Probability.Combinatorics.BinomialRandomGraph.IsolatedCount
+public import TauCeti.Combinatorics.SimpleGraph.IsolatedCount
+public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # Checks for the Poisson approximation of the isolated-vertex count

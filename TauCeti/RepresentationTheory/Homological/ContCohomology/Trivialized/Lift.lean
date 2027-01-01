@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialized.Corestriction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialized.Corestriction
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Trivialized
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Lifting trivialised cocycles from a subgroup of index prime to `ℓ`

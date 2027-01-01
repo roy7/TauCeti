@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors, Codex
 -/
 module
 
-public import TauCeti.Probability.RandomMatrix.Compressible
-public import TauCeti.Probability.RandomMatrix.InvertibilityViaDistance
-public import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
+import TauCeti.Probability.RandomMatrix.Compressible
+import TauCeti.Probability.RandomMatrix.InvertibilityViaDistance
+import TauCeti.Analysis.InnerProductSpace.SingularValues.Least
 import TauCeti.Probability.RandomMatrix.ColumnDistance.Basic
+public import Mathlib.Probability.Moments.SubGaussian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Reduction for the least singular value

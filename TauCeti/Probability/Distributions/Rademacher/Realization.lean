@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Rademacher.Moment
-public import TauCeti.Probability.Distributions.Rademacher.Int
+import TauCeti.Probability.Distributions.Rademacher.Moment
+import TauCeti.Probability.Distributions.Rademacher.Int
 public import TauCeti.Analysis.Normed.Module.RademacherSum.Basic
-public import TauCeti.Probability.RandomSums.Realization
+import TauCeti.Probability.RandomSums.Realization
+public import TauCeti.Probability.RandomSums.Norm
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+import TauCeti.MeasureTheory.Group.Arithmetic
 
 /-!
 # Realizations of Rademacher moments

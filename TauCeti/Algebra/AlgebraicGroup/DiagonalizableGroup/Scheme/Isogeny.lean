@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Isogeny
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Isogeny
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Scheme.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Isomorphism
+public import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Basic
 
 /-!
 # The character criterion for diagonalizable group-scheme isogenies

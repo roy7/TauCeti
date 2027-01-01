@@ -7,13 +7,15 @@ module
 
 public import Mathlib.Topology.Compactness.Paracompact
 public import Mathlib.Analysis.Complex.Tietze
-public import TauCeti.Topology.VectorBundle.Riemannian.FiniteDimensional
+import TauCeti.Topology.VectorBundle.Riemannian.FiniteDimensional
 public import TauCeti.Topology.VectorBundle.SymmetricBilinear
 import TauCeti.Topology.VectorBundle.Bilinear
 import TauCeti.Topology.VectorBundle.Extension
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
 import TauCeti.Topology.VectorBundle.Section.Basic
 import TauCeti.Topology.VectorBundle.Smul
+public import Mathlib.Topology.VectorBundle.Riemannian
+import Mathlib.Topology.VectorBundle.FiniteDimensional
 
 /-!
 # Extending continuous Riemannian metrics from a closed set

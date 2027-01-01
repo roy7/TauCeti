@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.GradedMatrix
-public import TauCeti.RingTheory.NovikovSeries.LaurentSeries
-public import TauCeti.RingTheory.NovikovSeries.TorsionClass
-public import TauCeti.RingTheory.NovikovSeries.TotalQuotient
+import TauCeti.RingTheory.NovikovSeries.LaurentSeries
+import TauCeti.RingTheory.NovikovSeries.TorsionClass
+import TauCeti.RingTheory.NovikovSeries.TotalQuotient
+public import TauCeti.RingTheory.NovikovSeries.Multiplication
+public import Mathlib.RingTheory.LaurentSeries
+import TauCeti.RingTheory.HahnSeries.Multiplication
+import TauCeti.GroupTheory.Finiteness
 
 /-!
 # Mixed field components of a Novikov ring with torsion and a nonzero period

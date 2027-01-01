@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Topology.Homeomorph.SetCongr
+import TauCeti.Topology.Homeomorph.SetCongr
 
 /-!
 # Euclidean coordinates on a closed ball in a finite-dimensional subspace

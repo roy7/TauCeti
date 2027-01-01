@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.FixedField
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Reduction
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Vélu's quotient coordinates

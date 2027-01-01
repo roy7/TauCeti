@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Map
+import TauCeti.RingTheory.Dagger.DaggerAlgebra.Map
 public import TauCeti.Topology.Algebra.Nonarchimedean.Quotient
 
 import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.RingTheory.Dagger.SupSeminorm
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Completion
+public import TauCeti.RingTheory.Dagger.GaussNorm
+import TauCeti.Analysis.Normed.Ring.Quotient.Basic
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
+public import TauCeti.RingTheory.Affinoid.SupSeminorm
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # The integral subring of a dagger algebra

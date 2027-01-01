@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.Analysis.Complex.Sqrt
 public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Normalization
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 
 /-!
 # The complex sum-of-squares normalization

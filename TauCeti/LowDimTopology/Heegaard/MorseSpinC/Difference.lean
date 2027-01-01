@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CriticalPairing.Difference
+import TauCeti.Geometry.Manifold.Morse.CriticalPairing.Difference
 public import TauCeti.LowDimTopology.Heegaard.MorseSpinC
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.Turaev
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.IntCohomology
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The difference of the `Spinᶜ` structures of two Heegaard generators

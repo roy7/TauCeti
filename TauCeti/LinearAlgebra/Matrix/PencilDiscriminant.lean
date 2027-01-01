@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.QuadraticDiscriminant
-public import TauCeti.LinearAlgebra.Matrix.QuadraticFormCongruence
-public import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
+import TauCeti.Algebra.QuadraticDiscriminant
+import TauCeti.LinearAlgebra.Matrix.QuadraticFormCongruence
+import TauCeti.LinearAlgebra.Matrix.SymplecticMultiplier
+public import Mathlib.LinearAlgebra.SymplecticGroup
+public import Mathlib.Algebra.QuadraticDiscriminant
+import Mathlib.Tactic.Positivity.Finset
+public import Mathlib.Order.Filter.Cofinite
 
 /-!
 # The discriminant of a matrix pencil realised over almost every prime

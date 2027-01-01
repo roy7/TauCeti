@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Dual.Homotopy
-public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
+import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Equivalence
 
 -- Biduality compares the component formulas of the signed dual functors, and the final
 -- descent uses the existing presentation of the homotopy dual as a quotient lift.

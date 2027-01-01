@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LSeries.WienerIkehara.Variants
+import TauCeti.NumberTheory.LSeries.WienerIkehara.Variants
 import TauCeti.Analysis.Convex.Cone.PositiveDual
+public import Mathlib.NumberTheory.LSeries.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Wiener--Ikehara theorem for coefficients in an ordered vector space

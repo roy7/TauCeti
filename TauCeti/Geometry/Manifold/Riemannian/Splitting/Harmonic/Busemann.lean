@@ -6,8 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Splitting.Busemann
-public import TauCeti.Geometry.Manifold.Riemannian.Splitting.Harmonic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Splitting.Harmonic.Basic
 import TauCeti.Geometry.Manifold.Riemannian.LengthSpace
+public import TauCeti.Geometry.Manifold.Riemannian.Splitting.ParallelGradient
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Splitting by a smooth harmonic Busemann function

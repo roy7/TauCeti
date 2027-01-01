@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Dagger.GaussNorm
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Separating a variable in overconvergent power series

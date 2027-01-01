@@ -7,6 +7,10 @@ module
 
 public import TauCeti.AlgebraicGeometry.Birational.DynamicalDegree
 public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Intersection
+public import Mathlib.Combinatorics.Quiver.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Data.Fin.VecNotation
 
 /-!
 # Examples: mixed degrees and dynamical degrees

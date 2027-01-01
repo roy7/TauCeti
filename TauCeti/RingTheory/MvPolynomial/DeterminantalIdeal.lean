@@ -9,10 +9,11 @@ public import Mathlib.Algebra.MvPolynomial.Supported
 public import Mathlib.GroupTheory.Complement
 public import Mathlib.RingTheory.MvPolynomial.DeterminantalIdeal
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
-public import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
 import TauCeti.Data.Fintype.Sort
 import TauCeti.LinearAlgebra.Matrix.Determinant.PluckerRelation
 import TauCeti.RingTheory.MvPolynomial.RegularSequence
+public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Alternating properties, sorted generators and Plücker relations for generic minors

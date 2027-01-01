@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.Euclidean
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.VectorBundle
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The intrinsic Euclidean normal vector bundle

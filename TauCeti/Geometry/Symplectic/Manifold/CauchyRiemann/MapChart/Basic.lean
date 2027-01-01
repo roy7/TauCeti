@@ -17,6 +17,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AlmostEverywhere
 import TauCeti.Topology.FiberBundle.Separation
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann section in a chart of the space of maps

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Hopf.PointConjugation
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Adjoint.Points
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Map
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Conjugation
 

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Hom
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Hom
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 public import TauCeti.Topology.Algebra.ValuationSubring
 import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.AdicPoint
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Basic
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Formal points over a Dedekind adic completion

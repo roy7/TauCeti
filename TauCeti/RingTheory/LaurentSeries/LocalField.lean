@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.LocalField.Basic
 public import TauCeti.NumberTheory.LocalField.Uniformizer
 public import TauCeti.RingTheory.LaurentSeries.Basic
-public import TauCeti.RingTheory.LaurentSeries.Valuation.Ring
+import TauCeti.RingTheory.LaurentSeries.Valuation.Ring
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 
 /-!

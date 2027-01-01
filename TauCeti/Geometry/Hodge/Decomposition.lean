@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.DirectSum.Module
 public import TauCeti.Geometry.Hodge.Structure
-public import TauCeti.LinearAlgebra.End.DiagonalAction
+import TauCeti.LinearAlgebra.End.DiagonalAction
 
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Order.SupIndep

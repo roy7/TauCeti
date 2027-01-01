@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
-public import TauCeti.Topology.Algebra.Group.Profinite.Completion
+import TauCeti.Topology.Algebra.Group.Profinite.Completion
+public import Mathlib.Topology.Algebra.Category.ProfiniteGrp.Completion
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Topology.MetricSpace.Polish
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The profinite integers as a profinite group

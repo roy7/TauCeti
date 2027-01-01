@@ -14,6 +14,9 @@ public import Mathlib.Probability.Independence.Basic
 import TauCeti.Probability.Exchangeability.MixedIID.Mixture
 import TauCeti.Probability.Exchangeability.Contractability
 import TauCeti.Probability.Exchangeability.IID
+import TauCeti.Probability.Exchangeability.MixedIID.Implications
+public import TauCeti.Probability.Exchangeability.Basic
+import TauCeti.MeasureTheory.Measure.ProductKernel
 
 /-!
 # The canonical conditionally i.i.d. process

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.Garnir.Basic
+import TauCeti.RepresentationTheory.Symmetric.YoungSubgroup.RowStandardTableau
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Descent along the parabolic Garnir shuffles

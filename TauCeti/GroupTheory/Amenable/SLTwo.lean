@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.GroupTheory.Amenable.DiscreteFoelner
+import TauCeti.GroupTheory.Amenable.DiscreteFoelner
 import TauCeti.GroupTheory.Amenable.FreeGroup
 import TauCeti.GroupTheory.FreeGroup.Linear
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+public import TauCeti.GroupTheory.Amenable.Foelner
+public import TauCeti.GroupTheory.Amenable.Basic
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Non-amenability of `SL(2, R)` over commutative rings of characteristic zero

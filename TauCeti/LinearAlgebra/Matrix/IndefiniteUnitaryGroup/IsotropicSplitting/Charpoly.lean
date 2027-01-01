@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.InvariantSubmodule
+import TauCeti.LinearAlgebra.Matrix.Charpoly.InvariantSubmodule
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting
 import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplitting.Radical
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical.Charpoly
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.RingTheory.LocalRing.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Characteristic polynomials on the stabiliser of an isotropic frame

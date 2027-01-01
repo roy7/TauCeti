@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Upper.Basic
 import TauCeti.Analysis.Complex.HasPrimitives.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Bounds
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 
 /-!
 # Functoriality and exact interpolation for Calderón's upper complex method

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import Mathlib.Topology.Compactness.Compact
 import TauCeti.Geometry.Manifold.Complex.MaximumPrinciple.Infinity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Pseudoholomorphic curves with holomorphic projection lie in the strip

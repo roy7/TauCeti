@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GLPos.Basic
 public import TauCeti.NumberTheory.NumberField.TotallyPositive
 public import TauCeti.NumberTheory.Quaternion.Fuchsian.RealSplitting
 import TauCeti.Algebra.Quaternion.Definite
+public import TauCeti.Algebra.Order.Ring.Units
 
 /-!
 # The positive unit group of a real splitting

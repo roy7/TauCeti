@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Artanh
 public import TauCeti.Geometry.Manifold.Flow.Basic
 public import Mathlib.Geometry.Euclidean.Angle.Unoriented.Basic
-public import TauCeti.Geometry.Manifold.Morse.GradientFlow
+import TauCeti.Geometry.Manifold.Morse.GradientFlow
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 import TauCeti.Analysis.ODE.ScalarLinear
@@ -19,6 +19,12 @@ import TauCeti.Geometry.Manifold.Morse.Sphere.Meridian
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.Trajectory
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Gradient
+import TauCeti.Geometry.Manifold.Morse.Sphere.Degenerate
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The negative gradient flow of the height function on the sphere

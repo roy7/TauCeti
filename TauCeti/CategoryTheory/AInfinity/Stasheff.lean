@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Coderivation
-public import TauCeti.CategoryTheory.Graded.ComposableWords
+import TauCeti.Algebra.Homology.AInfinity.Coderivation
+import TauCeti.CategoryTheory.Graded.ComposableWords
+public import TauCeti.CategoryTheory.Graded.TotalHom
+public import TauCeti.Algebra.Homology.AInfinity.Stasheff
 
 /-!
 # Stasheff identities of path-compatible operations

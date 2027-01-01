@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Lattice
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Lattice
 import TauCeti.Algebra.Group.Submonoid.Closure
 import TauCeti.LinearAlgebra.Matrix.Gram.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E8.Basic
+public import TauCeti.LinearAlgebra.RootSystem.DynkinType
 
 /-!
 # The simply connected root datum of type `E₈`

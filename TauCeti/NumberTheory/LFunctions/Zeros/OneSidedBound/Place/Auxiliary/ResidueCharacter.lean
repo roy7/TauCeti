@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.Auxiliary.Level
 public import TauCeti.NumberTheory.NumberField.Ideal.ResidueCharacter.Completion
+import TauCeti.NumberTheory.NumberField.Ideal.ResidueCharacter.Basic
 
 /-!
 # Residue characters at the auxiliary places

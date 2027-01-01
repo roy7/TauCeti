@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.Biprod
+import TauCeti.Algebra.Homology.ModuleCat.Biprod
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Relative
+import TauCeti.AlgebraicTopology.Singular.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Mayer–Vietoris connecting morphisms and cup products

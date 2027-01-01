@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.Valuation.PValuation.Invariants
 public import TauCeti.RingTheory.Valuation.PValuation.Kochen
 import Mathlib.RingTheory.Valuation.LocalSubring
 import TauCeti.RingTheory.Henselian.IntegrallyClosed
+import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Formally p-adic fields

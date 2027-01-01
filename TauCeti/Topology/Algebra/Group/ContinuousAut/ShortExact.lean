@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congr
-public import TauCeti.Topology.Algebra.Group.ContinuousAut.OuterAction
+import TauCeti.Topology.Algebra.Group.ContinuousAut.Congr
+import TauCeti.Topology.Algebra.Group.ContinuousAut.OuterAction
 public import TauCeti.Topology.Algebra.Group.Extension
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.Congruence
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Short exact sequences of topological groups and their outer actions

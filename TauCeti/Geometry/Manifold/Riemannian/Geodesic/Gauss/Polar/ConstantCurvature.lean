@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Jacobian
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Metric.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Metric.Basic
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The polar Jacobian in constant curvature

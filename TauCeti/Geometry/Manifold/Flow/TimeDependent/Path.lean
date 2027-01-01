@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContinuousMap.Family
+import TauCeti.Analysis.Calculus.ContinuousMap.Family
 public import TauCeti.Geometry.Manifold.Flow.Periodic
-public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Global
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Global
+import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moving paths by a time-dependent flow

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.UnitDisc.Basic
+import TauCeti.Analysis.Complex.UnitDisc.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.Atlas
+public import Mathlib.Analysis.Complex.UnitDisc.Basic
 
 /-!
 # The punctured unit disc as a complex manifold

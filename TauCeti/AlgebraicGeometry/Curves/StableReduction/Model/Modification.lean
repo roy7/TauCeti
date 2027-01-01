@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
 public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
 public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
 import TauCeti.AlgebraicGeometry.Morphisms.Flat.Image
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.IsoLocus

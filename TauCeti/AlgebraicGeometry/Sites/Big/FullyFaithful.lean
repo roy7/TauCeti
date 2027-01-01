@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Big.SmallZariski
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The functor `F ↦ F^a` to big-site modules is fully faithful

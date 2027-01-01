@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
-public import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
-public import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
+import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
+import TauCeti.Analysis.BoundedVariation.Weighted.Gaussian.Basic
+import TauCeti.Analysis.BoundedVariation.Weighted.VariationMeasure
 public import Mathlib.Probability.Distributions.Gaussian.Real
 public import TauCeti.Topology.ConnectedComponents
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
@@ -15,6 +15,10 @@ import Mathlib.MeasureTheory.Measure.Regular
 import TauCeti.Analysis.BoundedVariation.OneDimensional.Structure
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Topology.Algebra.InfiniteSum.ENNReal
+public import TauCeti.Analysis.BoundedVariation.Weighted.Basic
+public import TauCeti.Analysis.BoundedVariation.VariationMeasure
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Weighted perimeter on the line

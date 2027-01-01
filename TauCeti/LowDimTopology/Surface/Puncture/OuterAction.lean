@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Surface.Puncture.Connected
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Monodromy.MappingClassAction
+public import TauCeti.LowDimTopology.Surface.Orientation.MappingClass
 
 /-!
 # The outer action of the mapping class group of a punctured surface

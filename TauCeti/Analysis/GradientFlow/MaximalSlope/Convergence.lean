@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.GradientFlow.MaximalSlope.Basic
 import Mathlib.Topology.Instances.EReal.Lemmas
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Limits of curves of maximal slope

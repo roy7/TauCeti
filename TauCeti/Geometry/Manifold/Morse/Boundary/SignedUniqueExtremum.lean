@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+public import TauCeti.Geometry.Manifold.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The integral Morse boundary at a unique maximum and a unique minimum

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
+import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 public import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.SquareClass
 import TauCeti.NumberTheory.QuadraticForm.Global.HilbertSymbol
 import TauCeti.NumberTheory.QuadraticForm.Global.Ternary.Basic
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 
 /-!
 # A finite obstruction invisible over `ℝ`

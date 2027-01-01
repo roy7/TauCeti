@@ -7,8 +7,8 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Basic
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
-public import TauCeti.RingTheory.Length.Localization
-public import TauCeti.RingTheory.Length.SMulTop
+import TauCeti.RingTheory.Length.Localization
+import TauCeti.RingTheory.Length.SMulTop
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.RingTheory.DedekindDomain.Factorization
 import Mathlib.RingTheory.Flat.TorsionFree
@@ -16,6 +16,7 @@ import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 import TauCeti.RingTheory.DedekindDomain.ModuleDecomposition
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.Restriction
+public import Mathlib.RingTheory.Length
 
 /-!
 # Lengths of quotients over Dedekind domains

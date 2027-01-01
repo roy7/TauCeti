@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Principal
 public import TauCeti.AlgebraicGeometry.Chow.Basic
 public import TauCeti.AlgebraicGeometry.Chow.PDivisor.Basic
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Noetherian
 public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 public import TauCeti.Topology.LocallyFinsupp.Indicator
-public import TauCeti.Topology.LocallyFinsupp.LocallyFiniteSum
+import TauCeti.Topology.LocallyFinsupp.LocallyFiniteSum
 import TauCeti.AlgebraicGeometry.Chow.DivisorClass
 import TauCeti.AlgebraicGeometry.Chow.TopDimension
 import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Restriction
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-!
 # Intersection of a `P`-divisor with cycles

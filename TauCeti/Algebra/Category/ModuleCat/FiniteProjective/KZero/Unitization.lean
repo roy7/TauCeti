@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Algebra.Unitization
 public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Prod
+import TauCeti.LinearAlgebra.Matrix.Idempotent.Equivalence
 
 /-!
 # Relative projective `K₀` of a nonunital algebra

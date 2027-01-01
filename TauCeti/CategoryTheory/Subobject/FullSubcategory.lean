@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 public import Mathlib.CategoryTheory.Simple
 public import Mathlib.CategoryTheory.Subobject.Basic
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
-public import TauCeti.CategoryTheory.Subobject.Functor
+import TauCeti.CategoryTheory.Subobject.Functor
 import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 
 /-!

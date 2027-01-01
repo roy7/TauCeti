@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Coxeter
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.DegreeWeight
 import TauCeti.LinearAlgebra.Matrix.Cartan.Coxeter.Matrix
+import TauCeti.LinearAlgebra.Matrix.Cartan.Realization.CoxeterSystem
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The dot action of the Weyl group of a Cartan datum

@@ -7,11 +7,14 @@ module
 
 public import Mathlib.GroupTheory.Perm.Fin
 public import TauCeti.FieldTheory.FunctionField.Belyi.Basic
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Equiv
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.LocalData
 public import TauCeti.FieldTheory.RatFunc.Mobius
 import Mathlib.LinearAlgebra.Matrix.Notation
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Permuting the branch points of an algebraic Belyi pair

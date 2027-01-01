@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.BasicOpen
-public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
-public import TauCeti.RingTheory.KoszulComplex.SupportedGenerator
+import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.BasicOpen
+import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
+import TauCeti.RingTheory.KoszulComplex.SupportedGenerator
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 /-!

@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
-public import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
+import TauCeti.Algebra.Homology.HomologicalComplex.Biprod
 public import TauCeti.Geometry.Hodge.DolbeaultComplex.Filtration
+public import Mathlib.Algebra.Homology.HomologicalComplexBiprod
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # A real Dolbeault complex as the complexification of its real twists

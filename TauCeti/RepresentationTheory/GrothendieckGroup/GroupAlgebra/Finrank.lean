@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Finrank
+import TauCeti.RepresentationTheory.GrothendieckGroup.Finrank
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induction
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
-public import TauCeti.GroupTheory.Index.Prime.Part
+import TauCeti.GroupTheory.Index.Prime.Part
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dimension and induction in the Grothendieck group of a group algebra

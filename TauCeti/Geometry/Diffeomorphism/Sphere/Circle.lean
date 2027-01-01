@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Sphere.Isotopy
+import TauCeti.Geometry.Diffeomorphism.Sphere.Isotopy
 public import TauCeti.Geometry.Diffeomorphism.AddCircle
 public import TauCeti.Geometry.Diffeomorphism.Congr
 public import TauCeti.Geometry.Manifold.Instances.AddCircle.Circle
@@ -16,6 +16,7 @@ import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Path
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.Homotopy.Homotopic.Rel
 import TauCeti.Topology.Circle.AddCircle
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The diffeomorphism group of the circle

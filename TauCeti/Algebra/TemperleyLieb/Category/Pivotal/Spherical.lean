@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Basic
 public import TauCeti.Algebra.TemperleyLieb.Category.Trace
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Tensor
 
 /-!
 # The Temperley–Lieb category is spherical

@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.AppellHumbert.SelfDual
+import TauCeti.Analysis.Complex.AppellHumbert.SelfDual
 public import TauCeti.Analysis.Complex.AppellHumbert.StarDotProduct
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.RealCoordinates
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FrameLattice
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegralAdeles
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.FrameLattice
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.PiIntegralAdeles
 import TauCeti.NumberTheory.NumberField.CMField.Basic
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MixedImage
+import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
+public import TauCeti.Analysis.Complex.AppellHumbert.Positive
+public import TauCeti.Analysis.Complex.AppellHumbert.Translation
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
 
 /-!
 # The theta dictionary for the standard lattice

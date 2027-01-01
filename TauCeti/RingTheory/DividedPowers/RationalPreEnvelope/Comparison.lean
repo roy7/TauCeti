@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.AlgHom
+import TauCeti.RingTheory.AdicCompletion.AlgHom
 public import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Envelope
 import TauCeti.RingTheory.AdicCompletion.Extended
 import TauCeti.RingTheory.DividedPowers.DPMorphism
 import TauCeti.RingTheory.TensorProduct.Basic
+import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Comparison of divided power algebras with the rational pre-envelope

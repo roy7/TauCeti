@@ -11,6 +11,9 @@ import TauCeti.Algebra.LieRinehartAlgebra.SemiDirectSum
 import TauCeti.Algebra.Module.Projective.FreeComplement
 import TauCeti.Data.Finsupp.Multiset
 import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.RingTheory.MvPolynomial.RestrictTotalDegree
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Poincaré--Birkhoff--Witt theorem for Lie–Rinehart algebras

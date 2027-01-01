@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Leray.Naturality
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Leray.Naturality
 public import TauCeti.Topology.Sheaves.Cech.Basic
 
 import TauCeti.CategoryTheory.Limits.Lattice
+public import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.Leray.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Leray's theorem: Čech cohomology of a Leray cover computes sheaf cohomology

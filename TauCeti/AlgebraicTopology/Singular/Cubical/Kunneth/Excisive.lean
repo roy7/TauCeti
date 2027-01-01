@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth.Pair
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Homotopy
-public import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Relative.Homotopy
+import TauCeti.AlgebraicTopology.Singular.Excision
+import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
+public import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyCross
+import TauCeti.AlgebraicTopology.Singular.Triple
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The Künneth theorem for a product of pairs with an excisive couple in singular homology

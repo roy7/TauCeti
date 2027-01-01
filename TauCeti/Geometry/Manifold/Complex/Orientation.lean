@@ -10,14 +10,14 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 public import TauCeti.Geometry.Manifold.Complex.Euclidean
 public import TauCeti.Geometry.Manifold.IsManifold.RestrictScalars
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
 public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.LinearEquiv
-public import TauCeti.Geometry.Manifold.Orientation.Atlas
+import TauCeti.Geometry.Manifold.Orientation.Atlas
 public import TauCeti.Geometry.Manifold.Orientation.LinearEquiv
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Geometry.Manifold.Orientation.Prod
 public import TauCeti.Geometry.Manifold.Orientation.Pullback
-public import TauCeti.LinearAlgebra.Complex.Orientation
+import TauCeti.LinearAlgebra.Complex.Orientation
 import Mathlib.LinearAlgebra.Complex.Determinant
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
@@ -25,6 +25,8 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.LinearAlgebra.Orientation.Basic
 import TauCeti.Topology.Algebra.Module.Equiv.Prod
+import TauCeti.LinearAlgebra.Complex.Determinant
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The canonical orientation of a complex manifold

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
-public import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Length
 public import Mathlib.Algebra.Polynomial.Eval.Coeff
 
 /-!

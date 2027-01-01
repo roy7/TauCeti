@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Resolvent
-public import TauCeti.Analysis.Sobolev.Trace.OddReflection
+import TauCeti.Analysis.PDE.Regularity.Hessian.Resolvent
+import TauCeti.Analysis.Sobolev.Trace.OddReflection
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
-public import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
+import TauCeti.MeasureTheory.Function.Lp.ExtendByZero
 import TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.Basic
 import TauCeti.Analysis.Sobolev.Trace.Kernel
 import TauCeti.Analysis.Sobolev.Wkp.LinearIsometry
+public import TauCeti.Analysis.PDE.HeatKernel.Resolvent
+public import TauCeti.Analysis.Sobolev.Trace.Reflection.Basic
+import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # `W^{2,p}` solutions of `μ u - Δu = f` on a half-space with zero boundary values

@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Toric.Delzant.Irredundant
+import TauCeti.Geometry.Toric.Delzant.Irredundant
 
 import Mathlib.Analysis.Convex.Extrema
 import Mathlib.Analysis.LocallyConvex.Separation
 import TauCeti.Analysis.Convex.KreinMilman
 import TauCeti.Geometry.Toric.Delzant.TangentCone
+public import TauCeti.Geometry.Toric.Delzant.Labeled.Basic
+import TauCeti.Analysis.Convex.Polyhedron.TangentCone
 
 /-!
 # Polytopes from their vertex cones

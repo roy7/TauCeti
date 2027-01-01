@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.LiftingProperties.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Etale.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
 import TauCeti.AlgebraicGeometry.Morphisms.FormallyUnramified.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.UniversallyInjective.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Universal homeomorphisms lift against étale morphisms

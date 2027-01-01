@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.FlatBoundary
+import TauCeti.Analysis.PDE.Regularity.FlatBoundary
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 import Mathlib.Analysis.Calculus.AddTorsor.AffineMap
@@ -26,6 +26,9 @@ import TauCeti.MeasureTheory.Function.Lp.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 /-!
 # `H²` and `H^{m+2}` regularity up to a curved boundary

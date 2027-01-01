@@ -12,6 +12,7 @@ import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Tensor
 import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
 import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Map
 import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Restrict
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
 
 /-!
 # Line bundles and cohomology of the sheaf of units

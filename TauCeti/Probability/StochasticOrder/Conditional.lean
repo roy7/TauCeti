@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Truncation
+import TauCeti.Probability.Distributions.Truncation
 public import TauCeti.Probability.StochasticOrder.HazardRate
 
 /-!

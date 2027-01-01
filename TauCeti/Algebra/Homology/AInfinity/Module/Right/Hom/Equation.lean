@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Homotopy
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Unsuspended
+import TauCeti.Algebra.Homology.AInfinity.Module.Right.Suspension
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Component equations for right A-infinity module morphisms

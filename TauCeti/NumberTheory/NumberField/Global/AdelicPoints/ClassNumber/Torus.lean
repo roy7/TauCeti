@@ -22,6 +22,8 @@ import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.GaloisDescent
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
 # Finiteness of the class number of a torus

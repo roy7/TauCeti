@@ -11,6 +11,7 @@ import TauCeti.NumberTheory.ArithmeticFunction.OfPowerSeries
 import TauCeti.NumberTheory.Divisors
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
 import TauCeti.RingTheory.PowerSeries.ProdOneSubXPow
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Bell series of arithmetic functions

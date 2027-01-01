@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Analysis.Complex.Circle.Basic
 public import TauCeti.RepresentationTheory.Langlands.EvalIsobaricTwists
 
 import TauCeti.Data.Multiset.Filter
+public import Mathlib.Analysis.Complex.Circle
 
 /-!
 # Recovering local blocks from isobaric spectra

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry.FixingSubgroup
+import TauCeti.LinearAlgebra.BilinearForm.Isometry.FixingSubgroup
 public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Generating a symplectic plane by two transvection subgroups

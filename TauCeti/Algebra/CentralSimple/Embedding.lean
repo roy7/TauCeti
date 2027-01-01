@@ -8,6 +8,8 @@ module
 public import TauCeti.Algebra.CentralSimple.Index
 import TauCeti.Algebra.Algebra.Tower
 import TauCeti.Algebra.CentralSimple.Subfield
+import TauCeti.Algebra.CentralSimple.BaseChange
+import Mathlib.RingTheory.SimpleModule.WedderburnArtin
 
 /-!
 # Embeddings of fields into central simple algebras

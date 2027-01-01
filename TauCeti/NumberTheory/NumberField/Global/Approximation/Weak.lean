@@ -7,13 +7,15 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
-public import TauCeti.Analysis.AbsoluteValue.Equivalence
+import TauCeti.Analysis.AbsoluteValue.Equivalence
 public import TauCeti.NumberTheory.NumberField.Units.Signature.Integer
-public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
-public import TauCeti.RingTheory.Valuation.Approximation
+import TauCeti.NumberTheory.Padics.AlgebraicClosure.Basic
+import TauCeti.RingTheory.Valuation.Approximation
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Basic
 import TauCeti.NumberTheory.Padics.AbsoluteValue
+import TauCeti.NumberTheory.NumberField.SignApproximation
+public import Mathlib.NumberTheory.Padics.Complex
 
 /-!
 # Weak approximation at finite and infinite places

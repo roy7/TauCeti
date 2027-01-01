@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.Completed.Basic
 import TauCeti.NumberTheory.LFunctions.Zeros.Divisor
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Basic
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.LSeries.CompletedRiemannZeta
+import TauCeti.Analysis.Meromorphic.Divisor
 
 /-!
 # The entire completion of the Riemann zeta function

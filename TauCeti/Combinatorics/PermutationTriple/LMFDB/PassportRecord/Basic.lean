@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.PermutationTriple.Passport.Label
-public import TauCeti.Data.Multiset.Sort
+import TauCeti.Data.Multiset.Sort
 
 /-!
 # Passport records

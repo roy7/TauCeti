@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Prescription.Basic
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+import TauCeti.Algebra.Module.ZMod.Injective
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The second cohomology of the twisted coefficients `I(χ)/pⁱ`

@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Diagonal.TitsSystem
 import TauCeti.GroupTheory.TitsSystem.Parabolic.Normalizer
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 
 /-!
 # Pointwise normalizers of closed overgroups of the upper-triangular subgroup of `SLₙ₊₁`

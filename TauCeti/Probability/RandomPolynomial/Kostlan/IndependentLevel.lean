@@ -19,6 +19,9 @@ import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Probability.Independence.Pi
 import TauCeti.Probability.RandomPolynomial.KacRiceKernel
 import TauCeti.Statistics.Bayes.LinearGaussian.Evidence
+import TauCeti.Probability.Distributions.Gaussian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.InnerProductSpace.Calculus
 
 /-!
 # Kostlan systems at an independent Gaussian level

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
 public import Mathlib.RingTheory.Ideal.Quotient.Basic
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Infinite residue fields of complete Tate rings

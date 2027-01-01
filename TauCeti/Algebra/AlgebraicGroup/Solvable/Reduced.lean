@@ -12,6 +12,7 @@ import TauCeti.Algebra.AlgebraicGroup.Hopf.Commutator
 import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.RingTheory.Flat.TensorProduct
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.GroupTheory.Solvable.Basic
 
 /-!
 # Geometric solvability, dense morphisms, and base change

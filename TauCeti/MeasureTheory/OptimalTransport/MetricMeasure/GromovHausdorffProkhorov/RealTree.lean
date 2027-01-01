@@ -10,6 +10,7 @@ public import TauCeti.Topology.MetricSpace.RealTree.Basic
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Continuity
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Continuity
 import TauCeti.Topology.MetricSpace.GromovHausdorff.RealTree
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Gromov–Hausdorff–Prokhorov limits of measured real trees

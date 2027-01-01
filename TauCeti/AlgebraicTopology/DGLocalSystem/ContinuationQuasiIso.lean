@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.QuasiIso
-public import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
+import TauCeti.Algebra.Homology.DG.Twisted.QuasiIso
+import TauCeti.AlgebraicTopology.DGLocalSystem.LoopAlgebra
 public import TauCeti.AlgebraicTopology.DGLocalSystem.MarkedEvaluation
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Continuation maps over the loop chains with unit diagonal in the group ring

@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.MvPolynomial.JetPairing.Basic
 public import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.RingTheory.MvPowerSeries.Derivative
 import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.RingTheory.MvPowerSeries.Basic
 
 /-!
 # Linear substitution in the jet pairing

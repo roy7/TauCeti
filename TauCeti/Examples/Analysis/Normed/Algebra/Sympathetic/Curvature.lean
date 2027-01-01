@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.Sympathetic.Period.Basic
+import TauCeti.Analysis.Normed.Algebra.Sympathetic.Period.Basic
 
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+public import TauCeti.Analysis.Normed.Algebra.Sympathetic.Perfectoid.Basic
+public import TauCeti.Analysis.Normed.Algebra.Sympathetic.VectorSpace
+public import TauCeti.RingTheory.Perfectoid.BDeRham.Map
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Every sympathetic Vector Space embeds into a module over `B_dR⁺`

@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.StarConvex
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.MayerVietoris
-public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.DisjointUnion
-public import TauCeti.Geometry.Manifold.MayerVietoris
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
-public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
-public import TauCeti.Geometry.Manifold.ContMDiff.Atlas
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.StarConvex
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.MayerVietoris
+import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.DisjointUnion
+import TauCeti.Geometry.Manifold.MayerVietoris
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Orientation.OpenSubset
+import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.LinearAlgebra.Dimension.ErdosKaplansky
 import TauCeti.Geometry.Manifold.Metrizable
+public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 
 /-!
 # Poincaré duality

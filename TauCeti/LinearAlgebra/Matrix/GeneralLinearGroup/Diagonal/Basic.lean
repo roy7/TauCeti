@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 -- Permutation matrices provide the canonical normalizer action on diagonal matrices.
 public import Mathlib.LinearAlgebra.Matrix.Permutation
 -- `Subgroup.centralizer` and its maximal-commutative-subgroup API occur below.
-public import TauCeti.Algebra.Group.Subgroup.Centralizer
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 -- `Matrix.IsDiag` occurs in the statements below.
 public import Mathlib.LinearAlgebra.Matrix.IsDiag
 -- `Nat.card` occurs in the statement of `TauCeti.natCard_diagonalTorus`.

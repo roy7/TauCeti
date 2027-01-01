@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Degree
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sphere.Basic
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Sphere.Basic
+public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Cohomology.Basic
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Canonical divisors of the Riemann sphere and `h¹(𝒪)`

@@ -8,6 +8,9 @@ module
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Prime.Basic
 import TauCeti.CategoryTheory.ObjectProperty.Map
 import TauCeti.CategoryTheory.Triangulated.Dense
+import TauCeti.CategoryTheory.Triangulated.FullSubcategory
+import TauCeti.CategoryTheory.Monoidal.Subcategory
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Extension of thick tensor ideals along a dense full subcategory

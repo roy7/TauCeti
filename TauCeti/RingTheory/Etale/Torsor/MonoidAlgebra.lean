@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.Projective.Semilinear
+import TauCeti.Algebra.MonoidAlgebra.Projective.Semilinear
 public import TauCeti.RingTheory.Etale.Torsor.Basic
 
 import Mathlib.RingTheory.Flat.Stability

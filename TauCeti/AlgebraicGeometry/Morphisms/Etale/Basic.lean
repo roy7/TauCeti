@@ -21,6 +21,7 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Affine
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.RingTheory.Etale.Field
 import TauCeti.RingTheory.TotallySplit
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 
 /-!
 # Étale morphisms: open immersions, `X.Etale` basics, and rational points over a field

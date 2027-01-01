@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+import TauCeti.FieldTheory.FunctionField.Differential.Kaehler
 public import TauCeti.FieldTheory.FunctionField.Place.Basic
-public import TauCeti.FieldTheory.RatFunc.PowerTower
-public import TauCeti.RingTheory.Valuation.Discrete.Frobenius
+import TauCeti.FieldTheory.RatFunc.PowerTower
+import TauCeti.RingTheory.Valuation.Discrete.Frobenius
 import TauCeti.FieldTheory.Frobenius.Range
 import TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
 import TauCeti.RingTheory.Kaehler.PBasis
+import TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+public import TauCeti.FieldTheory.FunctionField.Basic
+import TauCeti.RingTheory.Kaehler.Separable
 
 /-!
 # Frobenius and separating elements of a function field

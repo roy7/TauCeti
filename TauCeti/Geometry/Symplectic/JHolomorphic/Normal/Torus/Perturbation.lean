@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Torus.TwistSign
 import TauCeti.Analysis.Normed.Operator.Banach
 import TauCeti.Geometry.Manifold.Algebra.Quotient.Tangent
 import TauCeti.Geometry.Manifold.ContMDiff.LineMap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # The twisted determinant signs of a torus are locally constant in the coefficients

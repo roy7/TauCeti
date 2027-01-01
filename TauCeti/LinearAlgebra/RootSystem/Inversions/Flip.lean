@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Flip
 public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
 import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Automorphism
 import TauCeti.LinearAlgebra.RootSystem.Indivisible
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Inversions on roots and on coroots

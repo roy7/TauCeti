@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Topology.VectorBundle.Associated.Circle.UniversalLine
 public import TauCeti.Topology.VectorBundle.Section.Divisor
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Slant
+import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass.Additive
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Lines with the divisor of a section of the twisted universal line

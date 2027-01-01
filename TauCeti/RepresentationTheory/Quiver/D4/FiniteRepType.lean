@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.D4.EulerForm
-public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Correspondence
+import TauCeti.RepresentationTheory.Quiver.D4.EulerForm
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Correspondence
+public import TauCeti.RepresentationTheory.Quiver.D4.Basic
+public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The `D₄` quiver has finite representation type

@@ -8,10 +8,13 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import Mathlib.RepresentationTheory.Irreducible
 public import Mathlib.Topology.Algebra.Group.Matrix
-public import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
+import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unique
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.Archimedean.Character
-public import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
+import TauCeti.RepresentationTheory.Continuous.Determinant.Basic
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # The one-dimensional representations of the archimedean Weil groups

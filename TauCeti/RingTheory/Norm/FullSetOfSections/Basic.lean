@@ -11,10 +11,12 @@ public import Mathlib.RingTheory.LocalProperties.Submodule
 public import Mathlib.RingTheory.LocalRing.Module
 public import Mathlib.RingTheory.Polynomial.Basic
 public import Mathlib.RingTheory.TensorProduct.Pi
-public import TauCeti.RingTheory.NormTrace.BaseChange
-public import TauCeti.RingTheory.NormTrace.Pi
+import TauCeti.RingTheory.NormTrace.BaseChange
+import TauCeti.RingTheory.NormTrace.Pi
 public import TauCeti.RingTheory.TensorProduct.Maps
 import Mathlib.RingTheory.Norm.Transitivity
+public import Mathlib.RingTheory.Trace.Defs
+public import Mathlib.RingTheory.Norm.Defs
 
 /-!
 # Full sets of sections

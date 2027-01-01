@@ -12,6 +12,16 @@ import TauCeti.AlgebraicTopology.SimplicialSet.Realization.FilteredColimit
 import TauCeti.AlgebraicTopology.SimplicialSet.Subcomplex
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.MappingSpace
 import TauCeti.CategoryTheory.Subfunctor.Pullback
+import Mathlib.CategoryTheory.Limits.Types.Pushouts
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Weak equivalences of simplicial sets are detected over simplices

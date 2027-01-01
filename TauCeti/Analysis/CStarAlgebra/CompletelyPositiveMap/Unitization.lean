@@ -9,7 +9,7 @@ public import Mathlib.Algebra.Order.Star.Unitization
 public import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 public import Mathlib.Analysis.CStarAlgebra.Unitization
 public import TauCeti.Algebra.Algebra.Unitization
-public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap
+import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap
 public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.CStarAlgebra.ApproximateUnit.Basic

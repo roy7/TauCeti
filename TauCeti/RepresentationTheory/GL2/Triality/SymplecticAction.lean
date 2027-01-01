@@ -9,6 +9,9 @@ public import TauCeti.RepresentationTheory.GL2.Triality.Action
 public import TauCeti.RepresentationTheory.GL2.Triality.SymplecticForm
 import Mathlib.Tactic.Ring
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The triality action is symplectic on the determinant-one locus

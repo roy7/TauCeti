@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 
 /-!
 # The symmetric algebra as a relative quadratic quotient

@@ -7,9 +7,14 @@ module
 
 public import Mathlib.FieldTheory.RatFunc.IntermediateField
 public import TauCeti.FieldTheory.RatFunc.Basic
-public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
 public import TauCeti.FieldTheory.FunctionField.Divisor.Eval
-public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Residue
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Residue
+import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Divisors of the rational function field

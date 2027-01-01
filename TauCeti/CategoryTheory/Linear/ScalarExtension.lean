@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Linear.DeligneProduct.Basic
-public import TauCeti.CategoryTheory.Preadditive.SingleObj
+import TauCeti.CategoryTheory.Preadditive.SingleObj
 public import Mathlib.CategoryTheory.Preadditive.Biproducts
 public import Mathlib.RingTheory.TensorProduct.Finite
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
 import TauCeti.LinearAlgebra.TensorProduct.Tower
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Extension of scalars of a linear category

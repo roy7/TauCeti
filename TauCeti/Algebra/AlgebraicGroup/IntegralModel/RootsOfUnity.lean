@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Basic
-public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Smooth
+import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.RootsOfUnity.Scheme
 
 /-!
 # `μ_p` over a ring of residue characteristic `p` is not a smooth model

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecificLimits.Basic
+import TauCeti.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Comparing growth rates of two sequences

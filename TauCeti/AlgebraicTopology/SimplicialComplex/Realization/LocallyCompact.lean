@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyFinite
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LocallyFinite
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Compact
 public import Mathlib.Topology.UnitInterval
+public import TauCeti.AlgebraicTopology.SimplicialComplex.LinkStar
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Locally compact realizations are locally finite

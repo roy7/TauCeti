@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.CompletelyMonotone.Laplace.Tauberian
+import TauCeti.Analysis.CompletelyMonotone.Laplace.Tauberian
 import TauCeti.Analysis.CompletelyMonotone.Laplace.Discrete
 import TauCeti.Analysis.Asymptotics.RegularVariation.Sequence
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+public import TauCeti.Analysis.Asymptotics.RegularVariation.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # The Hardy–Littlewood–Karamata theorem for power series

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.ModelTheory.BackAndForth.AtomicType
 public import Mathlib.Data.Fin.Tuple.Basic
-public import TauCeti.Data.Fin.Tuple.Basic
+import TauCeti.Data.Fin.Tuple.Basic
 public import Mathlib.SetTheory.Ordinal.Arithmetic
 
 /-!

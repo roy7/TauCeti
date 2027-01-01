@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Scheme.Basic
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Etale
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Etale
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # Étaleness of diagonalizable groups

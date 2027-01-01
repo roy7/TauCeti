@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Length
-public import TauCeti.RingTheory.Ideal.AffineBlowup.RegularPair
+import TauCeti.RingTheory.Ideal.AffineBlowup.RegularPair
 import Mathlib.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.RingTheory.Flat.Localization
@@ -15,6 +15,7 @@ import TauCeti.RingTheory.Ideal.Span.Pair
 import TauCeti.RingTheory.Length
 import TauCeti.RingTheory.Length.Localization
 import TauCeti.RingTheory.Localization.Colon
+public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
 
 /-!
 # The transform of an ideal on a chart of a quadratic transform

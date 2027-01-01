@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Tor
-public import TauCeti.Algebra.Homology.BalancedTor.Basic
+import TauCeti.Algebra.Homology.BalancedTor.Basic
 public import TauCeti.Algebra.Homology.BalancedTor.Swap
-public import TauCeti.CategoryTheory.Abelian.LeftDerived
-public import TauCeti.CategoryTheory.Abelian.LeftDerived.Additive
+import TauCeti.CategoryTheory.Abelian.LeftDerived
+import TauCeti.CategoryTheory.Abelian.LeftDerived.Additive
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Monoidal
+public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Tor over a commutative ring

@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.GroupTheory.TitsSystem.Bruhat.Exchange
-public import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Exchange
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.TitsSystem.Bruhat.Length
+public import TauCeti.GroupTheory.TitsSystem.Length
+public import Mathlib.GroupTheory.Coxeter.Length
 
 /-!
 # The Coxeter system of a Tits system

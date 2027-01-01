@@ -8,11 +8,13 @@ module
 public import TauCeti.NumberTheory.NewtonPolygon.Multiplicity
 public import TauCeti.NumberTheory.Padics.Complex.Basic
 public import TauCeti.NumberTheory.Padics.Complex.Valuation
-public import TauCeti.NumberTheory.Padics.LogGauge
+import TauCeti.NumberTheory.Padics.LogGauge
 public import TauCeti.RingTheory.PowerSeries.Entire.Topology
 public import TauCeti.RingTheory.PowerSeries.Taylor
 import TauCeti.NumberTheory.NewtonPolygon.QuadraticSeries
 import TauCeti.NumberTheory.NewtonPolygon.ZeroCount
+import TauCeti.RingTheory.PowerSeries.Entire.Product
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `p`-adic quadratic-exponent series `∑ p^(n²) Xⁿ`

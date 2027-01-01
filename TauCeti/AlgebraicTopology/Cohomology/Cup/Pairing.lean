@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.Kronecker
 public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
-public import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
+import TauCeti.AlgebraicTopology.Cohomology.IntegralCup
 public import TauCeti.LinearAlgebra.BilinearForm.Characteristic
 
 /-!

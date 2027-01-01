@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Calculus.CoordinateDeriv
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalOperator
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Bundle tests of the bundle of forms as compactly supported forms

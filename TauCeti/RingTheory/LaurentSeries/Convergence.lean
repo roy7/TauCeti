@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.LaurentSeries
 public import Mathlib.Topology.Algebra.InfiniteSum.Defs
-public import TauCeti.RingTheory.HahnSeries.EventualCoeff
+import TauCeti.RingTheory.HahnSeries.EventualCoeff
 public import TauCeti.RingTheory.HahnSeries.Map
 
 /-!

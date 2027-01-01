@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CWModel
+import TauCeti.Geometry.Manifold.Morse.CWModel
 import TauCeti.Geometry.Manifold.Morse.Generic.PartialSmooth
+public import TauCeti.Geometry.Manifold.RegularValue
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Finite CW type of a regular sublevel

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.BasedLoop.Coherence
-public import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.BasedLoop.Coherence
+import TauCeti.Topology.Homotopy.HomotopyGroup.CompactApproximation
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.BasedLoop.Homology
+public import TauCeti.Topology.Homotopy.HomotopyGroup.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Homotopy classes and homotopy groups of the based loop space from broken geodesics

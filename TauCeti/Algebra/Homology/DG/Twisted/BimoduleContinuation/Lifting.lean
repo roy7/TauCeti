@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Homotopy
-public import TauCeti.Algebra.Homology.DG.Twisted.LeftModule
+import TauCeti.Algebra.Homology.DG.Twisted.LeftModule
 import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.Lifting
 
 /-!

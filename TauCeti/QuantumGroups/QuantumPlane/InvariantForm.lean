@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearMap
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Antipode
 public import TauCeti.QuantumGroups.QuantumPlane.HomogeneousModule
 import Mathlib.LinearAlgebra.Basis.Bilinear
 import Mathlib.Tactic.Ring

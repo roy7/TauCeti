@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
-public import TauCeti.RingTheory.MvPolynomial.Quotient.LinearRelations
+import TauCeti.RingTheory.MvPolynomial.Quotient.LinearRelations
 import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
 import TauCeti.RingTheory.Regular.RegularSequence

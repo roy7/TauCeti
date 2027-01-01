@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
+import TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
+public import TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # S-class groups of function fields

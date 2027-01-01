@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Weierstrass
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
-public import TauCeti.RingTheory.Polynomial.Monic.Radical
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Domain
+import TauCeti.RingTheory.Polynomial.Monic.Radical
 import Mathlib.FieldTheory.Separable
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import Mathlib.RingTheory.Localization.FractionRing

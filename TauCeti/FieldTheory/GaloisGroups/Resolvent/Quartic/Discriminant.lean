@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quartic.Basic
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Discriminants of quartics and their resolvent cubics

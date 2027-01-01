@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.Propagator
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.Deriv.Inv
+import Mathlib.Analysis.SpecialFunctions.Exponential
+import Mathlib.Analysis.Calculus.Deriv.Linear
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Propagators of coefficients depending on a parameter

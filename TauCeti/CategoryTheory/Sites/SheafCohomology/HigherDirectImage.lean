@@ -7,10 +7,12 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.RightDerived
 public import TauCeti.CategoryTheory.Sites.Continuous
-public import TauCeti.CategoryTheory.Sites.Homology
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
+import TauCeti.CategoryTheory.Sites.Homology
+import TauCeti.CategoryTheory.Sites.SheafCohomology.AcyclicResolution
 
 import TauCeti.CategoryTheory.Abelian.RightDerived
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+import TauCeti.Algebra.Homology.Single.Kernel
 
 /-!
 # Higher direct images along a morphism of sites

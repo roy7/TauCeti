@@ -11,6 +11,8 @@ public import TauCeti.Geometry.Symplectic.Lagrangian.Mostly
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LagrangianEmbedding
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Checks: mostly Lagrangian subsets

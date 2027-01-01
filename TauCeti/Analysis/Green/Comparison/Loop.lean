@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.Comparison.Boundary.Components
+import TauCeti.Analysis.Green.Comparison.Boundary.Components
+public import TauCeti.Analysis.Green.DifferentialForm
+public import TauCeti.Analysis.Green.Comparison.Area.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+public import TauCeti.Geometry.Manifold.Boundary.InducedOrientation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Manifold Stokes as closed-loop Green

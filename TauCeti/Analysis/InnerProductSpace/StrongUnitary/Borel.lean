@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.StrongUnitary.Basic
-public import TauCeti.MeasureTheory.Constructions.Polish.SeparatesPoints
+import TauCeti.MeasureTheory.Constructions.Polish.SeparatesPoints
 import TauCeti.MeasureTheory.MeasurableSpace.Comap
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 /-!
 # Borel structure and matrix-coefficient measurability on `StrongUnitary`

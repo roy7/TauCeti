@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.FunctionField.Belyi.Model.Basic
-public import TauCeti.FieldTheory.Normal.Embeddings
+import TauCeti.FieldTheory.Normal.Embeddings
+public import TauCeti.Algebra.GroupAction.AlgHom
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Embeddings of a field of definition and the Galois orbit

@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
-public import TauCeti.RingTheory.Henselian.Semiperfect
+import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Semiperfect
+import TauCeti.RingTheory.Henselian.Semiperfect
+public import TauCeti.CategoryTheory.Preadditive.KrullSchmidt.Basic
+import TauCeti.RingTheory.Idempotents.Semiperfect
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.CategoryTheory.Linear.Basic
+public import Mathlib.RingTheory.Idempotents
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Krull-Schmidt categories over a Henselian local ring

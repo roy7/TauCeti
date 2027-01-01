@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GoodReduction.Subscheme
-public import TauCeti.RingTheory.AdicCompletion.DiscreteValuationRing
+import TauCeti.RingTheory.AdicCompletion.DiscreteValuationRing
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GenericFiber
+public import TauCeti.RingTheory.AdicCompletion.LocalRing
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import TauCeti.RingTheory.RegularLocalRing.Basic
 
 /-!
 # Good reduction of closed subschemes under change of the base

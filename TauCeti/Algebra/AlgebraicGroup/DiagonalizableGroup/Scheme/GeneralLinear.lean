@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Scheme.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
-public import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
+import TauCeti.Algebra.AlgebraicGroup.Representation.Embedding
+import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Scheme
 
 /-!
 # Diagonal representations of a diagonalizable group

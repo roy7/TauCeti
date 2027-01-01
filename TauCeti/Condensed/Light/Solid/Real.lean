@@ -6,11 +6,12 @@ Authors: Tau Ceti contributors
 module
 
 public import TauCeti.Condensed.Light.Solid.Reflection
-public import TauCeti.Condensed.Light.Solid.Basic
+import TauCeti.Condensed.Light.Solid.Basic
 public import TauCeti.Condensed.Light.TopologicalModule
 
 import Mathlib.Analysis.SpecificLimits.Basic
 import TauCeti.Topology.Category.LightProfinite.Cartesian
+import Mathlib.Topology.ExtremallyDisconnected
 
 /-!
 # The light solidification of the real line vanishes

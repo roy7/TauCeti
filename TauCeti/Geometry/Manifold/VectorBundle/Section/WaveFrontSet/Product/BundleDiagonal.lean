@@ -9,7 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Diagonal
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundlePullback
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.ExternalTensor.BundleDistribution
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product.Diagonal
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Product.Diagonal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The product of distributional sections as a pullback along the diagonal

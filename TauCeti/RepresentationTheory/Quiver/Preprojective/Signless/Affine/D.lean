@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Copy
+import TauCeti.Combinatorics.SimpleGraph.Copy
 public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.MatrixRepresentation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.MatrixRepresentation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Grading
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Basic
 
 /-!
 # Nonzero cyclic classes from affine `Dₙ` subgraphs

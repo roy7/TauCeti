@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Exact.Basic
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import Mathlib.LinearAlgebra.Isomorphisms
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
 import TauCeti.Topology.Constructions.Basic
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 
 /-!
 # The parameter projection of a universal linearization

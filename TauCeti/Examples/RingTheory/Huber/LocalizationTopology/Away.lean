@@ -6,8 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Away
-public import TauCeti.RingTheory.Huber.Padic.Field
-public import TauCeti.RingTheory.Huber.Pair.Complete
+import TauCeti.RingTheory.Huber.Padic.Field
+import TauCeti.RingTheory.Huber.Pair.Complete
+import TauCeti.RingTheory.Huber.Pair.Uniform
+public import TauCeti.RingTheory.Huber.Pair
+import TauCeti.RingTheory.Huber.Normed
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+import TauCeti.Topology.Algebra.Ring.Subring
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Checks for the Tate ring `A₀[1/π]`

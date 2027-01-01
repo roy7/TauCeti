@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Basic
 import TauCeti.Geometry.Manifold.Morse.Boundary.Augmentation
 import TauCeti.Geometry.Manifold.Morse.Stable.Frontier
 import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # One trajectory from each of two critical points of top index

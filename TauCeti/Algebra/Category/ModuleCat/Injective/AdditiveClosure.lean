@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.Algebra.Module.Injective.AdditiveClosure
+import TauCeti.Algebra.Module.Injective.AdditiveClosure
+public import Mathlib.Algebra.Module.Injective
+public import Mathlib.Algebra.Module.Projective
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # Projective-injective modules and restriction of scalars along a ring embedding

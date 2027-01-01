@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Isometry
+import TauCeti.LinearAlgebra.BilinearForm.Isometry
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Minkowski
 public import TauCeti.LinearAlgebra.BilinearForm.Lorentzian.Orthochronous
+public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Lorentz boosts of Minkowski space

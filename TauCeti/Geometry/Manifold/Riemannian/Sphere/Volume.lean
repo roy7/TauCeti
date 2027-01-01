@@ -9,10 +9,12 @@ public import Mathlib.MeasureTheory.Group.Measure
 public import TauCeti.Geometry.Euclidean.Volume.Sphere
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Sphere.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Hausdorff
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Isometry
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # The Riemannian volume of the round sphere

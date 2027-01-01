@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.ModularForms.Newforms.Galois.Conjugate
 import TauCeti.NumberTheory.ModularForms.Newforms.NumberField
 import TauCeti.NumberTheory.ModularForms.SturmBound
 import TauCeti.NumberTheory.ModularForms.TrivialNebentypus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Rationality of a newform from finitely many prime coefficients

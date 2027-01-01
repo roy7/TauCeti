@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Head
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.ProjectiveCover
-public import TauCeti.RingTheory.Idempotents.Simple.Basic
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.ProjectiveCover
+import TauCeti.RingTheory.Idempotents.Simple.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Units
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Graded heads of primitive idempotents over a semisimple degree-zero part

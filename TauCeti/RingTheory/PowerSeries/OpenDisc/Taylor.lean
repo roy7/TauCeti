@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.AnalyticSubst
 public import TauCeti.RingTheory.PowerSeries.Taylor
 import TauCeti.RingTheory.PowerSeries.Restricted.Taylor
+import TauCeti.RingTheory.PowerSeries.OpenDisc.Eval
 
 /-!
 # Taylor translation on an open nonarchimedean disc

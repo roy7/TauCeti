@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.RootRelations.TripleBond
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.DiagonalFactor
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.RootRelations.TripleBond
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.DiagonalFactor
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Borel.Candidate
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Positive.Basic
+public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Unitriangular
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PreservesTensors
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.PointsFunctor
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Upper-triangular points of the short-root G₂ carrier

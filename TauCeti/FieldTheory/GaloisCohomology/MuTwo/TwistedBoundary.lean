@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.PinPlusPlane.GaloisAction
+import TauCeti.LinearAlgebra.Matrix.PinPlusPlane.GaloisAction
 public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.EvensNorm
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.TwistedBoundary
+public import TauCeti.LinearAlgebra.Matrix.PinPlusPlane.Basic
+import TauCeti.FieldTheory.Galois.SquareRoot.Basic
+public import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # The twisted boundary of the `Pin⁺` lift of a Kummer representation

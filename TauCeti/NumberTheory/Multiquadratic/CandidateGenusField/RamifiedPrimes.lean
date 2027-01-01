@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Relative.Degree
-public import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+import TauCeti.NumberTheory.Multiquadratic.Quadratic.Ramification
+import TauCeti.NumberTheory.Multiquadratic.CandidateGenusField.Degree
+public import TauCeti.NumberTheory.NumberField.RamifiedPrimes
 
 /-!
 # The candidate genus field has degree `2 ^ t`

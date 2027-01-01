@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.GeneralizedExtremeValue.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 
 /-!
 # Cumulative distribution function of the generalized extreme-value law

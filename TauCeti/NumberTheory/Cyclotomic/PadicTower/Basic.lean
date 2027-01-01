@@ -9,7 +9,7 @@ public import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 public import Mathlib.NumberTheory.Cyclotomic.Basic
 public import Mathlib.NumberTheory.Padics.PadicIntegers
 public import Mathlib.RingTheory.Adjoin.PowerBasis
-public import TauCeti.RingTheory.DiscreteValuationRing.IntegralClosure.Padic
+import TauCeti.RingTheory.DiscreteValuationRing.IntegralClosure.Padic
 public import TauCeti.RingTheory.RootsOfUnity.CompatibleRoots
 public import TauCeti.NumberTheory.Cyclotomic.Tower
 import Mathlib.RingTheory.Norm.Basic
@@ -17,6 +17,11 @@ import TauCeti.NumberTheory.Cyclotomic.IntegralClosure
 import TauCeti.NumberTheory.LocalField.RootsOfUnity.Cyclotomic
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.RingTheory.PowerBasis
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The local cyclotomic tower over `ℚ_p`

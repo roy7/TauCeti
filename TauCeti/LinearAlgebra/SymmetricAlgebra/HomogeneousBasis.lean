@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.DirectSum.Basis
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.DegreeFiltration
+import TauCeti.LinearAlgebra.DirectSum.Basis
+import TauCeti.LinearAlgebra.SymmetricAlgebra.DegreeFiltration
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
+public import TauCeti.Algebra.WordFiltration.Basic
 
 /-!
 # Homogeneous bases of a symmetric algebra and the degree filtration

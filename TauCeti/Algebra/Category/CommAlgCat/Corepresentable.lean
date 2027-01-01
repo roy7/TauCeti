@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Module.Projective
 import TauCeti.Algebra.Category.CommAlgCat.Quotient
 import TauCeti.LinearAlgebra.TensorProduct.Contraction
 import TauCeti.RingTheory.FittingIdeal.TensorProduct
+import Mathlib.Data.Nat.Totient
 
 /-!
 # A criterion for corepresentability by a commutative algebra

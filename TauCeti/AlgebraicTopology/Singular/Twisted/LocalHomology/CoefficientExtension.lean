@@ -8,11 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Coefficients
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
+import TauCeti.AlgebraicTopology.Singular.Twisted.Excision
 public import TauCeti.AlgebraicTopology.Singular.Twisted.LocalHomology.System
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.CoverGeneration
 import TauCeti.AlgebraicTopology.LocalCoefficient.Chart
 import TauCeti.Topology.OpenPartialHomeomorph.ClosedBall
+import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Naturality
 
 /-!
 # Coefficient extension in twisted local homology

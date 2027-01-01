@@ -5,17 +5,18 @@ Authors: OpenAI Codex, Robby Sneiderman
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Gamma.GaussSeries
-public import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
+import TauCeti.Analysis.SpecialFunctions.Gamma.GaussSeries
+import TauCeti.Analysis.SpecialFunctions.Complex.Log.Bounds
 public import Mathlib.NumberTheory.AbelSummation
-public import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
-public import TauCeti.Analysis.Complex.Sector.Bounds
-public import TauCeti.Analysis.Complex.SlitPlane
+import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+import TauCeti.Analysis.Complex.Sector.Bounds
+import TauCeti.Analysis.Complex.SlitPlane
 public import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
-public import TauCeti.Analysis.Calculus.Deriv.Fract
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.HalfAngle
+import TauCeti.Analysis.Calculus.Deriv.Fract
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.HalfAngle
 public import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Analysis.SpecialFunctions.Integrals.Periodic.Stieltjes
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
 
 /-!
 # Uniform sectorial digamma asymptotics

@@ -6,7 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.SelfAdjoint
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.SelfAdjoint
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Petersson
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.FormOfType
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Rank-one identities for forms of type `e`

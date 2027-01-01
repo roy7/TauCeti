@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.NovikovModule.Basic
-public import TauCeti.Topology.Algebra.Torsor.DiscretePeriod
+import TauCeti.Topology.Algebra.Torsor.DiscretePeriod
+public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Completed combinations of fixed degree and discrete degree-zero periods

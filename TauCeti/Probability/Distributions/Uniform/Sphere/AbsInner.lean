@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Probability.Distributions.Chi.Moments
 import TauCeti.Probability.Distributions.Gaussian.MixedMoments
 import TauCeti.Probability.Distributions.Uniform.Sphere.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The mean absolute value of a linear observable on the unit sphere

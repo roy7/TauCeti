@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Discrete
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Counting convolution on small discrete groups

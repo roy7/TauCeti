@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Lift
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Lift
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 
 /-!
 # Smoothness of the symplectic isotropic flag subgroup

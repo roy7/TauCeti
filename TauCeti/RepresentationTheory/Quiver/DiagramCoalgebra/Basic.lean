@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.DualCoalgebra
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.SubquotientHull
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Corestrict
 public import TauCeti.Algebra.Coalgebra.DirectLimit
 public import TauCeti.RepresentationTheory.Quiver.CompatibleEnd
+public import TauCeti.CategoryTheory.Abelian.SubquotientHull
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Product
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Finite
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.SimpleModule.Basic
 
 /-!
 # The diagram coalgebra of a representation of a quiver

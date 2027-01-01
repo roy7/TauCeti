@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Embedding
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Analysis.Normed.Module.UMD.Randomized.Embedding
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Comparison
 import TauCeti.Analysis.Normed.Module.UMD.Randomized.Growth
 import TauCeti.Probability.Martingale.TreeAverage.SeparatedHulls
+public import TauCeti.Analysis.Normed.Module.UMD.Randomized.Basic
+public import Mathlib.Analysis.Normed.Module.DoubleDual
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Reflexivity from an upper randomized martingale bound

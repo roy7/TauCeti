@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.Normed.Field.Basic
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.Topology.SeparatedMap
-public import TauCeti.Topology.Maps.Proper.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Topology.Maps.Proper.Basic
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Analysis.Polynomial.ContinuityOfRoots.Limit
 import TauCeti.Topology.Algebra.Group.Covering
 import TauCeti.Topology.Algebra.PointTopology.Separation
+public import TauCeti.Algebra.AlgebraicGroup.Hopf.Map
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # Integral morphisms are proper on points

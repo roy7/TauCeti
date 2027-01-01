@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.Degree
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Möbius transformations as finite holomorphic maps

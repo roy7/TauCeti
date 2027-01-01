@@ -12,6 +12,7 @@ public import Mathlib.RingTheory.Valuation.ValuationRing
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.Henselian
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Springer's theorem for diagonal forms over a valuation ring

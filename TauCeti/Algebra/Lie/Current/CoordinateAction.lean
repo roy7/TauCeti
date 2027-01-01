@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Current.LeftIdeal
 public import TauCeti.Algebra.Lie.Current.Substitution
-public import TauCeti.Algebra.Lie.Extension.Basic
+import TauCeti.Algebra.Lie.Extension.Basic
 import TauCeti.RingTheory.HahnSeries.Addition
 
 /-!

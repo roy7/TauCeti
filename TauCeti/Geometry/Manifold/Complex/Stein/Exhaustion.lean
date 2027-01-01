@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import TauCeti.Geometry.Manifold.Complex.LeviForm
 public import TauCeti.Geometry.Manifold.Complex.Stein.Basic
-public import TauCeti.Topology.Compactness.SigmaCompact
+import TauCeti.Topology.Compactness.SigmaCompact
 import TauCeti.Analysis.Normed.Lp.Basic
 import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.Complex.SquareSummable
@@ -16,6 +16,11 @@ import TauCeti.Geometry.Manifold.Complex.SquaredDistance
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.Immersion.Family
 import TauCeti.Topology.Maps.Proper.Metric
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Holomorphically convex and strictly plurisubharmonic exhaustions of Stein manifolds

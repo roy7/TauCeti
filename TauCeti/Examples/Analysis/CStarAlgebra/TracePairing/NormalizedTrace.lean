@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Matrix.Trace.Basic
 public import TauCeti.Analysis.CStarAlgebra.TracePairing.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Checks for the trace pairing of the normalized trace of `Mₙ(ℂ)`

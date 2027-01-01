@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Dual.Basis
 public import Mathlib.LinearAlgebra.FreeModule.PID
 public import TauCeti.RepresentationTheory.GaloisLattice.Basic
 import TauCeti.RepresentationTheory.Smooth.Dual.Basic
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # Duals of integral Galois lattices

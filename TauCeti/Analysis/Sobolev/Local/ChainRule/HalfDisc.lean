@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.ChainRule.Higher
+import TauCeti.Analysis.Sobolev.Local.ChainRule.Higher
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.Sobolev.Local.HalfPlane
 import TauCeti.Analysis.Sobolev.Local.Locality
 import TauCeti.Analysis.Sobolev.Local.Reflection
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Composition of local Sobolev maps on half-discs at every order

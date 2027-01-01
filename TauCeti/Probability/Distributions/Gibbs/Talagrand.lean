@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
-public import TauCeti.Probability.Distributions.Gibbs.Entropy
+import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
+import TauCeti.Probability.Distributions.Gibbs.Entropy
 
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Brenier
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.InternalEnergy.Boltzmann
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
+public import TauCeti.Probability.Distributions.Gibbs.Potential
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Talagrand's transport inequality for Gibbs laws

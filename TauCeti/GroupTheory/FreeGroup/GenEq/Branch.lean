@@ -8,6 +8,20 @@ module
 public import TauCeti.GroupTheory.FreeGroup.GenEq.Transformation
 public import TauCeti.GroupTheory.GroupAlgGeom.WordMap
 public import TauCeti.GroupTheory.LimitGroup.NTQ.Block
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import TauCeti.GroupTheory.PushoutI.Reduced
+import TauCeti.GroupTheory.GroupAlgGeom.VarSubgroup
+import TauCeti.GroupTheory.FreeGroup.Computability
+import TauCeti.Computability.Primrec.List
+import TauCeti.GroupTheory.HNNExtension.Basic
+import TauCeti.GroupTheory.FreeGroup.ProperPower.Basic
+import TauCeti.GroupTheory.ProperPower
+import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Basic
+import TauCeti.Algebra.Group.Hom.Defs
+import TauCeti.Algebra.Group.Subgroup.Centralizer
 
 /-!
 # Branches of the solution tree of a generalised equation

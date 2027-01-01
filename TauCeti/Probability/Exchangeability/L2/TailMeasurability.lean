@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.L2.Cesaro.Convergence
-public import TauCeti.Probability.Process.BlockAverage.Tail
+import TauCeti.Probability.Exchangeability.L2.Cesaro.Convergence
+import TauCeti.Probability.Process.BlockAverage.Tail
 import TauCeti.MeasureTheory.Function.AEStronglyMeasurable
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.MeasureTheory.Integral.Bochner.Convergence
+import TauCeti.Probability.Process.BlockAverage.Measure
+public import TauCeti.Probability.Process.BlockAverage.Basic
+public import TauCeti.Probability.Process.Tail.Basic
+import TauCeti.Probability.Exchangeability.Contractability
+public import TauCeti.Probability.Exchangeability.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The Cesàro limit of an observable of a contractable process is tail-measurable

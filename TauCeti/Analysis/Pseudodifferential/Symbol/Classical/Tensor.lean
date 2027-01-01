@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Map
-public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Map
+import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Map
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Classical.Basic
 
 /-!
 # Tensoring a classical symbol with an identity

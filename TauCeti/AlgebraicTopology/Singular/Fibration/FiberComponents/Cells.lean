@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
-public import TauCeti.AlgebraicTopology.Disk.SupBall
-public import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.Disk
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Coproduct
+import TauCeti.AlgebraicTopology.Disk.SupBall
+import TauCeti.AlgebraicTopology.Singular.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents.Disk
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+public import TauCeti.AlgebraicTopology.Singular.Fibration.FiberComponents
 
 /-!
 # The fibre-class maps of a Serre fibration over a CW complex are isomorphisms

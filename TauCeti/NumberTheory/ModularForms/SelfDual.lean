@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.Conjugate
-public import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import TauCeti.RingTheory.PowerSeries.SubringCoeff
+import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 
 /-!
 # Self-duality of modular forms

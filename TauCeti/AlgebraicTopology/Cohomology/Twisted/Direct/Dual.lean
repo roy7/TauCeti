@@ -5,7 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Hom
+import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Hom
+public import TauCeti.AlgebraicTopology.LocalCoefficient.Dual
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Direct.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cochains with values in the dual system are linear forms on twisted chains

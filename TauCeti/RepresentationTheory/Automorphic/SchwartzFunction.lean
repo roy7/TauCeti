@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Operations
 public import TauCeti.RepresentationTheory.Automorphic.SmoothFunction
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Adelic Schwartz functions as smooth functions of finite level

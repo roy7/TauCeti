@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Order.Round
 public import Mathlib.Data.Nat.Factorization.Basic
 public import Mathlib.Data.Rat.Floor
 import TauCeti.Data.Nat.Factorization.Basic
-public import TauCeti.Data.ZMod.CubeRootOfUnity
-public import TauCeti.Data.ZMod.Thue
+import TauCeti.Data.ZMod.CubeRootOfUnity
+import TauCeti.Data.ZMod.Thue
 
 /-!
 # Integers of the form `a² - ab + b²`

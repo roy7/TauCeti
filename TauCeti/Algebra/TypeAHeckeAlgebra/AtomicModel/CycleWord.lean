@@ -9,6 +9,8 @@ public import Mathlib.RingTheory.PowerSeries.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.AtomicModel.Basic
 public import TauCeti.Algebra.TypeAHeckeAlgebra.CycleWord
 import Mathlib.Tactic.LinearCombination
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Atomic traces of cycle words

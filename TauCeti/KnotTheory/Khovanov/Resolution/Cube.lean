@@ -8,9 +8,12 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Biproducts
 public import Mathlib.CategoryTheory.GradedObject
 public import TauCeti.Algebra.Homology.Cube.Basic
-public import TauCeti.CategoryTheory.Functor.OfCubeEdges
+import TauCeti.CategoryTheory.Functor.OfCubeEdges
 public import TauCeti.KnotTheory.Khovanov.Resolution.Edge
 public import TauCeti.KnotTheory.PDCode.ResolvedCircle.Planar
+public import Mathlib.Data.Finset.Grade
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Khovanov cube of resolutions of a planar code

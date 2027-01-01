@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Geometry.Symplectic.Liouville.CylindricalSet.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The ideal boundary of a cylindrical set

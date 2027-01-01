@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Continuous
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Fourier.FourierTransform
 
 /-!
 # Inverse Fourier integrals over frequency partitions

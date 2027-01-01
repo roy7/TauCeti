@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.GradedObject.Braiding
 public import Mathlib.CategoryTheory.Monoidal.CommMon_
 public import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
-public import TauCeti.CategoryTheory.EqToHom
+import TauCeti.CategoryTheory.EqToHom
 
 /-!
 # Monoid objects in graded objects from homogeneous data

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.FinitePi
+import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.FinitePi
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
 public import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Normed.Module.TypeCotype.FiniteTest
 import TauCeti.Analysis.Normed.Module.TypeCotype.NearExtremizer
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Finite representability in spaces without finite cotype

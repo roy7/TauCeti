@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.GaloisRepresentation.Genericity.Basic
-public import TauCeti.NumberTheory.LocalField.CharacterWeight
+import TauCeti.NumberTheory.LocalField.CharacterWeight
 public import TauCeti.NumberTheory.Trianguline.GenericParameter
-public import TauCeti.Topology.Algebra.Group.SmoothCharacter
+import TauCeti.Topology.Algebra.Group.SmoothCharacter
+public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Genericity of the refinement parameters of crystabelline modules

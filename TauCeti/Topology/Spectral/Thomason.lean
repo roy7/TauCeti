@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.Spectral.InverseTopology
 
 import TauCeti.Topology.LocallyClosed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Thomason subsets and weakly visible points

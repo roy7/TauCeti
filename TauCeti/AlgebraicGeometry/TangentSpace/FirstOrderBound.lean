@@ -10,7 +10,7 @@ public import Mathlib.Algebra.TrivSqZeroExt.Basic
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 public import Mathlib.RingTheory.Kaehler.Basic
 import TauCeti.AlgebraicGeometry.Scheme.AffinePoints
-import TauCeti.RingTheory.Derivation.TrivSqZeroExt
+public import TauCeti.RingTheory.Derivation.TrivSqZeroExt
 import TauCeti.RingTheory.Kaehler.Fiber
 
 /-!

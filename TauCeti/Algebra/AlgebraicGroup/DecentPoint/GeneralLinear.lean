@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.DecentPoint.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
 
 /-!
 # Decent points of the general linear group

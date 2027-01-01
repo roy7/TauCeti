@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.MetricSpace.CoveringNumbers
-public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.AlmostComplex
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartialDiffeomorph
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Metric
 import TauCeti.Geometry.Symplectic.Manifold.UnitaryDarboux
 import TauCeti.MeasureTheory.Covering.ChartDensity
+import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
 
 /-!
 # Taubes's monotonicity inequality on a closed symplectic four-manifold

@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Spectrum.Mixed.MinMax
-public import TauCeti.Analysis.PDE.Spectrum.Operator.Mixed
-public import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
+import TauCeti.Analysis.PDE.Spectrum.Operator.Mixed
+import TauCeti.Analysis.Sobolev.LipschitzDomain.RellichKondrachov
 import TauCeti.Analysis.InnerProductSpace.Variational.Form.Kernel
 import TauCeti.Analysis.PDE.Spectrum.Mixed.ZeroEnergy
 import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.W1p
 import TauCeti.Analysis.Sobolev.W1p.ConnectedComponents
 import TauCeti.Analysis.Sobolev.W1p.InfiniteDimensional
 import TauCeti.Analysis.Sobolev.W1p.Zero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The second Neumann eigenvalue

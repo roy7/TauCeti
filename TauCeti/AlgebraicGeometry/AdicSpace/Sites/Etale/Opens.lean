@@ -9,7 +9,7 @@ public import Mathlib.CategoryTheory.Sites.CoverPreserving
 public import Mathlib.CategoryTheory.Sites.Spaces
 public import Mathlib.CategoryTheory.Adjunction.FullyFaithful
 public import Mathlib.CategoryTheory.Adjunction.Limits
-public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.OpenMap
+import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.OpenMap
 public import TauCeti.AlgebraicGeometry.AdicSpace.Sites.Etale.Basic
 import TauCeti.Data.Set.Image
 

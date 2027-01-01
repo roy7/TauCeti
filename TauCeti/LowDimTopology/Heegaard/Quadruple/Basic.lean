@@ -8,6 +8,7 @@ module
 public import TauCeti.LowDimTopology.Heegaard.Domain
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring
+import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # Heegaard quadruple diagrams: rectangle domains

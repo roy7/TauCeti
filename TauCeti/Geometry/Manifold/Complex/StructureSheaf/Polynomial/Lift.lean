@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Polynomial.ClosedSubspace
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Restrict
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Polynomial.ClosedSubspace
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Restrict
 import Mathlib.RingTheory.Finiteness.Ideal
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.ClosedSubspace
 
 /-!
 # Ring maps from polynomial rings to sections of a closed analytic subspace lift locally

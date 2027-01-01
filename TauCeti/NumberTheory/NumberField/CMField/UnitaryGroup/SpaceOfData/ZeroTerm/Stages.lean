@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.ZeroTerm
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors.Mean
+import TauCeti.Analysis.HeisenbergModel.IsotropicMean
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Zero terms in stages and along another frame

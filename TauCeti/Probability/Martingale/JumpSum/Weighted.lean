@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Probability.Martingale.Basic
 public import Mathlib.Probability.Process.Predictable
-public import TauCeti.Probability.Process.Stieltjes.Doleans
+import TauCeti.Probability.Process.Stieltjes.Doleans
 import TauCeti.Probability.Martingale.SquareIntegrable.DoleansMeasure
 import TauCeti.Probability.Process.Jump.Weighted
+public import TauCeti.MeasureTheory.Measure.Stieltjes.Gaps
 
 /-!
 # The weighted Bessel inequality for the jumps of a martingale

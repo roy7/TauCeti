@@ -8,9 +8,13 @@ module
 public import Mathlib.Analysis.Complex.Isometry
 public import Mathlib.Geometry.Manifold.VectorBundle.FiberwiseLinear
 public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.Analysis.Complex.Circle.RotationField
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.TubeChart
+import TauCeti.Analysis.Complex.Circle.RotationField
+import TauCeti.Geometry.Symplectic.JHolomorphic.Disc.TubeChart
 import TauCeti.Analysis.Complex.CauchyRiemann.Rescaling
+public import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Changing the normal frame of a tube foliated by pseudoholomorphic discs

@@ -8,21 +8,21 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 public import Mathlib.CategoryTheory.Localization.DerivabilityStructure.Derives
-public import TauCeti.Algebra.Homology.Adjunction
+import TauCeti.Algebra.Homology.Adjunction
 public import TauCeti.Algebra.Homology.ModuleCat.ChangeOfRings
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivabilityStructure
 public import Mathlib.CategoryTheory.Functor.Derived.Adjunction
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.Basic
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.Tensor
-public import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
+import TauCeti.Algebra.Homology.Monoidal.KFlat.Tensor
+import TauCeti.CategoryTheory.Localization.DerivabilityStructure.Derives
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.ChangeOfRings
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 import Mathlib.CategoryTheory.Triangulated.Adjunction
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Basic
 import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedFunctor
 import TauCeti.Algebra.Homology.Monoidal.KFlat.ProjectionFormula
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Symmetry
 
 /-!
 # Derived extension of scalars and its adjunction with restriction of scalars

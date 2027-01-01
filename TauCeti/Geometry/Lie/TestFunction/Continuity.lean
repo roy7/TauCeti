@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.TestFunction.Topology
-import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
+public import TauCeti.Algebra.Module.LinearMap.Semilinear.Tower
 import TauCeti.Geometry.Lie.InvariantVectorField.Deriv
 import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
 

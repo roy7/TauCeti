@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Functor
 public import TauCeti.CategoryTheory.Monoidal.Opposite
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The right dual functor is a monoidal equivalence, and the double right dual functor

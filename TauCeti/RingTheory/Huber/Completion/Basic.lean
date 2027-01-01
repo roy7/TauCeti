@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
-public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import TauCeti.RingTheory.Huber.Basic
 public import TauCeti.RingTheory.Huber.Pair
 public import TauCeti.Topology.Algebra.UniformMulAction
 
 import TauCeti.RingTheory.Adjoin.Tower
+public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
 
 /-!
 # The completion of a Huber ring

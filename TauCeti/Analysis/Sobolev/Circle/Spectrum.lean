@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Algebra.Spectrum
+import TauCeti.Algebra.Algebra.Spectrum
 public import TauCeti.Analysis.Sobolev.Circle.Algebra
 public import Mathlib.Algebra.GroupWithZero.Units.Lemmas
 public import Mathlib.Analysis.Normed.Algebra.Spectrum

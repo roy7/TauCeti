@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Basic
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Closed
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Basic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End
 import TauCeti.Data.ENNReal.NatCastDiv
 import TauCeti.Geometry.Symplectic.Floer.Compactness.EndWindow
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Recentered
@@ -18,6 +18,22 @@ import TauCeti.MeasureTheory.Measure.BubblingSet
 import TauCeti.Topology.Compactness.LocallyCompact
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence.Compact
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.CompactSet
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Action
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Basic
+public import TauCeti.Geometry.Symplectic.Floer.Action
+import TauCeti.MeasureTheory.Integral.EnergyConcentration
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Algebra.Module.FinitePresentation
+public import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Compactness of Floer pairs of pants on the whole domain

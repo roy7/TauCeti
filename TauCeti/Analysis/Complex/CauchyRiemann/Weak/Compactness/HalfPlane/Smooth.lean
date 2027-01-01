@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Compactness.HalfPlane
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Compactness.HalfPlane
 import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+public import TauCeti.Analysis.Complex.ReImTopology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth compactness up to a totally real boundary

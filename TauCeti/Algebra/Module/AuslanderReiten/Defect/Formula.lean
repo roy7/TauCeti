@@ -7,11 +7,17 @@ module
 
 public import Mathlib.Algebra.Module.SnakeLemma
 public import TauCeti.Algebra.Module.AuslanderReiten.HomCokernel
-public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Basic
-public import TauCeti.Algebra.Module.AuslanderReiten.Morphism
-public import TauCeti.Algebra.Module.LinearMap.Defs
-public import TauCeti.Algebra.Module.Injective.Hom
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.Algebra.Module.AuslanderReiten.Defect.Basic
+import TauCeti.Algebra.Module.AuslanderReiten.Morphism
+import TauCeti.Algebra.Module.LinearMap.Defs
+import TauCeti.Algebra.Module.Injective.Hom
+import TauCeti.LinearAlgebra.Exact
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Auslander's defect formula

@@ -9,13 +9,14 @@ public import Mathlib.RingTheory.WittVector.Complete
 public import Mathlib.RingTheory.WittVector.Frobenius
 public import Mathlib.RingTheory.WittVector.Teichmuller
 public import TauCeti.RingTheory.DeltaRing.Basic
-public import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 import TauCeti.Algebra.Group.End
 import TauCeti.Algebra.Regular.NatCast
 import TauCeti.RingTheory.WittVector.Big.Ghost
 import TauCeti.RingTheory.WittVector.MapEquiv
 import TauCeti.RingTheory.WittVector.Ramified.PTypical
+public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 
 /-!
 # Witt-vector Frobenius: naturality, Teichmüller representatives and the `(p, [ϖ])`-adic topology

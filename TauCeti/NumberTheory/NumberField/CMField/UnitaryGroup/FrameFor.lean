@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # Frames for a matrix over a CM field, up to a scalar in `Ô_ℚ^×`

@@ -8,7 +8,13 @@ module
 public import TauCeti.Algebra.QuantumTorus.Bar
 public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 public import TauCeti.Algebra.MonoidAlgebra.Twisted.Ore
-public import TauCeti.RingTheory.OreLocalization.Ring
+import TauCeti.RingTheory.OreLocalization.Ring
+public import TauCeti.Algebra.MonoidAlgebra.Twisted.NoZeroDivisors
+public import TauCeti.Algebra.Ring.Opposite
+import Mathlib.MeasureTheory.Measure.Real
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Bar on the skew field of a quantum torus

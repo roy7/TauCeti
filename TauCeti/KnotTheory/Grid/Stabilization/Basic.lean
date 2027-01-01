@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Logic.Equiv.Fin.Rotate
-public import TauCeti.KnotTheory.Grid.Diagram.Basic
+import TauCeti.KnotTheory.Grid.Diagram.Basic
 public import TauCeti.KnotTheory.Grid.Rotation
 
 import TauCeti.Data.Fin.SuccAbove

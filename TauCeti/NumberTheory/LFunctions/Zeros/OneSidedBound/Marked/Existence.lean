@@ -14,6 +14,8 @@ import TauCeti.GroupTheory.OrderOfElement.MarkedFibers
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.ConjugateFixed
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Place.SmallPrimeDisjointness
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitHecke.PrincipalLevel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # Existence and properties of marked sets and full marks

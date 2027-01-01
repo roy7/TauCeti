@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Density.Regularity
+import TauCeti.Geometry.Manifold.Density.Regularity
 import TauCeti.MeasureTheory.Measure.Haar.OfBasis
+public import TauCeti.Geometry.Manifold.Density.Integral
+public import TauCeti.Geometry.Manifold.VectorBundle.Density
 
 /-!
 # Positivity and monotonicity of density integration

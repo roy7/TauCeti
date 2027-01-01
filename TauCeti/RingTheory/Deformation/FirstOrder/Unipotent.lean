@@ -9,6 +9,10 @@ public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.FinTwo
 public import TauCeti.RingTheory.Deformation.FirstOrder
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Evaluation
 import TauCeti.RepresentationTheory.OfGL.UpperUnipotent
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # First-order lifts with square-zero unipotent part at a transvection

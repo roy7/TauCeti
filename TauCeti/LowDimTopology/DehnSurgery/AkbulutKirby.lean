@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Singular.Sphere
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Concordance
 public import TauCeti.KnotTheory.SmoothCircle
 public import TauCeti.LowDimTopology.DehnSurgery.Orientation

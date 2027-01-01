@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
-public import TauCeti.Topology.Algebra.Quaternion.Symplectic.FirstColumn
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
-public import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.AlgebraicTopology.Sphere.HomotopyGroup
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Quaternion.Symplectic.FirstColumn
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+public import TauCeti.Topology.Algebra.Matrix.CornerBlock
+public import Mathlib.Analysis.Quaternion
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Connectivity and homotopy stability of the compact symplectic groups

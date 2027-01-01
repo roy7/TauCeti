@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FaithfullyFlatPoints
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Finite
-public import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.FaithfullyFlatPoints
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Finite
+import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Coordinate
 import TauCeti.RingTheory.KrullDimension.Integral
+public import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Central.Basic
+public import Mathlib.AlgebraicGeometry.Group.Affine
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Isogenies of affine group schemes

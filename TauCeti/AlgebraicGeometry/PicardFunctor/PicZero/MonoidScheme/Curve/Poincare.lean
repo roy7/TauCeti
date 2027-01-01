@@ -8,6 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.MonoidScheme.Curve.Pullback
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Rigidified
 public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Poincare
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Representable.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Universal families for Picard pullback to a pointed curve

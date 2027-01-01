@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Interval.Basic
 public import TauCeti.Analysis.Normed.Module.SteinhausSum.Basic
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Hilbert bounds from randomized frequency projections

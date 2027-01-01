@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Abv.Eval
+import TauCeti.RingTheory.MvPolynomial.Abv.Eval
 public import TauCeti.RingTheory.Polynomial.Resultant.BinaryForm
 
 import Mathlib.Data.Fintype.Order
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
 import TauCeti.RingTheory.Valuation.AbsoluteValue
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!
 # Nonarchimedean bounds for binary forms

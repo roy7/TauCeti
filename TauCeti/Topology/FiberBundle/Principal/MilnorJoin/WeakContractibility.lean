@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.Contractible
-public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.Contractible
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+public import TauCeti.Topology.FiberBundle.Principal.MilnorJoin.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
 
 /-!
 # Tail truncation and homotopy groups of the strong-coordinate Milnor join

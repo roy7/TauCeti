@@ -6,12 +6,15 @@ Authors: Codex
 module
 
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
-public import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Hilbert90
 import Mathlib.GroupTheory.Abelianization.Finite
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Finite
 import TauCeti.RepresentationTheory.Rep.TensorShortExact
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import TauCeti.NumberTheory.LocalField.GaloisAction
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # The Galois-equivariant valuation sequence

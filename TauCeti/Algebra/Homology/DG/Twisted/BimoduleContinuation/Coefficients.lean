@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Basic
-public import TauCeti.Algebra.Homology.DG.Twisted.Functor
+import TauCeti.Algebra.Homology.DG.Twisted.Functor
+public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
 
 /-!
 # Naturality of continuation maps through a bimodule in the coefficients

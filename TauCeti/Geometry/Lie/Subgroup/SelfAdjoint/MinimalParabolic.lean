@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.DynamicUnipotent
+import TauCeti.Geometry.Lie.Subgroup.DynamicUnipotent
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MaximalAbelian
 import TauCeti.Analysis.Matrix.Exponential.Log
 import TauCeti.Geometry.Lie.Exponential.Matrix.Basic
@@ -13,6 +13,15 @@ import TauCeti.Geometry.Lie.Subgroup.ProductNeighborhood
 import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+public import TauCeti.Analysis.Matrix.GeneralLinearGroup.Dynamic
+import TauCeti.Analysis.Matrix.Cartan.Basic
+import TauCeti.Analysis.Normed.Algebra.MatrixExponential
+import TauCeti.Topology.Algebra.UnitaryGroup
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The minimal parabolic subgroup of a self-adjoint linear group

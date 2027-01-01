@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Model
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Monodromy
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Model
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Monodromy
 import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Compact
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Fibration
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Fibration
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Hamiltonian
 public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.LatticeQuotient.DevelopingMap
 import Mathlib.Algebra.Group.Subgroup.Finsupp
 import TauCeti.Geometry.Manifold.Flow.Related
@@ -20,6 +20,16 @@ import TauCeti.Geometry.Manifold.VectorBundle.FrameTrivialization
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
 import TauCeti.LinearAlgebra.Matrix.TransposeLattice
 import TauCeti.Topology.Algebra.Module.Matrix
+public import TauCeti.Topology.VectorBundle.Lattice
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Period.Lattice
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Descent
+import TauCeti.Geometry.Manifold.MFDeriv.Matrix
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.ActionAngle.Basic
+import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Action–angle coordinates: Duistermaat's criterion and uniqueness

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.VectorBundle.Associated.Equiv
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Pullback
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.Pullback
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Lift.VectorFrame
+public import TauCeti.Topology.VectorBundle.Associated.Pullback
 
 /-!
 # Multiplication of associated bundles by vectors of the bundle

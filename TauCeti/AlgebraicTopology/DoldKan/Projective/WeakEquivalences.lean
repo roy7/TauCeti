@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.KProjective
-public import TauCeti.AlgebraicTopology.DoldKan.SimplicialHomotopy
+import TauCeti.AlgebraicTopology.DoldKan.SimplicialHomotopy
+public import Mathlib.AlgebraicTopology.DoldKan.EquivalencePseudoabelian
+import TauCeti.AlgebraicTopology.SimplicialObject.ChainHomotopy
+public import TauCeti.AlgebraicTopology.SimplicialObject.Homotopy
 
 /-!
 # Weak equivalences between projective simplicial objects under non-additive functors

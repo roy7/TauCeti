@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
+public import Mathlib.AlgebraicGeometry.Morphisms.Finite
+public import Mathlib.AlgebraicGeometry.Noetherian
 
 /-!
 # Finite pushforward of coherent sheaves

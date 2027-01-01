@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.HyperbolicCross.Basic
 
 import TauCeti.NumberTheory.ArithmeticFunction.DivisorBounds
 import TauCeti.NumberTheory.LSeries.HigherPole.DivisorSum
+import TauCeti.NumberTheory.ArithmeticFunction.Zeta
 
 /-!
 # The asymptotic size of the hyperbolic cross

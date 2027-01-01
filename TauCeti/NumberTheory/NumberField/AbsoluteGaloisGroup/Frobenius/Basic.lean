@@ -7,12 +7,16 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 public import TauCeti.Algebra.Algebra.Equiv
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Transitivity
 public import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
-public import TauCeti.RingTheory.Invariant.Profinite.Frobenius
+import TauCeti.RingTheory.Invariant.Profinite.Frobenius
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Basic
 import TauCeti.RingTheory.IntegralClosure.AbsolutelyIntegrallyClosed
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.RingTheory.Invariant.Profinite.Basic
+import TauCeti.RingTheory.Frobenius
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Frobenius elements and the residue action in the absolute Galois group

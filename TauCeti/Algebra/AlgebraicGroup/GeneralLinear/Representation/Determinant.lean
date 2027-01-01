@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Representation
-public import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import TauCeti.Algebra.Coalgebra.Comodule.Trivial
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The determinant representation of `GLₙ` on matrices

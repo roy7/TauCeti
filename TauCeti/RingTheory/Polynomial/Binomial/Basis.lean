@@ -7,13 +7,14 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.Submodule
 public import TauCeti.Algebra.Module.Rat
-public import TauCeti.Algebra.Polynomial.Sequence
+import TauCeti.Algebra.Polynomial.Sequence
 public import TauCeti.RingTheory.Binomial
-public import TauCeti.RingTheory.Polynomial.Pochhammer
+import TauCeti.RingTheory.Polynomial.Pochhammer
 
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.Regular.SMul
 import Mathlib.Data.Nat.Factorial.NatCast
+public import Mathlib.Algebra.Polynomial.Sequence
 
 /-!
 # The binomial polynomials as a basis

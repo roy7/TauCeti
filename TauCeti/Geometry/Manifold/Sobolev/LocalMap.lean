@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 public import Mathlib.Geometry.Manifold.MFDeriv.Defs
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Sobolev.Local.Basic
 public import TauCeti.Geometry.Manifold.ModelWithCorners.RestrictScalars.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
@@ -16,6 +16,8 @@ import TauCeti.Geometry.Manifold.Complex.Analytic
 import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Sobolev maps from a Riemann surface into a manifold

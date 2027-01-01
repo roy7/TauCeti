@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.TotallyRamified
+import TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.TotallyRamified
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.RamificationGroup
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Inertia
+import TauCeti.RingTheory.Valuation.Ramification.Group
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Function-field and local-ring ramification groups

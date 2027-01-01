@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Geodesic
+import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Geodesic
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Integrable.EnergyMomentumMap
+public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Metric
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Opens
+public import TauCeti.Geometry.Manifold.Riemannian.Surface.Revolution.Clairaut
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The energy–momentum map of the geodesic flow of a surface of revolution

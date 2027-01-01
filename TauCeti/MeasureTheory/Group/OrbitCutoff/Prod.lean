@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 import TauCeti.MeasureTheory.Group.Action
 import TauCeti.MeasureTheory.Measure.Prod
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.Topology.Algebra.Group.DiscreteSubgroup
 
 /-!
 # Orbit cutoffs of product actions

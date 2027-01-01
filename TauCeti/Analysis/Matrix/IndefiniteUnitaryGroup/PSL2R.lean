@@ -7,15 +7,22 @@ module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Ball
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.PSL2R
-public import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
+import TauCeti.Topology.Algebra.Matrix.SpecialLinearGroup
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
 import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Topology.Algebra.Group.Strict
 import Mathlib.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Data.Matrix.Block
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+public import Mathlib.Topology.Algebra.Group.Matrix
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # `PSL(2, ℝ) ≃ₜ* PU(1, 1)` through the Cayley transform

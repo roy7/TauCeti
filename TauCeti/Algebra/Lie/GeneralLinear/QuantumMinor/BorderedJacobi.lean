@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.SignedJacobi
+import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.SignedJacobi
 import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Border
 import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Covector
 import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Vector
 import Mathlib.Data.Fin.Parity
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Comatrix
 
 /-!
 # Bordered quantum Jacobi identity

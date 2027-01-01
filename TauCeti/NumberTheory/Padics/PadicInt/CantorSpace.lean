@@ -8,6 +8,8 @@ module
 public import Mathlib.NumberTheory.Padics.ProperSpace
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Topology.Instances.CantorSpace.Characterization
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The `p`-adic integers are a copy of Cantor space

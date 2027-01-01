@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TensorProduct.Associator
-public import TauCeti.Topology.VectorBundle.Dual
-public import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.Dual
+import TauCeti.Topology.VectorBundle.Hom
 public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
 import TauCeti.Algebra.Module.Equiv.SpanSingleton
 import TauCeti.LinearAlgebra.TensorProduct.Cyclic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Categorical operations and dual-tensor-hom isomorphism for tensor-product bundles

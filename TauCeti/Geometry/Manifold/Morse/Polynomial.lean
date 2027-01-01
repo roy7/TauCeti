@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.BettiNumber
-public import TauCeti.Geometry.Manifold.Morse.Inequalities
+import TauCeti.Geometry.Manifold.Morse.Inequalities
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The coefficientwise Morse polynomial identity

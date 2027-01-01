@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Center.Relative.Induction.Basic
+import TauCeti.CategoryTheory.Monoidal.Limits
+import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # The right adjunction for induction into the centre of a tensor functor

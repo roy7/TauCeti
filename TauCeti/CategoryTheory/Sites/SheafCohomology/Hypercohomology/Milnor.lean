@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Hypercohomology.DerivedSections
-public import TauCeti.CategoryTheory.Triangulated.Milnor
+import TauCeti.CategoryTheory.Triangulated.Milnor
+public import TauCeti.CategoryTheory.Preadditive.Tower.Lim
 
 /-!
 # Milnor sequences for derived sections on a ringed site

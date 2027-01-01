@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.HomotopyPullback.Contractible
-public import TauCeti.Topology.UnitInterval.Contractible
+import TauCeti.Topology.Homotopy.HomotopyPullback.Contractible
+import TauCeti.Topology.UnitInterval.Contractible
 import TauCeti.Topology.Homotopy.Contractible
 
 /-!

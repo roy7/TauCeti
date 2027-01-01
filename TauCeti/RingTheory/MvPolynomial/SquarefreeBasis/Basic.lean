@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Polynomial.SquarefreeBasis
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.RingTheory.MvPolynomial.GCDMonoid
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Reconstructing ambient orders from a squarefree basis

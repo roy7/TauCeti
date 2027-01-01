@@ -7,7 +7,10 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import TauCeti.Analysis.Complex.ModularForms.LevelOne.JInputs
-public import TauCeti.NumberTheory.ModularForms.QExpansion.Affine
+import TauCeti.NumberTheory.ModularForms.QExpansion.Affine
+public import TauCeti.LinearAlgebra.Matrix.FixedDetMatrices
+public import TauCeti.RingTheory.LaurentSeries.Rescale
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Width-`n` Laurent `q`-expansions of `j` along upper-triangular representatives

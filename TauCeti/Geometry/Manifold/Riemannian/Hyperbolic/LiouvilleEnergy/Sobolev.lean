@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.LiouvilleEnergy.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Trudinger
+import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Trudinger
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.Analysis.Convex.Uniform.Basic
@@ -15,6 +15,8 @@ import TauCeti.Analysis.Normed.Module.Dual.Reflexive.WeakCompact
 import TauCeti.Geometry.Manifold.Riemannian.Poisson
 import TauCeti.MeasureTheory.Function.L2Space
 import TauCeti.MeasureTheory.Integral.Exp.AddMul
+public import TauCeti.Geometry.Manifold.Riemannian.Sobolev.H1
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Minimizing the Liouville energy on a closed surface

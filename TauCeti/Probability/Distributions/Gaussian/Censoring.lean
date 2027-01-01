@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Censoring
-public import TauCeti.Probability.Distributions.Gaussian.Cdf
+import TauCeti.Probability.Distributions.Censoring
+import TauCeti.Probability.Distributions.Gaussian.Cdf
+public import Mathlib.Probability.Distributions.Gaussian.Real
+import TauCeti.Probability.Cdf
+public import Mathlib.Probability.CDF
+import TauCeti.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 
 /-!
 # Censored Gaussian laws

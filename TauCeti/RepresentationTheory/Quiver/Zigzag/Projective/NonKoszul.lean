@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.FiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.FiniteDimensional
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.LinearResolution
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.FiniteDimensional
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.LinearResolution
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.CartanMap
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.Basic
+public import TauCeti.Algebra.Module.GradedModule.Resolution
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Irreducible
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The linear-resolution obstruction for finite ADE zigzag algebras

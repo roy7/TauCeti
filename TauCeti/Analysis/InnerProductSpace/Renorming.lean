@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Variational.EnergySpace
 import TauCeti.Analysis.Normed.Module.Dual.Separable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # A coercive form gives an equivalent inner product

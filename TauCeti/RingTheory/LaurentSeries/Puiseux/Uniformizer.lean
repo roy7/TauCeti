@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
-public import TauCeti.RingTheory.LaurentSeries.Basic
+import TauCeti.RingTheory.LaurentSeries.Basic
 public import TauCeti.RingTheory.LaurentSeries.Puiseux.Galois.Basic
-public import TauCeti.RingTheory.PowerSeries.Hensel
+import TauCeti.RingTheory.PowerSeries.Hensel
 
 /-!
 # The Galois action on roots of uniformizers

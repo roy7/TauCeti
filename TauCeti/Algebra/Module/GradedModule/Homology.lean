@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Homology.SquareZero.Quotient
 public import TauCeti.Algebra.Module.GradedModule.Prod
 public import TauCeti.Algebra.Module.GradedModule.Quotient
 public import TauCeti.Algebra.Module.GradedModule.Shift
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The grading of the homology of a homogeneous endomorphism

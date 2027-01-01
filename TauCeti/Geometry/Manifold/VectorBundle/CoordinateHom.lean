@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 public import TauCeti.Topology.VectorBundle.Descent
 import TauCeti.Data.Bundle
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+import Mathlib.Geometry.Manifold.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # `C^n` cocycle morphisms and `C^n` bundle equivalences

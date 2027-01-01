@@ -7,6 +7,9 @@ module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.FundamentalTheorem
 public import TauCeti.NumberTheory.HeckeRing.GLn.PolynomialRing.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The leading elementary-divisor vector of a Hecke monomial

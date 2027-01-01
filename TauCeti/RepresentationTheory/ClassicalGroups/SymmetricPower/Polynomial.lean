@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
+import TauCeti.LinearAlgebra.SymmetricAlgebra.BasisComparison
 public import TauCeti.LinearAlgebra.SymmetricPower.Algebra
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
 public import TauCeti.RingTheory.MvPolynomial.BinaryMonomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Symmetric powers of the standard representation as homogeneous polynomials

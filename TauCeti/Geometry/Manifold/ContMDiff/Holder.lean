@@ -21,6 +21,8 @@ import Mathlib.Analysis.Normed.Module.Multilinear.Basic
 import TauCeti.Topology.MetricSpace.Holder
 import TauCeti.Analysis.Holder.CompLinear
 import TauCeti.Analysis.Holder.Leibniz
+import TauCeti.Analysis.Holder.Jet.Bounds
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Hölder differentiability in manifold charts

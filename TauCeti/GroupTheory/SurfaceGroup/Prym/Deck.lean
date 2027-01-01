@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SurfaceGroup.Prym.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Deck transformations on algebraic Prym cohomology

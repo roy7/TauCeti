@@ -8,9 +8,11 @@ module
 public import Mathlib.CategoryTheory.Localization.Bifunctor
 public import Mathlib.CategoryTheory.Localization.Monoidal.Functor
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
-public import TauCeti.CategoryTheory.Monoidal.Functor.Restriction
-public import TauCeti.CategoryTheory.Shift.CommShift.Basic
+import TauCeti.CategoryTheory.Monoidal.Functor.Restriction
+import TauCeti.CategoryTheory.Shift.CommShift.Basic
 import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+public import Mathlib.CategoryTheory.Shift.CommShift
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Universal property of localized monoidal categories

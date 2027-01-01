@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
 public import TauCeti.AlgebraicGeometry.GroupScheme.Reduced
 public import TauCeti.RingTheory.TensorProduct.Reduced
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
+public import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 
 /-!
 # Reduction of an affine group scheme

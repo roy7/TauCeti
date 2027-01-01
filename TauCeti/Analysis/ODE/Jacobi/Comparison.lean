@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.ODE.Jacobi.Determinant
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Sturm
+import TauCeti.Analysis.ODE.Jacobi.Determinant
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Sturm
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Basic
+import TauCeti.Analysis.Calculus.FDeriv.Det.NormDet
+import TauCeti.Analysis.InnerProductSpace.NormDet.Basic
+public import Mathlib.Analysis.InnerProductSpace.NormDet
 
 /-!
 # Ricci comparison for Jacobi determinants

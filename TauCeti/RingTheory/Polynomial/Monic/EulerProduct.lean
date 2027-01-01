@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.PrincipalIdealDomain
 public import TauCeti.RingTheory.Polynomial.Monic.Irreducible
 public import TauCeti.RingTheory.Polynomial.Monic.OfCoeff.Basic
 public import TauCeti.RingTheory.Polynomial.Monic.Squarefree
-public import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.Expand
 import TauCeti.FieldTheory.Finite.Irreducible.Count
 import TauCeti.NumberTheory.Divisors
 import TauCeti.RingTheory.Polynomial.Factors
@@ -21,6 +21,9 @@ import TauCeti.RingTheory.PowerSeries.Binomial.Basic
 import TauCeti.RingTheory.PowerSeries.EulerTransform
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import TauCeti.RingTheory.PowerSeries.PiTopology
+public import Mathlib.RingTheory.PowerSeries.Expand
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Euler products over the monic irreducible polynomials

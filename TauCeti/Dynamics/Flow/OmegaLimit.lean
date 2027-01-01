@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Dynamics.OmegaLimit
 public import Mathlib.Topology.Algebra.Ring.Real
-public import TauCeti.Topology.MapClusterPt
+import TauCeti.Topology.MapClusterPt
 import Mathlib.Algebra.Order.Archimedean.Submonoid
 import Mathlib.Algebra.Order.Group.OrderIso
 import Mathlib.Order.Filter.AtTopBot.Map

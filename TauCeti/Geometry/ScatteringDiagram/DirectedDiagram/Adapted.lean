@@ -8,12 +8,16 @@ module
 public import TauCeti.Geometry.Convex.PolyhedralComplex.AmbientSubdivision
 public import TauCeti.Geometry.ScatteringDiagram.DirectedDiagram.Basic
 public import TauCeti.Geometry.ScatteringDiagram.Path.WallCover
-public import TauCeti.Geometry.ScatteringDiagram.Path.Meridian
+import TauCeti.Geometry.ScatteringDiagram.Path.Meridian
 public import TauCeti.Geometry.ScatteringDiagram.Path.Complex
 import TauCeti.Geometry.Convex.PolyhedralComplex.Subdivision
 import TauCeti.Combinatorics.Quiver.Symmetric
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.Geometry.ScatteringDiagram.WallSubcomplex
+import TauCeti.Geometry.Convex.PolyhedralComplex.Chamber
+import TauCeti.Geometry.ScatteringDiagram.Path.Crossing.Germ
+public import TauCeti.Geometry.Convex.PolyhedralComplex.Skeleton
+public import TauCeti.LinearAlgebra.Alternating.Conormal.Basic
 
 /-!
 # Ambient complexes adapted to directed diagrams

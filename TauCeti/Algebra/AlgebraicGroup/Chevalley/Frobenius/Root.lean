@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.FixedPoints
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.ClosedImmersion
+public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Frobenius.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # Frobenius-fixed points of the root subgroups of a Chevalley datum

@@ -11,9 +11,9 @@ public import Mathlib.CategoryTheory.Adjunction.Reflective
 public import Mathlib.CategoryTheory.Localization.Bousfield
 public import Mathlib.CategoryTheory.ObjectProperty.OrthogonalLimits
 public import Mathlib.CategoryTheory.Triangulated.Orthogonal
-public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
+import TauCeti.Algebra.Homology.DerivedCategory.KInjective
 public import TauCeti.Algebra.Homology.ModuleCat.KInjective
-public import TauCeti.CategoryTheory.Localization.Bousfield
+import TauCeti.CategoryTheory.Localization.Bousfield
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete
 import Mathlib.Algebra.Homology.DerivedCategory.SingleTriangle
 import Mathlib.RingTheory.Flat.Localization
@@ -31,6 +31,8 @@ import TauCeti.CategoryTheory.ObjectProperty.Orthogonal
 import TauCeti.CategoryTheory.ObjectProperty.Reflective
 import TauCeti.CategoryTheory.Triangulated.Orthogonal.Basic
 import TauCeti.RingTheory.Coprime.Lemmas
+import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
+import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-!
 # Derived completion at a multiplicative subset

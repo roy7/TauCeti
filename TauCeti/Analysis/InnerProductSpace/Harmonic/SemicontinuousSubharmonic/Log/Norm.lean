@@ -11,6 +11,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.InnerProductSpace.Harmonic.SemicontinuousSubharmonic.Log.Basic
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 
 /-!
 # The logarithm of the norm is subharmonic

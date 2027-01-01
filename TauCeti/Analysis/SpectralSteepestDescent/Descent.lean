@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.MeanValue.DescentDirection
+import TauCeti.Analysis.Calculus.MeanValue.DescentDirection
 public import TauCeti.Analysis.InnerProductSpace.Polar.NewtonSchulz
+import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Nuclear.Basic
+import TauCeti.Analysis.InnerProductSpace.Polar.Norm
 
 /-!
 # Steepest descent under the operator norm

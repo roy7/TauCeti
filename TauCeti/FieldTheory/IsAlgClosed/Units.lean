@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
-public import TauCeti.GroupTheory.Divisible.Units
+import TauCeti.GroupTheory.Divisible.Units
+public import Mathlib.GroupTheory.Divisible
 
 /-!
 # Divisibility of the units of an algebraically closed field

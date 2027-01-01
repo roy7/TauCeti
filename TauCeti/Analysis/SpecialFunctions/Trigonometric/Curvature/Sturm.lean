@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
 import TauCeti.Analysis.Calculus.Deriv.Slope
 import TauCeti.Topology.Order.IntermediateValue
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Sturm comparison with the constant-curvature model sine

@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Difference
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Difference
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.IdealSheaf
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Cohomology
 import TauCeti.AlgebraicGeometry.Noetherian
+import TauCeti.AlgebraicGeometry.IdealSheaf.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Additivity of degree on integral proper curves

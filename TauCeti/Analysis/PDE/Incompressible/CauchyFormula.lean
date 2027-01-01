@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.FDeriv.ExactPullback
 import TauCeti.Analysis.InnerProductSpace.Adjoint
 import TauCeti.Analysis.PDE.Incompressible.Circulation
 import TauCeti.Dynamics.Flow.Volume
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # Cauchy's vorticity formula

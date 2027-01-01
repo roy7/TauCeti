@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.HolomorphicFunctions.Basic
 public import TauCeti.Analysis.Normed.Module.Exhaustion
 public import TauCeti.Topology.ContinuousMap.CompactConvergence.Metric
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # An explicit complete metric on holomorphic functions

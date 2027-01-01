@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cohomology.Cap.AbsoluteRelative
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
-public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Manifold
+import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Extension
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.RelativeFundamentalClass
 import Mathlib.Algebra.FiveLemma
 import TauCeti.AlgebraicTopology.Cohomology.Collar
@@ -17,6 +17,10 @@ import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.Boundary.FundamentalClass
 import TauCeti.CategoryTheory.Linear.Int
 import TauCeti.Geometry.Manifold.Boundary.Collar.Retraction
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+import TauCeti.Algebra.Category.ModuleCat.Projective.Dimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Lefschetz duality

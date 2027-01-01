@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.AdeleTensor.Basic
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.PontryaginDual
+import TauCeti.NumberTheory.NumberField.Global.Adeles.PontryaginDual
 public import TauCeti.Topology.Algebra.PontryaginDual.Pairing
 
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Henselian
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Pontryagin self-duality of adelic vector spaces

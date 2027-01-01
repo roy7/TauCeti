@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Holder.Distribution
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocalBesov
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Local Hölder regularity of distributions on manifolds

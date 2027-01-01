@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Surface
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
+import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Surface
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.Zeta
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Dynamics.PeriodicPts.Finite
 import TauCeti.Dynamics.PeriodicPts.PeriodicPair
 import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Univariate
 import TauCeti.RingTheory.PowerSeries.Log.Basic
+public import TauCeti.Geometry.Manifold.DeRham.MappingTorus
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+public import TauCeti.AlgebraicTopology.Singular.LefschetzNumber.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Degree
+import Mathlib.Combinatorics.Matroid.Init
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The univariate orbit zeta function of a mapping torus and the Lefschetz zeta function

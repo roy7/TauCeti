@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Algebraic.Examples.ProjectiveLine.Basic
-public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.LineBundle
+import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.LineBundle
+public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Sheaf
+public import TauCeti.Geometry.Toric.Algebraic.Fan.Divisor.Transition
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
 
 /-!
 # Examples: toric divisor line bundles on the projective line

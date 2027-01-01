@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Algebra.Opposite
-public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
+import TauCeti.RepresentationTheory.OfMulAction.Hecke.Level
+public import TauCeti.RepresentationTheory.OfMulAction.Hecke.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The transpose anti-involution of a permutation Hecke algebra

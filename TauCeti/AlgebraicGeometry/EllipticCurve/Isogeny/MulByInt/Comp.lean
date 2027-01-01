@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Neg
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.GenericPoint
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
 
 /-!
 # The multiplication isogenies compose: `[m] ∘ [n] = [m n]`

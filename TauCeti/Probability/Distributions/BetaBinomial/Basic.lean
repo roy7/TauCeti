@@ -5,10 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Beta.Basic
+import TauCeti.Probability.Distributions.Beta.Basic
 import TauCeti.Probability.Distributions.Beta.Measurability
-public import TauCeti.Probability.Distributions.Binomial.Measurability
+import TauCeti.Probability.Distributions.Binomial.Measurability
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # The beta-binomial distribution

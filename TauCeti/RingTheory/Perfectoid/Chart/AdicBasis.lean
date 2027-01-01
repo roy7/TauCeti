@@ -11,6 +11,9 @@ public import TauCeti.RingTheory.Perfectoid.Chart.Local
 import TauCeti.RingTheory.Regular.Pair
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Topological bases and coordinates of `A_inf` over the ring of a chart

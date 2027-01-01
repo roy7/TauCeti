@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Manifold.Groupoid.Basic
 public import TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Source and target fibres and translation diffeomorphisms of a Lie groupoid

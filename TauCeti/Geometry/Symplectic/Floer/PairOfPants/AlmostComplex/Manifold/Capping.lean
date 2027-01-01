@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Capping
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.AlmostComplex.Manifold.Plumbing
+import TauCeti.Geometry.Symplectic.Cayley.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The negative PSS plane and the capping families in a manifold

@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.DividedPower.Induction
+import TauCeti.RepresentationTheory.KLR.DividedPower.Grading
+import TauCeti.RepresentationTheory.KLR.Concatenation.Grading
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Divided-power induction of sequence projectives

@@ -10,6 +10,9 @@ public import TauCeti.RingTheory.Huber.Completion.Basic
 public import TauCeti.RingTheory.Huber.Henselian.Basic
 public import TauCeti.RingTheory.Huber.Pair.Henselization
 import TauCeti.Topology.Algebra.UniformRing
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Henselization does not change the completion

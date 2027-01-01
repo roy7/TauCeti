@@ -5,8 +5,14 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Covering
-public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Einstein.Basic
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Covering
+import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Einstein.Basic
+public import TauCeti.Geometry.RicciFlow.ReducedGeometry.Volume.Basic
+public import TauCeti.Geometry.RicciFlow.Einstein
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
+import TauCeti.Geometry.Manifold.Riemannian.Distance
+public import Mathlib.Topology.Covering.Quotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Reduced volume on finite covers of compact Einstein manifolds

@@ -16,6 +16,9 @@ import TauCeti.Probability.Process.HittingTime.LevelCrossing
 import TauCeti.Probability.Process.Jump.Sum
 import TauCeti.Probability.Process.LocalProperty
 import TauCeti.Probability.Process.LocalProperty.Path
+import TauCeti.Probability.Process.Progressive
+import TauCeti.Probability.Process.Stopping
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Tail bounds for processes compensated by a local martingale

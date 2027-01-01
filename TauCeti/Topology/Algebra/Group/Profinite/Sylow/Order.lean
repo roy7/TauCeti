@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Lagrange
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
+import TauCeti.Topology.Algebra.Group.Profinite.Lagrange
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Order
 public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.Group.Profinite.Order
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The order of a Sylow pro-`p` subgroup

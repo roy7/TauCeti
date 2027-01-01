@@ -12,12 +12,13 @@ public import Mathlib.LinearAlgebra.Matrix.Rank
 public import Mathlib.LinearAlgebra.Projectivization.Action
 public import Mathlib.LinearAlgebra.UnitaryGroup
 public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
-public import TauCeti.LinearAlgebra.Projectivization.AffineChart
+import TauCeti.LinearAlgebra.Projectivization.AffineChart
 public import TauCeti.LinearAlgebra.Projectivization.Projector
 
 import Mathlib.LinearAlgebra.Matrix.Action
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import TauCeti.LinearAlgebra.Trace.Idempotent
 
 /-!
 # The Hermitian projector of a line

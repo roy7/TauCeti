@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.CocycleField
-public import TauCeti.NumberTheory.Cyclotomic.ZpExtension
+import TauCeti.NumberTheory.Cyclotomic.ZpExtension
+public import TauCeti.NumberTheory.Cyclotomic.Tower
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Cocycle fields and the `p`-power cyclotomic extension

@@ -11,6 +11,8 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.FiberInclusion
 import TauCeti.Geometry.Manifold.SmoothEmbedding.LeftInverse
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
 import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The zero section and the fibres of a cotangent bundle as Lagrangian embeddings

@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.RankOne
 import TauCeti.Analysis.OperatorIdeal.Family.TraceClass.Positive
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.MeasureTheory.Function.RankOne
+import TauCeti.Topology.Bases
 
 /-!
 # The centered covariance operator of a random element of a Hilbert space

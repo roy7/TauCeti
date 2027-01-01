@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.Orders.Discriminant
 import Mathlib.RingTheory.Ideal.Colon
 import Mathlib.Algebra.Algebra.Subalgebra.Tower
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The conductor as an annihilator

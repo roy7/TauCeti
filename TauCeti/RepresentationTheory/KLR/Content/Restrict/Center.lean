@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Center
-public import TauCeti.RepresentationTheory.KLR.Content.Basis
-public import TauCeti.RepresentationTheory.KLR.Polynomial.Content.Representation
-public import TauCeti.RingTheory.Idempotents.Corner.Central
+import TauCeti.RepresentationTheory.KLR.Center
+import TauCeti.RepresentationTheory.KLR.Content.Basis
+import TauCeti.RepresentationTheory.KLR.Polynomial.Content.Representation
+import TauCeti.RingTheory.Idempotents.Corner.Central
+public import TauCeti.RepresentationTheory.KLR.Content.Restrict.Scalars
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Algebra.Central.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The centre of `R(ν)` for arbitrary colour sets

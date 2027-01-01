@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Data.Sym.Orderings
+import TauCeti.Data.Sym.Orderings
 public import TauCeti.LinearAlgebra.SymmetricPower.Basis
 public import TauCeti.LinearAlgebra.TensorPower.Symmetric.Basic
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Data.Nat.Factorial.NatCast
 import TauCeti.LinearAlgebra.SymmetricPower.Coordinates
+public import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Symmetric tensors and the symmetric power

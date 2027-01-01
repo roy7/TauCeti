@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Moebius
-public import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
+import TauCeti.Analysis.Complex.RiemannSurface.Moebius
+import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
 public import TauCeti.Topology.Compactification.OnePoint.ProjectiveLine
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Geometry.Manifold.Instances.OnePoint.ContinuousSMul
 import TauCeti.Topology.Compactification.OnePoint.Stabilizer
+public import TauCeti.Analysis.Complex.RiemannSurface.Degree
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Simple spheres

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Newforms.Satake
+import TauCeti.NumberTheory.ModularForms.Newforms.Satake
 import TauCeti.Examples.NumberTheory.ModularForms.LFunction.Sign
 import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Primes
 

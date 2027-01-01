@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Morita.Matrix
-public import TauCeti.Algebra.Category.ModuleCat.Generator
+import TauCeti.Algebra.Category.ModuleCat.Generator
 public import TauCeti.RingTheory.DominantDimension.Basic
+import TauCeti.Algebra.Category.ModuleCat.DominantDimension
+import TauCeti.Algebra.Category.ModuleCat.Equivalence
+public import TauCeti.Algebra.Module.Generator
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Morita invariance of the dominant dimension

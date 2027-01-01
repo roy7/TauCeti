@@ -11,6 +11,7 @@ import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Perfect.Basic
 import TauCeti.RingTheory.Perfect.IsPRadical.Basic
 import TauCeti.RingTheory.Valuation.ValuationRing.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Perfect valuation rings

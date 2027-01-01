@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Divisible.Classification
+import TauCeti.GroupTheory.Divisible.Classification
 public import TauCeti.GroupTheory.Divisible.MaxDivisible
-public import TauCeti.NumberTheory.Padics.PruferQuotient
+import TauCeti.NumberTheory.Padics.PruferQuotient
+import TauCeti.GroupTheory.Divisible.Torsion
+public import TauCeti.Data.Nat.Prime.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Classification of divisible abelian groups using p-adic quotients

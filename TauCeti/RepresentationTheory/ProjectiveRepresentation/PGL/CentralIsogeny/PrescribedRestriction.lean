@@ -7,6 +7,8 @@ module
 
 public import TauCeti.GroupTheory.GroupExtension.PrescribedRestriction
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.ProjGenLinGroup.DetSubgroup
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting through `G_D` with a prescribed restriction

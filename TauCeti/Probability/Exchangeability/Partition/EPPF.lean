@@ -7,9 +7,12 @@ module
 
 public import Mathlib.MeasureTheory.Measure.Real
 public import Mathlib.Probability.ConditionalProbability
-public import TauCeti.Combinatorics.Enumerative.Bell.Setoid
+import TauCeti.Combinatorics.Enumerative.Bell.Setoid
 public import TauCeti.MeasureTheory.Constructions.Setoid.Exchangeable
 public import TauCeti.Order.Setoid.Partition.Snoc
+import TauCeti.Data.Setoid.Nat
+import TauCeti.Data.Setoid.Finite
+public import Mathlib.Combinatorics.Enumerative.Bell
 
 /-!
 # Exchangeable partition probability functions

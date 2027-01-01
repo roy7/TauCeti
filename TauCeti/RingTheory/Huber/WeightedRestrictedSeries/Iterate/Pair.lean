@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Iterate.Basic
-public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Pair.Basic
+public import TauCeti.RingTheory.Huber.QuotientMapping
+public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.Pair.Completion
 
 /-!
 # Weighted iteration for Huber pairs

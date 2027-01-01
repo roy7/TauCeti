@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors, Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.MFDeriv.FamilyVariation
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Surface
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Surface
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongMap.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Torsion
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tangent vectors moved by a family

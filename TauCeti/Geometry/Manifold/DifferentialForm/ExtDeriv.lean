@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.DifferentialForm.Basic
-public import TauCeti.Analysis.Calculus.DifferentialForm.Const
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
-public import TauCeti.Geometry.Manifold.MFDeriv.Constancy
-public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import TauCeti.Analysis.Calculus.DifferentialForm.Const
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.Constancy
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Basic
+public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The exterior derivative of differential forms on manifolds

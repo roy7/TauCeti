@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Additivity
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
-public import TauCeti.Topology.ConnectedComponents
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.Topology.ConnectedComponents
 import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.AlgebraicTopology.Singular.Basic
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
 
 /-!
 # Fundamental classes over the connected components

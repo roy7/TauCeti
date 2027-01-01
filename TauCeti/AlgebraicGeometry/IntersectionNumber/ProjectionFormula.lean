@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Basic
+import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Basic
 public import TauCeti.AlgebraicGeometry.IntersectionNumber.Basic
 import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Finiteness
 import TauCeti.AlgebraicGeometry.Curves.Morphism
 import TauCeti.AlgebraicGeometry.Curves.Normalization
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The projection formula for intersection numbers

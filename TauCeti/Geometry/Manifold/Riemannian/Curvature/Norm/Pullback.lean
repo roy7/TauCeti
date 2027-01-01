@@ -5,8 +5,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Jet
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Jet
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 
 /-!
 # Convergence of full curvature norms under pullback

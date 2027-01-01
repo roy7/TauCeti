@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
-public import TauCeti.Topology.Order.Sublevel
+import TauCeti.Geometry.Manifold.Morse.NormalizedChart
+import TauCeti.Topology.Order.Sublevel
 import Mathlib.Topology.Connected.Clopen
 import TauCeti.Topology.Homeomorph.SetCongr
+public import TauCeti.Geometry.Manifold.Morse.Index
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Disc sublevels at nondegenerate extrema

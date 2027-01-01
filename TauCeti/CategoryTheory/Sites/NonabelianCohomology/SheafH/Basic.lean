@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.Ext.Basic
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Basic
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Connecting
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Connecting
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Map
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
+import TauCeti.CategoryTheory.Sites.SheafCohomology.LongExactSequence
 import TauCeti.Algebra.Homology.ShortComplex.Injective
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.ContractedProduct
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
 
 /-!
 # Torsor classes of an abelian sheaf and sheaf cohomology

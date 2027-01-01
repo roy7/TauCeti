@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Homology.DerivedCategory.Linear
 public import Mathlib.Algebra.Homology.DerivedCategory.TStructure
 public import Mathlib.Algebra.Homology.Embedding.StupidTrunc
 import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Stupid
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The filtration of derived morphism groups by brutal truncations

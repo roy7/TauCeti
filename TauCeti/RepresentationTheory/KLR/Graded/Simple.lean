@@ -7,14 +7,15 @@ module
 
 public import TauCeti.Algebra.Category.GradedModuleCat.SimpleFamily
 public import TauCeti.RepresentationTheory.KLR.Content.Grading
-public import TauCeti.RepresentationTheory.KLR.Graded.Finite
-public import TauCeti.RepresentationTheory.KLR.Scalars
+import TauCeti.RepresentationTheory.KLR.Graded.Finite
+import TauCeti.RepresentationTheory.KLR.Scalars
 import TauCeti.RepresentationTheory.KLR.Spanning
 import TauCeti.RingTheory.GradedAlgebra.AlgHom
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Homogeneous
 import TauCeti.RingTheory.Polynomial.Vieta
 import TauCeti.RingTheory.TwoSidedIdeal.Homogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded simple modules over quiver Hecke algebras are finite

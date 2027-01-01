@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ProjectPlaces
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # Conjugation-free moduli of a CM field

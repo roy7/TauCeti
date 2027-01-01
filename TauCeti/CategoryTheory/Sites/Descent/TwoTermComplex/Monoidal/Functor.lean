@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Monoidal.Basic
+import Mathlib.Tactic.Abel
 
 /-!
 # Pullback and maps of complexes preserve addition on `h¹/h⁰`

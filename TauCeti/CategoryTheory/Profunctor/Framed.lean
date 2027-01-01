@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Profunctor.Basic
-public import TauCeti.CategoryTheory.Profunctor.Comp
+import TauCeti.CategoryTheory.Profunctor.Comp
+public import Mathlib.CategoryTheory.Profunctor.Comp
 
 /-!
 # Horizontal framed morphisms of profunctors

@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Hadamard.Basic
-public import TauCeti.Geometry.Manifold.ContMDiff.Prod
+import TauCeti.Analysis.Calculus.Hadamard.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.Prod
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
 
 import TauCeti.Geometry.Manifold.Diffeomorph.NormedSpace
+import Mathlib.Geometry.Manifold.Instances.Icc
 
 /-!
 # Linearizing an embedding at a fixed point

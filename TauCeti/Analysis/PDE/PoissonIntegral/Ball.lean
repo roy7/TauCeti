@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.GreenFunction.BoundaryConcentration
+import TauCeti.Analysis.PDE.GreenFunction.BoundaryConcentration
 import TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Comparison
 import TauCeti.Analysis.InnerProductSpace.Laplacian.ParametricIntegral
+public import TauCeti.Analysis.PDE.GreenFunction.Ball
+import TauCeti.Analysis.InnerProductSpace.Harmonic.Ball
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+import TauCeti.Analysis.InnerProductSpace.Euclidean.Space
+public import Mathlib.MeasureTheory.Integral.Average
 
 /-!
 # The Poisson integral of the Euclidean unit ball and the Dirichlet problem

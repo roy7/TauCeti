@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.LaurentSeries.LocalIndex
 import TauCeti.RingTheory.Derivation.MapCoeffs
 import TauCeti.RingTheory.HahnSeries.Addition
+import TauCeti.RingTheory.LaurentSeries.Derivative
 
 /-!
 # Polynomials in a formal logarithm over Laurent series

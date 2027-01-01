@@ -7,7 +7,10 @@ module
 
 public import TauCeti.NumberTheory.Padics.QuotientTower
 public import TauCeti.RepresentationTheory.Augmentation.Basic
-public import TauCeti.RepresentationTheory.Smooth.Exact
+import TauCeti.RepresentationTheory.Smooth.Exact
+public import TauCeti.RepresentationTheory.Smooth.Category
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Examples for kernels and cokernels of smooth representations

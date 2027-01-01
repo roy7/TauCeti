@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.WittenLaplacian.Gap
+import TauCeti.Analysis.Calculus.WittenLaplacian.Gap
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.Calculus.WittenLaplacian.Localization
+public import TauCeti.Analysis.Calculus.WittenLaplacian.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.SquarePartition
+public import TauCeti.Analysis.Calculus.FDeriv.DiagonalQuadratic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The gap of the Witten Laplacian at nondegenerate critical points

@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Sobolev.Circle.LinearODE.Antiperiodic
 public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.PeriodicSobolev
 import TauCeti.Data.SignType.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-torus operator twisted along the orbit

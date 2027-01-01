@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.Ginzburg.Basic
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Cyclic.Derivative
+import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Derivation
 
 /-!
 # The three-dimensional Ginzburg differential graded algebra of a quiver with potential

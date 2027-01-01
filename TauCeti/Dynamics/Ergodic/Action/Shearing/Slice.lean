@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Subgroup.Radical.Slice
-public import TauCeti.MeasureTheory.Group.Action
+import TauCeti.Geometry.Lie.Subgroup.Radical.Slice
+import TauCeti.MeasureTheory.Group.Action
 import Mathlib.GroupTheory.GroupAction.Basic
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import TauCeti.Dynamics.Ergodic.Action.AffineReturns
 import TauCeti.Dynamics.Ergodic.Action.TransverseReturns
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.Group.Units
+public import TauCeti.Geometry.Lie.Subgroup.Radical.Centralizer
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Transverse returns in the radical slice

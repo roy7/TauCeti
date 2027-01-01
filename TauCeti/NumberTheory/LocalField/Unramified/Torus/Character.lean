@@ -16,6 +16,7 @@ import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Topology
 import TauCeti.Topology.Algebra.Group.DiscreteCoordinates
 import TauCeti.Topology.Algebra.PointTopology.Bounded
 import TauCeti.Topology.Algebra.ValuativeRel.NormalizedValuation
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Unramified characters of an unramified torus

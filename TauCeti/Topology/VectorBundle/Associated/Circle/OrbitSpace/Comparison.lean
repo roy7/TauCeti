@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.Cohomology.Kronecker.Integral
 public import TauCeti.Topology.VectorBundle.Associated.Circle.Character.OrbitSpace
 public import TauCeti.Topology.VectorBundle.Associated.Circle.OrbitSpace.Rational
 import TauCeti.Topology.FiberBundle.Principal.OrbitExtension.Compact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Comparison of the first Chern classes of a character on an orbit space

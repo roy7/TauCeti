@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.MvPolynomial.MonomialOrder
 public import TauCeti.Data.Finsupp.MonomialOrder.Colex
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Basic
-public import TauCeti.RingTheory.MvPolynomial.HasLeadingTerm
+import TauCeti.RingTheory.MvPolynomial.HasLeadingTerm
 import TauCeti.Algebra.MvPolynomial.Monomial
 
 /-!

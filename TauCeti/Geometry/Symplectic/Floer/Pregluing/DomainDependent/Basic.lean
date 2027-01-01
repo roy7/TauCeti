@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 import TauCeti.Analysis.Fredholm.Criteria
 import TauCeti.Analysis.Normed.Operator.Prod
 import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Analysis.Sobolev.Strip.Glued.Index
 import TauCeti.Analysis.Sobolev.Strip.Glued.Kernel
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+public import TauCeti.Analysis.Sobolev.Strip.Glued.GluingMap
 
 /-!
 # Linear gluing of cylinders with domain-dependent Floer data

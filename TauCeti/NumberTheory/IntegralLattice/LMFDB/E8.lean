@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.IntegralLattice.LMFDB.StoredClassNumberCertificate
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.WeylGroup
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.WeylGroup
 import TauCeti.NumberTheory.IntegralLattice.E8Genus
+public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeE.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The stored columns of the LMFDB record of `E₈`

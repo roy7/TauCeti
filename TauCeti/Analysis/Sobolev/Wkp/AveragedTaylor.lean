@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.IteratedGradient.RankOne
-public import TauCeti.Analysis.MvPolynomial.PolynomialSpace
+import TauCeti.Analysis.MvPolynomial.PolynomialSpace
 public import TauCeti.Analysis.Sobolev.PolynomialApproximation.AveragedTaylor
 public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Iterated
 public import TauCeti.Analysis.Sobolev.Wkp.Polynomial

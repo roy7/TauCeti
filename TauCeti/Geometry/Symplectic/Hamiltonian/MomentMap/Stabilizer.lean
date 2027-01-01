@@ -5,13 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 import TauCeti.Geometry.Manifold.GroupAction.IdentityPrinciple
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
 import TauCeti.Geometry.Symplectic.Manifold.Invariants
 import TauCeti.Geometry.Symplectic.WeightDecomposition.Torus
 import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Geometry.Symplectic.WeightDecomposition
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Lie.Exponential.Smoothness
+public import TauCeti.Geometry.Lie.Interior
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Complex.Circle
+public import Mathlib.Analysis.Complex.Circle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Stabilizers of a symplectic toric manifold are subtori

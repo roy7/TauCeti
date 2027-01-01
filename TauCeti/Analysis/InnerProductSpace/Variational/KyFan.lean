@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Overlap
-public import TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer
+import TauCeti.Analysis.InnerProductSpace.Variational.CourantFischer
+public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Family
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Ky Fan's minimum principle for a compact form pair, with a spectral gap

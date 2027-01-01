@@ -8,6 +8,9 @@ module
 public import TauCeti.Dynamics.Billiard.PolygonalTable
 public import TauCeti.Dynamics.Billiard.ReflectionGroup
 import TauCeti.Analysis.Complex.Circle.Torsion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The reflection group of a polygonal table

@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Measure.Mod0MeasureIso
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Map
 import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Quantile
 import TauCeti.MeasureTheory.Measure.RealEncoding
+import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 
 /-!
 # Joint-law Skorokhod coupling

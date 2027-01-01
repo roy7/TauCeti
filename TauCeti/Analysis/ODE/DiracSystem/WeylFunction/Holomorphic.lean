@@ -9,6 +9,9 @@ public import TauCeti.Analysis.ODE.DiracSystem.WeylFunction
 public import Mathlib.Analysis.Complex.LocallyUniformLimit
 import Mathlib.Analysis.Complex.UpperHalfPlane.Basic
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.ODE.DiracSystem.HermiteBiehler.Reflection
+import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Holomorphy of the Weyl function of the Dirac system

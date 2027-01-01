@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Presentation.Serre.Basis
-public import TauCeti.Algebra.Lie.Presentation.Serre.RootWeight
+import TauCeti.Algebra.Lie.Presentation.Serre.RootWeight
 import TauCeti.Algebra.Lie.Basis.Root
+import TauCeti.Algebra.Lie.Presentation.Serre.Killing
+public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
+public import Mathlib.Algebra.Lie.Weights.RootSystem
 
 /-!
 # Serre's theorem

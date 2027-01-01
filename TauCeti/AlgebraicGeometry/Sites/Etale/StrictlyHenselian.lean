@@ -11,12 +11,16 @@ public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectiv
 public import TauCeti.AlgebraicGeometry.Morphisms.Etale.Henselian
 public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Pullback
-public import TauCeti.CategoryTheory.Abelian.RightDerived
+import TauCeti.CategoryTheory.Abelian.RightDerived
 public import TauCeti.CategoryTheory.Sites.GlobalSections
-public import TauCeti.CategoryTheory.Sites.Point.InitialElement
+import TauCeti.CategoryTheory.Sites.Point.InitialElement
 public import TauCeti.RingTheory.Henselian.Strict
 
 import Mathlib.CategoryTheory.Sites.Point.Skyscraper
+import TauCeti.CategoryTheory.Elements
+public import Mathlib.CategoryTheory.Abelian.RightDerived
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Étale stalks over a strictly henselian local ring

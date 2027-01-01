@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.CliffordAlgebra.Grading
 public import TauCeti.LinearAlgebra.CliffordAlgebra.BaseChange.Form.Basic
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Clifford algebra of `q_A` is the scalar extension of the Clifford algebra of `q`

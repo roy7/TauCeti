@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+public import TauCeti.Geometry.Manifold.RegularValue
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Finitely many connected components of a compact regular level

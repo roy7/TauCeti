@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.DegenerateEnd
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Parametrix
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.DegenerateEnd
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Parametrix
 import TauCeti.Analysis.Normed.Group.Bounded
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain.Spectrum
 import TauCeti.Analysis.SpecialFunctions.SmoothSegmentPath
@@ -14,6 +14,13 @@ import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.Cylinder
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.PathOfLoops
 import TauCeti.MeasureTheory.Function.LpSeminorm.ContinuousOn
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.SpectralFlow
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Realization
+public import TauCeti.Geometry.Symplectic.ConleyZehnder
+import TauCeti.Analysis.Sobolev.Cylinder.Slice.TrajectoryOperator
+import TauCeti.Analysis.Sobolev.Cylinder.Parametrix
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 
 /-!
 # The index of the weighted linearized Floer operator at possibly degenerate ends

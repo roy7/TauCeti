@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Distribution.WaveFrontSet.NormalTopology
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pushforward
 import TauCeti.Analysis.Normed.Module.Cone
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the pushforward along a linear map in the normal topology

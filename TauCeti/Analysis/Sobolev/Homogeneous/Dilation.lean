@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousDilation
-public import TauCeti.Analysis.Sobolev.Homogeneous.ChangeBump
+import TauCeti.Analysis.Distribution.TemperedDistribution.HomogeneousDilation
+import TauCeti.Analysis.Sobolev.Homogeneous.ChangeBump
 public import TauCeti.Topology.Algebra.Module.Equiv.SMul
 import TauCeti.Analysis.Calculus.BumpFunction.Basic
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
+public import TauCeti.Analysis.Sobolev.Homogeneous.Realized
+public import TauCeti.Analysis.Distribution.TemperedDistribution.LinearEquiv
 
 /-!
 # The dilation law of the realised homogeneous Sobolev spaces

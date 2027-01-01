@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Sum
+import Mathlib.NumberTheory.ModularForms.Basic
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The upper-triangular Hecke slash sum preserves holomorphy

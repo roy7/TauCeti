@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Stiefel.Fiber
-public import TauCeti.Geometry.Manifold.Instances.Stiefel.LinearIsometry
-public import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
-public import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
+import TauCeti.Geometry.Manifold.Instances.Stiefel.Fiber
+import TauCeti.Geometry.Manifold.Instances.Stiefel.LinearIsometry
+import TauCeti.Topology.Homotopy.HurewiczFibration.LocallyTrivial
+import TauCeti.Topology.Homotopy.SerreFibration.TotalSpace
 import TauCeti.Geometry.Manifold.Instances.Stiefel.Homogeneous
 import TauCeti.Topology.FiberBundle.Empty
 import TauCeti.Topology.Grassmannian.StiefelFibration.ForgetLast
 import TauCeti.Topology.Grassmannian.StiefelFibration.Unitary
+public import TauCeti.Geometry.Manifold.Instances.Stiefel
+import TauCeti.Topology.Algebra.GroupAction.Orbit.Trivialization
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+public import TauCeti.Topology.Homotopy.HurewiczFibration.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import Mathlib.Topology.Algebra.Star.Unitary
 
 /-!
 # The projection from a Stiefel manifold to the unit sphere

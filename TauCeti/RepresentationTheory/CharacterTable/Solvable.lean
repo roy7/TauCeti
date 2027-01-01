@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Group.Conj
+import TauCeti.Algebra.Group.Conj
 public import Mathlib.GroupTheory.Solvable
 import TauCeti.Algebra.Group.Subgroup.Finite
 import TauCeti.GroupTheory.Coset.Card
@@ -14,6 +14,11 @@ import TauCeti.RepresentationTheory.CharacterTable.Vanishing
 import TauCeti.GroupTheory.PGroup.Basic
 import Mathlib.GroupTheory.Nilpotent
 import Mathlib.GroupTheory.Sylow
+import TauCeti.RingTheory.IntegralClosure.Rat
+import TauCeti.RepresentationTheory.CharacterTable.Values
+import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 # Burnside's `pᵃqᵇ` theorem

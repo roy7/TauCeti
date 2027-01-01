@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.FourierMotzkin
+import TauCeti.Analysis.Convex.FourierMotzkin
 public import TauCeti.Analysis.Convex.Sweep.Basic
 public import TauCeti.Analysis.Convex.Polyhedron.Basic
 public import Mathlib.Basic.Finite.Sum

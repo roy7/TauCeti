@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Normalized
 public import TauCeti.NumberTheory.ModularForms.Degeneracy
+import TauCeti.NumberTheory.ModularForms.Basic
 
 /-!
 # The Atkin–Lehner operators on level-raises

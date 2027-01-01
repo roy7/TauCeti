@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Moments.Covariance
-public import TauCeti.Analysis.Analytic.ExponentialIntegral
-public import TauCeti.Statistics.ExponentialFamily.Moments
+import TauCeti.Analysis.Analytic.ExponentialIntegral
+import TauCeti.Statistics.ExponentialFamily.Moments
 
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
@@ -15,6 +15,9 @@ import Mathlib.MeasureTheory.Function.StronglyMeasurable.Inner
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.Probability.Moments.MGFAnalytic
 import Mathlib.Probability.Moments.Variance
+public import TauCeti.Statistics.ExponentialFamily.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
 # Derivatives of the log partition function

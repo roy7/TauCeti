@@ -5,14 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Comap
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Emptiness
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.HuberPair
-public import TauCeti.RingTheory.Huber.UnitGroup
+import TauCeti.RingTheory.Huber.UnitGroup
 public import Mathlib.RingTheory.RingHom.FaithfullyFlat
 
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
 import TauCeti.Topology.Algebra.Ring.Ideal
+public import TauCeti.RingTheory.Huber.Henselian.IsHenselian
+import TauCeti.Topology.Algebra.Ring.MaximalIdeals
 
 /-!
 # Ideals contained in supports of points of the adic spectrum

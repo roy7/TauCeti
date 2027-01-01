@@ -12,6 +12,7 @@ import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Product
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.ExpForm
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Basic
 import TauCeti.NumberTheory.ModularForms.JacobiTheta.Product
+import TauCeti.Analysis.Normed.Ring.Basic
 
 /-!
 # Jacobi's derivative formula and the sine products of the theta functions

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.EtaleChart.Basic
 import TauCeti.Algebra.Category.CommAlgCat.Quotient
-import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.OpenSubfunctor
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Comparison.OpenSubfunctor
 import TauCeti.AlgebraicGeometry.FunctorOfPoints.Separated
 
 /-!

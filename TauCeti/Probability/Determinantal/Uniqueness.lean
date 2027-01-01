@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Determinantal.JointCountLaw
-public import TauCeti.Probability.RandomMeasure.CountLaw
+import TauCeti.Probability.Determinantal.JointCountLaw
+import TauCeti.Probability.RandomMeasure.CountLaw
+public import TauCeti.Probability.Determinantal.PointProcess
 
 /-!
 # Uniqueness of the law of a determinantal point process

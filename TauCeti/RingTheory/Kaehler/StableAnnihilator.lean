@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.MinimalPrime.Basic
-public import TauCeti.RingTheory.Derivation.StableIdeal
-public import TauCeti.RingTheory.Kaehler.LieDeriv
+import TauCeti.RingTheory.Derivation.StableIdeal
+import TauCeti.RingTheory.Kaehler.LieDeriv
 import TauCeti.RingTheory.Derivation.MinimalPrime
+public import Mathlib.RingTheory.Kaehler.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.Defs
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Annihilators of Kähler differentials modulo coordinate differentials

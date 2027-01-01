@@ -6,11 +6,12 @@ Authors: Bora Basa
 module
 
 public import Mathlib.Analysis.InnerProductSpace.StandardSubspace
-public import TauCeti.Analysis.InnerProductSpace.Positive.Basic
+import TauCeti.Analysis.InnerProductSpace.Positive.Basic
 public import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 public import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 public import TauCeti.Analysis.Normed.Operator.ComplexSmulI
 import TauCeti.Algebra.Ring.Idempotent.Pair
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Complex parts of a real orthogonal projection

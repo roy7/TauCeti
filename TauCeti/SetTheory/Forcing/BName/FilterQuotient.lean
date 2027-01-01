@@ -8,10 +8,11 @@ module
 public import Mathlib.ModelTheory.Complexity
 public import Mathlib.ModelTheory.Quotients
 public import TauCeti.ModelTheory.SetTheory.ZFSet
-public import TauCeti.Order.PrimeIdeal
+import TauCeti.Order.PrimeIdeal
 public import TauCeti.SetTheory.Forcing.BName.Generic
 public import TauCeti.SetTheory.Forcing.BName.Mixing
 public import TauCeti.SetTheory.Forcing.BName.Truth
+public import Mathlib.Order.PrimeIdeal
 
 /-!
 # Quotients of the Boolean-valued universe by a filter, and Łoś's theorem

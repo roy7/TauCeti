@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Exponential
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.Adjoint.Exponential
 public import TauCeti.Algebra.Lie.Current.AdjointLift.Basic
 public import TauCeti.Algebra.Lie.Current.CompletedModules.CentralCharacter.Twist
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.LinearlyReductive
 import TauCeti.Algebra.Lie.Current.AdjointLift.Center
 import TauCeti.Algebra.Lie.Killing.Perfect
 import TauCeti.Algebra.Subalgebra.Center.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Loops of `Sp₂ₘ` fix the centre of the completed enveloping algebra

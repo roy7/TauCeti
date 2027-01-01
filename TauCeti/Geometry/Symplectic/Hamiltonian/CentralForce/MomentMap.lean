@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.Cylinder
-public import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
+import TauCeti.Geometry.Symplectic.Cotangent.Rotation.SpecialOrthogonal
+public import TauCeti.Geometry.Symplectic.Cotangent.Rotation
+public import TauCeti.Geometry.Lie.Subgroup.Unitary.SpecialOrthogonal
+import Mathlib.Combinatorics.Matroid.Init
 
 
 /-!

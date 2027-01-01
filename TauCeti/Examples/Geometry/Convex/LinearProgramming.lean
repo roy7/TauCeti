@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Convex.LinearProgramming.Duality
+import TauCeti.Geometry.Convex.LinearProgramming.Duality
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Order.Filter.Extr
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+public import Mathlib.Data.Matrix.Mul
+import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fin.VecNotation
+import Mathlib.Tactic.FinCases
 
 /-!
 # Examples of optimality and unboundedness in linear programming

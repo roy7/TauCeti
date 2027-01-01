@@ -9,8 +9,8 @@ public import Mathlib.RingTheory.FiniteStability
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Product
 public import TauCeti.Algebra.AlgebraicGroup.FiniteType.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.Product
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
+import TauCeti.Algebra.AlgebraicGroup.Product
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Augmentation
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
 

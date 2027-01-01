@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.Group.Measure
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-public import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.Analysis.Matrix.MeasurableSpace
 public import TauCeti.Probability.RandomMatrices.HaarConjugation.Word
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
@@ -23,6 +23,9 @@ import TauCeti.MeasureTheory.Group.TranslationDeriv
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
 import TauCeti.Topology.Algebra.UnitaryGroup
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+public import Mathlib.Analysis.CStarAlgebra.Exponential
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # The Schwinger–Dyson equation for Haar conjugated matrices

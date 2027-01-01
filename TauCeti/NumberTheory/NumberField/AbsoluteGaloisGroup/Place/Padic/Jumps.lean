@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Basic.Complex.Basic
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Decomposition
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
 public import TauCeti.NumberTheory.Padics.AlgebraicClosure.Galois
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Jump
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
@@ -16,6 +16,9 @@ import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Frobenius
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Finite
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Over
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Hodge–Tate jumps of a Galois representation at a place of `Ω`

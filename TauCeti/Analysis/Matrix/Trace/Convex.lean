@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Matrix.HermitianFunctionalCalculus
 import TauCeti.Analysis.Convex.SpectralFunction
 import TauCeti.Analysis.Matrix.FunctionalCalculus
 import TauCeti.Analysis.Matrix.Spectrum
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Convexity of trace functions of Hermitian matrices

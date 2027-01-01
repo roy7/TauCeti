@@ -35,6 +35,9 @@ import TauCeti.Analysis.Calculus.JointImplicitFunction
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Complex.HolomorphicFunctions.DiscAlgebra
 import TauCeti.Analysis.Complex.LocalNormalForm
+import TauCeti.Analysis.Analytic.Constructions
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The holomorphic Chester-Friedman-Ursell cubic normal form

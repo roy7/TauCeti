@@ -8,7 +8,8 @@ module
 public import Mathlib.Topology.CWComplex.Classical.Subcomplex
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Analysis.Normed.Module.Ball.Radial.Push
-public import TauCeti.Topology.CWComplex.Classical.Skeleton.CellDeformation
+import TauCeti.Topology.CWComplex.Classical.Skeleton.CellDeformation
+import TauCeti.Topology.CWComplex.Classical.Skeleton.Basic
 
 /-!
 # The skeleton with the cores of its top cells removed

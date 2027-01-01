@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Transvection.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.NumberTheory.Modular.Relations
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hsu's congruence test

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RingTheory.Congruence.Hom
+import TauCeti.RingTheory.Congruence.Hom
 
 import TauCeti.Algebra.Algebra.Hom
+public import Mathlib.RingTheory.Congruence.Hom
 
 /-!
 # Kernel congruences of base changes

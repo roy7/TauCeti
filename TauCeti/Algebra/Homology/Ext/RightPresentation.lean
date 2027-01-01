@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Ext.Presentation
-public import TauCeti.CategoryTheory.Linear.HomCokernel.Exact
+import TauCeti.CategoryTheory.Linear.HomCokernel.Exact
 
 /-!
 # Ext¹ from a right exact projective presentation

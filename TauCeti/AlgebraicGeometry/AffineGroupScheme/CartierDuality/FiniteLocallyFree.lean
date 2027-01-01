@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Algebra.HopfAlgebra.FiniteDual.CartierDuality.Basic
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Equivalence
-public import TauCeti.CategoryTheory.Monoidal.Mon
+import TauCeti.CategoryTheory.Monoidal.Mon
 import TauCeti.CategoryTheory.Equivalence.Trans
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Cartier duality over an affine base

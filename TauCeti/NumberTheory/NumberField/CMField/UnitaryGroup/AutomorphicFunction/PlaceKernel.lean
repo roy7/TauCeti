@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Pi
+import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Pi
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PlaceProduct
 import Mathlib.MeasureTheory.Integral.Pi
+public import TauCeti.MeasureTheory.Group.Convolution.IdempotentKernel.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Products over the infinite places of kernels on the archimedean unitary group

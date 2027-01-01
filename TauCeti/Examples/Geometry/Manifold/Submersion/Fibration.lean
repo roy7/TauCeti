@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Instances.PUnit
-public import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Fibration
+import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Fibration
 public import TauCeti.Geometry.Manifold.Submersion.RegularFiber
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 import TauCeti.Geometry.Manifold.RegularValue.Section
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 import TauCeti.Geometry.Manifold.Submersion.Split
 import TauCeti.Topology.Maps.Proper.Basic
+public import TauCeti.Topology.FiberBundle.MapFiber
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.GDelta.MetrizableSpace
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.RCLike.Lemmas
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Examples: the hypotheses of Ehresmann's fibration theorem

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.ModularForms.LevelOne.DimensionFormula
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
-public import TauCeti.NumberTheory.ModularForms.Norm.Trace
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.Norm.Trace
 public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
 import Mathlib.LinearAlgebra.LinearIndependent.BaseChange
 import TauCeti.NumberTheory.ModularForms.FiniteDimensional

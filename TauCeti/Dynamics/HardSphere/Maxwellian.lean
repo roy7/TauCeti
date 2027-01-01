@@ -12,6 +12,8 @@ public import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Analysis.PDE.HeatKernel.CauchyPotential.Gaussian
 import TauCeti.Dynamics.HardSphere.Scattering.Reflection
 import TauCeti.Probability.Distributions.Gaussian.HeatKernel
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Maxwellians

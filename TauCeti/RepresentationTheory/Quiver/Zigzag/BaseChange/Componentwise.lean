@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Multiplication
 public import Mathlib.RingTheory.TensorProduct.Basic
 public import Mathlib.RingTheory.TensorProduct.Free
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Decomposition
 
 /-!
 # Scalar extension of the public zigzag algebra

@@ -14,6 +14,7 @@ import TauCeti.RingTheory.AdicCompletion.Quotient
 import TauCeti.RingTheory.Regular.PrimePair
 import TauCeti.RingTheory.WittVector.Ramified.Complete
 import TauCeti.RingTheory.WittVector.Ramified.StrictLift.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Quotients of ramified Witt vectors by a principal ideal

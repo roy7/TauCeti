@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
+import TauCeti.AlgebraicTopology.Cohomology.LocalEvaluation
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.OpenEmbedding
 public import TauCeti.Topology.VectorBundle.Orientation.EulerClass
+public import TauCeti.AlgebraicTopology.Cohomology.FundamentalClass
 
 /-!
 # Local indices of a section and the Euler number

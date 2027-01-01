@@ -8,6 +8,34 @@ module
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.Braid
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Integral
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.WeightOrbitSum
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Demazure.Basic
+public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Length
+import TauCeti.GroupTheory.Coxeter.StrongExchange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.GroupTheory.Coxeter.Matsumoto
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.WeylGroup
+import TauCeti.GroupTheory.Coxeter.Restriction
+import TauCeti.Algebra.Ring.Action.Invariant
+import TauCeti.GroupTheory.Coxeter.Geometric.Basic
+import TauCeti.LinearAlgebra.RootSystem.BraidRelation
+import TauCeti.LinearAlgebra.RootSystem.RankTwo
+import TauCeti.LinearAlgebra.RootSystem.Classification
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.Inversions.DominantChamber
+import TauCeti.LinearAlgebra.RootSystem.FundamentalDomain
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
+import TauCeti.LinearAlgebra.RootSystem.Reduced
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.GroupTheory.Coxeter.ExchangeCondition
+import TauCeti.GroupTheory.Coxeter.Dihedral
+import TauCeti.LinearAlgebra.Reflection
+import TauCeti.RingTheory.Polynomial.Chebyshev.Divisibility
+import TauCeti.RingTheory.Polynomial.Chebyshev.Growth
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
 
 /-!
 # Demazure's character formula for the longest element

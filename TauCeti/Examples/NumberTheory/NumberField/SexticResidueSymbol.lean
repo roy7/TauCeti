@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.RootsOfUnity
 public import TauCeti.NumberTheory.NumberField.PowerResidueSymbol.Sextic
 public import TauCeti.NumberTheory.NumberField.Cyclotomic.Three.Basic
+public import Mathlib.Data.Rat.Init
 
 /-!
 # The sextic symbol at the Eisenstein prime of norm seven

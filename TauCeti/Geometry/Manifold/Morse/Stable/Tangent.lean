@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Embedding
+import TauCeti.Geometry.Manifold.Morse.Stable.Embedding
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.Morse.Stable.Manifold
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The stable and unstable manifolds and their tangent spaces

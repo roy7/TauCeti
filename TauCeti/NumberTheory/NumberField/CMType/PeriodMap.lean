@@ -8,6 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.CMType.Basic
 import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 import TauCeti.NumberTheory.NumberField.CMType.RealTensor
+public import TauCeti.LinearAlgebra.Complex.Module
 
 /-!
 # Period maps for a CM type

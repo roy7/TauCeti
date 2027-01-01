@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
-public import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.RingTheory.Polynomial.Resultant.Normalization
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
+public import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 /-!
 # Weighted homogeneity of the discriminant

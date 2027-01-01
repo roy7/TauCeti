@@ -10,6 +10,7 @@ public import Mathlib.Geometry.Manifold.ContMDiffMap
 public import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import Mathlib.Geometry.Manifold.BumpFunction
 
 /-!
 # Joining two charts with disjoint sources

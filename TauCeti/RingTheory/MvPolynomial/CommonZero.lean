@@ -13,6 +13,8 @@ import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import TauCeti.Algebra.MvPolynomial.Units
 import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Common zeros of few polynomials, and irreducibility of nonsingular hypersurfaces

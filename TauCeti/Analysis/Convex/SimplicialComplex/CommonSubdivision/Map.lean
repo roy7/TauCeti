@@ -5,7 +5,10 @@ Authors: Jincheng Guu
 -/
 module
 
-public import TauCeti.Analysis.Convex.SimplicialComplex.CommonSubdivision.Finite
+import TauCeti.Analysis.Convex.SimplicialComplex.CommonSubdivision.Finite
+import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision.Map
+public import TauCeti.Analysis.Convex.SimplicialComplex.Map
+public import TauCeti.Analysis.Convex.SimplicialComplex.Subdivision
 
 /-!
 # Compatible finite subdivisions under simplexwise affine injections

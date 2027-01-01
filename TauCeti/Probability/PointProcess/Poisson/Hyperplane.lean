@@ -7,10 +7,13 @@ module
 
 public import TauCeti.Analysis.Convex.Hyperplane
 public import TauCeti.Analysis.Convex.MeanWidth
-public import TauCeti.Analysis.SpecialFunctions.Exp.Negative
-public import TauCeti.Probability.PointProcess.Poisson.Intensity
-public import TauCeti.Probability.PointProcess.Poisson.Laplace
+import TauCeti.Analysis.SpecialFunctions.Exp.Negative
+import TauCeti.Probability.PointProcess.Poisson.Intensity
+import TauCeti.Probability.PointProcess.Poisson.Laplace
 import TauCeti.Analysis.Convex.Topology
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Poisson hyperplane processes

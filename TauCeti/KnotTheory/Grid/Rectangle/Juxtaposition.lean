@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Rectangle.Squares
+import TauCeti.KnotTheory.Grid.Rectangle.Squares
 import TauCeti.Data.Finset.Basic
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+public import TauCeti.KnotTheory.Grid.Rectangle.Basic
 
 /-!
 # Juxtaposing toroidal grid rectangles

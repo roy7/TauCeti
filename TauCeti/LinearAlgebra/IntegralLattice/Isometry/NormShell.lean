@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
-public import TauCeti.LinearAlgebra.IntegralLattice.Norm
+import TauCeti.LinearAlgebra.IntegralLattice.Norm
 import Mathlib.LinearAlgebra.Span.Basic
 
 /-!

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.RightDerivedFunctorPlus
-public import TauCeti.Algebra.Homology.DerivedCategory.Plus.Linear
+import TauCeti.Algebra.Homology.DerivedCategory.Plus.Linear
+import TauCeti.Algebra.Homology.HomotopyCategory.Plus.Linear
+import TauCeti.CategoryTheory.Linear.LinearFunctor
+public import Mathlib.Algebra.Homology.DerivedCategory.Linear
 
 /-!
 # Linearity of bounded below right derived functors

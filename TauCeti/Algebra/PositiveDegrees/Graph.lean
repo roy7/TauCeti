@@ -5,10 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
+import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
 public import TauCeti.Algebra.PositiveDegrees.Map
 import TauCeti.Algebra.Group.Submonoid.Membership
 import TauCeti.Data.Set.Prod
+public import Mathlib.GroupTheory.Subgroup.Saturated
 
 /-!
 # Positive degrees on swapped graphs

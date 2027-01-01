@@ -15,6 +15,9 @@ import TauCeti.RingTheory.PowerSeries.Adic.Hom
 import TauCeti.RingTheory.WittVector.Complete
 import TauCeti.RingTheory.WittVector.Frobenius.Basic
 import TauCeti.RingTheory.WittVector.ResidueField
+import TauCeti.RingTheory.WittVector.Units
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius and Weierstrass division on the ring of a chart

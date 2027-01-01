@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-public import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.SmoothApprox.Basic
 
 import TauCeti.Analysis.Sobolev.Mollification.Lipschitz
 import TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity.Basic
+import TauCeti.Analysis.Calculus.BumpFunction.Convolution
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
 /-!
 # Smooth approximation with almost-everywhere derivative convergence
 

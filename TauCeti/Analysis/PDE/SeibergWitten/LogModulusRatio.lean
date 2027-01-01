@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.CutoffCurrent
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.TransverseLiouville
+import TauCeti.Analysis.InnerProductSpace.Laplacian.TransverseLiouville
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Const
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Liouville
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The log-modulus ratio of two flat vortex fields with the same zeros

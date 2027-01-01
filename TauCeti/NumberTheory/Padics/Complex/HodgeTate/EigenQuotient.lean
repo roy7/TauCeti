@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.FreeAlgebra
+import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.FreeAlgebra
 public import TauCeti.RepresentationTheory.EigenQuotient
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Weight.Vector
 import TauCeti.Algebra.FreeAlgebra

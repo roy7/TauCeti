@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Distribution
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Cutoff
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators are continuous on smooth sections

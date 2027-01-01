@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Basic
 
 /-!
 # Faltings–Zhang coordinates of maps to a group object

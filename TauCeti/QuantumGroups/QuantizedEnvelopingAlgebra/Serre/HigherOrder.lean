@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization
-public import TauCeti.QuantumGroups.QuantumInteger.HigherSerre
+import TauCeti.QuantumGroups.QuantumInteger.HigherSerre
 import TauCeti.Algebra.Module.NilpotentAction
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.Specialization.DividedPower
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Serre.Basic

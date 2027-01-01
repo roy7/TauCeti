@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Coset
-public import TauCeti.Dynamics.Ergodic.Action.ConnectedOrbit
-public import TauCeti.Analysis.Polynomial.Matrix.Flow
-public import TauCeti.Topology.Algebra.Group.MatrixCoordinates
+import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Coset
+import TauCeti.Dynamics.Ergodic.Action.ConnectedOrbit
+import TauCeti.Analysis.Polynomial.Matrix.Flow
+import TauCeti.Topology.Algebra.Group.MatrixCoordinates
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 import TauCeti.Geometry.Lie.Subgroup.IdentityComponent
 import TauCeti.Topology.Algebra.MvPolynomial.AlgebraicSet
+public import TauCeti.Dynamics.Ergodic.Action.AlgebraicSupport.Basic
+public import TauCeti.Topology.Algebra.Group.Generation.Flows
+public import Mathlib.Dynamics.Ergodic.Action.Basic
+public import TauCeti.RingTheory.MvPolynomial.Matrix.Coordinates
+public import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Reduction to an algebraic subgroup

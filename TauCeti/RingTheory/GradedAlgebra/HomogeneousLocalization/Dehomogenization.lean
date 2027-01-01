@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
-public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
-public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Quotient
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Evaluation
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+public import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
 
 /-!
 # Standard charts of the quotient of a polynomial ring by a homogeneous ideal

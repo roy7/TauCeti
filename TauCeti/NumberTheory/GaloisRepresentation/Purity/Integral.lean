@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.Purity.Operations
+import TauCeti.NumberTheory.GaloisRepresentation.Purity.Operations
 import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 import Mathlib.RingTheory.Polynomial.GaussLemma
 import TauCeti.LinearAlgebra.Charpoly.Quotient
 import TauCeti.RepresentationTheory.Rep.Subrepresentation
+public import TauCeti.NumberTheory.GaloisRepresentation.Purity
 
 /-!
 # Integral Frobenius polynomials on rational subquotients

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Affine.Generic
-public import TauCeti.Analysis.Convex.Join
+import TauCeti.Analysis.Normed.Affine.Generic
+import TauCeti.Analysis.Convex.Join
 
 import TauCeti.LinearAlgebra.AffineSpace.Codimension
+import TauCeti.LinearAlgebra.AffineSpace.FiniteDimensional
+public import Mathlib.Analysis.Normed.Group.AddTorsor
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Generic triangular fillings

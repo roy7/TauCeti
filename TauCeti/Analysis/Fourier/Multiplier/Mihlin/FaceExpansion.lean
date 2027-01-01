@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Mihlin
-public import TauCeti.MeasureTheory.Integral.FaceExpansion
+import TauCeti.MeasureTheory.Integral.FaceExpansion
 import TauCeti.Analysis.Calculus.LineDeriv.Basic
+public import Mathlib.Topology.ExtendFrom
 
 /-!
 # Face expansion of a Mihlin symbol on a Whitney cube

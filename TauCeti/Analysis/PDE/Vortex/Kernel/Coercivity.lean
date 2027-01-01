@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.PDE.Vortex.WeakKernel
 import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.PDE.Vortex.SpectralGap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coercivity of the gauge-fixed vortex operator modulo its kernel

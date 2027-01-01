@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.BilinearMap
 public import Mathlib.Topology.Instances.EReal.Lemmas
 public import Mathlib.Topology.Semicontinuity.Basic
 public import TauCeti.Analysis.Convex.ClosedProperConvex
-public import TauCeti.Data.EReal.Operations
+import TauCeti.Data.EReal.Operations
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import TauCeti.Data.EReal.Quantale
 

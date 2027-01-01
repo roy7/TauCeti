@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
+import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Basic
 public import TauCeti.Analysis.InnerProductSpace.Variational.Spectrum
 public import TauCeti.Analysis.InnerProductSpace.Variational.Form.Eigenspace
 import TauCeti.Analysis.InnerProductSpace.Variational.CompactFormPair.Spectrum

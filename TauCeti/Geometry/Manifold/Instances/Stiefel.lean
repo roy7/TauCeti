@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.LevelSet.Manifold
+import TauCeti.Analysis.Fredholm.LevelSet.Manifold
 import TauCeti.Analysis.Fredholm.LevelSet.Inclusion
 public import Mathlib.Analysis.InnerProductSpace.Calculus
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Data.Sym.Card
 public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.Analysis.Fredholm.LevelSet.Basic
+public import TauCeti.Analysis.Fredholm.Basic
 
 /-!
 # Stiefel manifolds of orthonormal frames

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
+import TauCeti.Geometry.Manifold.VectorBundle.Density.PreferredFrames
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.LocallyIntegrable
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Geometry.Manifold.Density.Integral
+public import TauCeti.Geometry.Manifold.VectorBundle.Density
 
 /-!
 # Pairing locally integrable sections with continuous dual densities

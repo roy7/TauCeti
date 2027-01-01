@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Topology.LocallyConstant.Basic
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
 import Mathlib.Topology.Homotopy.Affine
 import TauCeti.Analysis.InnerProductSpace.Sphere.Trigonometric
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Compact
+public import Mathlib.Topology.ContinuousMap.Algebra
 
 /-!
 # The degree of a proper map between oriented manifolds

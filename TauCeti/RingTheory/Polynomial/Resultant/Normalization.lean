@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 import TauCeti.RingTheory.Polynomial.RootEnumeration
 import TauCeti.RingTheory.Polynomial.ScaleRoots
+public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 
 /-!
 # Discriminants under integral normalization

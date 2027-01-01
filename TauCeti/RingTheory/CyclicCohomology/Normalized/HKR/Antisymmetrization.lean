@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.CyclicCohomology.Normalized.HKR.One
-public import TauCeti.RingTheory.Kaehler.AlternatingLift
+import TauCeti.RingTheory.Kaehler.AlternatingLift
 import TauCeti.Algebra.Homology.ModuleCat.Basic
 import TauCeti.RingTheory.CyclicCohomology.Normalized.Leibniz
+import TauCeti.RingTheory.DeRham.Presentation
 
 /-!
 # The antisymmetrization map on Kähler forms

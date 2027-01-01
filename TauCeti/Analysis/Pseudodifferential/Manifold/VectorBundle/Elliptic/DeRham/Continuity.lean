@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Continuity
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Green
-public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family.FrameTopology
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Continuity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Continuity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.DeRham.Hodge.Green
+import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family.FrameTopology
+import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Continuity
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteAtlas
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SmoothCurve
+public import TauCeti.Geometry.Manifold.DifferentialForm.Flow.Family
+public import TauCeti.Geometry.Manifold.DeRham.Harmonic.Green
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Continuity of the Green operator and of the primitive selector

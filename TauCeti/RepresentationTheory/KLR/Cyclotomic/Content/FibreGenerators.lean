@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.CoefficientGrading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.HomogeneousFibre.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.HomogeneousFibre.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.HomogeneousFibre.Grading
 import TauCeti.Algebra.Module.GradedModule.Nakayama.Basic
+import TauCeti.RepresentationTheory.KLR.Parameters.Universal.Grading
+public import TauCeti.RepresentationTheory.KLR.UniversalCoefficients.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Lifting generators from the homogeneous cyclotomic fibre

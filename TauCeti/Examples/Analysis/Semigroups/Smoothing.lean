@@ -7,10 +7,10 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
-public import TauCeti.Analysis.Semigroups.ExponentialShift
+import TauCeti.Analysis.Semigroups.BoundedGenerator.Basic
+import TauCeti.Analysis.Semigroups.ExponentialShift
 public import TauCeti.Analysis.Semigroups.Generator.Basic
-public import TauCeti.Analysis.Semigroups.Identity
+import TauCeti.Analysis.Semigroups.Identity
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import TauCeti.Analysis.Normed.Operator.Mul
 import TauCeti.Analysis.Semigroups.Generator.ExponentialShift

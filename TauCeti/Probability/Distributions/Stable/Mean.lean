@@ -13,6 +13,7 @@ import TauCeti.Probability.Distributions.Affine
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion
 import Mathlib.Analysis.Complex.RealDeriv
+import TauCeti.Probability.Distributions.Stable.Decomposition
 
 /-!
 # Means of scalar stable laws

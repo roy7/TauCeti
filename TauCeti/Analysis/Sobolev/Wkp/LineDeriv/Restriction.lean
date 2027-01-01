@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.Wkp.LineDeriv.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.Restriction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Restriction of weak directional derivatives

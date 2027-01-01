@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Topology.Homotopy.Cube.Relative
 public import TauCeti.Topology.KTheory.Relative.Pullback
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Relative topological `K`-groups in nonpositive degrees

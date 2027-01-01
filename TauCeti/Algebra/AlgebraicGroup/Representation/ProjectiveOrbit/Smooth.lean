@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.StabilizerDimension
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.StabilizerDimension
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Quotient
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Dimension
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Homogeneous
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.Scheme
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Smooth projective orbit schemes

@@ -9,6 +9,8 @@ public import TauCeti.GroupTheory.InfWord.CDR
 public import TauCeti.GroupTheory.InfWord.Int
 public import TauCeti.GroupTheory.LyndonLength.FreeGroup
 import Mathlib.Order.Int.LeastGreatest
+import TauCeti.GroupTheory.FreeGroup.Reduce
+public import Mathlib.GroupTheory.FreeGroup.CyclicallyReduced
 
 /-!
 # Reduced `ℤ`-words and the free group

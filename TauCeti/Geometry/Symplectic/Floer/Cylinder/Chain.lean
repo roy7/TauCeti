@@ -6,16 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Logic.Relation
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Floer.Cylinder.Neck.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import Mathlib.Data.Finset.DenselyOrdered
 import TauCeti.Geometry.Symplectic.Floer.Cylinder.Neck.Compactness
 import TauCeti.Geometry.Symplectic.Floer.Pregluing.ThinNeck
 import TauCeti.Order.Filter.AtTopBot
 import TauCeti.Topology.MetricSpace.DiagonalHeights
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Chains of Floer trajectories in long necks

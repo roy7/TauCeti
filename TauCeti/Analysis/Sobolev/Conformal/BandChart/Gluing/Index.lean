@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Kernel
 public import Mathlib.Topology.Algebra.Module.Complement
 import TauCeti.Analysis.Fredholm.Parametric

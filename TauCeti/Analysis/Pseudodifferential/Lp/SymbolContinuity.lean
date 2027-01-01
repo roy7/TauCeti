@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
+import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Topology.Uniform
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Analysis.Pseudodifferential.Quantization.Uniform
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+public import TauCeti.Analysis.Pseudodifferential.BesselPotentialSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Operators on `H^{s,p}` depend continuously on the uniform symbol

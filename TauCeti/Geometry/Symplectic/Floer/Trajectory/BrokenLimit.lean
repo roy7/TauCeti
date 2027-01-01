@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Basic
-public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Breaking
+import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.Basic
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Breaking
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.Trajectory.Level
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+public import TauCeti.Geometry.Symplectic.Floer.Action
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 
 /-!
 # The levels of a breaking sequence of Floer trajectories meet at the neck orbits

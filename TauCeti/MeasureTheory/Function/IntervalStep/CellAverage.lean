@@ -15,6 +15,7 @@ import TauCeti.MeasureTheory.Function.CurveAction.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Average
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cell averages on a uniform partition

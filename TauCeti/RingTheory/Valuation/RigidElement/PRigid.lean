@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Valuation.RigidElement.Creation
+import TauCeti.RingTheory.Valuation.RigidElement.Creation
 import TauCeti.Algebra.Group.Coprime
 import TauCeti.GroupTheory.Index.Sup.Basic
 import Mathlib.Data.ZMod.Units
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Tactic.LinearCombination
+public import TauCeti.RingTheory.Valuation.RigidElement.Basic
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Creating valuations from `p`-rigid elements

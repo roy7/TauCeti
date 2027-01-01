@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ContDiff.Bounds
-public import TauCeti.Analysis.Calculus.FDeriv.Prod
-public import TauCeti.Analysis.Calculus.Hadamard.Basic
+import TauCeti.Analysis.Calculus.ContDiff.Bounds
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import TauCeti.Analysis.Calculus.Hadamard.Basic
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Parameter families of approximate solutions of every finite order

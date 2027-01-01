@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Sites.Descent.DescentData
-public import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
+import TauCeti.AlgebraicGeometry.Sites.Etale.BaseChange
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import TauCeti.CategoryTheory.Comma.Over.Pullback
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Pseudofunctorial coherence and square comparisons for small étale base change

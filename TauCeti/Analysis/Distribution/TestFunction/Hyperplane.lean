@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.Divergence
-public import TauCeti.Analysis.SpecialFunctions.SmoothTransition
+import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Analysis.Distribution.TestFunction.Basic
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Normed.Module.LipschitzHyperplane
+import TauCeti.Analysis.Calculus.FDeriv.Smul
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 /-!
 # Test vector fields vanishing normally on a hyperplane

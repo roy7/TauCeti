@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.AdeleTensor.SchwartzBruhat
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Partial
-public import TauCeti.LinearAlgebra.Basis.BaseChange.Basic
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Orthogonal
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.SchwartzBruhat.Partial
+import TauCeti.LinearAlgebra.Basis.BaseChange.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Orthogonal
+import TauCeti.LinearAlgebra.BilinearForm.Dual.BaseChange
 
 /-!
 # Restriction to and integration along subspaces of an adelic vector space

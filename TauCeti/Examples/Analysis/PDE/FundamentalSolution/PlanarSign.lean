@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Analysis.Normed.Group.RadialFunction
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
-public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+import TauCeti.Analysis.PDE.FundamentalSolution.Planar.DistributionalLaplacian
+public import TauCeti.Analysis.PDE.FundamentalSolution.Planar.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The sign of the planar fundamental solution, on a radial bump

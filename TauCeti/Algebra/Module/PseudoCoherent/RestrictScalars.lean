@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+import TauCeti.Algebra.Module.PseudoCoherent.TwoOutOfThree
+public import TauCeti.Algebra.Module.PseudoCoherent.Basic
 
 /-!
 # Pseudocoherence along a pseudocoherent ring map

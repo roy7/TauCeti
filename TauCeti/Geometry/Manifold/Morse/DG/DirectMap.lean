@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Morse.DG.CollapseMap
 public import TauCeti.Geometry.Manifold.Morse.DG.Continuation
 public import TauCeti.Geometry.Manifold.Morse.DG.Pullback
 import TauCeti.Algebra.MonoidAlgebra.Units
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The direct map of DG Morse complexes with pulled-back coefficients

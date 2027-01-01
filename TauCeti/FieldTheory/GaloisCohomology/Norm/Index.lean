@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.Cyclic
+import TauCeti.FieldTheory.GaloisCohomology.Cyclic
 import TauCeti.FieldTheory.IsAlgClosed.Units
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+public import TauCeti.RingTheory.Norm.Units
+import Mathlib.FieldTheory.PurelyInseparable.Basic
+public import Mathlib.FieldTheory.Galois.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Herbrand quotient as a norm index

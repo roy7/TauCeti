@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.DirichletMultinomial.Basic
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
+import Mathlib.Probability.Moments.Variance
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological support of Dirichlet-multinomial laws

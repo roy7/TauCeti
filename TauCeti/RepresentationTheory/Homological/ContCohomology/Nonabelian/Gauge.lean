@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Exact.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Twist
 public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Gauge stabilizers in continuous nonabelian cohomology

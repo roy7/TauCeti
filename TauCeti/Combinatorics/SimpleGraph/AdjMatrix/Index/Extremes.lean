@@ -13,6 +13,10 @@ import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.DynkinIndex
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Hong
 import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Smith
 import TauCeti.Combinatorics.SimpleGraph.Star
+import TauCeti.Combinatorics.SimpleGraph.PathGraph.AdjSpectrum
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Extremes of the index of connected graphs and trees

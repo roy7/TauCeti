@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.StrictHenselization.Filtered
+import TauCeti.RingTheory.StrictHenselization.Filtered
 public import TauCeti.RingTheory.StrictHenselization.SmallModel
 public import TauCeti.Algebra.Category.CommAlgCat.SmallFilteredColimit
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The colimit algebra of pointed étale neighbourhoods

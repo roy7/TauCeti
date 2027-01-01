@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
-import Mathlib.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+public import Mathlib.Analysis.Normed.Module.ContinuousInverse
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.LeftInverse
+public import Mathlib.Topology.VectorBundle.Hom
+public import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-!
 # Smooth right inverses of vector bundle maps, and splittings of short exact sequences

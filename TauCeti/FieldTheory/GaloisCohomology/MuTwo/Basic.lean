@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
-public import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
+import TauCeti.FieldTheory.SquareClassGroup.Multiplicative
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
 public import TauCeti.Topology.Algebra.Group.Generation.Basic
 import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicallyFinitelyGenerated
+public import TauCeti.FieldTheory.SquareClassGroup.Basic
 
 /-!
 # The `μ₂` coefficients as trivial `F₂` coefficients

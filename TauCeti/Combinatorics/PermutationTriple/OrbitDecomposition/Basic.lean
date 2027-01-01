@@ -8,6 +8,8 @@ module
 public import TauCeti.Combinatorics.PermutationTriple.DisjointSum
 public import Mathlib.GroupTheory.GroupAction.Quotient
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Decomposing permutation triples into connected components

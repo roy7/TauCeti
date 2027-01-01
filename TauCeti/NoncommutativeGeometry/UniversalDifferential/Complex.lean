@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NoncommutativeGeometry.UniversalDifferential.Map
-public import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.LinearAlgebra.TensorPower.Basic
 public import Mathlib.Algebra.Homology.HomologicalComplex
 public import Mathlib.Algebra.Category.ModuleCat.Basic
+public import Mathlib.LinearAlgebra.TensorPower.Basic
 
 /-!
 # The differential complex of universal form words

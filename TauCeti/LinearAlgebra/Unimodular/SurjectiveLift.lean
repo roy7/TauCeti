@@ -7,9 +7,10 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Free
 public import Mathlib.RingTheory.PrincipalIdealDomain
-public import TauCeti.LinearAlgebra.Unimodular
+import TauCeti.LinearAlgebra.Unimodular
 import Mathlib.Algebra.Module.Projective
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.LinearAlgebra.Unimodular
 
 /-!
 # Surjective lifts of cyclic quotients

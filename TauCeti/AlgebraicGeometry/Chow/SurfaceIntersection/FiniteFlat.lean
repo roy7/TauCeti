@@ -5,14 +5,28 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProperIntersection
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProjectivePlane
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProperIntersection
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.ProjectivePlane
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Dimension
 import TauCeti.AlgebraicGeometry.IdealSheaf.SubschemeMap
 import TauCeti.AlgebraicGeometry.Morphisms.LocallyQuasiFinite
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Hyperplane
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
 import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.KrullDimension
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Pullback
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.LocalTriviality
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Rank
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Intersection numbers under finite flat morphisms, and finite maps to the plane

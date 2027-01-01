@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Induct
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
 -- Non-public: `TauCeti.indFDRepProjection`, the projection formula on representations.
 import TauCeti.RepresentationTheory.Induction.FiniteDimensional.Projection
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The projection formula in the Grothendieck ring of a group algebra

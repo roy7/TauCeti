@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Prescribed
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.Prescribed
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Vertical.Basic
-public import TauCeti.Geometry.Symplectic.SymplecticTransport
+import TauCeti.Geometry.Symplectic.SymplecticTransport
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Complex structures on the vertical bundle of a mapping torus as seam families

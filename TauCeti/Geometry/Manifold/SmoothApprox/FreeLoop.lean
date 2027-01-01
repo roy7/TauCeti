@@ -7,7 +7,12 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FreeLoop
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FreeLoop
-public import TauCeti.Geometry.Manifold.SmoothApprox.HomotopyGroup
+import TauCeti.Geometry.Manifold.SmoothApprox.HomotopyGroup
+import TauCeti.Topology.Homotopy.HomotopyGroup.PathComponent
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Regular free loops and their homotopy groups

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Sl2.Straightening
-public import TauCeti.RingTheory.DividedPowers.Commutation
-public import TauCeti.RingTheory.Binomial
+import TauCeti.Algebra.Lie.Sl2.Straightening
+import TauCeti.RingTheory.DividedPowers.Commutation
+import TauCeti.RingTheory.Binomial
 import Mathlib.Tactic.NoncommRing
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import TauCeti.Algebra.Module.Rat
+public import Mathlib.RingTheory.Binomial
+import TauCeti.Algebra.Ring.Commutator
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integral multiplication of rank-one Kostant monomials

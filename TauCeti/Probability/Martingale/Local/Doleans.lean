@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Stieltjes.Stopping
+import TauCeti.Probability.Process.Stieltjes.Stopping
 import Mathlib.Topology.Metrizable.Urysohn
 import TauCeti.Probability.Martingale.ContinuousStopping
 import TauCeti.Probability.Process.LocalProperty
+public import TauCeti.Probability.Process.Stieltjes.Doleans
+import TauCeti.Probability.Process.Progressive
+public import Mathlib.Probability.Process.LocalProperty
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Doléans measures and local martingales

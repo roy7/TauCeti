@@ -7,9 +7,11 @@ module
 
 public import Mathlib.RingTheory.DedekindDomain.PID
 public import Mathlib.RingTheory.Flat.TorsionFree
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.SerreClass
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.SerreClass
 public import TauCeti.AlgebraicTopology.Singular.Coefficients.FlatBaseChange
 import TauCeti.Algebra.Module.Torsion.Localization
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # The rational Hurewicz theorem

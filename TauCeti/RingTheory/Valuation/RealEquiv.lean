@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Order.WithTop.Untop0
 public import Mathlib.Algebra.Order.Archimedean.Real.Basic
 public import Mathlib.RingTheory.Valuation.Basic
-public import TauCeti.Algebra.Order.Archimedean.Basic
-public import TauCeti.RingTheory.Valuation.AddValuation
+import TauCeti.Algebra.Order.Archimedean.Basic
+import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # Equivalent real additive valuations differ by a positive factor

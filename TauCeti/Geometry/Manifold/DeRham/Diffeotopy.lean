@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
-public import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+import TauCeti.Geometry.Manifold.DeRham.HomotopyInvariance
+public import TauCeti.Geometry.Manifold.DeRham.Map
 
 /-!
 # Diffeotopies act trivially on de Rham cohomology

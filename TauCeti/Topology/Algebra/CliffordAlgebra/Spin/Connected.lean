@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Generation
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.ReflectionPair
-public import TauCeti.Topology.Algebra.QuadraticForm.Complex
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Generation
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.ReflectionPair
+import TauCeti.Topology.Algebra.QuadraticForm.Complex
 -- Non-public: dimension one and contractibility of a point are used only in proofs.
 import Mathlib.Topology.Homotopy.Contractible
 import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.LowRank.One
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Real.UnitLevel
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Basic
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import Mathlib.Topology.Connected.PathConnected
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Path-connectedness of Spin groups

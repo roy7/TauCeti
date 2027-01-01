@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.ExteriorAlgebra.DegreeScaling
 public import TauCeti.RepresentationTheory.Spin.Polarization.CliffordAction
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Rescaling the spinor module of a polarization

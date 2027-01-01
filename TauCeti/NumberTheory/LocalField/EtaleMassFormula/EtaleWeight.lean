@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.OrbitWeight
-public import TauCeti.FieldTheory.Normal.Embeddings
+import TauCeti.FieldTheory.Normal.Embeddings
 import TauCeti.Algebra.Algebra.Pi
+public import TauCeti.Algebra.GroupAction.AlgHom
 
 /-!
 # Discriminant weights of étale algebras

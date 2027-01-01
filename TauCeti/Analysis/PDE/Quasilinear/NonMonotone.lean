@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Quasilinear.Kirchhoff
-public import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
+import TauCeti.Analysis.PDE.Quasilinear.Kirchhoff
+import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Analysis.Sobolev.W1p.Interval.Representative
 
 /-!
 # The coefficient `1 + u²` on an interval: no strong monotonicity, yet a unique solution

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Flavor.PlusConvention.Summand
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.Grading
-public import TauCeti.LowDimTopology.Heegaard.LensSpace.Summand
+import TauCeti.LowDimTopology.Heegaard.LensSpace.Summand
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The bottom of the tower for the genus-one diagrams of lens spaces

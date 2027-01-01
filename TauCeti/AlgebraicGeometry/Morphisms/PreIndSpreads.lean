@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.RingHomProperties
-public import TauCeti.CategoryTheory.MorphismProperty.Ind
+import TauCeti.CategoryTheory.MorphismProperty.Ind
 import Mathlib.Order.Filter.Germ.Basic
 import TauCeti.Algebra.Category.Ring.AdjoinFinset
 import TauCeti.RingTheory.Pullback
+public import Mathlib.CategoryTheory.MorphismProperty.Ind
 
 /-!
 # Base change stability from spreading out

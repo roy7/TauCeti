@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.SpanRankOperations
-public import TauCeti.RingTheory.Ideal.Cotangent.BaseChange
+import TauCeti.RingTheory.Ideal.Cotangent.BaseChange
 
 /-!
 # Generators of the maximal ideal along flat local homomorphisms

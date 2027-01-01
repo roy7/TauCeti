@@ -8,8 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.Projectivization.MFDeriv
 public import TauCeti.LinearAlgebra.Projectivization.MarkedLine
 public import TauCeti.LinearAlgebra.Complex.Orientation
-public import TauCeti.LinearAlgebra.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Prod
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 
 /-!
 # The evaluation of marked lines is transverse to `H × {p} × {q}`, with sign `+1`

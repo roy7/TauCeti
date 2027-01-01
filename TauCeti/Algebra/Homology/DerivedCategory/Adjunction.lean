@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.Adjunction
-public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
-public import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.Algebra.Homology.DerivedCategory.Functoriality
 public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 
 /-!
 # Adjunctions of exact functors on derived categories

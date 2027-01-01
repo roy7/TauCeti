@@ -8,6 +8,9 @@ module
 public import TauCeti.LinearAlgebra.SesquilinearForm.Orthogonal
 import TauCeti.Algebra.Module.ZMod.Annihilator
 import TauCeti.Algebra.Module.ZMod.Injective
+import TauCeti.Algebra.Module.ZMod.Dual
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Orthogonal complements in finite pairings over `ℤ/n`

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.DirichletCharacter.PrimeTwistSum
-public import TauCeti.NumberTheory.PrimeCounting.SumPrimes
+import TauCeti.NumberTheory.PrimeCounting.SumPrimes
 
 /-!
 # The main term of the even prime-twist sum

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Submodule.CompleteFiltration
-public import TauCeti.RingTheory.Prismatic.Transversal
+import TauCeti.RingTheory.Prismatic.Transversal
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.CompleteFiltration
 import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Quotient
 import TauCeti.RingTheory.Ideal.Dual
 import TauCeti.RingTheory.Ideal.Quotient.Regular
+public import TauCeti.RingTheory.Prismatic.Frobenius.Ideal
+public import TauCeti.RingTheory.Prismatic.Prism
 
 /-!
 # A transversal prism is complete for the ideals `I_r`

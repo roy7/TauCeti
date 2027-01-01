@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AlgebraicSpace.EtaleLocal
+import TauCeti.AlgebraicGeometry.Sites.Etale.MorphismProperty
 
 /-!
 # Flat morphisms of algebraic spaces

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm
 import TauCeti.Geometry.Lie.Adjoint.Smooth
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.FundamentalVectorField
+import TauCeti.Algebra.Group.Action.Opposite
 
 /-!
 # Tensorial forms through their pullbacks along a map to the total space

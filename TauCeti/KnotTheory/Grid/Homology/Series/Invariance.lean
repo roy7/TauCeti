@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Invariance
+import TauCeti.KnotTheory.Grid.Homology.FullyBlocked.Invariance
 public import TauCeti.KnotTheory.Grid.Homology.Series.FullyBlocked
+public import TauCeti.KnotTheory.Grid.Move.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Grid-move invariance of the bigraded series of simply blocked homology of links

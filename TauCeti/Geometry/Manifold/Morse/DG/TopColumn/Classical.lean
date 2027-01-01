@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.Cohomology
-public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.TopDegree
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.TopDegree
 import TauCeti.Geometry.Manifold.Morse.DG.Opposite.Poincare.Duality
 import TauCeti.LinearAlgebra.LinearEquiv.Range
+import TauCeti.Geometry.Manifold.Morse.DG.TopColumn.RankOneTwist
+public import TauCeti.Geometry.Manifold.Morse.DG.Opposite.OrientationTwist
+public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The component at the maximum with coefficients in a classical local system

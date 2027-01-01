@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Pair.Orientation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Frame
-public import TauCeti.LinearAlgebra.Orientation.Breaking
+import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Frame
+import TauCeti.LinearAlgebra.Orientation.Breaking
 import TauCeti.Analysis.Normed.Module.Orientation
 import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Crossing
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.LinearAlgebra.Dimension.Localization
 
 /-!
 # Comparison maps of a Morse–Smale pair near a configuration broken at the source

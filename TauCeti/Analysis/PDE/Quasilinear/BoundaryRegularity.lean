@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundaryData
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundaryData
 import TauCeti.Analysis.Holder.Superposition
 import TauCeti.Analysis.PDE.Quasilinear.GlobalHolder
 import TauCeti.Analysis.PDE.Quasilinear.Regularity
@@ -14,6 +14,11 @@ import TauCeti.Data.ENNReal.Inv
 import TauCeti.Topology.Instances.Matrix
 import TauCeti.Topology.MetricSpace.Bounded
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.BoundedDomain
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Gradient regularity up to the boundary for quasilinear divergence-form equations

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGroupScheme.MultiplicativeType
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.MultiplicativeType
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Torus
 public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.MultiplicativeType
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Equivalence
@@ -13,6 +13,14 @@ import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Splitting
 import TauCeti.Algebra.AlgebraicGroup.Torus.Splitting
 import TauCeti.AlgebraicGeometry.AffineGroupScheme.BaseChange.Basic
 import TauCeti.AlgebraicGeometry.GroupScheme.FppfLocal
+import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Diagonalizable group schemes, groups of multiplicative type and tori over fields

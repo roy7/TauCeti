@@ -15,6 +15,11 @@ import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.FieldTheory.FunctionField.Place.BoundedDegree
 import TauCeti.FieldTheory.FunctionField.Place.Existence
 import TauCeti.RingTheory.PowerSeries.EulerTransform
+import TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+public import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The zeta series of a function field over a finite field

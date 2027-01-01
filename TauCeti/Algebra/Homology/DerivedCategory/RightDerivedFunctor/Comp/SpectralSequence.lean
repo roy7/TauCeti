@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.SpectralSequence
+import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.TStructure
 
 /-!
 # The spectral sequence of a composite of right derived functors

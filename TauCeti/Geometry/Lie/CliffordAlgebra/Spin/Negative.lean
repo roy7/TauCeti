@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.EvenRepresentation
+import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.EvenRepresentation
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Real.Neg
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Projection
 
 /-!
 # The smooth negative-metric realization of compact Spin

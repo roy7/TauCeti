@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Lattice
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Augmentation
-public import TauCeti.RepresentationTheory.Augmentation.BaseChange
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Lattice
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Permutation.Augmentation
+import TauCeti.RepresentationTheory.Augmentation.BaseChange
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+public import TauCeti.RepresentationTheory.Augmentation.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Herbrand quotients of lattices spanning a sum-zero permutation representation

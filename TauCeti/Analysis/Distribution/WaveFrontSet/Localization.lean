@@ -16,6 +16,7 @@ import TauCeti.Analysis.Distribution.TestFunction.FourierAtom
 import TauCeti.Analysis.Distribution.TestFunction.Frechet
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Normed.Module.Cone
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Localization of the wave front set

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Finset.Sort
-public import TauCeti.ModelTheory.Syntax
+import TauCeti.ModelTheory.Syntax
 import TauCeti.Order.Hom.Basic
+public import Mathlib.ModelTheory.Syntax
 
 /-!
 # Substitution in first-order terms

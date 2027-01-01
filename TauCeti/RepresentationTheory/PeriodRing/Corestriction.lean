@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.PeriodRing.Cocycle.Basic
 public import TauCeti.GroupTheory.TransversalWord
 
 import TauCeti.RepresentationTheory.PeriodRing.Restrict
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Corestriction of period-trivialized cocycles

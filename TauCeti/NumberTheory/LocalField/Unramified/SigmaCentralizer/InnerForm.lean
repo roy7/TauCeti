@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.InnerForm
-public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet.InnerTwist
-public import TauCeti.NumberTheory.LocalField.Unramified.SigmaCentralizer.Newton
+import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.InnerForm
+import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet.InnerTwist
+import TauCeti.NumberTheory.LocalField.Unramified.SigmaCentralizer.Newton
+public import TauCeti.NumberTheory.LocalField.Unramified.SigmaCentralizer.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.BasicClass
+public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.TwistedConj
 
 /-!
 # The `σ`-centralizer of a basic element is an inner form

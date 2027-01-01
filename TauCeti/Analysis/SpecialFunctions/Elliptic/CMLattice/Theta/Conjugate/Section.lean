@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.GaloisConjugate
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.GaloisConjugate
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.CubicSection
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Pullback
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Isogeny.Pullback
 import TauCeti.RingTheory.PowerSeries.Basic
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Theta.Duplication
+import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.WeierstrassModel
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Sections of a Galois conjugate normalised pointed lattice

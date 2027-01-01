@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.Current.HamiltonianReduction.Basic
 import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.RingTheory.Poisson.Extension
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Restriction of invariant functions is Poisson

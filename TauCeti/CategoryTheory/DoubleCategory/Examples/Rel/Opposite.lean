@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Examples.Rel.Basic
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Pseudo
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Basic
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Opposite.Basic
 
 /-!
 # Transposition of the double category of relations

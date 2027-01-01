@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
-public import TauCeti.Geometry.Lie.Tangent.Bracket
-public import TauCeti.Analysis.Normed.Operator.Exponential
+import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
+import TauCeti.Geometry.Lie.Tangent.Bracket
+import TauCeti.Analysis.Normed.Operator.Exponential
 public import Mathlib.Topology.Algebra.Module.FiniteDimension
 public import TauCeti.Algebra.Lie.Derivation.NormedExp
 public import TauCeti.Algebra.Lie.Solvable.Basic
@@ -16,6 +16,9 @@ import TauCeti.Analysis.Normed.Algebra.Basic
 import TauCeti.Geometry.Lie.Exponential.Trotter
 import TauCeti.Geometry.Lie.Subgroup.LieAlgebra
 import TauCeti.Analysis.Normed.Operator.InvariantSubmodule
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
+public import TauCeti.Geometry.Lie.Adjoint.Derivation
+public import TauCeti.Geometry.Lie.Exponential.Basic
 
 /-!
 # The adjoint action on the Lie-group exponential

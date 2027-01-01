@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
+import TauCeti.Algebra.Homology.DG.Algebra.Hom.Cohomology
 public import TauCeti.Algebra.Homology.DG.Algebra.TensorProduct
 public import TauCeti.Algebra.Homology.DG.Algebra.Prod
 public import TauCeti.AlgebraicTopology.RationalHomotopy.Polynomial.Interval
 
 import Mathlib.LinearAlgebra.Lagrange
 import TauCeti.Algebra.Homology.DG.Algebra.KoszulTwist
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Polynomial homotopies of differential graded algebra maps

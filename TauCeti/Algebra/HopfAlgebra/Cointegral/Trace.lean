@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.HopfAlgebra.Integral
+import TauCeti.Algebra.HopfAlgebra.Integral
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.LinearAlgebra.Trace
 import TauCeti.Algebra.HopfAlgebra.Cointegral.DualBasis
+public import TauCeti.Algebra.HopfAlgebra.Cointegral.Basic
 
 /-!
 # Integrals, cointegrals and the rank of a commutative Hopf algebra

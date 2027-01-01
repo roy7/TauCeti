@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Star.StarProjection
 public import Mathlib.Tactic.NoncommRing
-public import TauCeti.Algebra.Star.SelfAdjoint
+import TauCeti.Algebra.Star.SelfAdjoint
 
 /-!
 # Projection dilations in a star ring

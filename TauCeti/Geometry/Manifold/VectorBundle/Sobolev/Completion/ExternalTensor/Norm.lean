@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.TensorProduct
+import TauCeti.Analysis.Sobolev.BesselPotential.TensorProduct
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.EuclideanProd
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.Prod
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Prod
 import TauCeti.Analysis.InnerProductSpace.PiL2
 import TauCeti.Analysis.InnerProductSpace.TensorProduct
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `L²` and `H¹` norms of finite sums of external tensor products in product charts

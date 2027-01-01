@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakEquivalence
-public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Comma
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Homotopy
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakEquivalence
+import TauCeti.CategoryTheory.FiberedCategory.Fibered.Comma
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.HomotopyGroup
 import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Op
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Comma
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.MappingSpace
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Simplexwise
 import TauCeti.CategoryTheory.Comma.Projection
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Category.Basic
+import TauCeti.AlgebraicTopology.TopologicalSimplex
+public import Mathlib.CategoryTheory.FiberedCategory.Fiber
+public import Mathlib.CategoryTheory.FiberedCategory.Fibered
 
 /-!
 # Quillen's Theorem A

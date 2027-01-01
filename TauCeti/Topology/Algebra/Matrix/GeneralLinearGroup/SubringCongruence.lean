@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SubringCongruence
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Topology of the congruence subgroups of `GL_n` attached to a subring

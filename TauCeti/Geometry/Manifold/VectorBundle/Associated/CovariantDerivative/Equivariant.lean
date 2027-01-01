@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative
 public import TauCeti.Topology.FiberBundle.Associated.Principal
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Induced covariant derivatives along a morphism of principal bundles

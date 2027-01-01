@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LSeries.PrimesInAP
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Riesz.Mellin
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.RemainderMellin
 
 /-!
 # The compensated mean in a signed Dirichlet Riesz transform

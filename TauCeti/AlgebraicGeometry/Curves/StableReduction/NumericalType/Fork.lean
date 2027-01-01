@@ -9,6 +9,9 @@ public import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.Cha
 import TauCeti.Data.Fintype.Card.LT
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.ProperSubgraph
+import TauCeti.AlgebraicGeometry.Curves.StableReduction.NumericalType.IntersectionForm
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Forks of `(-2)`-indices of arbitrary length

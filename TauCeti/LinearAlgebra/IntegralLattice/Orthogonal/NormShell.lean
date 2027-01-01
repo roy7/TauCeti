@@ -7,8 +7,11 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Pi
 public import TauCeti.LinearAlgebra.IntegralLattice.Orthogonal.Sum
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Minimum
 import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Gram
+public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.RepresentationNumber
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Finite
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Norm shells of orthogonal sums

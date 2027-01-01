@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Star.BigOperators
 public import TauCeti.Combinatorics.NoncrossingPartition.Reverse
 public import TauCeti.Probability.FreeProbability.Cumulant.Basic
 import TauCeti.Algebra.Star.BigOperators
+import TauCeti.Data.Finset.Sort
 
 /-!
 # Free cumulants of adjoints

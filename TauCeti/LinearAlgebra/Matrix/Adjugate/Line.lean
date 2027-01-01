@@ -13,6 +13,7 @@ import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import TauCeti.LinearAlgebra.Matrix.Adjugate.FinTwo
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Projectivization.Basic
+import TauCeti.LinearAlgebra.Matrix.Adjugate.Basic
 
 /-!
 # The adjugate line of a singular two-by-two matrix

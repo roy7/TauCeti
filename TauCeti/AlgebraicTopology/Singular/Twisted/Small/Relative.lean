@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Small.Chains
+import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Support of relative twisted chains

@@ -9,6 +9,8 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import TauCeti.Probability.Distributions.BetaBinomial.Basic
 import TauCeti.MeasureTheory.Function.TendstoInDistribution
 import TauCeti.Probability.Distributions.Binomial.Mixture
+import TauCeti.Probability.Distributions.Binomial.Measurability
+import TauCeti.Probability.Distributions.Beta.Basic
 
 /-!
 # The beta limit of beta-binomial frequencies

@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Integral.Basic
+import TauCeti.Analysis.Pseudodifferential.Integral.Basic
 public import TauCeti.Analysis.Pseudodifferential.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
-public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Continuity
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Continuity
 import TauCeti.Analysis.Sobolev.BesselPotential.Distribution
 import TauCeti.Analysis.Sobolev.BesselPotential.Schwartz
 import TauCeti.Analysis.SpecialFunctions.Integrals.SplitWeight
+public import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Quantization of weakly parameter-dependent symbols and their Balakrishnan integrals

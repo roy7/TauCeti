@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.PrincipalSymbol
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.PrincipalSymbol
 public import TauCeti.Geometry.Manifold.DifferentialOperator.LaplaceType.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Basic
 
 /-!
 # Operators of Dirac type

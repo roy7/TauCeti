@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
+import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Ladder
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 import Mathlib.Analysis.Calculus.Deriv.CompMul
+public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Basic
 
 /-!
 # The harmonic-oscillator eigen-equation for the Hermite functions

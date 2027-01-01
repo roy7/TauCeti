@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.MonotoneExtension
-public import TauCeti.Analysis.Complex.Conformal.Biholomorph
+import TauCeti.Analysis.Complex.Conformal.MonotoneExtension
+import TauCeti.Analysis.Complex.Conformal.Biholomorph
 public import TauCeti.Topology.ClusterSet
 import TauCeti.AlgebraicTopology.Singular.InvarianceOfDomain
 import TauCeti.Analysis.Complex.Conformal.ImageSimplyConnected
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
+import TauCeti.Topology.JordanCurve.Monotone
+import TauCeti.Analysis.Complex.Conformal.BoundaryCorrespondence
+import TauCeti.Analysis.Complex.Conformal.ArcConstancy
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Boundary injectivity via inverse cluster sets

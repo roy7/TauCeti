@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DiscreteValuationRing.TamelyRamified
-public import TauCeti.RingTheory.IntegralClosure.Pi
+import TauCeti.RingTheory.IntegralClosure.Pi
 import Mathlib.RingTheory.Etale.Pi
 
 /-!

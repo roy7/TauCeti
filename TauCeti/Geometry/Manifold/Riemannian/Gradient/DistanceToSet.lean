@@ -5,9 +5,12 @@ Authors: Riccardo Brasca, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Lipschitz.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Lipschitz.Basic
 public import Mathlib.Analysis.Calculus.TangentCone.Real
-public import TauCeti.Topology.MetricSpace.RayCutTime
+import TauCeti.Topology.MetricSpace.RayCutTime
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 
 /-!
 # The gradient of distance to a set at a minimizing endpoint

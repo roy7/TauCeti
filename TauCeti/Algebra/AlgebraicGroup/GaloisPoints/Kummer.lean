@@ -13,6 +13,10 @@ import TauCeti.Algebra.Algebra.Units.Action
 import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
 import TauCeti.RingTheory.Invariant.Units
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.InvariantCosets
+import TauCeti.FieldTheory.GaloisCohomology.Hilbert90
+import TauCeti.Topology.Algebra.GroupAction.Discrete
+import Mathlib.FieldTheory.Galois.IsGaloisGroup
+import TauCeti.FieldTheory.KrullTopology
 
 /-!
 # Kummer theory for the group scheme `μ_n`

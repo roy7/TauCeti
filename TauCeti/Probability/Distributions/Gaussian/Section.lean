@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Strip
+import TauCeti.Probability.Distributions.Gaussian.Strip
 import TauCeti.Probability.Distributions.Gaussian.NullSets
 import TauCeti.Analysis.Convex.Measure.Section
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import TauCeti.Analysis.Convex.Strip
+import TauCeti.Probability.Distributions.Gaussian.OrthogonalSplitting
+import TauCeti.Probability.Distributions.Gaussian.Density
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+import TauCeti.MeasureTheory.Measure.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Gaussian masses of transverse sections

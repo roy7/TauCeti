@@ -9,6 +9,8 @@ public import TauCeti.Algebra.Module.ProjectiveCover.Support
 public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Flag
 import TauCeti.CategoryTheory.Filtration.FiniteFlag.Orthogonal
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Recognizing costandards from triangular cokernel flags

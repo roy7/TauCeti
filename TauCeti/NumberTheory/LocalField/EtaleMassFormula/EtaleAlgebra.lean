@@ -7,9 +7,10 @@ module
 
 public import TauCeti.FieldTheory.Galois.GaloisSet.Etale
 public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.EtaleWeight
-public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Relabelling
+import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Relabelling
 import TauCeti.Algebra.GroupAction.OrbitRelQuotient
 import TauCeti.RingTheory.Etale.Splitting
+public import TauCeti.NumberTheory.LocalField.EtaleMassFormula.Mass
 
 /-!
 # The étale mass as a sum over étale algebras

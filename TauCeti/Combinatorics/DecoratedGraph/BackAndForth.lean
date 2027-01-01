@@ -9,6 +9,9 @@ public import TauCeti.Combinatorics.DecoratedGraph.Encoding
 public import TauCeti.Combinatorics.DecoratedGraph.Rado
 public import Mathlib.ModelTheory.PartialEquiv
 import TauCeti.Data.ZMod.Cast
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Uniqueness and homogeneity of countable Rado decorated graphs

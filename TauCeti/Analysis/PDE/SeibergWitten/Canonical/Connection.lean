@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.FDeriv.CompCLM
-public import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Dirac
+import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Dirac
 import TauCeti.Analysis.Calculus.FDeriv.Submodule
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical connection on a field of canonical spinors

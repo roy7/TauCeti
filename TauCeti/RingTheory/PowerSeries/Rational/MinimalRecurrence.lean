@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.LinearRecurrence.NatShift
+import TauCeti.Algebra.LinearRecurrence.NatShift
 public import Mathlib.RingTheory.PowerSeries.Basic
 import TauCeti.Algebra.Polynomial.Reverse.Involution
 import TauCeti.RingTheory.PowerSeries.LinearRecurrence
 import TauCeti.RingTheory.PowerSeries.Rational.LowestTerms
+public import Mathlib.Algebra.Polynomial.Reverse
+public import Mathlib.RingTheory.Coprime.Basic
 
 /-!
 # Minimal recurrences of rational power series

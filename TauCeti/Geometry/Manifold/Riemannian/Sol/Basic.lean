@@ -8,9 +8,11 @@ module
 public import Mathlib.Analysis.Convex.Contractible
 public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 public import Mathlib.Geometry.Manifold.Algebra.LieGroup
-public import TauCeti.Analysis.Normed.Group.Prod
-public import TauCeti.Geometry.Manifold.Riemannian.Coercive
+import TauCeti.Analysis.Normed.Group.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Coercive
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Action
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # The model geometry Sol

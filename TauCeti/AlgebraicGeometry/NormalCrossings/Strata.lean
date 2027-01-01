@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Strict
 import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Strata of maximal codimension in a strict normal crossings divisor

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.ArcCrossing
 public import TauCeti.LowDimTopology.Heegaard.CurveSystem.FirstHomology
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Null-homologous cycles of `α ∪ β` bound domains

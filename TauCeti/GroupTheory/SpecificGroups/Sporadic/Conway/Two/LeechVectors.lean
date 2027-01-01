@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Sextet
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Sextet
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Basic
 import TauCeti.Data.Int.Digits
 import TauCeti.GroupTheory.GroupAction.Primitive.Basic
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Primitive
+public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
+import TauCeti.InformationTheory.Coding.Binary.Golay.Automorphism
+import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.MinimalVectors
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.BigOperators.Field
 
 /-!
 # The permutation model of `Co₂` acting on the Leech lattice

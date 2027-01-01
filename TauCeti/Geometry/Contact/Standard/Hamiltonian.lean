@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Flow
+import TauCeti.Geometry.Contact.Flow
 import TauCeti.Geometry.Manifold.Flow.NormedSpace
 import TauCeti.LinearAlgebra.Prod
+public import TauCeti.Geometry.Contact.Hamiltonian
+public import TauCeti.Geometry.Contact.Standard
+public import TauCeti.Geometry.Manifold.Flow.Complete
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Contact Hamiltonian vector fields and flows of the standard contact form

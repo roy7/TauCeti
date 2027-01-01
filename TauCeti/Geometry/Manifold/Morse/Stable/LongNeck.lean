@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
+import TauCeti.Geometry.Manifold.Morse.Stable.Breaking
 import TauCeti.Data.Set.Card
+public import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Limits of long orbit segments of an adapted pseudo-gradient

@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
-public import TauCeti.FieldTheory.RealClosure.Hom
+import TauCeti.FieldTheory.RealClosure.Hom
 import Mathlib.Basic.Finite.Sum
 import TauCeti.Algebra.MvPolynomial.IntegerModel
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.Transfer
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Extension of semialgebraic sets

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Congruence.SplitForm.Basic
+import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Congruence.SplitForm.Basic
 import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.Polar
 import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import TauCeti.Algebra.AlgebraicGroup.QuadraticOrthogonal.DetKernel
+public import TauCeti.LinearAlgebra.QuadraticForm.Split
+public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Basic
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 
 /-!
 # `SO_l^J` and the split form in even rank

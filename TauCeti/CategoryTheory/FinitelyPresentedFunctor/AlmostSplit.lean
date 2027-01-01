@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Homology.ShortComplex.Ab
 public import Mathlib.CategoryTheory.Preadditive.Schur
-public import TauCeti.Algebra.Homology.ShortComplex.ShortExact
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 public import TauCeti.CategoryTheory.AlmostSplit.Basic
 public import TauCeti.CategoryTheory.FinitelyPresentedFunctor.ProjectiveCover
 public import TauCeti.CategoryTheory.Minimal
+import Mathlib.CategoryTheory.Limits.Shapes.Countable
 
 /-!
 # Right almost split morphisms and simple functors

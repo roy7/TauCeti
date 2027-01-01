@@ -9,6 +9,7 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 public import TauCeti.Combinatorics.ElectricalNetwork.Capacity
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Capacities on a weighted triangle

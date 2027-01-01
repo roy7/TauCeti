@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Resolvent.Basic
+import TauCeti.Analysis.Matrix.Resolvent.Basic
 public import TauCeti.Analysis.Matrix.Trace.Normalized
 
 import TauCeti.Topology.Instances.Matrix

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LivesOver
-public import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.AlgebraicTopology.Singular.Triple
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 
 /-!
 # Local homology along a fibre over a base punctured onto a subspace

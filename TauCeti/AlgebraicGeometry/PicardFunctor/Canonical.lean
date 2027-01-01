@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Differentials
+import TauCeti.AlgebraicGeometry.Curves.Differentials
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Degree.Representability
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Period
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The canonical class of a curve as a rational divisor class

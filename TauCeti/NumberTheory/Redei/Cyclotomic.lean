@@ -12,6 +12,9 @@ import TauCeti.Algebra.CharP.Two
 import TauCeti.Data.ZMod.Two
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.PrimeTorsion
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Real.Subfield
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.RingTheory.Ideal.Int
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Rédei values of subfields of cyclotomic fields

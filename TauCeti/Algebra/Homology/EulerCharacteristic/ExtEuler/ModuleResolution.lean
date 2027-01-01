@@ -8,10 +8,14 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Algebra
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 public import Mathlib.LinearAlgebra.Matrix.FiniteDimensional
-public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Resolution
+import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Resolution
 -- Non-public: Hom-finiteness of finitely generated modules is used only inside a proof.
 import TauCeti.Algebra.Category.ModuleCat.Algebra
+public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Projective.Basic
+public import TauCeti.CategoryTheory.Exact.Resolution.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Basic
 
 /-!
 # Ext-Euler admissibility from module resolutions

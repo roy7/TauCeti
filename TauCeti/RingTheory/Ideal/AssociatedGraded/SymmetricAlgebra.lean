@@ -8,10 +8,15 @@ module
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
 public import Mathlib.RingTheory.DualNumber
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Homogeneous
-public import TauCeti.RingTheory.Regular.AssociatedGraded
-public import TauCeti.RingTheory.Regular.Cotangent
+import TauCeti.RingTheory.Regular.AssociatedGraded
+import TauCeti.RingTheory.Regular.Cotangent
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+public import TauCeti.RingTheory.Ideal.AssociatedGraded
+public import TauCeti.Algebra.WordFiltration.Basic
+public import Mathlib.RingTheory.Ideal.Cotangent
+public import Mathlib.RingTheory.Regular.RegularSequence
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The associated graded ring as a quotient of the symmetric algebra of the conormal module

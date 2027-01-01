@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Representation
+import TauCeti.AlgebraicTopology.LocalCoefficient.Representation
 public import TauCeti.AlgebraicTopology.Singular.Fibration.SerreLocalSystem
 -- Lets instance search find the trivial-monodromy hypotheses below when `π₁(B, b)` is trivial.
-public import TauCeti.RepresentationTheory.IsTrivial
+import TauCeti.RepresentationTheory.IsTrivial
 
 /-!
 # Serre fibrations with trivial monodromy on the homology of the fibre

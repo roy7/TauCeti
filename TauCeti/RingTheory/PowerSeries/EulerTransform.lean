@@ -11,9 +11,9 @@ public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import Mathlib.RingTheory.PowerSeries.Exp
 public import Mathlib.RingTheory.PowerSeries.WellKnown
-public import TauCeti.RingTheory.PowerSeries.Expand
-public import TauCeti.RingTheory.PowerSeries.InvOneSubPow
-public import TauCeti.RingTheory.PowerSeries.PiTopology
+import TauCeti.RingTheory.PowerSeries.Expand
+import TauCeti.RingTheory.PowerSeries.InvOneSubPow
+import TauCeti.RingTheory.PowerSeries.PiTopology
 import TauCeti.Combinatorics.Enumerative.Partition.GenFunTerm
 import TauCeti.RingTheory.PowerSeries.Basic
 import TauCeti.RingTheory.PowerSeries.Binomial.Basic
@@ -21,6 +21,10 @@ import TauCeti.RingTheory.PowerSeries.Derivative
 import TauCeti.RingTheory.PowerSeries.Geometric.Basic
 import TauCeti.RingTheory.PowerSeries.Trunc
 import TauCeti.Topology.Algebra.InfiniteSum.Sigma
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+public import Mathlib.RingTheory.PowerSeries.Expand
+public import TauCeti.Data.Finset.Finsupp
+import TauCeti.RingTheory.PowerSeries.CoeffProd
 
 /-!
 # Integral Euler products `∏ (1 - X ^ r) ^ (-e r)`

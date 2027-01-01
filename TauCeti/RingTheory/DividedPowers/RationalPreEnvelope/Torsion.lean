@@ -10,6 +10,10 @@ public import TauCeti.RingTheory.DividedPowers.RationalPreEnvelope.Comparison
 import TauCeti.Algebra.Algebra.NatCast
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
 import TauCeti.RingTheory.DividedPowers.DPMorphism
+import TauCeti.RingTheory.AdicCompletion.Algebra
+public import TauCeti.RingTheory.AdicCompletion.AlgHom
+public import Mathlib.RingTheory.WittVector.IsPoly
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Torsion in the comparison with the rational divided power pre-envelope

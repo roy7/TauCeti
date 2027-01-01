@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.LaurentSeries.Substitution.Basic
-public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
+import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
 import Mathlib.Algebra.Order.Interval.Finset.SuccPred
 import Mathlib.Order.SuccPred.Int
 

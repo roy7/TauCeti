@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Congr
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.MeasureTheory.MeasurableSpace.Embedding
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
 
 /-!
 # Measure entropy of iterates and of inverses

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Face.Submanifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Face.Submanifold
 import TauCeti.Geometry.Manifold.GroupAction.Restrict
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitSpace
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Face
+public import TauCeti.Geometry.Toric.Delzant.Face.Basic
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Torus
+public import TauCeti.Geometry.Lie.Interior
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The torus action on the preimage of a face of a moment polytope

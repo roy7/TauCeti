@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Curves.DualGraph.Iso
 import TauCeti.Data.Fin.Rev
-import TauCeti.Logic.Equiv.Basic
+public import TauCeti.Logic.Equiv.Basic
 
 /-!
 # Stabilization of dual graphs is independent of the order of contractions

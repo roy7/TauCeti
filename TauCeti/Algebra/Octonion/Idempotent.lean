@@ -7,7 +7,8 @@ module
 
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.LocalRing.Defs
-public import TauCeti.Algebra.Octonion.Stabilizer
+import TauCeti.Algebra.Octonion.Stabilizer
+public import TauCeti.Algebra.Octonion.Automorphism
 
 /-!
 # The automorphisms of `𝕆` act transitively on its idempotents of trace one

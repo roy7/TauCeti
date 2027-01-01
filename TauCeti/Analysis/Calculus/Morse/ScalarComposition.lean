@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 
 /-!
 # Scalar reparametrization of Morse functions

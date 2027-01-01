@@ -7,11 +7,14 @@ module
 
 public import TauCeti.NumberTheory.Chebotarev.RamifiedPrimes
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
-public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
 import TauCeti.RingTheory.Ideal.GoingUp
 import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.Valuation.RamificationGroup
+public import TauCeti.RingTheory.Valuation.Center
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Inertia groups of the absolute Galois group and finite subextensions

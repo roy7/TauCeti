@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Geometric.Basic
+import TauCeti.Probability.Distributions.Geometric.Basic
 public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
 public import TauCeti.Probability.GaltonWatson.Kernel
 public import TauCeti.Topology.UnitInterval.Quarter
@@ -14,6 +14,7 @@ import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Data.Set.Image
 import TauCeti.MeasureTheory.Group.Convolution.Translation
 import TauCeti.Probability.Distributions.Geometric.ConvolutionPower
+import TauCeti.Probability.Kernel.Composition.Power
 
 /-!
 # The crossing-time law of the Sierpiński gasket

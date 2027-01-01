@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.QuadraticAlgebra.IsQuadraticExtension
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.NormCharacter
+import TauCeti.NumberTheory.ClassFieldTheory.Local.NormCharacter
 public import TauCeti.RingTheory.LaurentSeries.LocalField
 import Mathlib.RingTheory.QuadraticAlgebra
 import TauCeti.FieldTheory.ArtinSchreier.Basic
@@ -14,6 +14,11 @@ import TauCeti.NumberTheory.LocalField.UnitFiltration.LaurentSeries
 import TauCeti.NumberTheory.LocalField.Units.Decomposition
 import TauCeti.RingTheory.LaurentSeries.ArtinSchreier
 import TauCeti.RingTheory.PowerSeries.Hensel
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.Conductor.Basic
+public import TauCeti.RingTheory.Norm.Character
+import TauCeti.NumberTheory.LocalField.Norm.Open
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # The norm character of an Artin–Schreier extension of 𝔽₂((t))

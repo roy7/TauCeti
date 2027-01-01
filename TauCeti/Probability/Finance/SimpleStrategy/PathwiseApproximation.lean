@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Finance.SimpleStrategy.WeightedApproximation
+import TauCeti.Probability.Finance.SimpleStrategy.WeightedApproximation
+public import TauCeti.Probability.Finance.SimpleStrategy.Basic
+import TauCeti.Probability.Process.Predictable.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Finite-grid approximation without a moment bound

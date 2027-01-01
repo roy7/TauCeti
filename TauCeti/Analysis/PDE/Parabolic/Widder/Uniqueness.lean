@@ -18,6 +18,7 @@ import TauCeti.Analysis.PDE.HeatKernel.GaussianGrowth
 import TauCeti.Analysis.PDE.Parabolic.TychonoffRepresentation
 import TauCeti.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import TauCeti.Analysis.PDE.MaximumPrinciple.Parabolic.Tychonoff
 
 /-!
 # Widder's uniqueness theorem for nonnegative solutions of the heat equation

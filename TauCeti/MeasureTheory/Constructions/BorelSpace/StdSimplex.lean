@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Convex.ConvexSpace.NNReal
 public import TauCeti.MeasureTheory.MeasurableSpace.StdSimplex
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
+public import TauCeti.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Measurable simplex embeddings and the nonnegative-real Borel structure

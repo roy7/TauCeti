@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Functor
-public import TauCeti.CategoryTheory.Quotient.Basic
+import TauCeti.CategoryTheory.Quotient.Basic
 
 /-!
 # Equivalences of quotients by morphism ideals

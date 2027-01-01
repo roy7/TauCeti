@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.PowerSeries.Frobenius.Norm
 public import TauCeti.RingTheory.PowerSeries.MahlerDerivation
 import TauCeti.NumberTheory.Padics.Measure.FrobeniusTrace
 import TauCeti.RingTheory.PowerSeries.Frobenius.LogDeriv
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Logarithmic derivatives of norm-fixed units of `ℤ_p⟦T⟧`

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
-public import TauCeti.Topology.FiberBundle.Principal.Trivialization.Basic
+import TauCeti.Topology.FiberBundle.Principal.Trivialization.Basic
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.AlgebraicTopology.Sphere.SimplyConnected
 import TauCeti.Geometry.Sphere.LocallyPathConnected
@@ -16,6 +16,8 @@ import TauCeti.Topology.FiberBundle.Principal.Section.Extension
 import TauCeti.Topology.FiberBundle.Pullback
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.VectorBundle.Associated.Circle.Homotopy
+public import TauCeti.Topology.FiberBundle.Principal.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Circle bundles extend trivially over balls of dimension at least three

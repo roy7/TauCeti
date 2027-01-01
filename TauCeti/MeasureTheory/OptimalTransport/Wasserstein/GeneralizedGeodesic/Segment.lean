@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Brenier
+import TauCeti.MeasureTheory.OptimalTransport.Brenier
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.GeneralizedGeodesic.Stability
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Quadratic
 
 /-!
 # Restricting and reparameterizing generalized geodesics

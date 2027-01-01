@@ -10,12 +10,14 @@ public import Mathlib.LinearAlgebra.CliffordAlgebra.Even
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Grading
 public import Mathlib.LinearAlgebra.CliffordAlgebra.Star
 public import Mathlib.LinearAlgebra.Determinant
-public import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Action
 public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Determinant
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+public import TauCeti.LinearAlgebra.CliffordAlgebra.VectorNormalizer.Basic
+import TauCeti.RingTheory.GradedAlgebra.Basic
 
 /-!
 # Clifford groups, general spin groups and their norms over a commutative ring

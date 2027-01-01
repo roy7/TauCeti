@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.LinearHomComplex.ExtendDual
+import TauCeti.Algebra.Homology.LinearHomComplex.ExtendDual
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Tame.Complex
 public import TauCeti.RepresentationTheory.Rep.Dual
 import TauCeti.LinearAlgebra.Eigenspace.ConjugatePow
 import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.LinearAlgebra.End.CyclicNorm
+public import TauCeti.Algebra.Homology.LinearHomComplex.Bidual
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Duality for the tame complex

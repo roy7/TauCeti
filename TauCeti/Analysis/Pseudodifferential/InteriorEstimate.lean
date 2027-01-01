@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Composition.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Composition.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Symbol.Elliptic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
+public import TauCeti.Analysis.Pseudodifferential.Sobolev
 
 /-!
 # Interior estimates for elliptic pseudodifferential operators

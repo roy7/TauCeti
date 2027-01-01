@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
 
 import TauCeti.Geometry.Lie.RightInvariantVectorField
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
 import TauCeti.Geometry.Symplectic.Lagrangian.SymplecticTangent
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.GroupTheory.QuotientGroup.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Coadjoint orbits as homogeneous manifolds; homogeneous Hamiltonian spaces

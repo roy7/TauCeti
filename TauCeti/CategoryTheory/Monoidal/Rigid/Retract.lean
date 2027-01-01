@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Idempotents.Basic
 public import Mathlib.CategoryTheory.Retract
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 import TauCeti.CategoryTheory.Monoidal.Category
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Exact pairings of retracts

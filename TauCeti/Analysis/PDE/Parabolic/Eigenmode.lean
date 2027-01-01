@@ -5,8 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
+import TauCeti.Analysis.Sobolev.WeakDeriv.GelfandTriple
 public import TauCeti.Analysis.ODE.ScalarLinear.Forcing
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+import TauCeti.Analysis.Sobolev.WeakDeriv.Interval
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Forced eigenmodes of weak parabolic solutions

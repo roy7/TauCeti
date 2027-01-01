@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
+import TauCeti.LinearAlgebra.QuadraticForm.RegularFormClass.BaseChange
 public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Clifford
-public import TauCeti.LinearAlgebra.QuadraticForm.Witt.FundamentalIdeal
-public import TauCeti.RingTheory.Ideal.Operations
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.FundamentalIdeal
+import TauCeti.RingTheory.Ideal.Operations
+public import TauCeti.LinearAlgebra.QuadraticForm.Witt.Discriminant
 
 /-!
 # Base change of Witt theory

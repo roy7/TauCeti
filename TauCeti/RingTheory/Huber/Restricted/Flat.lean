@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Huber.Restricted.BaseChange
+import TauCeti.RingTheory.Huber.Restricted.BaseChange
 public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.RingTheory.Huber.ClosedSubmodule
 import Mathlib.RingTheory.Flat.Tensor
+import TauCeti.RingTheory.Huber.OpenMapping
+public import TauCeti.RingTheory.Huber.Restricted.PowerSeries
+public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.Topology.Algebra.IsUniformGroup.Submodule
+import Mathlib.Topology.Baire.CompleteMetrizable
 
 /-!
 # `A⟨T₁, …, Tₖ⟩` is faithfully flat over a complete noetherian Tate ring

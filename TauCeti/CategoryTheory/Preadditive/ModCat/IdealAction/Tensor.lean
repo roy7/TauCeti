@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.IdealAction.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Quotient
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Ideal action and tensoring with quotient representables

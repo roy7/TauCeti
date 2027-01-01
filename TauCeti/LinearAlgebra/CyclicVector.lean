@@ -12,6 +12,9 @@ import TauCeti.Data.Fin.PartialProd
 import TauCeti.LinearAlgebra.End.CyclicNorm
 import TauCeti.LinearAlgebra.LinearIndependent.Iterate
 import TauCeti.LinearAlgebra.WeightedCycle.Basis
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Cyclic vectors for additive endomorphisms

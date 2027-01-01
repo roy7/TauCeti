@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Analysis.Complex.Inner
-public import TauCeti.Analysis.InnerProductSpace.Sphere.Cap
+import TauCeti.Analysis.Complex.Inner
+import TauCeti.Analysis.InnerProductSpace.Sphere.Cap
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Real inner products of points of the unit circle

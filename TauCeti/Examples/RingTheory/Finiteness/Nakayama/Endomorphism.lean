@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Finiteness.Nakayama.Endomorphism
+import TauCeti.RingTheory.Finiteness.Nakayama.Endomorphism
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Endomorphisms surjective modulo `n` on abelian groups

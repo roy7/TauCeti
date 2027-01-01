@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.NewtonLift
-public import TauCeti.RingTheory.DiscreteValuationRing.AlgebraicRatio
+import TauCeti.Algebra.Polynomial.NewtonLift
+import TauCeti.RingTheory.DiscreteValuationRing.AlgebraicRatio
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.FieldTheory.Separable
 
 /-!
 # Coordinate ratios from a residue lift

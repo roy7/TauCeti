@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Connection
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Connection
 public import TauCeti.Geometry.Manifold.Riemannian.Submersion.ONeill.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Acceleration
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 import TauCeti.Geometry.Manifold.Riemannian.Submersion.Integrability
 import TauCeti.Geometry.Manifold.Riemannian.PathELength
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Hom
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Smoothness
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
 
 /-!
 # Curves and covariant differentiation along curves under Riemannian submersions

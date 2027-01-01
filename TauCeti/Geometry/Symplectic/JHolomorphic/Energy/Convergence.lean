@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Bubbling
-public import TauCeti.Analysis.Calculus.Equicontinuity
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Bubbling
+import TauCeti.Analysis.Calculus.Equicontinuity
 import TauCeti.Topology.ContinuousMap.Ascoli
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Compact convergence away from bubbling points

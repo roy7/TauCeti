@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Vertex.Axioms
 public import TauCeti.Algebra.Vertex.NormalOrder
 public import Mathlib.LinearAlgebra.TensorProduct.Map
 import TauCeti.Algebra.Vertex.Reconstruction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Tensor factors and the tensor product of formal vertex algebras

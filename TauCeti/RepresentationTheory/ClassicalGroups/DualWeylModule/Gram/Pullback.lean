@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.PosSemidef.Kronecker
+import TauCeti.Analysis.Matrix.PosSemidef.Kronecker
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.Gram.Basic
 import TauCeti.Algebra.Star.Pi
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # Pullback bounds for tensor products of Weyl Gram forms

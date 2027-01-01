@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Finite.GaloisField
-public import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance
-public import TauCeti.RingTheory.Etale.Field
+import TauCeti.AlgebraicGeometry.Sites.Etale.TopologicalInvariance
+import TauCeti.RingTheory.Etale.Field
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.RingTheory.Etale.Torsor.GaloisMap
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Counterexamples to topological invariance for non-universal homeomorphisms

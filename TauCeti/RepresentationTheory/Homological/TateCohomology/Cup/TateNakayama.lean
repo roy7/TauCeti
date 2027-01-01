@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.NakayamaRim
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.SplittingModule
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Delta
+import TauCeti.RepresentationTheory.Homological.TateCohomology.NakayamaRim
+import TauCeti.RepresentationTheory.Homological.TateCohomology.SplittingModule
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Unit
+public import TauCeti.RepresentationTheory.Homological.GroupCohomology.SplittingModule
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Product
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Corestriction
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The Tate–Nakayama theorem

@@ -7,9 +7,12 @@ module
 
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.DynkinType
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coefficient
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Coefficient
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Word
 import TauCeti.GroupTheory.Coxeter.Matrix
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.GroupTheory.Coxeter.Length
+import TauCeti.GroupTheory.Coxeter.Basic
 
 /-!
 # The Coxeter matrix and Bourbaki-numbered Coxeter system of the pinned simply connected root datum

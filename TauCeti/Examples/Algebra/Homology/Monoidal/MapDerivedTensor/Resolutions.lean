@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Identity
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.MapDerivedTensor.Resolutions
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.Basic
+import TauCeti.CategoryTheory.Functor.Currying
 
 /-!
 # The identity functor and the derived tensor comparison

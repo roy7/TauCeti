@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Limits.FinallySmall
-public import TauCeti.CategoryTheory.Sites.Point.Comap
-public import TauCeti.CategoryTheory.Sites.Point.InitialElement
+import TauCeti.CategoryTheory.Sites.Point.Comap
+import TauCeti.CategoryTheory.Sites.Point.InitialElement
+public import TauCeti.CategoryTheory.Elements
+public import Mathlib.CategoryTheory.Sites.Point.Basic
+public import Mathlib.CategoryTheory.Sites.Pullback
 
 /-!
 # The point of a site at an object with only trivial covering sieves

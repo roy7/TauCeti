@@ -8,10 +8,11 @@ module
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
-public import TauCeti.Probability.Kernel.Composition.IntegralCompProd
+import TauCeti.Probability.Kernel.Composition.IntegralCompProd
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 import TauCeti.MeasureTheory.Measure.Real
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Label shift

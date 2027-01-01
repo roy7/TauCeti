@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Assembly.LieType
-public import TauCeti.GroupTheory.SpecificGroups.CFSG.SymplecticFrobenius
+import TauCeti.GroupTheory.SpecificGroups.CFSG.SymplecticFrobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeB.Two.SpinAgreement
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Simple
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Perfect
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The Steinberg fixed points of `B₂(q)`, its projective symplectic group and its simplicity

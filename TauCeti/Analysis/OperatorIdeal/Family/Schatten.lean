@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Analysis.OperatorIdeal.Family.SymmetricGauge
 public import TauCeti.Analysis.OperatorIdeal.SymmetricGauge.Lp
-public import TauCeti.Analysis.OperatorIdeal.Family.Carrier
+import TauCeti.Analysis.OperatorIdeal.Family.Carrier
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import TauCeti.Analysis.MeanInequalities
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Finite-exponent Schatten operator ideals

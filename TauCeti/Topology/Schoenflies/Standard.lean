@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Schoenflies.Disc
+import TauCeti.Topology.Schoenflies.Disc
 public import TauCeti.Analysis.InnerProductSpace.Hemisphere
 import TauCeti.Analysis.Normed.Module.Ball.Radial.Extension
+import TauCeti.Topology.Schoenflies.Components
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Simultaneous Schoenflies straightening

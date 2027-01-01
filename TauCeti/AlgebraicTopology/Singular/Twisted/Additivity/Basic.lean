@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.AB
+import TauCeti.Algebra.Category.ModuleCat.AB
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
-public import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.AlgebraicTopology.Singular.Additivity
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
 
 /-!
 # Additivity of singular chains with local coefficients

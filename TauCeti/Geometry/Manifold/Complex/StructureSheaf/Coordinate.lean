@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 import Mathlib.Algebra.Category.Ring.FilteredColimits
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.RingTheory.Ideal.Span
+import TauCeti.Geometry.Manifold.Complex.Chart
 
 /-!
 # A local coordinate generates the ideal of vanishing holomorphic germs

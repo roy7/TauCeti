@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughProjectives
-public import TauCeti.Algebra.Homology.Ext.Basic
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.LinearAlgebra.Exact
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Euler-admissible pairs and the Ext-Euler characteristic

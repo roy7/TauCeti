@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.TotallyDisconnected
-public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Relative.TotallyDisconnected
+import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.RepresentingChainSystem
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Cubical
 public import TauCeti.Geometry.Manifold.Morse.DG.Continuation
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Rigid
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The augmentation of the continuation cocycle at the critical points of index zero

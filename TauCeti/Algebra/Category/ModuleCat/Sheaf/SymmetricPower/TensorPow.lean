@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Mul
 public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
 import TauCeti.CategoryTheory.Monoidal.Epi
+import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 
 /-!
 # From tensor powers to symmetric powers of a sheaf of modules

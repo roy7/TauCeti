@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DiscreteValuationRing.Flat
-public import TauCeti.RingTheory.LocalRing.Etale
+import TauCeti.RingTheory.DiscreteValuationRing.Flat
+import TauCeti.RingTheory.LocalRing.Etale
 import TauCeti.RingTheory.RegularLocalRing.Basic
 import TauCeti.RingTheory.RegularLocalRing.Flat
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Defs
+public import Mathlib.RingTheory.AdjoinRoot
 
 /-!
 # Adjoining a root of a polynomial with irreducible reduction to a discrete valuation ring

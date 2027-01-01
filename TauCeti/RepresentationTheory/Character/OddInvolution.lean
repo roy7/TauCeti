@@ -26,6 +26,8 @@ import TauCeti.LinearAlgebra.Trace.Idempotent
 import TauCeti.RepresentationTheory.BaseChange.Semisimple
 import TauCeti.RepresentationTheory.Semisimple
 import TauCeti.RingTheory.Pseudocharacter.Realization
+import TauCeti.RepresentationTheory.Character.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Rank-two representations from a trace with an odd involution

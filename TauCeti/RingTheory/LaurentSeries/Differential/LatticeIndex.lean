@@ -17,6 +17,7 @@ import TauCeti.RingTheory.LaurentSeries.Differential.Operator
 import TauCeti.RingTheory.LaurentSeries.Module.BasisLattice
 import TauCeti.RingTheory.LaurentSeries.Primitive
 import TauCeti.RingTheory.Length.Free
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # The relative dimension of `∇⁻¹(L)` and `L`

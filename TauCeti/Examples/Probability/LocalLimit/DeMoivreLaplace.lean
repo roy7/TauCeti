@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.LocalLimit.DeMoivreLaplace
+import TauCeti.Probability.LocalLimit.DeMoivreLaplace
 import TauCeti.Analysis.SpecificLimits.Normed
+public import Mathlib.Probability.Distributions.Binomial
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Binomial probabilities against the normal density

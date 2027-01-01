@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
-public import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
 public import TauCeti.AlgebraicGeometry.LineBundle.Class
 import TauCeti.AlgebraicGeometry.Cohomology.Trivial
+public import Mathlib.AlgebraicGeometry.Geometrically.Integral
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The structure sheaf of a geometrically integral scheme

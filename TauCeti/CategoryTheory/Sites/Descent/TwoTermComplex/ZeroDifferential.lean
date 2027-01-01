@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Cohomology.Automorphism
+import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Cohomology.Automorphism
 public import TauCeti.CategoryTheory.Sites.Descent.TwoTermComplex.Cohomology.IsoClasses
+import TauCeti.CategoryTheory.Sites.Whiskering
 
 /-!
 # The stack `h¹/h⁰` of a two-term complex with zero differential

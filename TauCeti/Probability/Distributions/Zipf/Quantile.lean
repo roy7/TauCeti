@@ -5,8 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Zipf.Cdf
-public import TauCeti.Probability.Quantile.Discrete
+import TauCeti.Probability.Distributions.Zipf.Cdf
+import TauCeti.Probability.Quantile.Discrete
+public import TauCeti.Probability.Distributions.Zipf.Basic
+public import TauCeti.Probability.Quantile
 
 /-!
 # Quantiles of Zipf laws

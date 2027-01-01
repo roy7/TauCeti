@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
+import TauCeti.AlgebraicTopology.Cohomology.AddCircle
 public import TauCeti.AlgebraicTopology.Cohomology.Cup.Pairing
+public import TauCeti.AlgebraicTopology.Singular.AddCircle
 
 /-!
 # The cup pairing of `(ℝ / pℤ) × Y` is even

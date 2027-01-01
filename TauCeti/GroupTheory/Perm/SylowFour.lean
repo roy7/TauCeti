@@ -12,6 +12,7 @@ import TauCeti.GroupTheory.Perm.WreathProduct.Primitive
 public import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.Fintype.EquivFin
 public import Mathlib.GroupTheory.Sylow
+import TauCeti.GroupTheory.Perm.PermCongr
 
 /-!
 # The two-by-two wreath product in the symmetric group on four points

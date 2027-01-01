@@ -10,6 +10,7 @@ public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.QuadraticForm.Hyperbolic
 import TauCeti.LinearAlgebra.QuadraticForm.Representation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isotropic vectors of a quadratic form on a plane

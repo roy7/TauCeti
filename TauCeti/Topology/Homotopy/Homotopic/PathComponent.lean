@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Path
+public import Mathlib.Topology.Homotopy.Basic
+public import Mathlib.Topology.Connected.PathConnected
 
 /-!
 # Homotopies inside a union of path components

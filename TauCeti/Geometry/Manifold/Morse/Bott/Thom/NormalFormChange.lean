@@ -7,6 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.Transition
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.DiscSpherePair
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The twisted description of a Morse–Bott level under a change of normal form

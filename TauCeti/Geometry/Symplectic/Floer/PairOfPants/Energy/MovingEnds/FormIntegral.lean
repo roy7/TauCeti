@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Annulus
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Annulus
 import TauCeti.Geometry.Symplectic.Floer.Compactness.FormIntegral
 import TauCeti.Geometry.Symplectic.Floer.LowEnergyNeck.FormIntegral
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Chart
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Affine
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Closed two-forms over Floer solutions of bounded energy on spheres with moving input ends

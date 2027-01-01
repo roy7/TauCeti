@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Loop
-public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Multiplicity
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Projective
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Crossing
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Loop
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Multiplicity
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Projective
 public import TauCeti.LinearAlgebra.TotallyReal.Maslov.Transverse
+import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov.Localization
+public import TauCeti.Analysis.Matrix.UnitaryGroup.Maslov
+public import TauCeti.Analysis.Matrix.Hermitian.Signature.Matrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Souriau's index computes the Maslov index relative to `ℝⁿ`

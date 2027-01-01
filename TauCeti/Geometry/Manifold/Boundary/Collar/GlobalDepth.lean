@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Boundary.Collar.Smooth
 public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Basic
 public import TauCeti.Geometry.Manifold.Instances.Icc
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The depth of a smooth collar and its global cut-off

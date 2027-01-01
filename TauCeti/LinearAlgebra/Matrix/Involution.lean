@@ -11,6 +11,7 @@ import Mathlib.Data.Fintype.Prod
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.Matrix.Alternating.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.InnerAut
+import TauCeti.Algebra.Ring.Invertible
 
 /-!
 # Involutions of a matrix algebra

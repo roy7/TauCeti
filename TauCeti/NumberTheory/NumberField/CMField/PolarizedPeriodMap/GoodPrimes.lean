@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.HermitianAction
-public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.GoodReduction
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.HermitianAction
+import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.GoodReduction
 import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Expanding
 import TauCeti.NumberTheory.NumberField.CMType.PeriodMap.Eigenvalue
 import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap.ScalarActionNorm
 import TauCeti.NumberTheory.NumberField.ClassNumber.IdealNormBounds
 import TauCeti.RingTheory.Valuation.Integers
 import TauCeti.RingTheory.Valuation.ValuationSubring
+public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Sizes
+public import TauCeti.NumberTheory.NumberField.CMField.PolarizedPeriodMap
+import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Good reduction of polarized period maps at good primes

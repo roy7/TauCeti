@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.BlaschkeProduct
-public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Geronimus
+import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Geronimus
 import TauCeti.Analysis.Complex.Pick.Blaschke
 import TauCeti.Analysis.Complex.Pick.Existence
 import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Uniqueness
+public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.SchurFunction
+import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Support
+public import TauCeti.Analysis.OrthogonalPolynomials.UnitCircle.Recursion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Verblunsky's theorem

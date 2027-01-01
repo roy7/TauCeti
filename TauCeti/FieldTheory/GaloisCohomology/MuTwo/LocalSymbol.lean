@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ZMod.IntUnitsPower
-public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
+import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.FieldTheory.GaloisCohomology.MuTwo.CupNorm
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Kummer.Basic
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Symbol
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Naturality
+public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
 
 /-!
 # Comparing the two mod-two Kummer cups

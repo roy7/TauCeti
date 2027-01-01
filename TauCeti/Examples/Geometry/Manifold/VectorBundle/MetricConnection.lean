@@ -10,6 +10,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Trivial
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Metric correction on the real line

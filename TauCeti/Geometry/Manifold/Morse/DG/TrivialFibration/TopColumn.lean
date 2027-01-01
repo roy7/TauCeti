@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.TopColumn
-public import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration
+import TauCeti.Geometry.Manifold.Morse.DG.TrivialFibration
+import TauCeti.Geometry.Manifold.Morse.DG.DegreeZero
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Integral
+public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.Slice
+import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
+public import TauCeti.Geometry.Manifold.Orientation.Basic
+public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The component at the maximum of a cross product in DG Morse homology

@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.SignedDistance
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.SignedDistance
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.SignedDistance
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Sides
+public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Tube
+public import TauCeti.Geometry.Manifold.Boundary.DefiningFunction.Basic
+public import TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Basic
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normalized defining function of a regular domain

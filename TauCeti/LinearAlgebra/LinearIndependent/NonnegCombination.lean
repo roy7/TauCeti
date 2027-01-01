@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.Data.Finsupp.Multiset
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import TauCeti.Data.Finsupp.Multiset
 import Mathlib.Data.List.Permutation
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Nonnegative integer combinations of a family

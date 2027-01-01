@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Homogenize.SignVariations
-public import TauCeti.Algebra.Polynomial.Reverse.SignVariations
+import TauCeti.Algebra.Polynomial.Homogenize.SignVariations
+import TauCeti.Algebra.Polynomial.Reverse.SignVariations
+import TauCeti.Algebra.Polynomial.Coeff.SignVariations
+public import Mathlib.Algebra.Polynomial.RuleOfSigns
+public import TauCeti.Algebra.Polynomial.Homogenize.Substitution
+import Mathlib.Algebra.Ring.IsFormallyReal
 
 /-!
 # Descartes' rule of signs on an interval

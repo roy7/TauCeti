@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Geometry.Convex.ConvexSpace.WeightVector
 public import TauCeti.Probability.Distributions.Dirichlet.Basic
-public import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
+import TauCeti.MeasureTheory.Constructions.BorelSpace.StdSimplex
 import TauCeti.Probability.Distributions.Gamma.Measurability
+import TauCeti.Probability.Distributions.Gamma.Pi
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Parameter measurability of the Dirichlet distribution

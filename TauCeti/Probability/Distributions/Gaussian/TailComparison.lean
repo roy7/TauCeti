@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.Distributions.Gaussian.MillsRatio
 import TauCeti.Probability.Hazard
+import TauCeti.Probability.Distributions.Gaussian.Cdf
 
 /-!
 # Comparing Gaussian hazard rates through tail probabilities

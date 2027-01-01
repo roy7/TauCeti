@@ -10,6 +10,9 @@ public import TauCeti.KnotTheory.Grid.Commutation.Components
 public import TauCeti.KnotTheory.Grid.Homology.SimplyBlocked.Basic
 import TauCeti.Algebra.CharP.Two
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Equation
+import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Overlap.Residual.Assembly
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The commutation map on simply blocked grid homology

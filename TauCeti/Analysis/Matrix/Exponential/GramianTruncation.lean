@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Data.Matrix.Block
 public import Mathlib.Data.Matrix.ColumnRowPartitioned
-public import TauCeti.Analysis.Matrix.Exponential.ReachabilityGramian
-public import TauCeti.LinearAlgebra.Matrix.Control.Lyapunov
+import TauCeti.Analysis.Matrix.Exponential.ReachabilityGramian
+import TauCeti.LinearAlgebra.Matrix.Control.Lyapunov
 import TauCeti.LinearAlgebra.Matrix.Lyapunov
-import TauCeti.Logic.Equiv.Set
+public import TauCeti.Logic.Equiv.Set
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
+public import TauCeti.LinearAlgebra.Matrix.Control.Observability
+public import Mathlib.Analysis.Complex.Order
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.Algebra.Algebra.Spectrum.Basic
 
 /-!
 # Stability of balanced truncation

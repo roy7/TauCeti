@@ -11,7 +11,7 @@ import TauCeti.AlgebraicTopology.FundamentalGroup.BasepointChange
 import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 import TauCeti.AlgebraicTopology.FundamentalGroup.PuncturedStarConvex
 import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
-import TauCeti.Topology.Homotopy.Path
+public import TauCeti.Topology.Homotopy.Path
 
 import TauCeti.Analysis.Normed.Module.Connected
 

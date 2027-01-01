@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Maslov
-public import TauCeti.Geometry.Symplectic.Floer.Cap.Chern
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Maslov
+import TauCeti.Geometry.Symplectic.Floer.Cap.Chern
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
 import TauCeti.Geometry.Symplectic.WittExtension
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The recapping law for the Conley–Zehnder index of a capped loop

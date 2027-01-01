@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Computability.Enumeration.Code
 import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Partrec.FiniteSet
+import TauCeti.Computability.RecursiveIn
+public import Mathlib.Computability.RecursiveIn
+import TauCeti.Computability.Primrec.Bitwise
 
 /-!
 # Serializing finite-stage enumerations

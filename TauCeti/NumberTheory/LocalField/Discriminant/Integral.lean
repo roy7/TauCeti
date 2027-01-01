@@ -11,6 +11,7 @@ public import TauCeti.NumberTheory.LocalField.Herbrand.Subextension
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.NumberTheory.LocalField.Different.Hilbert
 import TauCeti.NumberTheory.LocalField.Different.Tower
+import TauCeti.NumberTheory.LocalField.TamelyRamified.Basic
 
 /-!
 # The discriminant exponent as an upper-numbering integral and sum over Artin slopes

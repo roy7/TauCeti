@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Projective.Top
-public import TauCeti.RingTheory.Idempotents.Projective
-public import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+import TauCeti.Algebra.Module.Projective.Top
+import TauCeti.RingTheory.Idempotents.Projective
+import TauCeti.RingTheory.Idempotents.Primitive.Decomposition
+public import TauCeti.Algebra.Module.ProjectiveCover.Basic
+public import TauCeti.RingTheory.Idempotents.Primitive.Basic
 
 /-!
 # Simple tops of primitive idempotent ideals

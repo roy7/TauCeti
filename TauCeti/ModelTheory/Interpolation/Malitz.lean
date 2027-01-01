@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.ModelTheory.Infinitary.QuantifierClass
-public import TauCeti.ModelTheory.Interpolation.ConstantElimination
-public import TauCeti.ModelTheory.ModelExistence.CountableModel
-public import TauCeti.ModelTheory.ModelExistence.ModelExistence
+import TauCeti.ModelTheory.Interpolation.ConstantElimination
+import TauCeti.ModelTheory.ModelExistence.CountableModel
+import TauCeti.ModelTheory.ModelExistence.ModelExistence
+import TauCeti.ModelTheory.Term.Constants
+public import TauCeti.ModelTheory.Infinitary.Satisfiability
 
 /-!
 # Malitz interpolation for `L_{ω₁ω}`

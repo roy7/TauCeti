@@ -9,6 +9,7 @@ public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasur
 public import TauCeti.Dynamics.Ergodic.Action.Mixing
 import TauCeti.MeasureTheory.Group.ErgodicExtreme
 import TauCeti.MeasureTheory.Integral.Prod.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Eigenfunctions of weakly mixing actions

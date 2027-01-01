@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Spectrum
 public import Mathlib.Analysis.Normed.Operator.Compact.FredholmAlternative
 public import Mathlib.LinearAlgebra.Complex.Module
-public import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
-public import TauCeti.Analysis.InnerProductSpace.NormalOperator
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.InvariantSubspace
+import TauCeti.Analysis.InnerProductSpace.NormalOperator
+import TauCeti.Analysis.InnerProductSpace.Spectrum
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.LinearAlgebra.Eigenspace.ContinuousLinearMap
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # The spectral theorem for compact normal operators

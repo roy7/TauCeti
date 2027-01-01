@@ -14,6 +14,8 @@ public import TauCeti.NumberTheory.PNumber
 import TauCeti.AlgebraicGeometry.Birational.TopologicalDegree.Birationality
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Birational
 import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # `P`-alterations and separable alterations

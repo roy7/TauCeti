@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.Star.Projection.Conjugate
 import TauCeti.Analysis.CStarAlgebra.Projection.Orthogonal
 import TauCeti.Analysis.Matrix.EuclideanLin.Projection
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
+public import Mathlib.Analysis.CStarAlgebra.Matrix
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Dilations of an isotropic subspace close to the identity in `U(J)`

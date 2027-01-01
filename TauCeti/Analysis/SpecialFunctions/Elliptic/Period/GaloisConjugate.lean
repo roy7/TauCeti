@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Endomorphism
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Representation
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Torsion
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Galois conjugates of complex multiplications

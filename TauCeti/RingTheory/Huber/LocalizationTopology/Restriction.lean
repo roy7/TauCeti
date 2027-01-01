@@ -6,6 +6,7 @@ Authors: Chris Birkbeck
 module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
+import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Basic
 
 /-!
 # Restriction maps for a refined presentation

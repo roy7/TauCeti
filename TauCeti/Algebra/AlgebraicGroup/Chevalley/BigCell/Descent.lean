@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Uniqueness
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Basic
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Isomorphism
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Decomposition
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.BigCell.Field
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Weyl.Quotient
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.Bruhat.Generation
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Weyl translates of the big cell and descent of Chevalley points

@@ -15,6 +15,10 @@ import TauCeti.Algebra.Coalgebra.Comodule.Transport
 import TauCeti.Algebra.Coalgebra.Subcomodule.Induced
 import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Embedding unipotent affine groups in upper-unitriangular groups

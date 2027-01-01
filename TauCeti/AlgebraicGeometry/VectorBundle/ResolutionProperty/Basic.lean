@@ -7,13 +7,15 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
-public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
 import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Ample
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Extension.FinitePresentation
 import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Lifting
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
 
 /-!
 # The resolution property of a scheme

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
-public import TauCeti.Geometry.Manifold.ContMDiffMap.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Basic
+import TauCeti.Geometry.Manifold.ContMDiffMap.L2
 import TauCeti.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.Pseudodifferential.Manifold.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
 
 /-!
 # Every real power is classical once the fractional negative powers are

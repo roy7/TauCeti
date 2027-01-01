@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Linear
+import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Linear
+public import TauCeti.Algebra.Category.ModuleCat.DerivationExtension.Ext
+public import TauCeti.Algebra.Category.ModuleCat.Smooth.Linear
+public import TauCeti.Algebra.Lie.Derivation.Continuous
 
 /-!
 # The extension class map of continuous outer derivations

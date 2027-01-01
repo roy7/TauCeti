@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.Equivalence
-public import TauCeti.Algebra.Homology.HomotopyCategory.Functor
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Coherence
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Coherence
 
 -- `derivedRestrictEquivalence_counitIso` unfolds `restrictEquivalence`, and its counit
 -- `restrictFunctorInvCompHomIso` into the comparisons that define `derivedRestrictComp`.
 import all TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Derived restriction to open subschemes

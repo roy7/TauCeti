@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.Chart.Existence
+import TauCeti.RingTheory.Perfectoid.Chart.Existence
 
 import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 import TauCeti.RingTheory.Polynomial.Eisenstein.PowerSeries
+public import TauCeti.RingTheory.Perfectoid.Chart
+public import TauCeti.RingTheory.WittVector.KisinMap
+public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import TauCeti.RingTheory.WittVector.Units
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Charts in `A_inf` from Eisenstein polynomials

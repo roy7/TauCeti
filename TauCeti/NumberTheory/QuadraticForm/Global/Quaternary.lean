@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.TernarySubspace
-public import TauCeti.NumberTheory.QuadraticForm.Global.CompletionTower
+import TauCeti.LinearAlgebra.QuadraticForm.Quaternary.TernarySubspace
+import TauCeti.NumberTheory.QuadraticForm.Global.CompletionTower
 import TauCeti.LinearAlgebra.QuadraticForm.QuaternaryDescent
-public import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
+import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
 import Mathlib.Algebra.QuadraticAlgebra.Basic
 import TauCeti.Algebra.Group.Units.Basic
 import TauCeti.NumberTheory.QuadraticForm.Global.Ternary.Basic
+public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 
 /-!
 # The quaternary case of the Hasse–Minkowski theorem

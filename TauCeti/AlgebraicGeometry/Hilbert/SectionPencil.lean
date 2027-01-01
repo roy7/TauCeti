@@ -5,16 +5,16 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.RationalCurves
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
+import TauCeti.AlgebraicGeometry.AbelianVariety.RationalCurves
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.ZeroLocus
 public import TauCeti.AlgebraicGeometry.Hilbert.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.BaseIdeal.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
-public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
-public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
+import TauCeti.AlgebraicGeometry.LineBundle.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
+import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.Modules.Pullback.FlatBaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.TwistingSheaf.Basic
 import Mathlib.AlgebraicGeometry.Fiber
 import TauCeti.AlgebraicGeometry.Fibers.BaseChange
@@ -25,6 +25,17 @@ import TauCeti.AlgebraicGeometry.Modules.Tensor.Sections
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Reduced
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Basic
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Integral
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert families from pencils of sections

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Group.Subgroup.Finite
-public import TauCeti.Algebra.Group.Subgroup.Pi
+import TauCeti.Algebra.Group.Subgroup.Pi
 public import Mathlib.GroupTheory.IsPerfect
 public import Mathlib.GroupTheory.Subgroup.Simple
 

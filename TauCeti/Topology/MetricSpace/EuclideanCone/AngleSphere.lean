@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Euclidean.Angle.Unoriented.AngleSphere
 public import TauCeti.Topology.MetricSpace.EuclideanCone.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Euclidean cone over the unit sphere

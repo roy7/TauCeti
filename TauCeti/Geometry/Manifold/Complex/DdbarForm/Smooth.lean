@@ -12,6 +12,9 @@ public import TauCeti.Geometry.Manifold.TwoForm.Basic
 import TauCeti.Geometry.Manifold.Algebra.ComplexSmoothFunctions
 import TauCeti.Geometry.Manifold.Complex.DdbarForm.DC
 import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The smooth form `i∂∂bar u`

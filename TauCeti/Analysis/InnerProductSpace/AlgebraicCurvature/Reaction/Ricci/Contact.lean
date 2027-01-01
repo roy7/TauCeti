@@ -5,8 +5,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Ricci.Pinching
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Ricci.Pinching
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.RicciPinching
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.Basic
 
 /-!
 # Contact for three-dimensional Ricci pinching

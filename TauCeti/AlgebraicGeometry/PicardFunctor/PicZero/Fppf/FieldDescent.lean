@@ -5,11 +5,22 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Descent
-public import TauCeti.AlgebraicGeometry.Curves.SeparablePoint
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Descent
+import TauCeti.AlgebraicGeometry.Curves.SeparablePoint
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.BaseChange
+public import TauCeti.AlgebraicGeometry.PicardFunctor.PicZero.Fppf.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyIntegral
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.StructureSheaf
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.AlgebraicGeometry.Sites.Fppf.Covering
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Fpqc descent of degree-zero Picard classes over a field

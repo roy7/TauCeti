@@ -13,6 +13,7 @@ import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import TauCeti.Analysis.Complex.UpperHalfPlane.PeriodPair
 import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The level-`k` theta line on a complex torus

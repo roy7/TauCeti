@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CartanInvolution.Subgroup
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.CartanInvolution.Subgroup
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.Basic
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.Iso
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Cartan
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.InverseTranspose
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unitary
+public import TauCeti.Algebra.AlgebraicGroup.CartanInvolution
 
 /-!
 # The Cartan involution of the symplectic group

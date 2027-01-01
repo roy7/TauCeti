@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ChartEquality
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.HomogeneousCoordinates
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Charts
 import TauCeti.RingTheory.Ideal.Span.Basic
 import TauCeti.RingTheory.Valuation.ValuationSubring
 import TauCeti.Topology.Algebra.Field
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.GlobalCoordinates
 
 /-!
 # Points of projective space in homogeneous coordinates

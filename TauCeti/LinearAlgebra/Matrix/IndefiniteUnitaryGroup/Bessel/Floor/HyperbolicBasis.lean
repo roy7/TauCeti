@@ -12,6 +12,7 @@ import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.DotProduct
 import TauCeti.LinearAlgebra.Matrix.Hermitian.HyperbolicBasis
 import TauCeti.LinearAlgebra.Matrix.SubalgebraEntries
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hyperbolic bases of the floors

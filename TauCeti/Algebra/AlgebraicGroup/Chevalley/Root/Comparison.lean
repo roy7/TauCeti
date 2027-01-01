@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Subgroup
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Extending pinned comparison equations to every root

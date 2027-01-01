@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
 import TauCeti.Analysis.Sobolev.BesselPotential.Separable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev spaces of distributional sections are second countable

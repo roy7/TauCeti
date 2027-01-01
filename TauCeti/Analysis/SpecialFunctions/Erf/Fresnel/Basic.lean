@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.HasPrimitives.Basic
-public import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
-public import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.Complex.HasPrimitives.Basic
+import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
 import TauCeti.Analysis.Complex.Sqrt
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # The Fresnel integrals

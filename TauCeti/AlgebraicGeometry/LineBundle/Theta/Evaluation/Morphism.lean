@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.Cover
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Lift
+import TauCeti.AlgebraicGeometry.LineBundle.Theta.Evaluation.Cover
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Lift
 import TauCeti.AlgebraicGeometry.Morphisms.Separated.Glue
+public import TauCeti.AlgebraicGeometry.LineBundle.Theta.Coordinates
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Proper
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.RingTheory.Valuation.ValuationRing
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # A morphism given by theta functions over a valuation ring

@@ -8,6 +8,7 @@ module
 public import TauCeti.Topology.MetricSpace.Length
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.MetricSpace.Intrinsic.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The string pseudometric of a glued space

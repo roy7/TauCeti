@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CongruenceBCHGroup
+import TauCeti.Algebra.AlgebraicGroup.LoopGroup.CongruenceBCHGroup
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Cotangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
 public import TauCeti.Algebra.Lie.Current.Basic
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Naturality
 import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
 import TauCeti.RingTheory.HahnSeries.PowerSeries
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Congruence
 
 /-!
 # Tangent vectors of the positive loop group as formal currents

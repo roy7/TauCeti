@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.LeviCivita
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.ClosedTwoForm
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.LeviCivita
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.ClosedTwoForm
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Trace
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.SecondCovariantDerivative.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ContinuousAlternatingMap
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Hom
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Weitzenböck formula for closed two-forms

@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.SphereTree
 import Mathlib.Tactic.Ring
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The incidence of a simple sphere with an orbit

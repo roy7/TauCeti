@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.Arclength.Basic
-public import TauCeti.Analysis.ConstantSpeed
+import TauCeti.Topology.MetricSpace.Arclength.Basic
+import TauCeti.Analysis.ConstantSpeed
+import TauCeti.Topology.EMetricSpace.VariationOnFromTo
+public import Mathlib.Analysis.ConstantSpeed
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Arclength parametrization of simple closed curves

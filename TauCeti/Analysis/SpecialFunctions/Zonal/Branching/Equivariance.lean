@@ -7,12 +7,13 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Zonal.Branching
 public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.BlockSucc
-public import TauCeti.RepresentationTheory.Intertwining.DirectSum
+import TauCeti.RepresentationTheory.Intertwining.DirectSum
 public import TauCeti.RingTheory.MvPolynomial.Harmonic.Orthogonal
 import Mathlib.LinearAlgebra.DirectSum.Basis
 import Mathlib.LinearAlgebra.DirectSum.Finite
 import TauCeti.Algebra.DirectSum.Module
 import TauCeti.RingTheory.MvPolynomial.LinearSubst.BlockSucc
+public import Mathlib.RepresentationTheory.Intertwining
 
 /-!
 # Equivariance of branching harmonics

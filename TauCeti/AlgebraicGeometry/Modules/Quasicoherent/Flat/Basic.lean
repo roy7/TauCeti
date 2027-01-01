@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Stalk
 public import TauCeti.AlgebraicGeometry.Modules.Sections
 public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
-public import TauCeti.RingTheory.Flat.TensorProduct
+import TauCeti.RingTheory.Flat.TensorProduct
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import Mathlib.RingTheory.Flat.Localization
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Basic

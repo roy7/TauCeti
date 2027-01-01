@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Subgroup
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Subgroup
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-public import TauCeti.AlgebraicGeometry.IdealSheaf.WeilRestriction.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
-public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
+import TauCeti.AlgebraicGeometry.IdealSheaf.WeilRestriction.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Map
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.GroupLaw
 import TauCeti.AlgebraicGeometry.GroupScheme.ClosedSubgroup.BaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.ExactOrder.Basic
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The exact-order locus

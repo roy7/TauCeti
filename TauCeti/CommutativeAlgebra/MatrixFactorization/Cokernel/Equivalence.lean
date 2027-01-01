@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.FullyFaithful
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.FullyFaithful
+import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Resolution
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Triangulated
-public import TauCeti.Algebra.Homology.GorensteinProjective.Hypersurface
+import TauCeti.Algebra.Homology.GorensteinProjective.Hypersurface
 import TauCeti.CategoryTheory.Triangulated.Equivalence
+import TauCeti.Algebra.Homology.GorensteinProjective.Presentation
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+public import Mathlib.RingTheory.RegularLocalRing.Defs
 
 /-!
 # Matrix factorizations and stable Gorenstein-projective modules over a hypersurface

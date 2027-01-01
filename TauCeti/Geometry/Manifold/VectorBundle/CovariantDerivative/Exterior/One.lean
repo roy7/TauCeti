@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.ContinuousAlternatingMap
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.LinearAlgebra.BilinearMap.Multilinear
 
 /-!
 # Exterior covariant differentiation of bundle-valued one-forms

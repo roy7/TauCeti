@@ -10,6 +10,10 @@ public import TauCeti.CategoryTheory.Monoidal.Closed.Dualizable
 public import TauCeti.RingTheory.Almost.Closed
 public import TauCeti.RingTheory.Almost.Projective.Basic
 import TauCeti.RingTheory.Almost.Hom
+import TauCeti.CategoryTheory.Monoidal.Closed.Preadditive
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Almost finite projective almost modules are dualizable

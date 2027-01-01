@@ -12,6 +12,9 @@ import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import TauCeti.Algebra.Lie.Sl2.Spectrum
 import TauCeti.Algebra.Lie.Sl2.WeightString
 import TauCeti.Algebra.Module.Primitive.Submodule
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Primitive images of Kostant root operators in `sl₂` triples

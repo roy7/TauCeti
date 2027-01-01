@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.ObjectProperty.FiniteLimits
-public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Ample
 import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Ample
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FinitePresentation
 import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Kernels
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finitely presented sheaves on a scheme with an ample line bundle

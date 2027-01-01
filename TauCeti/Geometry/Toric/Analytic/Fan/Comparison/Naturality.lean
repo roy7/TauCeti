@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.Basic
 public import TauCeti.Geometry.Toric.Analytic.Fan.Map.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Naturality of the algebraic–analytic toric comparison

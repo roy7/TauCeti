@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Homogeneous
+import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Homogeneous
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.CongruenceLevel
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Congruence.Kernel
 import TauCeti.Topology.Algebra.SymplecticGroup
 import TauCeti.Topology.Algebra.UnitaryGroup
+public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace
 
 /-!
 # Stabilizers of points of the Siegel upper half space

@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.DerivedTensor
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
-public import TauCeti.RingTheory.Almost.UniformProZero.Linear
+import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Linear
+import TauCeti.RingTheory.Almost.UniformProZero.Linear
+public import TauCeti.RingTheory.Almost.UniformProZero
+import TauCeti.Algebra.Homology.DerivedCategory.Linear
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Uniform annihilation after derived tensor product

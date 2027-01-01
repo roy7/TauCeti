@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
-public import TauCeti.Analysis.PDE.Regularity.Interior.Basic
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Basic
+import TauCeti.Analysis.PDE.Regularity.Interior.Basic
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Normed.Operator.Holder
 import TauCeti.Analysis.PDE.Ellipticity.Regularity
@@ -14,6 +14,10 @@ import TauCeti.Analysis.PDE.Regularity.HigherOrder
 import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
 import TauCeti.Analysis.Sobolev.WeakDeriv.Classical
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+public import TauCeti.MeasureTheory.Function.PreciseRepresentative
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Hölder continuity of the second derivatives for divergence-form equations

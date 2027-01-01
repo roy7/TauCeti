@@ -12,6 +12,7 @@ import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.LinearAlgebra.LinearIndependent.Update
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Determinant
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FrameFor.FramedHermitianSpace
+import Mathlib.RingTheory.Henselian
 
 /-!
 # Lattice bases with a bounded product of lengths

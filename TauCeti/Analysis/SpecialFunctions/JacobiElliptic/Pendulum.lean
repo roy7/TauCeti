@@ -13,6 +13,7 @@ import Mathlib.Analysis.ODE.ExistUnique
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.ModulusDerivative
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Elementary
 
 /-!
 # The nonlinear pendulum

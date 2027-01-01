@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.WittVector.Ramified.IntervalRing.Gauss
 public import TauCeti.RingTheory.WittVector.Ramified.RobbaRing.PuncturedDisc.Map
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Functions on punctured relative period discs defined by vectors with finite Gauss norm

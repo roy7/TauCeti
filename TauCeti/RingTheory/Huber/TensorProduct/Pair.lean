@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RingTheory.Huber.TensorProduct.Completion
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.Huber.TensorProduct.UniversalProperty
 
 /-!
 # The completed tensor product of Huber pairs

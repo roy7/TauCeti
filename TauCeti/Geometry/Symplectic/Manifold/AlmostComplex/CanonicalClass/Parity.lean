@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CanonicalClass
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.IntersectionForm
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern.StiefelWhitney
 import TauCeti.Topology.VectorBundle.Riemannian.Existence
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The canonical class is characteristic

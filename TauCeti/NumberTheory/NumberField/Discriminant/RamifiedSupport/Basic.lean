@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Discriminant.Ramification
+import TauCeti.NumberTheory.NumberField.Discriminant.Ramification
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Ramification
+import TauCeti.RingTheory.DedekindDomain.Discriminant.Separable
+public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The ramified support of an extension of number fields

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Derivation.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.LieIdeal
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Cofinite
-public import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Cofinite
+import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
 public import TauCeti.RingTheory.Ideal.Operations
-public import TauCeti.Algebra.Lie.Derivation.Solvable
+import TauCeti.Algebra.Lie.Derivation.Solvable
+public import TauCeti.Algebra.Lie.Nilradical
 
 /-!
 # Cofinite refinements stable under lifted derivations

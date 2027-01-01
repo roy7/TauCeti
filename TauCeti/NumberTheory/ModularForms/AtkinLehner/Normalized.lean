@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Eigenspace.Separation
+import TauCeti.LinearAlgebra.Eigenspace.Separation
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Normalizer
 public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Operator
+public import Mathlib.LinearAlgebra.Eigenspace.Basic
 
 /-!
 # The normalized Atkin–Lehner operators `𝒲_Q`

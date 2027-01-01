@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
 import TauCeti.Algebra.AlgebraicGroup.AdditiveFrobeniusKernel.PowerBasis
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.HopfSpec
 
 /-!
 # The scheme underlying `αₚ`

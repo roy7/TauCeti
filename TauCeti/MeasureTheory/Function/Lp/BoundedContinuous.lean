@@ -10,7 +10,7 @@ public import Mathlib.MeasureTheory.Function.LpOrder
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 public import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 public import TauCeti.MeasureTheory.Function.Lp.One
-public import TauCeti.MeasureTheory.Measure.OpenPos
+import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Lebesgue.Indicator
 

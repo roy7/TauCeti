@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.MeasureTheory.Function.BoundedMeanOscillation
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Mean oscillation of the adjoint of an operator field

@@ -5,13 +5,18 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
-public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Positive.BorelCandidate
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.MinusculeWeight.Positive
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Positive.BorelCandidate
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.E7.MinusculeWeight.Positive
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SolvableOvergroup
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Quotient
 import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Positive.StandardComodule
+public import TauCeti.Algebra.Lie.E7.Minuscule.Generated.Positive.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import TauCeti.Algebra.AlgebraicGroup.Borel.Basic
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
 
 /-!
 # Equations for solvable overgroups of the positive E7 subgroup

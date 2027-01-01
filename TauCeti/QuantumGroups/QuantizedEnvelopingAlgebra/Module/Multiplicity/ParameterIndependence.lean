@@ -12,6 +12,8 @@ import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CategoryO.Multipl
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Character
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.HighestWeight.CharacterFormula
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.IrreducibleIntegrable.Integrable
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.CompleteReducibility
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Modules with the same character for two generic parameters

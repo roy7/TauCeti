@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree.Simple
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PrimePart
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree.Induction
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree.Simple
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.PrimePart
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.SymmetricThree.CharThree.Induction
 import TauCeti.GroupTheory.Perm.FinThree.Basic
 import Mathlib.Data.ZMod.Basic
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Finrank
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.InducedClasses
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The prime-to-three induction subgroup of S₃

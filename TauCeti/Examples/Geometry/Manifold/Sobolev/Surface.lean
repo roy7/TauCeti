@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Basic
 public import TauCeti.Geometry.Manifold.Sobolev.Map.WeakDifferential
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.WeakDeriv.Calculus
 import TauCeti.Geometry.Manifold.Sobolev.Map.Surface
+import Mathlib.Analysis.Calculus.Deriv.Pow
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Example: the map `z ↦ z²` of the plane as a Sobolev map from a surface

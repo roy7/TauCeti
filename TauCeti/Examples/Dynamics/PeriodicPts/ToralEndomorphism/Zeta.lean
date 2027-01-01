@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.CatMap
-public import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism.Zeta
+import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism.Zeta
 public import Mathlib.Data.Nat.Fib.Basic
 import Mathlib.Data.Int.NatAbs
 import TauCeti.Dynamics.PeriodicPts.ToralEndomorphism
 import TauCeti.RingTheory.PowerSeries.LinearRecurrence
+public import TauCeti.Dynamics.PeriodicPts.ArtinMazurZeta
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
+import TauCeti.RingTheory.PowerSeries.Log.Basic
+import TauCeti.RingTheory.PowerSeries.Exp.Subst
 
 /-!
 # Zeta functions of automorphisms of the two-torus: examples and a counterexample

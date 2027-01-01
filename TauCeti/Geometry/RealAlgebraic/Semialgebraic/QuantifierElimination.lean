@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Formula
+import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Formula
+public import Mathlib.ModelTheory.Order
+public import Mathlib.ModelTheory.Algebra.Ring.Basic
+public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Quantifier elimination from projection closure

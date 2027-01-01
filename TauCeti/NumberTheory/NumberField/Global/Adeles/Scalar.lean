@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.FiniteAdeleRing
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteBaseChange
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FiniteBaseChange
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.TensorProduct.Lift
 import TauCeti.Algebra.Group.Units.Basic
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Extension
 
 /-!
 # Scalar finite adeles

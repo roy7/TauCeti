@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rpow
 import TauCeti.Algebra.Order.Floor.Semifield
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Positive powers on bundles are classical once the fractional negative powers are

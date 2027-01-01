@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Computad.Basic
 public import TauCeti.CategoryTheory.Bicategory.Linear.Free
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Linear.Endomorphism
 
 /-!
 # The free strict linear 2-category on a 2-computad

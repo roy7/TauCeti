@@ -6,15 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassField
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbsoluteArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.AbsoluteArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
-public import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
-public import TauCeti.NumberTheory.LocalField.Norm.Open
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Units
+import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+import TauCeti.NumberTheory.LocalField.Norm.Open
 
 import TauCeti.NumberTheory.ClassFieldTheory.Local.ClassFormation
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # Local norm subgroups

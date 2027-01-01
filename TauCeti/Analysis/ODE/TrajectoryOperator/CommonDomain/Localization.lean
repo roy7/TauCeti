@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Family
-public import TauCeti.Analysis.Sobolev.GraphStep.Multiplication
+import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.Family
+import TauCeti.Analysis.Sobolev.GraphStep.Multiplication
 import TauCeti.Analysis.Calculus.BumpFunction.LinePartition
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Basic
 import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain.SemiFredholm
 import TauCeti.Analysis.Normed.Operator.Compact.Estimate
+import TauCeti.Analysis.Sobolev.GraphStep.AubinLions
+public import TauCeti.Analysis.ODE.TrajectoryOperator.CommonDomain
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The semi-Fredholm estimate for continuous families over a common domain, by localization

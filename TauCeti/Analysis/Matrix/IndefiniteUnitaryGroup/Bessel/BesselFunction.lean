@@ -8,10 +8,11 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import Mathlib.Analysis.SpecialFunctions.Exp
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Heisenberg
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Heisenberg
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.Inclusion
 import TauCeti.MeasureTheory.Group.Convolution.RightRegularIntegral
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bessel functions of a type on the split unitary group

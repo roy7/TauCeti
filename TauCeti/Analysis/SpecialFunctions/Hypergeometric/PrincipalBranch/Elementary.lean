@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Arctan
-public import TauCeti.Analysis.Complex.Sqrt
+import TauCeti.Analysis.Complex.Sqrt
 public import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Basic
 import Mathlib.Analysis.Complex.SqrtDeriv
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
@@ -17,6 +17,8 @@ import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Elementary
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.PrincipalBranch.Transformations
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Elementary
 import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Gauss
+public import Mathlib.Analysis.RCLike.Sqrt
+import TauCeti.Analysis.Complex.SlitPlane
 
 /-!
 # Elementary closed forms of the principal Gauss hypergeometric function

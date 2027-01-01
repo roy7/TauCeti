@@ -9,6 +9,13 @@ public import TauCeti.Topology.Algebra.Group.Profinite.MaximalProP
 public import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Basic
 import TauCeti.Algebra.Group.Subgroup.Map
 import TauCeti.Topology.Algebra.Group.Profinite.Sylow.Containment
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Images of Sylow pro-`p` subgroups under continuous surjections

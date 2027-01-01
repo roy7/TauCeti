@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Coefficient
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Coefficient
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Basic
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Coefficient
-public import TauCeti.AlgebraicGeometry.AbelianVariety.Product
+import TauCeti.AlgebraicGeometry.AbelianVariety.Product
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.Zero
 import TauCeti.AlgebraicGeometry.AbelianVariety.End.Matrix
 import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Tower
@@ -18,6 +18,9 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Criteria
 import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
 import TauCeti.RingTheory.Nilpotent.Reduced
 import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.QuasiInverse
+import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
+import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Iso
 
 /-!
 # Simple abelian varieties

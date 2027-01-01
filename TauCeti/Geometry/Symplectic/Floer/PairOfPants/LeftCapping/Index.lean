@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.Fredholm
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder.Correction
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CappedCylinder.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Cylinder.Correction
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Geometry.Symplectic.Hamiltonian.OrbitRotation
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Continuation
+public import TauCeti.Geometry.Symplectic.Floer.Continuation.AlmostComplex
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
 
 /-!
 # The index at the end member of the input-exchange family capped at `0`

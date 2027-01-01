@@ -14,6 +14,8 @@ import TauCeti.Algebra.Coalgebra.Comodule.StableLattice
 import TauCeti.Algebra.Coalgebra.Subcomodule.Noetherian
 import TauCeti.RingTheory.PruferDomain.Dedekind
 import TauCeti.RingTheory.PruferDomain.Projective
+public import Mathlib.RingTheory.HopfAlgebra.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finite comodules over a localization

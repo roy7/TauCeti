@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Comp
 public import Mathlib.Topology.MetricSpace.Thickening
-public import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
+import TauCeti.Analysis.Calculus.DifferentialForm.Gradient
 public import TauCeti.Geometry.Symplectic.Lagrangian.NormalPrimitive.Basic
 
 import TauCeti.Analysis.Calculus.DifferentialForm.Taming
 import TauCeti.Analysis.Normed.Module.Quotient
+import TauCeti.Analysis.Calculus.DifferentialForm.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The normal primitive of a totally real subspace for a varying almost complex structure

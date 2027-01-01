@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.SchwarzRearrangement.Lipschitz
-public import TauCeti.MeasureTheory.Function.Coarea.DistributionFunction
-public import TauCeti.Analysis.Calculus.Sard.Radial
+import TauCeti.MeasureTheory.Function.SchwarzRearrangement.Lipschitz
+import TauCeti.MeasureTheory.Function.Coarea.DistributionFunction
+import TauCeti.Analysis.Calculus.Sard.Radial
+public import TauCeti.MeasureTheory.Function.SchwarzRearrangement
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Critical values of Schwarz rearrangements

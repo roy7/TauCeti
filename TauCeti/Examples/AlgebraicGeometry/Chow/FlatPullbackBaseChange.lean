@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.Flat.Degree
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.AlgebraicGeometry.ResidueDegree
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # Example: the base-change square for the affine line over a finite field extension

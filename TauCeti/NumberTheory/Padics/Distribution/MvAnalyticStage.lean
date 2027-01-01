@@ -8,9 +8,11 @@ module
 public import Mathlib.Analysis.Normed.Module.Multilinear.Basic
 public import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.NumberTheory.Padics.Distribution.PolydiscStage
-public import TauCeti.Topology.Algebra.InfiniteSum.Nonarchimedean
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bilinear.Discrete
+import TauCeti.Topology.Algebra.InfiniteSum.Nonarchimedean
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Bilinear.Discrete
 import TauCeti.Analysis.Normed.Ring.Ultra
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The analytic stages of `ℤ_pⁿ`

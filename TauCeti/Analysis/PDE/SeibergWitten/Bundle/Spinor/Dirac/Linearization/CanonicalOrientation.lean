@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.HomotopySection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.DifferentialOperator.Elliptic.CanonicalOrientation
 import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Spinor.Dirac.Linearization.Invertible
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The canonical orientation of the linearized Seiberg–Witten equations

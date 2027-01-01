@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.CharP.Lemmas
-public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.AdicCompletion.Pi
+import TauCeti.RingTheory.AdicCompletion.Algebra
+import TauCeti.RingTheory.AdicCompletion.Pi
 public import TauCeti.RingTheory.Ideal.Quotient.Frobenius
 import Mathlib.Tactic.LinearCombination
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Pow
 import TauCeti.RingTheory.AdicCompletion.Surjective
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # Surjectivity of Frobenius in a `π`-adically complete ring

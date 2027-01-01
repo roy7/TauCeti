@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Ordinal
-public import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.OrdinalSum
+import TauCeti.AlgebraicTopology.SimplexCategory.EndpointPreserving.Adjunction.OrdinalSum
+public import Mathlib.AlgebraicTopology.SimplexCategory.Augmented.Monoidal
 
 /-!
 # Ordinal interpretation of right whiskering

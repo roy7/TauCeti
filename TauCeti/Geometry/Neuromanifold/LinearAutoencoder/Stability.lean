@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Matrix.Spectrum
 public import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.Loss
 import TauCeti.Analysis.Matrix.Eigenvalues.LeadingEigenvector
 import TauCeti.Geometry.Neuromanifold.LinearAutoencoder.Minimizer
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Stability of the minimizers of a linear autoencoder of hidden width one

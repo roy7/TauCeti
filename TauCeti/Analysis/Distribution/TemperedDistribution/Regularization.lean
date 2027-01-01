@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Distribution.TemperedDistribution
 public import Mathlib.Analysis.Fourier.Convolution
-public import TauCeti.Analysis.Distribution.SchwartzSpace.Translation
+import TauCeti.Analysis.Distribution.SchwartzSpace.Translation
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 import TauCeti.Analysis.Distribution.SchwartzSpace.Convolution
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Distribution.SchwartzSpace.WeightedJet
 import TauCeti.Analysis.Distribution.TemperedDistribution.Seminorm
 import TauCeti.Analysis.Normed.Operator.Extend
+import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
+public import TauCeti.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Regularization of tempered distributions by Schwartz functions

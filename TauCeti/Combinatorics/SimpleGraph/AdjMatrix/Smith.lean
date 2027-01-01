@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PosDef
-public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Recognition
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.PosDef
+import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Recognition
 import Mathlib.Algebra.Order.Star.Real
 import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Deletion
+public import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Eigenvalues
+import TauCeti.Combinatorics.SimpleGraph.SingularCartanMatrix
+import TauCeti.RepresentationTheory.Quiver.FiniteRepType.AffineSubgraph
+public import TauCeti.LinearAlgebra.RootSystem.AffineDynkinType.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.SimpleGraph
+import TauCeti.Combinatorics.SimpleGraph.Copy
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smith's theorem: connected graphs with index at most two

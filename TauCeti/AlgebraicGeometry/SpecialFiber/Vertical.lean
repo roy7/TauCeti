@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Excision
+import TauCeti.AlgebraicGeometry.CartierDivisor.Excision
 public import TauCeti.AlgebraicGeometry.SpecialFiber.Components
 import Mathlib.LinearAlgebra.Finsupp.Defs
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Factorial
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.Class
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Vertical Cartier homomorphism on special-fibre components

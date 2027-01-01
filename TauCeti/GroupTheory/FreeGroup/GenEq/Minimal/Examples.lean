@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.GenEq.Minimal.Basic
+import TauCeti.GroupTheory.FreeGroup.GenEq.Minimal.Basic
 import TauCeti.Algebra.Group.Subgroup.ZPowers
 import TauCeti.GroupTheory.FreeGroup.Nielsen.Basic
 import TauCeti.GroupTheory.GroupAlgGeom.FreeDiscrimination
 import TauCeti.GroupTheory.GroupAlgGeom.Separated
+public import TauCeti.GroupTheory.FreeGroup.GenEq.Basic
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples of minimal solutions of a generalised equation

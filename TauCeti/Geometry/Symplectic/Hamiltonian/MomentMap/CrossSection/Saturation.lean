@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.LocalToGlobal.Operations
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Subgroup
+import TauCeti.Analysis.Convex.LocalToGlobal.Operations
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Subgroup
 
 import TauCeti.Geometry.Manifold.RegularValue.Factorization
 import TauCeti.Geometry.Manifold.Submersion.ConvexChart
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Wall
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+public import TauCeti.Analysis.Convex.LocalToGlobal
+public import TauCeti.RepresentationTheory.InvariantForm
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Invariant maps near the symplectic cross-section at a point of `𝔤`

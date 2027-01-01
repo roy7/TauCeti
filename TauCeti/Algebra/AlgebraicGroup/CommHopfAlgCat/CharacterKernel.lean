@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Basic
-public import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
-public import TauCeti.Algebra.Bialgebra.GroupLike.Map
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.Algebra.Bialgebra.GroupLike.Map
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.GroupLike
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike
+public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
 
 /-!
 # The common kernel of algebraic characters

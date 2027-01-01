@@ -6,9 +6,11 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Homogeneous.Scheme.Basic
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Orbit
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Orbit
 import TauCeti.CategoryTheory.Monoidal.Grp.KernelPair
 import TauCeti.CategoryTheory.Monoidal.Grp.Translation.EquivalenceRelation
+public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Basic
 
 /-!
 # The kernel pair of a represented homogeneous quotient

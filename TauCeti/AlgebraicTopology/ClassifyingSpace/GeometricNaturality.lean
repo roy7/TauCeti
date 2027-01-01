@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.EquivariantChains
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Naturality
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Naturality
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.CWComplex.Naturality
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.ChangeOfGroups
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.ChangeOfGroups
+public import TauCeti.AlgebraicTopology.SimplicialComplex.InducedChainMap
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 
 /-!
 # Geometric naturality of the Milnor join resolution

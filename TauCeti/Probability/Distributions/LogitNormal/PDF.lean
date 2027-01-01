@@ -10,6 +10,7 @@ public import Mathlib.Probability.HasLaw
 public import Mathlib.MeasureTheory.Measure.Support
 import TauCeti.MeasureTheory.Measure.Dirac
 import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.SpecialFunctions.Sigmoid
 
 /-!
 # Density and support of logit-normal laws

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Expansive
-public import TauCeti.Dynamics.SymbolicDynamics.Expansive
+import TauCeti.Dynamics.Ergodic.MeasureEntropy.Expansive
+import TauCeti.Dynamics.SymbolicDynamics.Expansive
+public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Small generators for expansive maps: the one-sided binary shift

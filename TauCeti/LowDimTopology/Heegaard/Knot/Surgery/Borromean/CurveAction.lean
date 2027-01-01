@@ -9,6 +9,8 @@ public import Mathlib.Algebra.CharP.Defs
 public import TauCeti.LowDimTopology.Heegaard.Knot.Surgery.Borromean.Basic
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.CharP.Two
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The action of the curves of the surface on the surgery cone of the Borromean knots

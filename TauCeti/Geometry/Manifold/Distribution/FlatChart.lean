@@ -5,15 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.Diffeomorph
+import TauCeti.Geometry.Manifold.Distribution.Diffeomorph
 public import TauCeti.Geometry.Manifold.Distribution.Horizontal
-public import TauCeti.Geometry.Manifold.Distribution.Transverse
-public import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.Distribution.Transverse
+import TauCeti.Geometry.Manifold.IsManifold.Interior.Chart
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Projection.ProdEquiv
+public import TauCeti.Geometry.Manifold.Distribution
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
 
 /-!
 # Flat charts of an involutive distribution

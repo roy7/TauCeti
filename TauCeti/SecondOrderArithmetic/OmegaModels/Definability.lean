@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Computability.Hierarchy.Basic
 public import TauCeti.Computability.Jump.Basic
-public import TauCeti.Computability.SingleOracle.Code
+import TauCeti.Computability.SingleOracle.Code
 public import TauCeti.SecondOrderArithmetic.Subsystems.Basic
 import Mathlib.Data.Fin.Tuple.Reflection
 import Mathlib.Logic.Equiv.Fin.Basic

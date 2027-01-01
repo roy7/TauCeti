@@ -7,12 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
 public import Mathlib.RepresentationTheory.Rep.Iso
-public import TauCeti.AlgebraicTopology.Cellular.Equivariant
-public import TauCeti.AlgebraicTopology.Cellular.LocalDegree
-public import TauCeti.RepresentationTheory.FreeOfBasis
+import TauCeti.AlgebraicTopology.Cellular.Equivariant
+import TauCeti.AlgebraicTopology.Cellular.LocalDegree
+import TauCeti.RepresentationTheory.FreeOfBasis
 public import TauCeti.Topology.CWComplex.Classical.OrbitSpace
 import TauCeti.AlgebraicTopology.Cellular.Permutation
 import TauCeti.GroupTheory.GroupAction.Free
+public import TauCeti.AlgebraicTopology.Cellular.Incidence
+public import TauCeti.AlgebraicTopology.Cellular.Augmentation
 
 /-!
 # Cellular chains of free cellular actions

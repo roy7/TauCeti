@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Function.DeLaValleePoussin
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
 import TauCeti.MeasureTheory.Integral.OneAddOfRealMul.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Boundary values of the solution of Silverstein's equation

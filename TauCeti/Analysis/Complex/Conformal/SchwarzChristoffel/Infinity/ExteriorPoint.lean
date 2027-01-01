@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Quadratic
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Image
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Power
 import TauCeti.Analysis.Normed.Field.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Sector
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Logarithmic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Exterior points of Schwarz--Christoffel images

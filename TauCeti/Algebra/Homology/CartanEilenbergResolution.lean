@@ -10,7 +10,8 @@ public import Mathlib.Algebra.Homology.HomologySequence
 public import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import TauCeti.CategoryTheory.Abelian.Projective.Resolution
-public import TauCeti.Algebra.Homology.HomotopyCofiber
+import TauCeti.Algebra.Homology.HomotopyCofiber
+public import Mathlib.Algebra.Homology.HomotopyCofiber
 
 /-!
 # Cartan–Eilenberg resolutions of chain complexes

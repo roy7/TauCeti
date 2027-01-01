@@ -13,9 +13,14 @@ import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.RepartitionCohomology
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.RepartitionCohomology
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Finiteness of the first cohomology of a proper curve

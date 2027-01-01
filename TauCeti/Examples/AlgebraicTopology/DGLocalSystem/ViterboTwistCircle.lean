@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.DGLocalSystem.ViterboTwist.StiefelWhitney
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.Geometry.Manifold.DeRham.Circle
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.Geometry.Manifold.DeRham.Circle
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # Check: the Viterbo twist of the circle is trivial

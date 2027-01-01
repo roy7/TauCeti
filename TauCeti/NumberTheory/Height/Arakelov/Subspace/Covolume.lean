@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.NumberField.Discriminant.Basic
-public import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Covolume
 public import TauCeti.NumberTheory.Height.Arakelov.Subspace.Basic
 public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.SubspaceLattice
 
@@ -17,6 +17,9 @@ import TauCeti.LinearAlgebra.Pi
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.PoissonSummation.Basic
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.FinitePlace.Ideal
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Algebra.Lie.OfAssociative
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # The covolume of the lattice of integral points of a number-field subspace

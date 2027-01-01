@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Estimate
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Estimate
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Parametrix
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LocalizedChangeOfVariables
 import TauCeti.Analysis.Sobolev.BesselPotential.LocalizedChangeOfVariables
+import TauCeti.Analysis.Pseudodifferential.Besov
+import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior elliptic estimates between vector bundles

@@ -18,6 +18,13 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.CrossSection.Subgroup
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.MinimalDegeneracy.Nonabelian
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Nonabelian
 import TauCeti.LinearAlgebra.Dual.PosDef
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Kirwan.CrossSection
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Minimal degeneracy of the norm square of a nonabelian moment map

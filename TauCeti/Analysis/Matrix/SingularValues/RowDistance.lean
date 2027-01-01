@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.NegativeSecondMoment
-public import TauCeti.Analysis.Matrix.SingularValues.Interlacing
+import TauCeti.Analysis.Matrix.NegativeSecondMoment
+import TauCeti.Analysis.Matrix.SingularValues.Interlacing
 
 import Mathlib.Order.Interval.Finset.Fin
 import TauCeti.Analysis.Matrix.EuclideanLin
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Lower bounds for singular values from row distances

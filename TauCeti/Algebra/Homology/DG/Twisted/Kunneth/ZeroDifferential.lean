@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Products
 public import TauCeti.Algebra.Homology.DG.Module.Right.LaurentPolynomial
 public import TauCeti.Algebra.Homology.DG.Twisted.Kunneth
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Cochain
-public import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Cochain
+import TauCeti.CategoryTheory.GradedObject.Monoidal
 
 /-!
 # Twisted complexes with coefficients of zero differential

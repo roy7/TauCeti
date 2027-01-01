@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Immersion
 public import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Riemannian metrics induced by immersions into inner product spaces

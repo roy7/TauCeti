@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Iterate.Basic
+import TauCeti.Geometry.Manifold.Algebra.LieGroup
 
 /-!
 # Forms under the integer-iterate map of mapping tori

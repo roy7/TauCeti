@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
-public import TauCeti.Algebra.Homology.Embedding.HomEquiv
+import TauCeti.Algebra.Homology.Embedding.HomEquiv
 public import Mathlib.Algebra.Homology.QuasiIso
 public import TauCeti.Algebra.Homology.Embedding.Add
 public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Cap.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Capping with a cocycle as a chain map

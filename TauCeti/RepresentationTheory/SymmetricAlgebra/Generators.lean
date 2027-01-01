@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AlgebraicIndependent.Defs
-public import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
+import TauCeti.RepresentationTheory.SymmetricAlgebra.KrullDimension
 import TauCeti.LinearAlgebra.SymmetricAlgebra.KrullDimension
 import TauCeti.RingTheory.GradedAlgebra.Nakayama
 import TauCeti.RingTheory.GradedAlgebra.Subalgebra
 import TauCeti.RingTheory.KrullDimension.FiniteType
+public import TauCeti.RepresentationTheory.SymmetricAlgebra.Basic
+public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-!
 # Generators of polynomial invariants from the vertex

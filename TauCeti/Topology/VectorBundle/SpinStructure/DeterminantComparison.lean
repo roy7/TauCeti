@@ -10,6 +10,7 @@ public import TauCeti.Topology.VectorBundle.SpinStructure.OfSpin
 public import TauCeti.Topology.VectorBundle.SpinStructure.Reflection.Basic
 import TauCeti.Topology.VectorBundle.Associated.Extension
 import TauCeti.Topology.VectorBundle.Orientation.Complex.FiberwiseEquiv
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
 
 /-!
 # Determinant lines under Spin structures and orientation reversal

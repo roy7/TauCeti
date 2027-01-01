@@ -10,12 +10,15 @@ public import Mathlib.Geometry.Manifold.VectorBundle.MDifferentiable
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
-public import TauCeti.LinearAlgebra.Projectivization.OnePoint
+import TauCeti.LinearAlgebra.Projectivization.OnePoint
 public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
 
 import Mathlib.Analysis.Analytic.Polynomial
 import TauCeti.Analysis.Calculus.ContDiffZPow
 import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
+public import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The line bundles `𝒪(k)` on projective space

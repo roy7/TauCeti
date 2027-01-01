@@ -5,14 +5,20 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Exp.IntervalCutoff
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
-public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.ParallelTrace
-public import TauCeti.Geometry.Manifold.Riemannian.PathELength
+import TauCeti.Analysis.SpecialFunctions.Exp.IntervalCutoff
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ParallelFrame
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.ParallelTrace
+import TauCeti.Geometry.Manifold.Riemannian.PathELength
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Ricci integrals on minimizing geodesics

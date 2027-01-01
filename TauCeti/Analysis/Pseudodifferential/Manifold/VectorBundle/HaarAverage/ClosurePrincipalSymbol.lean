@@ -10,7 +10,7 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.
 public import TauCeti.Geometry.Manifold.VectorBundle.IsometricAction
 public import TauCeti.RepresentationTheory.Compact.Haar
 public import TauCeti.RepresentationTheory.Continuous.ContinuousVectors
-public import TauCeti.RepresentationTheory.Continuous.LinHom
+import TauCeti.RepresentationTheory.Continuous.LinHom
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Averaging
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.NormContinuity
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Equivariant
@@ -19,6 +19,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.IsometricAction
 import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.RepresentationTheory.Continuous.Average
+import TauCeti.RepresentationTheory.Continuous.Basic
 
 /-!
 # Group averages in the norm closure of the operators of order `m`

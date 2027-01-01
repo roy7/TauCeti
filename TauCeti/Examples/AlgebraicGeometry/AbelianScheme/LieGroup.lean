@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.AbelianScheme.LieGroup
+public import Mathlib.Basic.Complex.Basic
 
 /-!
 # Tests for the complex Lie group of a complex abelian scheme

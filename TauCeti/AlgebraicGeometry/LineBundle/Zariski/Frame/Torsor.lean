@@ -7,7 +7,9 @@ module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor
 public import TauCeti.AlgebraicGeometry.Sites.Big.Zariski.Comparison
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Restrict
+public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Restrict
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frame torsors on the small Zariski site

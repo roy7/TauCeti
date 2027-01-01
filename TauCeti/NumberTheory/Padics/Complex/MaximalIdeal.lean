@@ -8,6 +8,7 @@ module
 public import Mathlib.NumberTheory.Padics.Complex
 
 import TauCeti.NumberTheory.Padics.Complex.Basic
+import TauCeti.Topology.Algebra.Valued.Integer
 
 /-!
 # The maximal ideal of the integers of `ℂ_p`

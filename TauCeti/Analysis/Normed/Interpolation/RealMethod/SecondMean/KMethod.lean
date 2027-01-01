@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Integral.Hardy
 import TauCeti.MeasureTheory.Integral.Prod.Basic
 import TauCeti.MeasureTheory.Integral.Lebesgue.Cumulative
 import TauCeti.MeasureTheory.Measure.Haar.MultHaar.PrefixIntegral
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # From mean representations to the K-method

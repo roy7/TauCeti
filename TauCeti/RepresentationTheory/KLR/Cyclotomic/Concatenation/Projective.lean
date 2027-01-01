@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Projective
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Concatenation
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Resolution.Projective
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Symmetries.Concatenation
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Concatenation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Left projectivity of cyclotomic quiver Hecke algebras over smaller ones

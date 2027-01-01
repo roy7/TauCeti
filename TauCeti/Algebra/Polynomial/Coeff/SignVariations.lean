@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.RuleOfSigns
-public import TauCeti.Algebra.Polynomial.Coeff.List
+import TauCeti.Algebra.Polynomial.Coeff.List
 public import TauCeti.Data.List.SignVariations.Basic
 
 /-!

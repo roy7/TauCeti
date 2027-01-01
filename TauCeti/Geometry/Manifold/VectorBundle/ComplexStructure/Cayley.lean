@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
 public import TauCeti.Topology.VectorBundle.Complex.Cayley
 import TauCeti.Geometry.Symplectic.Cayley.Bundle.Smooth
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity of Cayley paths of complex structures on symplectic vector bundles

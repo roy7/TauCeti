@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Hessian
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Geometry.Symplectic.Coadjoint.Orbit
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Hessian
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Critical
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Orbit
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Critical points and Hessians of heights on a coadjoint orbit

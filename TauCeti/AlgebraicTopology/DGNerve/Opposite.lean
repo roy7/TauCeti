@@ -8,9 +8,12 @@ module
 public import TauCeti.AlgebraicTopology.DGNerve.Functor
 public import TauCeti.AlgebraicTopology.SimplicialSet.Op
 public import TauCeti.CategoryTheory.DG.Opposite.Cycles
-public import TauCeti.CategoryTheory.DG.Opposite.Functor
+import TauCeti.CategoryTheory.DG.Opposite.Functor
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.Data.Finset.Basic
+public import TauCeti.CategoryTheory.Enriched.OppositeFunctor
+public import TauCeti.CategoryTheory.DG.Opposite.Basic
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 
 /-!
 # Opposites of differential graded nerves

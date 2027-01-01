@@ -12,6 +12,8 @@ import TauCeti.Geometry.Manifold.Density.OpenSubset
 import TauCeti.Geometry.Manifold.Metrizable
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ExtendByZero
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Density transposes of restricted differential operators

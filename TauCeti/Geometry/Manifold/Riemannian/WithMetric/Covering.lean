@@ -6,7 +6,8 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
-public import TauCeti.Topology.Covering.Quotient
+import TauCeti.Topology.Covering.Quotient
+public import Mathlib.Topology.Covering.Quotient
 
 /-!
 # Covering maps on metric copies

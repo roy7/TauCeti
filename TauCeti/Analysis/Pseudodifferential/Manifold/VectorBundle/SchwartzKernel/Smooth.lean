@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Atlas
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Atlas
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SchwartzKernel
 import TauCeti.Analysis.Normed.Operator.ComplexLinearPart
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.Sup
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.Localization
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SchwartzKernel.SmoothKernel
 import TauCeti.MeasureTheory.Integral.StrongDual
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.SmoothKernel
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators between bundles through their Schwartz kernels

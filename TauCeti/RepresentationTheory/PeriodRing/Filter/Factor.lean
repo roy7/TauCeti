@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.PeriodRing.Filter.Basic
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Factoring period-admissible representations through a quotient homomorphism

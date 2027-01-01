@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GeometricSieve.LargePrimes
-public import TauCeti.NumberTheory.GeometricSieve.SmallPrimes
+import TauCeti.NumberTheory.GeometricSieve.LargePrimes
+import TauCeti.NumberTheory.GeometricSieve.SmallPrimes
 public import TauCeti.RingTheory.MvPolynomial.StronglyDvd
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial
@@ -17,6 +17,13 @@ import TauCeti.NumberTheory.GeometricSieve.LatticePoints
 import TauCeti.RingTheory.Jacobson.DimensionLEOne
 import TauCeti.RingTheory.KrullDimension.GenericFiber
 import TauCeti.RingTheory.KrullDimension.Quotient
+import TauCeti.NumberTheory.GeometricSieve.PointsModPrime
+import Mathlib.NumberTheory.Chebyshev
+import TauCeti.NumberTheory.GeometryOfNumbers.ResidueClassCount
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.RingTheory.KrullDimension.Basic
 
 /-!
 # The quantitative Ekedahl sieve

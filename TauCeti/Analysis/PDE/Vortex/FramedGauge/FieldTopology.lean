@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Limit
-public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
+import TauCeti.Analysis.PDE.Vortex.Divisor.Basic
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Limit
+import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
 public import TauCeti.Analysis.Sobolev.BesselPotential.ZeroAtInfty
 import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
+public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Sobolev
+public import TauCeti.Analysis.Complex.ZeroMultiplicity
+public import TauCeti.Topology.Sym.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Sobolev topology on framed plane vortex fields and the closed gauge orbit relation

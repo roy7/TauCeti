@@ -11,6 +11,7 @@ public import Mathlib.Analysis.Normed.Lp.PiLp
 import Mathlib.Analysis.Normed.Lp.LpEquiv
 import TauCeti.Analysis.Normed.Lp.MapCLM
 import TauCeti.Analysis.Normed.Operator.Norming
+import TauCeti.Analysis.Normed.Lp.Basic
 
 /-!
 # Duality for dependent ℓᵖ sums

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.HeisenbergModel.Fock.DualPair.Basic
 public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 import Mathlib.Analysis.Matrix.Order
 import TauCeti.Analysis.HeisenbergModel.Fock.HarmonicCoefficient
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 
 /-!
 # Positivity of the unitary pair actions at positive definite elements

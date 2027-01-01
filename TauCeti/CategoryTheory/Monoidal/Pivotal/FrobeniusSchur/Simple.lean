@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Preadditive.Schur
 public import TauCeti.CategoryTheory.Monoidal.Pivotal.FrobeniusSchur.Basic
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Tensor.Pow
+import TauCeti.CategoryTheory.Monoidal.Rigid.Tensor.Pow
 
 /-!
 # Second Frobenius–Schur indicators of simple objects

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.SelfDualHaar
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.StandardFiniteAdeleHaar
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
+import TauCeti.NumberTheory.NumberField.Global.Adeles.StandardFiniteAdeleHaar
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MulVolume
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ReadsAt
 

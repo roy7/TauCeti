@@ -6,13 +6,16 @@ Authors: Tau Ceti contributors
 module
 
 public import Mathlib.Condensed.Light.AB
-public import TauCeti.CategoryTheory.Localization.Bousfield
-public import TauCeti.Condensed.Light.Colimits
+import TauCeti.CategoryTheory.Localization.Bousfield
+import TauCeti.Condensed.Light.Colimits
 public import TauCeti.Condensed.Light.Solid.Abelian
 
 import Mathlib.CategoryTheory.Presentable.OrthogonalReflection
 import Mathlib.CategoryTheory.Presentable.Retracts
 import TauCeti.CategoryTheory.ObjectProperty.ColimitsOfShape
+public import Mathlib.CategoryTheory.Presentable.Finite
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.CategoryTheory.Sites.Limits
 
 /-!
 # Light solidification

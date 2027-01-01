@@ -10,6 +10,24 @@ import Mathlib.GroupTheory.GroupAction.MultipleTransitivity
 import TauCeti.LinearAlgebra.Matrix.KroneckerPower.OrthogonalCommutant
 import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.PlaneRotation
 import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.Faithful
+public import TauCeti.RepresentationTheory.ClassicalGroups.BrauerGenerators.Orthogonal.Action
+import TauCeti.LinearAlgebra.PiTensorProduct.Basis.Expansion
+import TauCeti.Algebra.BrauerAlgebra.Generation
+import TauCeti.Combinatorics.Brauer.Generation
+import TauCeti.Combinatorics.Brauer.Generator
+import TauCeti.Combinatorics.Enumerative.PerfectMatching.Bipartite
+import TauCeti.RingTheory.Semisimple.Trace.Form
+import TauCeti.RepresentationTheory.Tensor.Pi.Basic
+import TauCeti.Algebra.Star.SelfAdjoint
+import TauCeti.Algebra.Group.Action.End
+import TauCeti.LinearAlgebra.PiTensorProduct.TwoStrand
+import TauCeti.LinearAlgebra.TensorPower.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import TauCeti.LinearAlgebra.PiTensorProduct.Fin
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.LinearAlgebra.Matrix.Trace.IsIntegral
+import TauCeti.Data.Int.Cast.Basic
 
 /-!
 # Brauer duality for the orthogonal group on two strands

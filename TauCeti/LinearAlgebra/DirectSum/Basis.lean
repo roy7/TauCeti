@@ -7,8 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.Basis.VectorSpace
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Submodule
-public import TauCeti.Algebra.DirectSum.Component
-public import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.Algebra.DirectSum.Component
+import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Logic.Equiv.Basic
 
 /-!

@@ -5,17 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
-public import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
-public import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
+import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartComponent
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.MicrolocalRegularity
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
-public import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.VectorBundle.Section.SmulLeft
+import TauCeti.Topology.VectorBundle.ZeroSection
 import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
 import TauCeti.Topology.VectorBundle.Trivialization
+public import TauCeti.Analysis.Distribution.SingularSupport
+public import TauCeti.Analysis.Distribution.WaveFrontSet.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The wave front set of a functional on bundle tests

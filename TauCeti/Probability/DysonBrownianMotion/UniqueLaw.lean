@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BrownianMotion.Vector.Basic
-public import TauCeti.Probability.DysonBrownianMotion.Adapted
+import TauCeti.Probability.DysonBrownianMotion.Adapted
 import TauCeti.MeasureTheory.Measure.Comap
 import TauCeti.Probability.Process.PathLaw.Continuous
+public import TauCeti.Probability.DysonBrownianMotion.Basic
+import TauCeti.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 /-!
 # Uniqueness in law for the Dyson system

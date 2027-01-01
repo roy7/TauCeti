@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 import TauCeti.Geometry.Manifold.DifferentialOperator.Transpose.Riemannian
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 
 /-!
 # Formally self-adjoint operators of Laplace type on smooth functions

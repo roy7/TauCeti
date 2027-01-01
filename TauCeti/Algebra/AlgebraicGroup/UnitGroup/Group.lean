@@ -7,11 +7,15 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Functor
 public import TauCeti.Algebra.AlgebraicGroup.UnitGroup.Points
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 import Mathlib.Algebra.DualNumber
 import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.CategoryTheory.Yoneda
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The affine group of units of a finite free algebra

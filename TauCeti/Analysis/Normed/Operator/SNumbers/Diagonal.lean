@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
+import TauCeti.Analysis.Normed.Operator.SNumbers.Approximation
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Diagonal
+public import TauCeti.Analysis.Normed.Operator.SNumbers.Basic
+public import TauCeti.Analysis.Normed.Lp.Diagonal.Basic
 
 /-!
 # s-numbers of diagonal operators

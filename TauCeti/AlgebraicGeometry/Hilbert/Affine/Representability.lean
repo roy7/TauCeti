@@ -5,8 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Hilbert.ClosedImmersion
-public import TauCeti.AlgebraicGeometry.Hilbert.AffineSpace.Representability
+import TauCeti.AlgebraicGeometry.Hilbert.ClosedImmersion
+import TauCeti.AlgebraicGeometry.Hilbert.AffineSpace.Representability
+public import TauCeti.AlgebraicGeometry.Hilbert.Basic
+import Mathlib.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Hilbert functors of affine schemes

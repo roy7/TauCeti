@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Cancellation
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Cancellation.Nonvanishing
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Zeta
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Intrinsic nonvanishing packages for unitary ideal weights

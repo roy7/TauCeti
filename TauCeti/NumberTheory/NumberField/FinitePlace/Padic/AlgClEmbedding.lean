@@ -9,8 +9,9 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.FieldTheory.Normal.Closure
 public import Mathlib.NumberTheory.RamificationInertia.Galois
 public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
-public import TauCeti.NumberTheory.NumberField.PrimeIdeal
+import TauCeti.NumberTheory.NumberField.PrimeIdeal
 public import TauCeti.NumberTheory.Padics.Complex.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Embeddings of a number field into `PadicAlgCl p` inducing a given prime

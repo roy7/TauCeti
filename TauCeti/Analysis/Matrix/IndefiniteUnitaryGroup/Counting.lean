@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.BlockBounds
 import TauCeti.Analysis.Normed.Module.CoveringNumber
+import TauCeti.Algebra.Lie.Orthogonal.Basic
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # Counting entry-separated subgroups of products of indefinite unitary groups

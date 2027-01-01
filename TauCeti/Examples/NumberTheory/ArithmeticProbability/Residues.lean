@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticProbability.Residues
+import TauCeti.NumberTheory.ArithmeticProbability.Residues
 
 /-!
 # Examples of residue laws

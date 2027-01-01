@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Kernel
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Kernel
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
 
 /-!
 # The determinant line of a cylinder operator glued into an end of a pair-of-pants operator

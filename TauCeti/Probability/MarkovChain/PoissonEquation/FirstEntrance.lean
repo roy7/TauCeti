@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Probability.MarkovChain.EntranceSum
 import Mathlib.MeasureTheory.Integral.Average
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The first-entrance solution of the Poisson equation

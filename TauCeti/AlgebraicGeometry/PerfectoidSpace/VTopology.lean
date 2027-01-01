@@ -15,6 +15,10 @@ import TauCeti.AlgebraicGeometry.AdicSpace.Spa.TensorProduct.Points
 import TauCeti.RingTheory.Huber.Perfect
 import TauCeti.RingTheory.Huber.TensorProduct.Perfect
 import TauCeti.RingTheory.Perfect.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.MorphismSpectral
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Images of affinoid tests in a sub-v-sheaf

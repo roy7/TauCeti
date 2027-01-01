@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.BalancedTor.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Tor.Linear
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # `R`-linear comparison of `Tor` over a ring with `Tor` over a linear category

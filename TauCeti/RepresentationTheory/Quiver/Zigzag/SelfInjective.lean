@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.SelfInjective
+import TauCeti.Algebra.Module.Injective.SelfInjective
 public import TauCeti.Algebra.DualNumber.Trace
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Componentwise.Trace
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Dimension
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Dimension
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The zigzag algebra is self-injective

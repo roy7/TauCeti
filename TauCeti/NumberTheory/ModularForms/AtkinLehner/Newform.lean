@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.NewSpace
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.NewSpace
 public import TauCeti.NumberTheory.ModularForms.Newforms.Newform
 import TauCeti.Data.ZMod.Units
 import TauCeti.NumberTheory.ModularForms.Newforms.OrthogonalBasis
 import TauCeti.NumberTheory.ModularForms.AtkinLehner.Hecke
 import TauCeti.NumberTheory.ModularForms.Newforms.Coefficient
+import TauCeti.NumberTheory.ModularForms.Newforms.EigenvectorVanishing
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
+public import TauCeti.NumberTheory.ModularForms.AtkinLehner.Gamma1
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.QExpansion.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Atkin–Lehner transport of newforms

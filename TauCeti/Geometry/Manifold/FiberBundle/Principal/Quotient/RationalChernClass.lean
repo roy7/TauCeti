@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicTopology.Cohomology.Kronecker.Integral
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient
 public import TauCeti.Topology.VectorBundle.Associated.Circle.OrbitSpace.Rational
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Rational first Chern classes of orbifold quotients and free models

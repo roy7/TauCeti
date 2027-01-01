@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Sections
-public import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.Recognition
+import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Sections
+import TauCeti.AlgebraicGeometry.Gluing.AffinePushout.Recognition
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Conductor.Subscheme
+public import TauCeti.AlgebraicGeometry.Limits.GeometricPushout
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Reconstruction from the conductor square

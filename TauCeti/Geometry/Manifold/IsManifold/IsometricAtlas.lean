@@ -6,8 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.Geometry.Manifold.IsManifold.Basic
-public import TauCeti.Analysis.Normed.Affine.Isometry.Smooth
+import TauCeti.Analysis.Normed.Affine.Isometry.Smooth
 public import TauCeti.Geometry.Manifold.ChartedSpace
+public import Mathlib.Analysis.Convex.StrictConvexSpace
 
 /-!
 # Analytic atlases with isometric inverse charts

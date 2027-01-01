@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Associativity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Transversality.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Transversality.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Transversality.Conformal.Manifold.W1p
+public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian variations make the operators of the associativity family in a manifold onto

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
+import TauCeti.Analysis.Fourier.RieszTransform.Hilbert.Basic
 public import Mathlib.Algebra.Star.StarProjection
-public import TauCeti.Analysis.Calculus.IteratedFDeriv.Indicator
+import TauCeti.Analysis.Calculus.IteratedFDeriv.Indicator
 import TauCeti.Analysis.Fourier.LpSpace
 import TauCeti.MeasureTheory.Function.Lp.Norm
+public import TauCeti.Analysis.Fourier.RieszTransform.Basic
+import TauCeti.Analysis.Fourier.MihlinHormander
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The Riesz projection on the real line

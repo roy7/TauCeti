@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Combinatorics.Enumerative.Partition.Basic
 public import Mathlib.Data.Set.Card
-public import TauCeti.Order.Partition.Finpartition
-public import TauCeti.Order.Partition.Setoid
+import TauCeti.Order.Partition.Finpartition
+import TauCeti.Order.Partition.Setoid
 public import TauCeti.Order.Setoid.Partition.Sizes
 import Mathlib.Data.Fintype.CardEmbedding
 import TauCeti.Combinatorics.Enumerative.Bell.Setoid

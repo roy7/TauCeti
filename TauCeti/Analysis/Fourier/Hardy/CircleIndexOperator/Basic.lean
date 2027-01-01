@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Hardy.Index
+import TauCeti.Analysis.Fourier.Hardy.Index
+public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.Fredholm.ClosedRange
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # The Atiyah–Singer circle Fourier operator

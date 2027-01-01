@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Perfect.Dimension.Basic
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.LatticeStratification
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The dimension of affine Deligne–Lusztig varieties for `GL_n`

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The theta kernel of a pair of unitary groups, and kernels modulo an ideal

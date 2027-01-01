@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.Sites.Etale.Galois.Descent
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.CategoryTheory.Sites.Whiskering
 import TauCeti.RingTheory.Etale.Torsor.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Points of the relative Picard sheaf as Galois-invariant line-bundle classes

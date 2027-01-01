@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Operator.SNumbers.Gelfand
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
 public import TauCeti.Analysis.Normed.Module.Dual.Embedding
-public import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
+import TauCeti.Analysis.Normed.Module.HahnBanach.Basic
 
 /-!
 # Pietsch's embedding identity

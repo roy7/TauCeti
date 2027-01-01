@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Ultra
-public import TauCeti.Analysis.Normed.Ring.Completion
-public import TauCeti.RingTheory.Huber.Completion.Basic
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Valuation.ExtendToLocalization
+import TauCeti.Analysis.Normed.Group.Ultra
+import TauCeti.Analysis.Normed.Ring.Completion
+import TauCeti.RingTheory.Huber.Completion.Basic
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Valuation.ExtendToLocalization
 public import TauCeti.RingTheory.WittVector.GaussValuation
-public import TauCeti.Topology.MetricSpace.Ultra.Completion
+import TauCeti.Topology.MetricSpace.Ultra.Completion
 import TauCeti.Analysis.Normed.Ring.Approximation
 import TauCeti.RingTheory.Valuation.Sum
+import TauCeti.RingTheory.Valuation.Integers
+public import TauCeti.RingTheory.Huber.Basic
+public import TauCeti.Analysis.Normed.Ring.Ultra
+public import TauCeti.Topology.Algebra.UniformRing
+public import Mathlib.Analysis.Normed.Module.Completion
 
 /-!
 # The radius rings `A^r`, their degree, and Euclidean division

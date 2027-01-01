@@ -12,6 +12,7 @@ public import TauCeti.Analysis.InnerProductSpace.HodgeStar.AlternatingForm
 import TauCeti.Analysis.Calculus.DifferentialForm.Const
 import TauCeti.Analysis.Calculus.DifferentialForm.Integral
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The codifferential of differential forms on an oriented inner product space

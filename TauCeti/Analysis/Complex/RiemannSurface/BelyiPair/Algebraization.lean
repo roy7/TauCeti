@@ -12,6 +12,8 @@ public import TauCeti.FieldTheory.FunctionField.Belyi.Bundled
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.AlgHom
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
+import Mathlib.Topology.Sheaves.Init
 
 /-!
 # The algebraic function field of an analytic Belyi pair

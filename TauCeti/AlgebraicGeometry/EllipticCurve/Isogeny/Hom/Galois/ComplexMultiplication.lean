@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.Invariant.Defs
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Galois.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.RationalEndomorphism
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.RationalEndomorphism
 -- Proof-only: the dual of an endomorphism is its trace minus itself.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
 -- Proof-only: a subgroup is of index two when products of outside elements lie in it.
@@ -16,6 +16,12 @@ import TauCeti.GroupTheory.Index.Two
 import TauCeti.GroupTheory.Index.CommutePow
 -- Proof-only: a formally real field has characteristic zero.
 import Mathlib.Algebra.Ring.Semireal.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FormalSeries.Differential
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Add
+public import Mathlib.Algebra.Ring.IsFormallyReal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Galois action on the geometric endomorphisms in characteristic zero

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Singular.Lipschitz.Volume.Basic
 import TauCeti.Data.Finsupp.MapDomain
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Mass of Lipschitz singular chains

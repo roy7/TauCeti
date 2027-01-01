@@ -5,15 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
+import TauCeti.Algebra.AlgebraicGroup.CharacterValue
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.HomConjugation
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SemisimplePoint.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.Coroot
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Derived
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.FiniteQuotient
-import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Weyl
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Weyl
 
 /-!
 # Arthur homomorphisms with values in an affine group

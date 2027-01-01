@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.MapChart.Exponential
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MapChart.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Cauchy–Riemann section in the exponential chart

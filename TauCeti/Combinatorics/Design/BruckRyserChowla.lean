@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
-public import TauCeti.Combinatorics.Design.ProjectivePlane
+import TauCeti.Combinatorics.Design.ProjectivePlane
 
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
@@ -15,6 +15,9 @@ import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
 import TauCeti.LinearAlgebra.QuadraticForm.Witt.Round
 import TauCeti.NumberTheory.LegendreEquation
 import TauCeti.NumberTheory.SumTwoSquares
+public import Mathlib.Combinatorics.Configuration
+public import TauCeti.Combinatorics.Design.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Bruck–Ryser–Chowla theorem for odd `v` and the Bruck–Ryser theorem

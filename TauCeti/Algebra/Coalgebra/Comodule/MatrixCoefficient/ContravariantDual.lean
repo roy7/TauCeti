@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.ContravariantDual
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Intertwiner
 
 /-!
 # Bases identifying a comodule with its contravariant dual

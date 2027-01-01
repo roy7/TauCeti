@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
 import TauCeti.NumberTheory.Padics.Exp.Disc
 import TauCeti.RingTheory.PowerSeries.Convergence
 import TauCeti.RingTheory.PowerSeries.Log.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Normalization of the Iwasawa logarithm

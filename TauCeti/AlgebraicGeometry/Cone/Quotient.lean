@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
-public import TauCeti.AlgebraicGeometry.Cone.Action
-public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Grading
+import TauCeti.AlgebraicGeometry.Cone.Action
+import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Grading
 public import TauCeti.AlgebraicGeometry.Stack.ActionQuotient
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.MonoidAction
+public import TauCeti.AlgebraicGeometry.RelativeSpec.SymmetricAlgebra.Module
 
 /-!
 # The quotient stack of a cone by a vector bundle

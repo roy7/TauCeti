@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.ExplicitFunctoriality
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Unramified local conditions and coefficient injections

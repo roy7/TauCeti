@@ -11,6 +11,38 @@ public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Character
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent.Split
 public import TauCeti.RepresentationTheory.Irreducible
 public import TauCeti.RepresentationTheory.LinearCharacter.BaseChange
+public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import TauCeti.RepresentationTheory.CharacterTable.IdempotentDecomposition
+import TauCeti.RingTheory.Semisimple.CentralCharacter
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Integral
+import TauCeti.RepresentationTheory.CharacterTable.ClassSum.Representation
+import TauCeti.RepresentationTheory.CharacterTable.Completeness
+import TauCeti.RepresentationTheory.CharacterTable.BlockRepresentation
+import TauCeti.RepresentationTheory.CharacterTable.Wedderburn
+import TauCeti.RepresentationTheory.CharacterTable.Independence
+import TauCeti.Algebra.Group.ConjFinite
+import TauCeti.Algebra.Group.Conj
+import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.Algebra.Matrix.Pi
+import TauCeti.Algebra.Subalgebra.Center.Basic
+import TauCeti.RingTheory.Idempotents.LinearIndependent
+import TauCeti.RepresentationTheory.Character.Basic
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.CategoryTheory.Skeletal
+import TauCeti.RepresentationTheory.Rep.Subrepresentation
+import TauCeti.RepresentationTheory.Subrepresentation.Eigenvector
+import TauCeti.RepresentationTheory.Subrepresentation.Semisimple
+import TauCeti.RepresentationTheory.Invariants
+import TauCeti.RepresentationTheory.FDRep.Basic
+import TauCeti.RingTheory.TensorProduct.Quotient
+import TauCeti.RingTheory.TensorProduct.MvPolynomial
+import TauCeti.LinearAlgebra.TensorProduct.Basis
+import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Dimension.RankNullity
+import TauCeti.LinearAlgebra.Trace.Basic
+import TauCeti.GroupTheory.OrderOfElement.Basic
+import TauCeti.Data.Nat.Factorization.MulDvd
 
 /-!
 # Examples: central idempotents of characters over a splitting field

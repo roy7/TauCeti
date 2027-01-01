@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.HilbertBasis
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Parseval and coordinates for the Hermite basis of `L²(ℝ)`

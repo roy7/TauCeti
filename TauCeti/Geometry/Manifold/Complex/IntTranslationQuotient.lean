@@ -8,7 +8,10 @@ module
 public import Mathlib.Algebra.Ring.Periodic
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Topology.Maps.Proper.Basic
-public import TauCeti.Geometry.Manifold.Quotient.Descent
+import TauCeti.Geometry.Manifold.Quotient.Descent
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The complex plane modulo integer translations

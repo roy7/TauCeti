@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.FiniteIsocrystal.StandardBlock
 public import TauCeti.Algebra.CrossedProduct.Cyclic.Generator
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Standard-block endomorphisms as a crossed product

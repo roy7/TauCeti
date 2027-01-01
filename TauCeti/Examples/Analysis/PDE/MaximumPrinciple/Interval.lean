@@ -5,14 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma
+import TauCeti.Analysis.PDE.MaximumPrinciple.HopfLemma
 public import TauCeti.Analysis.PDE.MaximumPrinciple.IntervalHopf
-public import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
-public import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
-public import TauCeti.Analysis.InnerProductSpace.PiL2
+import TauCeti.Analysis.Sobolev.W1p.Interval.Trace
+import TauCeti.Analysis.Sobolev.W1p.Interval.AbsolutelyContinuous
+import TauCeti.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Calculus.ContDiff.WithLp
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic
+import TauCeti.Analysis.PDE.MaximumPrinciple.NonDivergence.Basic
+import TauCeti.Analysis.Sobolev.W1p.Interval.Basic
+import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The maximum principle and Hopf's lemma on intervals

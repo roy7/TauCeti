@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
-public import TauCeti.GroupTheory.FiniteAbelian.WeightedCharacterSums
+import TauCeti.GroupTheory.FiniteAbelian.WeightedCharacterSums
 
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+import TauCeti.GroupTheory.FiniteAbelian.CosetLaw
 
 /-!
 # Top comparison for projected Frobenius Riesz sums

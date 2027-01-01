@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Distribution.Quotient
 import TauCeti.Geometry.Manifold.PartitionOfUnity.TangentCoordinates
 import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Maps of the quotient bundles `TM ⧸ D` along maps, and their lifts

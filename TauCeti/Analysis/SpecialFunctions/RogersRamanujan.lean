@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.QPochhammer.Bounds
-public import TauCeti.Analysis.SpecialFunctions.QPochhammer
+import TauCeti.Analysis.SpecialFunctions.QPochhammer.Bounds
+import TauCeti.Analysis.SpecialFunctions.QPochhammer
 public import Mathlib.Topology.Algebra.InfiniteSum.TsumUniformlyOn
 import TauCeti.Algebra.Ring.QPochhammer.Order
+public import TauCeti.Algebra.Ring.QPochhammer.Basic
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Normal convergence of the Rogers–Ramanujan series

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Contracting distributional sections in a cut-off frame

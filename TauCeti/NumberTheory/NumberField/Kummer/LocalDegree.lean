@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.DecompositionGroup
 public import TauCeti.NumberTheory.NumberField.Kummer.Unramified
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import Mathlib.NumberTheory.NumberField.Completion.InfinitePlace
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Kummer fields of local powers have local degree one

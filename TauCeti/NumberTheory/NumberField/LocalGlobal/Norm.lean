@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
-public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Norm
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Norm
+public import TauCeti.RingTheory.DedekindDomain.AdicCompletionExtension
+public import TauCeti.RingTheory.Ideal.PrimesOver
 
 /-!
 # Products of normalized absolute values over finite completions

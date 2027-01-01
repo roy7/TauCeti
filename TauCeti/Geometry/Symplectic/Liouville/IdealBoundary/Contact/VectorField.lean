@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.VectorField
+import TauCeti.Geometry.Contact.VectorField
 public import TauCeti.Geometry.Manifold.VectorField.ProjectsAtInfinity
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
+import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold
 public import TauCeti.Geometry.Symplectic.Liouville.Homogeneous.Profile
 public import TauCeti.Geometry.Symplectic.Liouville.IdealBoundary.Contact.Basic
 import TauCeti.Geometry.Contact.Symplectization.Hamiltonian
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Manifold.Distribution.Preserving
+public import TauCeti.Geometry.Contact.Hamiltonian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Functions linear at infinity and contact vector fields

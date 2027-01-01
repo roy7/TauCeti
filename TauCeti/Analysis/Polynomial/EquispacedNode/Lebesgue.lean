@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Polynomial.EquispacedNode
 public import TauCeti.Analysis.Polynomial.LebesgueConstant
 import Mathlib.Algebra.BigOperators.Field
 import TauCeti.Data.Nat.Factorial.BigOperators
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Lagrange basis of equally spaced points

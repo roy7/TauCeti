@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Cartier.Pencil.ComponentDegree
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Cartier.Pencil.ComponentDegree
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Subtraction
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Product.Reduced
+import TauCeti.AlgebraicGeometry.IdealSheaf.Product.Reduced
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Coordinate.Point
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Invertible
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Product
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Pencils cut out by sums of integral effective Cartier divisors

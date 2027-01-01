@@ -13,6 +13,7 @@ import TauCeti.Analysis.Calculus.FDeriv.Norm
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Manifold.VectorField.Regularity
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The hyperboloid has constant curvature `-1`

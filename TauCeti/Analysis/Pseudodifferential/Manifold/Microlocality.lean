@@ -11,6 +11,9 @@ import TauCeti.Analysis.Distribution.WaveFrontSet.Localization
 import TauCeti.Analysis.Pseudodifferential.ProperSupport.Transpose
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Dual
+import TauCeti.Analysis.Pseudodifferential.Manifold.PatchedQuantization
+import TauCeti.Analysis.Distribution.WaveFrontSet.ChangeOfVariables
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Pseudodifferential operators on a compact manifold do not enlarge wave front sets

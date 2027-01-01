@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplit
 import TauCeti.LinearAlgebra.Matrix.Block.Congruence
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 import TauCeti.LinearAlgebra.Matrix.MulVec.Bijective
+import Mathlib.LinearAlgebra.Matrix.SchurComplement
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graph splittings of a doubled hermitian form

@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.Length
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.HomMultiplicity
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Orthogonality
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Hom
+import TauCeti.Algebra.Module.ProjectiveCover.Length
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.HomMultiplicity
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Orthogonality
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Standard.Hom
 import TauCeti.RingTheory.Length.Free
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Prestandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Multiplicity
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Weighted reciprocity for prestandard stratifications

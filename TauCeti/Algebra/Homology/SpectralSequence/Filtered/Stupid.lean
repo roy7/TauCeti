@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Embedding.StupidTrunc
+import TauCeti.Algebra.Homology.Embedding.StupidTrunc
 public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Indexing
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Edge
-public import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Edge
+import TauCeti.Algebra.Homology.SpectralSequence.Filtered.Naturality
 import TauCeti.Algebra.Homology.HomologicalComplex.Subobject
+public import TauCeti.Algebra.Homology.SpectralObject.Edge
+import TauCeti.Algebra.Homology.SpectralObject.PageHomology
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+public import Mathlib.Algebra.Homology.Embedding.StupidTrunc
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The spectral sequence of the filtration of a complex by its brutal truncations

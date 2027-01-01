@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.FiniteMeasure.Ext
-public import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.BoundedLipschitz
+import TauCeti.MeasureTheory.Measure.FiniteMeasure.Ext
+import TauCeti.MeasureTheory.Measure.TotalVariation.Integral
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.BoundedLipschitz
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The bounded Lipschitz distance

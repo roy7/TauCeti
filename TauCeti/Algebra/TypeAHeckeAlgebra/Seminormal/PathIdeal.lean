@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
-public import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import TauCeti.RingTheory.Idempotents.Primitive.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # Simple left ideals of tableau path idempotents

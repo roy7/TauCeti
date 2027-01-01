@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Perm.Fin
-public import TauCeti.Algebra.Order.BigOperators.Antitone
+import TauCeti.Algebra.Order.BigOperators.Antitone
 import TauCeti.GroupTheory.Perm.Basic
+import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 
 /-!
 # Charging the moves of a permutation of `Fin L` across the gaps between points

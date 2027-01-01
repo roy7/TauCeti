@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Basic
 public import TauCeti.FieldTheory.Galois.FixedField
-public import TauCeti.FieldTheory.Galois.IsGaloisGroup
+import TauCeti.FieldTheory.Galois.IsGaloisGroup
 import Mathlib.NumberTheory.RamificationInertia.Galois
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
 

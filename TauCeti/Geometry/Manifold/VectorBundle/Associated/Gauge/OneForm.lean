@@ -8,8 +8,9 @@ module
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Gauge
-public import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The gauge action on one-forms with values in an associated bundle

@@ -7,9 +7,14 @@ module
 
 public import TauCeti.AlgebraicTopology.Cohomology.AddCircle
 public import TauCeti.AlgebraicTopology.Singular.MappingTorus.FirstCohomology
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Refl
-public import TauCeti.AlgebraicTopology.Singular.Reduced
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Refl
+import TauCeti.AlgebraicTopology.Singular.Reduced
 import TauCeti.AlgebraicTopology.Singular.ModuleChains.HomologyZero
+import TauCeti.Topology.MappingTorus.Refl
+import TauCeti.Topology.Instances.AddCircle.Loops
+import TauCeti.AlgebraicTopology.Cohomology.UniversalCoefficient
+public import Mathlib.CategoryTheory.Monoidal.Mon
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-!
 # The Wang class of a mapping torus comes from the base circle

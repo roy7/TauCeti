@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.ToralEndomorphism.Ergodic
+import TauCeti.Dynamics.Ergodic.ToralEndomorphism.Ergodic
 public import TauCeti.Dynamics.Ergodic.MixingOfOrder
 public import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Topology.MetricSpace.UniformConvergence
@@ -16,6 +16,8 @@ import TauCeti.Analysis.InnerProductSpace.Orthonormal.WeakSpace
 import TauCeti.Dynamics.PeriodicPts.Preperiodic
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Measure.Haar.UnitAddTorus
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
+public import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-!
 # Ergodic toral endomorphisms are mixing

@@ -11,6 +11,9 @@ import Mathlib.LinearAlgebra.Matrix.Integer
 import TauCeti.Data.Nat.GCD
 import TauCeti.GroupTheory.DoubleCoset.Identity
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Split
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Coprime multiplication in the `GL_n` Hecke ring

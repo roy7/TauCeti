@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.PiTensorProduct.TensorProduct
 public import TauCeti.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.Tensor.Induction.Diagonal
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tensor induction of tensor products

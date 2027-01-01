@@ -9,6 +9,11 @@ public import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Basic
 public import Mathlib.FieldTheory.IsRealClosed.Basic
 import TauCeti.Algebra.MvPolynomial.IntegerModel
 import TauCeti.Geometry.RealAlgebraic.Semialgebraic.Uniform.Projection
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # The Tarski–Seidenberg theorem over every ordered real closed field

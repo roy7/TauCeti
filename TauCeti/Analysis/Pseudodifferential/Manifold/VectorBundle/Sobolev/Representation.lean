@@ -9,8 +9,9 @@ public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 public import TauCeti.MeasureTheory.Function.LpSection.Action
 public import TauCeti.RepresentationTheory.Continuous.LinHom
-public import TauCeti.RepresentationTheory.Continuous.RangeClosure
+import TauCeti.RepresentationTheory.Continuous.RangeClosure
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion.SmoothFamily
+import TauCeti.RepresentationTheory.Continuous.StronglyContinuous
 
 /-!
 # Group representations on the Sobolev spaces of a vector bundle

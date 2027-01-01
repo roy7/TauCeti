@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FrobeniusModuleCat.NewtonPolygon.CyclicBasis
+import TauCeti.Algebra.Category.FrobeniusModuleCat.NewtonPolygon.CyclicBasis
 public import TauCeti.Analysis.Meromorphic.RegularSingular
+public import TauCeti.Algebra.Category.FrobeniusModuleCat.NewtonPolygon.Basic
+import TauCeti.Algebra.Module.Lattice
 
 /-!
 # From slope zero to regular singularity for meromorphic germs

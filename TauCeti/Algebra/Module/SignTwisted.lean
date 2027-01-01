@@ -10,9 +10,9 @@ public import Mathlib.Algebra.Module.Submodule.Lattice
 public import Mathlib.Algebra.Module.Pi
 public import Mathlib.LinearAlgebra.Pi
 public import Mathlib.GroupTheory.QuotientGroup.Defs
-public import TauCeti.Data.ZMod.IntUnitsPower
+import TauCeti.Data.ZMod.IntUnitsPower
 public import TauCeti.Data.ZMod.Two
-public import TauCeti.LinearAlgebra.FixedSubmodule.OddOrder
+import TauCeti.LinearAlgebra.FixedSubmodule.OddOrder
 public import Mathlib.GroupTheory.Index
 public import Mathlib.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.CharP.Invertible
@@ -21,6 +21,9 @@ import TauCeti.LinearAlgebra.Determinant.Basic
 import Mathlib.GroupTheory.OrderOfElement
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Algebra.Ring.SumsOfSquares
+public import Mathlib.FieldTheory.IsRealClosed.Basic
+public import Mathlib.Data.ZMod.IntUnitsPower
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Maps twisted by sign characters on finite covers

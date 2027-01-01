@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isotropy
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Isotropy
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Convexity
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
-public import TauCeti.Geometry.Toric.Algebraic.Cone.RationalDuality
-public import TauCeti.Geometry.Toric.Delzant.VertexCone
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.FixedPoints
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
+import TauCeti.Geometry.Toric.Algebraic.Cone.RationalDuality
+import TauCeti.Geometry.Toric.Delzant.VertexCone
+public import TauCeti.Geometry.Toric.Delzant.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The moment polytope of a torus action is rational

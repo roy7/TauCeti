@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SierpinskiGasket.Harmonic
-public import TauCeti.Analysis.SierpinskiGasket.Symmetry.Basic
+import TauCeti.Analysis.SierpinskiGasket.Symmetry.Basic
 import TauCeti.Analysis.SierpinskiGasket.Dirichlet
 
 /-!

@@ -10,11 +10,12 @@ public import Mathlib.CategoryTheory.Sites.LeftExact
 public import Mathlib.Condensed.Discrete.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.FilteredColimits
 public import TauCeti.Algebra.Category.CommAlgCat.PolynomialPresentation
-public import TauCeti.Topology.Algebra.Module.FGContinuous.Tensor
+import TauCeti.Topology.Algebra.Module.FGContinuous.Tensor
 import Mathlib.Algebra.Category.CommAlgCat.Monoidal
 import Mathlib.Condensed.TopComparison
 import TauCeti.Algebra.Category.CommAlgCat.Basic
 import TauCeti.CategoryTheory.Sites.ConstantSheaf
+public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
 
 /-!
 # Relatively discrete condensed algebras

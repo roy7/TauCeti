@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.RepresentationTheory.BaseChange.Invariants
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Examples: invariants under a field extension

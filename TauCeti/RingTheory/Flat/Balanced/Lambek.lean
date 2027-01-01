@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.CharacterModule
+import TauCeti.Algebra.Category.ModuleCat.CharacterModule
 public import TauCeti.Algebra.Module.CharacterModule.MulOpposite
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
 public import TauCeti.CategoryTheory.Preadditive.ModCat.SingleObj.Basic
@@ -14,6 +14,8 @@ public import TauCeti.RingTheory.Flat.Balanced.Basic
 import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Lambek
 import TauCeti.LinearAlgebra.TensorProduct.Balanced.SingleObj
 import TauCeti.RingTheory.Flat.Balanced.SingleObj
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Lambek's criterion for flat modules over a ring

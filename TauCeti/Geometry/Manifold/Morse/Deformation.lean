@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Equiv
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
-public import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
-public import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.IntegralCurve.Monotone
+import TauCeti.Geometry.Manifold.ModelTransport.Boundaryless
 public import TauCeti.Topology.Connected.SublevelSaturated
 public import TauCeti.Topology.Order.Sublevel
 import TauCeti.Dynamics.Flow.Conjugacy
@@ -17,6 +17,10 @@ import TauCeti.Geometry.Manifold.Morse.CriticalPoints
 import TauCeti.Geometry.Manifold.VectorField.ModelChart
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.UnitInterval.PathConnected
+public import Mathlib.Geometry.Manifold.Diffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Deformation of sublevels

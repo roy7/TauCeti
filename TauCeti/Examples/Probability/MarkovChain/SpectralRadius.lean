@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.MarkovChain.SpectralRadius
+import TauCeti.Probability.MarkovChain.SpectralRadius
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Probability.Kernel.Composition.Power
+public import TauCeti.Probability.MarkovChain.AbsoluteSpectralGap
+public import TauCeti.Probability.MarkovChain.Mixing
 
 /-!
 # The Gelfand limit of the mixing distance needs irreducibility

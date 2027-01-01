@@ -10,6 +10,9 @@ public import TauCeti.GroupTheory.Perm.Centralizer.Basic
 public import TauCeti.GroupTheory.WildInertialParameter.EnhancementGroup.Restriction
 
 import TauCeti.Topology.Algebra.Group.Connected
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # A nontrivial wild enhancement group

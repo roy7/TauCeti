@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Distribution.TestFunction.LinearEquiv
-public import TauCeti.Analysis.Distribution.TestFunction.Prod
+import TauCeti.Analysis.Distribution.TestFunction.Prod
 
 /-!
 # Transport of tensor products of test functions

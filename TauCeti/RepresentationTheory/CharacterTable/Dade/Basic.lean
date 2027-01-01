@@ -13,6 +13,8 @@ import TauCeti.GroupTheory.DoubleCoset.Finite
 import TauCeti.GroupTheory.OrderOfElement.Basic
 import TauCeti.GroupTheory.Subgroup.Centralizer
 import TauCeti.GroupTheory.Subgroup.ConjugatesOfSet
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Dade data and the Dade support

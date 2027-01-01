@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Trace
+import TauCeti.Algebra.TypeAHeckeAlgebra.Jimbo.Trace
 public import TauCeti.KnotTheory.Hecke.RegularTrace
 public import TauCeti.KnotTheory.Homfly.Reduced
 
 import Mathlib.Tactic.LinearCombination
+import TauCeti.KnotTheory.Hecke
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Comparison of Ocneanu braid invariants with Jimbo and HOMFLY invariants

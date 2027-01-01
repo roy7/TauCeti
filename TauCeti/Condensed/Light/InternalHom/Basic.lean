@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Condensed.Light.InternallyProjective
 public import TauCeti.Condensed.Light.Free
-public import TauCeti.Condensed.Light.Monoidal
+import TauCeti.Condensed.Light.Monoidal
 
-import Mathlib.CategoryTheory.Adjunction.Additive
+public import Mathlib.CategoryTheory.Adjunction.Additive
+import TauCeti.CategoryTheory.Sites.Monoidal.Exact
 
 /-!
 # Additive sections of internal Hom

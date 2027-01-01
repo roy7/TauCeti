@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.CommAlgCat.PolynomialResolution.Augmented
-public import TauCeti.Algebra.Category.CommAlgCat.PolynomialResolution.Map
+import TauCeti.Algebra.Category.CommAlgCat.PolynomialResolution.Map
 public import TauCeti.Algebra.Category.CommAlgCat.SimplicialObject
 public import Mathlib.AlgebraicTopology.SimplexCategory.MorphismProperty
+public import TauCeti.Algebra.Category.CommAlgCat.PolynomialResolution.Basic
 
 /-!
 # Functoriality of the standard polynomial resolution in commutative squares of rings

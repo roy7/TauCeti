@@ -20,8 +20,9 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 public import Mathlib.MeasureTheory.Measure.SeparableMeasure
-import TauCeti.MeasureTheory.Function.Lp.Exponent
+public import TauCeti.MeasureTheory.Function.Lp.Exponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.AbsolutelyContinuous
+public import TauCeti.MeasureTheory.Function.Lp.Duality
 
 /-!
 # Representation of continuous functionals on `Lᵖ`

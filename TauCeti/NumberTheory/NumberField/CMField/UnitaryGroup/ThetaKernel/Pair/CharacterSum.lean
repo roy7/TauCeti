@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus.Coefficient
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Summation
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
-public import TauCeti.Analysis.Normed.Module.SeparatedSum
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair.Decay
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus.Coefficient
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Summation
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.Rational.Equivariance
+import TauCeti.Analysis.Normed.Module.SeparatedSum
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair.Decay
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.AddChar.Residue
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
+public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Kernels of conjugate-weighted sums over the characters modulo an ideal

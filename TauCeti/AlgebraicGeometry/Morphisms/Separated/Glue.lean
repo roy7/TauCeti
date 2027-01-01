@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.Cover.Open
 import TauCeti.AlgebraicGeometry.Morphisms.OpenImmersion
 import TauCeti.AlgebraicGeometry.Pullback.OpenImmersion
+public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Gluing morphisms that agree on a dense family of points

@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.WeakHomotopyEquivalence
 public import Mathlib.CategoryTheory.Adhesive.Basic
 import TauCeti.CategoryTheory.Limits.Types.Pushouts
 import TauCeti.CategoryTheory.Monoidal.Mono
-import TauCeti.Logic.Equiv.Set
+public import TauCeti.Logic.Equiv.Set
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.Cylinder
 
 /-!
 # Mapping cylinders of simplicial sets

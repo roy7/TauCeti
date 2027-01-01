@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.EnergyEstimate.Basic
+import TauCeti.Analysis.PDE.Parabolic.EnergyEstimate.Basic
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.StrongOperatorConvergence
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.Pettis
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Convergence of Galerkin approximations of linear parabolic equations

@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Module.Ball.RadialEquiv
 public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
 public import TauCeti.Analysis.Normed.Module.Ball.Radial.Cone
+public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 
 /-!
 # Attaching a cell to a sphere

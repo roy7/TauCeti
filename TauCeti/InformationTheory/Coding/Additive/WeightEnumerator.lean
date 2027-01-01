@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.Coding.Additive.Equivalence
 public import TauCeti.InformationTheory.Coding.Weight.Enumerator
+import TauCeti.InformationTheory.Hamming
 
 /-!
 # Weight enumerators under permutation equivalence of additive codes

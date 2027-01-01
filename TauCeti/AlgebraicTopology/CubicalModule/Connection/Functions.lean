@@ -8,8 +8,8 @@ module
 public import Mathlib.Algebra.Field.Rat
 public import TauCeti.AlgebraicTopology.CubicalModule.Connection.Basic
 public import TauCeti.AlgebraicTopology.CubicalModule.Refined
-import TauCeti.Data.Fin.SuccAbove
-import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Data.Fin.SuccAbove
+public import TauCeti.Data.Fin.Tuple.Basic
 
 /-!
 # The cubical module of functions on cubes

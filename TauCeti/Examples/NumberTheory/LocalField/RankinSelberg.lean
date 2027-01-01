@@ -6,11 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Dirac.Def
-public import TauCeti.NumberTheory.LocalField.RankinSelberg.LowRank
-public import TauCeti.Analysis.Matrix.MeasurableSpace
+import TauCeti.NumberTheory.LocalField.RankinSelberg.LowRank
+import TauCeti.Analysis.Matrix.MeasurableSpace
 public import TauCeti.MeasureTheory.Constructions.Polish.Units
 public import TauCeti.Topology.MetricSpace.Polish.Matrix
 import TauCeti.MeasureTheory.Group.ModularCharacter.GeneralLinearGroup
+public import TauCeti.MeasureTheory.Group.UpperUnitriangularQuotient
+public import TauCeti.NumberTheory.LocalField.RankinSelberg.EqualRank
+public import TauCeti.NumberTheory.LocalField.RankinSelberg.UnequalRank
+import TauCeti.MeasureTheory.Measure.Haar.DistribChar
+public import Mathlib.Analysis.Matrix.MeasurableSpace
+import Mathlib.Probability.Moments.Variance
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Topology.Algebra.Group.Units
 
 /-!
 # Checks for the local Rankin–Selberg integrals

@@ -8,6 +8,7 @@ module
 public import Mathlib.CategoryTheory.Adjunction.Comma
 public import Mathlib.CategoryTheory.Adjunction.Opposites
 public import TauCeti.CategoryTheory.FiberedCategory.Cleavage
+public import TauCeti.CategoryTheory.FiberedCategory.Fiber
 
 /-!
 # Prefibred functors and adjoints of fibre inclusions into comma categories

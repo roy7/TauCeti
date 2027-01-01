@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.BigOperators.Finset.Pairs
-public import TauCeti.Data.Fin.Basic
-public import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Data.Fin.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Binary.Basic
 public import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Chain.Basic
+import TauCeti.LinearAlgebra.QuadraticForm.Diagonal.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Pairwise products along diagonal chains

@@ -8,7 +8,8 @@ module
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Analysis.Normed.Affine.AddTorsor
 public import Mathlib.LinearAlgebra.AffineSpace.MidpointZero
-public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Midpoint
+import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Midpoint
+public import TauCeti.Topology.MetricSpace.IteratedFunctionSystem.Similarity.Basic
 
 /-!
 # Corner contractions of the Sierpiński gasket

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
-public import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.TorusClutching
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Genus
+import TauCeti.Geometry.Symplectic.Manifold.KroneckerCharge.TorusClutching
+public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Frames of the normal line of an embedded pseudoholomorphic torus

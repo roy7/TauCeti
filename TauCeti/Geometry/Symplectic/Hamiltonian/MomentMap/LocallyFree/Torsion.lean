@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
-public import TauCeti.Geometry.Lie.Subgroup.Stabilizer.Torsion
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer.Torsion
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.LocallyFree
 import TauCeti.Topology.Maps.Proper.DualBasis
+public import TauCeti.Topology.Algebra.GroupAction.TorsionOnStabilizers
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Characters are torsion on the stabilizers of a regular level

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
-public import TauCeti.LinearAlgebra.ExteriorPower.NumberOperator
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Coordinates
+import TauCeti.LinearAlgebra.ExteriorPower.NumberOperator
 import Mathlib.Data.Nat.Choose.Cast
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Contraction
 
 /-!
 # Contraction norm sums

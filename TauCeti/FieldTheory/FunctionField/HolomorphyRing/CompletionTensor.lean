@@ -8,6 +8,8 @@ module
 public import TauCeti.FieldTheory.FunctionField.HolomorphyRing.CompactUnitQuotient
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.Semilocal.Tensor
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The units of the boundary algebra over a holomorphy ring

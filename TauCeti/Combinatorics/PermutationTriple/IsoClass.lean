@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.PermutationTriple.Decidable
-public import TauCeti.Algebra.GroupAction.DiagonalOrbits
+import TauCeti.Algebra.GroupAction.DiagonalOrbits
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Connected permutation triples and their isomorphism classes

@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.ExponentialMap.Derivation
-public import TauCeti.RingTheory.ExponentialMap.Polynomial
-public import TauCeti.Algebra.Polynomial.AdditivePolynomial
+import TauCeti.RingTheory.ExponentialMap.Derivation
+import TauCeti.RingTheory.ExponentialMap.Polynomial
+import TauCeti.Algebra.Polynomial.AdditivePolynomial
 public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 public import Mathlib.RingTheory.AlgebraicIndependent.Basic
 public import Mathlib.RingTheory.Localization.Away.Basic
@@ -16,6 +16,7 @@ import Mathlib.RingTheory.AlgebraicIndependent.Transcendental
 import Mathlib.RingTheory.Localization.Integral
 import TauCeti.Algebra.Polynomial.XPow.Span
 import TauCeti.Data.Nat.Choose.Lucas
+public import TauCeti.RingTheory.ExponentialMap.Degree
 
 /-!
 # Local slices of an exponential map and the slice theorem

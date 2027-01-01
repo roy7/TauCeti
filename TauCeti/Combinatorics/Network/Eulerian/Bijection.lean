@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Eulerian.Ordered
+import TauCeti.Combinatorics.Network.Eulerian.Ordered
 import Mathlib.Data.Fintype.List
+import TauCeti.Combinatorics.Network.Eulerian.LastExit
+public import TauCeti.Combinatorics.Network.OutgoingArrows
+public import TauCeti.Combinatorics.Network.Eulerian.Basic
+public import TauCeti.Combinatorics.Digraph.Arborescence
 
 /-!
 # The last-exit bijection

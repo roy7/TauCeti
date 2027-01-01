@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.IteratedProd
-public import TauCeti.Geometry.Manifold.Morse.Stable.Prod
+import TauCeti.Geometry.Manifold.Morse.Stable.Prod
 import TauCeti.Geometry.Manifold.Morse.Stable.Pair.Prod
+public import TauCeti.Geometry.Manifold.Morse.Stable.Transversality
+public import TauCeti.Geometry.Manifold.VectorField.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The iterated product of a Morse–Smale pseudo-gradient

@@ -7,12 +7,12 @@ module
 
 public import Mathlib.LinearAlgebra.Reflection
 public import TauCeti.Analysis.Matrix.Frobenius
-public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MaximalAbelian
+import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.MaximalAbelian
 public import TauCeti.Geometry.Lie.Subgroup.SelfAdjoint.RestrictedRoot
 public import TauCeti.LinearAlgebra.BilinearForm.Coroot
 public import TauCeti.LinearAlgebra.BilinearForm.ReflectionReduction
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Normalizer
-public import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Orthogonal.Normalizer
+import TauCeti.Topology.Algebra.Group.Connected
 import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Basic
 import TauCeti.Geometry.Lie.Adjoint.OperatorExponential
 import TauCeti.Geometry.Lie.Subgroup.Unitary.Basic

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.Integral.MatrixUnit.Trace
+import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.Integral.MatrixUnit.Trace
 public import TauCeti.Examples.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Adjoint
+import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Adjoint
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Examples: the two adjoints of a Schur multiplier

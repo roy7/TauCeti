@@ -7,10 +7,11 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Exact
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.RelativeTrace
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
 
 import TauCeti.RepresentationTheory.Homological.ContCohomology.DeltaNaturality
 import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Vanishing of relative traces on first cohomology

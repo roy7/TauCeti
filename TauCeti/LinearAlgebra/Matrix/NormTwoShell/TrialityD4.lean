@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.TypeD
+import TauCeti.LinearAlgebra.Matrix.NormTwoShell.TypeD
 public import TauCeti.LinearAlgebra.Matrix.OrderedSignCover.Reindex
 public import TauCeti.LinearAlgebra.RootSystem.DiagramPermutations.Basic
+public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.Basic
 
 /-!
 # Numbered signed root orbits of D₄ triality

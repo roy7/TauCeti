@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Gaussian
+import TauCeti.Analysis.Normed.Module.TypeCotype.Synthesis.Gaussian
 import TauCeti.MeasureTheory.Function.Lp.PiLp
 import TauCeti.MeasureTheory.Function.Lp.Product
 import TauCeti.Probability.RandomSums.Bochner
 import TauCeti.Probability.RandomSums.Norm.Orthogonal
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+public import TauCeti.Probability.RandomSums.CoefficientLaw
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Randomized Gaussian synthesis bounds

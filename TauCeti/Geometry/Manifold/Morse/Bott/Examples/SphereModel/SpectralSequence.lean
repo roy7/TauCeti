@@ -8,8 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Bott.Examples.SphereModel.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.FirstDifferential
 public import TauCeti.Geometry.Manifold.Morse.Bott.Filtration.Coordinate
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
-public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
 public import TauCeti.Data.Int.Interval
 
 /-!

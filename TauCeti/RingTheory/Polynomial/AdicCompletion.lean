@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 public import TauCeti.RingTheory.AdicCompletion.AlgHom
 import TauCeti.RingTheory.AdicCompletion.Algebra
+public import Mathlib.Algebra.Polynomial.Eval.Coeff
 
 /-!
 # Coefficient change on adic completions of polynomial rings

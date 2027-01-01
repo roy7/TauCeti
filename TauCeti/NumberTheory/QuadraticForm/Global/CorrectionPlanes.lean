@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.QuadraticForm.Global.FiniteHasse
+import TauCeti.NumberTheory.QuadraticForm.Global.FiniteHasse
 public import TauCeti.NumberTheory.QuadraticForm.Global.FormInvariants
 import TauCeti.NumberTheory.HilbertSymbol.Binary
 import TauCeti.NumberTheory.QuadraticForm.Global.ArchimedeanSymbol
+import TauCeti.NumberTheory.HilbertSymbol.Archimedean
 
 /-!
 # The correction planes `⟨1, -β⟩` and `⟨α, -αβ⟩`

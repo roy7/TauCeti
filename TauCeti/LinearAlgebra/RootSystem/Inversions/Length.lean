@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
+import TauCeti.LinearAlgebra.RootSystem.Inversions.StrongExchange
 
 import Mathlib.Data.Set.Finite.List
+import TauCeti.LinearAlgebra.RootSystem.Inversions.Exchange
+public import TauCeti.LinearAlgebra.RootSystem.Inversions.Basic
+public import TauCeti.LinearAlgebra.RootSystem.SimpleReflections
 
 /-!
 # Length equals inversions

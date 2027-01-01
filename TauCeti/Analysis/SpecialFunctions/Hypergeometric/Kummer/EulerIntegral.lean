@@ -10,6 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.RegularizedHypergeometric
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.EulerIntegral.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Contiguous.Basic
 import TauCeti.Analysis.SpecialFunctions.Hypergeometric.Kummer.Transformation
+import TauCeti.Analysis.SpecialFunctions.RegularizedHypergeometric.Basic
 
 /-!
 # Kummer's integral for the regularized confluent hypergeometric function

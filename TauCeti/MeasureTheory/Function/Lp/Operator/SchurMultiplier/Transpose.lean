@@ -8,6 +8,8 @@ module
 public import TauCeti.MeasureTheory.Function.Lp.Operator.SchurMultiplier.Norm
 public import TauCeti.MeasureTheory.Function.Lp.Operator.Transpose.Schatten
 import TauCeti.MeasureTheory.Function.Lp.Operator.Integral.Kernel.Multiplication
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Schur multipliers and the transpose

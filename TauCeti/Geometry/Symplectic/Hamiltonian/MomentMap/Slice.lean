@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 public import TauCeti.Geometry.Symplectic.LinearReduction
-public import TauCeti.Geometry.Symplectic.Manifold.Invariants
+import TauCeti.Geometry.Symplectic.Manifold.Invariants
 import TauCeti.Geometry.Manifold.IsManifold.Basic
+import TauCeti.Geometry.Symplectic.Invariants
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic slice at a point of a Hamiltonian action

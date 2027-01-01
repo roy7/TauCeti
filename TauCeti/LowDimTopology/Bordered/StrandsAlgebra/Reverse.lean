@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Algebra.Opposite
 public import Mathlib.LinearAlgebra.Basis.MulOpposite
 public import Mathlib.Order.Fin.Basic
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Differential
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Differential
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Orientation reversal of the strands algebra

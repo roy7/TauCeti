@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
+import TauCeti.LinearAlgebra.Matrix.Determinant.Rectangular
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-!
 # Paths from a nonzero minor of a matrix power

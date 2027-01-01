@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.VectorBundle.FiniteDimensional
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
+import TauCeti.AlgebraicTopology.Singular.Twisted.Equivalence
 public import TauCeti.Topology.VectorBundle.EulerClass
-public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
+import TauCeti.Topology.VectorBundle.OrthonormalFrame.Basic
 import Mathlib.Analysis.Normed.Module.Ball.Action
 import TauCeti.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.VectorBundle.Smul
+public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import TauCeti.AlgebraicTopology.Cohomology.HomotopyInvariance
+public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 
 /-!
 # Disc and sphere bundles and the Thom pair

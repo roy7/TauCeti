@@ -7,13 +7,17 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
 public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.EuclideanMetric
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
 -- Private: used only inside proofs.
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.WithLp
 import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Basic
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Flow
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Metrics that are Euclidean in normalized Morse coordinates

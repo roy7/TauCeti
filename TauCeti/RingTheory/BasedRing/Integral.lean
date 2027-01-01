@@ -15,6 +15,12 @@ import Mathlib.RingTheory.Polynomial.RationalRoot
 import Mathlib.RingTheory.UniqueFactorizationDomain.Nat
 import TauCeti.Data.Fin.Tuple.Sort
 import TauCeti.NumberTheory.EgyptianFraction.SquareDenominators
+import TauCeti.LinearAlgebra.Basis.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Tactic.Continuity
+public import Mathlib.Data.Nat.ModEq
 
 /-!
 # The dimensions of an integral fusion ring

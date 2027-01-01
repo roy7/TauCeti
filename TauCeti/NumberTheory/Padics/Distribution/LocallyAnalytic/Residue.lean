@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.LocallyAnalytic
 import TauCeti.Data.ZMod.Cast
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Restricting locally analytic functions to residue classes

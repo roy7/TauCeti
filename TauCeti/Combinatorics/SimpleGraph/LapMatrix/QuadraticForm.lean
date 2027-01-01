@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Density
 public import Mathlib.Combinatorics.SimpleGraph.LapMatrix
-public import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
+import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 import TauCeti.Combinatorics.SimpleGraph.Density
 import TauCeti.Data.Matrix.DotProduct

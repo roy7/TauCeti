@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.MixedPoint
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.MixedPoint
 public import TauCeti.NumberTheory.ClassFieldTheory.WeilGroup.SplitTorus
 public import TauCeti.RepresentationTheory.WeilDeligne.Geometric.GroupValued
 
 import TauCeti.RepresentationTheory.WeilDeligne.Local.Geometric.Character
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Geometric characters of split tori

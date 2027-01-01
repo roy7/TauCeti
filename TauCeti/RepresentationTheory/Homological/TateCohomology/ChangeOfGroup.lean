@@ -5,9 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Character
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupCohomology
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.GroupCohomology
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Change of group in positive Tate degrees

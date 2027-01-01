@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.OrthogonalGroup.Integral.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Proper
 import Mathlib.NumberTheory.Padics.ProperSpace
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.NumberTheory.Padics.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Integral Spin subgroups

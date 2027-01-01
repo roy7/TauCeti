@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Affinoid.Reduction
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Subst
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Subst
 import TauCeti.RingTheory.Affinoid.MaximumModulus
 import TauCeti.RingTheory.Affinoid.QuotientNorm
-import TauCeti.RingTheory.Affinoid.Restricted
+public import TauCeti.RingTheory.Affinoid.Restricted
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Expand
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UnitBall
 import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+import TauCeti.RingTheory.Affinoid.PowerBounded
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.RingTheory.MvPowerSeries.Substitution
 
 /-!
 # A surjection of Tate algebras which is not surjective on reductions

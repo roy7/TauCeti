@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Combinatorics.Additive.AP.Three.Defs
 public import TauCeti.Combinatorics.Additive.Fourier.CharSum
+import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 
 /-!
 # Fourier counting of three-term arithmetic progressions

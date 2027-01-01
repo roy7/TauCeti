@@ -11,6 +11,9 @@ import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.RingTheory.ZMod.UnitsTwoPow
 import TauCeti.Data.ZMod.UnitSquare
 import Mathlib.NumberTheory.LegendreSymbol.ZModChar
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples of dyadic conductors

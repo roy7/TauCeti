@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Convolution
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Convolution
 public import TauCeti.Analysis.PDE.GreenFunction.Disk
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
@@ -15,6 +15,10 @@ import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.Equiv
 import TauCeti.MeasureTheory.Integral.Bochner.L1
 import TauCeti.MeasureTheory.Integral.Bochner.Lp
 import TauCeti.MeasureTheory.Measure.Map.Basic
+public import Mathlib.Analysis.Distribution.TestFunction
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Analysis.Convolution
 
 /-!
 # Green potentials on a disc as `L¹` functions, and mollified Riesz measures

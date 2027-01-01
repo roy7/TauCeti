@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
 public import TauCeti.MeasureTheory.Function.Lp.Convolution.Basic
 import TauCeti.MeasureTheory.Function.Lp.HilbertSchmidt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Convolution with an even kernel is self-adjoint on `L²`

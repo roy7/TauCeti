@@ -8,7 +8,7 @@ module
 public import TauCeti.Analysis.PDE.Vortex.Sobolev.Realization
 public import TauCeti.Analysis.PDE.Vortex.Symmetry
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Complex.Isometry
@@ -20,6 +20,7 @@ import TauCeti.Analysis.PDE.Vortex.FramedGauge.Linearization
 import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
 import TauCeti.MeasureTheory.Function.Lp.CompMeasurePreserving.AffineIsometry
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 
 /-!
 # Rigid motions, changes of line frame and the `H¹` realization of the vortex operator

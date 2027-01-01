@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.IdealSheaf.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Cohomology
+import TauCeti.AlgebraicGeometry.IdealSheaf.Tensor.Sequence
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Over
+public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
 
 /-!
 # Euler characteristics of restriction to a closed subscheme

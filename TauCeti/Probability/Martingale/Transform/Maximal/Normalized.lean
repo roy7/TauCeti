@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.Maximal.Extrapolation
+import TauCeti.Probability.Martingale.Transform.Maximal.Extrapolation
 import TauCeti.Probability.Martingale.Transform.Normalization
+import TauCeti.Probability.Martingale.Transform.Maximal.Lp
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
+public import TauCeti.MeasureTheory.Function.Lorentz
 
 /-!
 # Maximal extrapolation from a weak Hardy bound

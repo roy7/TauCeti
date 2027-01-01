@@ -6,10 +6,14 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Derived.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
+import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
 import TauCeti.Algebra.HopfAlgebra.HopfIdeal.Reduction
 import TauCeti.RingTheory.TensorProduct.Reduced
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
+import TauCeti.RingTheory.Ideal.Quotient.Nilpotent
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.FieldTheory.Perfect
 
 /-!
 # Smoothness of the derived subgroup

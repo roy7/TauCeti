@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.TemperleyLieb.Positivity
-public import TauCeti.Algebra.TemperleyLieb.Trace.CommutingSquare
+import TauCeti.Algebra.TemperleyLieb.Trace.CommutingSquare
+public import TauCeti.RingTheory.TraceFunctional.CommutingSquare
 
 /-!
 # Commuting squares in the Jones quotient tower

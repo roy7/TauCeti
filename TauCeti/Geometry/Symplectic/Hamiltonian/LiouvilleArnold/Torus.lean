@@ -6,14 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Module.ZLattice.Basic
-public import TauCeti.Geometry.Manifold.Algebra.Quotient
+import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Neighborhood
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Neighborhood
 public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Basic
 
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Topology.Algebra.Module.CompactQuotient
 import TauCeti.Topology.Algebra.Module.Quotient
+import TauCeti.Geometry.Manifold.Instances.Quotient
+public import Mathlib.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Topology.Algebra.Group.DiscontinuousSubgroup
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.Immersion.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Liouville tori are smooth Lagrangian embeddings of `ℝⁿ / Λ`

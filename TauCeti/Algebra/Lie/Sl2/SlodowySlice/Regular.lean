@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Algebra.Lie.Killing
 public import TauCeti.Algebra.Lie.AdjointAction.Regular
-public import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Restriction
+import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Restriction
 import Mathlib.Algebra.CharZero.Infinite
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.Algebra.Lie.HighestWeight.BasicInvariants
@@ -19,6 +19,12 @@ import TauCeti.Algebra.Lie.Sl2.Centralizer
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Evaluation
 import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.BaseChange
 import TauCeti.RingTheory.GradedAlgebra.AlgebraicIndependent
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.AffineRestriction
+import TauCeti.Algebra.Lie.Sl2.RangeKer
+public import Mathlib.Algebra.Lie.Sl2
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Kostant slice

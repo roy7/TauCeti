@@ -11,6 +11,7 @@ import TauCeti.AlgebraicTopology.Quasicategory.Slice
 import TauCeti.AlgebraicTopology.Quasicategory.Slice.StrictSegal
 import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.DeformationRetract
 import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
 
 /-!
 # Limit cones in the nerve of a category

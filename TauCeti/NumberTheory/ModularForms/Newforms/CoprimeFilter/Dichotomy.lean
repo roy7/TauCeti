@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.DirichletCharacter.Basic
-public import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
+import TauCeti.NumberTheory.ModularForms.Newforms.CoprimeFilter.Basic
 import TauCeti.NumberTheory.ModularForms.ConductorDichotomy
 import TauCeti.NumberTheory.ModularForms.Newforms.Descent.Basic
+public import TauCeti.NumberTheory.ModularForms.DiamondOperators
+import TauCeti.NumberTheory.DirichletCharacter.Basic
 
 /-!
 # The factor dichotomy of the coprime sieve

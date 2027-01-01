@@ -6,10 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Classifying
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.TwistingSheaf
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Ample
 public import TauCeti.AlgebraicGeometry.VectorBundle.ProjectiveLine.Split
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+public import TauCeti.AlgebraicGeometry.VectorBundle.Quasicoherent
+import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hirzebruch surfaces as projective bundles over the projective line

@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Hessian
-public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+import TauCeti.Geometry.Manifold.Morse.Sphere.Hessian
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
 
 import TauCeti.Geometry.Manifold.Morse.ScalarComposition
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+public import TauCeti.Geometry.Manifold.Morse.Hessian
+public import TauCeti.Algebra.Lie.Orthogonal.CrossProduct
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Height functions on the coadjoint spheres of `SO(3)`

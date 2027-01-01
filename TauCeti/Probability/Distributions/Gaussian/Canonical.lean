@@ -9,6 +9,7 @@ public import TauCeti.Probability.Distributions.Gaussian.Coordinate.Basic
 
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 import TauCeti.LinearAlgebra.Matrix.Symmetric
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Canonical parametrization of multivariate Gaussians

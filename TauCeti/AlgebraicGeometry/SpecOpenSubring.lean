@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
-public import TauCeti.RingTheory.Huber.OpenIdeal
-public import TauCeti.RingTheory.Localization.OpenSubring
-public import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.RingTheory.Huber.OpenIdeal
+import TauCeti.RingTheory.Localization.OpenSubring
+import TauCeti.Topology.Algebra.Ring.Subring
 
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.RingTheory.Spectrum.Prime.Topology
+public import TauCeti.RingTheory.Huber.Basic
 
 /-!
 # The spectrum of an open subring of a Huber ring

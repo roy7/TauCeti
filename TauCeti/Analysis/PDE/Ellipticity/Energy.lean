@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyLowerBounds
+import TauCeti.Analysis.PDE.EnergyLowerBounds
+public import TauCeti.Analysis.PDE.EnergyForm.Basic
+public import TauCeti.Analysis.PDE.Ellipticity.Basic
 
 /-!
 # Energy-integrand estimates from uniform ellipticity

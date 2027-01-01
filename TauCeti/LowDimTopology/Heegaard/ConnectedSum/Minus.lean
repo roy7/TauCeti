@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LowDimTopology.Heegaard.ConnectedSum.Homology
+import Mathlib.Data.Int.Interval
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The minus, infinity and plus complexes of connected sums with `S¹ × S²`

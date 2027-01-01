@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.BigOperators.Expect
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.Combinatorics.Additive.GowersNorm.Cubes
+import TauCeti.Combinatorics.Additive.FreimanHom
 
 /-!
 # Gowers norms relative to a finite set

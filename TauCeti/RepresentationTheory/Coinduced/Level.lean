@@ -5,8 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.GroupTheory.DoubleCoset.Basic
-public import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.GroupTheory.DoubleCoset.Basic
+import TauCeti.RepresentationTheory.Coinduced
+public import TauCeti.RepresentationTheory.WeightSpace
+public import Mathlib.RepresentationTheory.Coinduced
+public import Mathlib.GroupTheory.DoubleCoset
 
 /-!
 # Evaluation on character levels in coinduced representations

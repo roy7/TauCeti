@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Variation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Flow.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Variation
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Surface
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Trajectory
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Jacobi fields from the geodesic flow

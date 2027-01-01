@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Basic
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Polynomial.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
 public import TauCeti.Algebra.AlgebraicGroup.MatrixMonoid.ScalarGrading
 import TauCeti.Data.Nat.Cast.Basic
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.Polynomial
+public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Torus
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
+import TauCeti.Algebra.Coalgebra.Comodule.Descent
 
 /-!
 # The degree of a polynomial representation of `GLₙ` and the scalar torus

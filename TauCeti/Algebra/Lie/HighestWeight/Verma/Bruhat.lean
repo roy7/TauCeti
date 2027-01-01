@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Verma.PositiveRoot
-public import TauCeti.Algebra.Lie.HighestWeight.Verma.Uniqueness
+import TauCeti.Algebra.Lie.HighestWeight.Verma.PositiveRoot
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Uniqueness
 public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Presentation
 import TauCeti.Algebra.Lie.HighestWeight.Presentation
 import TauCeti.Algebra.Lie.HighestWeight.Weight.Lattice
 import TauCeti.Algebra.Lie.ModuleHom
 import TauCeti.LinearAlgebra.RootSystem.Weyl.DominantIntegral
+public import TauCeti.Algebra.Lie.HighestWeight.Verma.SimpleRoot
+import TauCeti.Algebra.Lie.HighestWeight.Verma.Hom
+import TauCeti.Algebra.Lie.Basic
 
 /-!
 # Verma embeddings along the Bruhat order

@@ -5,17 +5,25 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Exact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Comparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.FixedPoints
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
-public import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.GroupTheory.Index.Exact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Comparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.DualRank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FixedPoints
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.DualRank
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The two-term Euler formula for pro-`p` groups

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.TwistedConj
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.BasicClass
-public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.InnerTwist
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.InnerTwist
 
 /-!
 # Kottwitz's set of an inner twist

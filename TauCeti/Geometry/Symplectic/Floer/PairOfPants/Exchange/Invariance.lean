@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Path
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Fredholm.ContinuousFamily
 import TauCeti.Analysis.Fredholm.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Operator
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+import TauCeti.Geometry.Symplectic.Duality
 
 /-!
 # The index of the operator with a recentred output end does not depend on the core data or map

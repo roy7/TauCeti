@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Functor
+import TauCeti.CategoryTheory.Filtration.FiniteFlag.Functor
 public import TauCeti.CategoryTheory.ObjectProperty.Copower
+public import TauCeti.CategoryTheory.Filtration.FiniteFlag.Closure
 
 /-!
 # Finite flags by summands of arbitrary copowers

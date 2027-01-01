@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.Modules.Tilde
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+import TauCeti.AlgebraicGeometry.IdealSheaf.Sequence
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
 
 /-!
 # The ideal sheaf of an ideal on an affine scheme

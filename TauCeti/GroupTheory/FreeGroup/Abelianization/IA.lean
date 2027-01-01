@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Group.Commutator
 public import TauCeti.GroupTheory.FreeGroup.Abelianization.Representation
 import TauCeti.GroupTheory.FreeGroup.Centralizer
+import TauCeti.Algebra.Group.End
 
 /-!
 # The kernel `IA` in rank one and in rank at least three

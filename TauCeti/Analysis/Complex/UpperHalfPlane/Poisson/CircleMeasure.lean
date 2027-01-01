@@ -7,13 +7,17 @@ module
 
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Measure.FiniteMeasure
-public import TauCeti.Analysis.Complex.Herglotz.Basic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Analysis.Complex.Herglotz.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
 import TauCeti.Analysis.Complex.Herglotz.WeakConvergence
 import TauCeti.Analysis.Complex.OpenMapping
 import TauCeti.Analysis.Complex.Pick.Nevanlinna
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Cayley
+import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Complex.Convex
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The circle measure of a positive harmonic function on the upper half-plane

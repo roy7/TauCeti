@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.OrthogonalPolynomials.Recurrence
+import TauCeti.Analysis.OrthogonalPolynomials.Recurrence
 import TauCeti.MeasureTheory.Function.L2Space
 import Mathlib.Topology.Algebra.Polynomial
 import TauCeti.RingTheory.Polynomial.ThreeTermRecurrence
+public import TauCeti.Analysis.OrthogonalPolynomials.System
 
 /-!
 # The Christoffel–Darboux kernel

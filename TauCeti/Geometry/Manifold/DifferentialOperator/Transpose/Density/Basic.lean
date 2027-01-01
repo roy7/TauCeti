@@ -5,15 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Section
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
+import TauCeti.Geometry.Manifold.DifferentialOperator.Section
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Density
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
 import TauCeti.Geometry.Manifold.Density.Regularity
 import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Existence
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.DualDensity
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Geometry.Manifold.Density.Integral
+public import TauCeti.Geometry.Manifold.VectorBundle.Density
+public import TauCeti.Geometry.Manifold.DifferentialForm.Smooth
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+public import TauCeti.RingTheory.Derivation.DifferentialOperator
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
+public import Mathlib.Geometry.Manifold.BumpFunction
 
 /-!
 # The density transpose of a differential operator

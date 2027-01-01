@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Grade.DisjointChains
-public import TauCeti.Order.Peck.DisjointChains
+import TauCeti.Order.Grade.DisjointChains
+import TauCeti.Order.Peck.DisjointChains
+public import TauCeti.Order.Grade.Operator
+public import TauCeti.Order.Peck.Basic
 
 /-!
 # Stanley's criterion for Peck orders

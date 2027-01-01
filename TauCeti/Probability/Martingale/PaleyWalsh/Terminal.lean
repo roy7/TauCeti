@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.PaleyWalsh.InitialValue
-public import TauCeti.MeasureTheory.Function.LpSeminorm.Norm
+import TauCeti.Probability.Martingale.PaleyWalsh.InitialValue
+import TauCeti.MeasureTheory.Function.LpSeminorm.Norm
+public import TauCeti.Probability.Martingale.PaleyWalsh.Basic
 
 /-!
 # Terminal-denominator tests for Paley–Walsh transforms

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Slice
+import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Slice
+public import TauCeti.Analysis.PositiveDefinite.SemigroupGroup.FourierLaplace.Transform
 
 /-!
 # Uniqueness of the Berg--Christensen--Ressel representing measure

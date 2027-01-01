@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Envelope
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Envelope
+import TauCeti.RingTheory.SimpleModule.Essential
+public import TauCeti.Algebra.Module.Cotrace.Basic
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+public import TauCeti.CategoryTheory.Injective.Envelope
+import TauCeti.Algebra.Module.Submodule.Essential
+public import TauCeti.RingTheory.SimpleModule.Socle
+public import Mathlib.CategoryTheory.Simple
+public import Mathlib.Algebra.Category.ModuleCat.Basic
+public import TauCeti.RingTheory.KrullSchmidt.Indecomposable
 
 /-!
 # Proper costandards inside injective envelopes

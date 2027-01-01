@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
 public import Mathlib.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Constructions.Pi
+public import Mathlib.Probability.Distributions.Exponential
 
 /-!
 # Exponential races

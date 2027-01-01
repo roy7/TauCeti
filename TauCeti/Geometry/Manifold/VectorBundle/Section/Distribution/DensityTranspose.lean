@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.DoubleDual
-public import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection.DoubleDual
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfSection
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.Support
 
 /-!
 # Density transposes of continuous linear maps between bundle tests

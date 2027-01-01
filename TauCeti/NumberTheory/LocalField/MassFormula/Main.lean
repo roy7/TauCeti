@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.MassFormula.Finite
+import TauCeti.NumberTheory.LocalField.MassFormula.Finite
 public import TauCeti.NumberTheory.LocalField.MassFormula.Representative
-public import TauCeti.NumberTheory.LocalField.MassFormula.Weight
+import TauCeti.NumberTheory.LocalField.MassFormula.Weight
 import TauCeti.NumberTheory.LocalField.MassFormula.Integral
 import TauCeti.NumberTheory.LocalField.MassFormula.Total
 

@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Lie.Subgroup.Torus
 import TauCeti.Geometry.Lie.Adjoint.Exponential.Formula
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Topology.Algebra.Group.Connected
+import TauCeti.Geometry.Lie.Adjoint.Exponential.Basic
 
 /-!
 # Conjugacy of maximal tori

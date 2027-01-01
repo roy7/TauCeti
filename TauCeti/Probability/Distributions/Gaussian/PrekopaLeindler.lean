@@ -9,6 +9,7 @@ public import Mathlib.Probability.Distributions.Gaussian.Multivariate
 public import TauCeti.MeasureTheory.Integral.PrekopaLeindler.Basic
 import TauCeti.Probability.Distributions.Gaussian.Density
 import TauCeti.Probability.Distributions.Gaussian.Symmetry
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Gaussian measures have the Prékopa–Leindler property

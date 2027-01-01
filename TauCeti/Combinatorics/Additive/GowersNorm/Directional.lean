@@ -15,6 +15,8 @@ import TauCeti.Combinatorics.Additive.GowersNorm.Seminorm
 import TauCeti.MeasureTheory.Function.L1Space.Integrable
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Group.InvariantProbabilityMeasure
+import TauCeti.Combinatorics.Additive.GowersNorm.Integrability
+import Mathlib.MeasureTheory.Group.Integral
 
 /-!
 # Directional box norms

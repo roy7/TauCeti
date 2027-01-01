@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
+import TauCeti.Algebra.Homology.DG.Twisted.Augmentation
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Independence
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
 public import TauCeti.Geometry.Manifold.Morse.DG.Cell.Evaluation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Fibration
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+public import Mathlib.Topology.CWComplex.Classical.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibration comparison of the DG Morse complex

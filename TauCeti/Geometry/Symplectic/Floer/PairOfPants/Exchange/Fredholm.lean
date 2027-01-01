@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Fredholm
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Sobolev
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Fredholm
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Restriction
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Output
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Restriction
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Parametrix
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.UnitaryFrame
 
 /-!
 # The linearized operator along the input-exchange family is Fredholm

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Cohomology.Continuous.Map
-public import TauCeti.Algebra.Lie.Cohomology.Pi
+import TauCeti.Algebra.Lie.Cohomology.Pi
 public import TauCeti.Algebra.Lie.Pi.Topology
 
 /-!

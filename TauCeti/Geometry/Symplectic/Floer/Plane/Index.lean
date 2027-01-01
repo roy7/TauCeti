@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Invariance
-public import TauCeti.Geometry.Symplectic.Floer.Plane.ModelKernel
-public import TauCeti.Geometry.Symplectic.Floer.Plane.Quadratic
+import TauCeti.Geometry.Symplectic.Floer.Plane.Invariance
+import TauCeti.Geometry.Symplectic.Floer.Plane.ModelKernel
+import TauCeti.Geometry.Symplectic.Floer.Plane.Quadratic
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.InnerProductSpace.Calculus
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of PSS planes with the quadratic model end

@@ -10,6 +10,8 @@ public import TauCeti.GroupTheory.CrossedCocycle.Basic
 public import TauCeti.RepresentationTheory.Langlands.LGroup.Semisimple
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Topology
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
+import TauCeti.Topology.Algebra.PointTopology.Group
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Crossed cocycles with unipotent values in an L-group

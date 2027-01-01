@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GaloisRepresentation.FromU1.Local
+import TauCeti.NumberTheory.GaloisRepresentation.FromU1.Local
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Completion
+public import TauCeti.NumberTheory.GaloisRepresentation.FromU1
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Characters that come from `U(1)` on decomposition and inertia groups

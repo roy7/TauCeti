@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 public import TauCeti.Algebra.Homology.Periodic.Compression.Basic
-public import TauCeti.Algebra.Homology.ShortComplex.Preadditive
+import TauCeti.Algebra.Homology.ShortComplex.Preadditive
+import TauCeti.Algebra.Homology.Embedding.CochainComplex
+public import Mathlib.Data.Int.Interval
 
 /-!
 # Compression detects acyclicity

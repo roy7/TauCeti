@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.Normalization.SpecIntegralClosure
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.RingTheory.IntegralClosure.Transfer
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+public import Mathlib.AlgebraicGeometry.QuasiAffine
 
 /-!
 # Relative normalization and the two charts of the projective line

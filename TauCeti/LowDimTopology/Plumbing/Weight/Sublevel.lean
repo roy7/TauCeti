@@ -7,9 +7,13 @@ module
 
 import Mathlib.Data.Set.Finite.Lemmas
 public import Mathlib.Order.Int.ConditionallyCompleteOrder
-public import TauCeti.LowDimTopology.Plumbing.Conjugation
-public import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
-public import TauCeti.LowDimTopology.Plumbing.Weight.Translation
+import TauCeti.LowDimTopology.Plumbing.Conjugation
+import TauCeti.LowDimTopology.Plumbing.NegativeDefinite
+import TauCeti.LowDimTopology.Plumbing.Weight.Translation
+public import TauCeti.LowDimTopology.Plumbing.SpinC
+public import TauCeti.LowDimTopology.Plumbing.Weight.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Sublevel sets of the plumbing-lattice weight function

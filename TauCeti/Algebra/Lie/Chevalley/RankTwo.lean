@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Chevalley.BaseChange
+import TauCeti.Algebra.Lie.Chevalley.BaseChange
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.RootString
 import TauCeti.LinearAlgebra.RootSystem.Finite.G2.StructureConstants
 import TauCeti.LinearAlgebra.RootSystem.Reduced
+public import TauCeti.Algebra.Lie.Chevalley.Basic
+public import Mathlib.Algebra.Lie.BaseChange
 
 /-!
 # Brackets of Chevalley root vectors in the rank-two cases

@@ -8,6 +8,7 @@ module
 public import TauCeti.Dynamics.Flow.TopologicalMixing
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus
 import TauCeti.Topology.Instances.AddCircle.Flow
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Constant-roof suspension flows are not mixing

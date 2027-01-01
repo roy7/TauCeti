@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.Frame
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Orientation.Pullback
 public import TauCeti.LinearAlgebra.Orientation.Exact.Basic
 import TauCeti.Geometry.Manifold.Orientation.Family
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.LinearAlgebra.Orientation.Basic
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Orientations of the manifold along stable and unstable manifolds

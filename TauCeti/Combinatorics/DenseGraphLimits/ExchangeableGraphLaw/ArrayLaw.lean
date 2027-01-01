@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Exchangeability.Arrays.Extreme.Basic
-public import TauCeti.Probability.Exchangeability.Arrays.Windows
+import TauCeti.Probability.Exchangeability.Arrays.Windows
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.AdjArray
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Infinite.Basic
 public import TauCeti.Combinatorics.DenseGraphLimits.ExchangeableGraphLaw.Dissociated
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+import TauCeti.Probability.Exchangeability.Arrays.Ergodic
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 
 /-!
 # Exchangeable graph laws as jointly exchangeable array laws

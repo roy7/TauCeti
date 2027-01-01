@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Lie.InvariantVectorField.Smooth
 public import TauCeti.Geometry.Lie.SchwartzFunction.Basic
+import TauCeti.Geometry.Manifold.VectorField.Frame.Operations
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Lie.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Operations on Schwartz functions on a Lie group

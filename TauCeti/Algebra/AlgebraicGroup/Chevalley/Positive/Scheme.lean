@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Product.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
+import TauCeti.Algebra.AlgebraicGroup.Chevalley.OrderedProduct
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Ordered positive-root multiplication as a scheme morphism

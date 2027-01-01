@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Holder.Sobolev
+import TauCeti.Geometry.Manifold.VectorBundle.Holder.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AEZeroOff
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Holder
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Holder
 import TauCeti.Analysis.Normed.Operator.Compact.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BoundedRepresentative
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Concentration
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CriticalEmbedding.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
+public import Mathlib.Analysis.Normed.Operator.Compact.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The critical Sobolev embedding of sections into `W^{l,∞}` sections

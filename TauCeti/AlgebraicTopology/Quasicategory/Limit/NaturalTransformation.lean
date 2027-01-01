@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.Limit.Basic
-public import TauCeti.AlgebraicTopology.Quasicategory.Slice
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.Cylinder
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Cylinder
 
 /-!
 # Lifting a natural transformation to cones

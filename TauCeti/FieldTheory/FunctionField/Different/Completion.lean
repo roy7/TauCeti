@@ -5,17 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Different.Localization
+import TauCeti.FieldTheory.FunctionField.Different.Localization
 public import TauCeti.FieldTheory.FunctionField.Place.Completion.IntegralClosure
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalDegree
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.ResidueExtension
+import TauCeti.FieldTheory.FunctionField.Place.Completion.LocalDegree
+import TauCeti.FieldTheory.FunctionField.Place.Completion.ResidueExtension
 -- Public for `finiteDimensional_residueField_restrict`, synthesized in public theorem types.
 public import TauCeti.FieldTheory.FunctionField.Place.Extension.Independence
-public import TauCeti.RingTheory.DedekindDomain.Different.Discriminant
+import TauCeti.RingTheory.DedekindDomain.Different.Discriminant
 import TauCeti.FieldTheory.FunctionField.Place.Completion.Adic
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RingTheory.DedekindDomain.Different.Completion
 import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.DedekindDomain.Different.Length
+public import TauCeti.FieldTheory.FunctionField.Different.Basic
+import TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+import TauCeti.RingTheory.Henselian.Basic
+public import Mathlib.RingTheory.Valuation.LocalSubring
 
 /-!
 # The trace-dual different of a place under completion

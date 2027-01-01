@@ -11,6 +11,10 @@ import Mathlib.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Analysis.Fredholm.LevelSet.GlobalParametric
+import TauCeti.Geometry.Symplectic.Floer.Perturbation.Basic
+import TauCeti.Analysis.Distribution.ContDiffMapSupportedIn
+import Mathlib.MeasureTheory.Measure.SeparableMeasure
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Generic regularity of families of conformal Floer data

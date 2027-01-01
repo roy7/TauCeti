@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.Extension.Basic
-public import TauCeti.Topology.Homotopy.Homotopic.Rel
-public import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
+import TauCeti.Topology.Homotopy.Homotopic.Rel
+import TauCeti.Topology.Homotopy.HomotopyEquiv.Basic
 
 /-!
 # Homotopy equivalences relative to subspaces with the homotopy extension property

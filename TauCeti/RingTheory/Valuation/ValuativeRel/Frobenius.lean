@@ -8,12 +8,15 @@ module
 public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.RingTheory.AdicCompletion.Basic
 public import Mathlib.RingTheory.Algebraic.Basic
-public import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
+import TauCeti.RingTheory.Valuation.ValuativeRel.ValueGroup
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
 import TauCeti.RingTheory.Algebraic.Basic
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Valuation.FrobeniusElement
+public import Mathlib.Topology.Algebra.Valued.ValuativeRel
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 
 /-!
 # Frobenius-type automorphisms of discretely valued field extensions

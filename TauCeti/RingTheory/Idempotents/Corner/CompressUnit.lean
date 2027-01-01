@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Ring.Invertible
-public import TauCeti.RingTheory.Idempotents.Hom
+import TauCeti.Algebra.Ring.Invertible
+import TauCeti.RingTheory.Idempotents.Hom
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Idempotents whose compressions to each other's corners are units

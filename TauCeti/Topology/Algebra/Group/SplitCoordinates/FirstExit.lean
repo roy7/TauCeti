@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Contracting
+import TauCeti.Topology.Algebra.Group.SplitCoordinates.Contracting
 import TauCeti.Dynamics.FixedPoints.FirstExit
+public import TauCeti.Topology.Algebra.Group.SplitCoordinates.Basic
+public import TauCeti.Topology.Algebra.Group.ContinuousAut.ContractingSubgroup
 
 /-!
 # Contracted nonidentity limits from first exits

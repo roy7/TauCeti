@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
 import Mathlib.Analysis.Real.Sqrt
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmallBalls
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Rescale
 
 /-!
 # Noncollapse for compact homothetic metric families

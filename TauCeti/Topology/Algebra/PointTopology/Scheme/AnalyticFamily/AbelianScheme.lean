@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.RelativeDimension
 public import TauCeti.Topology.Algebra.Group.ChartExponential
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AbelianScheme
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AbelianScheme
 public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Uniformization
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Analysis.Calculus.ContDiff.VanishingOnAxes
@@ -19,6 +19,11 @@ import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Chart
 import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.GroupScheme
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Proper
 import TauCeti.Topology.Algebra.PointTopology.Scheme.TopologicalGroup
+import TauCeti.Geometry.Toric.Analytic.Fan.Comparison.SchemePoints
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.PicardGroup
+import TauCeti.Topology.Algebra.Group.Separation
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Uniformisation of complex abelian schemes

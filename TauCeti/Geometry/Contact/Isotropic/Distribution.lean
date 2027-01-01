@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Isotropic.Glue
-public import TauCeti.Geometry.Contact.Isotropic.Neighborhood
+import TauCeti.Geometry.Contact.Isotropic.Glue
+import TauCeti.Geometry.Contact.Isotropic.Neighborhood
 import TauCeti.Geometry.Contact.Levi
 import TauCeti.Geometry.Contact.Reeb
 import TauCeti.Geometry.Manifold.VectorBundle.Bilinear.SmulRight
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
 import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+public import TauCeti.Geometry.Manifold.SmoothEmbedding.Riemannian
+public import TauCeti.Geometry.Contact.ConformalSymplecticNormal
+import TauCeti.Geometry.Contact.Flat
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Isotropic neighbourhoods of contact structures

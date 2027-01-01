@@ -7,8 +7,9 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Quotient
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Reciprocity
-public import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.Correspondence
+import TauCeti.NumberTheory.ClassFieldTheory.Global.AdmissibleModulus.Reciprocity
+import TauCeti.NumberTheory.ClassFieldTheory.GlobalExistence.Correspondence
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The ring class field of an order

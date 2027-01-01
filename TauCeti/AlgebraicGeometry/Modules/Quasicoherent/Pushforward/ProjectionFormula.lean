@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
+import TauCeti.AlgebraicGeometry.Modules.Pullback.TensorSections
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import TauCeti.AlgebraicGeometry.Modules.Pullback.BaseChange
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
@@ -14,6 +14,8 @@ import TauCeti.AlgebraicGeometry.Modules.Tensor.AffineSections
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.AlgebraicGeometry.Modules.Pushforward.Basic
 
 /-!
 # The projection formula for an affine morphism

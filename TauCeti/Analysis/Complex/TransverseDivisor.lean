@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Order
-public import TauCeti.Analysis.Contour.Argument.PowerSum
+import TauCeti.Analysis.Contour.Argument.PowerSum
 import Mathlib.Analysis.Complex.Liouville
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
 import TauCeti.Analysis.Complex.RemovableSingularity
 import TauCeti.Analysis.Polynomial.Monic.RootBound
 import TauCeti.RingTheory.Polynomial.PrescribedPowerSums
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Holomorphic divisors confined in the transverse direction

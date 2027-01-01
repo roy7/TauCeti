@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Sizes
 import TauCeti.Analysis.Normed.Ring.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Torsion values of theta functions for Appell–Humbert data

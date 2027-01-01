@@ -9,8 +9,10 @@ public import Mathlib.CategoryTheory.Groupoid
 public import Mathlib.CategoryTheory.Pi.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Equivalence
+import Mathlib.Tactic.SetLike
 
 /-!
 # Products of pseudofunctors

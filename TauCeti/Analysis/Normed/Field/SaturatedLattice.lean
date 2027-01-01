@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Valuation.SaturatedModule
-public import TauCeti.Topology.Algebra.Valued.Integer
+import TauCeti.Topology.Algebra.Valued.Integer
 public import TauCeti.Topology.MetricSpace.SphericallyComplete
 
 import Mathlib.NumberTheory.Padics.PadicIntegers
 import TauCeti.Analysis.Normed.Field.Basic
+public import Mathlib.Topology.Algebra.Valued.NormedValued
+public import Mathlib.Topology.Algebra.Valued.ValuedField
 
 /-!
 # Saturated lattices over a nonarchimedean field

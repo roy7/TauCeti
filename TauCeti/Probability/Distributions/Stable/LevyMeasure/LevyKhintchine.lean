@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Stable.CompensatedIntegral
+import TauCeti.Probability.Distributions.Stable.CompensatedIntegral
 public import TauCeti.Probability.Distributions.Stable.Exponent
 import TauCeti.Analysis.SpecialFunctions.Integrals.RationalMellin
 import TauCeti.MeasureTheory.Integral.RpowLaplace
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+public import TauCeti.Probability.Distributions.Stable.LevyMeasure.Basic
+import Mathlib.Probability.Moments.Variance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The Lévy–Khintchine formula for stable exponents

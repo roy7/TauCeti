@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Laurent.Exponent
-public import TauCeti.Analysis.Complex.RemovableSingularity
+import TauCeti.Analysis.Analytic.Laurent.Exponent
+import TauCeti.Analysis.Complex.RemovableSingularity
+public import Mathlib.Analysis.Analytic.Basic
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Global Laurent unit forms

@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.Coxeter.FiniteType.Basic
-public import TauCeti.LinearAlgebra.RootSystem.Coxeter.Graph
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Graph
+public import TauCeti.GroupTheory.Coxeter.Graph
+import TauCeti.LinearAlgebra.RootSystem.Classification
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 /-!
 # Graphs of the finite Coxeter types

@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Prod.Integral
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Kunneth.Sequence.Basic
 public import TauCeti.Algebra.Homology.PrincipalIdealRing
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.CategoryTheory.Monoidal.Limits.Preserves
 
 /-!
 # The Künneth theorem for integral Morse homology

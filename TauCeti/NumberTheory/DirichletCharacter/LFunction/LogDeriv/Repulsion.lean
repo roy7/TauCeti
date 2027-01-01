@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Meromorphic.Divisor
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 public import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Taylor
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Complex.DominantPowerSum
@@ -14,6 +14,7 @@ import TauCeti.Analysis.Meromorphic.Divisor
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.ExceptionalPole
 import TauCeti.NumberTheory.MulChar.Real
 import TauCeti.Topology.LocallyFinsupp.Multiset
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # The power-sum step of Deuring–Heilbronn repulsion

@@ -11,6 +11,7 @@ public import Mathlib.Topology.Algebra.Group.ClosedSubgroup
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Differential
 import TauCeti.Geometry.Manifold.DifferentialForm.Continuity
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Chart
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Pullback of forms in the weak Whitney topology, and closed stabilizers

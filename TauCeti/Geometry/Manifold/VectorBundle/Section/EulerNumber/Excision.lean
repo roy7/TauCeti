@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
+import TauCeti.Geometry.Manifold.VectorBundle.Section.EulerNumber
 public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.FiberMap
-public import TauCeti.Topology.VectorBundle.ZeroSection
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization.FiberMap
+import TauCeti.Topology.VectorBundle.ZeroSection
+public import TauCeti.Topology.VectorBundle.Orientation.SectionIndex
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Linearization
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Excision for signed zeros of sections

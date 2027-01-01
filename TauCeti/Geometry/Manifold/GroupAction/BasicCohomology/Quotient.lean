@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.GroupAction.BasicCohomology
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
 import TauCeti.Geometry.Manifold.DeRham.Subcomplex.OfBijOn
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Form
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import TauCeti.Geometry.Lie.Interior
 
 /-!
 # Basic cohomology of a free proper action is the de Rham cohomology of the quotient

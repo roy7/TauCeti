@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.SecondDerivative
 import TauCeti.Algebra.Ring.SquareZero
 import TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap
 import TauCeti.Analysis.Calculus.FDeriv.InverseProduct
+import TauCeti.Analysis.Calculus.FDeriv.Mul
 
 /-!
 # Fréchet calculus of the right Maurer–Cartan form

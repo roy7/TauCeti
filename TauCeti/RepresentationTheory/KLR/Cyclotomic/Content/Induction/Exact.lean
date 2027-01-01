@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Induction.Exact
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Projective
+import TauCeti.Algebra.Category.GradedModuleCat.Idempotent.Induction.Exact
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Basic
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.Induction.Projective
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Exactness of cyclotomic induction

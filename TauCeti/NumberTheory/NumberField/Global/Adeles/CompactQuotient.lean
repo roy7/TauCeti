@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.FundamentalDomain
-public import TauCeti.Topology.Instances.Matrix.Prod
+import TauCeti.NumberTheory.NumberField.Global.Adeles.FundamentalDomain
+import TauCeti.Topology.Instances.Matrix.Prod
+public import Mathlib.NumberTheory.NumberField.AdeleRing
 
 /-!
 # Compactness of the additive adele quotient

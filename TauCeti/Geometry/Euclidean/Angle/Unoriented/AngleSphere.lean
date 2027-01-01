@@ -13,6 +13,7 @@ import TauCeti.Analysis.InnerProductSpace.Sphere.Trigonometric
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.HalfAngle
 import TauCeti.Topology.Instances.ENNReal
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The unit sphere with its angle metric

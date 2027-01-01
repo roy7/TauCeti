@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.GroupTheory.FreeGroup.Merzljakov.Basic
-public import TauCeti.GroupTheory.FreeGroup.Merzljakov.Block.Insertion
+import TauCeti.GroupTheory.FreeGroup.Merzljakov.Basic
+import TauCeti.GroupTheory.FreeGroup.Merzljakov.Block.Insertion
 public import TauCeti.Logic.ForallExistsAlt
 import TauCeti.GroupTheory.FreeGroup.Basic
 import TauCeti.GroupTheory.FreeGroup.Merzljakov.Block.InsertAll
+public import Mathlib.GroupTheory.FreeGroup.Basic
 
 /-!
 # Merzljakov's theorem for a single equation over a free group

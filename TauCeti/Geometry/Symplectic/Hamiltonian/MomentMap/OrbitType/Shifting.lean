@@ -13,6 +13,9 @@ import TauCeti.Geometry.Symplectic.Manifold.Rescale
 import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 import TauCeti.Topology.Algebra.Group.SigmaCompact
 import TauCeti.Topology.Algebra.ProperAction.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit-type strata of the singular reduced space at a coadjoint orbit

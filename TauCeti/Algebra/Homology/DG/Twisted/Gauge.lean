@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.Invertible
+import TauCeti.Algebra.Homology.DG.Twisted.Invertible
 public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Units
+public import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
 
 /-!
 # Gauge transformations of twisting cocycles

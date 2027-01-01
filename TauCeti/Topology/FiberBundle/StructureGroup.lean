@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Group.Subgroup.Lattice
-public import TauCeti.Topology.FiberBundle.Trivialization
+import TauCeti.Topology.FiberBundle.Trivialization
+public import Mathlib.Topology.FiberBundle.Trivialization
 
 /-!
 # Structure groups of fibre bundles

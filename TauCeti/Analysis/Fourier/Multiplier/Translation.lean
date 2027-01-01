@@ -9,6 +9,7 @@ public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Analysis.Fourier.ChangeOfVariables
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Translation invariance of bounded Fourier multipliers

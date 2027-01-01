@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 import TauCeti.Analysis.Normed.Group.TwoSidedBound
+public import Mathlib.Topology.VectorBundle.Riemannian
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Two-sided norm bounds for families of linear maps into a Riemannian bundle

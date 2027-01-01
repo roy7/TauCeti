@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Equivalence
 public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Tensor
 public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Tensor powers of frame torsors

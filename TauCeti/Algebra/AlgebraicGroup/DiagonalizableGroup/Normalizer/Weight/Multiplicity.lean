@@ -14,6 +14,15 @@ import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Faithful
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Torus.Conjugation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Weight multiplicities recognize cocharacters of a maximal torus

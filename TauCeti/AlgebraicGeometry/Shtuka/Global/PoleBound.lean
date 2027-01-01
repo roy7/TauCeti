@@ -10,6 +10,11 @@ public import TauCeti.AlgebraicGeometry.Shtuka.Global.Coarsen
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.LineBundleAction
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.NoLeg
 public import TauCeti.AlgebraicGeometry.Shtuka.Global.TwoLeg
+import TauCeti.AlgebraicGeometry.VectorBundle.PoleBound
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Global shtukas with bounded modifications

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.PrimeIdeal
+import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.PrimeIdeal
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.EulerKronecker
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import TauCeti.Analysis.Asymptotics.Lemmas
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.Prime.PrimeIdealTheorem
 import TauCeti.NumberTheory.LFunctions.Mertens
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Linear growth of the first Dedekind zeta Riesz remainder

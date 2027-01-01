@@ -5,9 +5,24 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.BigCell
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.Vector
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.Tangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Simple
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Head
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The highest weight of a simple representation

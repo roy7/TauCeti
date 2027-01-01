@@ -8,6 +8,7 @@ module
 public import Mathlib.RepresentationTheory.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Semilinearity of conjugation on first continuous cohomology

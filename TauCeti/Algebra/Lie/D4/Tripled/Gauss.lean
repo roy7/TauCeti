@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.GroupScheme
-public import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Gauss
+import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Gauss
 
 /-!
 # Opposite-root factorization in the tripled D₄ carrier

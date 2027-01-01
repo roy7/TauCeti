@@ -10,6 +10,9 @@ import Mathlib.Analysis.Matrix.PosDef
 import Mathlib.LinearAlgebra.SesquilinearForm.Star
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Basic
 import TauCeti.LinearAlgebra.Dimension.CardEqFinrank
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Fin.Tuple.Sort
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Eigenvalue vectors of a Hermitian form relative to a Hermitian form

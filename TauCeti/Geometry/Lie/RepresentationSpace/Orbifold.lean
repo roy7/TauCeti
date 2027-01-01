@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.RepresentationSpace.Stabilizer
+import TauCeti.Geometry.Lie.RepresentationSpace.Stabilizer
 public import TauCeti.Geometry.Lie.RepresentationSpace.SurfaceGroup
-public import TauCeti.Geometry.Manifold.GroupAction.Quotient.FiniteIsotropy
+import TauCeti.Geometry.Manifold.GroupAction.Quotient.FiniteIsotropy
 import TauCeti.Topology.Algebra.ProperAction.SubMulAction
+public import TauCeti.Geometry.Manifold.Etale.Proper.Basic
+public import TauCeti.Geometry.Manifold.InducedCategory
+public import TauCeti.Topology.CategoryTheory.ActionGroupoid.Slice
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.Instances.Sigma
+public import TauCeti.GroupTheory.GroupAction.Effective
 
 /-!
 # The orbifold of regular representations of a surface group

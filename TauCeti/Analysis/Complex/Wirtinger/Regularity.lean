@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.TestBound
+import TauCeti.Analysis.Complex.Wirtinger.TestBound
 public import TauCeti.Analysis.Complex.Wirtinger.Weak
 public import TauCeti.Analysis.Sobolev.Local.Norm
-public import TauCeti.Analysis.Sobolev.TestFunctionLp.Representation
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Local
+import TauCeti.Analysis.Sobolev.TestFunctionLp.Representation
+import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.Analysis.Complex.OperatorNorm
 import TauCeti.Analysis.Sobolev.Local.Coordinates
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Interior regularity for the distributional Cauchy–Riemann equation

@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.EulerField
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Lift
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Manifold.Diffeomorph.Cotangent
+import TauCeti.Geometry.Manifold.VectorBundle.Submersion
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Liouville-preserving diffeomorphisms of cotangent bundles are cotangent lifts

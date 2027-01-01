@@ -7,7 +7,14 @@ module
 
 public import TauCeti.Algebra.Homology.DG.Bimodule.OfHom
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.DerivedTensor
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Circle
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Circle
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.From
+public import TauCeti.AlgebraicTopology.DGLocalSystem.CircleResolution
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Brown's models compute the derived tensor product with the ground ring

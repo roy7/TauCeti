@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.Galois.Infinite
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Descent
-public import TauCeti.Algebra.HopfAlgebra.Antipode
+import TauCeti.Algebra.HopfAlgebra.Antipode
 
 /-!
 # Galois invariants of a group algebra

@@ -12,6 +12,7 @@ public import TauCeti.Topology.Algebra.UnitaryGroup
 import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.TotalMass
 import TauCeti.Analysis.Matrix.UnitaryGroup.Weyl
 import TauCeti.MeasureTheory.Integral.Dilation
+import TauCeti.Topology.Algebra.Star.Unitary
 
 /-!
 # Haar probability on `U(n)`: Hermitian Cayley coordinates and torus conjugates

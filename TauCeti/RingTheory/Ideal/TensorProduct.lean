@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors, Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.RingTheory.TensorProduct.Quotient
-public import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Kernel
-public import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 public import Mathlib.RingTheory.PicardGroup
-public import TauCeti.RingTheory.Ideal.Maps
+import TauCeti.RingTheory.Ideal.Maps
 
 import Mathlib.RingTheory.TensorProduct.DirectLimitFG
 import TauCeti.Algebra.Regular.SMul

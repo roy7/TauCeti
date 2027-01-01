@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.SU2.WignerSmallD.Derivative
+import TauCeti.RepresentationTheory.SU2.WignerSmallD.Derivative
+public import TauCeti.RepresentationTheory.SU2.MatrixElement.Basic
+public import TauCeti.RepresentationTheory.SU2.Euler.Basic
+import TauCeti.Data.Matrix.Basic
 
 /-!
 # Infinitesimal operators of the irreducible representations of `SU(2)`

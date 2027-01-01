@@ -8,6 +8,8 @@ module
 public import TauCeti.Analysis.Complex.AppellHumbert.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Topology.Algebra.Module.BilinearForm
+import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Positive Appell–Humbert data, data of ample type, and the parts of the form

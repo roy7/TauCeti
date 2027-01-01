@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.QuadraticForm.Global.Predicates
 import TauCeti.NumberTheory.QuadraticForm.Global.Isotropy
+import TauCeti.NumberTheory.QuadraticForm.Global.Operations
+import TauCeti.LinearAlgebra.QuadraticForm.Witt.Cancellation
 
 /-!
 # The Hasse–Minkowski theorem for representation and isometry of forms

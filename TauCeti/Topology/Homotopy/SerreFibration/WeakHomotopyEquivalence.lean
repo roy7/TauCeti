@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Category.TopCat.Pullback
-public import TauCeti.Topology.Category.TopCat.WeakEquivalence
-public import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Category.TopCat.WeakEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 public import TauCeti.Topology.Homotopy.SerreFibration.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
-public import TauCeti.Topology.Homotopy.SerreFibration.Exact
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.Homotopy.SerreFibration.Exact
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
 
 /-!
 # Weak homotopy equivalences between Serre fibrations

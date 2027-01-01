@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Classical
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Smoothing
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.HaarAverage
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Classical
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HaarAverage.Smoothing
+import TauCeti.Geometry.Manifold.VectorBundle.Section.HaarAverage
+public import TauCeti.Topology.VectorBundle.IsometricAction
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Smoothing
+public import TauCeti.Geometry.Diffeomorphism.Group
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Haar averages of operators between bundles are equivariant

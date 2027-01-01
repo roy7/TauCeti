@@ -7,12 +7,13 @@ module
 
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Decomposition
-public import TauCeti.RingTheory.Valuation.Pair
+import TauCeti.RingTheory.Valuation.Pair
 import TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 /-!
 # The integers at a set of places and their reduction

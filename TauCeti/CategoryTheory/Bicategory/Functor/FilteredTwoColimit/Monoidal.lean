@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.FilteredTwoColimit
-public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete.PushHom.Monoidal
+import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete.PushHom.Monoidal
+public import TauCeti.CategoryTheory.Bicategory.Functor.Cat.Monoidal
 
 /-!
 # Tensoring representatives in a filtered 2-colimit

@@ -7,9 +7,16 @@ module
 
 public import TauCeti.Geometry.Contact.Sphere
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
-public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.ReducedSpace
+import TauCeti.Geometry.Symplectic.Coadjoint.Sphere
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.ReducedSpace
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Hopf
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Twisted
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.Magnetic.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.ReducedSpace
+public import TauCeti.Geometry.Manifold.DeRham.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The magnetic term of the Hopf fibration

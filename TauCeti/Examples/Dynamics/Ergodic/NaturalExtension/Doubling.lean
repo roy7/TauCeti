@@ -9,6 +9,8 @@ public import Mathlib.Topology.Instances.AddCircle.Real
 public import TauCeti.Dynamics.Ergodic.NaturalExtension.Space
 public import TauCeti.Topology.Covering.AddCircle
 import TauCeti.Topology.Circle.AddCircle
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Worked example: histories of the doubling map

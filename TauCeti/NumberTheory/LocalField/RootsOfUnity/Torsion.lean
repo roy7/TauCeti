@@ -5,9 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
-public import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+import TauCeti.NumberTheory.LocalField.RootsOfUnity.Basic
 import TauCeti.Algebra.CharP.LocalRing
+public import TauCeti.RingTheory.RootsOfUnity.PPower
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Pow.Basic
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import TauCeti.NumberTheory.LocalField.Teichmuller
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+public import TauCeti.NumberTheory.LocalField.Henselian
+import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # The group of roots of unity of a local field

@@ -11,6 +11,8 @@ import TauCeti.NumberTheory.LcmUpto
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Wild
 import TauCeti.NumberTheory.RamificationInertia.Tower
 import Mathlib.RingTheory.RamificationInertia.Ramification
+import Mathlib.NumberTheory.NumberField.Discriminant.Different
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
 
 /-!
 # Extensions of bounded degree unramified outside a finite set

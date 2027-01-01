@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Field.GeomSum
+import TauCeti.Algebra.Field.GeomSum
 public import TauCeti.MeasureTheory.Covering.DyadicCubes.NetTree
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 
 /-!
 # Ancestors in a net tree

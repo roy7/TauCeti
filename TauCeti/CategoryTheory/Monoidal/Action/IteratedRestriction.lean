@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 public import TauCeti.CategoryTheory.Monoidal.Action.FullSubcategory
-public import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
+import TauCeti.CategoryTheory.Monoidal.Action.LinearFunctor
 
 /-!
 # Comparing successive restrictions of monoidal actions

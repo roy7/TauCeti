@@ -23,6 +23,9 @@ import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Non
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Nondegenerate.Regularity
 import TauCeti.Geometry.Manifold.VectorField.Immersion
 import TauCeti.Topology.VectorBundle.Smul
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Null generators of null hypersurfaces

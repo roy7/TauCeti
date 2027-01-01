@@ -5,11 +5,13 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Degree
-public import TauCeti.AlgebraicGeometry.AbelianScheme.RelativeDimension
+import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Degree
+import TauCeti.AlgebraicGeometry.AbelianScheme.RelativeDimension
 public import TauCeti.AlgebraicGeometry.Frobenius.Relative
 import TauCeti.AlgebraicGeometry.Frobenius.Smooth
 import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+public import TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic
+public import TauCeti.AlgebraicGeometry.GroupScheme.Degree
 
 /-!
 # Relative Frobenius of abelian schemes

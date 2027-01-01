@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar.NearestUnitary
+import TauCeti.Analysis.Matrix.Polar.NearestUnitary
 public import TauCeti.Geometry.Lie.Subgroup.Unitary.NearestPoint
+public import TauCeti.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Polar.Basic
+public import Mathlib.Analysis.Matrix.Order
 
 /-!
 # The nearest-point retraction onto `U(n)` is the unitary polar factor

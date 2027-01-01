@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.Density.Chart
 public import Mathlib.MeasureTheory.Group.Measure
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import TauCeti.MeasureTheory.Function.Jacobian
+import TauCeti.Geometry.Manifold.ExtChartAt
 
 /-!
 # Mass of a density on a chart overlap

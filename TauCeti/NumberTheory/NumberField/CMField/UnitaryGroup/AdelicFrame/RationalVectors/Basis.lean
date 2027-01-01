@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
 import TauCeti.LinearAlgebra.Basis.ToMatrix
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Finite coordinates of the rational vectors of a basis

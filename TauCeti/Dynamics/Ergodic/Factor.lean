@@ -8,7 +8,7 @@ module
 public import Mathlib.Dynamics.Ergodic.Ergodic
 public import Mathlib.MeasureTheory.Measure.Prod
 public import Mathlib.MeasureTheory.Measure.Dirac.Basic
-public import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
+import TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving
 
 /-!
 # Factor maps of measure-preserving systems

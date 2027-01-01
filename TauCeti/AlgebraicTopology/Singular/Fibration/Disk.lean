@@ -7,13 +7,17 @@ module
 
 public import Mathlib.Analysis.LocallyConvex.Basic
 public import Mathlib.Topology.Homotopy.Affine
-public import TauCeti.AlgebraicTopology.Singular.Empty
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Deformation
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Singular.Fibration.Deformation
 public import TauCeti.AlgebraicTopology.Singular.MayerVietoris.SubspaceCompl
-public import TauCeti.AlgebraicTopology.Singular.Triple
-public import TauCeti.Analysis.Convex.Star
-public import TauCeti.Topology.Category.TopCat.Fiber
-public import TauCeti.Topology.Homotopy.Punctured.StarConvex
+import TauCeti.AlgebraicTopology.Singular.Triple
+import TauCeti.Analysis.Convex.Star
+import TauCeti.Topology.Category.TopCat.Fiber
+import TauCeti.Topology.Homotopy.Punctured.StarConvex
+public import TauCeti.Topology.Category.TopTriple
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Homology of a Serre fibration over a disk, relative to the boundary sphere

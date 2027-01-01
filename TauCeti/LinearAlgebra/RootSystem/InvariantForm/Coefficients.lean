@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.RootSystem.CoefficientReflection
 public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
 public import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.CoweightLattice
+import TauCeti.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
 
 /-!
 # The canonical root form on simple-root coefficients and fundamental weights

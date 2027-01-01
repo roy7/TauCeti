@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Complex.Laurent.IsolatedSingularity
 import TauCeti.Analysis.SpecialFunctions.Exp.Laurent
+import TauCeti.Analysis.Complex.Laurent.Expansion
 
 /-!
 # Checks for Laurent decompositions and isolated singularities

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.WordFiltration.Domain
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
-public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
+import TauCeti.Algebra.WordFiltration.Domain
+import TauCeti.Algebra.Lie.UniversalEnveloping.Bialgebra
+import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.Injective
 import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
+public import TauCeti.Algebra.Lie.UniversalEnveloping.PBW.AssociatedGraded
 
 /-!
 # Enveloping algebras over domains have no zero divisors

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Gronwall.Power
+import TauCeti.Analysis.ODE.Gronwall.Power
+public import Mathlib.Analysis.Calculus.Deriv.Basic
 
 /-!
 # Checks for the differential inequality `y' ≤ C yⁿ⁺¹`

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Covering.DeckChange
-public import TauCeti.Topology.Homotopy.Lifting.Basic
+import TauCeti.Topology.Covering.DeckChange
+import TauCeti.Topology.Homotopy.Lifting.Basic
 public import TauCeti.Topology.IsLocalHomeomorph.Germ
+public import Mathlib.Topology.Homotopy.Lifting
 
 /-!
 # Chart representatives and endpoint germs of covering maps

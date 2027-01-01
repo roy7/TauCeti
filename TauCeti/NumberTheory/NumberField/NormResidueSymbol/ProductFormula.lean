@@ -10,6 +10,11 @@ import Mathlib.FieldTheory.KummerExtension
 import TauCeti.FieldTheory.Kummer.Degree
 import TauCeti.NumberTheory.ClassFieldTheory.Global.LocalArtin.ProductFormula
 import TauCeti.NumberTheory.NumberField.SplittingField
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.Algebra.BigOperators.Finprod
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Hilbert's product formula for the degree-`n` norm-residue symbol

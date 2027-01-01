@@ -12,6 +12,13 @@ import TauCeti.Analysis.Complex.RiemannSurface.LocalNormalForm
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.RestrictScalars
 import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import TauCeti.Topology.VectorBundle.Hom
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import TauCeti.Geometry.Manifold.ContMDiff.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Descent of the kernel of a pulled-back Cauchy–Riemann operator across branch values

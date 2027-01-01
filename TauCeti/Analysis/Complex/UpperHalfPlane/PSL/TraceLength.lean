@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Arcosh
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
-public import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.TraceSq
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Length
+import TauCeti.Topology.Algebra.Matrix.ProjectiveSpecialLinearGroup.TraceSq
 public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 
 import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.Endpoint
+public import TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.TraceSq
+public import TauCeti.Topology.MetricSpace.TranslationLength
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.Topology.Algebra.Group.Matrix
 
 /-!
 # Trace formula for hyperbolic translation length

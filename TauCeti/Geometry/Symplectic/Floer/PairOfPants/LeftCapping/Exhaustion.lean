@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
+import TauCeti.Analysis.Sobolev.Conformal.Exhaustion
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.W1p
 import TauCeti.Analysis.SpecialFunctions.SmoothTransition
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Exhaustion
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping.Sobolev
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
 
 /-!
 # Maps with `Lᵖ` orthonormal jets lie in `W^{1,p}_0` of the capped surface

@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Perturbation
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Smul
-public import TauCeti.Analysis.Calculus.Morse.MorseSmale.SplitModel
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.Perturbation
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.Smul
+import TauCeti.Analysis.Calculus.Morse.MorseSmale.SplitModel
 import Mathlib.Analysis.Normed.MulAction
 import TauCeti.Analysis.Calculus.Gradient
+public import TauCeti.Analysis.Calculus.Morse.SplitModel
+public import TauCeti.Analysis.Calculus.Morse.MorseSmale.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Checks for the Morse–Smale condition and its genericity

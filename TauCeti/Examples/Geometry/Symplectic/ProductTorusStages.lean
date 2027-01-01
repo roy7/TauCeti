@@ -11,6 +11,11 @@ public import TauCeti.Geometry.Manifold.Instances.PUnit
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Stages.InvariantValue
 import TauCeti.Algebra.AddCircle
 import TauCeti.Geometry.Manifold.Submersion.Split
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Smooth
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import TauCeti.Geometry.Manifold.MFDeriv.Pi
+import TauCeti.Geometry.Lie.InvariantVectorField.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 
 /-!
 # Examples: reduction in stages for the product torus on `ℂ²`
@@ -73,6 +78,8 @@ presentation is checked on its pulled-back form, not only on its points.
 * E. Meinrenken, *Symplectic geometry*, lecture notes, University of Toronto, 2000,
   Proposition 8.13 (reduction in stages for a product group).
 -/
+
+
 
 public section
 
@@ -630,6 +637,8 @@ theorem firstStageProjection_surjective : Surjective firstStageProjection := fun
     mem_levelSubMulAction_firstCircle_iff.2 (by simp)⟩, ?_⟩
   ext i <;> obtain rfl := Subsingleton.elim i 0 <;> simp [firstStageProjection]
 
+set_option synthInstance.maxHeartbeats 100000 in
+-- the order of the imports makes this instance search slow
 /-- **The fibres of the first-stage projection are the orbits of the first circle.** -/
 theorem firstStageProjection_eq_iff (z z' : Z₁) :
     firstStageProjection z = firstStageProjection z' ↔ ∃ k : S¹, k • (z' : ℂ²) = z := by
@@ -770,6 +779,8 @@ local notation "residualAtlas" =>
   isEquivariantMomentMap_residualMomentMap.levelSubMulActionChartedSpace 0
     differential_residual_surjective finrank_residual
 
+set_option synthInstance.maxHeartbeats 100000 in
+-- the order of the imports makes this instance search slow
 /-- **The residual circle acts transitively on its level**, the unit circle of `ℂ`: the second
 reduced space is a point. -/
 theorem exists_smul_eq_residual (y y' : Z₂) : ∃ r : S¹, r • (y' : ℂ¹) = y := by

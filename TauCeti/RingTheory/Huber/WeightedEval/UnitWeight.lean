@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Monoid.MulUnit
-public import TauCeti.RingTheory.Huber.Normed
-public import TauCeti.RingTheory.Huber.WeightedEval.Finite
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.RingTheory.Huber.WeightedEval.Finite
 
 import Mathlib.Analysis.Normed.Unbundled.IsPowMulFaithful
 import TauCeti.Analysis.Normed.Ring.MulUnit
+public import TauCeti.RingTheory.Huber.WeightedEval.Basic
+public import TauCeti.RingTheory.Huber.Basic
 
 /-!
 # Evaluation bounds for singleton and unit weights in normed rings

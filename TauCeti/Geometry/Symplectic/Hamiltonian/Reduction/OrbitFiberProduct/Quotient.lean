@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduc
 import TauCeti.Geometry.Manifold.GroupAction.Quotient.Submersion
 import TauCeti.Geometry.Manifold.GroupAction.Restrict
 import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The quotient of the orbit fibre product by `G`

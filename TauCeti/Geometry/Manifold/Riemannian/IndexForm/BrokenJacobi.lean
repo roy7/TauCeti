@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Piecewise
-public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.ShortSegment
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.BoundaryValue
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.ShortSegment
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.BoundaryValue
 public import TauCeti.LinearAlgebra.BilinearForm.NegativeIndex
 import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Smoothness
 import Mathlib.LinearAlgebra.Projection
 import TauCeti.Data.Fin.Basic
 import TauCeti.Order.Interval.Set.RealGrid
 import TauCeti.Order.Interval.Set.Subdivision
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Existence
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Conjugate.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
 
 /-!
 # Broken Jacobi fields

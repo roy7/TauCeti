@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 public import TauCeti.LinearAlgebra.QuadraticForm.Prod
 public import TauCeti.LinearAlgebra.TensorProduct.Graded.Map
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Prod.Basic
 
 /-!
 # Naturality of the orthogonal-sum decomposition of Clifford algebras

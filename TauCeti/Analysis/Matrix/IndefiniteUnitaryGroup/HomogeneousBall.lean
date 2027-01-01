@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.Matrix
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Bessel.HomogeneousCoordinates
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Bessel
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
 import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Homogeneous balls in the group `U⁰` of the split form

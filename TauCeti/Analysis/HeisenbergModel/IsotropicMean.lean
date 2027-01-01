@@ -9,6 +9,7 @@ public import TauCeti.Analysis.HeisenbergModel.Basic
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import Mathlib.MeasureTheory.Group.Integral
 import TauCeti.Topology.Algebra.Group.Quotient.Periodic
+import TauCeti.GroupTheory.Coset.Basic
 
 /-!
 # Means of invariant forms over isotropic quotients

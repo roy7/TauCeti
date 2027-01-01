@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DerivedCategory.RightDerivedFunctor.Basic
-public import TauCeti.Algebra.Homology.HomotopyCategory.Functor
+import TauCeti.Algebra.Homology.HomotopyCategory.Functor
 
 /-!
 # Exact postcomposition of unbounded right derived functors

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Convex.Deriv
-public import TauCeti.Analysis.Convex.Differentiability
+import TauCeti.Analysis.Convex.Deriv
+import TauCeti.Analysis.Convex.Differentiability
 public import Mathlib.Analysis.Normed.Affine.Isometry
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Convex.Continuous
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.Topology.LocallyConstant.Basic
+import TauCeti.Analysis.Convex.EffectiveDomain.Basic
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Group.Measure
 
 /-!
 # Convex functions with the same derivative differ by a constant

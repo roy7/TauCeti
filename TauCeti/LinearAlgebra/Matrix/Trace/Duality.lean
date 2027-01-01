@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Trace
-public import TauCeti.Data.Matrix.Basis
+import TauCeti.Data.Matrix.Basis
 
 /-!
 # Trace duality for square matrices

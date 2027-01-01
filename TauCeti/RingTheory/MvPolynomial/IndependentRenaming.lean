@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fintype.Perm
-public import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
-public import TauCeti.RingTheory.MvPolynomial.Prime
+import TauCeti.LinearAlgebra.LinearIndependent.MonoidHom
+import TauCeti.RingTheory.MvPolynomial.Prime
+public import Mathlib.Algebra.MvPolynomial.Rename
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 /-!
 # Independence of polynomial renaming operators

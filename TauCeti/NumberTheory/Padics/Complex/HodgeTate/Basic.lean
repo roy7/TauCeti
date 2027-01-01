@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
-public import TauCeti.NumberTheory.Padics.Complex.GaloisAction
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
 import TauCeti.NumberTheory.Padics.Complex.TateTwist
+public import Mathlib.NumberTheory.Padics.Complex
+public import Mathlib.Analysis.Normed.Field.Instances
 
 /-!
 # Twisted-stable subspaces of `ℂ_p^ι`

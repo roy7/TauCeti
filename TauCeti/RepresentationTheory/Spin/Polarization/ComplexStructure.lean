@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Complex.QuadraticForm
-public import TauCeti.RepresentationTheory.Spin.Polarization.Complement
+import TauCeti.Geometry.Symplectic.Complex.QuadraticForm
+import TauCeti.RepresentationTheory.Spin.Polarization.Complement
 -- Private: the parity of the real dimension is used only inside proofs.
 import TauCeti.Geometry.Symplectic.Finrank
+public import TauCeti.Geometry.Symplectic.Complex.Complexification
+import TauCeti.LinearAlgebra.QuadraticForm.BaseChange
+public import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+public import TauCeti.RepresentationTheory.Spin.Polarization.Basic
 
 /-!
 # The polarization of a complexified quadratic space by a complex structure

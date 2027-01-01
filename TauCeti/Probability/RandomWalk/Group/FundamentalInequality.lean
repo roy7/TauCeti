@@ -11,6 +11,7 @@ public import TauCeti.Probability.RandomWalk.Group.Speed
 import TauCeti.GroupTheory.Finiteness
 import TauCeti.InformationTheory.PartitionEntropy.WordLength
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The fundamental inequality between entropy, speed and growth

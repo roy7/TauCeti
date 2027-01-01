@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.SkorokhodSpace.ReflectFrom
+import TauCeti.Probability.Process.SkorokhodSpace.ReflectFrom
 
 /-!
 # Examples: reflection from height `0`, and restarting at a zero of the reflected path

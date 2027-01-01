@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.Holder
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Analysis.Normed.Module.DoubleDual
-public import TauCeti.MeasureTheory.Function.Lp.ScalarEvaluation
+import TauCeti.MeasureTheory.Function.Lp.ScalarEvaluation
 public import TauCeti.MeasureTheory.Integral.Pettis.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.MeasureTheory.Function.Holder

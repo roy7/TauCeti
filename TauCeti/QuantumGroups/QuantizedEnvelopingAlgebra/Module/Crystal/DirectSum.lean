@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.Crystal.Operators
-public import TauCeti.RepresentationTheory.Crystal.Basis.DirectSum
+import TauCeti.RepresentationTheory.Crystal.Basis.DirectSum
 import TauCeti.Algebra.DirectSum.Submodule
+public import TauCeti.RepresentationTheory.Crystal.Basis.Basic
+public import TauCeti.Algebra.DirectSum.Internal
 
 /-!
 # Crystal bases of direct sums of modules over a quantized enveloping algebra

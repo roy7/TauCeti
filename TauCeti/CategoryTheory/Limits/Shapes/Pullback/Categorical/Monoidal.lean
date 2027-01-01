@@ -7,8 +7,8 @@ module
 
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Categorical.Basic
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
-import TauCeti.CategoryTheory.Monoidal.Braided.Basic
-import TauCeti.CategoryTheory.Monoidal.Functor.TensorObjHom
+public import TauCeti.CategoryTheory.Monoidal.Braided.Basic
+public import TauCeti.CategoryTheory.Monoidal.Functor.TensorObjHom
 public import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 
 /-!

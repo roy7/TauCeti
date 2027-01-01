@@ -12,6 +12,7 @@ import TauCeti.RingTheory.FormalGroup.Height.Basic
 import TauCeti.RingTheory.LocalRing.Module
 import TauCeti.RingTheory.PowerSeries.Order
 import Mathlib.FieldTheory.Finite.GaloisField
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Height of a formal module

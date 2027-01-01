@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.Lorentz
+import TauCeti.Analysis.Normed.Interpolation.Lorentz
 import TauCeti.Data.ENNReal.InterpolatedExponent
 import TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral
+public import TauCeti.Analysis.Normed.Interpolation.Lebesgue
+public import TauCeti.Analysis.Normed.Interpolation.RealMethod.Basic
+public import TauCeti.MeasureTheory.Function.Lorentz
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Lorentz functions in the real interpolation spaces of `(L^{p₀}, L^{p₁})`

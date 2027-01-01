@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.InvariantForm.Basic
-public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Multiplicity
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Multiplicity
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Spectrum
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import TauCeti.LinearAlgebra.SesquilinearForm.AdjointPair
+public import TauCeti.Algebra.Lie.Multiplicity
+public import TauCeti.Algebra.Lie.Sl2.Standard
+public import TauCeti.Algebra.Lie.Sl2.TripleOrZero.Basic
+import TauCeti.Algebra.Lie.Dual
+public import Mathlib.Algebra.Lie.InvariantForm
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Invariant forms on a module restricted along a triple

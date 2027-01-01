@@ -8,11 +8,13 @@ module
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Dilation
 public import TauCeti.MeasureTheory.Function.L2Space.HalfLineTranslate
-public import TauCeti.Probability.Determinantal.Count
+import TauCeti.Probability.Determinantal.Count
 public import TauCeti.Probability.RandomMatrices.BetaEnsemble.Hermite.Basic
 import Mathlib.Data.Nat.Factorial.SuperFactorial
 import TauCeti.Analysis.SpecialFunctions.Hermite.Function.Tail
 import TauCeti.Data.Nat.Factorial.SuperFactorial
+public import TauCeti.Probability.PointProcess.ParticleCount
+public import TauCeti.Probability.Determinantal.Ensemble
 
 /-!
 # The Hermite ensemble at `β = 2` is determinantal

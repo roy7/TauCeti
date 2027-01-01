@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Banach
-public import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
-public import TauCeti.Topology.ApproximateUnit
+import TauCeti.Analysis.Normed.Algebra.Multiplier.Basic
+import TauCeti.Topology.ApproximateUnit
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
+public import Mathlib.Analysis.CStarAlgebra.Multiplier
+public import Mathlib.Topology.ApproximateUnit
 
 /-!
 # Double centralizers of nondegenerate Banach algebras

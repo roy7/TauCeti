@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Real.Sqrt
-public import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Eigenspace.Quadratic
+public import Mathlib.Combinatorics.SimpleGraph.StronglyRegular
+import TauCeti.Combinatorics.SimpleGraph.AdjMatrix.Basic
 
 /-!
 # The spectrum of a strongly regular graph

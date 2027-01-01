@@ -8,6 +8,10 @@ module
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.DGCategory
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Restriction.Basic
 public import TauCeti.CategoryTheory.DG.Functor.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Restriction of right A-infinity modules as a DG functor

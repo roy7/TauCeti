@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.CotangentGeneratingFunction
-public import TauCeti.Dynamics.Billiard.Measure
+import TauCeti.Dynamics.Billiard.CotangentGeneratingFunction
+import TauCeti.Dynamics.Billiard.Measure
 public import TauCeti.Dynamics.Billiard.Symplectic
 import Mathlib.Analysis.Calculus.Deriv.CompMul
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
+import TauCeti.Dynamics.Billiard.Smooth
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Determinant.Prod
 
 /-!
 # The billiard map in period-one coordinates

@@ -9,7 +9,9 @@ public import Mathlib.Algebra.Field.Rat
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.Determinant.Basic
-public import TauCeti.RingTheory.CubicRing.IndexForm
+import TauCeti.RingTheory.CubicRing.IndexForm
+public import Mathlib.LinearAlgebra.DFinsupp
+public import Mathlib.LinearAlgebra.Basis.Defs
 
 /-!
 # Checks for the index form of a based cubic ring

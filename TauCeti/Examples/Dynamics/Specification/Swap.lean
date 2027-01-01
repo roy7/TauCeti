@@ -11,6 +11,8 @@ import Mathlib.Order.Interval.Finset.Fin
 import Mathlib.Dynamics.PeriodicPts.Defs
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import TauCeti.Data.Fin.PartialProd
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The swap of two points: weak specification without strong specification

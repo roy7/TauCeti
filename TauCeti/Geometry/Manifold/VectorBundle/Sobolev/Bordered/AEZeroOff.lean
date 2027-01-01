@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.AEZeroOff
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.ExtensionByZero
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.ExtensionByZero
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Bordered.SMul
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Bordered Sobolev sections vanishing off a set, and extension by zero from one chart

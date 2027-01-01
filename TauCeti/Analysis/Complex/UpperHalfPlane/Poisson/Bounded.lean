@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Function
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.PositiveHarmonic
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.VagueLimit
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.PositiveHarmonic
+import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.VagueLimit
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 import TauCeti.MeasureTheory.Measure.Vague
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Bounded harmonic and holomorphic functions on the upper half-plane are Poisson integrals

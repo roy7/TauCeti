@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
+import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Endomorphism
 import TauCeti.Algebra.Module.LinearMap.End
+public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.Module.Basic
 
 /-!
 # Telescope maps of sequences on derived complete modules

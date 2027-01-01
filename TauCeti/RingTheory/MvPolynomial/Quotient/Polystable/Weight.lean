@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Order.Group.DiagonalQuotient
+import TauCeti.Algebra.Order.Group.DiagonalQuotient
 public import TauCeti.RingTheory.MvPolynomial.Quotient.Polystable.Character
 import Mathlib.Algebra.Order.Ring.Finset
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Data.Finsupp.Weight.Single
 import TauCeti.RingTheory.MvPolynomial.Quotient.Basic
+import TauCeti.Algebra.MvPolynomial.Monomial
 
 /-!
 # Weights and normalized monomials of a polystable block

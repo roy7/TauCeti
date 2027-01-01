@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 import TauCeti.Data.Set.Function
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Extension by zero of functions vanishing at infinity along open embeddings

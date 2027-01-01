@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
 public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Lebesgue
-public import TauCeti.Analysis.Normed.Interpolation.Lebesgue
+import TauCeti.Analysis.Normed.Interpolation.Lebesgue
 import Mathlib.Analysis.Complex.Hadamard
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lp
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
@@ -18,6 +18,9 @@ import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Function.SimpleFunc.Basic
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import Mathlib.Analysis.Normed.Module.HahnBanach
 
 /-!
 # The complex interpolation space of the Lebesgue couple is `Lᵖ`

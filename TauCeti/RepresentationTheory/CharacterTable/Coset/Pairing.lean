@@ -12,6 +12,8 @@ import TauCeti.RepresentationTheory.Character.CyclotomicPolynomial
 import TauCeti.RepresentationTheory.Character.QuotientInvariants
 import TauCeti.RepresentationTheory.CharacterTable.CoefficientAction
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Specialization
+import TauCeti.RepresentationTheory.FDRep.Basic
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # Divisibility of character pairings from coset orthogonality

@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.BundleProduct.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Complex.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.WaveFrontSet.NormalTopology.Bundle.Product
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of the product of distributional sections of complex bundles

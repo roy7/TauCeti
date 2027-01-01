@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Kernel.Invariance
-public import TauCeti.Probability.MarkovChain.Examples.Cycle
-public import TauCeti.Probability.MarkovChain.RatioLimit
+import TauCeti.Probability.Kernel.Invariance
+import TauCeti.Probability.MarkovChain.Examples.Cycle
+import TauCeti.Probability.MarkovChain.RatioLimit
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples: time averages of Markov chains on two states

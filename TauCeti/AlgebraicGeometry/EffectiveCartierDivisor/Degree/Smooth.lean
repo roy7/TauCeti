@@ -5,9 +5,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Addition
+import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Addition
 import TauCeti.AlgebraicGeometry.Morphisms.FinitePresentation.FiniteFlatDescent
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.SourceDescent
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Degree.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.RelativeDimension
+import TauCeti.CategoryTheory.Comma.Over
 
 /-!
 # Smoothness of schemes of effective divisors

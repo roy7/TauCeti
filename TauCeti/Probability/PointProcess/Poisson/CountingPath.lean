@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.OccurrenceTime.CountingPath
-public import TauCeti.Probability.PointProcess.Poisson.Temporal
-public import TauCeti.Probability.PointProcess.Poisson.Thinning
+import TauCeti.Probability.PointProcess.Poisson.Temporal
+import TauCeti.Probability.PointProcess.Poisson.Thinning
 import TauCeti.Probability.Kernel.Composition.MeasureCompProd
+import TauCeti.Probability.PointProcess.Poisson.Count
+public import TauCeti.Probability.PointProcess.Poisson.Basic
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import TauCeti.MeasureTheory.Measure.NNReal
+import TauCeti.MeasureTheory.Measure.Typeclasses.Finite
+import Mathlib.Algebra.Order.Floor.Extended
 
 /-!
 # Poisson count processes as Poisson random measures

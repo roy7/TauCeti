@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet
+import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet
 import TauCeti.Analysis.Fredholm.LevelSet.Basic
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.ZeroSet.Puncture
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
 
 /-!
 # Regular rigid Floer solutions on a punctured surface are isolated among classical solutions

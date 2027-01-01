@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Injective.Bidual
-public import TauCeti.RingTheory.Artinian.LinearMap
-public import TauCeti.RingTheory.MatlisDuality.Artinian
-public import TauCeti.RingTheory.MatlisDuality.Endomorphism
+import TauCeti.Algebra.Module.Injective.Bidual
+import TauCeti.RingTheory.Artinian.LinearMap
+import TauCeti.RingTheory.MatlisDuality.Artinian
+import TauCeti.RingTheory.MatlisDuality.Endomorphism
 import TauCeti.Algebra.Module.Dual.Bidual
+import TauCeti.Algebra.Module.Injective.Cogenerator.LocalRing
+import TauCeti.Algebra.Module.Injective.Cogenerator.Basic
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
+public import Mathlib.RingTheory.Artinian.Defs
+public import Mathlib.RingTheory.Noetherian.Defs
 
 /-!
 # Matlis duality for finitely generated modules

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.BundleMap
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Module
-public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Linearization
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Linearization
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.Operator
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Coordinates
@@ -19,6 +19,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Pullback
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
 import TauCeti.Geometry.Symplectic.JHolomorphic.Naturality
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chart
+import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized Cauchy–Riemann operator and target maps

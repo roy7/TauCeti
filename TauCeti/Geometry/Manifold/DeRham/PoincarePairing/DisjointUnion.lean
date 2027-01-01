@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
-public import TauCeti.Geometry.Manifold.DeRham.DisjointUnion
+import TauCeti.Geometry.Manifold.DeRham.DisjointUnion
 
 /-!
 # The Poincaré pairing on a disjoint union of open sets

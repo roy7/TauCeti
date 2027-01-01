@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
+import TauCeti.GroupTheory.Coxeter.KazhdanLusztig.Inversion
 import TauCeti.Algebra.Polynomial.Laurent.NegativePart
 import TauCeti.LinearAlgebra.Basis.BarInvariant
+public import TauCeti.GroupTheory.Coxeter.Hecke.Bar
+public import TauCeti.GroupTheory.Coxeter.Hecke.Basis
+public import TauCeti.GroupTheory.Coxeter.Bruhat.Basic
+public import TauCeti.Algebra.Polynomial.Laurent.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The Kazhdan–Lusztig basis of an Iwahori–Hecke algebra

@@ -5,9 +5,14 @@ Authors: Jon Crall, GPT-6
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.Overlap
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
-public import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.FrameResidual
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.Overlap
+import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.FrameResidual
+import TauCeti.Analysis.InnerProductSpace.YuWangSamworth.Basic
+public import TauCeti.Analysis.InnerProductSpace.Spectral.Eigenframe
+public import TauCeti.Analysis.InnerProductSpace.Projection.FrobeniusSine
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.SpanProjection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Population-gap Frobenius sin-theta bound

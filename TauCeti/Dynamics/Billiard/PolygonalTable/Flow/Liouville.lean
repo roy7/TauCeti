@@ -12,6 +12,10 @@ import TauCeti.Dynamics.Billiard.PolygonalTable.Measurable
 import TauCeti.MeasureTheory.Group.Circle.LinearIsometry
 import TauCeti.MeasureTheory.Measure.PiecewiseImage
 import TauCeti.MeasureTheory.Measure.Subtype
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The billiard flow preserves the Liouville measure

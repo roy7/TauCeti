@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExplicitEl
 public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.ExchangeRelations
 import Mathlib.Tactic.LinearCombination
 import TauCeti.LinearAlgebra.End.OrderTwoThree
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PermutationModule
 
 /-!
 # Exchange relations for Popa–Zagier's explicit element

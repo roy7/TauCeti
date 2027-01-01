@@ -9,6 +9,10 @@ public import Mathlib.Data.Matrix.ColumnRowPartitioned
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.NumberTheory.MulChar.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Frame
+import TauCeti.Data.Matrix.Block
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Matched functions on complementary matrix blocks

@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
-public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.CLMApply
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp
 public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Analysis.Calculus.BumpFunction.DerivativeApproximation
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
+import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.WithSeminorms
+public import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Topology
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Smooth maps are dense in the `C^N` maps

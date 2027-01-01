@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.Padics.AlgebraicClosure.ComplexEmbed
 import TauCeti.NumberTheory.Padics.Basic
 import TauCeti.NumberTheory.Padics.Cardinality
 import TauCeti.NumberTheory.Padics.RatCast
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Algebra.CharP.IntermediateField
 
 /-!
 # Algebraic integers from `p`-adic embeddings

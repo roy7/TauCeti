@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Coefficients
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
+import TauCeti.AlgebraicTopology.DGLocalSystem.Transport
 public import TauCeti.Geometry.Manifold.Morse.DG.TwistedComplex
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex is functorial in its coefficients

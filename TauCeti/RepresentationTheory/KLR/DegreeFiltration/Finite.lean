@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Spanning
+import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Spanning
 import TauCeti.GroupTheory.Coxeter.Length
+public import TauCeti.RepresentationTheory.KLR.DegreeFiltration.Basic
+import TauCeti.RepresentationTheory.KLR.Graded.Finite
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Finiteness and a lower bound for the coloured degree filtration

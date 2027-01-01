@@ -9,6 +9,11 @@ public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.TaubesCount
 import TauCeti.Geometry.Symplectic.JHolomorphic.ConfigurationCount.SplitOff
 import TauCeti.Geometry.Symplectic.JHolomorphic.PointConfigurationCount.SplitOff
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SphereCount
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Intersection
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Exceptional spheres split off Taubes's count

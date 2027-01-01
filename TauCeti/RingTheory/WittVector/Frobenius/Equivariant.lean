@@ -8,6 +8,12 @@ module
 public import TauCeti.RingTheory.WittVector.Dwork
 
 import TauCeti.RingTheory.DeltaRing.WittVector
+import TauCeti.RingTheory.WittVector.Frobenius.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Witt lifting along a Frobenius lift

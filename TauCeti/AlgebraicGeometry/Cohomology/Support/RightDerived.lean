@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.Support
+import TauCeti.AlgebraicGeometry.Cohomology.Support
 public import TauCeti.AlgebraicGeometry.Cohomology.Support.Sheaf
-public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.GlobalSections
-public import TauCeti.Algebra.Homology.Ext.AcyclicResolution
+import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.GlobalSections
+import TauCeti.Algebra.Homology.Ext.AcyclicResolution
 import TauCeti.AlgebraicGeometry.Cohomology.Flasque
+import TauCeti.Algebra.Homology.Single.Kernel
+public import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.CategoryTheory.Sites.Limits
+import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-!
 # Cohomology with supports is the right derived functor of supported sections

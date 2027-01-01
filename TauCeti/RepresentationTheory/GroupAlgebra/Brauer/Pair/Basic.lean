@@ -13,6 +13,8 @@ import TauCeti.Algebra.MonoidAlgebra.MapDomain
 import TauCeti.GroupTheory.Nilpotent.Normalizer
 import TauCeti.GroupTheory.PGroup.FixedPointSum
 import TauCeti.GroupTheory.Subgroup.Centralizer
+import TauCeti.RingTheory.Idempotents.Primitive.Central
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Brauer pairs

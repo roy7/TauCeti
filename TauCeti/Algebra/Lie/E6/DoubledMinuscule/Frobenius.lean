@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.Algebra.Group.End
-public import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
+import TauCeti.Algebra.AlgebraicGroup.Frobenius.GeneralLinear
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.PointsFunctor
 -- The toral-closure Frobenius is used only inside the proof of `frobenius_weightTorusPoints`, so
 -- it is imported privately rather than re-exported to consumers of this module.
 import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Frobenius
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Frobenius
+public import TauCeti.Algebra.CharP.Frobenius.Fixed
+public import TauCeti.GroupTheory.FixedSubgroup
 
 /-!
 # The Frobenius of the doubled type-E6 minuscule carrier

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basis
-public import TauCeti.RingTheory.MvPolynomial.RegularSequence
+import TauCeti.RingTheory.MvPolynomial.RegularSequence
+public import Mathlib.RingTheory.Regular.RegularSequence
 
 /-!
 # The generators of a basis form a weakly regular sequence of the symmetric algebra

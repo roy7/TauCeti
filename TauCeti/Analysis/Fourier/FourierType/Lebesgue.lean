@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.FourierType.Basic
-public import TauCeti.MeasureTheory.Function.Lp.Linfty.Sigma
+import TauCeti.MeasureTheory.Function.Lp.Linfty.Sigma
 import TauCeti.Analysis.Fourier.FourierType.SequenceSpace
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Lp.DisjointIndicator
 import TauCeti.MeasureTheory.Function.Lp.Linfty.DisjointIndicator
 import TauCeti.MeasureTheory.Function.Lp.Operator.TensorExtension.Lebesgue
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Fourier type of Lebesgue spaces

@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Fin.Sum
-public import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
+import TauCeti.Data.Fin.Sum
+import TauCeti.LinearAlgebra.Matrix.OrthogonalGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Block
 import TauCeti.LinearAlgebra.Matrix.Diagonal

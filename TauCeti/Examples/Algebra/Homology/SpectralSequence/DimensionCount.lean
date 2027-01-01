@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Filtration.Graded
-public import TauCeti.Algebra.Homology.HomologicalComplex.Double
-public import TauCeti.Algebra.Homology.SpectralSequence.DimensionCount
+import TauCeti.Algebra.Homology.HomologicalComplex.Double
+import TauCeti.Algebra.Homology.SpectralSequence.DimensionCount
+public import TauCeti.Algebra.Homology.SpectralSequence.Convergence.Basic
+public import Mathlib.Algebra.Homology.Double
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.RingTheory.Finiteness.Defs
 
 /-!
 # The dimension count is strict when `d_2 ≠ 0`

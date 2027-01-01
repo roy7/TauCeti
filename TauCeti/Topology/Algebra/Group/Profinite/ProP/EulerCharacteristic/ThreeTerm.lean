@@ -5,12 +5,30 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicallyFinitelyGenerated
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteCohomology
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ConnectingMapComparison
+import TauCeti.RepresentationTheory.Homological.ContCohomology.H2ZMod
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicallyFinitelyGenerated
+import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp.Explicit
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.EulerCharacteristic.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FiniteCohomology
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.FixedPoints
+public import TauCeti.Topology.Algebra.ConstMulAction.ZMod
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree.Module
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Shapiro.Basic
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+import TauCeti.RepresentationTheory.Homological.ContCohomology.LongExact
+public import TauCeti.Topology.Algebra.Group.Profinite.Rank
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+public import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import Mathlib.Topology.Separation.Connected
+import Mathlib.Data.EReal.Inv
+import TauCeti.GroupTheory.Index.Exact
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # The three-term Euler formula for pro-`p` groups

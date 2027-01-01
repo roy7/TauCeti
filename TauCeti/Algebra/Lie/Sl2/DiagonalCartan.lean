@@ -10,11 +10,13 @@ public import Mathlib.Algebra.Lie.Weights.RootSystem
 public import Mathlib.Algebra.CharP.Invertible
 public import Mathlib.LinearAlgebra.RootSystem.Base
 public import TauCeti.Algebra.Lie.GeneralLinear.Radical
-public import TauCeti.Algebra.Lie.SpecialLinear.Diagonal
-public import TauCeti.Algebra.Lie.Sl2.Basic
+import TauCeti.Algebra.Lie.SpecialLinear.Diagonal
+import TauCeti.Algebra.Lie.Sl2.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import TauCeti.LinearAlgebra.Matrix.Diagonal
+public import TauCeti.Algebra.Lie.GeneralLinear.DiagonalCartan
+public import TauCeti.Algebra.Lie.GeneralLinear.Finrank
 
 /-!
 # The diagonal Cartan subalgebra and the positive base of `sl₂`

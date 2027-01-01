@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Boundary
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Representation
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Boundary
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Representation
 public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Right.Bicategory
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Right
-public import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Pasting
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Right
+import TauCeti.CategoryTheory.DoubleCategory.Adjunction.Vertical.Pasting
 public import TauCeti.CategoryTheory.Bicategory.Path.Bracketing
 import TauCeti.CategoryTheory.Iso.HEq
 

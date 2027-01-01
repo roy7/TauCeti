@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.SelfDualQuadraticTwoForm
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Algebra
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.HalfSpinor
 import TauCeti.Analysis.Calculus.Bilinear
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Density.BesselPotential.Smooth
+public import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The Seiberg–Witten quadratic map on Sobolev spaces

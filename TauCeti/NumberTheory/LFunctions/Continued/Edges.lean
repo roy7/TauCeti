@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Continued.FunctionalEquation
-public import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
+import TauCeti.NumberTheory.LFunctions.Continued.FunctionalEquation
+import TauCeti.NumberTheory.LFunctions.GammaFactor.Vertical
 import TauCeti.NumberTheory.LSeries.Continuity
+public import TauCeti.NumberTheory.LFunctions.Continued.Basic
+public import TauCeti.NumberTheory.LFunctions.Data.AnalyticConductor.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The two edges of the convexity strip

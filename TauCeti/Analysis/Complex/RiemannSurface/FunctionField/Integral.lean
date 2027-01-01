@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
+import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Degree
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Order
 import Mathlib.RingTheory.Polynomial.IsIntegral
 import TauCeti.RingTheory.Valuation.Root.Monic
+public import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.Comap
+public import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integral functions over a finite map to the sphere

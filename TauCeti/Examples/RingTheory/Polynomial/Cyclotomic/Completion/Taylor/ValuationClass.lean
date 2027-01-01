@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.ValuationClass
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.ValuationClass
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Localization.Int
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Checks for the domain factors over `ℤ[1/Δ]`

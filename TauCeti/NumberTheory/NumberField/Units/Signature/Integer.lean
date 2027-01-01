@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Order.Ring.Units
-public import TauCeti.NumberTheory.NumberField.Units.Signature.Surjective
+import TauCeti.NumberTheory.NumberField.Units.Signature.Surjective
+public import TauCeti.NumberTheory.NumberField.Units.Signature.Basic
 
 /-!
 # The total sign homomorphism of a number field, valued in `ℤˣ`

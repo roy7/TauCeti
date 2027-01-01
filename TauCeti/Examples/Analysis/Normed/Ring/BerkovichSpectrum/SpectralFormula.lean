@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Algebra.TrivSqZeroExt
+import TauCeti.Analysis.Normed.Algebra.TrivSqZeroExt
 public import Mathlib.NumberTheory.Padics.PadicNumbers
 public import TauCeti.Analysis.Normed.Ring.DualNumber
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Basic
 
 import TauCeti.Algebra.TrivSqZeroExt.Basic
+public import Mathlib.Analysis.Normed.Algebra.TrivSqZeroExt
+public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
+public import Mathlib.Analysis.Normed.Unbundled.SmoothingSeminorm
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Concrete Berkovich spectra and checks for Berkovich's spectral formula

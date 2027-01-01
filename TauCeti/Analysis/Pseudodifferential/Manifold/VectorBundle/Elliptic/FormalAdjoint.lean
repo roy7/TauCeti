@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Index
 import TauCeti.Topology.VectorBundle.FiniteDimensional
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
+public import TauCeti.Geometry.Manifold.Measure.SmoothDensity
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The index of the formal adjoint of an elliptic operator between bundles

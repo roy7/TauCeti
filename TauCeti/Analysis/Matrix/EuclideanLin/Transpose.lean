@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 import TauCeti.Analysis.Matrix.EuclideanLin
 import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Moving a matrix across the inner product of Euclidean space

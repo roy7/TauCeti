@@ -7,6 +7,10 @@ module
 
 public import TauCeti.KnotTheory.PDCode.Oriented.HopfLink
 public import TauCeti.KnotTheory.PDCode.Oriented.Reidemeister.Component
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Reidemeister invariance of over-linking numbers

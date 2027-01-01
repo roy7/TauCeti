@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Polynomial.Resultant.Basic
 public import Mathlib.RingTheory.PowerSeries.Inverse
 import TauCeti.RingTheory.Polynomial.Resultant.Product
 import TauCeti.RingTheory.PowerSeries.Hensel
+import TauCeti.RingTheory.Polynomial.Resultant.Discriminant
 
 /-!
 # The discriminant and power-series roots

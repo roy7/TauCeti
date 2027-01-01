@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.BaseChange.TensorProduct
+public import Mathlib.NumberTheory.NumberField.Basic
 
 /-!
 # Checks for base change of tensor products of hermitian vector bundles

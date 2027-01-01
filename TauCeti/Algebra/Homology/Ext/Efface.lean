@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
 import Mathlib.Algebra.Homology.DerivedCategory.Fractions
 import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Effacement of positive Ext classes

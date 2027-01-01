@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.TranslatedTheta.Basic
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Pair
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Addition and duplication of the translated theta function at a half-period

@@ -5,9 +5,9 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.ArtinLowDegree
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Conjugation
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Naturality
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.ArtinLowDegree
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Conjugation
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Naturality
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Character
 
 import TauCeti.Algebra.Module.CharacterModule
@@ -15,6 +15,13 @@ import TauCeti.CategoryTheory.Monoidal.Braided.Basic
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Inflation
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Character
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.GradedComm
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GroundNorm
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.Theorem
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Tate.DegreeZero
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.GaloisMaps
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The abstract Artin map of a class formation

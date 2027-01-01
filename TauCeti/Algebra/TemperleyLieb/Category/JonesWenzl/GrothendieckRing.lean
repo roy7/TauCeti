@@ -8,11 +8,13 @@ module
 public import Mathlib.RingTheory.Polynomial.Chebyshev
 public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Classification
 public import TauCeti.CategoryTheory.GrothendieckGroup.Monoidal.Basic
-public import TauCeti.CategoryTheory.Idempotents.FunctorExtension
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Basic
-public import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
+import TauCeti.CategoryTheory.Idempotents.FunctorExtension
+import TauCeti.CategoryTheory.Monoidal.Envelope.Karoubi.Basic
+import TauCeti.CategoryTheory.Monoidal.Envelope.Mat.Basic
 public import TauCeti.CategoryTheory.Preadditive.Mat.EssentiallySmall
 import TauCeti.CategoryTheory.Linear.SplitSimpleFamily.PolynomialRing
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.ClebschGordan
+public import TauCeti.CategoryTheory.Idempotents.Karoubi
 
 /-!
 # The fusion ring of the generic Temperley–Lieb category

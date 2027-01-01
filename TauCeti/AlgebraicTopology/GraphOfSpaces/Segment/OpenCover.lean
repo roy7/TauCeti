@@ -7,9 +7,18 @@ module
 
 public import TauCeti.AlgebraicTopology.GraphOfSpaces.Segment.Basic
 public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
-public import TauCeti.Topology.UnitInterval.Half
+import TauCeti.Topology.UnitInterval.Half
 import TauCeti.Topology.Homotopy.DeformationRetract
 import TauCeti.Topology.UnitInterval.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Order.Lattice
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The open cover of a double mapping cylinder by its lower and upper part

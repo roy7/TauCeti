@@ -18,6 +18,7 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Basic
 import TauCeti.Logic.Function.Basic
 import TauCeti.NumberTheory.EisensteinKronecker.ThetaTransformation
 import TauCeti.NumberTheory.LSeries.AbstractFuncEq
+import TauCeti.Analysis.Meromorphic.Order
 
 /-!
 # Meromorphic continuation and functional equation of the Kronecker series

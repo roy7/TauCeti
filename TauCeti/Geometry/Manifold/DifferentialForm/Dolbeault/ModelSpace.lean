@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Opens.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Opens.Basic
 public import TauCeti.Analysis.Complex.Wirtinger.Forms
 import TauCeti.Geometry.Manifold.DifferentialForm.Closed.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Opens.ModelSpace
+public import TauCeti.Analysis.Normed.Module.Alternating.Complex
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Dolbeault differentiation on a complex vector space

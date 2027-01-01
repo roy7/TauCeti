@@ -9,6 +9,9 @@ public import TauCeti.KnotTheory.Grid.CrossingChange.Homotopy.Recut
 import TauCeti.Data.Finset.Basic
 import TauCeti.KnotTheory.Grid.Commutation.Homotopy.Mixed.Recut
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Mixed-side pentagon pairs of a crossing change

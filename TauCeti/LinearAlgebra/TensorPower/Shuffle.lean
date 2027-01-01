@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Fin.Shuffle
-public import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
 public import TauCeti.LinearAlgebra.TensorPower.Symmetric.Basic
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # The shuffle product of tensors

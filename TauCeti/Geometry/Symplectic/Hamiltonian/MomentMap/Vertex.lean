@@ -5,14 +5,26 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Chart
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ConvexHull
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Perfect
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Chart
 import Mathlib.Analysis.Convex.Strict.Extreme
 import TauCeti.Analysis.Convex.Extreme
 import TauCeti.Geometry.Manifold.GroupAction.InvariantForm
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.MFDeriv
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+public import TauCeti.Geometry.Manifold.Morse.Basic
+public import TauCeti.Geometry.Lie.Subgroup.OneParameter
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Fixed points of a symplectic toric manifold are the vertices of its moment polytope

@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Open
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Analysis.Fredholm.Prod
-public import TauCeti.Analysis.Normed.Module.ContinuousInverse
-public import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Prod
+import TauCeti.Analysis.Normed.Module.ContinuousInverse
+import TauCeti.LinearAlgebra.LinearEquiv.Basic
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.SchurComplement
 import TauCeti.Analysis.Normed.Operator.Prod
+public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
 
 /-!
 # The triangular normal form of operators near a Fredholm operator

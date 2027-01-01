@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.DiagramForm.Basic
-public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
-public import TauCeti.RingTheory.LaurentSeries.RatFunc
+import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.Symmetrizable
+import TauCeti.RingTheory.LaurentSeries.RatFunc
 import TauCeti.Algebra.FreeAlgebra
+import TauCeti.QuantumGroups.HalfAlgebra.BaseChange
+public import TauCeti.RingTheory.HahnSeries.Map
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Rational values of the diagram form

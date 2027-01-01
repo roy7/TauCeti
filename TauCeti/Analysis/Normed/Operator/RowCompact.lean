@@ -9,6 +9,10 @@ public import Mathlib.Algebra.Polynomial.AlgebraMap
 public import TauCeti.Analysis.Normed.Operator.CompletelyContinuous
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Matrix.InputFirst
 import Mathlib.Algebra.Polynomial.Div
+import TauCeti.Analysis.Normed.Operator.RingOpNorm.Banach
+public import TauCeti.Topology.MetricSpace.Ultra.ContinuousMaps
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Row-compact operators between model spaces

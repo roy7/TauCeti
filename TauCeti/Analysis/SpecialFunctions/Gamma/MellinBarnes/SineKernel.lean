@@ -13,6 +13,8 @@ import TauCeti.Analysis.SpecialFunctions.Gamma.Vertical.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.MeasureTheory.Integral.Exp.Decay
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mellin–Barnes integrals with the kernel `Γ(s + b) π / sin(πs)`

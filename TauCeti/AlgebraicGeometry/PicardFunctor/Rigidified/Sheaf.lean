@@ -6,12 +6,12 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.FpqcCover
-public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Descent
+import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidified.Descent
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Fppf.Basic
 public import Mathlib.AlgebraicGeometry.Geometrically.Connected
 public import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.StructureSheaf
-import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidity
+public import TauCeti.AlgebraicGeometry.PicardFunctor.Rigidity
 import TauCeti.AlgebraicGeometry.PicardFunctor.BaseChange
 import TauCeti.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.Algebra.Category.Grp.Limits
@@ -19,6 +19,9 @@ import Mathlib.AlgebraicGeometry.Sites.QuasiCompact
 import Mathlib.CategoryTheory.Sites.Coverage
 import Mathlib.CategoryTheory.Sites.Over
 import TauCeti.CategoryTheory.Sites.Over.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-! # The rigidified Picard sheaf
 

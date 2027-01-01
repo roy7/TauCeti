@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.Regularity
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Closed
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.Capping.Regularity
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Closed
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Capping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Plumbing.Defs
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The limit of the capping family breaks off a periodic orbit at each end

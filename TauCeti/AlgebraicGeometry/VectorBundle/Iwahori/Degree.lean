@@ -11,6 +11,9 @@ public import TauCeti.AlgebraicGeometry.VectorBundle.Saturated.Basic
 import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Finite
 import TauCeti.AlgebraicGeometry.VectorBundle.ElementaryModification.Degree
 import TauCeti.AlgebraicGeometry.VectorBundle.Saturated.Map
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Degrees of the members of an Iwahori bundle

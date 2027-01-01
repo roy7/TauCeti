@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Over
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Datum
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Coroot
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Points
 

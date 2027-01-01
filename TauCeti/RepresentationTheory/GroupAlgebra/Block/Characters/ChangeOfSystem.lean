@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Cyclotomic.Completion
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height.ScalarExtension
-public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift.ScalarExtension
+import TauCeti.NumberTheory.Cyclotomic.Completion
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height.ScalarExtension
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Lift.ScalarExtension
 import TauCeti.RepresentationTheory.Induction.Cyclotomic.SplittingField
 import TauCeti.RepresentationTheory.Modular.Splitting.ResidueField
+import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.ScalarExtension
+public import TauCeti.RepresentationTheory.GroupAlgebra.Block.Characters.Height
+public import TauCeti.RingTheory.Cyclotomic.ComplexField
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # Block characters under a change of modular system

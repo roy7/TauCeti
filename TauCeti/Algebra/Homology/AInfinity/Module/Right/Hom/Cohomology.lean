@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Cohomology
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Components
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Cohomology and quasi-isomorphisms of right A-infinity modules

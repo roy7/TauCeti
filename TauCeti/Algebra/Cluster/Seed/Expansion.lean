@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Cluster.BasedChart.Expansion
+import TauCeti.Algebra.Cluster.BasedChart.Expansion
 public import TauCeti.Algebra.Cluster.Seed.ChartAlgebra
 public import TauCeti.Algebra.Cluster.Seed.Laurent.Chart
 public import TauCeti.Algebra.MvPolynomial.Laurent.Partial

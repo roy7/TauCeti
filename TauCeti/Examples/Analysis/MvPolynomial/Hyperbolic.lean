@@ -5,9 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Esymm
 public import Mathlib.Algebra.MvPolynomial.Funext
 public import Mathlib.Analysis.Real.Sqrt
+public import TauCeti.Analysis.MvPolynomial.Hyperbolic
+import TauCeti.RingTheory.MvPolynomial.Line.Restriction
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+import Mathlib.Tactic.ComputeDegree
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Checks for hyperbolic polynomials and their Gårding cones

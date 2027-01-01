@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.VectorField
+import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.VectorField
 public import TauCeti.Geometry.Manifold.MFDeriv.Curve
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
@@ -17,6 +17,7 @@ import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Graph
 import TauCeti.Topology.Connected.Basic
 import TauCeti.Topology.ContinuousOn.NhdsWithin
 import TauCeti.Topology.EMetricSpace.Lipschitz
+public import TauCeti.Geometry.Manifold.Submersion.EhresmannConnection.Basic
 
 /-!
 # Horizontal lifts of paths along an Ehresmann connection

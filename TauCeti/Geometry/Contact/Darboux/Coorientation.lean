@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Contact.Darboux.Manifold
+import TauCeti.Geometry.Contact.Darboux.Manifold
 public import TauCeti.Geometry.Manifold.Distribution.Coorientation
 import TauCeti.Geometry.Manifold.DifferentialForm.DegreeOne
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.LinearAlgebra.Orientation.Basis
+public import TauCeti.Geometry.Contact.Standard
 
 /-!
 # Contact Darboux charts respecting a coorientation

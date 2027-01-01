@@ -7,7 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
 public import TauCeti.CategoryTheory.Preadditive.ModCat.Submodule
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Adjunction
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Adjunction
 
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
@@ -15,6 +15,7 @@ import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 import Mathlib.CategoryTheory.Preadditive.Biproducts
 import Mathlib.CategoryTheory.Subobject.Limits
 import TauCeti.CategoryTheory.Preadditive.Yoneda
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Basic
 
 /-!
 # The ideal test for flat modules over preadditive categories

@@ -9,6 +9,9 @@ public import TauCeti.Analysis.Normed.Module.Bases.TOrthogonal
 public import TauCeti.Topology.MetricSpace.SphericallyComplete
 import Mathlib.Topology.Algebra.SeparationQuotient.FiniteDimensional
 import TauCeti.Topology.MetricSpace.Ultra.SeparationQuotient
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Best approximation and orthogonal bases

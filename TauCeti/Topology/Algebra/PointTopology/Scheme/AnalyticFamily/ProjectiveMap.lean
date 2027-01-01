@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Analytic.Polynomial
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.SectionValue
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Subscheme
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.SectionValue
+import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily.Subscheme
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.AnalyticFamily
+public import TauCeti.AlgebraicGeometry.LineBundle.HomogeneousCoordinates
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Analytic families of points from analytic homogeneous coordinates

@@ -10,6 +10,9 @@ import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.Process.SkorokhodSpace.Evaluation
 import TauCeti.Probability.Process.SkorokhodSpace.Map.Pi
 import TauCeti.Topology.Order.Cadlag
+import Mathlib.Probability.Moments.Variance
+import TauCeti.Probability.Process.SkorokhodSpace.FiniteDimensional
+import TauCeti.Probability.Process.SkorokhodSpace.FixedJumps
 
 /-!
 # Checks: finite projections of càdlàg paths

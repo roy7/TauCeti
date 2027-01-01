@@ -11,6 +11,9 @@ public import TauCeti.Probability.PointProcess.Poisson.Laplace
 public import TauCeti.Probability.PointProcess.Poisson.Superposition.Basic
 public import TauCeti.Probability.PointProcess.Poisson.Thinning
 public import TauCeti.Probability.Renewal.Exponential.Poisson
+import Mathlib.Algebra.Order.Floor.Extended
+public import Mathlib.Basic.NNReal.Defs
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Examples: the homogeneous Poisson process on the half-line

@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.ConjExponents
-public import TauCeti.Analysis.Convex.Legendre.Regularity
+import TauCeti.Analysis.Convex.Legendre.Regularity
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Analysis.MeanInequalities
 import TauCeti.Analysis.InnerProductSpace.NormPow
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Analysis.Convex.Superlinear
+public import TauCeti.Analysis.Convex.Conjugate.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Power Hamiltonians and loss of second derivatives under Legendre duality

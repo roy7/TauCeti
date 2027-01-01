@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
+import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Boundary
 public import TauCeti.Geometry.Manifold.TubularNeighborhood.Riemannian.NormalCollar.Metric
 import TauCeti.Geometry.Manifold.Boundary.SmoothMap
 import TauCeti.Geometry.Manifold.RegularValue.Scalar.Boundary
 import TauCeti.Geometry.Manifold.Riemannian.Gradient.RegularValue
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.LevelSet
 import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Immersion
+public import TauCeti.Geometry.Manifold.Riemannian.Boundary.SecondFundamentalForm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.RegularDomain.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The metric in boundary normal coordinates

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.MappingTorus.Basic
+import TauCeti.Geometry.Manifold.Morse.Bott.MappingTorus.Basic
 public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
-public import TauCeti.Topology.VectorBundle.Orientation.Cover
+import TauCeti.Topology.VectorBundle.Orientation.Cover
 import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit.NormalOrientation
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Monodromy of the negative normal bundle of a critical circle in a mapping torus

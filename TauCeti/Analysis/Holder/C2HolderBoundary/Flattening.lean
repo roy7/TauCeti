@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.GraphFlattening.Direction
+import TauCeti.Analysis.Calculus.GraphFlattening.Direction
 public import TauCeti.Analysis.Holder.C2HolderBoundary.Basic
 public import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables
 import TauCeti.Analysis.InnerProductSpace.Graph.Patch
 import TauCeti.Analysis.Sobolev.LipschitzDomain.Flattening
+import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Flattening charts at the boundary of a domain with `C^{2,α}` boundary

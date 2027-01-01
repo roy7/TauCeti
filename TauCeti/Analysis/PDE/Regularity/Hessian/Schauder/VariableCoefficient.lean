@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Basic
+import TauCeti.Analysis.PDE.Regularity.Hessian.Schauder.Basic
 public import Mathlib.Topology.MetricSpace.HolderNorm
 import TauCeti.Algebra.Order.Field.Basic
 import TauCeti.Analysis.Holder.Coefficient
 import TauCeti.Analysis.Holder.Lp
 import TauCeti.Analysis.PDE.Ellipticity.BilinearForm
 import TauCeti.Topology.MetricSpace.Holder
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Schauder estimates for coefficients of small oscillation

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Geometry.Symplectic.JHolomorphic.AdaptedChart
+import TauCeti.Geometry.Symplectic.JHolomorphic.AdaptedChart
 import Mathlib.Analysis.Complex.Conformal
 import TauCeti.Analysis.Calculus.FDeriv.PullbackEnd
 import TauCeti.Analysis.Complex.CauchyRiemann.NearlyHolomorphic
 import TauCeti.Geometry.Symplectic.Complex.Module.Conjugacy
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Accumulating coincidences of pseudoholomorphic discs factor locally

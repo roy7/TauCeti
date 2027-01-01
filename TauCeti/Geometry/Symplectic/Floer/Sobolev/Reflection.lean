@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Conformal.Reflection
+import TauCeti.Analysis.Sobolev.Conformal.Reflection
 public import TauCeti.Analysis.Sobolev.Cylinder.Reflection
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
-public import TauCeti.Analysis.Fredholm.Basic
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import TauCeti.Analysis.Calculus.FDeriv.Add
 
 /-!

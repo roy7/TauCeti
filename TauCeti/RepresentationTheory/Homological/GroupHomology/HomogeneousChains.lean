@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Homological.GroupHomology.Permutation
 import TauCeti.Data.Fin.PartialProd.Quotient
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Conjugation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homogeneous tuples as chains of a group, and Shapiro's isomorphism on chains

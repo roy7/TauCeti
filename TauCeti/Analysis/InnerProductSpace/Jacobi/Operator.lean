@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.Analysis.InnerProductSpace.LinearPMap
-public import TauCeti.Analysis.InnerProductSpace.HilbertSum
+import TauCeti.Analysis.InnerProductSpace.HilbertSum
 public import TauCeti.Analysis.InnerProductSpace.Jacobi.Recurrence
 public import TauCeti.Analysis.Normed.Lp.Finsupp
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SubmoduleAdjoint

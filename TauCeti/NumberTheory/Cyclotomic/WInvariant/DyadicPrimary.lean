@@ -7,13 +7,14 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Units.Basic
 public import TauCeti.NumberTheory.Cyclotomic.Exceptional
-public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
+import TauCeti.NumberTheory.Cyclotomic.WInvariant.Exponent
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.Algebra.Order.Ring.Square
 import TauCeti.NumberTheory.Cyclotomic.Aut
 import TauCeti.NumberTheory.Cyclotomic.Irreducible
 import TauCeti.NumberTheory.NumberField.Units.Torsion.Basic
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.NumberTheory.Cyclotomic.WInvariant.Basic
 
 /-!
 # The dyadic primary part of `w_i(F)`

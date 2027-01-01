@@ -11,6 +11,8 @@ import TauCeti.Analysis.Matrix.Exponential.Log
 import TauCeti.Analysis.Matrix.Frobenius
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.Analysis.Matrix.WeightedGeometricMean
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nonpositive curvature of the positive definite cone

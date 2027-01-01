@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.Idempotents.Corner.Basic
 import TauCeti.LinearAlgebra.LinearMap.Range
 import TauCeti.LinearAlgebra.Pi
 import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.RepresentationTheory.KLR.OneStrand
 
 /-!
 # Corners in shuffle coordinates

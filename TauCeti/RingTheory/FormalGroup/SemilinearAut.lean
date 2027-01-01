@@ -7,8 +7,8 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Basic
 public import TauCeti.RingTheory.PowerSeries.Coordinate.RingAut
-import TauCeti.Algebra.Ring.Aut
-import TauCeti.RingTheory.FormalGroup.BaseChange
+public import TauCeti.Algebra.Ring.Aut
+public import TauCeti.RingTheory.FormalGroup.BaseChange
 
 /-!
 # Semilinear automorphisms of a formal group law

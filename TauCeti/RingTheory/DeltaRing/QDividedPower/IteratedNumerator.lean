@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 public import Mathlib.RingTheory.RingHom.Flat
 public import TauCeti.RingTheory.DeltaRing.QDividedPower
-public import TauCeti.RingTheory.FilteredAlgebra.Adjoin
+import TauCeti.RingTheory.FilteredAlgebra.Adjoin
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 import TauCeti.RingTheory.Localization.Ideal
@@ -17,6 +17,7 @@ import TauCeti.RingTheory.Polynomial.Cyclotomic.Expand
 import TauCeti.RingTheory.Polynomial.QInteger
 import TauCeti.RingTheory.Polynomial.RegularSequence
 import TauCeti.RingTheory.Regular.PrimePair
+public import TauCeti.RingTheory.FilteredAlgebra.Basic
 
 /-!
 # Numerators of the lifts of iterated divided powers

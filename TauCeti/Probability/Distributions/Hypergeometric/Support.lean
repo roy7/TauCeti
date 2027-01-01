@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Hypergeometric.Basic
-public import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # Topological supports of hypergeometric laws

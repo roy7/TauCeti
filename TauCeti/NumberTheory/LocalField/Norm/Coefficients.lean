@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.ContractionTopology
+import TauCeti.Algebra.Category.ModuleCat.Tower.ContractionTopology
 public import TauCeti.NumberTheory.LocalField.Norm.Limit
+public import TauCeti.Topology.Algebra.Module.ContractionTopology
+import TauCeti.Topology.Algebra.Group.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Norm-compatible principal units with coefficients

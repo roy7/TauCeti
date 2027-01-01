@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Unipotent.Basic
 public import TauCeti.LinearAlgebra.Matrix.Triangular
+public import TauCeti.LinearAlgebra.GeneralLinearGroup.Unipotent
 
 /-!
 # Upper-unitriangular matrix groups

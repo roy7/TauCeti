@@ -5,7 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGlueing.Lifting
+import TauCeti.RingTheory.FormalGlueing.Lifting
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+public import Mathlib.RingTheory.Flat.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Algebraizing a module model in formal gluing

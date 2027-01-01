@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Compactification.FinitePresentation
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Points
 public import TauCeti.AlgebraicGeometry.Pullback.SpecMap
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
 
 /-!
 # The projective compactification of the affine line

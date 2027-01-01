@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.Degree
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
+import TauCeti.AlgebraicTopology.Singular.Fibration.Comparison
 import TauCeti.AlgebraicTopology.EilenbergMacLane.LoopSpace
 import TauCeti.Topology.Homotopy.MappingPath.PathFibration
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Serre's axiom on Eilenberg--Mac Lane spaces in all degrees

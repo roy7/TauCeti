@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
+import TauCeti.Geometry.Manifold.Morse.Gluing.Broken
 public import TauCeti.Geometry.Manifold.Morse.Stable.Compactification
 import Mathlib.Geometry.Manifold.Metrizable
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Broken trajectories of any length are limits of unbroken ones

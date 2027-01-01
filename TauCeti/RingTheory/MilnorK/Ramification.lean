@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
-public import TauCeti.RingTheory.MilnorK.Grading
+import TauCeti.RingTheory.MilnorK.Grading
 public import TauCeti.RingTheory.MilnorK.Residue
 import TauCeti.RingTheory.Valuation.Discrete.HasExtension
 import TauCeti.RingTheory.Valuation.FiniteExtension

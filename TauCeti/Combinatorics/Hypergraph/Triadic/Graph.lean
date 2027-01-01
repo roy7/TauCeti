@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.Hypergraph.Triadic.SparseCounting
 public import TauCeti.Combinatorics.Regularity.Graph.InducedCount
 import TauCeti.Order.Partition.Pi
 import Mathlib.Tactic.Linarith
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The triadic complex of a graph

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Finite
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.Grading
 import TauCeti.Algebra.Module.GradedModule.Internal
 import TauCeti.LinearAlgebra.Graded.Nilpotent
+public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Nilpotence of cyclotomic dots

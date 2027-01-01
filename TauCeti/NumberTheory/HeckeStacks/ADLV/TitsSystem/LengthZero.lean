@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.LengthZero
-public import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.Reduction
+import TauCeti.NumberTheory.HeckeStacks.ADLV.LengthZero
+import TauCeti.NumberTheory.HeckeStacks.ADLV.TitsSystem.Reduction
+public import TauCeti.GroupTheory.TitsSystem.Isomorphism
+public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Deligne–Lusztig reduction with elements of length zero

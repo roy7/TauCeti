@@ -15,6 +15,8 @@ import TauCeti.NumberTheory.LocalField.DeepUnits.PowerSeries
 import TauCeti.NumberTheory.LocalField.FiniteExtension.PadicNorm
 import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
 import TauCeti.RingTheory.PowerSeries.Weierstrass.Strassmann
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Ring.Ultra
 
 /-!
 # Finiteness of zeros of exponential polynomials over p-adic fields

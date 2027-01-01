@@ -10,6 +10,7 @@ public import Mathlib.MeasureTheory.Measure.Support
 public import Mathlib.MeasureTheory.Measure.Tight
 import TauCeti.MeasureTheory.Measure.Tight.Basic
 import TauCeti.Probability.ConditionalProbability
+import TauCeti.MeasureTheory.Measure.Support
 
 /-!
 # Approximation of probability measures by compactly supported ones

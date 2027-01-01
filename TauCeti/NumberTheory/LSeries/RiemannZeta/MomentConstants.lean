@@ -8,12 +8,13 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Data.Nat.Prime.Defs
 public import TauCeti.Analysis.SpecialFunctions.BarnesG.Basic
-public import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
+import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import Mathlib.Data.Nat.Choose.Cast
 import Mathlib.NumberTheory.SumPrimeReciprocals
 import TauCeti.NumberTheory.EulerProduct.Zeta
+public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 
 /-!
 # The arithmetic and Barnes factors of the zeta moment conjecture

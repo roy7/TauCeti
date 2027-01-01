@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.ProP
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Inflation
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Inflation
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Inflation from the maximal pro-p quotient of an absolute Galois group

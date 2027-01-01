@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.OpenKerHom.Character
+import TauCeti.Topology.Algebra.Group.OpenKerHom.Character
 public import TauCeti.Topology.Algebra.Group.TopologicalAbelianization.OpenKerHom
 
 import TauCeti.Topology.Algebra.Group.Profinite.Limit
+import TauCeti.Topology.Algebra.Group.Quotient.Basic
+public import Mathlib.Topology.Algebra.Nonarchimedean.Basic
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Instances.AddCircle.Defs
 
 /-!
 # Open-kernel `ℚ/ℤ`-characters of the topological abelianization

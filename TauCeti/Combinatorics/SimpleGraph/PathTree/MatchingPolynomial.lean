@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.SimpleGraph.Matching.Polynomial
-public import TauCeti.Combinatorics.SimpleGraph.PathTree.RootDeletion
+import TauCeti.Combinatorics.SimpleGraph.PathTree.RootDeletion
 
 import Mathlib.Data.Set.Subset
 import Mathlib.Tactic.LinearCombination
 import TauCeti.Combinatorics.SimpleGraph.Maps
+public import TauCeti.Combinatorics.SimpleGraph.PathTree.Basic
 
 /-!
 # Godsil's identity for the path tree

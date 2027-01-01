@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Hierarchy.One
-public import TauCeti.Computability.Hierarchy.Closure
-public import TauCeti.Computability.SingleOracle.Recursion
+import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.SingleOracle.Recursion
+public import TauCeti.Computability.Hierarchy.Basic
+public import TauCeti.Computability.Jump.Basic
+import TauCeti.Computability.SingleOracle.Universal
 
 /-!
 # The totality index set

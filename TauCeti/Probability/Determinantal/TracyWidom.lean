@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Airy.HastingsMcLeod.Basic
-public import TauCeti.Analysis.SpecialFunctions.Airy.Kernel
+import TauCeti.Analysis.SpecialFunctions.Airy.Kernel
 public import TauCeti.Probability.Determinantal.Kernel.Fredholm
 public import TauCeti.Probability.Determinantal.PointProcess
 import Mathlib.MeasureTheory.Measure.SeparableMeasure

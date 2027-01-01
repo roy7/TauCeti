@@ -9,6 +9,9 @@ public import TauCeti.Algebra.Cluster.Seed.Laurent.Classical
 
 import TauCeti.Algebra.Cluster.Seed.BaseChange
 import TauCeti.Algebra.Cluster.Seed.Specialization.Classical
+import TauCeti.Algebra.Cluster.Seed.UniversalCoefficients.WordSpecialization
+public import TauCeti.Algebra.Cluster.Seed.UniversalCoefficients.Basic
+public import TauCeti.Algebra.Cluster.Seed.Expansion
 
 /-!
 # Universal specialization of classical polynomial cluster algebras

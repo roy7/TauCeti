@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.MappingTorus.Finite
-public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Intermediate
+import TauCeti.AlgebraicTopology.Singular.MappingTorus.Finite
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.Intermediate
 public import TauCeti.Geometry.Symplectic.Floer.Seamed.Cover
 import TauCeti.GroupTheory.Finiteness
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.AdditiveKer
+import TauCeti.AlgebraicTopology.UniversalCover.Classification.RecoveredSubgroup
+public import TauCeti.Topology.CWComplex.Classical.FiniteCWType
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.Connected.Basic
 
 /-!
 # The torus-class cover of a space of seamed paths

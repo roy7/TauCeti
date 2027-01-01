@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Lipschitz
+import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Lipschitz
 public import TauCeti.Examples.Analysis.PDE.SymmetricHyperbolic.Lattice.UnitAtOrigin
 import Mathlib.Tactic.Linarith
+public import TauCeti.Analysis.PDE.SymmetricHyperbolic.Lattice.Interpolation.Basic
 
 /-!
 # Checks for multilinear interpolation

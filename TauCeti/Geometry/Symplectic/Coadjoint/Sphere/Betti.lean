@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
+import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
 public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
-public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
+import TauCeti.Geometry.Symplectic.Coadjoint.Height.Perfect
 public import TauCeti.Geometry.Symplectic.Coadjoint.Sphere.DoubleCover
 
 import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.Morse.ScalarComposition
+public import TauCeti.AlgebraicTopology.Singular.BettiNumber
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Heights and Betti numbers of the coadjoint spheres of `SU(2)`

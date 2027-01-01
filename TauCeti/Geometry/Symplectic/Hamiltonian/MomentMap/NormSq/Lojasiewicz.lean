@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.GradientFlow
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Nonabelian
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.GradientFlow
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Nonabelian
 
 import TauCeti.Analysis.Calculus.Lojasiewicz.GroupAction
 import TauCeti.Analysis.InnerProductSpace.Positive.Definite
@@ -17,6 +17,17 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Restrict
 import TauCeti.LinearAlgebra.Dual.PosDef
 import TauCeti.Topology.Algebra.Module.DualContinuity
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.NormSq.Basic
+import TauCeti.Geometry.Manifold.Morse.Lojasiewicz.Retraction
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
+public import TauCeti.Geometry.Manifold.Morse.GradientFlow
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Existence
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.Homotopy.Basic
+import TauCeti.Topology.Compactness.Compact
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Łojasiewicz's inequality for the norm square of a nonabelian moment map

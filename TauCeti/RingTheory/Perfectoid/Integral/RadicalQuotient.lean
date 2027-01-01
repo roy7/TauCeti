@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.Quotient.Radical
+import TauCeti.RingTheory.Ideal.Quotient.Radical
 public import TauCeti.RingTheory.Perfect.FrobeniusRootIdeal
 public import TauCeti.RingTheory.Perfectoid.Integral.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
+import TauCeti.Algebra.Group.Pow
 
 /-!
 # Integral perfectoid quotients by ideals containing `p`

@@ -11,7 +11,7 @@ public import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import TauCeti.AlgebraicGeometry.IdealSheaf.VanishingIdeal
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
-import TauCeti.CategoryTheory.Comma.Over
+public import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.CategoryTheory.Comma.Over.IsPullback
 import TauCeti.CategoryTheory.Comma.Over.OverClass
 

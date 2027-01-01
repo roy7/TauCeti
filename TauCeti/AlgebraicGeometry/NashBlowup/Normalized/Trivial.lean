@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NashBlowup.Normalized
-public import TauCeti.AlgebraicGeometry.NashBlowup.Trivial
+import TauCeti.AlgebraicGeometry.NashBlowup.Trivial
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.NashBlowup.Setting
+import TauCeti.AlgebraicGeometry.Normalization.GenericPoints
 
 /-!
 # When the normalized Nash blowup is trivial

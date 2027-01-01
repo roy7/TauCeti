@@ -5,11 +5,15 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
+import TauCeti.Algebra.Coalgebra.Comodule.LinearHom.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.Fixed
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
 import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
 import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linear reductivity from exactness of invariants

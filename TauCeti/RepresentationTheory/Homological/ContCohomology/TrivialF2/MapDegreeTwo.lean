@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Map.DegreeTwo
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
+import Mathlib.Data.EReal.Inv
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Second cohomology with trivial `𝔽₂` coefficients in independent universes

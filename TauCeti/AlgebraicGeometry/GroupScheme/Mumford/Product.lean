@@ -5,8 +5,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Kernel
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+public import TauCeti.AlgebraicGeometry.GroupScheme.Mumford.Class
 
 /-!
 # The Mumford kernel on a product

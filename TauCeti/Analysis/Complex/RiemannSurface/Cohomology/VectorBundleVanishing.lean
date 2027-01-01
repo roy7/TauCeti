@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Basic
-public import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
+import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.PointTwist
 public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Divisor
-public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.TensorProduct
-public import TauCeti.Topology.Sheaves.Cech.DisjointUnion
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.TensorProduct
+import TauCeti.Topology.Sheaves.Cech.DisjointUnion
 import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
 import TauCeti.AlgebraicGeometry.WeilDivisor.Sigma
 import TauCeti.Analysis.Complex.RiemannSurface.Cohomology.FiniteDimensional
@@ -20,6 +20,13 @@ import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.Codiscrete
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
 import TauCeti.Topology.VectorBundle.TensorProduct.Line
+import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Functor
+public import TauCeti.Geometry.Manifold.VectorBundle.Holomorphic.PointTwist.Iterate
+public import TauCeti.Topology.VectorBundle.TensorProduct.Basic
+public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.LineBundle.Cech
+import TauCeti.Geometry.Manifold.VectorBundle.Trivial
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Vanishing of first cohomology for high twists of a vector bundle

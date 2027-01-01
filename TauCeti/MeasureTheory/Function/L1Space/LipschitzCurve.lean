@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Function.L1Space.VectorMeasure
-public import TauCeti.MeasureTheory.Function.MetricDerivative.StieltjesMeasure
+import TauCeti.MeasureTheory.Function.MetricDerivative.StieltjesMeasure
+public import TauCeti.MeasureTheory.VectorMeasure.FiniteHorizon
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lipschitz curves and operators on `L¹` of an interval

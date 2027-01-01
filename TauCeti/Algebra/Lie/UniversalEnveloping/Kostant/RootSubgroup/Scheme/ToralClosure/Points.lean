@@ -9,7 +9,8 @@ public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Schem
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Scheme.ToralClosure.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Borel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Presentation
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.SchemePoints
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Coordinate
 
 /-!
 # Points of the toral Kostant closure

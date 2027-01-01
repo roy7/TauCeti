@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Wirtinger.Weyl
-public import TauCeti.Analysis.Sobolev.Local.Basic
+import TauCeti.Analysis.Complex.Wirtinger.Weyl
+import TauCeti.Analysis.Sobolev.Local.Basic
 import TauCeti.Analysis.Calculus.FDeriv.Const
 import TauCeti.Analysis.Complex.Pompeiu.Lp
 import TauCeti.Analysis.Complex.Pompeiu.Weak
@@ -14,6 +14,13 @@ import TauCeti.Analysis.Complex.Wirtinger.Regularity
 import TauCeti.Analysis.Distribution.TestFunction.LineDeriv
 import TauCeti.Analysis.Sobolev.Local.Coordinates
 import TauCeti.Analysis.Sobolev.Local.Locality
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Regularity for the divergence-form Laplace equation in the plane

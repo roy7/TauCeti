@@ -7,7 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.ArakelovDivisor.HermitianLine
 public import TauCeti.NumberTheory.NumberField.HermitianBundle.Degree.Line
-public import TauCeti.RingTheory.FractionalIdeal.Projective
+import TauCeti.RingTheory.FractionalIdeal.Projective
 
 import TauCeti.RingTheory.PicardGroup.Contraction
 

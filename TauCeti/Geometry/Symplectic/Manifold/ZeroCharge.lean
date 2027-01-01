@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.Analytic.Order
 public import TauCeti.AlgebraicTopology.Cohomology.Local.ZeroClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Disc
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Disc
 public import TauCeti.Analysis.Complex.UnitDisc.Retraction
-public import TauCeti.Geometry.Manifold.Complex.FundamentalClass
+import TauCeti.Geometry.Manifold.Complex.FundamentalClass
 public import TauCeti.Geometry.Symplectic.Manifold.PositiveCohomologyAssignment
 import Mathlib.Analysis.Complex.Convex
 import Mathlib.Topology.Homotopy.Contractible
@@ -24,6 +24,8 @@ import TauCeti.Topology.Circle.FreeLoop
 import TauCeti.Topology.Circle.Normalize
 import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 import TauCeti.LinearAlgebra.Complex.Determinant
+public import TauCeti.Topology.Circle.Degree
+public import TauCeti.Topology.Circle.Loop
 
 /-!
 # The zero charges of discs and the zero set of a pseudoholomorphic function

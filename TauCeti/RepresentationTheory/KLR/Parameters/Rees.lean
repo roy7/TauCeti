@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.CoefficientGrading
 public import TauCeti.RepresentationTheory.KLR.Filtered
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # One-parameter deformation of quiver Hecke parameters

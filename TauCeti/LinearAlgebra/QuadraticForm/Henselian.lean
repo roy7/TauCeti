@@ -11,6 +11,7 @@ public import Mathlib.RingTheory.Valuation.ValuationRing
 public import Mathlib.RingTheory.Valuation.ValuationSubring
 public import TauCeti.LinearAlgebra.QuadraticForm.ExtendScalars
 import TauCeti.RingTheory.Valuation.FinsetDvd
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isotropy of quadratic forms over henselian valuation rings

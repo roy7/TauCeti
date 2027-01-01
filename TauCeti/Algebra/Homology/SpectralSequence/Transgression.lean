@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Homology.ExactSequence
 public import TauCeti.Algebra.Homology.SpectralSequence.FirstQuadrant
+public import TauCeti.Algebra.Homology.SpectralSequence.Degeneration
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # The transgression of a first-quadrant spectral sequence with vanishing rows

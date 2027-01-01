@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Supersolvable.Huppert
+import TauCeti.GroupTheory.Supersolvable.Huppert
 public import Mathlib.Algebra.Group.PUnit
 public import Mathlib.GroupTheory.SpecificGroups.Alternating.KleinFour
 public import Mathlib.GroupTheory.SpecificGroups.Quaternion
+public import TauCeti.GroupTheory.Supersolvable.Basic
 
 /-!
 # Examples of supersolvable groups

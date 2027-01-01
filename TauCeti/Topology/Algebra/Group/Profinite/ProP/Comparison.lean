@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Generation
-public import TauCeti.Topology.Algebra.Group.Profinite.Hopfian
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
-public import TauCeti.Topology.Compactness.InverseSystem
+import TauCeti.Topology.Algebra.Group.Profinite.Generation
+import TauCeti.Topology.Algebra.Group.Profinite.Hopfian
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.LowerCentralSeries
+import TauCeti.Topology.Compactness.InverseSystem
 import Mathlib.Topology.Separation.Connected
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries
+import TauCeti.Topology.Algebra.Group.Profinite.Limit
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Levelwise comparison along the lower `p`-series

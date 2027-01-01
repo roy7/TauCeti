@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Monoidal.Basic
-public import TauCeti.Algebra.Homology.Monoidal.Summand
-public import TauCeti.Algebra.Homology.Bifunctor.Vanishing
+import TauCeti.Algebra.Homology.Monoidal.Basic
+import TauCeti.Algebra.Homology.Monoidal.Summand
+import TauCeti.Algebra.Homology.Bifunctor.Vanishing
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 import TauCeti.Algebra.Homology.TotalComplex.Basic
 public import TauCeti.CategoryTheory.Monoidal.TensorZeroDivisor.Basic
+public import Mathlib.Algebra.Homology.Monoidal
+public import Mathlib.Algebra.Homology.Additive
 
 /-!
 # Tensor zero-divisors in homological complexes

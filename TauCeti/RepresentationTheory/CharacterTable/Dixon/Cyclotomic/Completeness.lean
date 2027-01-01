@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Bounds
+import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Bounds
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.Cyclotomic.Solver
+public import TauCeti.RepresentationTheory.CharacterTable.Cyclotomic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Completeness of the cyclotomic Dixon solver

@@ -8,7 +8,8 @@ module
 public import Mathlib.RingTheory.Idempotents
 public import Mathlib.RingTheory.TensorProduct.Finite
 public import Mathlib.RingTheory.TensorProduct.Pi
-public import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Base change along a decomposition by idempotents

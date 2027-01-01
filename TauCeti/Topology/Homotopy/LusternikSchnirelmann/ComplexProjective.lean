@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
+import TauCeti.Topology.ComplexProjectiveSpace.Projectivization
 public import TauCeti.Topology.Homotopy.LusternikSchnirelmann.CupLength
 import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
+public import TauCeti.Topology.ComplexProjectiveSpace.Basic
+public import Mathlib.Topology.Algebra.Projectivization
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.Unit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cup length of complex projective space

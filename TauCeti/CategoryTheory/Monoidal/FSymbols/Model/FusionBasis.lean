@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
 public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Linear
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.PentagonCoefficients
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The standard fusion basis of the F-symbol model

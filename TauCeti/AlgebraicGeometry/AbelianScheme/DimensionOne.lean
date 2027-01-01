@@ -8,11 +8,18 @@ module
 public import TauCeti.AlgebraicGeometry.AbelianScheme.RelativeDimension
 public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Basic
-public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Basic
 import TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety
 import TauCeti.AlgebraicGeometry.AbelianVariety.Dimension.One
 import TauCeti.AlgebraicGeometry.Curves.Genus.One.Presentation
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Genus
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Abelian schemes of relative dimension one

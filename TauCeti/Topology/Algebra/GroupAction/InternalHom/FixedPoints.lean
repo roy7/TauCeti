@@ -9,6 +9,9 @@ public import TauCeti.Topology.Algebra.GroupAction.InternalHom.Basic
 import Mathlib.GroupTheory.Index
 import TauCeti.Algebra.Module.ZMod.Dual
 import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Invariant homomorphisms into a cyclic module

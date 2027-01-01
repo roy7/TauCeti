@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.LocalField.NormResidueSymbol.Nondegeneracy
 import TauCeti.RingTheory.MilnorK.Divisible
 import TauCeti.RingTheory.MilnorK.Transfer.Tower
 import TauCeti.RingTheory.RootsOfUnity.PrimeOrder
+import TauCeti.GroupTheory.Divisible.Splitting
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
 
 /-!
 # The norm-residue kernel is the maximal divisible subgroup of `K₂`

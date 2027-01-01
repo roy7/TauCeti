@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity
 import TauCeti.AlgebraicGeometry.GroupScheme.RootsOfUnity.FiniteFlat
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Homomorphisms out of `μ_{NM}` for coprime `N` and `M`

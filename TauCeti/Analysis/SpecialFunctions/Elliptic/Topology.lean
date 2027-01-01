@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.TopologicalAddGroup
+import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.TopologicalAddGroup
 import TauCeti.Algebra.Module.ZLattice.Quotient
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Topology
+import TauCeti.Analysis.SpecialFunctions.Elliptic.AdditionTheorem
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.Uniformization
+import TauCeti.Topology.Algebra.Projectivization
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Complex elliptic curves as topological groups

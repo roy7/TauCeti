@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Classification
-public import TauCeti.FieldTheory.Galois.SquareRoot.Character
+import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Classification
+import TauCeti.FieldTheory.Galois.SquareRoot.Character
 
 import TauCeti.Data.Nat.Cast.Basic
 import TauCeti.FieldTheory.IntermediateField.Quadratic
 import TauCeti.FieldTheory.Galois.SquareRoot.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.QuadraticTwist.Basic
+public import Mathlib.FieldTheory.KrullTopology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Quadratic twists by a character of the absolute Galois group

@@ -5,9 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev.DifferentialOperator
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev.DifferentialOperator
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.NegativePower
 import TauCeti.Analysis.Pseudodifferential.Composition.Division
+public import TauCeti.LinearAlgebra.Complex.Complexification.Basis
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # From the negative power `A^{-σ}` to `A^{-(σ + 1)}` on a vector bundle

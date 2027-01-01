@@ -7,6 +7,8 @@ module
 
 public import TauCeti.NumberTheory.DirichletCharacter.Galois.Action
 public import TauCeti.NumberTheory.DirichletCharacter.Primitive.Bundle
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # The Galois action on primitive Dirichlet characters

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Gauge
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.FlatModuli.Topology
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Holonomy.Continuity
 import TauCeti.Geometry.Manifold.Instances.UniversalCover

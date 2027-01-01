@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Instances.ENat
-public import TauCeti.Analysis.Analytic.Order
-public import TauCeti.Analysis.Calculus.LogDerivUniformlyOn
-public import TauCeti.Analysis.Meromorphic.Divisor
-public import TauCeti.Analysis.Normed.Module.MultipliableUniformlyOn
+import TauCeti.Analysis.Analytic.Order
+import TauCeti.Analysis.Calculus.LogDerivUniformlyOn
+import TauCeti.Analysis.Meromorphic.Divisor
+import TauCeti.Analysis.Normed.Module.MultipliableUniformlyOn
 import TauCeti.Analysis.Normed.Ring.InfiniteProd.Basic
+public import Mathlib.Analysis.Meromorphic.Divisor
+public import Mathlib.Topology.Algebra.InfiniteSum.UniformOn
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Holomorphic infinite products on plane domains

@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.OrnsteinUhlenbeck.BackwardEquation
-public import TauCeti.Probability.OrnsteinUhlenbeck.Gradient
+import TauCeti.Probability.OrnsteinUhlenbeck.BackwardEquation
+import TauCeti.Probability.OrnsteinUhlenbeck.Gradient
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.MeanValue.PolynomialGrowth
 import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
 import TauCeti.Probability.Distributions.Gaussian.Integrable
+public import TauCeti.Probability.OrnsteinUhlenbeck.Basic
+public import TauCeti.Probability.OrnsteinUhlenbeck.Generator
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The generator commutes with the Ornstein–Uhlenbeck semigroup

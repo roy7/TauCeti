@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Equiv.Fin.Rotate
+import TauCeti.Logic.Equiv.Fin.Rotate
 public import TauCeti.KnotTheory.GaussCode.Basic
 import TauCeti.GroupTheory.Perm.Basic
+public import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-!
 # Unbased oriented Gauss codes

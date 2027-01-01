@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.RingTheory.PicardGroup.BaseChange
-public import TauCeti.RingTheory.PicardGroup.TensorPower
+import TauCeti.RingTheory.PicardGroup.BaseChange
+import TauCeti.RingTheory.PicardGroup.TensorPower
+import TauCeti.RingTheory.PicardGroup.Contraction
+public import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Frobenius acts on the Picard group by the `p`-th power

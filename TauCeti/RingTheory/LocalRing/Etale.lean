@@ -14,6 +14,7 @@ import Mathlib.FieldTheory.PrimitiveElement
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.Etale.AdjoinRoot
 import TauCeti.RingTheory.LocalRing.MaximalIdeal.Finite
+import TauCeti.RingTheory.AdjoinRoot.Separable
 
 /-!
 # Finite étale extensions of a local ring with prescribed residue field

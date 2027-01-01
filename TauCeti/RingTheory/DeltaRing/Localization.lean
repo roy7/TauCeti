@@ -7,12 +7,14 @@ module
 
 public import Mathlib.RingTheory.Localization.Defs
 public import TauCeti.RingTheory.DeltaRing.Distinguished
-public import TauCeti.RingTheory.DeltaRing.Frobenius.Submonoid
-public import TauCeti.RingTheory.DeltaRing.WittSection
-public import TauCeti.RingTheory.Localization.Jacobson
+import TauCeti.RingTheory.DeltaRing.Frobenius.Submonoid
+import TauCeti.RingTheory.DeltaRing.WittSection
+import TauCeti.RingTheory.Localization.Jacobson
 import TauCeti.RingTheory.DeltaRing.Frobenius.Jacobson
 import TauCeti.RingTheory.Jacobson.Submonoid
 import TauCeti.RingTheory.WittVector.Truncated.Units
+public import TauCeti.RingTheory.Ideal.Quotient.Submonoid
+public import TauCeti.Algebra.Group.Submonoid.Iterate
 
 /-!
 # The `δ`-structure on a localization

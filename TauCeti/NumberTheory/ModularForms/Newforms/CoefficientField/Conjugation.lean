@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.Newforms.Fields
 public import TauCeti.NumberTheory.ModularForms.Newforms.SelfDual
-public import TauCeti.NumberTheory.NumberField.ComplexConjugation.IntermediateField
+import TauCeti.NumberTheory.NumberField.ComplexConjugation.IntermediateField
 import TauCeti.NumberTheory.ModularForms.Newforms.BadPrime.Classification
 import TauCeti.NumberTheory.ModularForms.Newforms.PeterssonAdjoint
+import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Tactic.NormNum.Parity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex conjugation on the coefficient field of a newform

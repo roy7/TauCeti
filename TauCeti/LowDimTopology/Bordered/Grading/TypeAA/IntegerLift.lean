@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.AInfinity.Bimodule.Hom.OfUngraded
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import TauCeti.LowDimTopology.Bordered.Grading.TypeAA.Basic
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer lifts of the gradings of type `AA` bimodules, their morphisms and homotopies

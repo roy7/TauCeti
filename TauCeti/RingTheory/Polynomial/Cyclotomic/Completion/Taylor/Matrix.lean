@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Finite
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.TaylorProduct.JetBasis
+import Mathlib.Algebra.Order.Floor.Semifield
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The integral Taylor matrix

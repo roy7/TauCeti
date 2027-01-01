@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Triangulated.Karoubi.Basic
+import TauCeti.CategoryTheory.Triangulated.Karoubi.Basic
 import TauCeti.CategoryTheory.Triangulated.MapTriangle
+public import Mathlib.CategoryTheory.Triangulated.Functor
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
+import Mathlib.Tactic.NormNum.Pow
 
 /-!
 # Retracts of distinguished triangles and uniqueness of pretriangulations

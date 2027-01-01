@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.PDE.Robin.HeatKernel
 import TauCeti.MeasureTheory.Integral.Exp.Shifted
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Small-time square integral of the Robin heat kernel

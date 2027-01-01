@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.Analysis.Fourier.TestFunctionDensity
+import TauCeti.Analysis.Fourier.TestFunctionDensity
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.Integrable
 import TauCeti.MeasureTheory.Function.LpSeminorm.TriangleInequality
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 /-!
 # Testing Fourier multiplier estimates on Schwartz data and on test functions

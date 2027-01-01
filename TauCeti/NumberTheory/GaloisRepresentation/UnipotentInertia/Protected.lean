@@ -17,6 +17,7 @@ import TauCeti.LinearAlgebra.Matrix.Trace.FinTwo
 import TauCeti.RingTheory.Deformation.Complete.StrictClass
 import TauCeti.RingTheory.Henselian.Basic
 import TauCeti.Topology.LocallyConstant.Basic
+import TauCeti.NumberTheory.GaloisRepresentation.WildInertia
 
 /-!
 # Lifts with unipotent inertia of a protected residual representation

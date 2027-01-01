@@ -15,6 +15,9 @@ import TauCeti.NumberTheory.NumberField.Discriminant.Different
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Mult
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Trace
 import TauCeti.RingTheory.FractionalIdeal.Norm
+import TauCeti.Algebra.Module.ZLattice.Covolume
+import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Euclidean dual of an ideal lattice is its trace dual

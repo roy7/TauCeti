@@ -6,9 +6,9 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.Manifold.Instances.Cylinder
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Prod
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Prod
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Isometry
 public import TauCeti.Geometry.RicciFlow.StandardCap.Metric
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.Real
 import TauCeti.Analysis.Normed.Module.Ball
@@ -17,6 +17,11 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Prod.Distance
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Curvature
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Prod.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Curvature
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The cylindrical end of a standard cap

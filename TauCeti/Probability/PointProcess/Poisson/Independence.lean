@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.PointProcess.Poisson.Basic
-public import TauCeti.Probability.RandomMeasure.Independence
+import TauCeti.Probability.RandomMeasure.Independence
 import TauCeti.MeasureTheory.Measure.BooleanPartition
 import Mathlib.Probability.Independence.InfinitePi
 

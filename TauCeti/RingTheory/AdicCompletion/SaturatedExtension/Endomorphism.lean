@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AdicCompletion.SaturatedExtension
+import TauCeti.RingTheory.AdicCompletion.SaturatedExtension
 
 import Mathlib.RingTheory.Ideal.Operations
 import TauCeti.Algebra.Module.LocalizedModule.Away.Basic
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.Algebra.Module.LocalizedModule.Basic
 
 /-!
 # Endomorphism extension algebra from `r`-saturated dense submodules

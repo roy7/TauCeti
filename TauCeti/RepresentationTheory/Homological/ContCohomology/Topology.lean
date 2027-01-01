@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.LowDegree
 import Mathlib.Topology.Algebra.Group.Quotient
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Separation of the pointwise topology on first cohomology

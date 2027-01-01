@@ -7,9 +7,9 @@ module
 
 public import Mathlib.FieldTheory.Perfect
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.AffineQuotient
-public import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Scheme
-public import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.AffineQuotient
+import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Scheme
+import TauCeti.RingTheory.Smooth.GeometricallyReduced
 
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.CoordinateBaseChange
 import TauCeti.Algebra.AlgebraicGroup.AdditiveGroup.Unipotent
@@ -18,6 +18,17 @@ import TauCeti.Algebra.AlgebraicGroup.Reductive.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Characteristic
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Isomorphism
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.FiniteType
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Reductive.Basic
+public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Smooth
+public import Mathlib.RingTheory.Smooth.Flat
+public import TauCeti.Algebra.HopfAlgebra.SymmetricAlgebra.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Pseudo-reductive affine groups

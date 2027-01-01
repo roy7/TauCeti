@@ -12,6 +12,8 @@ import TauCeti.Analysis.Convex.SimplyConnected
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Polar
 import TauCeti.Analysis.ODE.DiracSystem.ZeroFree
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The argument of the Dirac Hermite–Biehler function as a function of `(t, x)`

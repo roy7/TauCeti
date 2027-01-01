@@ -11,6 +11,7 @@ public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Basic
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Comaximal
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Naturality
 import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Taylor.Singleton
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The Taylor chart of an adic completion at a cyclotomic polynomial

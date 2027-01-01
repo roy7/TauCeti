@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.Classification
 public import TauCeti.AlgebraicTopology.ThricePuncturedSphere.LoopAtInfinity
 public import TauCeti.AlgebraicTopology.UniversalCover.Classification.Pullback
 public import TauCeti.Combinatorics.PermutationTriple.BranchPoints
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
 
 /-!
 # Pulling covers of the thrice-punctured sphere back along the anharmonic generators

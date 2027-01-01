@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Iteration
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.Iteration
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 import TauCeti.FieldTheory.Finite.FrobeniusFixed
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Ring
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Frobenius.BaseChange
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Weierstrass
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Frobenius fixed points and finite extensions

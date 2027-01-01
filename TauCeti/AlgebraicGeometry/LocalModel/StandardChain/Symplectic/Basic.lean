@@ -8,8 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Basic
 public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Pairing
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.IsotropicFlag.Antidiagonal.Basic
-public import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
-public import TauCeti.RingTheory.Grassmannian.Dual
+import TauCeti.LinearAlgebra.PerfectPairing.BaseChange
+import TauCeti.RingTheory.Grassmannian.Dual
 import TauCeti.LinearAlgebra.TensorProduct.Pi.Basic
 import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 

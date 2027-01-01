@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.ContinuousFunctor
-public import TauCeti.Geometry.Lie.Functor
+import TauCeti.Geometry.Lie.Functor
 public import TauCeti.Geometry.Lie.Exponential.Units.Compatibility
 public import TauCeti.Geometry.Lie.Subgroup.Embedded
 public import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic

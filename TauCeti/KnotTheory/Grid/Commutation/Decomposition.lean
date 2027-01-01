@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Commutation.Pentagon
-public import TauCeti.KnotTheory.Grid.Differential.Square.Decomposition
+import TauCeti.KnotTheory.Grid.Differential.Square.Decomposition
 public import TauCeti.KnotTheory.Grid.Differential.Square.Repartition
 
 import TauCeti.Data.Finset.Basic
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Rectangle--pentagon decompositions for grid commutation

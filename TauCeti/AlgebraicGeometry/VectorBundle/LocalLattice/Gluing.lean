@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
-public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.RegularLocus
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Submodule
+import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.RegularLocus
 public import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.Skyscraper
-public import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
+import TauCeti.AlgebraicGeometry.VectorBundle.OpenCover
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+import TauCeti.Algebra.Category.ModuleCat.FullSubcategory
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Submodule
 
 /-!
 # Gluing local lattices inside a fixed generic vector space

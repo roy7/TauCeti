@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DifferentiatedWeitzenbock
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.RemainderDerivative
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.DifferentiatedWeitzenbock
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.RemainderDerivative
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Projected
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.System
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Projected
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Projected
+import TauCeti.Analysis.PDE.SeibergWitten.GradientBound
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Derivative.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Taubes's gradient bound for the projected system of the vector equation

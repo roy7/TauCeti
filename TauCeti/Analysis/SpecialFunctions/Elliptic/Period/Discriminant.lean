@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Covolume
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
 public import TauCeti.NumberTheory.ModularForms.Petersson.Discriminant
+import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The discriminant and the covolume of a period lattice

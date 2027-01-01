@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Restriction
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 import TauCeti.AlgebraicGeometry.Modules.Restriction.Pushforward
 import TauCeti.CategoryTheory.Limits.Shapes.Products
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Modules prescribed on pairwise disjoint opens

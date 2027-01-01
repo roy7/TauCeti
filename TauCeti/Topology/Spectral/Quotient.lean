@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Maps.OpenQuotient
+import TauCeti.Topology.Maps.OpenQuotient
 public import TauCeti.Topology.Spectral.LocallyProConstructible
 import TauCeti.Topology.Sober
 import TauCeti.Topology.Spectral.Limits.Basic
 import TauCeti.Topology.Spectral.SurjectiveDescent
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.SpectralMap
+import TauCeti.Data.Setoid.Basic
+public import Mathlib.Topology.Algebra.ConstMulAction
 
 /-!
 # Quotients of spectral and locally spectral spaces by pro-constructible equivalence relations

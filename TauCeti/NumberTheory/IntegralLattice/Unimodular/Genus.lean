@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 public import TauCeti.NumberTheory.IntegralLattice.Genus
 import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.VanDerBlij
 import TauCeti.NumberTheory.IntegralLattice.Dyadic.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Characteristic.Unimodular
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The genus of unimodular lattices

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Dense.Basic
-public import TauCeti.Analysis.Semigroups.Resolvent.Identity
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.DomainPow
+import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import TauCeti.Analysis.Semigroups.Resolvent.Identity
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.DomainPow
+public import TauCeti.LinearAlgebra.LinearPMap.DomainPow
+public import TauCeti.Analysis.Semigroups.Resolvent.Basic
+import TauCeti.Analysis.Semigroups.Generator.Invariance
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # The iterated generator domains of a strongly continuous semigroup are dense

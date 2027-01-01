@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX.CharThree
+import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX.CharThree
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Twist.Cocycle
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.CurveX3SubX
+public import Mathlib.FieldTheory.Finite.GaloisField
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The group `G₂₄` of `y² = x³ - x` over `𝔽₉`

@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Group.Finsupp
-public import TauCeti.RepresentationTheory.AsAlgebraHom
+import TauCeti.Analysis.Normed.Group.Finsupp
+import TauCeti.RepresentationTheory.AsAlgebraHom
 import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.RepresentationTheory.Basic
+public import Mathlib.Analysis.Normed.MulAction
 
 /-!
 # Norm bounds from representation coefficients

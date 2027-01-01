@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.SmoothIsotopy.Basic
-public import TauCeti.Geometry.Manifold.SmoothIsotopy.Velocity.Basic
+import TauCeti.Geometry.Manifold.SmoothIsotopy.Velocity.Basic
+import TauCeti.Geometry.Manifold.Instances.Icc
+public import TauCeti.Topology.UnitInterval.SmoothTransition
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Ambient velocity on a compact part of a smooth isotopy

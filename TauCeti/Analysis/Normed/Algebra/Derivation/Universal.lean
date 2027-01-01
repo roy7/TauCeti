@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Algebra.ApproximateDiagonal
-public import TauCeti.Analysis.Normed.Module.Unitization.Basic
-public import TauCeti.Analysis.Normed.Operator.Restrict
+import TauCeti.Analysis.Normed.Module.Unitization.Basic
+import TauCeti.Analysis.Normed.Operator.Restrict
+public import Mathlib.Analysis.Normed.Algebra.UnitizationL1
 
 /-!
 # Completed universal one-forms

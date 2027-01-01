@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
+import TauCeti.LowDimTopology.Heegaard.FingerMove.Left
 public import Mathlib.GroupTheory.Perm.Cycle.Basic
+public import TauCeti.LowDimTopology.Heegaard.FingerMove
+public import TauCeti.LowDimTopology.Heegaard.Reverse.Alpha
 
 /-!
 # The boundary walks of the regions of a Heegaard diagram

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.LeftDerivedTensor.Monoidal
 public import TauCeti.CategoryTheory.Localization.Bousfield
-public import TauCeti.CategoryTheory.Monoidal.Braided.Adjunction
-public import TauCeti.CategoryTheory.Monoidal.Braided.Reflection
+import TauCeti.CategoryTheory.Monoidal.Braided.Adjunction
+import TauCeti.CategoryTheory.Monoidal.Braided.Reflection
 public import TauCeti.RingTheory.AdicCompletion.DerivedComplete.TensorProduct
 import TauCeti.CategoryTheory.Localization.Monoidal.Basic
+import TauCeti.CategoryTheory.Localization.Monoidal.Functor
 
 /-!
 # The symmetric monoidal category of derived complete objects

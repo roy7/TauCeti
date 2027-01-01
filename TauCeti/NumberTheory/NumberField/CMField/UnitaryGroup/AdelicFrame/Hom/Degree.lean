@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Grading
-public import TauCeti.LinearAlgebra.Matrix.RaisesDegree
+import TauCeti.LinearAlgebra.Matrix.RaisesDegree
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Hom
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Degrees on the space of maps

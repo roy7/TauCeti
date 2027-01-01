@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Matched
+import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Matched
 public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.OneStrand
+public import TauCeti.LowDimTopology.Bordered.StrandsAlgebra.Grading.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The grading of the summands of the algebra of a matching

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdaptedPoint.FrameVector.Basic
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Vacuum.Projection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Vacuum projections and the frames at an adapted point

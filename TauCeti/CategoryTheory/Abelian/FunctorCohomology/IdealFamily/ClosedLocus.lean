@@ -9,6 +9,7 @@ public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.IdealFamily.Basic
 import TauCeti.Algebra.Category.Grp.Adjunctions
 import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Elements
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Closed-locus density for families of ideals

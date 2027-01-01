@@ -6,12 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Holder.Inclusion
-public import TauCeti.Analysis.Sobolev.Local.Morrey
-public import TauCeti.Analysis.Sobolev.W1p.InteriorMorrey
-public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.AEEq
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
+import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Sobolev.W1p.InteriorMorrey
+import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.AEEq
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ContMDiffSection
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Exponent
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import TauCeti.Analysis.Sobolev.Local.SobolevEmbedding
 import TauCeti.Analysis.Sobolev.W1p.PreciseRepresentative
@@ -19,6 +19,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.TotalSpace
 import TauCeti.MeasureTheory.Measure.OpenPos
 import TauCeti.Topology.CompactOpen
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Morrey's embedding for Sobolev sections

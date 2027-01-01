@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
-public import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.Normed.Operator.Resolvent.LowerBound
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
 
 /-!
 # Resolvents of self-adjoint partial linear maps

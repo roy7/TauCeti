@@ -14,6 +14,10 @@ import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.SmoothSingular.DeRham.Prod
 import TauCeti.RepresentationTheory.Compact.Haar
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Family
+import TauCeti.Geometry.Manifold.DifferentialForm.Squared
+import TauCeti.Geometry.Lie.Interior
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Basic classes of degree two on a product

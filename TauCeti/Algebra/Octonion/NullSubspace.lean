@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Octonion.Automorphism
+import TauCeti.Algebra.Octonion.Automorphism
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.IntervalCases
@@ -13,6 +13,8 @@ import TauCeti.Algebra.Octonion.Stabilizer
 import TauCeti.LinearAlgebra.CrossProduct
 import TauCeti.LinearAlgebra.Dimension.RankNullity
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonzeroVectors
+public import TauCeti.Algebra.Algebra.AutomorphismGroup
+public import TauCeti.Algebra.Octonion.Basic
 
 /-!
 # Null subspaces of the split octonions

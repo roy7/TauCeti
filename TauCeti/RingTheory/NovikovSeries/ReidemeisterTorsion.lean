@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ReidemeisterTorsion.RestrictScalars
-public import TauCeti.RingTheory.NovikovSeries.MinimalPrimes
+import TauCeti.Algebra.Homology.ReidemeisterTorsion.RestrictScalars
+import TauCeti.RingTheory.NovikovSeries.MinimalPrimes
 import Mathlib.RingTheory.Localization.Module
+public import TauCeti.RingTheory.NovikovSeries.FiniteIndex
+public import TauCeti.RingTheory.Norm.FractionRing
+import TauCeti.RingTheory.Localization.FiniteFree
+public import TauCeti.Algebra.Homology.ReidemeisterTorsion.Componentwise.Basic
 
 /-!
 # Torsion of Novikov complexes under a finite cover

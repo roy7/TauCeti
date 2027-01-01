@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Boundary.Function
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
+import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 public import Mathlib.MeasureTheory.Integral.CircleAverage
 import Mathlib.MeasureTheory.Function.Jacobian
 import TauCeti.Analysis.Complex.Radial.Jensen
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Nontangential.Cayley
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Cayley
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Covariance
 import TauCeti.Analysis.SpecialFunctions.Complex.CircleMap
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The logarithmic bound for bounded holomorphic functions on the half-plane

@@ -9,8 +9,9 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import TauCeti.AlgebraicTopology.Singular.Triple
-public import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Exact
 import TauCeti.Algebra.BigOperators.AlternatingSum
+public import Mathlib.LinearAlgebra.Dimension.RankNullity
 
 /-!
 # Ranks of relative homology along the long exact sequence of a triple

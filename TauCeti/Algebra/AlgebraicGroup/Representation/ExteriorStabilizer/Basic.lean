@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.SubspaceStabilizer
-public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.TopSubspace
-public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.TopSubspace
+import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.BaseChange
+public import TauCeti.Algebra.Coalgebra.Comodule.ExteriorAlgebra.Power
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Exterior-line detection of closed subgroups

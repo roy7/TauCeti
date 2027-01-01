@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.LocallyConstantRank
+import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.ShortExact.LocallyConstantRank
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Sum
+public import TauCeti.AlgebraicGeometry.VectorBundle.Determinant.LocallyConstantRank
+public import TauCeti.AlgebraicGeometry.LineBundle.Class
+public import TauCeti.AlgebraicGeometry.Modules.Biprod
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 
 /-!
 # The determinant of a finite direct sum of vector bundles

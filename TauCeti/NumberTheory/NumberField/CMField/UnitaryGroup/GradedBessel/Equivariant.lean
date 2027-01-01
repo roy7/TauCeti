@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Unipote
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel.Levi
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.RationalMatrices
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The unipotent character and equivariant functions on the adelic Bessel group

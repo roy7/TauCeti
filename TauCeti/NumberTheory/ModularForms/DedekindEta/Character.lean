@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Modular.Abelianization
+import TauCeti.NumberTheory.Modular.Abelianization
 public import TauCeti.NumberTheory.ModularForms.DedekindEta.Power
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.RingTheory.RootsOfUnity.Complex
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 
 /-!
 # The characters of `SL(2, ℤ)`

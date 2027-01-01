@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
-public import TauCeti.Analysis.CStarAlgebra.Cone.Homotopy
+import TauCeti.Analysis.CStarAlgebra.Cone.Homotopy
 public import TauCeti.Analysis.CStarAlgebra.Pullback.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
+public import TauCeti.Analysis.CStarAlgebra.Homotopy.Basic
+public import TauCeti.Analysis.CStarAlgebra.Cone.Basic
 
 /-!
 # Mapping cones of `⋆`-homomorphisms of C⋆-algebras

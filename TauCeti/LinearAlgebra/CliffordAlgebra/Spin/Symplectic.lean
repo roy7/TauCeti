@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.SymplecticGroup
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.BaseChange
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
+import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.EvenUnitary
 import TauCeti.LinearAlgebra.SymplecticGroup
 
 /-!

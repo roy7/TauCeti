@@ -9,6 +9,7 @@ public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLev
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SplitPlace.Basic
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Residue.Level
+import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
 
 /-!
 # Reduction of `K₀` modulo an ideal prime to its conjugate

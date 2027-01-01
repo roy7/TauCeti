@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Lorentzian.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.OpensModelSpace
 public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Restriction
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Lorentzian metrics on open submanifolds

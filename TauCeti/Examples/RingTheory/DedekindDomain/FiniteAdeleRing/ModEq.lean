@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ModEq
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ModEq
 
 /-!
 # Checks for congruence of finite adeles

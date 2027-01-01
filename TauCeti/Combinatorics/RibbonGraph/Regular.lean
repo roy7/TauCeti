@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.PermutationTriple.Regular
-public import TauCeti.Combinatorics.RibbonGraph.Classification
+import TauCeti.Combinatorics.RibbonGraph.Classification
+public import TauCeti.Combinatorics.RibbonGraph.OfPermutationTriple
+public import TauCeti.Combinatorics.RibbonGraph.ToPermutationTriple
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Regular bipartite ribbon graphs

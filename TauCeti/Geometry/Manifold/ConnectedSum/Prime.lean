@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.ConnectedSum.Congr
-public import TauCeti.Geometry.Manifold.ConnectedSum.Sphere.Basic
+import TauCeti.Geometry.Manifold.ConnectedSum.Congr
+import TauCeti.Geometry.Manifold.ConnectedSum.Sphere.Basic
 import TauCeti.Geometry.Manifold.ConnectedSum.Sphere.Reduction
 
 import TauCeti.Geometry.Manifold.ConnectedSum.Topology
 import TauCeti.Geometry.Manifold.ContMDiff.Parametrization
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Manifold.ConnectedSum.Smooth
+public import Mathlib.Geometry.Manifold.Instances.Sphere
 
 /-!
 # Connected-sum decompositions and prime manifolds

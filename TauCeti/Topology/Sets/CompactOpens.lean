@@ -9,8 +9,9 @@ public import Mathlib.Topology.ContinuousMap.CocompactMap
 public import Mathlib.Topology.Sets.Compacts
 public import Mathlib.Topology.Spectral.Hom
 public import Mathlib.Topology.Spectral.Prespectral
-public import TauCeti.Topology.LocallyConstant.Compact
-public import TauCeti.Topology.LocallyConstant.Fiber
+import TauCeti.Topology.LocallyConstant.Compact
+import TauCeti.Topology.LocallyConstant.Fiber
+public import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Slices of compact open subsets of a product, preimages, and compact opens in prespectral spaces

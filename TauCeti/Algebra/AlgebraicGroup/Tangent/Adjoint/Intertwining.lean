@@ -6,8 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
 import TauCeti.Algebra.AlgebraicGroup.Representation.Comodule.Morphism
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The differential as an intertwining map for the adjoint action

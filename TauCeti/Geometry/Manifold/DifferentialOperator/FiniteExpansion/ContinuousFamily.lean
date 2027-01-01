@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FiniteExpansion
+import TauCeti.Geometry.Manifold.DifferentialOperator.FiniteExpansion
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
 import TauCeti.Analysis.LocallyConvex.Barrelled
 import TauCeti.Geometry.Manifold.DifferentialOperator.Peetre.Continuity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompletelyMetrizable
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
 import TauCeti.Geometry.Manifold.VectorBundle.Section.ScalarTopology
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous families of differential operators act continuously on families of sections

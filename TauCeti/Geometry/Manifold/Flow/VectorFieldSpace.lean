@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.Persistence
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Evaluation
+import TauCeti.Geometry.Manifold.Flow.Persistence
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Evaluation
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Topology.FiberBundle.Separation
+public import TauCeti.Geometry.Manifold.Flow.Return.Derivative
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nondegenerate closed orbits in a compact window are an open condition on `C^k` vector fields

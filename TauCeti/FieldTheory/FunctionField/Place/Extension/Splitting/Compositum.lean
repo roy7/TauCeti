@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Decomposition
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Equiv
-public import TauCeti.FieldTheory.FunctionField.Place.ConstantField
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Decomposition
+import TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Equiv
+import TauCeti.FieldTheory.FunctionField.Place.ConstantField
 import Mathlib.FieldTheory.Normal.Closure
 -- Proof-only: every place of the base has a place above it.
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Basic
+public import TauCeti.FieldTheory.FunctionField.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Complete splitting in composita

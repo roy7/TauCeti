@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.Group.Action.TypeTags
 public import Mathlib.Order.Interval.Set.OrdConnected
 public import Mathlib.Topology.MetricSpace.BundledFun
-public import TauCeti.Algebra.Order.Group.IntervalIsometry
+import TauCeti.Algebra.Order.Group.IntervalIsometry
 import Mathlib.Algebra.Order.Interval.Set.Monoid
 import TauCeti.Algebra.Order.Interval.Set.Group
+public import Mathlib.Algebra.Order.Group.Int
+public import Mathlib.Algebra.Order.Group.Unbundled.Abs
 
 /-!
 # `Λ`-metric spaces and `Λ`-trees

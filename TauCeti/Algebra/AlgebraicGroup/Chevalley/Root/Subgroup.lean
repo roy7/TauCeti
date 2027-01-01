@@ -11,6 +11,8 @@ import TauCeti.Algebra.Group.Subgroup.Ker
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.LieAlgebra.Root.Conjugate
 public import Mathlib.GroupTheory.Subgroup.Centralizer
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Weyl.Elementary
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Root subgroups of a Chevalley datum at every root

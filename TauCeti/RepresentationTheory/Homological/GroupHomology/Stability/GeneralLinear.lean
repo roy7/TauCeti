@@ -7,7 +7,7 @@ module
 
 public import Mathlib.RingTheory.KrullDimension.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable
-public import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Functoriality
 public import TauCeti.RingTheory.Jacobson.Semilocal
 public import TauCeti.RingTheory.StableRange
 import TauCeti.Data.Set.Card
@@ -17,6 +17,8 @@ import TauCeti.RepresentationTheory.Homological.GroupHomology.DimensionShift
 import TauCeti.RepresentationTheory.Homological.GroupHomology.Orbits
 import TauCeti.RingTheory.StableRange.Commutative
 import TauCeti.RingTheory.StableRange.Semilocal
+public import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
+public import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
 
 /-!
 # Homology stability for general linear groups

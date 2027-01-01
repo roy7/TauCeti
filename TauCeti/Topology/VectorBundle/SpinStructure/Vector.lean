@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
+import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Orthogonal
 public import TauCeti.Topology.VectorBundle.SpinStructure.TwoForm
 import TauCeti.Analysis.InnerProductSpace.IsometricSMul
 import TauCeti.Analysis.Normed.Module.FiniteDimension.ContinuousSMul
+public import TauCeti.Geometry.Lie.CliffordAlgebra.Spin.Orthogonal
+public import TauCeti.Geometry.Lie.CliffordAlgebra.SpinC.Projection
+import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 
 /-!
 # The vector bundle of a `Spinᶜ` structure of rank four

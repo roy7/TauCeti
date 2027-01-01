@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Matrix.Order
-public import TauCeti.Combinatorics.NoncrossingPartition.Pairing
+import TauCeti.Combinatorics.NoncrossingPartition.Pairing
 public import TauCeti.Probability.FreeProbability.Distribution.Basic
 public import TauCeti.Probability.FreeProbability.Semicircular.Basic
 import TauCeti.Analysis.StarAlgebra.GNS.Basic
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.Probability.FreeProbability.Cumulant.Free
+import TauCeti.Probability.FreeProbability.Cumulant.Multilinear
+import TauCeti.Probability.FreeProbability.Cumulant.Product
+public import TauCeti.Order.Partition.Pairing
 
 /-!
 # Semicircular systems

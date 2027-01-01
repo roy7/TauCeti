@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Multiplier.Basic
-public import TauCeti.MeasureTheory.Function.StronglyMeasurable.Prod
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.Prod
 import TauCeti.MeasureTheory.Integral.MinkowskiIntegral
+import TauCeti.MeasureTheory.Function.StronglyMeasurable.OperatorField
+import TauCeti.Analysis.Fourier.Continuous
 
 /-!
 # Integrating Fourier multiplier symbols

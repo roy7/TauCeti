@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Measure.FrechetMean.Basic
-public import TauCeti.MeasureTheory.Function.EssSup.Basic
+import TauCeti.MeasureTheory.Function.EssSup.Basic
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
 
 /-!
 # Chebyshev radii and the support of a measure

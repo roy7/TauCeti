@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ConjFreeModulus
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.ConjFreeModulus
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.NamedData.Modulus
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.SchwartzBruhat.Residue.Factor
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Refining the modulus of a named datum

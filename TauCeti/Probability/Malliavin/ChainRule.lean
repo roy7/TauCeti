@@ -13,6 +13,7 @@ import TauCeti.MeasureTheory.Function.Lp.DominatedConvergence.Smul
 import TauCeti.MeasureTheory.Function.Lp.EuclideanComp
 import TauCeti.MeasureTheory.Function.Lp.FiniteFamily
 import TauCeti.MeasureTheory.Function.Lp.PiLp
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The chain rule for the Malliavin derivative

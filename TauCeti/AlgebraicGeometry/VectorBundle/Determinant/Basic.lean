@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.ExteriorPower.Basic
 public import TauCeti.AlgebraicGeometry.VectorBundle.FixedRank
 import TauCeti.AlgebraicGeometry.LineBundle.Dual
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.ExteriorPower.Free
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The determinant of a vector bundle of fixed rank

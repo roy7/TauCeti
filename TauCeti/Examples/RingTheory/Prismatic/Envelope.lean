@@ -7,6 +7,24 @@ module
 
 import TauCeti.RingTheory.DeltaRing.FreeAlgebra
 import TauCeti.RingTheory.Prismatic.Envelope.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import TauCeti.RingTheory.DeltaRing.TensorProduct
+import TauCeti.RingTheory.Prismatic.Orientation
+import TauCeti.RingTheory.DeltaRing.WittSection
+import TauCeti.RingTheory.AdicCompletion.Principal
+import TauCeti.RingTheory.AdicCompletion.Pow
+import TauCeti.RingTheory.Ideal.TensorProduct
+import TauCeti.Algebra.Module.Submodule.LinearMap.Basic
+import TauCeti.RingTheory.PicardGroup.Submodule
+import TauCeti.LinearAlgebra.TensorProduct.Torsion
+import TauCeti.LinearAlgebra.TensorProduct.Kernel
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import TauCeti.RingTheory.Ideal.Maps
 
 /-!
 # An example of a general prismatic envelope

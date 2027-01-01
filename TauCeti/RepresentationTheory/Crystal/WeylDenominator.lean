@@ -8,6 +8,7 @@ module
 public import TauCeti.RepresentationTheory.Crystal.Character
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Denominator.Integral
 import TauCeti.Algebra.MonoidAlgebra.Basic
+public import TauCeti.RepresentationTheory.Crystal.String.Reflection
 
 /-!
 # The Weyl denominator times the character of a finite normal crystal

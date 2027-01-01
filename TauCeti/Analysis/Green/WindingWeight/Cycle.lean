@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Contour.Cycle.Winding
-public import TauCeti.Analysis.Green.WindingWeight.FiniteSum
+import TauCeti.Analysis.Green.WindingWeight.FiniteSum
 import TauCeti.Analysis.Contour.Cycle.Trace
 import TauCeti.Analysis.Contour.Winding.Number.Reparam
 import TauCeti.Analysis.Convex.Segment.Basic
 import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Reparam
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Integrability of contour-cycle winding weights

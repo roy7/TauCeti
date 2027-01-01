@@ -11,9 +11,10 @@ public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 public import Mathlib.Topology.UniformSpace.Ascoli
 public import Mathlib.Analysis.Convex.Basic
 public import Mathlib.Analysis.RCLike.Basic
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
 import TauCeti.Analysis.Convex.TotallyBounded
 import TauCeti.Analysis.Normed.Module.Convex
+public import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 
 /-!
 # Approximation properties of normed spaces

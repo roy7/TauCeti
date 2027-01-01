@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.Hom
 public import TauCeti.LowDimTopology.Bordered.TypeDA.Box.Tensor
-public import TauCeti.LowDimTopology.Bordered.TypeDA.Restrict
+import TauCeti.LowDimTopology.Bordered.TypeDA.Restrict
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Homotopy invariance of `P ⊠_I Q` in its first factor

@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Square
-public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Slice
-public import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Square
+import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Slice
+import TauCeti.Geometry.Symplectic.Manifold.Suspension.PeriodicTorus
+public import TauCeti.Geometry.Symplectic.JHolomorphic.OrbitTorus.Nondegenerate
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Slice
+public import TauCeti.Geometry.Symplectic.Manifold.Suspension.AlmostComplex
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.AddCircle
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator of an orbit torus in a symplectic suspension

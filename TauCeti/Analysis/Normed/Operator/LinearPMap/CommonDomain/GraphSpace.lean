@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
-public import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
+import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 public import TauCeti.Analysis.Normed.Operator.LinearPMap.GraphSpace
 public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 import Mathlib.Analysis.Normed.Operator.Banach
+public import TauCeti.LinearAlgebra.LinearPMap.CommonDomain
 
 /-!
 # The graph space of the operator of a common domain

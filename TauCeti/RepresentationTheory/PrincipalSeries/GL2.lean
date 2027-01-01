@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.RepresentationTheory.DiscreteSeries.GL2.Irreducible
+import TauCeti.RepresentationTheory.DiscreteSeries.GL2.Irreducible
+public import TauCeti.RepresentationTheory.DiscreteSeries.GL2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The principal series of `GL₂(ℝ)` as explicit `𝔤𝔩₂(ℂ)`-modules

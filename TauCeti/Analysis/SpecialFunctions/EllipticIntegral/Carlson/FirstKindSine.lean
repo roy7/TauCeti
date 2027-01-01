@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.JointAnalytic
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.JointAnalytic
 import TauCeti.Analysis.Complex.SlitPlane
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Connection
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.Deriv.Pow
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Carlson.Basic
+import Mathlib.Analysis.Complex.CauchyIntegral
 
 /-!
 # The integral of the first kind as a function of `sin φ`

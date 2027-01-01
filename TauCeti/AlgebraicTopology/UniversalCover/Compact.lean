@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Action
-public import TauCeti.Topology.Covering.Proper
+import TauCeti.AlgebraicTopology.UniversalCover.Action
+import TauCeti.Topology.Covering.Proper
+public import TauCeti.AlgebraicTopology.UniversalCover.Basic
 
 /-!
 # Compact universal covers and finite fundamental groups

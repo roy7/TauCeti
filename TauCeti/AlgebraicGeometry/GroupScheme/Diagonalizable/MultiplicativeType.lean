@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Product
-public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Smooth
+import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Product
+import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable.Smooth
 public import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import TauCeti.AlgebraicGeometry.Descent.Fppf
 import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
@@ -14,6 +14,12 @@ import TauCeti.AlgebraicGeometry.GroupScheme.FppfLocal
 import TauCeti.AlgebraicGeometry.Morphisms.Affine.TargetLocal
 import TauCeti.CategoryTheory.Monoidal.Mon
 import TauCeti.CategoryTheory.Sites.Hypercover.Zero
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Descent
+public import TauCeti.AlgebraicGeometry.GroupScheme.Diagonalizable
+public import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
+public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
 
 /-!
 # Groups of multiplicative type and tori over a base

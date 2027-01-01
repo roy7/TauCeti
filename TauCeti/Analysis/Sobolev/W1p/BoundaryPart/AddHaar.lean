@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.Sobolev.W1p.AddHaar
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # `W^{1,p}_Γ(Ω)` does not depend on the choice of Haar measure

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.MayerVietoris
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import TauCeti.AlgebraicGeometry.Cohomology.OpenImmersion
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+public import TauCeti.AlgebraicGeometry.Cohomology.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # Vanishing of cohomology above the size of a finite cover

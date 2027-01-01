@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Center.Basic
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Center.Basic
 public import Mathlib.LinearAlgebra.Basis.Prod
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Skew.Basis
 
 /-!
 # Centers of disconnected skew-zigzag algebras

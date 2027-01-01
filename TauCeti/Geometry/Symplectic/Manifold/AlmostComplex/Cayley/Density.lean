@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Smoothing
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Smoothing
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.CompatiblePart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Topology
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff.Topology
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
-public import TauCeti.Geometry.Symplectic.Manifold.Flat
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
+import TauCeti.Geometry.Symplectic.Manifold.Flat
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Endomorphism
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth tame and compatible almost complex structures are dense in those of finite regularity

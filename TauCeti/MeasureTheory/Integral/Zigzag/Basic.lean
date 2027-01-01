@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Convex.Zigzag
-public import TauCeti.MeasureTheory.Integral.Bochner.SimpleFunc
+import TauCeti.MeasureTheory.Integral.Bochner.SimpleFunc
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Jensen's inequality for zigzag-concave functions of simple increments

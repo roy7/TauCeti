@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Index
-public import TauCeti.Geometry.Symplectic.QuadraticForm
+import TauCeti.Geometry.Symplectic.QuadraticForm
+import TauCeti.LinearAlgebra.TotallyReal.QuadraticForm
+public import TauCeti.Geometry.Symplectic.Finrank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse index bounds from complex positivity

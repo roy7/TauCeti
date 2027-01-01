@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.TypeD.Basic
 public import TauCeti.LinearAlgebra.RootSystem.ClassicalTypeD.Basic
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The simple-root basis of the checkerboard lattice

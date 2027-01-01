@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.ModularCurve.ModuliProblem
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import TauCeti.CategoryTheory.Monoidal.Cartesian.FunctorCategory
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Simultaneous moduli problems with a representable factor

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Grp.Limits
-public import TauCeti.CategoryTheory.Bicategory.Functor.Cat
+import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 public import TauCeti.CategoryTheory.Sites.Descent.BandCenter.Cover
-public import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
+import TauCeti.CategoryTheory.Sites.Descent.IsPrestack
 
 /-!
 # Gluing central sections: the sheaf of intrinsic central sections of a prestack

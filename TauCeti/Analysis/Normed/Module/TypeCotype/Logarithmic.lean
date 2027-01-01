@@ -5,15 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Realification
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Interpolation
+import TauCeti.Analysis.Normed.Module.TypeCotype.Realification
+import TauCeti.Analysis.Normed.Module.TypeCotype.Interpolation
 import TauCeti.Analysis.Normed.Module.TypeCotype.Transport
-public import TauCeti.Analysis.Normed.Module.RademacherSum.Supremum
+import TauCeti.Analysis.Normed.Module.RademacherSum.Supremum
 public import TauCeti.Analysis.Normed.Module.RademacherSum.TypeCotype
 import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Analysis.Normed.Module.RademacherSum.Hypercontractive
 import TauCeti.Analysis.SpecialFunctions.Log.Bounds
 import TauCeti.Analysis.RCLike.Pi
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import TauCeti.Probability.RandomSums.CoefficientLaw
+public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
+public import TauCeti.Probability.Distributions.Rademacher.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Logarithmic upper bounds for type of finite supremum products

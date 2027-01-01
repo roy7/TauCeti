@@ -14,6 +14,9 @@ import Mathlib.LinearAlgebra.FreeModule.PID
 import TauCeti.RepresentationTheory.Homological.TateCohomology.NakayamaRim
 import TauCeti.RepresentationTheory.Homological.TateCohomology.TrivialityCriterion
 import TauCeti.RingTheory.PrincipalIdealDomain.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Nat.Prime.Int
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Homomorphisms from a lattice into a cohomologically trivial module

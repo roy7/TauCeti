@@ -9,9 +9,9 @@ public import Mathlib.Algebra.DirectSum.Internal
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
 public import Mathlib.RingTheory.Finiteness.Defs
 public import Mathlib.RingTheory.Derivation.Basic
-public import TauCeti.Algebra.Algebra.Operations
-public import TauCeti.Algebra.WordFiltration.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+import TauCeti.Algebra.Algebra.Operations
+import TauCeti.Algebra.WordFiltration.Basic
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
 import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.RingTheory.Finiteness.Subalgebra
 

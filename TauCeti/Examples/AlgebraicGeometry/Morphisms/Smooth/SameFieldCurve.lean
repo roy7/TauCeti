@@ -9,6 +9,8 @@ public import Mathlib.AlgebraicGeometry.Geometrically.Integral
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import TauCeti.AlgebraicGeometry.Geometrically.FunctionField
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Checks for the same-field curve: no curve through the vertex of an anisotropic cone

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.StdSimplex
+public import Mathlib.AlgebraicTopology.SimplicialSet.Horn
+public import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
 
 /-!
 # Complements on the opposite of a simplicial set

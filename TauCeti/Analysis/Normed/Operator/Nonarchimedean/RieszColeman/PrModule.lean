@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Decomposition
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Decomposition
 import TauCeti.RingTheory.Polynomial.Resultant.Coleman
 import TauCeti.RingTheory.PowerSeries.Dvd
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszColeman.Basic
+public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.PrModule.Basic
+import TauCeti.Topology.MetricSpace.Algebra
+import Mathlib.RingTheory.Henselian
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Riesz–Coleman projections on modules with property (Pr)

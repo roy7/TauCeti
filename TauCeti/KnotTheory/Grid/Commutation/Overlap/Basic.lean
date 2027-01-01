@@ -8,6 +8,9 @@ module
 public import TauCeti.KnotTheory.Grid.Commutation.Decomposition
 public import TauCeti.KnotTheory.Grid.Differential.Square.Recut.Pairing
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Overlapping domains in the grid commutation map

@@ -10,7 +10,7 @@ public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Linear.Endomorphism
 public import TauCeti.Combinatorics.PlanarMatching.Category
 import Mathlib.Data.ZMod.Basic
 import TauCeti.Combinatorics.PlanarMatching.DyckWord

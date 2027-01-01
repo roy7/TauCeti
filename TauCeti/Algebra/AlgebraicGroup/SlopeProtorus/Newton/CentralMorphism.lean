@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.SigmaCentralizer.ChangeOfRepresentative
 public import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Newton.BreveCentralizer
 public import TauCeti.NumberTheory.LocalField.Unramified.KottwitzSet
+import TauCeti.Algebra.AlgebraicGroup.SlopeProtorus.Weight
 
 /-!
 # The central Newton morphism of the `σ`-centralizer, as a morphism of affine groups

@@ -13,6 +13,23 @@ public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.KrullDimension
 public import TauCeti.RingTheory.PowerSeries.OpenDisc.Basic
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.EvalAt
 public import TauCeti.RingTheory.PowerSeries.Weierstrass.Quotient
+public import TauCeti.RingTheory.PowerSeries.Restricted
+import TauCeti.Algebra.Polynomial.Degree.IsMonicOfDegree
+import TauCeti.Analysis.Normed.Ring.DualNumber
+import TauCeti.Topology.MetricSpace.Ultra.Prod
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Basis
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Preparation
+import TauCeti.RingTheory.PowerSeries.GaussNorm.NearOne
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Division
+import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Radius
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Module.Sum
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
+import TauCeti.RingTheory.MvPowerSeries.NormCoeff
+import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Algebra.Module.Torsion.Finite
+import TauCeti.Algebra.Group.Submonoid.Defs
+import TauCeti.RingTheory.PowerSeries.Basic
 
 /-!
 # Quotients of the one-variable Tate algebra

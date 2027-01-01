@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Frobenius
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.RootDatumAutomorphism
 public import TauCeti.LinearAlgebra.RootSystem.Isogeny.Power
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # The root-datum Steinberg map of a graph-twisted index

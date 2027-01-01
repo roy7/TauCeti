@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Shriek
-public import TauCeti.Geometry.Manifold.PontryaginThom.Point
+import TauCeti.AlgebraicTopology.Cohomology.Shriek
+import TauCeti.Geometry.Manifold.PontryaginThom.Point
 import Mathlib.Algebra.BigOperators.ModEq
 import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.Geometry.Manifold.PontryaginThom.Degree
+public import TauCeti.Geometry.Manifold.PontryaginThom.Basic
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.LocalIndex
+import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.AlgebraicTopology.Cohomology.Cap.Basic
+public import TauCeti.CategoryTheory.Monoidal.Preadditive
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The Pontryagin–Thom collapse of finitely many framed points

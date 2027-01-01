@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
-public import TauCeti.Analysis.InnerProductSpace.Orthonormal.WeakSpace
-public import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
+import TauCeti.Analysis.InnerProductSpace.Orthonormal.WeakSpace
+import TauCeti.Analysis.LocallyConvex.WeakSpace.Basic
 public import TauCeti.Analysis.Variational.BoundedSublevels
 public import TauCeti.Topology.Semicontinuity.Sequences
 import Mathlib.Analysis.Convex.Mul
+public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Checks: bounded sublevels and weak lower semicontinuity

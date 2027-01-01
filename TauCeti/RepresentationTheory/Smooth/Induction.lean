@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Coinduced
-public import TauCeti.RepresentationTheory.Smooth.Category
+import TauCeti.RepresentationTheory.Coinduced
+import TauCeti.RepresentationTheory.Smooth.Category
 public import TauCeti.RepresentationTheory.Smooth.Res
 import TauCeti.RepresentationTheory.Coinduced.Spherical
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Smooth induction and Frobenius reciprocity

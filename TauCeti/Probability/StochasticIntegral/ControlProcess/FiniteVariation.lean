@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Process.FiniteVariation
-public import TauCeti.Probability.Process.Stieltjes.VectorMeasure
+import TauCeti.Probability.Process.Stieltjes.VectorMeasure
 public import TauCeti.Probability.StochasticIntegral.ControlProcess.Basic
+public import TauCeti.MeasureTheory.VectorMeasure.BoundedVariation.Gaps
 
 /-!
 # Control processes of processes with finite variation

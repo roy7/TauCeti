@@ -8,8 +8,8 @@ module
 public import Mathlib.LinearAlgebra.FixedSubmodule
 public import Mathlib.RepresentationTheory.Subrepresentation
 public import Mathlib.Topology.ContinuousMap.Bounded.Normed
-public import TauCeti.RepresentationTheory.Subrepresentation
-public import TauCeti.Topology.ContinuousMap.Bounded.Normed
+import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.Topology.ContinuousMap.Bounded.Normed
 
 /-!
 # Right translation of bounded continuous functions

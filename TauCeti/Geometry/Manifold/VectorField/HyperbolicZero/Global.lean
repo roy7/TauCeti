@@ -9,9 +9,14 @@ public import Mathlib.Geometry.Manifold.ImmersionDiff
 public import TauCeti.Dynamics.Flow.Stable
 public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
-public import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero
+import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Slice
+public import TauCeti.Geometry.Manifold.VectorField.Chart.Derivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # Global stable and unstable manifolds at a hyperbolic zero of a vector field

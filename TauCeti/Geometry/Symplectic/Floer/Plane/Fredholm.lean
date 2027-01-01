@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.SemiFredholm.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Plane.SemiFredholm.Adjoint
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
-public import TauCeti.Analysis.Fredholm.SemiFredholm
+import TauCeti.Analysis.Fredholm.SemiFredholm
 
 import TauCeti.Algebra.Order.Floor.Ring
 import TauCeti.Analysis.Calculus.BumpFunction.Punctured.Plane
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Symplectic.Floer.Plane.SemiFredholm
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Cokernel
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import TauCeti.Geometry.Symplectic.Floer.SemiFredholm.Adjoint
+import TauCeti.Geometry.Symplectic.Floer.Plane.Linearization
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
 
 /-!
 # The linearized operator of a PSS plane is Fredholm

@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.Fintype.Fin
-public import TauCeti.RepresentationTheory.Induction.PointStabilizer
+import TauCeti.RepresentationTheory.Induction.PointStabilizer
 public import TauCeti.RepresentationTheory.Symmetric.PermutationModule.Basic
+public import TauCeti.RepresentationTheory.Symmetric.Standard
+import TauCeti.RepresentationTheory.Induction.Permutation
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Young permutation module of the shape `(n+1, 1)`

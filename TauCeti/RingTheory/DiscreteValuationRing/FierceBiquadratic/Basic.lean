@@ -7,7 +7,7 @@ module
 
 public import Mathlib.FieldTheory.PurelyInseparable.Basic
 public import Mathlib.GroupTheory.SpecificGroups.KleinFour
-public import TauCeti.RingTheory.DiscreteValuationRing.AdjoinRoot
+import TauCeti.RingTheory.DiscreteValuationRing.AdjoinRoot
 public import TauCeti.RingTheory.LocalRing.RamificationGroup.Basic
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.Polynomial.SpecificDegree
@@ -16,6 +16,10 @@ import Mathlib.FieldTheory.KummerPolynomial
 import TauCeti.Algebra.CharP.LocalRing
 import TauCeti.Algebra.CharP.Two
 import TauCeti.RingTheory.LocalRing.Quotient
+import TauCeti.RingTheory.LocalRing.Etale
+import TauCeti.RingTheory.DiscreteValuationRing.Flat
+import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # A fierce biquadratic extension of a discrete valuation ring

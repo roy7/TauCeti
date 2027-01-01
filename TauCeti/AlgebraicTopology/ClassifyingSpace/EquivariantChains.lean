@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.Equivariant
+import TauCeti.AlgebraicTopology.Cellular.Equivariant
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.CellMap
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.ChainComparison
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.StandardResolution
+import TauCeti.AlgebraicTopology.Cellular.Permutation
+import TauCeti.CategoryTheory.Abelian.Projective.Resolution
 
 /-!
 # Equivariant geometric cellular chains of Milnor's join

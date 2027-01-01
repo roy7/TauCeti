@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.TransferInstance
-public import TauCeti.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+import TauCeti.Topology.Algebra.Module.Spaces.ContinuousLinearMap
+public import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 
 /-!
 # Dual identifications and strong biduals

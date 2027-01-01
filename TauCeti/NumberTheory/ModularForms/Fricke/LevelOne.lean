@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.AtkinLehner.LevelOne
+import TauCeti.NumberTheory.ModularForms.AtkinLehner.LevelOne
 public import TauCeti.NumberTheory.ModularForms.Fricke.Normalized
 
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
+public import TauCeti.NumberTheory.ModularForms.Degeneracy
 
 /-!
 # The Fricke operator on level-one forms raised to level `N`

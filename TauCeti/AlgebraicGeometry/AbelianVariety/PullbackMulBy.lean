@@ -10,6 +10,7 @@ public import TauCeti.AlgebraicGeometry.LineBundle.Functoriality
 import TauCeti.AlgebraicGeometry.LineBundle.Cube.Pullback
 import TauCeti.AlgebraicGeometry.LineBundle.Cube.Theorem
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Pullback of line bundles along multiplication by an integer on an abelian variety

@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Homotopy
-public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BasepointChange
+import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.BasepointChange
 import TauCeti.Algebra.Homology.DG.Twisted.BimoduleContinuation.Lifting
 import TauCeti.AlgebraicTopology.DGLocalSystem.Path.DerivedTensor
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Pairing.Augmentation
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.Basic
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.Bimodule
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Basic
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Continuation cocycles through path chains are detected by augmentations

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.WeylMajorant
+import TauCeti.Analysis.InnerProductSpace.EigenvalueInequalities.WeylMajorant
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.LinearAlgebra.Eigenspace.Triangularization
 import TauCeti.LinearAlgebra.Charpoly.Aeval.Basic
+import TauCeti.Analysis.InnerProductSpace.SingularValues
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Weyl's inequalities for sums over characteristic roots

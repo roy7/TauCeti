@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.ComplexTorus
-public import TauCeti.Geometry.Manifold.Algebra.Monoid
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.ComplexTorus
+import TauCeti.Geometry.Manifold.Algebra.Monoid
 import TauCeti.Geometry.Lie.Exponential.HolomorphicHom
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Holomorphic.Basic
+public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.TangentLattice
 
 /-!
 # Holomorphic homomorphisms of commutative complex Lie groups

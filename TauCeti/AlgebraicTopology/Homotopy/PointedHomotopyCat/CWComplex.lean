@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat.ReducedSuspension
-public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat.WedgeSum
+import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat.WedgeSum
 public import TauCeti.Topology.Category.BasedTopologicalSpace.PairQuotient
-public import TauCeti.Topology.CWComplex.Classical.Image
-public import TauCeti.Topology.CWComplex.Classical.PairQuotient
-public import TauCeti.Topology.CWComplex.Classical.ReducedSuspension
-public import TauCeti.Topology.CWComplex.Classical.WedgeSum.Basic
-public import TauCeti.Topology.CWComplex.Comparison
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.PairQuotient
+import TauCeti.Topology.CWComplex.Classical.ReducedSuspension
+import TauCeti.Topology.CWComplex.Classical.WedgeSum.Basic
+import TauCeti.Topology.CWComplex.Comparison
+public import TauCeti.Topology.Category.BasedTopologicalSpace.WedgeSum
+public import Mathlib.Topology.CWComplex.Classical.Basic
 
 /-!
 # The pointed homotopy category of pointed CW complexes

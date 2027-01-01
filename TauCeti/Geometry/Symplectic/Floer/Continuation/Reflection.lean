@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet
 import TauCeti.Algebra.Ring.Periodic
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Reflection
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The reflection of Floer cylinders with ends of two Hamiltonians

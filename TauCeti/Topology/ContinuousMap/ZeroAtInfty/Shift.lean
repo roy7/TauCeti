@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
-public import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Dual
+import TauCeti.Analysis.LocallyConvex.WeakOperatorTopology
 import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import Mathlib.Analysis.LocallyConvex.WeakOperatorTopology
+public import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Discrete
+public import Mathlib.Analysis.Normed.Operator.Bilinear
 
 /-!
 # Unilateral shifts on null sequences

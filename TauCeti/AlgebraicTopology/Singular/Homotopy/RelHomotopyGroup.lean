@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Compression
+import TauCeti.AlgebraicTopology.Singular.Cubical.LocalCoefficients.Compression
 public import TauCeti.AlgebraicTopology.Singular.Relative
-public import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.Basic
 import TauCeti.AlgebraicTopology.Singular.Twisted.Constant.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Singular homology of a pair below its connectivity, with coefficients in a module

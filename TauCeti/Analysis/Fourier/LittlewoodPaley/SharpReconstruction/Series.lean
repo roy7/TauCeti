@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.SharpReconstruction.ProjectionFamily
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.Whitney
-public import TauCeti.Analysis.Normed.Module.ProjectionFamily.SteinhausSeries
-public import TauCeti.Probability.Distributions.Steinhaus.InfinitePi
+import TauCeti.Analysis.Fourier.LittlewoodPaley.SharpReconstruction.ProjectionFamily
+import TauCeti.Analysis.Fourier.LittlewoodPaley.Whitney
+import TauCeti.Analysis.Normed.Module.ProjectionFamily.SteinhausSeries
+import TauCeti.Probability.Distributions.Steinhaus.InfinitePi
 import TauCeti.Analysis.Fourier.Haar.UMDBound
 import TauCeti.MeasureTheory.Function.Lp.Curry
+import TauCeti.Analysis.Normed.Module.SteinhausSum.Bochner
+public import TauCeti.Analysis.Fourier.LittlewoodPaley.SharpReconstruction
+public import TauCeti.Analysis.Normed.Module.UMD.Basic
+public import TauCeti.Analysis.Normed.Module.ProjectionFamily.Basic
+import TauCeti.Analysis.Fourier.Multiplier.Extension
+public import Mathlib.Probability.ProductMeasure
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # The homogeneous sharp shell series on Bochner spaces

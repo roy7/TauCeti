@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
+import TauCeti.Algebra.Category.ModuleCat.Tower.Summation
 public import TauCeti.Algebra.Lie.Current.CompletedCoordinateAction
 public import TauCeti.Algebra.Lie.Current.NormalOrder.LieHom
 

@@ -8,10 +8,13 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.CompletionsAt
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Support
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Prod
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Prod
-public import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.WeakApproximation
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.WeakApproximation
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
+public import Mathlib.Topology.Algebra.Group.Units
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Weak approximation for the adelic unitary group

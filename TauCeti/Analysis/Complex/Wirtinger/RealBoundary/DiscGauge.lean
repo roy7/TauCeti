@@ -11,6 +11,9 @@ public import TauCeti.Analysis.Sobolev.W1p.Zero
 import TauCeti.Analysis.Complex.Wirtinger.CompactPerturbationExamples
 import TauCeti.Analysis.Complex.Wirtinger.Weyl
 import TauCeti.Analysis.Sobolev.W1p.Multiplication
+import TauCeti.Analysis.Sobolev.Leibniz
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The real-trace Sobolev gauge for the disc

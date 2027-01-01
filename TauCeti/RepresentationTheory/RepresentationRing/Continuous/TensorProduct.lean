@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Continuous.TensorProduct
 public import TauCeti.RepresentationTheory.RepresentationRing.Continuous
+import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Tensor product classes in the continuous representation ring

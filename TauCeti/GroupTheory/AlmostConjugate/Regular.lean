@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.AlmostConjugate
 public import TauCeti.Algebra.GroupAction.PermutationRepresentation
 import TauCeti.GroupTheory.GroupAction.Orbit.CycleType
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Almost-conjugate regular representations

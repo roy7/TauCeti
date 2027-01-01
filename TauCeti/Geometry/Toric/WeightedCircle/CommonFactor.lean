@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Toric.WeightedCircle.Basic
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Data.Nat.GCD
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Weighted circle actions with a common weight factor

@@ -12,6 +12,10 @@ import TauCeti.Algebra.Bialgebra.Hom.Convolution
 import TauCeti.Algebra.Bialgebra.Tensor.Product
 import TauCeti.GroupTheory.CrossedCocycle.Inflation
 import TauCeti.GroupTheory.GroupExtension.Basic
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.ScalarConjugation
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Algebraic 1-cocycles

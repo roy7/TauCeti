@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Frobenius.Smooth
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+import TauCeti.AlgebraicGeometry.Frobenius.Smooth
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Rank
+public import TauCeti.AlgebraicGeometry.Frobenius.Relative
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.LocallyFree
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Relative.Affine
+public import TauCeti.AlgebraicGeometry.VectorBundle.Rank
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.StandardSmooth
+public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-!
 # The rank of the relative Frobenius and the rank of the differentials

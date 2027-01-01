@@ -17,6 +17,7 @@ import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Local
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.Local
 import TauCeti.NumberTheory.LSeries.RiemannZeta.LogDeriv.NearOne
 import TauCeti.NumberTheory.LSeries.RiemannZeta.Meromorphic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 
 /-!
 # The window form of the logarithmic derivative of the Riemann zeta function

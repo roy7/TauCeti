@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.Meromorphic.NormalForm
 public import TauCeti.Analysis.Complex.GrowthOrder
 import TauCeti.Analysis.Meromorphic.Order
+import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Functions of finite order

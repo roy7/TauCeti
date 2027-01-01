@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Presheaf.InternalHom
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Hom
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Hom
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Over
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
 import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 import TauCeti.CategoryTheory.Monoidal.Closed.Naturality
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Sections of the internal Hom of sheaves of modules

@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.Triangular.Real
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.Commutator
-public import TauCeti.Algebra.Lie.GeneralLinear.Borel
+import TauCeti.LinearAlgebra.Matrix.Charpoly.Commutator
+import TauCeti.Algebra.Lie.GeneralLinear.Borel
 public import Mathlib.LinearAlgebra.Charpoly.BaseChange
 public import Mathlib.LinearAlgebra.Eigenspace.Charpoly
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.LinearAlgebra.Charpoly.Quotient
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.Algebra.Lie.Solvable
 
 /-!
 # Complete solvability of the real-diagonal upper-triangular Lie algebra

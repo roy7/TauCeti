@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Different.Herbrand
-public import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
+import TauCeti.NumberTheory.LocalField.Different.Herbrand
+import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
 public import TauCeti.NumberTheory.LocalField.AbsoluteRamificationIndex
+public import TauCeti.NumberTheory.LocalField.Herbrand.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.NumberTheory.LocalField.Different.Basic
 
 /-!
 # A relative different bound from upper ramification

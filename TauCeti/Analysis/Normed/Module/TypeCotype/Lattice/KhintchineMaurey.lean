@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Lattice.Complex
-public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Khintchine
+import TauCeti.Analysis.Normed.Module.TypeCotype.Lattice.Complex
+import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Khintchine
 import TauCeti.Analysis.Normed.Order.Lattice.Basic
+public import TauCeti.Analysis.Normed.Order.Lattice.Complexification.Space
+public import TauCeti.MeasureTheory.Function.Lorentz.Embedding
+public import TauCeti.Analysis.Normed.Module.RademacherSum.OptimalConstant.Basic
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Khintchine–Maurey estimates for complex Banach lattices

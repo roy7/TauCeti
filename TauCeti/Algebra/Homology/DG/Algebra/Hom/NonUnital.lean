@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.NonUnitalHom
 public import Mathlib.Algebra.GradedFunLike
 public import TauCeti.Algebra.Homology.DG.Algebra.Defs
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Morphisms of nonunital differential graded algebras

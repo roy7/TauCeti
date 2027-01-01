@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Exchange.RatioProduct
+import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Exchange.RatioProduct
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.CriticalPair.SmallRatios
 
 import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.TwistModulus
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Exchange.LValueProd
+public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Chain.MainPair
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Height of the inverse ratio of `Γ_j` along a family of twists

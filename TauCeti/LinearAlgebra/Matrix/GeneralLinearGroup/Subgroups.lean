@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Subgroups
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Subgroups
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Elementary
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Quasisimple
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Normal subgroups of the general linear group over a field

@@ -17,6 +17,12 @@ import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.LinearAlgebra.End.SemilinearCentralizer
 import TauCeti.Logic.Equiv.Fin.Basic
 import TauCeti.Logic.Equiv.Fin.Rotate
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.RingTheory.SimpleModule.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The category of finite isocrystals

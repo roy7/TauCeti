@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair.ConstantTerm.Unfold
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.LineUnfolding
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The constant term of the theta kernel in Iwasawa coordinates

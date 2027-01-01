@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Jacobi.Equation
+import TauCeti.Analysis.SpecialFunctions.Jacobi.Equation
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import TauCeti.Analysis.SpecialFunctions.Hyperbolic
+public import TauCeti.Analysis.SpecialFunctions.Jacobi.Basic
 
 /-!
 # The energy and exponential bounds for the Jacobi function

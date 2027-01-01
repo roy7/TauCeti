@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.FiberBundle.Principal.Tensor
+import TauCeti.Topology.FiberBundle.Principal.Tensor
 public import TauCeti.Topology.VectorBundle.Associated.Circle
 public import TauCeti.Topology.VectorBundle.SpinStructure.ChargeConjugation
 public import TauCeti.Topology.VectorBundle.SpinStructure.Twist.Basic
 import TauCeti.Topology.VectorBundle.Conjugate
+import TauCeti.Analysis.Complex.Circle.Conj
+import TauCeti.Topology.VectorBundle.Associated.Extension
 
 /-!
 # Charge conjugation and twisting of `Spinᶜ` structures

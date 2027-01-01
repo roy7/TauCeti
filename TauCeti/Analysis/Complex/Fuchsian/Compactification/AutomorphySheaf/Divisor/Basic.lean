@@ -10,7 +10,7 @@ public import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Descend
 public import TauCeti.Analysis.Complex.Fuchsian.Compactification.OrbifoldDefect
 public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Divisor
-public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
+import TauCeti.Analysis.Complex.RiemannSurface.Divisor.Meromorphic
 public import TauCeti.Analysis.Complex.RiemannSurface.Divisor.RiemannRoch
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Analysis.Complex.Fuchsian.Compactification.AutomorphySheaf.Invertible
@@ -21,6 +21,9 @@ import TauCeti.Analysis.Complex.Fuchsian.Elliptic.Finite
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Data.Int.NegEDiv
 import TauCeti.Topology.OpenPartialHomeomorph.Continuity
+import Mathlib.Geometry.Manifold.VectorField.Pullback
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The even-weight automorphy sheaf as a divisor sheaf

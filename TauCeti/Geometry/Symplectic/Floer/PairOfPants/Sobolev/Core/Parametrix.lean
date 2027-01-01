@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
-public import TauCeti.Analysis.Sobolev.Cylinder.Parametrix
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.End.Model
+import TauCeti.Analysis.Sobolev.Cylinder.Parametrix
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Transfer
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Stationary
 
 /-!
 # The contribution of the compact core to a right parametrix on the pair of pants

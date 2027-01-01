@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Besov
-public import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartPatching
+import TauCeti.Analysis.Pseudodifferential.Besov
+import TauCeti.Analysis.Pseudodifferential.Lp.BesselPotentialSpace
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartPatching
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LocalizedChangeOfVariables
 import TauCeti.Analysis.Sobolev.BesselPotential.LocalizedChangeOfVariables
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Basic
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Schwartz
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The elliptic estimate between vector bundles on a compact manifold

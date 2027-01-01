@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.BilinearForm.Isometry.Transvection.Basic
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
 public import Mathlib.GroupTheory.GroupExtension.Basic
 public import TauCeti.LinearAlgebra.Dual.Line
+import TauCeti.LinearAlgebra.Quotient.Basic
 
 /-!
 # Isometries fixing a vector in the radical

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Map
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Cover.Representation
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Pullback
 
 /-!
 # Morphisms of covers on étale cohomology in degree zero

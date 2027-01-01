@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Finiteness.Nakayama.Tangent
+import TauCeti.RingTheory.Finiteness.Nakayama.Tangent
 
 import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.DualNumber
+public import Mathlib.RingTheory.FiniteType
 
 /-!
 # Local equations for finitely many sections through a point

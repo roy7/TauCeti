@@ -7,15 +7,20 @@ module
 
 public import Mathlib.Algebra.Polynomial.Roots
 public import TauCeti.Analysis.InnerProductSpace.PointSpectrum
-public import TauCeti.Analysis.ODE.ExponentialDichotomy.Hyperbolic
+import TauCeti.Analysis.ODE.ExponentialDichotomy.Hyperbolic
 public import TauCeti.Analysis.ODE.Linear
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.Algebra.Polynomial.Roots
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
 import TauCeti.Analysis.ODE.ExponentialDichotomy
 import TauCeti.LinearAlgebra.Charpoly.CoprimeFactor
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Charpoly
+import TauCeti.Analysis.Complex.Polynomial.ImaginaryAxis
+public import TauCeti.Analysis.InnerProductSpace.LyapunovForm.Basic
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Intertwining
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The stable and unstable subspaces of a hyperbolic operator

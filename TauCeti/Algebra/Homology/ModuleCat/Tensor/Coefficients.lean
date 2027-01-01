@@ -22,6 +22,7 @@ import Mathlib.RingTheory.Regular.Category
 import TauCeti.Algebra.Category.ModuleCat.Quotient
 import TauCeti.Algebra.Module.Torsion.Regular
 import TauCeti.LinearAlgebra.TensorProduct.Basic
+import TauCeti.Algebra.Homology.Functor.AsFunctor
 
 /-!
 # Tensoring a complex of modules with a module of coefficients

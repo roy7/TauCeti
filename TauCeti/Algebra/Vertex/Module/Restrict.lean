@@ -5,9 +5,10 @@ Authors: Fedor K. Popov, jcguu95
 -/
 module
 
-public import TauCeti.Algebra.Vertex.Module.Basic
+import TauCeti.Algebra.Vertex.Module.Basic
 public import TauCeti.Algebra.Vertex.Module.Pullback
 public import TauCeti.Algebra.Vertex.Restrict
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Restricting weak modules to stable subspaces

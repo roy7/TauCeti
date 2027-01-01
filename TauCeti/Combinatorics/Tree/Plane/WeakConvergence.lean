@@ -6,13 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Combinatorics.Tree.Plane.Graft
-public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
+import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Topology.ContinuousMap.Bounded.Basic
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import TauCeti.Combinatorics.Tree.Plane.Lukasiewicz
 import TauCeti.MeasureTheory.Measure.FiniteMeasure.Basic
 import TauCeti.MeasureTheory.Measure.LiminfUnion
+import TauCeti.Combinatorics.Tree.Plane.LocalTopology
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 /-!
 # Weak convergence of locally finite plane-tree laws

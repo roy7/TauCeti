@@ -8,17 +8,18 @@ module
 public import Mathlib.LinearAlgebra.Pi
 public import Mathlib.LinearAlgebra.Determinant
 public import TauCeti.Algebra.Group.Pi.Finset
-public import TauCeti.LinearAlgebra.Matrix.Block
-public import TauCeti.Logic.Equiv.Pi
+import TauCeti.LinearAlgebra.Matrix.Block
+import TauCeti.Logic.Equiv.Pi
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import Mathlib.LinearAlgebra.Matrix.Permutation
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Dimension.Pi
 import TauCeti.LinearAlgebra.Submodule.Pi.Coordinate
-import TauCeti.Logic.Equiv.Set
+public import TauCeti.Logic.Equiv.Set
 
 public import TauCeti.Data.Matrix.Basic
+import TauCeti.Data.Finset.Pi
 
 /-!
 # Supports, splittings, determinants and coordinate separation for dependent products

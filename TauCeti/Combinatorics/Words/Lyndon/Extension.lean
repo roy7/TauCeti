@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Words.Lyndon.Factorization
+import TauCeti.Combinatorics.Words.Lyndon.Factorization
+public import TauCeti.Combinatorics.Words.Lyndon.Basic
+import TauCeti.Data.List.Lex
 
 /-!
 # Extending Lyndon words by increasing a letter

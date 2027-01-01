@@ -5,11 +5,12 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DividedPowers.SubDPIdeal
+import TauCeti.RingTheory.DividedPowers.SubDPIdeal
 import TauCeti.RingTheory.DividedPowers.DPMorphism
 import TauCeti.RingTheory.DividedPowers.Extension
 import TauCeti.RingTheory.DividedPowers.Glue
 import TauCeti.RingTheory.Ideal.Maps
+public import Mathlib.RingTheory.DividedPowers.DPMorphism
 
 /-!
 # Compatibility of divided powers with a base

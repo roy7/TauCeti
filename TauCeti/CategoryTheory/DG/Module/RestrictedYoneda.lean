@@ -7,6 +7,9 @@ module
 
 public import TauCeti.CategoryTheory.DG.Functor.Closed
 public import TauCeti.CategoryTheory.DG.Yoneda
+public import TauCeti.CategoryTheory.DG.CochainComplex.HomotopyCategory
+public import TauCeti.CategoryTheory.Enriched.NaturalTransformation.Inverse
+import TauCeti.CategoryTheory.DG.Opposite.Functor
 
 /-!
 # Restricted DG Yoneda

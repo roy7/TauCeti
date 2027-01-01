@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Abelian.LeftDerived.Coproduct
-public import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+import TauCeti.CategoryTheory.Abelian.LeftDerived.Coproduct
+import TauCeti.CategoryTheory.Monoidal.Tor.Basic
+public import Mathlib.CategoryTheory.Monoidal.Tor
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
 
 /-!
 # `Tor` commutes with coproducts in its derived variable

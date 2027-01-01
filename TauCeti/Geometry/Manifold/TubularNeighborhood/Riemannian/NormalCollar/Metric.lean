@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.MFDeriv.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.FirstVariation.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Immersion.Weingarten
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The metric in Fermi coordinates of a hypersurface

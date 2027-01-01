@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Homology.DG.Twisted.RestrictedCoefficients
 public import TauCeti.AlgebraicTopology.DGLocalSystem.BaseChange
 public import TauCeti.Geometry.Manifold.Morse.DG.Coefficients
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse complex with pulled-back coefficients

@@ -5,10 +5,13 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.RootSpace
+import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Adjoint.RootSpace
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Smooth
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.DiagonalTorus.RootDatum
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Adjoint.WeightSpace
+public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Tangent.Basic
 
 /-!
 # Integral adjoint comodule root spaces of the special linear group

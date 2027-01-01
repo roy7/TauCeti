@@ -6,10 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.Geometry.Manifold.LocallyFlat.Separation
+import TauCeti.Geometry.Manifold.LocallyFlat.Separation
 import Mathlib.Topology.Algebra.Support
 import Mathlib.Topology.Homotopy.Lifting
 import TauCeti.Topology.Circle.Degree
+public import TauCeti.Geometry.Manifold.LocallyFlat.Bicollar
 
 /-!
 # Separation by bicollared hypersurfaces in simply connected spaces

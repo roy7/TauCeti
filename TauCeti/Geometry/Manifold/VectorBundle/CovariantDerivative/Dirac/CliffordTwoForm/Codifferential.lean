@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.LeviCivita
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+import TauCeti.Geometry.Manifold.Riemannian.Codifferential.LeviCivita
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Dirac.CliffordTwoForm
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.UnitSection
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.PhaseForm
+public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The codifferential of the Clifford two-form of a harmonic spinor

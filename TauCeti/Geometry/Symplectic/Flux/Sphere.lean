@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DeRham.Sphere
-public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Kernel
+import TauCeti.Geometry.Manifold.DeRham.Sphere
+import TauCeti.Geometry.Symplectic.Flux.Hamiltonian.Kernel
 public import TauCeti.Geometry.Symplectic.Manifold.Sphere
 import TauCeti.Geometry.Sphere.Connected
+public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hamiltonian diffeomorphisms of spheres

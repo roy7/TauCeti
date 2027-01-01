@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
+import TauCeti.NumberTheory.NumberField.Cyclotomic.Splitting
 import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.NumberTheory.RamificationInertia.Galois
+public import Mathlib.NumberTheory.Cyclotomic.Basic
 
 /-!
 # Small-prime splitting in the fifth cyclotomic field

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Symplectic.Basic
-public import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
+import TauCeti.AlgebraicGeometry.SpecialFiber.Basic
 import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Symplectic.Lift
 import TauCeti.AlgebraicGeometry.Morphisms.LocalLift
 import TauCeti.AlgebraicGeometry.SpecialFiber.Flat

@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.SelfIntersection
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
-public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Finiteness
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.Adjunction
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
+import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Finiteness
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.Adjunction
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Positivity
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ComplexTangentBundle
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The genus of an embedded pseudoholomorphic curve and the adjunction formula up to sign

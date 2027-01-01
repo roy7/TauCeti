@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
+import TauCeti.Geometry.Manifold.Instances.AddCircle.Cover
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.ClosedOrbit
 public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Iterate.Basic
-public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
+import TauCeti.Geometry.Manifold.Instances.MappingTorus.Map
 
 /-!
 # Covers, conjugacies and iterates of closed suspension orbits

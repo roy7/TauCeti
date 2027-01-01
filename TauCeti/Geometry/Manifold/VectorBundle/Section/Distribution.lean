@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Topology
 public import TauCeti.Geometry.Manifold.VectorBundle.Density
-public import TauCeti.Analysis.Distribution.TestFunction.DualEquiv
+import TauCeti.Analysis.Distribution.TestFunction.DualEquiv
 public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.ChartLocalization
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Barrelled
@@ -15,6 +15,7 @@ import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.Bounded
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CompactSupport.ChartTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import Mathlib.Analysis.Distribution.Distribution
 
 /-!
 # Bundle test sections and distributions on manifolds

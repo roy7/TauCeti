@@ -11,7 +11,7 @@ public import Mathlib.CategoryTheory.Sites.ConcreteSheafification
 import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
 import TauCeti.AlgebraicTopology.Singular.Subspace
-public import TauCeti.Algebra.Homology.Functor.AsFunctor
+import TauCeti.Algebra.Homology.Functor.AsFunctor
 public import TauCeti.AlgebraicTopology.Cohomology.Basic
 public import TauCeti.AlgebraicTopology.SimplicialSet.Cochains.Basic
 public import Mathlib.Topology.Sheaves.SheafOfFunctions
@@ -22,6 +22,10 @@ import TauCeti.Algebra.Homology.Adjunction
 import TauCeti.Algebra.Homology.Single.Kernel
 import TauCeti.AlgebraicTopology.Singular.Relative
 import TauCeti.AlgebraicTopology.SimplicialSet.TopAdj
+public import Mathlib.Algebra.Homology.Functor
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Singular cochain presheaves and their sheafification

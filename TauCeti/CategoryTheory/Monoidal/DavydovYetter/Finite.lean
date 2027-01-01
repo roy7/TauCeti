@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.DavydovYetter.Basic
-public import TauCeti.CategoryTheory.Pi.NatTransSplitSimple
+import TauCeti.CategoryTheory.Pi.NatTransSplitSimple
+public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Finiteness of Davydov–Yetter cochains

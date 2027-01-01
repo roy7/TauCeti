@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Circle
-public import TauCeti.Analysis.Fourier.Pontryagin.Torus
-public import TauCeti.RepresentationTheory.Compact.Semisimple
+import TauCeti.Analysis.Fourier.Pontryagin.Torus
+import TauCeti.RepresentationTheory.Compact.Semisimple
 public import TauCeti.RepresentationTheory.WeightSpace
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.Analysis.Normed.Ring.CompactMonoid
 import TauCeti.RepresentationTheory.LinearCharacter.Semisimple
+public import Mathlib.Topology.Algebra.PontryaginDual
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Weight decompositions of representations of compact commutative groups

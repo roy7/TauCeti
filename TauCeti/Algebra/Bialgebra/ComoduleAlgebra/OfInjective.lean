@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.OfInjective
+import TauCeti.Algebra.Coalgebra.Comodule.OfInjective
 import TauCeti.Algebra.Algebra.Hom.CodRestrictOfInjective
 import TauCeti.RingTheory.TensorProduct.Injective
 

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.UpperTriangular
+import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.UpperTriangular
 public import TauCeti.Algebra.Lie.G2.ShortRoot.SpecialIsogeny
+public import TauCeti.Algebra.Lie.G2.ShortRoot.CrossProduct.Basic
 
 /-!
 # The first column of a fixed point of the twisted special isogeny of type G₂

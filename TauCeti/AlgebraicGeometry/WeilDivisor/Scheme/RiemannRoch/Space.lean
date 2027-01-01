@@ -6,13 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
-public import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
-public import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
+import TauCeti.AlgebraicGeometry.Geometrically.GlobalSections
+import TauCeti.AlgebraicGeometry.Scheme.ClosedPoint
 public import TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Germ
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
-public import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Germ
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.AlgebraicGeometry.Modules.Sections
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Invertible
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Sheaf
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+public import TauCeti.AlgebraicGeometry.LineBundle.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Riemann–Roch spaces on a proper curve

@@ -12,6 +12,7 @@ public import Mathlib.Topology.Sets.Compacts
 public import TauCeti.Geometry.Manifold.ContMDiffMap.Prod
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
 
 /-!
 # Charts with subordinate cutoffs

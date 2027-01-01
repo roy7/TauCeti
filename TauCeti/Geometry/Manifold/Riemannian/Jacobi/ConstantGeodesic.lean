@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Affine
+import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Uniqueness
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Affine
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+public import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!
 # Jacobi fields along constant geodesics

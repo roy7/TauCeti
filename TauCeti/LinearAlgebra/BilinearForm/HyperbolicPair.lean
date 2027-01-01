@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
-public import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic
 import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 import TauCeti.LinearAlgebra.BilinearForm.Basic
 import TauCeti.LinearAlgebra.QuadraticForm.LightCone
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+public import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-!
 # The real extension of an integral form spanned by a hyperbolic pair

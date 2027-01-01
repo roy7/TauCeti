@@ -13,6 +13,9 @@ import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Probability.Distributions.Chi.Moments
 import TauCeti.Probability.Distributions.Gaussian.Norm.Basic
 import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Analysis.Normed.Module.Normalize.Measurable
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Mean norms and positively homogeneous integrals on the unit sphere

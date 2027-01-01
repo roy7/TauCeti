@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Martingale.Basic
-public import TauCeti.Probability.Independence.Halving
+import TauCeti.Probability.Independence.Halving
 import TauCeti.MeasureTheory.Function.StronglyMeasurable.CountablyValued
 import TauCeti.MeasureTheory.Measure.Prod
 import TauCeti.Probability.Independence.CondExp
 import TauCeti.Probability.Martingale.OnCover
 import TauCeti.Probability.Process.Filtration.Comap
+public import Mathlib.MeasureTheory.Measure.Typeclasses.NoAtoms
 
 /-!
 # Martingales with countably many values on a filtration with atomless levels

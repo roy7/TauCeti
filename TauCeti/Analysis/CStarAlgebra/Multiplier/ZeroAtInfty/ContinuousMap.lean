@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Maps.Proper.CompactlyGenerated
-public import TauCeti.Analysis.CStarAlgebra.Hom
+import TauCeti.Analysis.CStarAlgebra.Hom
 public import TauCeti.Analysis.CStarAlgebra.Multiplier.ZeroAtInfty.Basic
 public import TauCeti.Analysis.Normed.Algebra.Character.ZeroAtInfty
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Star
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.CompactlySupported
+public import TauCeti.Analysis.CStarAlgebra.Multiplier.Nondegenerate
 
 /-!
 # Multiplier morphisms between algebras of functions vanishing at infinity

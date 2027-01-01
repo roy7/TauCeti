@@ -10,6 +10,7 @@ public import TauCeti.Algebra.Coalgebra.Comodule.Free.Basic
 public import TauCeti.Algebra.Coalgebra.Comodule.LeftResolution
 public import TauCeti.Algebra.Homology.LeftResolution
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Kernel
+public import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # Resolutions by free comodules

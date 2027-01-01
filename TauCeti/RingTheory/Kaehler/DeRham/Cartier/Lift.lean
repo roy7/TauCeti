@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.CharP.Frobenius
 public import Mathlib.LinearAlgebra.Basis.Defs
-public import TauCeti.LinearAlgebra.Basis.Semilinear
-public import TauCeti.LinearAlgebra.ExteriorAlgebra.Semilinear.Basic
+import TauCeti.LinearAlgebra.Basis.Semilinear
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Semilinear.Basic
 public import TauCeti.RingTheory.Kaehler.DeRham.InverseCartier
 
 /-!

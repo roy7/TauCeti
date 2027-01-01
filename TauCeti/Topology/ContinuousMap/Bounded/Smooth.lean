@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Bounded.ZeroAtInfty
-public import TauCeti.Analysis.Calculus.ContDiff.BoundedDerivatives
+import TauCeti.Topology.ContinuousMap.Bounded.ZeroAtInfty
+import TauCeti.Analysis.Calculus.ContDiff.BoundedDerivatives
+public import TauCeti.Topology.ContinuousMap.Bounded.UniformContinuous
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Smooth bounded functions with bounded derivatives

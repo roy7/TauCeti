@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Representative
-public import TauCeti.Analysis.Sobolev.Wkp.HolderRepresentative
+import TauCeti.Analysis.Sobolev.W1p.Lipschitz.Representative
+import TauCeti.Analysis.Sobolev.Wkp.HolderRepresentative
+public import TauCeti.Analysis.Holder.Iterated
+public import TauCeti.Analysis.Sobolev.Wkp.Basic
 
 /-!
 # Lipschitz representatives of `W^{k,∞}` functions

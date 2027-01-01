@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.Component.Assembly
+import TauCeti.Combinatorics.Network.Component.Assembly
 public import TauCeti.Combinatorics.Network.Flow
+public import TauCeti.Combinatorics.Network.Component.Basic
 
 /-!
 # Bounded terminal assignments on weak components

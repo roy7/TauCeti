@@ -15,6 +15,7 @@ import TauCeti.RingTheory.PowerSeries.Order
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.SqrtOneAddFour
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.RingTheory.PowerSeries.Expand
 
 /-!
 # Krikun's recursion for triangulations with a simple boundary

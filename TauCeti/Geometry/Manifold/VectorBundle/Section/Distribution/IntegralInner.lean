@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfFun
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.BundleMap
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Distribution.OfFun
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Dual
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Map.CompactSupport
+import TauCeti.Topology.Algebra.Module.Spaces.CompactConvergenceCLM
 
 /-!
 # The `L²` pairing of a smooth section with bundle tests

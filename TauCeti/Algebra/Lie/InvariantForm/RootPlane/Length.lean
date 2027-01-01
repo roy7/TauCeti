@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Pointwise.Set.Finite
-public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Multiplicity
+import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Multiplicity
 public import TauCeti.Algebra.Lie.InvariantForm.RootPlane.Reduced
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.MinimalCosetRep
+import TauCeti.LinearAlgebra.RootSystem.Weyl.MinimalCosetRep
 import TauCeti.LinearAlgebra.RootSystem.Positive
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Length formulas for the root planes of a compact Lie algebra

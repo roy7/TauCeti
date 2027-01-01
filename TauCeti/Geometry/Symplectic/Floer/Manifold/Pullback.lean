@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Symplectic.Floer.Manifold
 public import TauCeti.Geometry.Symplectic.Floer.Pullback
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Homotopy
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.MeasureTheory.Function.Jacobian.Plane
 
 /-!
 # Pulling back Hamiltonian perturbation data for manifold targets

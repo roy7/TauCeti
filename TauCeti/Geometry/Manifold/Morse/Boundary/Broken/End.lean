@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Direction
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Direction
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Compactification
 import TauCeti.Dynamics.Flow.Basic
+import TauCeti.Geometry.Manifold.Morse.Boundary.Broken.Comparison
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Sign
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The broken ends of the compactified space of index-two trajectories

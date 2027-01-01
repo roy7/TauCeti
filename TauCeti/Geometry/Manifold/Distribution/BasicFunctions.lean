@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
-public import TauCeti.Geometry.Manifold.Distribution
+import TauCeti.Geometry.Manifold.Distribution
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-!
 # Basic functions of a distribution

@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.NeTwo
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Image
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Twisted
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Endpoint
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.UnitsPlusMinus
-public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupSquare
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Character
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.NeTwo
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Odd.Image
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Twisted
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.Endpoint
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Two.Even.UnitsPlusMinus
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.CupSquare
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.IsDemushkin
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.NormalForm.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Character.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.QInvariant
+import TauCeti.Topology.Algebra.Group.Profinite.Demushkin.Rank.Parity
+public import TauCeti.NumberTheory.Padics.DyadicUnits
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Marked normal forms of Demushkin groups

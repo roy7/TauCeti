@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GradedFunLike
-public import TauCeti.Algebra.Module.GradedModule.Trivial
+import TauCeti.Algebra.GradedFunLike
+import TauCeti.Algebra.Module.GradedModule.Trivial
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.CoefficientGrading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.HomogeneousFibre.Basic
-public import TauCeti.RepresentationTheory.KLR.Parameters.Universal.Grading
+import TauCeti.RepresentationTheory.KLR.Parameters.Universal.Grading
+public import TauCeti.RepresentationTheory.KLR.UniversalCoefficients.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The grading of the homogeneous cyclotomic fibre

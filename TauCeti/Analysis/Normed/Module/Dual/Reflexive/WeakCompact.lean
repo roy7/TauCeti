@@ -11,6 +11,7 @@ import Mathlib.Analysis.LocallyConvex.WeakSpace
 import TauCeti.Analysis.Normed.Module.Dual.Goldstine
 import TauCeti.Analysis.Normed.Module.DoubleDual
 import TauCeti.Analysis.Normed.Module.WeakSpace.EberleinSmulian
+import TauCeti.Analysis.Normed.Module.WeakSpace.SeqCompact
 
 /-!
 # Reflexivity and weak compactness

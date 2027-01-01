@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
-public import TauCeti.RepresentationTheory.Quiver.Kronecker.Irreducible
-public import TauCeti.RepresentationTheory.Quiver.Representation.IrreducibleMorphism
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Kronecker.Irreducible
+import TauCeti.RepresentationTheory.Quiver.Representation.IrreducibleMorphism
 import Mathlib.CategoryTheory.Preadditive.Schur
+import TauCeti.RepresentationTheory.Quiver.Representation.Fitting
+import TauCeti.RepresentationTheory.Quiver.Kronecker.AlmostSplit
+public import TauCeti.RepresentationTheory.Quiver.Kronecker.Basic
+import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Acyclic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Projective.Basic
+public import TauCeti.RepresentationTheory.Quiver.Representation.Simple
+public import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Basic
+import TauCeti.CategoryTheory.Preadditive.Indecomposable
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The arrow spaces of the `A₂` Auslander--Reiten mesh

@@ -5,15 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Chart
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Chart
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.CoulombGauge
-public import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
-public import TauCeti.Analysis.PDE.Vortex.Gauge.Slice
+import TauCeti.Analysis.PDE.Vortex.FramedGauge.Quotient
+import TauCeti.Analysis.PDE.Vortex.Gauge.Slice
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.Proper
 import TauCeti.Analysis.PDE.Vortex.FramedGauge.SmoothAction
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Topology.Algebra.GroupAction.SliceChart
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The slice theorem for the Sobolev gauge group

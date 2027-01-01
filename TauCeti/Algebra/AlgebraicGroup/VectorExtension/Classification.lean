@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.VectorExtension.OfTwoCocycle
 public import TauCeti.Algebra.AlgebraicGroup.VectorExtension.Product
-public import TauCeti.Algebra.AlgebraicGroup.VectorExtension.Section
+import TauCeti.Algebra.AlgebraicGroup.VectorExtension.Section
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Yoneda
 
 /-!
 # Classification of vector extensions by their factor sets

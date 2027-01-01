@@ -7,12 +7,15 @@ module
 
 public import Mathlib.AlgebraicGeometry.AffineSpace
 public import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
-public import TauCeti.AlgebraicGeometry.Frobenius.Etale
-public import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Frobenius.Etale
+import TauCeti.AlgebraicGeometry.Frobenius.UniversalHomeomorphism
 import Mathlib.Algebra.Field.ULift
 import TauCeti.AlgebraicGeometry.AffineSpace.Expand
 import TauCeti.AlgebraicGeometry.Frobenius.Iterate
 import TauCeti.AlgebraicGeometry.Scheme.ToSpecZMod
+public import TauCeti.AlgebraicGeometry.Frobenius.Relative
+import Mathlib.RingTheory.MvPolynomial.Expand
+public import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-!
 # The rank of the relative Frobenius of affine space

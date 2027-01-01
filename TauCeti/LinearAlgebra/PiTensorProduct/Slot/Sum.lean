@@ -8,10 +8,10 @@ module
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.LinearAlgebra.PiTensorProduct.Basic
-public import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
+import TauCeti.Algebra.BigOperators.Finset.OffDiagonal
 public import TauCeti.LinearAlgebra.Graded.LinearMap
-public import TauCeti.LinearAlgebra.PiTensorProduct.Basic
-public import TauCeti.LinearAlgebra.PiTensorProduct.Map
+import TauCeti.LinearAlgebra.PiTensorProduct.Basic
+import TauCeti.LinearAlgebra.PiTensorProduct.Map
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Algebra.BigOperators.Fin
 

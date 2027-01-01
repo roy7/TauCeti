@@ -11,6 +11,7 @@ import TauCeti.Analysis.Distribution.SchwartzSpace.Prod
 import TauCeti.Analysis.Fourier.Prod
 import TauCeti.Analysis.InnerProductSpace.TensorProduct
 import TauCeti.Analysis.Sobolev.BesselPotential.Duality
+import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
 
 /-!
 # The `L²` and `H¹` norms of tensor products on a product of Euclidean spaces

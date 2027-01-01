@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Independence.CondExp
-public import TauCeti.Probability.Distributions.Gaussian.Basic
+import TauCeti.Probability.Independence.CondExp
+import TauCeti.Probability.Distributions.Gaussian.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Gaussian exponential moments with a random known coefficient

@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDigonHomotopy
+import TauCeti.LinearAlgebra.Finsupp.IntMatrixMap
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The signs of the points over the edges of a family of pairs

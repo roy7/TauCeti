@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Exact
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
-public import TauCeti.Algebra.Homology.DerivedCategory.Bounded.FullyFaithful
+import TauCeti.Algebra.Category.FGModuleCat.Exact
+import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Homology.DerivedCategory.Bounded.FullyFaithful
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapBijective
+public import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
+public import TauCeti.Algebra.Category.FGModuleCat.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # The bounded derived category of finitely generated modules

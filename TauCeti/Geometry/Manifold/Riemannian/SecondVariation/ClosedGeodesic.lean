@@ -5,14 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
-public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Negative
-public import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Length
-public import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
-public import TauCeti.Topology.MappingSpace.FreeLoop.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Negative
+import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Length
+import TauCeti.Geometry.Manifold.Riemannian.EVariationComparison
+import TauCeti.Topology.MappingSpace.FreeLoop.Basic
 public import TauCeti.Topology.Circle.Loop
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential.Variation
 import TauCeti.Topology.Path.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Tensor
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
+import TauCeti.Topology.EMetricSpace.BoundedVariation
+public import Mathlib.Topology.EMetricSpace.BoundedVariation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Second-variation contradiction from a parallel normal field

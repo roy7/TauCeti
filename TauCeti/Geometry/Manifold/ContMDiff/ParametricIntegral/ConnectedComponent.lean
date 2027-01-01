@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Integral.Average
-public import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
+import TauCeti.Geometry.Manifold.ContMDiff.ParametricIntegral.Basic
 import Mathlib.Geometry.Manifold.Algebra.SMul
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.Topology
+public import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-!
 # Integrals over connected components depending on a parameter

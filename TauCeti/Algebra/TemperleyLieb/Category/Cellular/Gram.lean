@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.TemperleyLieb.Category.Algebra.BaseChange
 public import TauCeti.Algebra.TemperleyLieb.Category.Cellular.Basic
 public import Mathlib.Algebra.Polynomial.Eval.Defs
-public import TauCeti.Algebra.Cellular.Semilinear
+import TauCeti.Algebra.Cellular.Semilinear
 
 /-!
 # Specialization of the Temperley–Lieb cell matrices

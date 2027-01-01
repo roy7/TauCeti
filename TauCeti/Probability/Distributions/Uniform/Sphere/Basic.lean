@@ -5,14 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Normalize.Measurable
-public import TauCeti.Geometry.Euclidean.Volume.Sphere
-public import TauCeti.MeasureTheory.Constructions.HaarToSphere
-public import TauCeti.MeasureTheory.Measure.Support
-public import TauCeti.Probability.Distributions.Chi.Gaussian
-public import TauCeti.Probability.Distributions.Gaussian.Density
+import TauCeti.Analysis.Normed.Module.Normalize.Measurable
+import TauCeti.Geometry.Euclidean.Volume.Sphere
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+import TauCeti.MeasureTheory.Measure.Support
+import TauCeti.Probability.Distributions.Chi.Gaussian
+import TauCeti.Probability.Distributions.Gaussian.Density
 public import Mathlib.Probability.Moments.MGFAnalytic
 import TauCeti.Analysis.Normed.MulAction
+public import TauCeti.Probability.Distributions.Chi.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Multivariate
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Analysis.Normed.Module.Normalize
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The uniform law on the unit sphere

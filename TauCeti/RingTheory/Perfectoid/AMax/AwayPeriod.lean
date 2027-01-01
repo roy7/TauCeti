@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
+import TauCeti.RingTheory.Perfectoid.AMax.CyclotomicLogarithm
 public import TauCeti.RingTheory.Perfectoid.AMax.Invariants
 import TauCeti.NumberTheory.Padics.RingHoms
+public import TauCeti.RingTheory.Perfectoid.Cyclotomic.Logarithm.Basic
+import TauCeti.RingTheory.Perfectoid.Cyclotomic.Regular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The localization `B⁺_max[1/t]` and its Frobenius

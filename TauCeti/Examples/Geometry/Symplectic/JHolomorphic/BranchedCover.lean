@@ -6,13 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.PowerMap
-public import TauCeti.Geometry.Manifold.Projectivization.HolomorphicSphere
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.MultipleCover.Index
+import TauCeti.Geometry.Manifold.Projectivization.HolomorphicSphere
+import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Generalized.MultipleCover.Index
 import TauCeti.Analysis.Complex.RiemannSurface.Branch.GenusOne
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
 import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent.Naturality
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Prod
+public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+import Mathlib.Geometry.Manifold.Algebra.Structures
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: critical points and normal indices of branched covers

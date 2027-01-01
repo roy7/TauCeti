@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
-public import TauCeti.AlgebraicGeometry.Modules.Localization
-public import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Restriction
+import TauCeti.AlgebraicGeometry.Modules.Localization
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.RingTheory.Extension.Cotangent.Basic
 public import Mathlib.CategoryTheory.Sites.Spaces
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.FiniteType
 import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
+import TauCeti.AlgebraicGeometry.Modules.Differentials.Spec
+public import TauCeti.AlgebraicGeometry.Modules.Differentials.Basic
+public import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
+import TauCeti.AlgebraicGeometry.Modules.AffineGlobalSections
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
 
 /-!
 # Quasi-coherence and finite presentation of relative differentials

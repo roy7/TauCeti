@@ -9,13 +9,16 @@ public import Mathlib.Algebra.DirectSum.Algebra
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import Mathlib.RingTheory.Localization.Defs
-public import TauCeti.RingTheory.GradedAlgebra.DirectSum
+import TauCeti.RingTheory.GradedAlgebra.DirectSum
 public import TauCeti.RingTheory.Ideal.Maps
 public import TauCeti.RingTheory.Ideal.Operations
 public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.MvPolynomial.Tower
 import TauCeti.RingTheory.Ideal.RegularPrincipal
+public import TauCeti.Algebra.DirectSum.Internal
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The associated graded ring of an ideal

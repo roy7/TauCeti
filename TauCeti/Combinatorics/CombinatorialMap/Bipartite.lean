@@ -14,6 +14,11 @@ import TauCeti.Data.ZMod.Two
 import TauCeti.Dynamics.PeriodicPts.Basic
 import TauCeti.Dynamics.PeriodicPts.Bool
 import TauCeti.LinearAlgebra.FixedSubmodule.CycleSum
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Bipartite maps and quadrangulations

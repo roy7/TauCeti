@@ -8,9 +8,12 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Basic
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Cofree
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Galois.ContinuousDescent
-public import TauCeti.FieldTheory.Galois.Algebra.Form
+import TauCeti.FieldTheory.Galois.Algebra.Form
 import TauCeti.Algebra.HopfAlgebra.UnitFiber
 import TauCeti.Algebra.TensorProduct.MapLinear
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Basic
+import TauCeti.RingTheory.TensorProduct.Maps
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The torsor of a Galois cocycle

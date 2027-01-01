@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
-public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.PPartition.Fundamental
+import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.Fundamental
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Stable.PPartition
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The fundamental theorem of P-partitions in the quasisymmetric functions

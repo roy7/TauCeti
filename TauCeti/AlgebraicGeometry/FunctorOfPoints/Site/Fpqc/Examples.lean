@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Ideal.Int
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.FlatEpi
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.FlatEpi
 import Mathlib.Data.Nat.Prime.Int
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.Away.AdjoinRoot
 import Mathlib.RingTheory.Localization.FractionRing
 import TauCeti.RingTheory.RingHom.FaithfullyFlat
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Zariski.Basic
+public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Site.Fpqc.Basic
 
 /-!
 # Examples of fpqc covers and non-covers of `ℤ`

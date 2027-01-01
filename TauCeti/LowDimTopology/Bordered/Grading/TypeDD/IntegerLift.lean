@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Coarsen
+import TauCeti.Algebra.Module.GradedModule.Coarsen
 public import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 public import TauCeti.LowDimTopology.Bordered.TypeDD
 public import TauCeti.RingTheory.TensorProduct.Grading
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Integer lifts of the gradings of type `DD` structures

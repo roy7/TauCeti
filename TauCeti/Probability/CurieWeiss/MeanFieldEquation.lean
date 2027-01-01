@@ -11,6 +11,7 @@ import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Topology.Order.IntermediateValue
 import TauCeti.Analysis.SpecialFunctions.Artanh
 import TauCeti.Dynamics.FixedPoints.Topology
+import TauCeti.Analysis.SpecialFunctions.Hyperbolic
 
 /-!
 # The mean-field equation of the Curie–Weiss model

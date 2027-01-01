@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.NegativeBlock
+import TauCeti.Geometry.Manifold.Morse.Bott.Thom.NegativeBlock
 public import TauCeti.Topology.VectorBundle.Thom.Orientation.DiscSpherePair
+import TauCeti.Topology.VectorBundle.Thom.Orientation.Cover.Naturality
+public import TauCeti.Geometry.Manifold.Morse.Bott.Thom.CharacteristicMap
+public import TauCeti.Geometry.Manifold.Morse.Bott.NormalSubbundle
+import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The twisted description of a Morse–Bott level does not depend on the fibre metric

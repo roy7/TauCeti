@@ -6,10 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.LoopLimit
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.MovingEnds
 import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Velocity
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.LoopLimit
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
+import TauCeti.Geometry.Symplectic.Floer.Compactness.Manifold
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Symplectic.Floer.Chart
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # `C¹` convergence of Floer solutions along an end read through an affine map

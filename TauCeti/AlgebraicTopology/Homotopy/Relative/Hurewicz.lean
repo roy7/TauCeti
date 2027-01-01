@@ -7,9 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Basic
 public import TauCeti.AlgebraicTopology.Homotopy.Relative.BasepointChange
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Group
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Group
 public import TauCeti.Topology.Homotopy.HomotopyGroup.LoopSpace
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Compression
 
 /-!
 # The relative Hurewicz map

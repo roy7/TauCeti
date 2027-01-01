@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
-public import TauCeti.Geometry.Manifold.PullbackGroupoid
+import TauCeti.Geometry.Manifold.RegularValue.Level.Basic
+import TauCeti.Geometry.Manifold.PullbackGroupoid
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
+public import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+public import Mathlib.Geometry.Manifold.SmoothEmbedding
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Sphere bundles as smooth hypersurfaces

@@ -8,6 +8,10 @@ module
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Levi.TwistedProduct
 import Mathlib.Tactic.Group
 import TauCeti.Algebra.Group.Subgroup.OrderedProduct
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Bijectivity of the twisted-product comparison for strict inclusions

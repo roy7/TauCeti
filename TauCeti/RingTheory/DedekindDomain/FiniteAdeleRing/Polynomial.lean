@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Polynomial.AlgebraMap
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
 
 /-!
 # Polynomials over the finite adeles, place by place

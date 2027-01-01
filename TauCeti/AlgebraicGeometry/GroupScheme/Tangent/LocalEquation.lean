@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GroupScheme.Tangent.Line
-public import TauCeti.RingTheory.Finiteness.Nakayama.Sections
+import TauCeti.RingTheory.Finiteness.Nakayama.Sections
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Local equations of sections through a point of a kernel

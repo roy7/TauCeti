@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.FreeYoneda
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # Consequences of the long exact cohomology sequence of abelian sheaves

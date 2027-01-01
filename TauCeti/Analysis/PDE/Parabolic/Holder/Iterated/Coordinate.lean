@@ -10,6 +10,7 @@ public import TauCeti.Analysis.Calculus.CoordinateDeriv
 import Mathlib.Data.Fin.Tuple.Sort
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Symmetric
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # The parabolic Hölder norm in coordinates

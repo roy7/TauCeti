@@ -10,9 +10,11 @@ public import Mathlib.Algebra.Order.Antidiag.Finsupp
 public import Mathlib.Algebra.Order.Ring.Defs
 import Mathlib.Algebra.Order.BigOperators.Group.Multiset
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Multiset
-public import TauCeti.RingTheory.PowerSeries.Rescale
+import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.Order.Hom.Basic
 import TauCeti.Order.Hom.PowersetCard
+public import Mathlib.RingTheory.PowerSeries.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Elementary symmetric polynomials

@@ -8,9 +8,11 @@ module
 public import Mathlib.CategoryTheory.Monoidal.FunctorCategory
 public import Mathlib.CategoryTheory.Monoidal.Types.Basic
 public import TauCeti.AlgebraicGeometry.FunctorOfPoints.OpenClosed.ResidueField
-public import TauCeti.AlgebraicGeometry.FunctorOfPoints.Separated
+import TauCeti.AlgebraicGeometry.FunctorOfPoints.Separated
 public import TauCeti.CategoryTheory.Subfunctor.Basic
 import TauCeti.CategoryTheory.Yoneda
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Separated
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The diagonal and off-diagonal subfunctors of a functor of points

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.MilnorK.FinitelyGenerated
+import TauCeti.FieldTheory.MilnorK.FinitelyGenerated
 public import TauCeti.FieldTheory.PExtension.Basic
 public import TauCeti.RingTheory.MilnorK.Grading
 

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Etale.Purity
-public import TauCeti.RingTheory.RegularLocalRing.MiracleFlatness
+import TauCeti.RingTheory.Etale.Purity
+import TauCeti.RingTheory.RegularLocalRing.MiracleFlatness
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.Unramified.Locus
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Purity for two-dimensional regular local rings

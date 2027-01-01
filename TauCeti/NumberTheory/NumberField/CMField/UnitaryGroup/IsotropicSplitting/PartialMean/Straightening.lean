@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.AgreesOnCut
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean.ShearInvariance
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Support
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean.ShearInvariance
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.Support
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.ShearInvariance
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.IsotropicSplitting.PartialMean
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Straightening a point at which a partial mean does not vanish

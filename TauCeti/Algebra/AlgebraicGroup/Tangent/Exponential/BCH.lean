@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Exponential.Nilpotent
 public import TauCeti.Algebra.Lie.BCHGroup
 import TauCeti.Algebra.Coalgebra.Convolution.BCH
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Baker–Campbell–Hausdorff law for tangent vectors of nilpotent level

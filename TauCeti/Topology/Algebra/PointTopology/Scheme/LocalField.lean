@@ -7,11 +7,12 @@ module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.LocallyCompact
-public import TauCeti.Topology.Algebra.PointTopology.Scheme.Separation
-public import TauCeti.Topology.Algebra.ValuativeRel.Integer
+import TauCeti.Topology.Algebra.PointTopology.Scheme.LocallyCompact
+import TauCeti.Topology.Algebra.PointTopology.Scheme.Separation
+import TauCeti.Topology.Algebra.ValuativeRel.Integer
 import TauCeti.NumberTheory.LocalField.NormedField
 import TauCeti.Topology.Algebra.PointTopology.Scheme.Smooth
+public import TauCeti.Topology.Algebra.PointTopology.Scheme.Basic
 
 /-!
 # Points of schemes over a nonarchimedean local field

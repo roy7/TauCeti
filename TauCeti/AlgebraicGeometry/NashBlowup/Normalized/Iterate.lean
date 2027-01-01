@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.NashBlowup.Normalized
 public import TauCeti.AlgebraicGeometry.Scheme.CopointedIterate
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+import TauCeti.AlgebraicGeometry.Normalization.GenericPoints
 
 /-!
 # The normalized Nash iteration

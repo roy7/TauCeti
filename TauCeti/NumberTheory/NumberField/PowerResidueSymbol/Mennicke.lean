@@ -14,6 +14,7 @@ import TauCeti.NumberTheory.NumberField.NormResidueSymbol.PowerReciprocity
 import TauCeti.RingTheory.Ideal.Norm.AbsNorm
 import TauCeti.RingTheory.Ideal.Quotient.ChineseRemainder
 import TauCeti.RingTheory.Ideal.Quotient.Coprime
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The power residue symbol is a Mennicke symbol

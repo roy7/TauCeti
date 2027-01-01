@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.NormalCrossings.Strict
-public import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Regular
+import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Regular
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.AlgebraicGeometry.Scheme.Regular.LocalRing
+public import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The boundary of an algebraic normal crossings chart is strict normal crossings

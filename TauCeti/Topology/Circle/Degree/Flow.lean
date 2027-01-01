@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Circle.Degree.Secant
+import TauCeti.Topology.Circle.Degree.Secant
+public import TauCeti.Topology.Circle.Degree
+import TauCeti.Topology.Circle.AddCircle
 
 /-!
 # Short secants of a loop and maps moving the loop along itself

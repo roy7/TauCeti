@@ -8,9 +8,11 @@ import TauCeti.NumberTheory.ArithmeticFunction.PrimeRecurrence
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.BadPrime.Eigenvector
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Eigenvector
 import TauCeti.NumberTheory.ModularForms.Newforms.EigenFromPrimes
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Composite
 public import TauCeti.NumberTheory.ModularForms.Newforms.Eigenform
-public import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.Newforms.RingEigenvalue
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.Nebentypus.Prime.Basic
+import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 
 /-!
 # The Fourier coefficients of a good Hecke eigenform, and of a newform

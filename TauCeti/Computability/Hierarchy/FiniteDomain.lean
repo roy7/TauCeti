@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Set.Finite.Basic
-public import TauCeti.Computability.Hierarchy.Closure
-public import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.Hierarchy.One
 import Mathlib.Order.Interval.Finset.Nat
 import TauCeti.Computability.SingleOracle.Padding
 import TauCeti.Computability.SingleOracle.Prefix
 import TauCeti.Computability.SingleOracle.Recursion
+public import TauCeti.Computability.Hierarchy.Basic
+public import TauCeti.Computability.Jump.Basic
+import TauCeti.Computability.SingleOracle.Universal
 
 /-!
 # The finite-domain and infinite-domain index sets

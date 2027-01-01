@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Computability.Hierarchy.NormalForm.Prefix.Basic
 public import TauCeti.Computability.Hierarchy.Totality
-public import TauCeti.Computability.SingleOracle.Combinators
+import TauCeti.Computability.SingleOracle.Combinators
 import TauCeti.Computability.Primrec.List
 import TauCeti.Data.PFun.Basic
+import TauCeti.Computability.Hierarchy.Closure
+import TauCeti.Computability.Hierarchy.One
+import TauCeti.Computability.RecursiveIn
 
 /-!
 # Displayed arithmetical normal-form codes

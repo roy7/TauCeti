@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.Hessian
-public import TauCeti.Geometry.Manifold.Morse.NormalizedChart
-public import TauCeti.Topology.Homotopy.Punctured.Chart
+import TauCeti.Geometry.Manifold.Morse.Hessian
+import TauCeti.Geometry.Manifold.Morse.NormalizedChart
+import TauCeti.Topology.Homotopy.Punctured.Chart
+public import TauCeti.Geometry.Manifold.Morse.Basic
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Topology.Homotopy.Basic
 
 /-!
 # The sublevel set below a nondegenerate strict maximum

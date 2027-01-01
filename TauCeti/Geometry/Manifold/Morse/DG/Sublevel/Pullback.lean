@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Twisted.Restrict.Map
-public import TauCeti.Geometry.Manifold.Morse.DG.Identity
+import TauCeti.Geometry.Manifold.Morse.DG.Identity
 public import TauCeti.Geometry.Manifold.Morse.DG.Sublevel
+import TauCeti.AlgebraicTopology.DGLocalSystem.ContinuationQuasiIso
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The DG Morse cochain pullback of sublevel pairs

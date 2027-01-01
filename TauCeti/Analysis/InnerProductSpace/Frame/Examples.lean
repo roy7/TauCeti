@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Analysis.InnerProductSpace.Frame.Function
 import TauCeti.Analysis.InnerProductSpace.Projection.Trace
+import TauCeti.Analysis.Matrix.EuclideanLin
 
 /-!
 # Frame functions on complex three-space

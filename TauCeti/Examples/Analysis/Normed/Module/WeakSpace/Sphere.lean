@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.WeakSpace.Sphere
+import TauCeti.Analysis.Normed.Module.WeakSpace.Sphere
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!

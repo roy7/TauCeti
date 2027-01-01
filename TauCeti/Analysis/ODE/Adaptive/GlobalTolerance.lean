@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.ODE.Adaptive.Residual
+import TauCeti.Analysis.ODE.Adaptive.Residual
 import TauCeti.Analysis.ODE.Gronwall.Discrete
+public import TauCeti.Analysis.ODE.OneStep.Basic
+public import Mathlib.Analysis.ODE.Gronwall
 
 /-!
 # Residual-controlled global error tolerance

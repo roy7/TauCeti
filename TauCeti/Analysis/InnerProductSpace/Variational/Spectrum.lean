@@ -7,15 +7,18 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Completion
 public import Mathlib.Analysis.Normed.Group.HomCompletion
-public import TauCeti.Analysis.InnerProductSpace.Spectrum
+import TauCeti.Analysis.InnerProductSpace.Spectrum
 public import TauCeti.Analysis.InnerProductSpace.Variational.Fredholm
-public import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
-public import TauCeti.Analysis.Normed.Operator.NormedAddGroupHom
+import TauCeti.Analysis.Normed.Operator.Compact.Eigenspace
+import TauCeti.Analysis.Normed.Operator.NormedAddGroupHom
 public import TauCeti.Analysis.Variational.QuadraticEnergy
 import TauCeti.Analysis.InnerProductSpace.Positive.Compact
 import TauCeti.Analysis.Normed.Operator.Coercive
 import TauCeti.Analysis.Normed.Operator.Compact.Orthonormal
 import TauCeti.Order.Northcott.Enumeration
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The spectrum of a coercive variational problem

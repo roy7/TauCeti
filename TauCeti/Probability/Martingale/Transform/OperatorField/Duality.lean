@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Martingale.Transform.OperatorField.Adjoint
+import TauCeti.Probability.Martingale.Transform.OperatorField.Adjoint
 import TauCeti.MeasureTheory.Function.ConditionalExpectation
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Duality.Norming
+public import TauCeti.Probability.Martingale.Transform.OperatorField.Basic
+public import TauCeti.Probability.Martingale.OnCover
+import Mathlib.Analysis.Normed.Module.HahnBanach
 
 /-!
 # Dual bounds for operator-valued martingale transforms

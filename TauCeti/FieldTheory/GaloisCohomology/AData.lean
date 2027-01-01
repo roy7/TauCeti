@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.GaloisCohomology.FaithfulHilbert90
-import Mathlib.GroupTheory.NoncommCoprod
+import TauCeti.FieldTheory.GaloisCohomology.FaithfulHilbert90
+public import Mathlib.GroupTheory.NoncommCoprod
 import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.GroupTheory.GroupAction.Involution
+public import Mathlib.Algebra.Field.Defs
+public import Mathlib.Basic.Finite.Defs
+public import Mathlib.Algebra.Ring.Action.Basic
+public import Mathlib.Algebra.Ring.Units
 
 /-!
 # Equivariant families of units that change sign: a-data

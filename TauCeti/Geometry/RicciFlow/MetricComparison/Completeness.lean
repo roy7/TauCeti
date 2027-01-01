@@ -5,12 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.MetricComparison.Local
-public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Ricci
+import TauCeti.Geometry.RicciFlow.MetricComparison.Local
+import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Ricci
 import TauCeti.Topology.EMetricSpace.LocalComparison
 import Mathlib.Topology.MetricSpace.Isometry
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.Riemannian.Curvature.Norm.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 
 /-!
 # Completeness of Ricci flow slices under local curvature control

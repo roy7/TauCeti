@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Differential
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Differential
 public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.Tangent
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
+public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Differentiated actions of cocharacters

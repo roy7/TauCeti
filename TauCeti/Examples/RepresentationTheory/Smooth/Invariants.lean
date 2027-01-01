@@ -7,6 +7,20 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.Invariants
 public import Mathlib.Topology.Instances.ZMod
+import TauCeti.RepresentationTheory.Smooth.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.RepresentationTheory.Stabilizer
+import TauCeti.RepresentationTheory.Coinvariants
+import TauCeti.Algebra.MonoidAlgebra.RightInvariant
+import TauCeti.RepresentationTheory.OfMulAction
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.Topology.Algebra.MulAction.Discrete
+import TauCeti.Data.Setoid.Basic
+import TauCeti.LinearAlgebra.Exact
+import TauCeti.LinearAlgebra.Dimension.RankNullity
+import TauCeti.GroupTheory.GroupAction.Orbit.Basic
+import TauCeti.Algebra.Group.Action.Basic
 
 /-!
 # Examples of invariants of smooth representations

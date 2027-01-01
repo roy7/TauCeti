@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.InducedClasses
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.FixedPointCount
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Permutation.FixedPointCount
 public import TauCeti.RepresentationTheory.Induction.Artin.PermutationIdentity
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Projection
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Artin's identity in the exact Grothendieck ring

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Fiber
+import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Fiber
 import TauCeti.RingTheory.Grassmannian.ValuationRing
+public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.Demazure.Basic
+import TauCeti.RingTheory.Grassmannian.Basic
 
 /-!
 # The valuative criterion for the Demazure functor of a Witt vector module

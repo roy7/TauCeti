@@ -8,6 +8,7 @@ module
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.LeftDual
 public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Opposite
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Opposite.Dual
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Congr
 
 /-!
 # Quadratic duals over the opposite base

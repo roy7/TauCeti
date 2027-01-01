@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.PointProcess.Poisson.Covariance
+import TauCeti.Probability.PointProcess.Poisson.Covariance
 public import TauCeti.Probability.RandomMeasure.ShotNoise.Field
 import TauCeti.Probability.PointProcess.Poisson.Intensity
+public import TauCeti.Probability.PointProcess.Poisson.Basic
 
 /-!
 # The shot-noise field of a Poisson random measure

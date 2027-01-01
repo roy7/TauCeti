@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Asymptotics.LaplaceMethod.ChangeOfVariables
+import TauCeti.Analysis.Asymptotics.LaplaceMethod.ChangeOfVariables
 public import TauCeti.Analysis.Asymptotics.LaplaceMethod.Coefficients
 import TauCeti.Analysis.Asymptotics.Expansion.ComplexPowerLog
 import TauCeti.Analysis.Asymptotics.Expansion.PowerSeries
@@ -15,6 +15,9 @@ import TauCeti.RingTheory.PowerSeries.Lagrange.Burmann
 import TauCeti.Topology.Algebra.Order.Group
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Basic
 import TauCeti.Topology.Order.IntermediateValue
+public import TauCeti.Analysis.Asymptotics.Expansion.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.RingTheory.PowerSeries.Substitution
 
 /-!
 # Laplace's method on the real line

@@ -9,9 +9,9 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.LinearAlgebra.Charpoly.Basic
 public import TauCeti.Dynamics.Flow.Stable
 public import TauCeti.Geometry.Manifold.Flow.Parametric
-public import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
+import TauCeti.Geometry.Manifold.IntegralCurve.GlobalFlow
 public import TauCeti.Geometry.Manifold.TangentCone.Basic
-public import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero
+import TauCeti.Geometry.Manifold.VectorField.HyperbolicZero
 import TauCeti.Analysis.ODE.ExponentialDichotomy.Hyperbolic
 import TauCeti.Dynamics.Flow.Lyapunov
 import TauCeti.Dynamics.Flow.Stable.Trapping
@@ -20,6 +20,10 @@ import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.Flow.StableTransversality
 import TauCeti.Geometry.Manifold.TangentCone.Parametrization
 import TauCeti.Geometry.Manifold.Transversality.Open
+public import TauCeti.Geometry.Manifold.VectorField.Chart.Derivative
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Transversality of stable and unstable manifolds persists along families

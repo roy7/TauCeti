@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.HomologySequence
 public import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 public import Mathlib.RingTheory.Noetherian.Basic
-public import TauCeti.Algebra.Homology.ModuleCat.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
 
 /-!
 # Exact sequences of cycles, opcycles and homology of complexes of modules

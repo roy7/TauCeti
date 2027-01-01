@@ -10,6 +10,9 @@ public import TauCeti.AlgebraicGeometry.NormalCrossings.AlgebraicChart
 import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
 import TauCeti.AlgebraicGeometry.Scheme.SpecOver
 import TauCeti.AlgebraicGeometry.SmoothPair.AlgebraicChart.RelativeTransversality
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Algebraic smooth pairs

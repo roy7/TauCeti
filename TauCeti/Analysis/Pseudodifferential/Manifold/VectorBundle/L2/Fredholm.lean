@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fredholm.Basic
+import TauCeti.Analysis.Fredholm.Basic
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Lp
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.L2
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.CompactOperator
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+public import Mathlib.Analysis.Normed.Operator.Fredholm.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Fredholm and compact pseudodifferential operators of order `0` on `L²`

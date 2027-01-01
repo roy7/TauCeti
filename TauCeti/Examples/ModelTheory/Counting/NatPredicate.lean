@@ -7,6 +7,11 @@ module
 
 public import TauCeti.ModelTheory.Counting.OneElement
 public import TauCeti.ModelTheory.Scott.NatPredicate
+import TauCeti.ModelTheory.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Continuum many one-element models

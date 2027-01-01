@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Optimization.QuadraticBinary.Basic
 public import TauCeti.Geometry.Neuromanifold.MLP.Neuron
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Linear threshold functions

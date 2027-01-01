@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Groebner.Basic
 public import Mathlib.RingTheory.Polynomial.Basic
 public import Mathlib.RingTheory.PrincipalIdealDomain
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Finite Gröbner bases

@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Trace.Free
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Action
+import TauCeti.LinearAlgebra.CliffordAlgebra.Bivector.Action
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Chirality
 -- Private: the trace of a restriction and the orthogonality criterion for `Q` are used only
 -- inside proofs.
 import Mathlib.LinearAlgebra.PID
 import TauCeti.LinearAlgebra.CliffordAlgebra.OrthonormalBasis
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The Clifford map from self-dual two-forms to trace-free endomorphisms of `W⁺`

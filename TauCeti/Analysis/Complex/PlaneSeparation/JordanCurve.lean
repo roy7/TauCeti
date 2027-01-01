@@ -5,16 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.PlaneSeparation.Basic
-public import TauCeti.Analysis.Normed.Module.FilledHull
-public import TauCeti.Topology.JordanCurve.Separation
-public import TauCeti.Topology.JordanCurve.SmallArc
-public import TauCeti.Topology.JordanCurve.Subcontinuum
+import TauCeti.Analysis.Complex.PlaneSeparation.Basic
+import TauCeti.Analysis.Normed.Module.FilledHull
+import TauCeti.Topology.JordanCurve.Separation
+import TauCeti.Topology.JordanCurve.SmallArc
+import TauCeti.Topology.JordanCurve.Subcontinuum
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Analysis.LocallyConvex.WithSeminorms
 import TauCeti.Analysis.Complex.ContinuousLog.Path
 import TauCeti.Topology.Bornology.Basic
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Topology.FilledHull
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Arcs do not separate the plane, and a Jordan curve does, bounding each complementary component

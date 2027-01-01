@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Polynomial.Taylor
 public import TauCeti.NumberTheory.NewtonPolygon.Slopes
 import TauCeti.Algebra.Polynomial.Taylor
 import TauCeti.Analysis.Convex.Sequence.Derivative
+import TauCeti.RingTheory.Valuation.AddValuation
 
 /-!
 # Newton polygons under a translation of the unknown

@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.House
-public import TauCeti.NumberTheory.Padics.Exp.Disc
+import TauCeti.NumberTheory.NumberField.House
+import TauCeti.NumberTheory.Padics.Exp.Disc
 public import TauCeti.NumberTheory.Transcendental.Baker.Padic.AuxiliarySeries
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.NumberTheory.NumberField.SiegelsLemma
 import TauCeti.NumberTheory.NumberField.UltrametricLiouville
 import TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+public import TauCeti.NumberTheory.Padics.Distribution.Amice.Norm
+public import Mathlib.NumberTheory.NumberField.House
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Arithmetic of Baker's p-adic auxiliary function

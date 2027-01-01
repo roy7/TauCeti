@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
-public import TauCeti.AlgebraicTopology.Cohomology.Point
+import TauCeti.AlgebraicTopology.Cohomology.Fibration.CellFiber
+import TauCeti.AlgebraicTopology.Cohomology.Point
+public import TauCeti.AlgebraicTopology.Singular.Fibration.Cells
+public import TauCeti.AlgebraicTopology.Cohomology.Relative
 
 /-!
 # Fibrations over even cells with fibres of even cohomology

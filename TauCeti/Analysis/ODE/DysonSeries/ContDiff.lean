@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.ODE.DysonSeries
 import TauCeti.Geometry.Manifold.IntegralCurve.Flow
 import Mathlib.Analysis.Calculus.Deriv.Prod
+import TauCeti.Geometry.Manifold.IntegralCurve.Basic
 
 /-!
 # Smooth parameter dependence of the Dyson series

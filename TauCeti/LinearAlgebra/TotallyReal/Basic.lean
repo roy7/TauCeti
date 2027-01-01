@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Submodule.Compl
-public import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Submodule.Compl
+import TauCeti.LinearAlgebra.Pi.Map
 public import Mathlib.LinearAlgebra.Projection
 
 /-!

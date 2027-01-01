@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.OpenSubgroupExistence
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.OpenSubgroupExistence
 import TauCeti.GroupTheory.QuotientGroup.PowMonoidHom
 import TauCeti.NumberTheory.Chebotarev.Density.LocalPowers
 import TauCeti.NumberTheory.NumberField.Global.Ideles.LocalPowers
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Topology
 import TauCeti.RingTheory.DedekindDomain.SInteger.Rank
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+import Mathlib.NumberTheory.NumberField.ClassNumber
+import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # Grunwald's theorem in prime exponent with the unit clause

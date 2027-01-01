@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Sobolev.Local.Morrey
 public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
 public import TauCeti.Analysis.Sobolev.Wkp.Basic
 import TauCeti.Analysis.Holder.CompLinear
@@ -13,6 +13,9 @@ import TauCeti.Analysis.Sobolev.LipschitzDomain.Wkp.Planar
 import TauCeti.Analysis.Sobolev.Local.Wkp
 import TauCeti.Analysis.Sobolev.WeakDeriv.ContinuousRepresentative
 import TauCeti.MeasureTheory.Function.Lp.FiniteDimensional
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Sets.Opens
 
 /-!
 # Higher-order Morrey embedding for local Sobolev maps on planar domains

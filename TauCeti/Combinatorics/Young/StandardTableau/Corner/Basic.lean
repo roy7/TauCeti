@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.Fintype.BigOperators
-public import TauCeti.Combinatorics.Young.Corner
+import TauCeti.Combinatorics.Young.Corner
 public import TauCeti.Combinatorics.Young.RowStandardTableau.Corner
 
 /-!

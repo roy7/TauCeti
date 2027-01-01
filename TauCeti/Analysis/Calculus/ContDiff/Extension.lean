@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
-public import TauCeti.Topology.UniformSpace.Extension
+import TauCeti.Topology.UniformSpace.Extension
 import Mathlib.Analysis.Calculus.FDeriv.Extend
 
 /-!

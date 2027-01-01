@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.ZLattice.Determinant
 public import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Quadratic
-public import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Covolume
-public import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
-public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.LinearAlgebra.IntegralLattice.PosDef.Covolume
+import TauCeti.LinearAlgebra.IntegralLattice.Rationalization
+import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
 
 /-!
 # The rational model of an integral lattice in a real inner product space

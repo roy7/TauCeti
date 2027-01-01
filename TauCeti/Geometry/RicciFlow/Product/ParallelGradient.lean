@@ -5,9 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.RicciFlow.Product.Factor
-public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Flow
+import TauCeti.Geometry.RicciFlow.Product.Factor
+import TauCeti.Geometry.Manifold.Riemannian.Gradient.Flow
 public import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
+public import TauCeti.Geometry.RicciFlow.Equation
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.Flow.Complete
+public import TauCeti.Geometry.Manifold.Riemannian.Laplacian
+public import TauCeti.Geometry.Manifold.Algebra.SmoothFunctions
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Ricci flow on the zero level of a persistent parallel gradient

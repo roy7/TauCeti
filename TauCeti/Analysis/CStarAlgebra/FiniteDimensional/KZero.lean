@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Order
-public import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Pi
+import TauCeti.LinearAlgebra.Matrix.ProjectionMonoid.Pi
 import Mathlib.Data.Matrix.Basis
 import Mathlib.LinearAlgebra.Matrix.Rank
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix

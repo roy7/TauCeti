@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Transcendental.Yu.KummerCondition
+import TauCeti.NumberTheory.Transcendental.Yu.KummerCondition
 
 import TauCeti.Algebra.Polynomial.AlgebraMap
 import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import TauCeti.NumberTheory.Transcendental.Yu.Depth
+import TauCeti.NumberTheory.Transcendental.Yu.AuxiliaryCoefficients
+import TauCeti.NumberTheory.Transcendental.Baker.Delta
+import Mathlib.NumberTheory.Height.Projectivization
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.Height.NumberField
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Yu's lower bound from uniform stage comparisons

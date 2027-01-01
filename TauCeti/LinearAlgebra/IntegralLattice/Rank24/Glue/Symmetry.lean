@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Glue.Decode
-public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Glued
-public import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
-public import TauCeti.LinearAlgebra.QuadraticForm.Prod
+import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.Glued
+import TauCeti.LinearAlgebra.IntegralLattice.Isometry.Group
+import TauCeti.LinearAlgebra.QuadraticForm.Prod
 import TauCeti.LinearAlgebra.Pi
 
 /-!

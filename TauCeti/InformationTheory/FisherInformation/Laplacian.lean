@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.FisherInformation.Basic
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Integral
 public import Mathlib.Data.EReal.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Fisher information and the Laplacian of a density

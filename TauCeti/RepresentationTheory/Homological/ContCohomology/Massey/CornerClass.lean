@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.GroupCohomologyIso.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.Product
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.Central.Defect
 import TauCeti.Topology.Algebra.Group.DiscreteCoordinates
 import TauCeti.Topology.Algebra.Group.LocallyConstant
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
 import TauCeti.Topology.Algebra.MulAction.Discrete
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Massey.Dwyer
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # The value of a defining system is minus the pulled-back corner class

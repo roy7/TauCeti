@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Exp
-public import TauCeti.Analysis.ODE.OneStep.Consistency
+import TauCeti.Analysis.ODE.OneStep.Consistency
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
+public import TauCeti.Analysis.ODE.OneStep.Basic
+public import Mathlib.Analysis.ODE.Basic
 
 /-!
 # Checks for consistency implies convergence

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.GroupCohomology.CoinvariantsTensor
 public import TauCeti.Algebra.Homology.Kronecker
+import TauCeti.RepresentationTheory.Homological.GroupHomology.Resolution
 
 /-!
 # The Kronecker pairing for group (co)homology

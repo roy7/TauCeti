@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.Airy.LargeArgument
+import TauCeti.Analysis.SpecialFunctions.Airy.LargeArgument
 public import TauCeti.Analysis.SpecialFunctions.Airy.ModulusPhase
 import TauCeti.Analysis.Complex.Sector.Bounds
 import TauCeti.Analysis.SpecialFunctions.Airy.Connection
@@ -13,6 +13,7 @@ import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Values
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex.OfReal
 import TauCeti.Analysis.SpecialFunctions.Pow.FourthRoot
+public import TauCeti.Analysis.SpecialFunctions.Airy.Zeta
 
 /-!
 # The Airy functions at the two ends of the real axis

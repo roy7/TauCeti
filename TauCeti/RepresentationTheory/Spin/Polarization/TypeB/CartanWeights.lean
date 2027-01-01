@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Basis
+import TauCeti.Algebra.Lie.Weights.Basis
 public import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.Representation
+import TauCeti.RepresentationTheory.Spin.Polarization.TypeB.RootGenerators
+public import TauCeti.RepresentationTheory.Spin.Weight
 
 /-!
 # Cartan weight spaces of the type-B spin module

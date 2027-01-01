@@ -9,6 +9,8 @@ public import TauCeti.NumericalAnalysis.FiniteElement.InteriorPenalty.Basic
 public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Gradient
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.NumericalAnalysis.Galerkin.Strang
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Energy error of the symmetric interior penalty method

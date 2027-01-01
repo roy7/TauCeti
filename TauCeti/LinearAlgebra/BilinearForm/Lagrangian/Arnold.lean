@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
+import TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import TauCeti.LinearAlgebra.BilinearForm.Isotropic
+public import Mathlib.LinearAlgebra.SymplecticGroup
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Arnold charts for Lagrangians

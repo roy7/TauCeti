@@ -13,6 +13,7 @@ import TauCeti.Analysis.CStarAlgebra.Basic
 import TauCeti.Analysis.CStarAlgebra.MaxTensor.Comparison
 import TauCeti.Analysis.Normed.Ring.Basic
 import TauCeti.LinearAlgebra.TensorProduct.Separation
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # C*-norms on the algebraic tensor product of unital C*-algebras are cross norms

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
+import TauCeti.AlgebraicTopology.Cohomology.Sphere.Product
 import TauCeti.AlgebraicTopology.Cohomology.DegreeZero
 import TauCeti.AlgebraicTopology.Cohomology.GradedCommutativity
 import TauCeti.AlgebraicTopology.Disk
+public import TauCeti.AlgebraicTopology.Cohomology.Sphere.Basic
+import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-!
 # The cup product on the two-torus

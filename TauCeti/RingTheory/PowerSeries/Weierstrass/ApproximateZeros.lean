@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
+import TauCeti.RingTheory.PowerSeries.Weierstrass.Schwarz
 import Mathlib.Analysis.Normed.Algebra.Ultra
 import TauCeti.Analysis.Polynomial.HermiteInterpolation
 import TauCeti.RingTheory.PowerSeries.GaussNorm.Estimates
+public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.RingTheory.PowerSeries.HasseDeriv.GaussNorm
+import TauCeti.RingTheory.PowerSeries.GaussNorm
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The Schwarz lemma with approximate zeros

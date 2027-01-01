@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Eigenspace.Basic
-public import TauCeti.NumberTheory.Modular.Representation
+import TauCeti.NumberTheory.Modular.Representation
 public import TauCeti.RepresentationTheory.OfGL
 import TauCeti.LinearAlgebra.End.Invariant
 import TauCeti.LinearAlgebra.Matrix.Intertwining
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.LinearAlgebra.Matrix.ToLin
+import TauCeti.RepresentationTheory.Subrepresentation
+public import Mathlib.RepresentationTheory.Submodule
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Invariant subspaces with a prescribed central sign, in coordinates

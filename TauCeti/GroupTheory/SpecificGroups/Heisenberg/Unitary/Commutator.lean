@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.Heisenberg.Unitary.Basic
-public import TauCeti.FieldTheory.Finite.PowAddSelf
+import TauCeti.FieldTheory.Finite.PowAddSelf
 import TauCeti.FieldTheory.Finite.Frobenius
 
 /-!

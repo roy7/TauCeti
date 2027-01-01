@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.DetLine
 public import TauCeti.Analysis.Sobolev.JetOperator.DetLine
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Rotation
+import TauCeti.Geometry.Symplectic.Floer.Pregluing.Rotation
 public import TauCeti.Geometry.Symplectic.Floer.Sobolev.BandChart.Gluing
 import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 import TauCeti.LinearAlgebra.Determinant.Surjective
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Coprod
+public import TauCeti.Geometry.Symplectic.Floer.Pregluing.Linearization
 
 /-!
 # Gluing a rotated Floer cylinder into the end of a band chart: determinant lines

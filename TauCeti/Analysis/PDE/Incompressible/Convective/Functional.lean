@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Incompressible.LinearStokes
 import TauCeti.Analysis.PDE.Incompressible.Convective.Basic
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.MeasureTheory.Function.Holder
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The convective functional of a bounded field

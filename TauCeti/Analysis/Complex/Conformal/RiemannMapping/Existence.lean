@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Koebe
+import TauCeti.Analysis.Complex.Conformal.Koebe
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.Normed.Module.Connected
 import TauCeti.Analysis.Complex.Conformal.Biholomorph
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
+public import TauCeti.Analysis.Complex.Conformal.SquareRoots
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Riemann mapping theorem

@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
-public import TauCeti.Algebra.Homology.DerivedCategory.TStructure
+import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 
 import TauCeti.Algebra.Homology.ModuleCat.DerivedCategory.LocalizingGenerator
 import TauCeti.CategoryTheory.Triangulated.IsoLocus
 import TauCeti.CategoryTheory.Limits.Preserves.NatTrans
+public import Mathlib.Algebra.Homology.DerivedCategory.FullyFaithful
 
 /-!
 # A coefficient test for a natural transformation on a derived category

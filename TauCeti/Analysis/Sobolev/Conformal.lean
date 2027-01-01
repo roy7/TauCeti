@@ -26,6 +26,8 @@ import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
 import TauCeti.MeasureTheory.Function.Lp.FrechetKolmogorov
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.Analysis.Normed.Operator.Prod
+public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Sobolev space `W^{1,2}_0` of a planar domain with a conformal metric

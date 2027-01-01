@@ -7,6 +7,13 @@ module
 
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ProjectiveLine.Representability
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
+import TauCeti.AlgebraicGeometry.Morphisms.UniversalHomeomorphism
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Basic
+import TauCeti.AlgebraicGeometry.Morphisms.Flat.Basic
+import TauCeti.CategoryTheory.Comma.Over
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Geometry of the Picard scheme of the projective line

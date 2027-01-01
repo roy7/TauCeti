@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Ergodic.Conservative
-public import TauCeti.Geometry.Manifold.ChartedSpace
+import TauCeti.Dynamics.Ergodic.Conservative
+import TauCeti.Geometry.Manifold.ChartedSpace
 public import TauCeti.Geometry.Symplectic.Manifold.LiouvilleMeasure
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Poincaré recurrence on symplectic manifolds of finite volume

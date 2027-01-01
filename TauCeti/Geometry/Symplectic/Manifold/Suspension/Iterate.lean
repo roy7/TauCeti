@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
-public import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Iterate
-public import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.Iterate
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.Suspension.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.MappingTorus.ClosedOrbit
+public import TauCeti.Geometry.Manifold.Instances.MappingTorus.Iterate.Basic
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
 
 /-!
 # The suspension form under integer iterates

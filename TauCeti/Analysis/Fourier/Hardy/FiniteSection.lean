@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.Fourier.Hardy.Toeplitz
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.FiniteSection.Reflection
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # Reflection of finite Toeplitz sections

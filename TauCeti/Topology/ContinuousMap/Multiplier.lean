@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.Compact
+import TauCeti.Topology.ContinuousMap.Compact
 public import TauCeti.Analysis.Normed.Operator.RingOpNorm
+public import Mathlib.Topology.ContinuousMap.Compact
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Multiplication by continuous scalar functions

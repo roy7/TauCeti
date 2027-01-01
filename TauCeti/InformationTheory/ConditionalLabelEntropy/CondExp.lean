@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.Mass
-public import TauCeti.InformationTheory.ConditionalLabelEntropy.Countable
-public import TauCeti.InformationTheory.CondExpPartitionEntropy.Kernel
+import TauCeti.InformationTheory.ConditionalLabelEntropy.Mass
+import TauCeti.InformationTheory.ConditionalLabelEntropy.Countable
+import TauCeti.InformationTheory.CondExpPartitionEntropy.Kernel
 import TauCeti.InformationTheory.PartitionEntropy.Kernel
+public import TauCeti.InformationTheory.ConditionalLabelEntropy
+public import TauCeti.InformationTheory.CondExpPartitionEntropy.Countable
 
 /-!
 # Conditional entropy given the sigma algebra of a label

@@ -8,6 +8,9 @@ module
 import TauCeti.Geometry.Lie.Adjoint.Infinitesimal
 import TauCeti.Geometry.Manifold.VectorField.Regularity
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+import TauCeti.Geometry.Lie.Adjoint.Smooth
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The differential of the adjoint representation

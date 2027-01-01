@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Adjoint
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 public import TauCeti.GroupTheory.Subgroup.Elliptic
 public import TauCeti.RepresentationTheory.WeilDeligne.GroupValued.Pure
-public import TauCeti.RepresentationTheory.WeilDeligne.Subquotient
+import TauCeti.RepresentationTheory.WeilDeligne.Subquotient
 import TauCeti.Algebra.AlgebraicGroup.EllipticSubgroup.Purity
 import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive.FiniteIndex
 import TauCeti.Algebra.AlgebraicGroup.Representation.MixedPoint
 import TauCeti.Algebra.AlgebraicGroup.Smooth.CharZero
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Purity of the Weil–Deligne parameters of an elliptic global parameter

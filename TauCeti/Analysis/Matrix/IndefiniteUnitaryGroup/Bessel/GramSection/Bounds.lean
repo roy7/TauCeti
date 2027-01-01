@@ -8,12 +8,14 @@ module
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Bessel.GramSection.Isometry
-public import TauCeti.Analysis.Matrix.L2OpNorm
+import TauCeti.Analysis.Matrix.L2OpNorm
 import Mathlib.Analysis.Calculus.FDeriv.Star
 import Mathlib.Analysis.Complex.Schwarz
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
 import TauCeti.LinearAlgebra.Matrix.Submatrix.Basic
+import TauCeti.Analysis.Normed.Lp.PiLp.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Norm bounds for the Bessel Gram frame and section

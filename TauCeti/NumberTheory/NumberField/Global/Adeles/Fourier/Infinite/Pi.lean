@@ -6,14 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Pairing.SelfDual
-public import TauCeti.LinearAlgebra.BilinearForm.Prod
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Infinite.Basic
+import TauCeti.LinearAlgebra.BilinearForm.Prod
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MeasurePi
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Infinite.Basic
 
 import Mathlib.MeasureTheory.Integral.Pi
 import TauCeti.Algebra.Group.AddChar.Basic
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.Analysis.Distribution.SchwartzSpace.Gaussian
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.NormalizedHaar
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.TraceDual
 
 /-!
 # The Fourier transform on the infinite adeles of `K^ι`

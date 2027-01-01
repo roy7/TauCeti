@@ -8,13 +8,15 @@ module
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 public import TauCeti.Geometry.Manifold.SmoothSingular.Area
 public import TauCeti.Geometry.Symplectic.Manifold.ComassBound
-public import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
+import TauCeti.Geometry.Symplectic.Manifold.CurvePairing
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Symplectic.Manifold.TwoForm
 import TauCeti.Geometry.Manifold.ChartedSpace
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.Topology.Perfect
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The symplectic area of embedded pseudoholomorphic curves

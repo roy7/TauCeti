@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Distributions.Gaussian.Canonical
-public import TauCeti.Probability.Distributions.Gaussian.Conditional.Coordinate
-public import TauCeti.Probability.Distributions.Gaussian.Conditional.Precision
+import TauCeti.Probability.Distributions.Gaussian.Conditional.Coordinate
+import TauCeti.Probability.Distributions.Gaussian.Conditional.Precision
 
 import TauCeti.LinearAlgebra.Matrix.SchurComplement.Basic
+public import Mathlib.Probability.Kernel.CondDistrib
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Conditioning Gaussian vectors in canonical parametrization

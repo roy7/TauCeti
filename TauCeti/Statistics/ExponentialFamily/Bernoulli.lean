@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Sigmoid
 public import Mathlib.Probability.Distributions.Binomial
-public import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
+import TauCeti.Statistics.ExponentialFamily.MaximumLikelihood
 
 import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.Probability.Distributions.Bernoulli.Basic
@@ -17,6 +17,10 @@ import TauCeti.Probability.Distributions.Binomial.Support
 import TauCeti.Probability.Distributions.Tilted
 import TauCeti.Statistics.ExponentialFamily.Pi
 import TauCeti.Topology.UnitInterval.Half
+public import TauCeti.Statistics.ExponentialFamily.Basic
+import TauCeti.MeasureTheory.Measure.Dirac
+import TauCeti.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Support
 
 /-!
 # The Bernoulli and binomial natural exponential families

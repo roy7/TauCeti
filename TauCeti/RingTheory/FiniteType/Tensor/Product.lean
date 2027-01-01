@@ -5,9 +5,10 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.RingTheory.FiniteType.PointSeparation
+import TauCeti.RingTheory.FiniteType.PointSeparation
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 public import Mathlib.RingTheory.TensorProduct.Maps
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Reduced tensor products over an algebraically closed field

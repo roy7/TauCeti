@@ -5,13 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Classical
-public import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Remainder
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.WeakParameter.ClassicalPower
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.WeakParameter.NegativePower
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Classical
+import TauCeti.Analysis.Pseudodifferential.Manifold.Power.Remainder
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.WeakParameter.ClassicalPower
+import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.WeakParameter.NegativePower
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Analysis.Pseudodifferential.Manifold.Positivity
 import TauCeti.Analysis.Pseudodifferential.Manifold.ResolventParametrix.WeakParameter.Basic
+import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.NegativePower
+public import TauCeti.Analysis.Pseudodifferential.Symbol.WeakParameter.Balakrishnan
+public import TauCeti.Analysis.Pseudodifferential.Manifold.Sobolev.ChartQuantization.Basic
+public import TauCeti.Analysis.Pseudodifferential.Manifold.L2
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-!
 # The powers of a positive elliptic operator are classical

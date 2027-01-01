@@ -10,6 +10,9 @@ public import TauCeti.LowDimTopology.Heegaard.Swap.Duality
 public import TauCeti.LowDimTopology.Heegaard.Swap.Summand
 import TauCeti.Algebra.Module.GradedModule.Polynomial
 import TauCeti.LowDimTopology.Heegaard.Flavor.GradedLongExactSequence
+import TauCeti.Algebra.Module.GradedModule.Dual.Pairing
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The tower of `HF⁺(-Y)` and the non-torsion degrees of `HF⁻(Y)`

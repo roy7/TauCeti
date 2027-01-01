@@ -5,7 +5,7 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Cone
+import TauCeti.Geometry.Manifold.Riemannian.Cone
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.BallVolume
@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Restriction.BallVolume
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.InnerProductSpace
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Distance
 import TauCeti.Geometry.Manifold.Riemannian.WithMetric.InnerProductSpace
+public import TauCeti.Geometry.Manifold.Cone
+public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 
 /-!
 # Distance and volume on the positive radius domain

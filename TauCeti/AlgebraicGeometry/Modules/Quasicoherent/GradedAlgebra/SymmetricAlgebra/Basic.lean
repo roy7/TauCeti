@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Mul
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.Mul
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.SymmetricPower.TensorPow
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.Basic
 public import TauCeti.AlgebraicGeometry.Modules.SymmetricPower.Quasicoherent
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # The graded symmetric algebra of a quasicoherent sheaf

@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Adjoint
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.VaryingStructure
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.VaryingStructure
 import TauCeti.Geometry.Symplectic.Rescale
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Density
 import TauCeti.MeasureTheory.Integral.Bochner.Basic
 import TauCeti.Topology.Constructions.SumProd
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The `L²` estimate of the linearized Floer operator on compact parts of the domain

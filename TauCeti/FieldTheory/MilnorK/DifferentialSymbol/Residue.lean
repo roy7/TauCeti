@@ -12,6 +12,7 @@ import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Kaehler.Conormal
 import TauCeti.RingTheory.Kaehler.DeRham.Localization
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The differential symbol and residues

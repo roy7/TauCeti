@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Parabolic.InteriorRegularity
+import TauCeti.Analysis.PDE.Parabolic.InteriorRegularity
 public import TauCeti.Analysis.PDE.Regularity.JumpCoefficient
+public import TauCeti.Analysis.InnerProductSpace.GelfandTriple
+public import TauCeti.Analysis.Sobolev.W1p.Restriction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Interior `H²` regularity of parabolic equations fails for a coefficient with a jump

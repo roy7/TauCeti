@@ -13,10 +13,11 @@ public import Mathlib.Algebra.Module.Equiv.Basic
 public import Mathlib.GroupTheory.Divisible
 public import Mathlib.LinearAlgebra.Basis.SMul
 public import Mathlib.LinearAlgebra.Matrix.Basis
-public import TauCeti.Algebra.BigOperators.ZPow
-public import TauCeti.Algebra.GroupWithZero.Units.Basic
-public import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
+import TauCeti.Algebra.BigOperators.ZPow
+import TauCeti.Algebra.GroupWithZero.Units.Basic
+import TauCeti.LinearAlgebra.Eigenspace.DiagonalBasis
 import TauCeti.Algebra.Polynomial.Laurent.Detection
+import TauCeti.LinearAlgebra.Basis.Diagonal
 
 /-!
 # The diagonal torus attached to a weighted basis

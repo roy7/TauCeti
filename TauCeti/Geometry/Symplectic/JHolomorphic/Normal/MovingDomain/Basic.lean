@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Exact.Coprod
+import TauCeti.Algebra.Exact.Coprod
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Quotient
 public import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann.MovingDomain
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Exact
+import TauCeti.Geometry.Manifold.VectorBundle.ComplexStructure
+import TauCeti.Geometry.Manifold.SmoothEmbedding.NormalSpace.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The normal operator and the linearized operator with moving domain

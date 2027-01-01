@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Module.ZLattice.OrthSum
 public import Mathlib.Analysis.Normed.Operator.LinearIsometry
 public import Mathlib.Algebra.Module.Submodule.Pointwise
 public import Mathlib.Algebra.Module.ZLattice.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Isometries, orthogonal sums and rescaling of theta series

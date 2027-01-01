@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.FirstHomology
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.FirstHomology
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Cellular
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.FirstHomology
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
-public import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
+import TauCeti.AlgebraicTopology.ClassifyingSpace.Uniqueness
 public import TauCeti.AlgebraicTopology.EilenbergMacLane.OneDimensional
 import Mathlib.Algebra.Category.ModuleCat.AB
 import TauCeti.AlgebraicTopology.EilenbergMacLane.HomotopyEquiv
 import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.Aspherical.Homology
+import TauCeti.Algebra.Category.ModuleCat.AB
 
 /-!
 # A wedge of circles is a classifying space of a free group

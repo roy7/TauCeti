@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.OpenSubgroup
-public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ClosedSubgroup
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.OpenSubgroup
+import TauCeti.NumberTheory.ClassFieldTheory.Brauer.RootsOfUnity
+import TauCeti.NumberTheory.ClassFieldTheory.Local.CohomologicalDimension
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ClosedSubgroup
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Additive
+import TauCeti.RepresentationTheory.Homological.ContCohomology.HomologySequence
+import TauCeti.RepresentationTheory.Homological.ContCohomology.RestrictScalars
+public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
+public import Mathlib.RepresentationTheory.Homological.ContCohomology.Functoriality
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 
 /-!
 # The third cohomology of the roots of unity of a local field

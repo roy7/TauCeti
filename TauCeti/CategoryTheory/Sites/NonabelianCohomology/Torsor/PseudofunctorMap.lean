@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Map
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Map
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Over
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.RestrictionComparison
 

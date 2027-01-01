@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.IntegerValued.Enumeration.Basic
+import TauCeti.MeasureTheory.Measure.IntegerValued.Enumeration.Basic
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 public import Mathlib.Probability.Kernel.Basic
 public import Mathlib.Topology.Compactness.SigmaCompact
+public import TauCeti.MeasureTheory.Measure.IntegerValued.Basic
+public import TauCeti.MeasureTheory.MeasurableSpace.Option
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Measurable enumeration beyond finite measures

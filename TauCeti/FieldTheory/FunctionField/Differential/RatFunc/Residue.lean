@@ -11,6 +11,11 @@ public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 public import TauCeti.FieldTheory.RatFunc.LeadingCoeff
 import TauCeti.FieldTheory.FunctionField.Place.Expansion.Laurent.CoefficientField
 import TauCeti.FieldTheory.RatFunc.Degree
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Residues of the canonical differential on `k(x)`

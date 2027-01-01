@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
 public import TauCeti.CategoryTheory.Monoidal.Closed.Functor
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.InternalHom.Pullback
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
 
 /-!
 # Flat pullback of internal Hom

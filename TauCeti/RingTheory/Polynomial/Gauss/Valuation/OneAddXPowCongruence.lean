@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.ResidueField
+import TauCeti.RingTheory.Polynomial.Gauss.Valuation.ResidueField
 import TauCeti.Algebra.Polynomial.Lifts
 import TauCeti.RingTheory.Polynomial.Distinguished
 import TauCeti.RingTheory.Valuation.AddValuation
 import TauCeti.RingTheory.Valuation.GeomSum
+public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Basic
+public import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!
 # Gauss valuations under congruences modulo powers of `1 + X` minus one

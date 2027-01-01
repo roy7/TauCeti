@@ -12,6 +12,13 @@ import TauCeti.GroupTheory.GroupAction.Hom
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.NormalForm
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.PartialDiffeomorph
+public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.CharacterAction
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.Character
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The local normal form of a proper Hamiltonian torus action with the symplectic slice

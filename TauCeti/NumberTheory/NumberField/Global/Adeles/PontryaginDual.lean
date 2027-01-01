@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocalAddChar
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
-public import TauCeti.Topology.Algebra.PontryaginDual.MulShift
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Annihilator
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocalAddChar
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+import TauCeti.Topology.Algebra.PontryaginDual.MulShift
 
 import TauCeti.Algebra.Group.AddChar.Prod
 import TauCeti.Analysis.Fourier.Archimedean.PontryaginDual
@@ -16,6 +16,8 @@ import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
 import TauCeti.NumberTheory.NumberField.Countable
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Fourier.Infinite.Basic
 import TauCeti.Topology.Algebra.RestrictedProduct.PontryaginDual
+public import Mathlib.Topology.Algebra.PontryaginDual
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 
 /-!
 # Pontryagin self-duality of the adeles

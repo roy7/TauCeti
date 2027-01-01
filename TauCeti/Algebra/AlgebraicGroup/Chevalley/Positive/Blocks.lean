@@ -11,6 +11,8 @@ public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.WeightDe
 import TauCeti.Algebra.AlgebraicGroup.Chevalley.Root.Scheme
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 import TauCeti.LinearAlgebra.Matrix.LDU
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.Matrix.Block
 
 /-!
 # Weight blocks of positive and negative Chevalley points

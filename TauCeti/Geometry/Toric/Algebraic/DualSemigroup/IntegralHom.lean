@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Hom.Integral
-public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
-public import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
+import TauCeti.Geometry.Toric.Algebraic.Ray.Generation
+public import TauCeti.Geometry.Toric.Algebraic.Ray.Primitive
+public import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Basic
+import TauCeti.Algebra.Group.Submonoid.Units
 
 /-!
 # Integral homomorphisms from a free monoid into a dual semigroup

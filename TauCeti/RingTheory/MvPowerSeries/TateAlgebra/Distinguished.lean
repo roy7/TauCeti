@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Subst
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Subst
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Units
 public import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 public import Mathlib.Analysis.Normed.Ring.Units
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Coefficients
+import TauCeti.Data.Finsupp.Weight
 
 
 /-!

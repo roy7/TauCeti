@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Germ
-public import TauCeti.Algebra.Algebra.Rat
-public import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
+import TauCeti.Algebra.Algebra.Rat
+import TauCeti.Analysis.Normed.Algebra.Logarithm.Basic
 import TauCeti.Algebra.Ring.Action.ConjAct
+public import Mathlib.Analysis.Normed.Algebra.Logarithm
 
 /-!
 # Naturality of the local logarithm

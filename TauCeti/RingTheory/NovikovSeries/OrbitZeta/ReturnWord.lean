@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.SymbolicDynamics.Shift
-public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.FixedPoint
+import TauCeti.Dynamics.SymbolicDynamics.Shift
+import TauCeti.RingTheory.NovikovSeries.OrbitZeta.FixedPoint
 
 import TauCeti.Algebra.BigOperators.Finset.Periodic
 import TauCeti.Algebra.Order.Group.Finite
+public import TauCeti.RingTheory.NovikovSeries.OrbitZeta.Basic
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+import TauCeti.Dynamics.PeriodicPts.PeriodicPair
+public import Mathlib.Dynamics.SymbolicDynamics.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.RingTheory.Ideal.BigOperators
 
 /-!
 # The orbit zeta function of closed words in signed letters

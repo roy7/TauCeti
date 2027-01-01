@@ -5,15 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.KullbackLeibler.ChangeOfReference
-public import TauCeti.InformationTheory.KullbackLeibler.Convex
-public import TauCeti.InformationTheory.KullbackLeibler.LowerSemicontinuous
-public import TauCeti.InformationTheory.KullbackLeibler.Tilted
-public import TauCeti.MeasureTheory.Integral.Prod.Basic
+import TauCeti.InformationTheory.KullbackLeibler.ChangeOfReference
+import TauCeti.InformationTheory.KullbackLeibler.Convex
+import TauCeti.InformationTheory.KullbackLeibler.LowerSemicontinuous
+import TauCeti.InformationTheory.KullbackLeibler.Tilted
+import TauCeti.MeasureTheory.Integral.Prod.Basic
 public import TauCeti.MeasureTheory.OptimalTransport.Duality.Basic
-public import TauCeti.MeasureTheory.OptimalTransport.L1Convergence
+import TauCeti.MeasureTheory.OptimalTransport.L1Convergence
 import Mathlib.InformationTheory.KullbackLeibler.DataProcessing
 import TauCeti.InformationTheory.KullbackLeibler.Basic
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+import TauCeti.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Entropic optimal transport and the static Schrödinger problem

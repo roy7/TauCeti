@@ -8,6 +8,16 @@ module
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PrincipalLevel
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.BorelSpace
 import TauCeti.MeasureTheory.Group.Measure
+public import TauCeti.MeasureTheory.Constructions.Polish.Units
+public import TauCeti.NumberTheory.NumberField.Countable
+import TauCeti.NumberTheory.NumberField.Global.Adeles.LocallyCompact
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
+public import TauCeti.RingTheory.DedekindDomain.Countable
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+public import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Instances.Matrix
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # The Haar measure of the finite adelic unitary group

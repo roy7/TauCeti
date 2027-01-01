@@ -10,6 +10,8 @@ public import TauCeti.InformationTheory.Coding.Matrix
 public import TauCeti.InformationTheory.Coding.Reindex
 
 import TauCeti.InformationTheory.Coding.GeneratorParityCheck
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # A systematic two-coordinate code under coordinate exchange

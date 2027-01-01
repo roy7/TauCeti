@@ -9,6 +9,8 @@ public import TauCeti.RepresentationTheory.KLR.Content.Concatenation
 public import TauCeti.RingTheory.Morita.Corner.Induction
 import TauCeti.RepresentationTheory.KLR.Concatenation.Basis
 import TauCeti.RingTheory.Idempotents.Corner.TensorProduct
+import TauCeti.RingTheory.Idempotents.TensorProduct
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Induction and restriction for fixed-content quiver Hecke algebras

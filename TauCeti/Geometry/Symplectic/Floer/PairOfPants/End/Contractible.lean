@@ -12,6 +12,8 @@ import TauCeti.Geometry.Symplectic.Floer.Cap.Asymptotic.PairOfPants
 import TauCeti.Geometry.Symplectic.Floer.Cap.Smoothing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.CoreChart.GluedDisc
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Annulus
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Contractible ends of a pair of pants

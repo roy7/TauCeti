@@ -11,6 +11,7 @@ public import TauCeti.Numerics.Interval.VerifiedLinearSystem
 import TauCeti.AlgebraicTopology.Singular.BrouwerFixedPoint
 import TauCeti.Numerics.Interval.InteriorInclusion
 import TauCeti.Numerics.Interval.MeanValue.Matrix
+import Mathlib.Analysis.Calculus.FDeriv.Add
 
 /-!
 # Krawczyk's test

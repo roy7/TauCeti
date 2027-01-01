@@ -9,6 +9,9 @@ public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.IsotropicSplit
 import TauCeti.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The two opposite Siegel parabolics generate the unitary group

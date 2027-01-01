@@ -12,6 +12,8 @@ public import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.Probability.Kernel.Composition.KernelLemmas
 import TauCeti.Probability.Kernel.Invariance
 import TauCeti.Probability.Kernel.IonescuTulcea.Maps
+import TauCeti.Probability.Kernel.IonescuTulcea.Traj
+import TauCeti.Probability.Kernel.Composition.MeasureCompProd
 
 /-!
 # Finite paths of time-inhomogeneous Markov chains

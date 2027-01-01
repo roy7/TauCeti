@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Symplectic
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.ZeroLocalization
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Symplectic
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.ZeroLocalization
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Summand
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Projection
@@ -15,6 +15,16 @@ import TauCeti.Analysis.PDE.SeibergWitten.Canonical.Manifold
 import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.System
 import TauCeti.Geometry.Manifold.Riemannian.Codifferential.AlmostKahler
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Endomorphism.Bound
+public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Solution.Basic
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.Projected.SolutionGradientBound
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.ClosedManifold
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.TwoFormEquations
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ComplexStructure.DBar
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The canonical line of a solution on a closed symplectic four-manifold

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.ComplexAnalyticSpace.Manifold
+import TauCeti.Geometry.ComplexAnalyticSpace.Manifold
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Polynomial.ClosedSubspace
 public import Mathlib.Topology.JacobsonSpace
 public import Mathlib.Algebra.Field.ULift
@@ -19,6 +19,9 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.Finiteness.Ideal
 import Mathlib.RingTheory.Nullstellensatz
+public import TauCeti.Geometry.ComplexAnalyticSpace.Basic
+import TauCeti.AlgebraicGeometry.Scheme.SpecAlgHom
+import Mathlib.Topology.Algebra.MvPolynomial
 
 /-!
 # Analytic models of affine complex schemes

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.BaseChange
-public import TauCeti.RepresentationTheory.InvariantForm.BaseChange
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
+import TauCeti.RepresentationTheory.InvariantForm.BaseChange
 public import TauCeti.RepresentationTheory.Symmetric.Specht.Module
+public import TauCeti.RepresentationTheory.InvariantForm
+public import TauCeti.RepresentationTheory.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Self-duality of the Specht modules

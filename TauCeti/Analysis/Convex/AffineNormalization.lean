@@ -9,8 +9,8 @@ public import Mathlib.Analysis.Normed.Affine.AddTorsorBases
 public import Mathlib.Analysis.Normed.Module.FiniteDimension
 public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
 public import Mathlib.Topology.Instances.Matrix
-public import TauCeti.LinearAlgebra.AffineSpace.Basis
-public import TauCeti.LinearAlgebra.AffineSpace.Matrix
+import TauCeti.LinearAlgebra.AffineSpace.Basis
+import TauCeti.LinearAlgebra.AffineSpace.Matrix
 import TauCeti.Analysis.Normed.Module.Convex
 
 /-!

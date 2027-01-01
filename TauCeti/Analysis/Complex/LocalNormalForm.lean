@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Analytic.Inverse
-public import TauCeti.Analysis.Complex.BranchLogRoot
+import TauCeti.Analysis.Analytic.Inverse
+import TauCeti.Analysis.Complex.BranchLogRoot
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.Complex.Basic
 
 /-!
 # Local power coordinates for a holomorphic germ

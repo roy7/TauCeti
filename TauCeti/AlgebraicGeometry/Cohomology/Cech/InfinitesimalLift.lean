@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.ArtinRees
-public import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
+import TauCeti.Algebra.Category.ModuleCat.ExtendScalars.ArtinRees
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.FiniteProjective
 import TauCeti.Algebra.Homology.Embedding.Extend
 import TauCeti.Algebra.Homology.ModuleCat.QuasiIso
+import TauCeti.AlgebraicGeometry.Cohomology.Cech.BaseChange.Basic
+import TauCeti.CategoryTheory.Sites.SheafCohomology.Cech.DegreeZero
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.Modules.BaseStalk
+public import TauCeti.AlgebraicGeometry.Modules.Pullback.Sections
+public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-!
 # Lifting Čech cocycles and global sections from infinitesimal neighbourhoods

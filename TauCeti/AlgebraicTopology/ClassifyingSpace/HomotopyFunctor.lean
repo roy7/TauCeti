@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicTopology.Homotopy.PointedHomotopyCat
 import TauCeti.AlgebraicTopology.ClassifyingSpace.MapsToAspherical
 import TauCeti.Topology.Homotopy.Extension.CWComplex
 import TauCeti.Topology.Homotopy.Extension.HomotopyEquivRel
+public import TauCeti.AlgebraicTopology.ClassifyingSpace.CWComplex
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The classifying space as a functor to the pointed homotopy category

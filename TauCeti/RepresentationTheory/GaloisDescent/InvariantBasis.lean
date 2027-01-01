@@ -10,6 +10,7 @@ public import Mathlib.Algebra.Ring.Action.Basic
 
 import TauCeti.LinearAlgebra.Basis.FixedBySemilinear
 import TauCeti.RepresentationTheory.GaloisDescent.Span
+public import Mathlib.RepresentationTheory.Basic
 
 /-!
 # A semilinear representation has a basis of invariant vectors

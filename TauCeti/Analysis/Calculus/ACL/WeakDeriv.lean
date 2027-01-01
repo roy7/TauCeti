@@ -11,6 +11,7 @@ import TauCeti.Analysis.Calculus.ACL.Fubini
 import TauCeti.Analysis.Sobolev.WeakDeriv.AbsolutelyContinuous
 import TauCeti.Analysis.Sobolev.WeakDeriv.Local
 import TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
 
 /-!
 # `ACL` maps are weakly differentiable

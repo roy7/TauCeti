@@ -16,6 +16,7 @@ import TauCeti.Topology.Circle.Arc
 import TauCeti.Topology.Closure
 import TauCeti.Topology.ConnectedComponents
 import TauCeti.Topology.Path.Arc
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 
 /-!
 # The generalized Schoenflies theorem in dimension one

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Split
-public import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+import TauCeti.Algebra.Homology.Split
+import TauCeti.CategoryTheory.Abelian.Projective.Dimension.Basic
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 
 /-!
 # Projective cycles over a category of projective dimension at most one

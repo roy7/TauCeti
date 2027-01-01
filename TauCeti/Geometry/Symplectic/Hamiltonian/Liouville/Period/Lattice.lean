@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Fibration
-public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
+import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Fibration
+import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 import Mathlib.LinearAlgebra.Matrix.Dual
 import TauCeti.Geometry.Manifold.ContMDiff.Pi
 import TauCeti.Geometry.Symplectic.Hamiltonian.LiouvilleArnold.Torus
+public import TauCeti.Geometry.Symplectic.Lagrangian.Fibration
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Liouville.Arnold
+public import Mathlib.Algebra.Module.ZLattice.Basic
+import TauCeti.Geometry.Manifold.Submersion.Basic
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Topology.Algebra.Module.Submodule
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.DedekindDomain.Basic
 
 /-!
 # The period lattice of a regular Lagrangian torus fibration

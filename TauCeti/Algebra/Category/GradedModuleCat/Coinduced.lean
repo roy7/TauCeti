@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
-public import TauCeti.Algebra.Category.GradedModuleCat.Injective
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Injective
 public import TauCeti.Algebra.Category.GradedModuleCat.Products
-public import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
+import TauCeti.Algebra.Category.GradedModuleCat.RestrictScalars
 import TauCeti.Algebra.Category.ModuleCat.CoextendScalars
 import TauCeti.Algebra.Module.GradedModule.Dual.Basic
 

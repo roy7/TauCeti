@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 public import Mathlib.MeasureTheory.Function.ConditionalLExpectation
 public import Mathlib.MeasureTheory.Integral.Average
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.L1Projection
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.L1Projection
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 import Mathlib.MeasureTheory.Function.Holder

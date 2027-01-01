@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basis
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basis
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Corner
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.GraphGrading
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.GraphGrading
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Resolution
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.NormalForm
+import TauCeti.RepresentationTheory.Quiver.Preprojective.ADE.TypeA.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The top degree of the type-A preprojective algebra

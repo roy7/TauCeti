@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Commutator.Basic
-public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.Noncentral
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.Noncentral
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Congruence.Conj
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Quasisimple
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.Transition
 import TauCeti.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
+public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.SerreSubgroup.Basic
+public import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 
 /-!
 # Centrality of the rank-two congruence defect

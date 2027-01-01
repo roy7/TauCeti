@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.FiltrationParabolic.Lie
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Ideals
+import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.FiltrationParabolic.Lie
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.ClosedImmersion.Ideals
 public import TauCeti.Geometry.Shimura.ShimuraData.Cocharacter
+public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.FiltrationParabolic
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Conjugation
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The parabolic of the Hodge filtration of a point of a Shimura datum

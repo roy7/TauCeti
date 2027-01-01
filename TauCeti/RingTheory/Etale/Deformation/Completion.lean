@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.AdicCompletion.LocalRing
 public import Mathlib.RingTheory.TensorProduct.Quotient
 public import TauCeti.RingTheory.AdicCompletion.Algebra
-public import TauCeti.RingTheory.Etale.AdicCompletion
+import TauCeti.RingTheory.Etale.AdicCompletion
 public import TauCeti.RingTheory.Etale.Deformation.Basic
 import TauCeti.RingTheory.AdicCompletion.Basic
 import TauCeti.RingTheory.AdicCompletion.Nilpotent

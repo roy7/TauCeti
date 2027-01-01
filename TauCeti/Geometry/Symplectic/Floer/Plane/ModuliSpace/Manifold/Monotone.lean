@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Monotone.Orbit
 public import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Manifold.Index
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature.Cylindrical
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy ceiling for Floer planes in a monotone manifold

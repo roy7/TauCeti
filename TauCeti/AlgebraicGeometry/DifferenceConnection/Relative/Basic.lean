@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Inserter.Basic
+import TauCeti.CategoryTheory.Inserter.Basic
 public import TauCeti.CategoryTheory.Inserter.Preadditive
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Product
 public import TauCeti.AlgebraicGeometry.VectorBundle.OpenHom
@@ -15,6 +15,11 @@ import TauCeti.CategoryTheory.Inserter.Limits
 import TauCeti.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
 import TauCeti.CategoryTheory.Functor.Basic
+import TauCeti.AlgebraicGeometry.VectorBundle.DenseOpen
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative difference connections on schemes

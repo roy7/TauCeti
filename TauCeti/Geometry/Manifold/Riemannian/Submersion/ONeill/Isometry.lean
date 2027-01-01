@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Submersion.ONeill.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Isometry
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Isometry
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.LeviCivita
+import TauCeti.Geometry.Manifold.Riemannian.Submersion.Smoothness
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 
 /-!
 # Isometry naturality of O'Neill's fundamental tensors

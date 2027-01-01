@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Wirtinger.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Chart.Basic
 import TauCeti.Analysis.Calculus.BumpFunction.FiniteDimension
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.ZeroOneForm.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.CovariantDerivative
+public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.Basic
+import TauCeti.Topology.VectorBundle.Trivialization
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The coefficients of a real Cauchy–Riemann operator in a chart

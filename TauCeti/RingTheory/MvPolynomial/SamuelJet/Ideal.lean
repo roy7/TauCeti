@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Nullstellensatz
-public import TauCeti.RingTheory.FittingIdeal.Matrix
-public import TauCeti.RingTheory.MvPolynomial.HilbertSamuel
+import TauCeti.RingTheory.FittingIdeal.Matrix
+import TauCeti.RingTheory.MvPolynomial.HilbertSamuel
 public import TauCeti.RingTheory.MvPolynomial.SamuelJet.Basic
 import TauCeti.RingTheory.FittingIdeal.Span
 import TauCeti.RingTheory.MvPolynomial.Ideal
+public import TauCeti.RingTheory.LocalRing.HilbertSamuel
+public import TauCeti.RingTheory.FittingIdeal.Basic
+import TauCeti.Data.Finsupp.Weight
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Samuel jet ideals

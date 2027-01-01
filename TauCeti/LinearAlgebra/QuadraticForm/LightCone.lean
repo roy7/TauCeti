@@ -8,11 +8,12 @@ module
 public import Mathlib.Basic.Sign.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Signature
 public import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
-public import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
 import Mathlib.Algebra.QuadraticDiscriminant
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 import TauCeti.LinearAlgebra.TensorProduct.Torsion
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 
 /-!
 # Vectors orthogonal to a maximal positive-definite subspace, and the light cone

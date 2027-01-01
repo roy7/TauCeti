@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
-public import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
+import TauCeti.Analysis.Matrix.SymplecticGroup.ConleyZehnder
+import TauCeti.Geometry.Manifold.MFDeriv.FixedPoint
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Propagator
 public import TauCeti.Geometry.Symplectic.Hamiltonian.ConleyZehnder
@@ -15,6 +15,8 @@ import TauCeti.Analysis.InnerProductSpace.Calculus
 import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Complex.Module.Exp
 import TauCeti.Geometry.Symplectic.Hamiltonian.NormSq.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The quadratic Hamiltonian `a ‖z‖²` and the index of the origin

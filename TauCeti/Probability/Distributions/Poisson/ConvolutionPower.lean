@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Poisson.Sum
-public import TauCeti.Probability.Independence.ConvolutionPower
+import TauCeti.Probability.Distributions.Poisson.Sum
+import TauCeti.Probability.Independence.ConvolutionPower
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import TauCeti.MeasureTheory.Group.Convolution.Power
 
 /-!
 # Convolution powers of Poisson laws

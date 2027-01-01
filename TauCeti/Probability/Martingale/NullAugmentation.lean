@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.ConditionalExpectation.Completion
+import TauCeti.MeasureTheory.Function.ConditionalExpectation.Completion
 public import TauCeti.Probability.Process.Filtration.NullAugmentation
 public import Mathlib.Probability.Martingale.Basic
 public import Mathlib.Probability.Process.LocalProperty

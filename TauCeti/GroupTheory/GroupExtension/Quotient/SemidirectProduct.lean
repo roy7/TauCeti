@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.GroupExtension.Basic
-public import TauCeti.GroupTheory.SemidirectProduct
+import TauCeti.GroupTheory.SemidirectProduct
 public import TauCeti.GroupTheory.GroupExtension.Quotient.Basic
+public import TauCeti.GroupTheory.GroupExtension.Splitting
 
 /-!
 # Quotient extensions, splittings, and semidirect products

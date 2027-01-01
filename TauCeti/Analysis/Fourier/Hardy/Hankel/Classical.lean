@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Fourier.Hardy.Hankel.Basic
+import TauCeti.Analysis.Fourier.AddCircle
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!
 # The classical Hankel matrix and the negative-mode flip

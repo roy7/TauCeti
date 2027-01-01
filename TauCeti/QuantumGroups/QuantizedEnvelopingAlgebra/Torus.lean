@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import TauCeti.Algebra.HopfAlgebra.Subalgebra
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Hopf
-public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
+import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Triangular.Decomposition
 
 import TauCeti.Algebra.HopfAlgebra.Basic
 

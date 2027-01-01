@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Contact.ConformalSymplecticNormal
-public import TauCeti.Geometry.Contact.Distribution
+import TauCeti.Geometry.Contact.Distribution
 public import TauCeti.Geometry.Manifold.Morse.Hessian
 public import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import Mathlib.Geometry.Manifold.PartitionOfUnity
@@ -21,6 +21,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Scalar
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 import TauCeti.Geometry.Symplectic.Manifold.Flat.Apply
 import TauCeti.Topology.VectorBundle.Coordinates.Apply
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Geometry.Manifold.BumpFunction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sections of the contact line with prescribed Hessians along an isotropic submanifold

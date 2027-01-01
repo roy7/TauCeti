@@ -6,7 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Torsor
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Torsor
+public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.Basic
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Projection
+public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Basic
 
 /-!
 # The fppf quotient by the center

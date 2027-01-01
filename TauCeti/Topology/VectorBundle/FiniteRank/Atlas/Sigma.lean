@@ -9,6 +9,8 @@ public import Mathlib.CategoryTheory.Pi.Basic
 public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Pullback
 import TauCeti.Topology.LocallyConstant.Fiber
 import TauCeti.Topology.VectorBundle.Core.LocallyConstant
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Variable-rank bundle atlases on disjoint unions

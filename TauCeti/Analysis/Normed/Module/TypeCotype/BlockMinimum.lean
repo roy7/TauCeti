@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomSums.Norm.Index
+import TauCeti.Probability.RandomSums.Norm.Index
 
 import Mathlib.Analysis.RCLike.Lemmas
 import TauCeti.Probability.RandomSums.Norm.Sign
+public import TauCeti.Probability.RandomSums.Norm
+import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # The block minimum constant

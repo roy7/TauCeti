@@ -7,11 +7,12 @@ module
 
 public import Mathlib.NumberTheory.NumberField.Basic
 public import Mathlib.RingTheory.RamificationInertia.Inertia
-public import TauCeti.RingTheory.Unramified.AlgEquiv
+import TauCeti.RingTheory.Unramified.AlgEquiv
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.DedekindDomain.PrimesAbove
 import TauCeti.RingTheory.Ideal.PrimesOver.Transport
 import TauCeti.RingTheory.RamificationInertia.Bijective
+public import Mathlib.RingTheory.Unramified.Locus
 
 /-!
 # Transport between isomorphic number-field extensions

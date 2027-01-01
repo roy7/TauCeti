@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Eisenstein.Basic
+import TauCeti.RingTheory.Polynomial.Eisenstein.Basic
 public import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import Mathlib.RingTheory.Polynomial.GaussLemma
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
 import TauCeti.RingTheory.Polynomial.Primitive
+public import Mathlib.RingTheory.Polynomial.Eisenstein.Basic
 
 /-!
 # Eisenstein polynomials over discrete valuation rings

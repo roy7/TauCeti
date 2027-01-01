@@ -6,13 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.Basic
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
 import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.Modules.RationalRescale
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.FunctionField
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
 public import TauCeti.FieldTheory.FunctionField.Idele.Basic
 public import TauCeti.AlgebraicGeometry.Morphisms.Separated
+public import TauCeti.AlgebraicGeometry.LineBundle.Degree
+public import TauCeti.AlgebraicGeometry.Modules.RationalEmbedding
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LinearEquivalence
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
+import TauCeti.AlgebraicGeometry.Scheme.Place.Injective
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Ideles of local generators of a line bundle on a curve

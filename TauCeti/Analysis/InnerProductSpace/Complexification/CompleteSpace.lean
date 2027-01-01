@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.Complexification
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Completeness of the complexification

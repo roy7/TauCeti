@@ -7,7 +7,9 @@ module
 
 public import TauCeti.LinearAlgebra.IntegralLattice.Neighbor.Basic
 public import TauCeti.NumberTheory.IntegralLattice.Genus
-public import TauCeti.NumberTheory.IntegralLattice.Localization.Sublattice
+import TauCeti.NumberTheory.IntegralLattice.Localization.Sublattice
+import TauCeti.NumberTheory.IntegralLattice.Localization.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Restriction
 
 /-!
 # Kneser neighbors lie in one genus

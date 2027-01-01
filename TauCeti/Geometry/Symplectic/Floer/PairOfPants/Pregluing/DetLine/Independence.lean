@@ -12,6 +12,8 @@ import TauCeti.Analysis.Sobolev.Conformal.BandChart.Gluing.Index
 import TauCeti.Analysis.Sobolev.Strip.Glued.Basic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Kernel
 import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.DetLine
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Index
 
 /-!
 # Independence of the glued orientation along the pre-glued pair of pants

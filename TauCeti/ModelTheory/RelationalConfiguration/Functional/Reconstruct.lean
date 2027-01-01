@@ -7,6 +7,10 @@ module
 
 public import TauCeti.ModelTheory.RelationalConfiguration.Functional.Coding
 public import TauCeti.ModelTheory.Infinitary.GraphTranslation.Reconstruct
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Graph codes, the graph axioms and the reconstruction

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Classifying
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Classifying
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
 import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.FirstChernClass
 import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.TransitionSign
+public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Integral classes of degree two are pulled back from complex projective space

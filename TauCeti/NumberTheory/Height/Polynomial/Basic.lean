@@ -5,7 +5,7 @@ Authors: Tau Ceti
 -/
 module
 
-public import TauCeti.NumberTheory.Height.Finsupp
+import TauCeti.NumberTheory.Height.Finsupp
 public import Mathlib.NumberTheory.Height.MvPolynomial
 public import Mathlib.Algebra.Polynomial.Degree.Support
 

@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.DirichletCharacter.Quadratic.LegendreTwist
 import TauCeti.NumberTheory.DirichletCharacter.Quadratic.LocalFactor
 import TauCeti.NumberTheory.DirichletCharacter.CoprimeLevel
 import TauCeti.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 
 /-!
 # Quadratic characters with two auxiliary prime factors

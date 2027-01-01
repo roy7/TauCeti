@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Residue.SimplePole
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Slope
+public import TauCeti.Analysis.Contour.Residue.Basic
 
 /-!
 # The residue of a quotient at a simple zero of the denominator

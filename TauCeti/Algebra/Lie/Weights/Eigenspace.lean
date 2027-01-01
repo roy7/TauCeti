@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Weights.Dimension
+import TauCeti.Algebra.Lie.Weights.Dimension
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.RootProfile.Basic
 -- Proof-only: a Killing Lie algebra is finite over the base ring.
 import TauCeti.Algebra.Lie.Killing.Basic
 import TauCeti.Algebra.Lie.Weights.Basic
 import TauCeti.LinearAlgebra.RootSystem.Isomorphism.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.Algebra.Lie.Weights.Diagonalizable
+public import Mathlib.Algebra.Lie.Weights.RootSystem
+import TauCeti.Algebra.Lie.Submodule.Finrank
+import TauCeti.Algebra.Lie.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Eigenspace dimensions from Cartan weights

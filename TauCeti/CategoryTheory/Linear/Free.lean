@@ -7,8 +7,9 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 public import Mathlib.RingTheory.LocalRing.RingHom.Basic
-public import TauCeti.CategoryTheory.Functor.OfSequence
-public import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Functor.OfSequence
+import TauCeti.CategoryTheory.Linear.Endomorphism
+public import Mathlib.CategoryTheory.Functor.OfSequence
 
 /-!
 # Morphisms of the `R`-linearization of a thin category

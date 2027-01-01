@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Equation
-public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Equation
+import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
 public import Mathlib.NumberTheory.NumberField.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.GoodReduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.Legendre.Normalization
 import TauCeti.NumberTheory.UnitEquation.TwoVariables
 import TauCeti.Algebra.Module.Torsion.Int
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+public import TauCeti.RingTheory.Localization.AtPrime.FractionRing
+public import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 
 /-!
 # Finitely many `j`-invariants with full rational two-torsion

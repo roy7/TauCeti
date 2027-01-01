@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Basic
 import TauCeti.Geometry.Symplectic.JHolomorphic.RiemannSurface
 import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.UnitDisc
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Distinct embedded pseudoholomorphic images meet in finitely many points

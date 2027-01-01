@@ -11,6 +11,7 @@ import TauCeti.Algebra.AlgebraicGroup.Torus.SmoothConnected
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Separation
 import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.InnerAut
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Order
 
 /-!
 # Maximality of the projective diagonal torus

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.LocallyFlat.Annulus.Basic
-public import TauCeti.Geometry.Manifold.LocallyFlat.Annulus.Line
+import TauCeti.Geometry.Manifold.LocallyFlat.Annulus.Line
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.Complex.Conformal.Jordan.Annulus
 import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.MetricSpace.ProperSpace
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The low-dimensional annulus theorem

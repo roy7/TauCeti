@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
+import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.FiniteCWType
 public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
 public import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Incidence
 public import TauCeti.Topology.VectorBundle.Orientation.Complex.FirstChernClass
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Index
 import TauCeti.Geometry.Symplectic.JHolomorphic.Normal.Vanishing
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.EulerClass
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle.Adjunction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Regularity of embedded pseudoholomorphic spheres through points

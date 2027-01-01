@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.PositiveDefinite.Toeplitz
 import TauCeti.LinearAlgebra.Eigenspace.Matrix
 import Mathlib.Analysis.Matrix.Order
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
 
 /-!
 # Finite tests for positive-definite sequences

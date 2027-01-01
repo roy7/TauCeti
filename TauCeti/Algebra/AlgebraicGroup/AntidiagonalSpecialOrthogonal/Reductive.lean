@@ -9,6 +9,8 @@ public import TauCeti.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.Congr
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Reductive
 import TauCeti.Algebra.AlgebraicGroup.Reductive.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reductivity of `SO_l^J`

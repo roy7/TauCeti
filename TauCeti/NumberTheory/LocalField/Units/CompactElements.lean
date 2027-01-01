@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LocalField.Units.Decomposition
+import TauCeti.NumberTheory.LocalField.Units.Decomposition
 public import TauCeti.Topology.Algebra.Group.CompactElements
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Compact elements of the multiplicative group of a local field

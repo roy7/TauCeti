@@ -8,8 +8,8 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
-public import TauCeti.Algebra.TensorProduct.BaseChange
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Topology.Algebra.PointTopology.Group
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.Finiteness.Descent
 import TauCeti.Algebra.AlgebraicGroup.IntegralModel.GenericFiber
@@ -17,6 +17,8 @@ import TauCeti.Algebra.Bialgebra.GaloisDescent
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.Complex
 import TauCeti.RingTheory.FiniteType.PointSeparation
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import TauCeti.Algebra.Algebra.Hom
 
 /-!
 # Real forms of complex affine group schemes and their conjugations

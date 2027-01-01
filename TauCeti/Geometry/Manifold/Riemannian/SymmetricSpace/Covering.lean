@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Covering
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Symmetries and local Riemannian isometries

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.FlatPullback
+import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.FlatPullback
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.PreimmersionBaseChange
 import TauCeti.AlgebraicGeometry.IdealSheaf.OfIdealTop
 import TauCeti.AlgebraicGeometry.Morphisms.ClosedImmersion.Basic
+public import TauCeti.AlgebraicGeometry.Chow.PrincipalIntersection.Basic
+public import TauCeti.AlgebraicGeometry.Morphisms.PureRelativeDimension
 
 /-!
 # Restricting cycles to a principal divisor

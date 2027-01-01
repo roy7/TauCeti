@@ -10,9 +10,9 @@ public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 public import Mathlib.Topology.UniformSpace.CompleteSeparated
 public import Mathlib.Topology.Algebra.Nonarchimedean.Completion
 public import Mathlib.Topology.Algebra.Ring.Ideal
-public import TauCeti.RingTheory.IntegralClosure.PowRelation
+import TauCeti.RingTheory.IntegralClosure.PowRelation
 public import TauCeti.Topology.Algebra.IsUniformGroup.Subring
-public import TauCeti.Topology.Algebra.Ring.Subring
+import TauCeti.Topology.Algebra.Ring.Subring
 import TauCeti.Topology.Algebra.UniformRing
 
 /-!

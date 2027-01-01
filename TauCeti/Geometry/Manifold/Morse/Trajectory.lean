@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
+import TauCeti.Geometry.Manifold.Morse.ExponentialConvergence
 import TauCeti.Analysis.SpecialFunctions.Exp.Shift
 import TauCeti.Geometry.Manifold.Riemannian.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Topology.Order.Compact
+import TauCeti.Geometry.Manifold.Morse.GradientFlow
+public import TauCeti.Geometry.Manifold.Morse.CriticalPoints
+public import TauCeti.Geometry.Manifold.Riemannian.Gradient.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Convergence of prescribed forward gradient trajectories

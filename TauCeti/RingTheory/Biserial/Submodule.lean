@@ -6,7 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Biserial.Basic
-public import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.Jacobson.Semiprimary
+import TauCeti.RingTheory.Uniserial.Basic
+public import TauCeti.RingTheory.Jacobson.Semilocal
+import TauCeti.Algebra.Module.Submodule.Map
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Biserial radicals in an ambient module

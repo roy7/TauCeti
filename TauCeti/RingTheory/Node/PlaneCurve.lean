@@ -6,14 +6,20 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Extension.Presentation.Basic
-public import TauCeti.RingTheory.LocalRing.Coordinates
-public import TauCeti.RingTheory.Node.Cotangent.Basic
-public import TauCeti.RingTheory.Node.Hessian
+import TauCeti.RingTheory.LocalRing.Coordinates
+import TauCeti.RingTheory.Node.Cotangent.Basic
+import TauCeti.RingTheory.Node.Hessian
 import TauCeti.RingTheory.Extension.Presentation.Basic
 import TauCeti.RingTheory.Smooth.Jacobian
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Kaehler.Polynomial
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
+public import TauCeti.RingTheory.LocalRing.Hessian
+import TauCeti.RingTheory.FittingIdeal.BaseChange
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.Smooth.Basic
+import TauCeti.RingTheory.LocalRing.Basic
+public import Mathlib.Tactic.Continuity
 
 /-!
 # The local ring at a node is a plane curve singularity

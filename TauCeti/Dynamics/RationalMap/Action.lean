@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Projectivization.Action
-public import TauCeti.Algebra.Group.End
+import TauCeti.Algebra.Group.End
 public import TauCeti.Dynamics.RationalMap.Basic
 
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 import TauCeti.LinearAlgebra.Projectivization.Basic
 import TauCeti.LinearAlgebra.Projectivization.Forms
+import TauCeti.Algebra.Polynomial.Homogenize.Basic
 
 /-!
 # The action of a rational map on the points of the projective line

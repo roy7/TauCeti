@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.Cutoff
-public import TauCeti.Analysis.PDE.Regularity.SmallMeanOscillation
-public import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Divergence
+import TauCeti.Analysis.PDE.EnergyForm.Cutoff
+import TauCeti.Analysis.PDE.Regularity.SmallMeanOscillation
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Divergence
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.PDE.Caccioppoli.Divergence
 import TauCeti.Analysis.PDE.EnergyForm.Measurability
@@ -17,6 +17,11 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.Absorption
 import TauCeti.MeasureTheory.Function.LpSeminorm.Ball.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Integral.Average
+import TauCeti.Analysis.Sobolev.Poincare.Wirtinger.Sobolev
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
 
 /-!
 # Interior and whole-space `W^{1,p}` estimates for coefficients of vanishing mean oscillation

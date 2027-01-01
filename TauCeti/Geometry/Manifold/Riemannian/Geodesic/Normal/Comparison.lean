@@ -5,9 +5,13 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Comparison
+import TauCeti.Geometry.Manifold.Riemannian.IndexForm.Comparison
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Parallel
+public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
+public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Cotangent
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Upper Jacobi comparison on a normal radial segment

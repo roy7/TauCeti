@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Mask
-public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Lp
+import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Lp
 import TauCeti.MeasureTheory.Function.LpSeminorm.Comp
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Finite representability and mask constants

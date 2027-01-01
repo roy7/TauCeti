@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Formula
+import TauCeti.Algebra.Module.AuslanderReiten.Defect.Formula
 public import TauCeti.Examples.RepresentationTheory.ArtinAlgebra.UpperTriangular.Nakayama
 public import TauCeti.RingTheory.Idempotents.Hom
 import TauCeti.Algebra.Module.Injective.DivisionRing
+public import TauCeti.Algebra.Module.AuslanderReiten.Defect.Basic
+public import TauCeti.Algebra.Module.AuslanderReiten.Transpose
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Auslander's defect formula for the upper triangular algebra

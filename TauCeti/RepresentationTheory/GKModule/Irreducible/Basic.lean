@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GKModule.Basic
+import Mathlib.RingTheory.SimpleModule.Rank
+import TauCeti.RepresentationTheory.Subrepresentation
 
 /-!
 # Irreducible `(𝔤, K)`-modules

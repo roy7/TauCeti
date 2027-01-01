@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.MulBy
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.VariableChange.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.TateNormalForm
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
+import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 
 /-!
 # Tate normal form of a pointed projective Weierstrass model

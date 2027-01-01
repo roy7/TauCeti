@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.Current.NormalOrder.Degree
+import TauCeti.Algebra.Lie.Current.NormalOrder.Degree
 public import TauCeti.Algebra.Lie.Current.Sugawara.Basic
 
 import TauCeti.Algebra.Lie.Derivation.Continuous
+public import TauCeti.Algebra.Lie.Current.CompletedDerivation
 
 /-!
 # Sugawara implementation of completed vector fields and the degree derivation

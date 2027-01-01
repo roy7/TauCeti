@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Form
-public import TauCeti.RingTheory.Hilbert90.Profinite
+import TauCeti.RingTheory.Hilbert90.Profinite
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import TauCeti.RingTheory.AdjoinRoot.Automorphism
 import TauCeti.RingTheory.AdjoinRoot.Basic
 import TauCeti.RingTheory.AdjoinRoot.Charpoly
 import TauCeti.Algebra.Polynomial.Star
+public import TauCeti.RingTheory.Hilbert90.TameLevel
+public import TauCeti.RingTheory.ProfiniteRing
 
 /-!
 # Hilbert's Theorem 90 for unitary groups over profinite rings

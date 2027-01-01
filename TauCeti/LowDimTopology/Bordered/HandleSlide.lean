@@ -9,6 +9,7 @@ public import TauCeti.LowDimTopology.Bordered.FingerMove
 import TauCeti.GroupTheory.Perm.InsertCopies
 import TauCeti.GroupTheory.Perm.PermCongr
 import TauCeti.GroupTheory.Perm.SumCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Handle slides of a bordered Heegaard diagram

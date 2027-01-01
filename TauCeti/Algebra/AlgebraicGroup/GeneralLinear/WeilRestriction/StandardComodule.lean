@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.WeilRestriction.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Representation.WeilRestriction
 import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Hom
 public import TauCeti.LinearAlgebra.TensorProduct.Pi.RightComm
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The action of `Res_{B/R} GLₙ` on `Bⁿ`

@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Gluing
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.MovingEnds.Sobolev
 
 /-!
 # Zeroth-order terms on a sphere with moving input ends

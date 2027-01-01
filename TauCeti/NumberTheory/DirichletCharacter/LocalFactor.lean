@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Data.ZMod.ExactDivisor
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
-public import TauCeti.NumberTheory.DirichletCharacter.Quadratic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.DirichletCharacter.Quadratic
 import TauCeti.NumberTheory.DirichletCharacter.Basic
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.Data.ZMod.ChineseRemainder
 
 /-!
 # The local factors of a Dirichlet character

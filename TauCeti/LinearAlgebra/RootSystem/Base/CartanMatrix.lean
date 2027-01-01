@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.RootSystem.CartanMatrix
 
 import TauCeti.LinearAlgebra.RootSystem.Base.CorootBasis
+import TauCeti.LinearAlgebra.RootSystem.Base.Basic
 
 /-!
 # The Cartan matrix of a crystallographic root pairing

@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Category.Grp.Zero
 public import Mathlib.Algebra.Homology.ShortComplex.Ab
 public import Mathlib.CategoryTheory.Abelian.SerreClass.Basic
-public import TauCeti.Algebra.Module.ZMod.TensorProduct
+import TauCeti.Algebra.Module.ZMod.TensorProduct
+public import Mathlib.LinearAlgebra.TensorProduct.Defs
 
 /-!
 # Divisible groups and Serre classes

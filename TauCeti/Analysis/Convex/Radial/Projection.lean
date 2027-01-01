@@ -7,8 +7,12 @@ module
 
 public import Mathlib.Analysis.Convex.Function
 public import Mathlib.Topology.EMetricSpace.Lipschitz
-public import TauCeti.Analysis.Convex.Gauge.Translate
+import TauCeti.Analysis.Convex.Gauge.Translate
 import Mathlib.Analysis.Normed.Module.Ray
+import TauCeti.Topology.Algebra.Group.Neighborhood
+public import Mathlib.Analysis.Convex.Gauge
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic
 
 /-!
 # Radial projection onto the frontier of a convex body

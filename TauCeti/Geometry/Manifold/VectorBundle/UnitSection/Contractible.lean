@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homotopy.Contractible
-public import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.UnitSection
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback.Riemannian
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Nonvanishing
 import TauCeti.Topology.VectorBundle.Contractible
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
 
 /-!
 # Unit sections along a map near a contractible compact set

@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.NotAdic
 import Mathlib.Order.Interval.Set.Infinite
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Expand
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Completion.Topology
 
 /-!
 # Cyclotomic completions that are not adic

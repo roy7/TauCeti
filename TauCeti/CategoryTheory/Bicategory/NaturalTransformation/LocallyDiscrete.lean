@@ -7,13 +7,13 @@ module
 
 public import TauCeti.CategoryTheory.Bicategory.Adjunction.Basic
 public import Mathlib.CategoryTheory.Bicategory.FunctorBicategory.Pseudo
-public import TauCeti.CategoryTheory.Bicategory.Basic
+import TauCeti.CategoryTheory.Bicategory.Basic
 public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 public import TauCeti.CategoryTheory.Bicategory.Strict.Pseudofunctor
 public import TauCeti.CategoryTheory.Products.Basic
 
-import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Adjunction
+public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Adjunction
 import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Cat
 
 /-!

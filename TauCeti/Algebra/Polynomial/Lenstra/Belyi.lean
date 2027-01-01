@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Polynomial.Belyi
+import TauCeti.Algebra.Polynomial.Belyi
 public import TauCeti.Algebra.Polynomial.Lenstra.Basic
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import TauCeti.Algebra.Polynomial.Decomposition.Basic
+public import TauCeti.Algebra.Polynomial.CriticalValues
 
 /-!
 # Lenstra's Belyi polynomials and faithfulness of the Galois action

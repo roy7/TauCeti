@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.Linearization
+import TauCeti.Geometry.Symplectic.Floer.Plane.ConleyZehnder.Linearization
 public import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Manifold.Energy
+public import TauCeti.Geometry.Symplectic.Floer.Plane.Sobolev
+public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
+public import TauCeti.Analysis.Sobolev.Conformal.W1p
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The index of a Floer plane

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Combinatorics.Hypergraph.Complex.Basic
 public import TauCeti.Combinatorics.Hypergraph.Polyad.TopRegular
-public import TauCeti.Data.Fintype.Card.Embedding
+import TauCeti.Data.Fintype.Card.Embedding
 public import Mathlib.Order.Partition.Equipartition
 import TauCeti.Algebra.Order.BigOperators.Sum.Union
 import TauCeti.Combinatorics.Hypergraph.Polyad.Rank

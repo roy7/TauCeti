@@ -6,9 +6,11 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Bounds
-public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Perturbation
+import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Perturbation
 import TauCeti.Algebra.QuadraticDiscriminant
 import TauCeti.Algebra.ArraySymmetry
+public import TauCeti.Geometry.RicciFlow.Harnack.Matrix.Reaction
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.TwoFormIdentity
 
 /-!
 # Perturbed matrix Harnack reaction in a tangent frame

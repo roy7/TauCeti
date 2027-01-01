@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
+import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Basic
 public import TauCeti.AlgebraicGeometry.LineBundle.Pairing.Kernel
-public import TauCeti.LinearAlgebra.QuadraticForm.OfParallelogram
+import TauCeti.LinearAlgebra.QuadraticForm.OfParallelogram
 
 /-!
 # Line bundle classes with the parallelogram law

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Homology.Augment
 public import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 public import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
-public import TauCeti.Algebra.Homology.Single.Kernel
+import TauCeti.Algebra.Homology.Single.Kernel
 
 /-!
 # Injective resolutions: exact functors, comparison maps and short exact extensions

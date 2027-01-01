@@ -4,6 +4,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: The Tau Ceti contributors
 -/
 module
+public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.CutoffFrame
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 public import
   TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum.ExternalProductCore

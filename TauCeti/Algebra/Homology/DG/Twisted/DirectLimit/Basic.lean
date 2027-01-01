@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.ActionSequence
-public import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
+import TauCeti.Algebra.Homology.DG.Twisted.ActionSequence
+import TauCeti.Algebra.Homology.DG.Twisted.Equivalence
 public import TauCeti.Algebra.Homology.DG.Twisted.Map
 public import TauCeti.Algebra.Homology.HomologicalComplex.HomologyFunctorOfHomotopy
-public import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+public import TauCeti.Algebra.Homology.DG.Twisted.Restrict
+public import Mathlib.Algebra.Homology.HomologySequence
 
 /-!
 # Direct limits of twisted complexes along continuation maps

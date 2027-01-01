@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
-public import TauCeti.AlgebraicGeometry.Normalization.Normal
+import TauCeti.AlgebraicGeometry.Morphisms.Modification.Centre
+import TauCeti.AlgebraicGeometry.Normalization.Normal
 import TauCeti.AlgebraicGeometry.Morphisms.Modification.Composition
+public import TauCeti.AlgebraicGeometry.Morphisms.IsoLocus
+public import TauCeti.AlgebraicGeometry.Morphisms.Modification.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Normal
 
 /-!
 # Uniqueness of normal modifications

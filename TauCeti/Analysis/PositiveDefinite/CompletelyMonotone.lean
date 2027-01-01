@@ -19,6 +19,7 @@ import TauCeti.Analysis.PositiveDefinite.RealValued
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
 import TauCeti.MeasureTheory.Integral.PosSemidef
 import TauCeti.NumericalAnalysis.KernelInterpolation.ConditionallyPositiveDefinite
+import TauCeti.Analysis.CompletelyMonotone.FiniteDifference.Laplace
 
 /-!
 # Schoenberg's theorem on completely monotone functions of the squared norm

@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Basic
-public import TauCeti.Analysis.Normed.Module.TypeCotype.Mask.FiniteRepresentability
-public import TauCeti.Probability.RandomSums.CoefficientLaw
+import TauCeti.Analysis.Normed.Module.TypeCotype.Mask.FiniteRepresentability
+import TauCeti.Probability.RandomSums.CoefficientLaw
 import TauCeti.Analysis.Normed.Module.TypeCotype.OperatorMatrix
 import TauCeti.Analysis.Normed.Module.TypeCotype.Universality
+public import TauCeti.Analysis.Normed.Module.TypeCotype.Mask
+public import TauCeti.Analysis.Normed.Module.FinitelyRepresentable.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Bounded triangular truncation forces finite cotype

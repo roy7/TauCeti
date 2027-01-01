@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.ExternalTensor
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.RoughLaplacian.DifferentialOperator
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Regularity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+public import TauCeti.Geometry.Manifold.Riemannian.Prod.Basic
+public import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The rough Laplacian of an external tensor product

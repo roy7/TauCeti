@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
+import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Basic
 public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.Curry
-public import TauCeti.Analysis.Normed.Group.NullFamily
+import TauCeti.Analysis.Normed.Group.NullFamily
 public import Mathlib.Topology.Algebra.InfiniteSum.Module
 public import Mathlib.Analysis.Normed.Group.Indicator
 public import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
@@ -15,7 +15,7 @@ public import TauCeti.Algebra.Module.LinearMap.FiniteRank
 public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 public import Mathlib.LinearAlgebra.StdBasis
 public import Mathlib.Topology.Algebra.Module.Spaces.WeakDual
-public import TauCeti.Topology.ContinuousMap.Bounded.FiniteSupport
+import TauCeti.Topology.ContinuousMap.Bounded.FiniteSupport
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.ExtendByZero
 
 /-!

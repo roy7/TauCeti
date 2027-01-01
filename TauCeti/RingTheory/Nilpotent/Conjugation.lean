@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.GeneralLinearGroup.InvariantRestrict
 public import TauCeti.RingTheory.Nilpotent.BaseChangeAction
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Conjugating an integral nilpotent exponential by an intertwining automorphism

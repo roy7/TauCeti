@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Basic
 
 /-!
 # The Pin group inside the Lipschitz group

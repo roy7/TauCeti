@@ -5,11 +5,15 @@ Authors: Simon Halvdansson
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
 public import Mathlib.Analysis.Normed.Group.Uniform
 public import Mathlib.Analysis.Normed.Lp.ProdLp
 import TauCeti.Analysis.Normed.Operator.LinearPMap.CommonDomain
 import TauCeti.Topology.MetricSpace.Pseudo.Basic
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Norm comparison on a graph core

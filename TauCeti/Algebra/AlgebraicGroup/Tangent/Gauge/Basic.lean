@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
-public import TauCeti.RingTheory.Derivation.Convolution
+import TauCeti.Algebra.AlgebraicGroup.Tangent.CounitPoints
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Equivariance
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Naturality
+import TauCeti.RingTheory.Derivation.Convolution
 import TauCeti.Algebra.Coalgebra.Convolution.Ideal
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Logarithmic derivatives of points and the gauge action

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Functor
+import Mathlib.Tactic.Finiteness.Attr
 
 /-!
 # Pulling back double categories along boundary functors

@@ -19,6 +19,10 @@ import TauCeti.Probability.Distributions.Gaussian.MeanVariance
 import TauCeti.Probability.Distributions.Gaussian.Transforms
 import TauCeti.Probability.Malliavin.Wick.Exponential
 import TauCeti.Probability.Process.FiniteGrid
+import TauCeti.Order.Interval.Set.Subdivision
+import TauCeti.Analysis.InnerProductSpace.Projection.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Cameron–Martin density along finite grids

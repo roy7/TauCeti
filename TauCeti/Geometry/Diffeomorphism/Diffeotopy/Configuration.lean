@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homogeneity
+import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Homogeneity
 import TauCeti.Geometry.Manifold.Connected
 import Mathlib.Data.Fintype.Basic
+public import TauCeti.Geometry.Diffeomorphism.Diffeotopy.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Moving finite ordered point configurations

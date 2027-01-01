@@ -6,9 +6,10 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Representability.LabeledGraph
-public import TauCeti.Combinatorics.SimpleGraph.Sum
+import TauCeti.Combinatorics.SimpleGraph.Sum
 public import Mathlib.Algebra.Order.Star.Real
 public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.Combinatorics.SimpleGraph.Sum
 
 /-!
 # Graph parameters, connection matrices and reflection positivity

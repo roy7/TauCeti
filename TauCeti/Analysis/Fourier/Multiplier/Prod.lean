@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.Multiplier.LinearChangeOfVariables
-public import TauCeti.Analysis.Fourier.Prod
+import TauCeti.Analysis.Fourier.Multiplier.LinearChangeOfVariables
+import TauCeti.Analysis.Fourier.Prod
 import TauCeti.MeasureTheory.Function.Lp.Iterated
 import TauCeti.MeasureTheory.Function.Lp.WithLpVolume
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
 import Mathlib.Analysis.Normed.Module.Span
 import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import TauCeti.Analysis.Fourier.Multiplier.Norm
+import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace.Prod
+import TauCeti.Analysis.Fourier.Continuous
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 
 /-!
 # Fourier multipliers independent of an extra variable

@@ -11,6 +11,8 @@ import Mathlib.LinearAlgebra.Center
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.LinearAlgebra.Basis.Diagonal
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Basis
+import TauCeti.Algebra.Module.Equiv.Basic
+public import Mathlib.LinearAlgebra.Transvection.Basic
 
 /-!
 # The centre of the group of linear automorphisms

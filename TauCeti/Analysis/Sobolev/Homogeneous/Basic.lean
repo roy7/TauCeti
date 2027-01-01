@@ -7,12 +7,12 @@ module
 
 public import Mathlib.Analysis.Distribution.Sobolev
 public import TauCeti.Analysis.Fourier.Laplacian.Symbol
-public import TauCeti.Analysis.Fourier.LpSpace
-public import TauCeti.MeasureTheory.Function.Lp.Translation
+import TauCeti.Analysis.Fourier.LpSpace
+import TauCeti.MeasureTheory.Function.Lp.Translation
 public import TauCeti.Analysis.InnerProductSpace.Complexification
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Basic
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
-public import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
+import TauCeti.MeasureTheory.Function.Lp.LinearIsometry
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.Fourier.FourierCharDeriv
@@ -23,6 +23,8 @@ import TauCeti.Analysis.Sobolev.WeakDeriv.TemperedDistribution
 import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.Lp.LIntegralRpow
 import TauCeti.MeasureTheory.Function.LpSeminorm.HilbertSchmidt
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Homogeneous Sobolev seminorms of `L²` functions

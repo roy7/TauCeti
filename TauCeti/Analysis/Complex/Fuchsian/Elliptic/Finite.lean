@@ -10,6 +10,8 @@ public import TauCeti.GroupTheory.GroupAction.Stabilizer.Basic
 public import TauCeti.Topology.Algebra.GroupAction.FreeLocus
 import TauCeti.Analysis.Complex.Fuchsian.ProperAction
 import TauCeti.Analysis.Complex.UpperHalfPlane.Stabilizer
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+import TauCeti.Topology.Algebra.ConstMulAction
 
 /-!
 # Finiteness of elliptic orbits

@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Generators
-public import TauCeti.GroupTheory.Perm.ComputedCycleType
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Generators
+import TauCeti.GroupTheory.Perm.ComputedCycleType
+import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Classification
+public import TauCeti.GroupTheory.Perm.TransitiveGroupLabel.Basic
+import TauCeti.GroupTheory.Perm.PermCongr
+public import TauCeti.GroupTheory.Perm.Partition
 
 /-!
 # Full cycle types of labelled permutation groups

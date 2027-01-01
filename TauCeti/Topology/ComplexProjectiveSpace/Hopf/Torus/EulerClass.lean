@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.ComplexProjectiveSpace.Hopf.Torus.Character
-public import TauCeti.Topology.VectorBundle.Associated.EulerClass
+import TauCeti.Topology.VectorBundle.Associated.EulerClass
 import TauCeti.Analysis.Complex.Circle.BigOperators
 import TauCeti.RepresentationTheory.Compact.Commutative
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.VectorBundle.Associated.EulerClass.Weight
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.DegreeTwo
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Equivariant Euler classes of torus representations on the finite models

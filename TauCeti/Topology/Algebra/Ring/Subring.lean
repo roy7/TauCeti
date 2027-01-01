@@ -11,12 +11,13 @@ public import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 public import Mathlib.RingTheory.Noetherian.Defs
 public import Mathlib.Topology.Algebra.OpenSubgroup
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.Algebra.Module.Submodule.Pointwise
-public import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+import TauCeti.Algebra.Module.Submodule.Pointwise
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 import Mathlib.RingTheory.Localization.Submodule
 import TauCeti.RingTheory.Ideal.Span.Basic
 import TauCeti.Topology.Algebra.Group.LocallyConstant
+public import Mathlib.Topology.Algebra.TopologicallyNilpotent
 
 /-!
 # Subrings of a topological ring

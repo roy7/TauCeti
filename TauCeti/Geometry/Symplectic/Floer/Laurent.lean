@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.NovikovRing
-public import TauCeti.RingTheory.NovikovSeries.Equiv
-public import TauCeti.RingTheory.NovikovSeries.LaurentSeries
+import TauCeti.RingTheory.NovikovSeries.Equiv
+import TauCeti.RingTheory.NovikovSeries.LaurentSeries
 public import Mathlib.Algebra.MonoidAlgebra.MapDomain
+public import TauCeti.RingTheory.NovikovSeries.Topology
+public import TauCeti.RingTheory.LaurentSeries.LaurentPolynomial
 
 /-!
 # Laurent coordinates for monotone Floer coefficients

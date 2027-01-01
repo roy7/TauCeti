@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.MarkedModel.Basic
 public import TauCeti.AlgebraicGeometry.Curves.StableReduction.Fibers
+public import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Marked models over a discrete valuation ring

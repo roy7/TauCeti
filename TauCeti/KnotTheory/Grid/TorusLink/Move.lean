@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Move.Unknot
-public import TauCeti.KnotTheory.Grid.TorusLink.Basic
+import TauCeti.KnotTheory.Grid.TorusLink.Basic
 
 /-!
 # The diagonal reflection of torus link grid links

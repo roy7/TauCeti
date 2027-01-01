@@ -9,7 +9,7 @@ public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 public import TauCeti.Dynamics.Flow.ConnectingOrbit
 public import TauCeti.Dynamics.Flow.Translation
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Compactness
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
 

@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.Int.CongrAllPrimes
-public import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
+import TauCeti.Data.Int.CongrAllPrimes
+import TauCeti.LinearAlgebra.Matrix.Charpoly.FinTwo
 import Mathlib.Tactic.LinearCombination
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Order.Filter.Cofinite
 
 /-!
 # A quadratic form forced by per-prime matrix congruences

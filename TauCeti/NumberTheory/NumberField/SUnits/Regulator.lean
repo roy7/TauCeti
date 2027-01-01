@@ -7,9 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.ZLattice.Covolume
 public import Mathlib.NumberTheory.NumberField.Units.Regulator
-public import TauCeti.LinearAlgebra.Matrix.Determinant.ZeroRowSum
-public import TauCeti.Logic.Equiv.Sum
+import TauCeti.LinearAlgebra.Matrix.Determinant.ZeroRowSum
+import TauCeti.Logic.Equiv.Sum
 public import TauCeti.NumberTheory.NumberField.SUnits.Lattice
+import Mathlib.NumberTheory.Height.NumberField
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
 
 /-!
 # The S-regulator

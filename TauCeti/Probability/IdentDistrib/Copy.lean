@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.IdentDistrib.Conditional
-public import TauCeti.Probability.Kernel.Randomization
+import TauCeti.Probability.Kernel.Randomization
 import TauCeti.Probability.IdentDistrib.Embedding
 import TauCeti.Probability.Kernel.Composition.KernelLemmas
+public import Mathlib.Probability.Kernel.CondDistrib
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
 
 /-!
 # Common conditional copies

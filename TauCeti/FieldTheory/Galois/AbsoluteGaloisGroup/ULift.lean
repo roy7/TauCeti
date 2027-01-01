@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Field.ULift
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Congr
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
 
 /-!
 # Finite Galois levels under universe lifting

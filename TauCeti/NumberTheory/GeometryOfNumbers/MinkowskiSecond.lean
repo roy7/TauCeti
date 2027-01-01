@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.IntegerSlabs
 import TauCeti.MeasureTheory.Measure.Lebesgue.Weighted.Crosspolytope
+import TauCeti.Topology.Algebra.Module.Submodule
 
 /-!
 # Minkowski's second theorem

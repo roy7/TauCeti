@@ -7,7 +7,8 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.BaseChange
 public import TauCeti.Algebra.Coalgebra.Comodule.Cofree.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Base change of cofree comodules

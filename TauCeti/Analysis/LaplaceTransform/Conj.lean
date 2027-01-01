@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Laurent.Conj
+import TauCeti.Analysis.Complex.Laurent.Conj
 public import TauCeti.Analysis.LaplaceTransform.Basic
 import Mathlib.Analysis.Complex.Convex
 import TauCeti.Analysis.Meromorphic.Identity
+public import TauCeti.Analysis.Meromorphic.LaurentSeries
+public import Mathlib.Analysis.Meromorphic.NormalForm
+public import Mathlib.Analysis.Meromorphic.TrailingCoefficient
 
 /-!
 # Conjugation of Laplace transforms and their meromorphic continuations

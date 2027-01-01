@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.Descent
+import TauCeti.Combinatorics.Enumerative.Descent
 public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Fundamental
 public import TauCeti.RingTheory.Polynomial.GaussianBinomial.Basic
 import TauCeti.Combinatorics.Enumerative.PPartition.Cone
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.PrincipalSpecialization
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The principal specialization of the fundamental quasisymmetric polynomials

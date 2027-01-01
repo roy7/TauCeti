@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-public import TauCeti.Algebra.Module.Lattice.ValuationRing
+import TauCeti.Algebra.Module.Lattice.ValuationRing
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Orthogonal projections of full lattices over a valuation ring

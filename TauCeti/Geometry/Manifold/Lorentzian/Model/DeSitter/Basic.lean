@@ -6,15 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Lorentzian.Model.Minkowski
-public import TauCeti.Geometry.Manifold.Lorentzian.WarpedProd
+import TauCeti.Geometry.Manifold.Lorentzian.WarpedProd
 public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.LocalIsometry
+import TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.LocalIsometry
 public import Mathlib.Geometry.Manifold.SmoothEmbedding
 import Mathlib.Analysis.SpecialFunctions.Arsinh
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import TauCeti.Geometry.Manifold.Immersion.Differential
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Radius.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # De Sitter space

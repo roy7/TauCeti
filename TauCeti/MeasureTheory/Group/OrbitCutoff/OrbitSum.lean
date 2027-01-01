@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
+import TauCeti.MeasureTheory.Group.OrbitCutoff.Discrete
 import TauCeti.GroupTheory.GroupAction.Orbit.Stabilizer.Sum
+public import TauCeti.MeasureTheory.Group.OrbitCutoff.Basic
+import TauCeti.MeasureTheory.Measure.Count.Topology
+import TauCeti.MeasureTheory.Integral.Bochner.SumMeasure
 
 /-!
 # Unfolding sums over orbits

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Acyclic
-public import TauCeti.Combinatorics.SimpleGraph.Paths
+import TauCeti.Combinatorics.SimpleGraph.Paths
 
 /-!
 # Greedy edge colouring for minimum spanning forests

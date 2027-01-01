@@ -5,15 +5,20 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
+import TauCeti.FieldTheory.FunctionField.Place.Extension.ResidueField
 public import TauCeti.FieldTheory.FunctionField.TameKernel.ConstantSymbols
-public import TauCeti.RingTheory.MilnorK.Galois
+import TauCeti.RingTheory.MilnorK.Galois
 import TauCeti.Algebra.Group.AddSubgroup.ToIntSubmodule
 import TauCeti.Algebra.Module.Submodule.Lattice
 import TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
 import TauCeti.FieldTheory.MilnorK.RestrictionKernel
 import TauCeti.LinearAlgebra.Quotient.Basic
 import TauCeti.RepresentationTheory.Intertwining.Transport
+public import TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+public import Mathlib.RepresentationTheory.Invariants
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tame kernel along an extension of function fields

@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Place.Completion.CoefficientField
+import TauCeti.FieldTheory.FunctionField.Place.Completion.CoefficientField
 public import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
 public import Mathlib.RingTheory.LaurentSeries
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
 import TauCeti.RingTheory.Valuation.Discrete.Frobenius
+public import TauCeti.FieldTheory.FunctionField.Place.Completion.Basic
 
 /-!
 # No coefficient field over the constants at an inseparable residue field

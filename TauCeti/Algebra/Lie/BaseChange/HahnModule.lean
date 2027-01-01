@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.Current.Basic
 public import TauCeti.Algebra.Lie.Loop.HahnModule
-public import TauCeti.RingTheory.HahnSeries.TensorProduct
+import TauCeti.RingTheory.HahnSeries.TensorProduct
 
 /-!
 # Scalar extension of a Lie algebra to Hahn series

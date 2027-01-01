@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
-public import TauCeti.CategoryTheory.ObjectProperty.Kernels
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Coherent.Presentation
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.Restriction.FiniteType
+import TauCeti.CategoryTheory.ObjectProperty.Kernels
 public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 public import Mathlib.AlgebraicGeometry.Noetherian
 public import Mathlib.CategoryTheory.Abelian.Subcategory
@@ -17,6 +17,13 @@ import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
 import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.Noetherian
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Images
+import TauCeti.AlgebraicGeometry.Modules.PseudoCoherent.FinitePresentation
+import TauCeti.AlgebraicGeometry.Modules.FiniteType
+import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Instances
+import TauCeti.AlgebraicGeometry.Modules.Biprod
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-!
 # Finite presentation and ambient closure properties

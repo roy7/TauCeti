@@ -5,10 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Flow.SpanningFamily
-public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Generic
+import TauCeti.Geometry.Manifold.Flow.SpanningFamily
+import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Generic
 import TauCeti.Geometry.Manifold.Flow.Complete
 import TauCeti.Geometry.Manifold.Measure.SubmersiveFamily
+public import TauCeti.Geometry.Manifold.Morse.Stable.Continuation.Manifold
+public import TauCeti.Geometry.Manifold.Flow.Ordered
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morse–Smale pairs from ordered flows near the identity

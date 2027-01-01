@@ -10,6 +10,10 @@ public import Mathlib.SetTheory.Cardinal.Finite
 public import Mathlib.SetTheory.Cardinal.Order
 public import TauCeti.CategoryTheory.Pro.Const.Limit
 public import TauCeti.CategoryTheory.Pro.FiniteSystem
+import TauCeti.CategoryTheory.CofilteredSystem
+import TauCeti.CategoryTheory.Pro.Hom
+import TauCeti.CategoryTheory.Limits.Retraction
+import TauCeti.Algebra.Category.Grp.Limits
 
 /-!
 # Checks for towers of finite sets with finite limit

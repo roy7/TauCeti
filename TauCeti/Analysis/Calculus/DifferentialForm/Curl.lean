@@ -9,6 +9,9 @@ public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.Calculus.DifferentialForm.Regularity
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # The curl of a one-form as a two-vector

@@ -14,6 +14,9 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.Measure
 import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.EpsteinZeta
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.RealAnalytic
+import TauCeti.NumberTheory.Modular
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Elementary Rankin–Selberg unfolding for cusp forms with nebentypus

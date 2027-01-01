@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Transfer
 import TauCeti.Analysis.Sobolev.Wkp.Gluing
 import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.Transfer
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev sections from interior regularity in the charts

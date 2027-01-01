@@ -5,19 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AbelianScheme.GlobalSections
+import TauCeti.AlgebraicGeometry.AbelianScheme.GlobalSections
 public import TauCeti.AlgebraicGeometry.AbelianScheme.ThetaFamily.Basic
-public import TauCeti.AlgebraicGeometry.AbelianScheme.UnramifiedTorsion
-public import TauCeti.AlgebraicGeometry.AffineScheme.Basic
-public import TauCeti.CategoryTheory.Monoidal.Grp.Translation.BaseChange
-public import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw
-public import TauCeti.AlgebraicGeometry.LineBundle.Power
-public import TauCeti.AlgebraicGeometry.LineBundle.SectionLift.BaseChange
-public import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
+import TauCeti.AlgebraicGeometry.AbelianScheme.UnramifiedTorsion
+import TauCeti.AlgebraicGeometry.AffineScheme.Basic
+import TauCeti.CategoryTheory.Monoidal.Grp.Translation.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.ParallelogramLaw
+import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.AlgebraicGeometry.LineBundle.SectionLift.BaseChange
+import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
+import TauCeti.NumberTheory.NumberField.Global.Adeles.AddChar
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.TorsionClass
-public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
+import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Denominator
+import Mathlib.RingTheory.Henselian
+import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
 
 /-!
 # Full level structures on objects of theta families

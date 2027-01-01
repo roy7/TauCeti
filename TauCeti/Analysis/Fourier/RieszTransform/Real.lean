@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.RieszTransform.Lp
-public import TauCeti.Analysis.Fourier.Multiplier.Complexification
-public import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+import TauCeti.Analysis.Fourier.RieszTransform.Lp
+import TauCeti.Analysis.Fourier.Multiplier.Complexification
+import TauCeti.Analysis.Fourier.Multiplier.OperatorNorm
+public import TauCeti.Analysis.Fourier.RieszTransform.Regularized
+import TauCeti.Probability.Distributions.Gaussian.Complexification.Conjugation
+public import TauCeti.Probability.Distributions.Gaussian.Complexification.Space
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Riesz transforms on real Banach-valued Lp

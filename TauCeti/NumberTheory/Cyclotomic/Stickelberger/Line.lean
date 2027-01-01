@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Polynomial.Cyclotomic.RootEvaluation
+import TauCeti.RingTheory.Polynomial.Cyclotomic.RootEvaluation
 public import TauCeti.RingTheory.Polynomial.Gauss.Valuation.Basic
 import TauCeti.Algebra.Polynomial.Degree.Operations
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.Tactic.Continuity
 
 /-!
 # Euler factor congruences on a cyclotomic line

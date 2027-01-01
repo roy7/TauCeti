@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Gibbs.Decomposition.Basic
+import TauCeti.Probability.Gibbs.Decomposition.Basic
+public import TauCeti.Probability.Gibbs.Specification
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Uniqueness of the extremal mixing law

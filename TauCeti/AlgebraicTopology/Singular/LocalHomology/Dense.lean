@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.IsFundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Section
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.Topology.LocallyConstant.Basic
 
 /-!
 # Top-dimensional classes are determined on a dense set

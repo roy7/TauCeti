@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Pullback
+import TauCeti.Geometry.Manifold.Orientation.Pullback
+public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.LinearAlgebra.Orientation.Basic
 
 /-!
 # Gluing orientations along local diffeomorphisms

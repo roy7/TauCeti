@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Negligible
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Negligible
 public import TauCeti.CategoryTheory.Linear.Mat
 public import TauCeti.CategoryTheory.Monoidal.Envelope.Ideal
 public import TauCeti.CategoryTheory.Preadditive.MorphismIdeal.Additive
@@ -14,6 +14,11 @@ public import TauCeti.QuantumGroups.QuantumInteger.QuantumOrder
 import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.ClebschGordan
 import TauCeti.CategoryTheory.Limits.Shapes.Biproduct.Basic
 import TauCeti.CategoryTheory.Linear.SplitSimpleFamily.Generation
+import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Ideal
+public import TauCeti.Algebra.TemperleyLieb.Category.JonesWenzl.Hom
+public import TauCeti.Algebra.TemperleyLieb.Category.Negligible
+public import Mathlib.CategoryTheory.Idempotents.Biproducts
+import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
 
 /-!
 # The semisimple quotient of the Temperley–Lieb category at a root of unity

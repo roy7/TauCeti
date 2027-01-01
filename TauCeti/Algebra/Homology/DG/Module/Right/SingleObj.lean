@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Homology.DG.Module.Right.Category
-public import TauCeti.CategoryTheory.DG.CochainComplex.Basic
-public import TauCeti.CategoryTheory.DG.NaturalTransformation
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+import TauCeti.CategoryTheory.DG.NaturalTransformation
 public import TauCeti.CategoryTheory.DG.Representable
 public import TauCeti.CategoryTheory.DG.SingleObj
-import TauCeti.Algebra.Ring.NegOnePow
+public import TauCeti.Algebra.Ring.NegOnePow
 
 /-!
 # Right DG modules over a DG algebra as DG modules over its one-object DG category

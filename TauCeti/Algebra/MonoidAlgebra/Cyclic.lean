@@ -11,7 +11,7 @@ public import Mathlib.GroupTheory.OrderOfElement
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
 public import Mathlib.RingTheory.FiniteType
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.RingTheory.Polynomial.Distinguished
+import TauCeti.RingTheory.Polynomial.Distinguished
 
 import Mathlib.Algebra.CharP.Lemmas
 import Mathlib.Algebra.Polynomial.RingDivision

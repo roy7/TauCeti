@@ -6,6 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Division.Triangle.Basic
+import TauCeti.Analysis.Green.Division.Green
+public import TauCeti.Analysis.Green.Basic
+import TauCeti.Analysis.Calculus.Deriv.Complex
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Green's theorem on the standard triangle

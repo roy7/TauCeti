@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Basic.Real.Basic
-public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Connected
+import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.Connected
 public import TauCeti.Algebra.AlgebraicGroup.SpecialOrthogonal.StandardComodule
-public import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
-public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Center
+import TauCeti.Algebra.Coalgebra.Comodule.Weight.Vector
+import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.Center
+public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.CoordinateRotation
 
 /-!
 # `SO₂` over `ℝ`: Lie–Kolchin needs an algebraically closed field

@@ -10,8 +10,8 @@ public import Mathlib.CategoryTheory.Limits.Preserves.Filtered
 public import Mathlib.CategoryTheory.MorphismProperty.Limits
 public import Mathlib.LinearAlgebra.TensorProduct.Lift
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.LinearAlgebra.Submodule.DirectedUnion
-public import TauCeti.LinearAlgebra.TensorProduct.Tower
+import TauCeti.LinearAlgebra.Submodule.DirectedUnion
+import TauCeti.LinearAlgebra.TensorProduct.Tower
 import Mathlib.CategoryTheory.Filtered.Connected
 import Mathlib.RingTheory.Finiteness.Basic
 import TauCeti.Algebra.Category.ModuleCat.AB

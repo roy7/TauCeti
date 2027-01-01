@@ -6,7 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Enriched.TensorProduct.Basic
-public import TauCeti.CategoryTheory.Monoidal.Braided.TensorMu
+import TauCeti.CategoryTheory.Monoidal.Braided.TensorMu
 public import Mathlib.CategoryTheory.Enriched.Opposite
 
 /-!

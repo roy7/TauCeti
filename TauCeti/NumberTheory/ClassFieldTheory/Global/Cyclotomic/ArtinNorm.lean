@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Range
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ArtinMap
-public import TauCeti.NumberTheory.ClassFieldTheory.Local.Cyclotomic
-public import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
+import TauCeti.NumberTheory.ClassFieldTheory.Local.Cyclotomic
+import TauCeti.NumberTheory.NumberField.LocalGlobal.Semilocal.Norm.Units
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.NumberTheory.NumberField.Global.Places.Semilocal
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+public import TauCeti.NumberTheory.ClassFieldTheory.Local.ArtinMap
+public import TauCeti.NumberTheory.Padics.PrincipalUnits
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Semilocal
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!
 # The cyclotomic character of local Artin symbols along the norm

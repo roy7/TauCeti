@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.DeRham.Pullback
-public import TauCeti.RingTheory.Kaehler.BaseChange
+import TauCeti.RingTheory.Kaehler.BaseChange
 public import TauCeti.LinearAlgebra.ExteriorPower.Localization
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
 public import Mathlib.Algebra.Homology.Additive
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.LinearAlgebra.LinearMap.Ker
+public import Mathlib.RingTheory.Kaehler.TensorProduct
 
 /-!
 # Base change of the ordinary de Rham complex

@@ -8,6 +8,7 @@ module
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ZMod.Three
 public import TauCeti.RepresentationTheory.CharacterTable.Dixon.ClassData.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Executable conjugacy-class data for `SL(2, 3)`

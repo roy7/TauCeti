@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Geometry.Shimura.ShimuraData.AdjointHom
 public import TauCeti.Geometry.Shimura.ShimuraData.Connected.ConjugacyClass
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Connected Shimura data

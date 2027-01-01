@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Orientation.CircleFamily
+public import TauCeti.Geometry.Manifold.Orientation.OpenSubset
 
 /-!
 # Orientations on open subsets of the family of positive-period circles

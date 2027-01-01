@@ -5,12 +5,19 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
+import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.Basic
+import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.DominantPoints
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Comap
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Image.FaithfullyFlat
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Points of affine group images

@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Diagonal.Dominant
-public import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
-public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
+import TauCeti.RepresentationTheory.Smooth.Exponent.UOperator
+import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Iwahori
 
 import TauCeti.RepresentationTheory.Smooth.Exponent.Eigenvector
 import TauCeti.RepresentationTheory.Smooth.UOperator.Iwahori
+public import TauCeti.RepresentationTheory.Smooth.Exponent
+public import TauCeti.RepresentationTheory.Smooth.UOperator.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+public import Mathlib.Topology.Algebra.Valued.ValuationTopology
 
 /-!
 # Joint `U`-operator eigenvectors from pro-`p` Iwahori exponents

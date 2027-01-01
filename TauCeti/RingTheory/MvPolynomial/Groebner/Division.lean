@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Groebner.NormalForm
+import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Leading-term reduction and division chains

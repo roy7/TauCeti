@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Boundary.Collar.Connected
-public import TauCeti.Geometry.Manifold.Boundary.Interior
+import TauCeti.Geometry.Manifold.Boundary.Collar.Connected
+import TauCeti.Geometry.Manifold.Boundary.Interior
 import TauCeti.Geometry.Manifold.Connected
 import TauCeti.Geometry.Manifold.ModelWithCorners.Perfect
 import TauCeti.Topology.Connected.DiscComplement
 import TauCeti.Topology.Perfect
+public import TauCeti.Geometry.Manifold.Boundary.Collar.Global
+import TauCeti.Geometry.Manifold.Boundary.Invariance
+public import Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The interior left after protecting a collar, discs and marks

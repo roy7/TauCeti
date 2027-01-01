@@ -8,11 +8,12 @@ module
 public import Mathlib.Data.Fin.Tuple.Sort
 public import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyUnimodular
 public import Mathlib.Order.Interval.Set.OrdConnected
-public import TauCeti.LinearAlgebra.Matrix.SuperdiagonalShift
+import TauCeti.LinearAlgebra.Matrix.SuperdiagonalShift
 import Mathlib.LinearAlgebra.Matrix.Nonsingular
 import Mathlib.Order.Sum.Order
 import TauCeti.Data.SignType.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.SpanningColumns
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-!
 # Totally unimodular matrices: signed incidence and interval matrices

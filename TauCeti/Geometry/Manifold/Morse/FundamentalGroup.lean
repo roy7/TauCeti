@@ -8,14 +8,19 @@ module
 public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import Mathlib.Algebra.Category.ModuleCat.Colimits
 public import Mathlib.AlgebraicTopology.SingularHomology.Basic
-public import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
-public import TauCeti.AlgebraicTopology.FundamentalGroup.RelCWComplex
+import TauCeti.AlgebraicTopology.FundamentalGroup.HomotopyEquiv
+import TauCeti.AlgebraicTopology.FundamentalGroup.RelCWComplex
 public import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Count
-public import TauCeti.Geometry.Manifold.Morse.Exhaustion
-public import TauCeti.Geometry.Manifold.Morse.RelCWComplex
+import TauCeti.Geometry.Manifold.Morse.Exhaustion
+import TauCeti.Geometry.Manifold.Morse.RelCWComplex
 
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Topology.Homotopy.DeformationRetract
+import TauCeti.Geometry.Manifold.Morse.Deformation
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 /-!
 # Critical points of index one and the fundamental group

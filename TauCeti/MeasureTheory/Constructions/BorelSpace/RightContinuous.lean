@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Normed.Group.Defs
 public import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
-public import TauCeti.Topology.Order.LeftRight
+import TauCeti.Topology.Order.LeftRight
 import Mathlib.Topology.Order.WithTop
 
 /-!

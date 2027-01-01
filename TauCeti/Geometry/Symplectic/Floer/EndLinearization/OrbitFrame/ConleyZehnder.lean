@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Flow.TimeDependent.Linearized
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
 public import TauCeti.Geometry.Symplectic.Floer.EndLinearization.OrbitFrame.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The linearized flow along an orbit in a unitary frame

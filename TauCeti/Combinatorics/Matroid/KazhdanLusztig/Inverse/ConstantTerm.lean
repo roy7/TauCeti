@@ -10,6 +10,7 @@ import TauCeti.Algebra.Polynomial.Reverse
 import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra.GeometricLattice
 import TauCeti.Combinatorics.Matroid.Flat.Geometric
 import TauCeti.Combinatorics.Matroid.KazhdanLusztig.Inverse.Reciprocity
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
 
 /-!
 # The constant term of the inverse Kazhdan–Lusztig polynomial of a matroid

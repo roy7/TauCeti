@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Analytic
+import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Analytic
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Bounds
 import TauCeti.RingTheory.RootsOfUnity.Complex.Exp
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
+public import TauCeti.Algebra.TypeAHeckeAlgebra.WenzlParam.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Root-of-unity values of Wenzl's parameters

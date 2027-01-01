@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Core
+import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Core
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Generator
+public import TauCeti.Topology.ContinuousMap.Bounded.Smooth
+public import TauCeti.Analysis.PDE.HeatKernel.UniformContinuous.Semigroup
+import TauCeti.Topology.ContinuousMap.Bounded.ZeroAtInfty
+public import Mathlib.Topology.Algebra.Module.LinearPMap
+public import TauCeti.Analysis.Semigroups.Generator.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Compactly supported functions and the heat generator on `BUC`

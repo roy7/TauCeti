@@ -15,6 +15,12 @@ import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Topology.Algebra.Module.RealAdditive
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Local.ChangeOfVariables
+import TauCeti.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
+import TauCeti.Topology.Algebra.Group.FirstCountable
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Interior estimates for functionals on bundle tests

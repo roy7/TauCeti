@@ -20,6 +20,8 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DistributionalLaplacia
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Distribution
 import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Hessian
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import TauCeti.Analysis.Convolution.Basic
+import TauCeti.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 
 /-!
 # The Newtonian potential solves Poisson's equation

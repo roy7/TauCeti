@@ -10,6 +10,7 @@ public import Mathlib.Probability.UniformOn
 public import TauCeti.GroupTheory.Perm.Cycle.Insert.After
 public import TauCeti.Probability.RandomRecursiveTree.Branches
 public import TauCeti.Probability.RandomRecursiveTree.Growth
+import TauCeti.MeasureTheory.Constructions.Cylinder.Events
 
 /-!
 # Recursive trees and permutations

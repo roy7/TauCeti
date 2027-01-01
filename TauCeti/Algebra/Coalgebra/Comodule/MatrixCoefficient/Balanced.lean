@@ -7,13 +7,14 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.End
 public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Basic
 public import TauCeti.LinearAlgebra.TensorProduct.Balanced.Basic
 import Mathlib.LinearAlgebra.Contraction
 import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive.DoubleCommutant
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Trace
 import TauCeti.LinearAlgebra.LinearMap.PseudoInverse
 import TauCeti.LinearAlgebra.Trace.Centralizer
+public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Adjoin
 
 /-!
 # The relations among the matrix coefficients of a completely reducible comodule

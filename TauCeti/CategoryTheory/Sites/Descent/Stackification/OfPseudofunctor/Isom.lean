@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.LocalIsomorphisms
-public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor.Universal
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor.Universal
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.OfPseudofunctor
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 
 /-!
 # The Isom sheaves of the associated stack

@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.VectorBundle.CauchyRiemann.ZeroOne.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
-public import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Hermitian
+import TauCeti.Topology.VectorBundle.Riemannian.Hermitian
 public import TauCeti.Geometry.Manifold.VectorBundle.Tangent.RestrictScalars
 import TauCeti.Geometry.Manifold.ContMDiff.FiniteDimension
 import TauCeti.Geometry.Manifold.FiberBundle.Basic
 import TauCeti.Geometry.Manifold.VectorBundle.Hom.Basic
 import TauCeti.Topology.Algebra.Module.ComplexSmulI
+public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
+import TauCeti.Geometry.Manifold.VectorBundle.Scalar
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Hermitian duality for bundle-valued `(0,1)`-forms

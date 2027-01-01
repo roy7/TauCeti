@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GroupExtension.Cyclic
-public import TauCeti.FieldTheory.Galois.Complex
+import TauCeti.GroupTheory.GroupExtension.Cyclic
+import TauCeti.FieldTheory.Galois.Complex
 import TauCeti.GroupTheory.GroupExtension.LiftSquare
 import TauCeti.Analysis.Complex.Sqrt.OfReal
+import TauCeti.FieldTheory.Galois.Basic
+public import Mathlib.GroupTheory.GroupExtension.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Analysis.Complex.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The square of a lift of complex conjugation

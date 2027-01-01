@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
+import TauCeti.CategoryTheory.Bicategory.Functor.LocallyDiscrete
 public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
-public import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
+import TauCeti.CategoryTheory.Bicategory.NaturalTransformation.Pseudo
 public import TauCeti.CategoryTheory.Sites.Descent.StrongTrans
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.Restrict
-public import TauCeti.CategoryTheory.Sites.Over.Basic
-public import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
+import TauCeti.CategoryTheory.Sites.Over.Basic
+import TauCeti.CategoryTheory.Sites.PseudofunctorSheafOver
 
 import TauCeti.CategoryTheory.Bicategory.Functor.Cat
 import TauCeti.CategoryTheory.Category.Basic
+public import Mathlib.CategoryTheory.Sites.PseudofunctorSheafOver
 
 /-!
 # Torsors on slice sites and the pseudofunctor of torsors

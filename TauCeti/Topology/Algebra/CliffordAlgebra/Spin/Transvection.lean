@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Transvection
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Basic
 import TauCeti.Topology.Algebra.CliffordAlgebra.Spin.Projection
 import TauCeti.Topology.Algebra.QuadraticForm.Transvection
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import Mathlib.Analysis.Normed.Field.Basic
 
 /-!
 # Continuity and noncompactness of Spin transvection lifts

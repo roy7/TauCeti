@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.DirectSum.Shift
+import TauCeti.Algebra.DirectSum.Shift
 public import TauCeti.Geometry.Hodge.Conjugation.DirectSum
 public import TauCeti.Geometry.Hodge.DolbeaultComplex.Algebra
 public import TauCeti.Geometry.Hodge.DolbeaultComplex.Deligne.Basic
@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.AlmostComplexType.Bigra
 public import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.ComplexManifold
 import TauCeti.Algebra.Ring.NegOnePow
 import TauCeti.Geometry.Manifold.DifferentialForm.Dolbeault.Leibniz
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Dolbeault algebra of a complex manifold

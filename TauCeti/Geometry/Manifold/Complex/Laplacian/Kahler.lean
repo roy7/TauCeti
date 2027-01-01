@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.FormPowIntegral
-public import TauCeti.Geometry.Manifold.Complex.Laplacian
+import TauCeti.Geometry.Manifold.Complex.Laplacian
 public import TauCeti.Geometry.Manifold.Riemannian.Codifferential.Basic
 import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.Continuity
 import TauCeti.Geometry.Manifold.Complex.FormPowIntegral.Volume
 import TauCeti.Geometry.Manifold.Riemannian.DivergenceTheorem.Basic
 import TauCeti.Geometry.Symplectic.Manifold.Kahler.Connection
+public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
+public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.CompatibleMetric
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The complex Laplacian of a Kähler metric

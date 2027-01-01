@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.UnitFiltration.Lattice
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Filtration
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Coinduced
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Filtration
+import TauCeti.NumberTheory.LocalField.NormalBasis
+public import TauCeti.NumberTheory.LocalField.UnitFiltration.GaloisAction
+public import TauCeti.RepresentationTheory.Homological.TateCohomology.HerbrandQuotient
+import TauCeti.NumberTheory.LocalField.UnitFiltration.Graded
+import TauCeti.RingTheory.Valuation.ValuativeRel.Action
 
 /-!
 # The Herbrand quotient of the units of a local field

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-public import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.Analysis.Normed.Module.Ball
 -- Proof-only: Brunn–Minkowski and Prékopa–Leindler for the volume.
 import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Basic
 -- Proof-only: equality in Brunn–Minkowski for convex bodies forces a translate.
@@ -14,6 +14,7 @@ import TauCeti.MeasureTheory.Measure.Lebesgue.BrunnMinkowski.Homothety
 -- Proof-only: a subset of a ball with the ball's volume agrees with it a.e.
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.MeasureTheory.Measure.Haar.Unique
+import TauCeti.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
 # The isodiametric inequality

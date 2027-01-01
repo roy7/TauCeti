@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MilnorK.Transfer.WeilReciprocity
+import TauCeti.RingTheory.MilnorK.Transfer.WeilReciprocity
 import TauCeti.FieldTheory.FunctionField.Divisor.Principal
 import TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+public import TauCeti.RingTheory.MilnorK.Basic
+public import Mathlib.FieldTheory.RatFunc.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Checks for Weil reciprocity on the projective line

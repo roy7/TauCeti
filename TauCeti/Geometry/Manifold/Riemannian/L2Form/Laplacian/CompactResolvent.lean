@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Regularity
-public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Sobolev
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Regularity
+import TauCeti.Geometry.Manifold.Riemannian.L2Form.Sobolev
 
 import TauCeti.Analysis.Normed.Operator.Compact.Interpolation
 import TauCeti.Analysis.Normed.Ring.PseudoUniformizer
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Rellich.BesselPotential
 import TauCeti.Topology.Algebra.OpenMapping.FSpace
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Laplacian.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.L2Form.Regularity
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.BesselPotential
+public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Compact
+import Mathlib.Algebra.Order.Star.Real
 
 /-!
 # Operators on `L²` forms with domain in `H²`, and the compact resolvent of the Hodge Laplacian

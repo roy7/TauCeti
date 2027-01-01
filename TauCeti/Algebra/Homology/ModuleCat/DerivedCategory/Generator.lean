@@ -5,15 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Functor
-public import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
-public import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
-public import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
-public import TauCeti.Algebra.Category.ModuleCat.Generator
+import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Functor
+import TauCeti.Algebra.Homology.DerivedCategory.Coproduct
+import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
+import TauCeti.Algebra.Category.ModuleCat.ForgetCorepresentable
+import TauCeti.Algebra.Category.ModuleCat.Generator
 public import Mathlib.Algebra.Category.ModuleCat.AB
 public import Mathlib.Algebra.Module.Torsion.Basic
 import TauCeti.Algebra.Homology.DerivedCategory.Linear
-import TauCeti.CategoryTheory.Linear.FullyFaithful
+public import TauCeti.CategoryTheory.Linear.FullyFaithful
+public import TauCeti.Algebra.Homology.DerivedCategory.HomFromProjective.Basic
+import TauCeti.Algebra.Category.ModuleCat.SpanSingleton
+public import Mathlib.Algebra.Homology.DerivedCategory.Linear
+public import Mathlib.Algebra.Category.ModuleCat.Projective
+public import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The regular module generates the unbounded derived category

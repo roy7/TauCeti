@@ -7,7 +7,9 @@ module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Lift
 public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.AdicCompletion
-public import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Finite
+import TauCeti.NumberTheory.Padics.MultiplicativeCompletion.Finite
+import TauCeti.NumberTheory.LocalField.PowerSubgroup.Basic
+public import Mathlib.NumberTheory.LocalField.Basic
 
 /-!
 # The algebraic tensor map to the multiplicative p-adic completion

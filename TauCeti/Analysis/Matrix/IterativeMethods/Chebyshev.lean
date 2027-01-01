@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
+import TauCeti.Analysis.Matrix.SpectralMeasure.ConjugateGradient
 public import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.ShiftedResidual
 import Mathlib.RingTheory.Polynomial.Tower
 import TauCeti.Algebra.Polynomial.Degree.Operations
@@ -14,6 +14,8 @@ import TauCeti.Analysis.Matrix.ApproximateInverse
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.SpectralMeasure.Moments
 import TauCeti.LinearAlgebra.Matrix.Nonsingular.Inverse
+public import TauCeti.Analysis.Matrix.IterativeMethods.ConjugateGradient
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
 
 /-!
 # Chebyshev iteration and the convergence of conjugate gradients

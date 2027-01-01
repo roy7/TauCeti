@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Hopf
-public import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
+import TauCeti.Algebra.Bialgebra.GroupLike.Evaluation
 public import TauCeti.Algebra.Bialgebra.GroupLike.ScalarAut
 import TauCeti.Algebra.TensorProduct.Galois
 public import Mathlib.RingTheory.HopfAlgebra.GroupLike

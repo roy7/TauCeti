@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.Passport.OfTriple
 public import TauCeti.Combinatorics.PermutationTriple.Examples
+import TauCeti.GroupTheory.GroupAction.FinRotate
+import TauCeti.GroupTheory.Perm.OrbitCount.FinRotate
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Totally ramified passports with cyclic monodromy

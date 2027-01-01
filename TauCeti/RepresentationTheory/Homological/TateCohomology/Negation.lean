@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.CyclicAutomorphism
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
 import TauCeti.RingTheory.QuotSMulTop
+public import TauCeti.RepresentationTheory.Cyclic.Automorphism
+public import Mathlib.RepresentationTheory.Coinduced
+public import TauCeti.Data.ZMod.MonoidHomEquiv
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Tate cohomology of `C₂` acting by negation

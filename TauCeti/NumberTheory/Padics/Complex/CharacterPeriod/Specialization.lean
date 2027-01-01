@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Padics.Complex.CharacterPeriod.Basic
-public import TauCeti.NumberTheory.Padics.Complex.FontaineTheta
+import TauCeti.NumberTheory.Padics.Complex.CharacterPeriod.Basic
+import TauCeti.NumberTheory.Padics.Complex.FontaineTheta
+public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import TauCeti.NumberTheory.Padics.Complex.MaximalIdeal
+public import TauCeti.NumberTheory.Padics.Complex.Basic
+public import Mathlib.RingTheory.WittVector.Basic
+public import Mathlib.RingTheory.Perfection
+public import Mathlib.FieldTheory.KrullTopology
+import TauCeti.Topology.Algebra.Group.Units
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Specializing an unramified character period to the p-adic complex numbers

@@ -11,6 +11,8 @@ import TauCeti.Analysis.Normed.Group.InfiniteSum
 import TauCeti.Analysis.Normed.Module.Bases.WeaklyNull
 import TauCeti.Analysis.Normed.Module.BoundedCoefficients
 import TauCeti.Topology.ContinuousMap.ZeroAtInfty.LinearCombination
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Series with bounded finite subsums and copies of `c₀`

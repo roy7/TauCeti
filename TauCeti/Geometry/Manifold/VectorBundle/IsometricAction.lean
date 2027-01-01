@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
 public import TauCeti.Topology.VectorBundle.IsometricAction.HermitianSum
 import TauCeti.Geometry.Manifold.VectorBundle.FiberMap
+public import TauCeti.Topology.VectorBundle.IsometricAction.Prod
+public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
 
 /-!
 # Smooth isometric actions on vector bundles

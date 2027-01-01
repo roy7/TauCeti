@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Cube.EulerCharacteristic
-public import TauCeti.KnotTheory.Khovanov.Rank
+import TauCeti.Algebra.Homology.Cube.EulerCharacteristic
+import TauCeti.KnotTheory.Khovanov.Rank
 public import TauCeti.KnotTheory.Khovanov.Resolution.Cube
+public import Mathlib.Algebra.Homology.EulerCharacteristic
+public import Mathlib.Algebra.Homology.Embedding.CochainComplex
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The Euler characteristic of the unnormalized Khovanov complex

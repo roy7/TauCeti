@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.FreeGroup.Reduce
-public import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import TauCeti.GroupTheory.FreeGroup.Reduce
+import TauCeti.LinearAlgebra.Matrix.PosSemidef
+public import Mathlib.GroupTheory.FreeGroup.Reduce
+public import Mathlib.Analysis.RCLike.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
 
 /-!
 # Geodesic edges in the Cayley tree of a free group

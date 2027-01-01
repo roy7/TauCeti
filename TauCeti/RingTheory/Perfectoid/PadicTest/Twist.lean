@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
+import TauCeti.Algebra.Category.CommAlgCat.RestrictScalars
 public import TauCeti.RingTheory.Perfectoid.PadicTest.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Twisting `p`-adic tests along base-ring endomorphisms

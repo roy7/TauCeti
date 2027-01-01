@@ -10,12 +10,14 @@ public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight.Exterior
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Unipotent.Representability
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Basic
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule
-public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
+import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Cocharacter
 public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Weight
 import TauCeti.Algebra.AlgebraicGroup.Dynamic.HighestWeight.DeterminantLine
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorus.Determinant
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Weight
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Differential
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Subcomodule
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Diagonalizable
 
 /-!
 # Determinant lines in the standard representation of `GLₙ`

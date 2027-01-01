@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.Injective
+import TauCeti.Algebra.Module.ZMod.Injective
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.FiniteIndex
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.FourLemma
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coinduced.Quotient.Basic
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.FourLemma
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.Duality.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Tate's duality maps through a normal subgroup of finite index, by dimension shifting

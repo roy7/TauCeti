@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
+import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
 public import TauCeti.Geometry.Symplectic.Liouville.Homogeneous.Basic
+public import TauCeti.Geometry.Symplectic.Liouville.LinearAtInfinity
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Homogeneity of affine radial Hamiltonians

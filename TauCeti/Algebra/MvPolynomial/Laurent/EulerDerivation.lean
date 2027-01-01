@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.WeightDerivation
+import TauCeti.Algebra.MonoidAlgebra.WeightDerivation
 public import TauCeti.Algebra.MvPolynomial.Laurent.Basic
 public import TauCeti.RingTheory.KoszulComplex.Commuting
 public import Mathlib.LinearAlgebra.Dimension.Finrank
@@ -14,6 +14,7 @@ import Mathlib.Data.Nat.Factorial.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Module
+public import Mathlib.RingTheory.Derivation.Basic
 
 /-!
 # Euler derivations and the twisted de Rham complex of a split torus

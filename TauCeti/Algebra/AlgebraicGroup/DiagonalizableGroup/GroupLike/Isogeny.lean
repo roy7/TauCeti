@@ -5,9 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Isogeny
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Isogeny
 import TauCeti.AlgebraicGeometry.GroupScheme.CentralIsogeny.Isomorphism
-public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.GroupLikeEvaluation
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.GroupLikeEvaluation
+public import TauCeti.Algebra.AlgebraicGroup.Isogeny.Basic
+public import Mathlib.RingTheory.HopfAlgebra.GroupLike
+public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 
 /-!
 # Central isogenies between diagonalizable coordinate algebras

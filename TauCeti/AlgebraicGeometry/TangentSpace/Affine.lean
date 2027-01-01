@@ -9,8 +9,8 @@ public import TauCeti.Algebra.Algebra.Hom
 public import TauCeti.AlgebraicGeometry.AugmentationPoint.Basic
 public import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.BaseAlgebra
 public import TauCeti.AlgebraicGeometry.TangentSpace.Basic
-public import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
-public import TauCeti.RingTheory.Ideal.Cotangent.Localization
+import TauCeti.RingTheory.Ideal.Cotangent.LocalRing
+import TauCeti.RingTheory.Ideal.Cotangent.Localization
 import TauCeti.AlgebraicGeometry.StructureSheaf.Stalk.Basic
 
 /-!

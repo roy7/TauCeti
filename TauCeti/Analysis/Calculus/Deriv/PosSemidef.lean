@@ -5,12 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Deriv.Matrix
+import TauCeti.Analysis.Calculus.Deriv.Matrix
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.Analysis.Matrix.Order
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.LinearAlgebra.Matrix.PosSemidef
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # Derivatives of positive semidefinite quadratic forms at a null direction

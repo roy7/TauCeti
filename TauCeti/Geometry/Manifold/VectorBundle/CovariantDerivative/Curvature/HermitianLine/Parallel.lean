@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.HermitianLine
 import TauCeti.Analysis.InnerProductSpace.SkewSymmetric.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Flat
+import TauCeti.Analysis.InnerProductSpace.TwoDim
 
 /-!
 # Parallel sections of a Hermitian line

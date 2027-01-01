@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Module.Torsion.Int
-public import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
+import TauCeti.Analysis.Complex.AppellHumbert.PoincareSeries
 public import TauCeti.Analysis.Complex.AppellHumbert.Translation
 public import Mathlib.GroupTheory.Index
 import Mathlib.Algebra.Central.End
@@ -21,7 +21,9 @@ import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 import TauCeti.Algebra.Module.Lattice
 import TauCeti.Analysis.Complex.CauchyIntegralPolydisc
-import TauCeti.Analysis.Fourier.Torus.ZLattice.Mean
+public import TauCeti.Analysis.Fourier.Torus.ZLattice.Mean
+public import TauCeti.Analysis.Complex.AppellHumbert.Positive
+import TauCeti.Analysis.Calculus.Bilinear
 
 /-!
 # Frobenius' dimension formula for theta functions

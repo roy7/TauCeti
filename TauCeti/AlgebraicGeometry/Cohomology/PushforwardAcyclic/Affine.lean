@@ -5,9 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Linear
+import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Linear
 public import TauCeti.AlgebraicGeometry.Cohomology.HigherDirectImage.Affine
 public import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic
+public import TauCeti.AlgebraicGeometry.Cohomology.PushforwardAcyclic.Basic
 
 /-!
 # Cohomology along arbitrary affine morphisms

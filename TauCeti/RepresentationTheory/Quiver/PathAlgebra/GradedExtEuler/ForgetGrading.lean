@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ForgetGrading
+import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ForgetGrading
 public import TauCeti.RepresentationTheory.GrothendieckGroup.Quiver.ExtEuler
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.GradedExtEuler.Pairing
-public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ForgetGrading.Pairing
+import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.ForgetGrading.Pairing
+public import TauCeti.Algebra.Category.GradedModuleCat.CartanMap.ForgetGrading
+public import TauCeti.LinearAlgebra.SesquilinearForm.LaurentSpecialization
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The graded quiver q-Euler form at `q = 1`

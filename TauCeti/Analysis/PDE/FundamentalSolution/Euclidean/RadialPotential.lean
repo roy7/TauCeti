@@ -11,6 +11,8 @@ import TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.ShellPotential
 import TauCeti.MeasureTheory.Constructions.HaarToSphere
 import TauCeti.Analysis.Normed.MulAction
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Newton's theorem for radial densities

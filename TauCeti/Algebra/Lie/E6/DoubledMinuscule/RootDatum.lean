@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.E6.DoubledMinuscule.GroupScheme
-public import TauCeti.Algebra.Lie.E6.Minuscule.RootDatum
+import TauCeti.Algebra.Lie.E6.Minuscule.RootDatum
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 
 /-!
 # Torus characters of the doubled type E6 minuscule carrier

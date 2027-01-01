@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.DotAction
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.DotAction
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Sign
 public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
 import TauCeti.LinearAlgebra.RootSystem.Flip
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # The level-`ℓ` affine Weyl group

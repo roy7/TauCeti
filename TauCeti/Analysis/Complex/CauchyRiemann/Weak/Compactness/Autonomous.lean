@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Compactness.Uniform
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Function.LpSeminorm.Defs
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Convergence of the derivatives of pseudoholomorphic maps in the plane

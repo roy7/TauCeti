@@ -9,7 +9,7 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import Mathlib.Topology.Algebra.ProperAction.Basic
 public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Invariants.OrbitType
+import TauCeti.Geometry.Symplectic.Manifold.Invariants.OrbitType
 
 import TauCeti.Geometry.Lie.Subgroup.Stabilizer
 import TauCeti.Geometry.Manifold.GroupAction.EquivariantSlice
@@ -18,6 +18,14 @@ import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.RegularLevel
 import TauCeti.Geometry.Symplectic.Lagrangian.Presymplectic
 import TauCeti.RepresentationTheory.Invariants.Semisimple
+public import TauCeti.Geometry.Symplectic.Lagrangian.Embedding.Symplectic.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Topology.Algebra.ProperAction.Orbit
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # Orbit-type pieces of a moment level

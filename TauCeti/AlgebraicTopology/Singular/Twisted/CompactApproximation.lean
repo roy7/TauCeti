@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
+import TauCeti.AlgebraicTopology.Singular.Twisted.CompactSupport.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Over
-public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
+import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 public import TauCeti.Topology.Homotopy.CompactApproximation
 import TauCeti.AlgebraicTopology.Singular.Twisted.Coefficients
+import TauCeti.AlgebraicTopology.Singular.Twisted.HomotopyInvariance.Basic
+import Mathlib.Data.EReal.Inv
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Twisted homology of a space approximated on compact sets

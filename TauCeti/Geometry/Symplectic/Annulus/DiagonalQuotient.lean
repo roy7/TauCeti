@@ -7,10 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Algebra.Quotient
 public import TauCeti.Geometry.Manifold.Instances.AddCircle
-public import TauCeti.Geometry.Symplectic.Annulus.CyclicAction
+import TauCeti.Geometry.Symplectic.Annulus.CyclicAction
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Prod.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+public import TauCeti.Geometry.Symplectic.Cotangent.GeneratingFunction.Chain
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The smooth diagonal quotient of configuration space

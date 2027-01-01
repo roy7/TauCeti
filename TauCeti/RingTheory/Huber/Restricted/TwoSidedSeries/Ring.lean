@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RingTheory.Huber.Restricted.TwoSidedSeries.Convolution
 public import TauCeti.Topology.Algebra.InfiniteSum.ConvolutionRing
+import TauCeti.Topology.Algebra.Nonarchimedean.DiscreteConvolution
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The ring of two-sided restricted series `A⟨X, X⁻¹⟩`

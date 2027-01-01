@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Logic.Modal.Canonicity
-public import TauCeti.Logic.Modal.Soundness
+import TauCeti.Logic.Modal.Canonicity
+import TauCeti.Logic.Modal.Soundness
 
 /-!
 # Regression examples: canonical models of T, K4 and S5

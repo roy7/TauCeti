@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.Host.Field
-public import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
+public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 
 /-!
 # An integral idele of conjugate norm `-1` in the host field

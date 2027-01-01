@@ -17,6 +17,7 @@ import TauCeti.Probability.Process.SkorokhodSpace.Extrema
 import TauCeti.Probability.Process.SkorokhodSpace.FiniteDimensional
 import TauCeti.Probability.Process.SkorokhodSpace.RandomWalk
 import TauCeti.Probability.Process.SkorokhodSpace.RandomWalk.Tight
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Random walks in a domain of attraction converge to Lévy processes

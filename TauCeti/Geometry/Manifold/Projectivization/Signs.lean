@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-public import TauCeti.Geometry.Manifold.Projectivization.Map
+import TauCeti.Geometry.Manifold.Projectivization.Map
 public import TauCeti.LinearAlgebra.Projectivization.Signs
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
+public import TauCeti.Geometry.Manifold.Instances.Projectivization
 
 /-!
 # The derivative of a sign change of the homogeneous coordinates

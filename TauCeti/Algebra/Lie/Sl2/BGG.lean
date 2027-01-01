@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.Presentation
+import TauCeti.Algebra.Lie.HighestWeight.Presentation
 public import TauCeti.Algebra.Lie.HighestWeight.Verma.BGG
 public import TauCeti.Algebra.Lie.Sl2.DiagonalCartan
+import TauCeti.Algebra.Lie.Sl2.Basic
 
 /-!
 # The Bernstein–Gelfand–Gelfand resolution for `sl₂`

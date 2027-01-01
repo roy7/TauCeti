@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.BraidOperator.RootVector
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.IntegralForm.BraidOperator.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Divided powers of root vectors in the integral form

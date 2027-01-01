@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Eigen.Basic
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Closed
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Desc
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Desc
 
 import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 

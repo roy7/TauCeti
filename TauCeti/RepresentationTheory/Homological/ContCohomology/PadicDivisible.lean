@@ -10,6 +10,7 @@ public import TauCeti.GroupTheory.Divisible.MaxDivisible
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TopologicalShortExact
 import TauCeti.RingTheory.Huber.Padic.Basic
 import TauCeti.Topology.Algebra.TopologicallyNilpotent.CompactModule
+import Mathlib.Data.EReal.Inv
 
 /-!
 # `H²` of a compact `ℤ_p`-module has no nonzero `p`-divisible subgroup

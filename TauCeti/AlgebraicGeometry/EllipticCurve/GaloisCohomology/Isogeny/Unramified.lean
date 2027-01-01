@@ -8,10 +8,11 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Restriction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Isogeny.Torsion
 public import TauCeti.AlgebraicGeometry.EllipticCurve.GaloisCohomology.Unramified
-public import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
+import TauCeti.NumberTheory.LocalField.Unramified.Cohomology
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Index.LocalField
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Separability
 import TauCeti.Algebra.CharP.LocalRing
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Unramified Galois cohomology and the unramified local condition of an isogeny

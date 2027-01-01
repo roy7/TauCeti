@@ -6,13 +6,14 @@ Authors: Codex, Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.AlgebraicGeometry.Morphisms.Immersion
-public import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import Mathlib.RingTheory.Jacobson.Ring
 import Mathlib.RingTheory.Spectrum.Prime.Jacobson
 import TauCeti.AlgebraicGeometry.AffineScheme.Basic
 import TauCeti.AlgebraicGeometry.Pullback.Carrier
 import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
 import TauCeti.RingTheory.Spectrum.Prime.GenericPoint
+public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # Factoring through immersions after a schematic cover

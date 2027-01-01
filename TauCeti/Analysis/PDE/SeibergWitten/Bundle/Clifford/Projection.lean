@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Canonical.Spinor
 public import TauCeti.Analysis.PDE.SeibergWitten.Bundle.Clifford.Isomorphism
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The eigenprojections `P_α`, `P_β` and Taubes's splitting `ψ = α u₀ + β` on the bundle

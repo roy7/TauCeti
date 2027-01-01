@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Pseudodifferential.Composition.Classical
-public import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
+import TauCeti.Analysis.Pseudodifferential.Manifold.PrincipalSymbol
 public import TauCeti.Analysis.Pseudodifferential.Manifold.Smoothing
 import TauCeti.Algebra.Module.LinearMap.Basic
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity

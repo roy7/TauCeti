@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
-public import TauCeti.Topology.PathSpace.Moore.Replacement.Identity
+import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.HomotopyInvariance
+import TauCeti.Topology.PathSpace.Moore.Replacement.Identity
+public import TauCeti.Topology.PathSpace.Moore.Replacement.Basic
+public import TauCeti.AlgebraicTopology.Singular.Cubical.ChainComplex
+public import Mathlib.Algebra.Homology.QuasiIso
 
 /-!
 # Cubical chains of the Moore-path replacement

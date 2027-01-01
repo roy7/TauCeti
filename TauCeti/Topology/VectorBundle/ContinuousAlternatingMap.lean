@@ -9,6 +9,7 @@ public import Mathlib.Topology.VectorBundle.Constructions
 public import Mathlib.Topology.VectorBundle.ContinuousAlternatingMap
 public import Mathlib.Topology.VectorBundle.Hom
 public import TauCeti.Analysis.Normed.Module.Alternating.Wedge.ContinuousLinearMap
+import TauCeti.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # Composition and paired wedges in alternating-bundle coordinates

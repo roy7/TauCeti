@@ -20,6 +20,7 @@ public import Mathlib.Algebra.Central.End
 -- `Module.finrank_linearMap` needs no import of its own: it arrives with
 -- `TauCeti.Algebra.CentralSimple.Degree`.
 import TauCeti.RingTheory.Semisimple.EndAlgebra
+import Mathlib.RingTheory.FiniteLength
 
 /-!
 # The endomorphism algebra of a finite-dimensional vector space is central simple

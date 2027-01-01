@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Boundary
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Asymptotic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Asymptotic
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Primitive
 import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Basic
 import TauCeti.Analysis.Complex.HasPrimitives.Basic
 import TauCeti.Analysis.Complex.Sector.Bounds

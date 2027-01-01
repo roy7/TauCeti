@@ -9,6 +9,8 @@ public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder
 public import TauCeti.Geometry.Symplectic.Manifold.ConleyZehnder
 import TauCeti.Topology.Algebra.Module.Equiv.Basic
 import TauCeti.Topology.VectorBundle.Contractible
+import Mathlib.Analysis.Convex.Contractible
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Conley–Zehnder index of a seamed path through a seamed cylinder to a reference path

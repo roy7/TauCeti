@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+public import TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+import TauCeti.AlgebraicGeometry.WeilDivisor.Order
+import TauCeti.FieldTheory.FunctionField.ConstantField
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Nonspecial divisors of degree `g` on prescribed rational places

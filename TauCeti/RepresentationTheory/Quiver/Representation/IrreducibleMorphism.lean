@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Basic
-public import TauCeti.RepresentationTheory.Quiver.Representation.Fitting
+import TauCeti.CategoryTheory.Preadditive.Radical.Quotient.Basic
+import TauCeti.RepresentationTheory.Quiver.Representation.Fitting
 -- Non-public: these supply the abelian structure of `ModuleCat k` and of a functor category into
 -- it, together with the pointwise criteria for monomorphisms and epimorphisms. All of that is
 -- used inside the proofs of the vertexwise statements below.
@@ -14,6 +14,8 @@ import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 import Mathlib.CategoryTheory.Abelian.FunctorCategory
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
+public import TauCeti.RepresentationTheory.Quiver.Representation.FiniteDimensional
+public import TauCeti.CategoryTheory.Preadditive.Radical.Basic
 
 /-!
 # Irreducible morphisms of quiver representations

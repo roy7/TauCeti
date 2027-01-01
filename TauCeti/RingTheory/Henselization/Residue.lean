@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Henselization.Algebra
-public import TauCeti.RingTheory.Ideal.Quotient.Colimit
+import TauCeti.RingTheory.Ideal.Quotient.Colimit
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # The closed fibre of a henselization

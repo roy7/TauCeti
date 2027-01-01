@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Sobolev.Local.Morrey
 public import TauCeti.Analysis.Sobolev.Local.Reflection
 public import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
 import TauCeti.Analysis.Sobolev.Local.Morrey.Higher
 import TauCeti.MeasureTheory.Function.LocalRepresentative
+import TauCeti.Analysis.Sobolev.Local.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morrey's embedding on half-discs

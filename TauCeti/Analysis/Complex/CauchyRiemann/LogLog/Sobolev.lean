@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.LogLog.Example
-public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
-public import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Complex.CauchyRiemann.Weak
+import TauCeti.Analysis.Sobolev.Local.Morrey
+import TauCeti.Analysis.Sobolev.Local.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The `log log` example in Sobolev terms

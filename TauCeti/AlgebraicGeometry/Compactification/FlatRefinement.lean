@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Compactification.BaseChange
 public import TauCeti.AlgebraicGeometry.Compactification.Refinement
-public import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-!
 # Base change of schematic common refinements

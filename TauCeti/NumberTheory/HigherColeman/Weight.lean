@@ -9,6 +9,7 @@ public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.Parabolic
 import TauCeti.GroupTheory.Coxeter.LongestElement
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Chamber
 import TauCeti.LinearAlgebra.RootSystem.Weyl.ParabolicQuotient
+import TauCeti.LinearAlgebra.RootSystem.Coxeter.Combinatorics
 
 /-!
 # The cohomological weight dictionary of higher Coleman theory

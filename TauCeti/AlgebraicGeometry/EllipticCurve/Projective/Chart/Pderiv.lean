@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Projective.Chart.Basic
 
 import Mathlib.RingTheory.MvPolynomial.EulerIdentity
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Partial derivatives on the charts of the projective Weierstrass cubic

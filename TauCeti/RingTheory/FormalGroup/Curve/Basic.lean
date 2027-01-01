@@ -5,14 +5,23 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
+import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
 public import TauCeti.RingTheory.MvPowerSeries.Symmetric
-public import TauCeti.RingTheory.PowerSeries.Cartier
+import TauCeti.RingTheory.PowerSeries.Cartier
 import TauCeti.RingTheory.FormalGroup.LazardRing.Polynomial
 import TauCeti.RingTheory.FormalGroup.TopNilpotentPoint.Basic
 import TauCeti.RingTheory.Localization.Defs
 import TauCeti.RingTheory.MvPowerSeries.Equiv
 import TauCeti.RingTheory.PowerSeries.Expand
+public import TauCeti.RingTheory.FormalGroup.CoordinateChange.Basic
+public import TauCeti.RingTheory.FormalGroup.ZSMul
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Curves on formal group laws and Cartier's operators

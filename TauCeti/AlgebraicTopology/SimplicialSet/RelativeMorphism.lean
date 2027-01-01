@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.SimplicialSet.InternalHom.FixedRestriction
-public import TauCeti.AlgebraicTopology.SimplicialSet.MappingCylinder
-public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Restriction
+import TauCeti.AlgebraicTopology.SimplicialSet.MappingCylinder
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.Restriction
+import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.PiZero
 
 /-!
 # Relative homotopy classes and weak homotopy equivalences

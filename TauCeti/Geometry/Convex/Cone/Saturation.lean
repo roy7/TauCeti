@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Torsion
 public import Mathlib.Algebra.Order.Field.Rat
 public import Mathlib.LinearAlgebra.FreeModule.Basic
-public import TauCeti.Algebra.Group.Submonoid.GroupCompletion
+import TauCeti.Algebra.Group.Submonoid.GroupCompletion
 public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
 public import TauCeti.Geometry.Convex.Cone.LatticePoints
 import Mathlib.LinearAlgebra.FreeModule.PID

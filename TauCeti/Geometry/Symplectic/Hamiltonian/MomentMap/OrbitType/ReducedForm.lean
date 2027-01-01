@@ -7,14 +7,18 @@ module
 
 public import TauCeti.Geometry.Manifold.GroupAction.FixedTangentSubspace
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Symplectic.Manifold.Descent
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
 import TauCeti.Geometry.Lie.FundamentalVectorField.FixedTangentSubspace
 import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.LevelAction
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.OrbitType.Level
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ReducedForm
+public import Mathlib.Geometry.Manifold.Submersion
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The reduced symplectic form on an orbit-type stratum

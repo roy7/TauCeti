@@ -14,6 +14,7 @@ import Mathlib.Order.Prod.Lex.Basic
 import Mathlib.LinearAlgebra.Determinant
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.Order.Interval.Finset.Fin
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The Jacobian of Cholesky reconstruction

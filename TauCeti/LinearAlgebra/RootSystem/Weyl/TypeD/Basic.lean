@@ -7,8 +7,10 @@ module
 
 public import TauCeti.GroupTheory.Perm.WreathProduct.Basic
 public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Rational
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.CartanType
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
+import TauCeti.LinearAlgebra.RootSystem.Weyl.CartanType
+import TauCeti.LinearAlgebra.RootSystem.Weyl.ReflectionPerm
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 
 /-!
 # Weyl groups of type D

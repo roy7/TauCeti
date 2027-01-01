@@ -7,6 +7,9 @@ module
 
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Jumps
 import TauCeti.NumberTheory.Padics.Cardinality
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Padic.Embedding
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The index of the decomposition group of a local datum

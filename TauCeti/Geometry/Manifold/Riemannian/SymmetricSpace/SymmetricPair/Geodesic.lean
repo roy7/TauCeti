@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Lie.Exponential.Basic
+import TauCeti.Geometry.Lie.Exponential.Basic
 public import TauCeti.Geometry.Lie.SymmetricPair
 public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
 public import TauCeti.Geometry.Manifold.Riemannian.Basic
@@ -13,6 +13,8 @@ import TauCeti.GroupTheory.Coset.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Related
 import TauCeti.Geometry.Manifold.Riemannian.Killing.Action
 import TauCeti.Geometry.Manifold.Riemannian.SymmetricSpace.SymmetricPair
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Geodesics of the homogeneous space of a symmetric pair

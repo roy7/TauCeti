@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Complex.Fuchsian.Cusp.Coordinate
 import TauCeti.Analysis.Complex.Fuchsian.Cusp.ChangeScaling
 import TauCeti.Analysis.Complex.Fuchsian.Shimizu
 import TauCeti.Analysis.Complex.UpperHalfPlane.Translation
+import TauCeti.Analysis.Complex.UpperHalfPlane.ProperAction
+public import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 
 /-!
 # Precisely invariant horodiscs at a cusp

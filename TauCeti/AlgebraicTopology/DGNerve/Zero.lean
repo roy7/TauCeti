@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.DGNerve.InitialVertex
-public import TauCeti.AlgebraicTopology.DGNerve.TerminalVertex
+import TauCeti.AlgebraicTopology.DGNerve.InitialVertex
+import TauCeti.AlgebraicTopology.DGNerve.TerminalVertex
 public import TauCeti.AlgebraicTopology.Quasicategory.ZeroVertex
-public import TauCeti.Algebra.Homology.LinearHomComplex.Homotopy
-public import TauCeti.Algebra.Homology.LinearHomComplex.Zero
-public import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+import TauCeti.Algebra.Homology.LinearHomComplex.Homotopy
+import TauCeti.Algebra.Homology.LinearHomComplex.Zero
+import TauCeti.CategoryTheory.DG.CochainComplex.Basic
+public import TauCeti.AlgebraicTopology.DGNerve.Basic
+public import TauCeti.Algebra.Homology.LinearHomComplex.Enrichment
 
 /-!
 # Zero complexes are zero objects of the dg nerve

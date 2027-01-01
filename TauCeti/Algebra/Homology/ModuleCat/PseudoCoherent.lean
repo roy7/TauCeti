@@ -21,6 +21,7 @@ import TauCeti.Algebra.Homology.ModuleCat.FiniteFreeResolution
 import TauCeti.Algebra.Module.PseudoCoherent.ChainComplex
 import TauCeti.Algebra.Module.PseudoCoherent.Homology
 import TauCeti.CategoryTheory.ObjectProperty.Shift
+import TauCeti.Algebra.Homology.DerivedCategory.KProjective
 
 /-!
 # Pseudo-coherent objects in the derived category of modules

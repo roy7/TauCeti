@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.SaturatedLattice.Basic
+import TauCeti.NumberTheory.NumberField.CMField.SaturatedLattice.Basic
 import TauCeti.LinearAlgebra.Matrix.Range
 import TauCeti.NumberTheory.NumberField.CMField.OrthogonalComplement
 import TauCeti.NumberTheory.NumberField.Global.Adeles.SaturatedLattice.Primitive
+public import TauCeti.NumberTheory.NumberField.Global.Adeles.SaturatedLattice.Basic
+public import TauCeti.NumberTheory.NumberField.CMField.AdelicLattice
+import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Matrix
 
 /-!
 # Discriminants of orthogonal saturated adelic lattices

@@ -11,6 +11,9 @@ import TauCeti.Analysis.CStarAlgebra.Unitary.Lift
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Polar
 import TauCeti.Analysis.Matrix.GeneralLinearGroup.Unitization.Exact
 import TauCeti.LinearAlgebra.Matrix.Congruence
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.Basic
+import Mathlib.CategoryTheory.Category.Basic
+import TauCeti.LinearAlgebra.Matrix.ConjTranspose
 
 /-!
 # Exactness of the index map

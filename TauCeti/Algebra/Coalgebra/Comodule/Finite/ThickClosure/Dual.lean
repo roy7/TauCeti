@@ -6,14 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Finite.GroupLikeLine
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ThickClosure.SymmetricPower
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.RightRigid
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.ThickClosure.SymmetricPower
 public import Mathlib.GroupTheory.Finiteness
 public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import Mathlib.CategoryTheory.Monoidal.Rigid.Braided
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.Symmetric
 import TauCeti.CategoryTheory.Monoidal.Rigid.Functor
 import TauCeti.LinearAlgebra.Exact
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.ThickClosure.Basic
+public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.SymmetricAlgebra.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Duals in thick tensor hulls

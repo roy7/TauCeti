@@ -8,9 +8,15 @@ module
 -- The symmetric-power representation of `GL n k` and the basis of `Sym[k]^d(Fin n → k)`.
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
 -- The weight spaces of a representation with a basis of weight vectors.
-public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
+import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basis
 -- The multiplicity vector `TauCeti.weightOfMultiset` of a multiset, and its torus character.
 public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Combinatorics
+public import TauCeti.RepresentationTheory.ClassicalGroups.Weight.Basic
+import TauCeti.RepresentationTheory.ClassicalGroups.Diagonal
+public import TauCeti.LinearAlgebra.SymmetricPower.Basis
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The weights of a symmetric power of the standard representation

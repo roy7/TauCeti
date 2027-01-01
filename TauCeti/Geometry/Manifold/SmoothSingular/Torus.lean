@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Singular.AddCircle
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.AddCircle
 public import TauCeti.Geometry.Manifold.SmoothSingular.Period
 import TauCeti.Geometry.Manifold.DeRham.Wedge
 import TauCeti.LinearAlgebra.Determinant.Prod
 import TauCeti.Topology.Algebra.Module.Alternating.TopDegree
 import TauCeti.MeasureTheory.Integral.FullSimplex
 import TauCeti.MeasureTheory.Integral.Rectangle
+public import TauCeti.Geometry.Manifold.Orientation.AddCircle
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import Mathlib.Combinatorics.SimpleGraph.Init
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The period of a closed two-form on the class of a torus is its integral

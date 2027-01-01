@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.OrientedLine.Measure
+import TauCeti.Analysis.Complex.OrientedLine.Measure
 public import TauCeti.Dynamics.Billiard.ConvexTable.OrientedLine.Basic
 public import TauCeti.Dynamics.Billiard.ConvexTable.PhaseMeasure
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import TauCeti.MeasureTheory.Measure.Subtype
+public import TauCeti.MeasureTheory.Group.Circle
+import Mathlib.MeasureTheory.Measure.RegularityCompacts
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.Calculus.FDeriv.Measurable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The phase measure of a convex table on the space of oriented lines

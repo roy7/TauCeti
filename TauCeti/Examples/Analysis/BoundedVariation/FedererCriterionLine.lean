@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.Real
-public import TauCeti.Analysis.BoundedVariation.Slicing.Criterion
-public import TauCeti.Geometry.Euclidean.Volume.Measure
+import TauCeti.Analysis.BoundedVariation.Real
+import TauCeti.Analysis.BoundedVariation.Slicing.Criterion
+import TauCeti.Geometry.Euclidean.Volume.Measure
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Federer's criterion on the line: locally finite but infinite perimeter

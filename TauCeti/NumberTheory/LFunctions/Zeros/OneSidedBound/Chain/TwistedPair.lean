@@ -7,6 +7,7 @@ module
 
 public import TauCeti.NumberTheory.LFunctions.Zeros.OneSidedBound.TwistModulus
 public import TauCeti.NumberTheory.ModularForms.ThetaLift.CriticalPair.Ratio
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Critical pairs at the twist modulus

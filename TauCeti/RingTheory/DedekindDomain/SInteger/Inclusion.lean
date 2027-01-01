@@ -8,9 +8,11 @@ module
 public import TauCeti.RingTheory.DedekindDomain.SInteger.IntegralClosure
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Spectrum
 public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
-public import TauCeti.RingTheory.Localization.Tower
+import TauCeti.RingTheory.Localization.Tower
 import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
+import TauCeti.RingTheory.DedekindDomain.IntegralClosure
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 /-!
 # Enlarging the set of inverted primes

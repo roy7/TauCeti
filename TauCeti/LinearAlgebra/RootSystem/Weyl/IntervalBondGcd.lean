@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Coxeter.ChainProperty
+import TauCeti.GroupTheory.Coxeter.ChainProperty
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.ChainBond
 
 /-!

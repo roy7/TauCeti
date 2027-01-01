@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Semicontinuity.Basic
+import TauCeti.Topology.Semicontinuity.Basic
+public import Mathlib.Topology.Semicontinuity.Defs
+public import Mathlib.Order.LiminfLimsup
 
 /-!
 # Lower semicontinuous regularization

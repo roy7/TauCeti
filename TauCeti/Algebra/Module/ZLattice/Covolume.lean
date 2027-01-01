@@ -10,12 +10,14 @@ public import Mathlib.Analysis.Convex.Measure
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Algebra.Module.ZLattice.Dual
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.LinearAlgebra.Matrix.BilinearForm
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.LinearAlgebra.Matrix.BilinearForm
 
 import TauCeti.Algebra.Module.ZLattice.BilinFormDual
 import TauCeti.Analysis.InnerProductSpace.Gram.Basic
 import TauCeti.Analysis.InnerProductSpace.Gram.Hadamard
+import TauCeti.Algebra.Module.ZLattice.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The covolume of a lattice in an inner product space

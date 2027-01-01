@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Maps
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Grading
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.Semilinear
 public import TauCeti.LinearAlgebra.TensorProduct.ScalarExtension
 import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic

@@ -9,6 +9,7 @@ public import TauCeti.InformationTheory.FisherInformation.Basic
 
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Relative Fisher information

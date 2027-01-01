@@ -9,7 +9,7 @@ public import Mathlib.Order.Grade
 public import TauCeti.Order.Partition.Setoid
 
 import TauCeti.Order.Grade.MaxChain
-import TauCeti.Order.Partition.Cover
+public import TauCeti.Order.Partition.Cover
 
 /-!
 # The grading of the partition lattice

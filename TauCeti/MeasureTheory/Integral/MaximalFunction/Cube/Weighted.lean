@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.MeasureTheory.Integral.MaximalFunction.Cube
-public import TauCeti.MeasureTheory.Integral.MaximalFunction.WeightedUncentered
+import TauCeti.MeasureTheory.Integral.MaximalFunction.WeightedUncentered
 -- `TauCeti.MeasureTheory.Measure.WithDensity` is imported privately: it supplies
 -- `MeasurableEmbedding.map_withDensity_comp`, used only in proofs.
 import TauCeti.MeasureTheory.Measure.WithDensity

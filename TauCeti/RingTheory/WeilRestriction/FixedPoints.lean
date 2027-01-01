@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TensorProduct.BaseChange
+import TauCeti.Algebra.TensorProduct.BaseChange
 public import TauCeti.RingTheory.Invariant.ModuleDescent
-public import TauCeti.RingTheory.Smooth.FixedPointIdeal
+import TauCeti.RingTheory.Smooth.FixedPointIdeal
 public import TauCeti.RingTheory.WeilRestriction.Semilinear
-public import TauCeti.RingTheory.WeilRestriction.Smooth
+import TauCeti.RingTheory.WeilRestriction.Smooth
 import TauCeti.RingTheory.Invariant.Basic
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.RingTheory.Ideal.FixedPoint
+public import Mathlib.RingTheory.Smooth.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Fixed-point subschemes of Weil restrictions and Edixhoven's tame descent

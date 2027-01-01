@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Discrete
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Discrete
 public import Mathlib.Data.ZMod.Basic
 public import Mathlib.Topology.Instances.ZMod
 

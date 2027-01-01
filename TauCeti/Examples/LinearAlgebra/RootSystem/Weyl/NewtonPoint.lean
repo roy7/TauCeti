@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Examples.LinearAlgebra.RootSystem.HodgeInvariants
-public import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.NewtonPoint
+import TauCeti.LinearAlgebra.RootSystem.Weyl.IwahoriWeyl.NewtonPoint
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.Dominance
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.ExtendedAffine.Basic
 
 /-!
 # Newton points in Iwahori–Weyl groups: `GL₂` and a norm-one torus

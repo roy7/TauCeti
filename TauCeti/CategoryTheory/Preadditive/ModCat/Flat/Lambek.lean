@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Ideal
-public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
+import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Ideal
+import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Dual
 
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 import Mathlib.CategoryTheory.Generator.Abelian
 import TauCeti.CategoryTheory.Preadditive.ModCat.Baer.Basic
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Dual
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Flat.Basic
+public import TauCeti.CategoryTheory.Preadditive.ModCat.Tensor.Basic
 
 /-!
 # Lambek's criterion for modules over preadditive categories

@@ -10,6 +10,8 @@ public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Ideal
 import TauCeti.CategoryTheory.Monoidal.Shift
 import TauCeti.CategoryTheory.Monoidal.ZeroMorphisms
 import TauCeti.CategoryTheory.Triangulated.ThickPower
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+import TauCeti.CategoryTheory.Monoidal.Subcategory
 
 /-!
 # Thick tensor ideals and tensor-nilpotent morphisms to or from the unit

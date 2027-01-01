@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
+import TauCeti.KnotTheory.Grid.Differential.Square.OverlapOrder
 public import TauCeti.KnotTheory.Grid.Differential.Square.Repartition
-public import TauCeti.KnotTheory.Grid.Rectangle.Juxtaposition
+import TauCeti.KnotTheory.Grid.Rectangle.Juxtaposition
 import TauCeti.KnotTheory.Grid.CyclicInterval.Subdivision
+import TauCeti.KnotTheory.Grid.Rectangle.Swap
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Recutting a two-step grid rectangle decomposition sharing its terminal side column

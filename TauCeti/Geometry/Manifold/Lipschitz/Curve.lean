@@ -14,6 +14,7 @@ import TauCeti.Geometry.Manifold.ExtChartAt.Lipschitz
 import TauCeti.Order.Interval.Set.Piecewise
 import TauCeti.Topology.EMetricSpace.Lipschitz
 import TauCeti.Topology.EMetricSpace.Lipschitz.Union
+import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 
 /-!
 # Locally Lipschitz curves in a manifold

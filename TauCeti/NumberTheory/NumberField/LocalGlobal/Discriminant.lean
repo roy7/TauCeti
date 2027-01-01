@@ -10,6 +10,15 @@ public import TauCeti.NumberTheory.NumberField.LocalGlobal.DecompositionGroup
 public import TauCeti.RingTheory.DedekindDomain.Discriminant.Basic
 import TauCeti.NumberTheory.NumberField.LocalGlobal.Different.Exponent
 import TauCeti.RingTheory.DedekindDomain.Discriminant.Valuation
+import TauCeti.RingTheory.DedekindDomain.Different.Completion
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.InertiaDegree
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Ramification.Index
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeExtension
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The relative discriminant from the local discriminant exponents

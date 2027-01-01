@@ -10,6 +10,11 @@ public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 public import TauCeti.Algebra.Category.CommAlgCat.LaurentPolynomial
 public import TauCeti.CategoryTheory.CosetPresheaf
 import TauCeti.Algebra.AlgebraicGroup.Trivial
+import TauCeti.RingTheory.HahnSeries.PowerSeries
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Polynomial loop groups

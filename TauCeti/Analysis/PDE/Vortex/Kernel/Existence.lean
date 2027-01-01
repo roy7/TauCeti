@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Vortex.LogVariation
+import TauCeti.Analysis.PDE.Vortex.LogVariation
 public import TauCeti.Analysis.Complex.ZeroMultiplicity
 public import Mathlib.Data.Multiset.Fintype
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import TauCeti.Analysis.PDE.Vortex.ExteriorEstimate
 import TauCeti.Analysis.PDE.Vortex.PotentialSolve
 import TauCeti.Analysis.PDE.Vortex.Zeros
+public import TauCeti.Analysis.PDE.Vortex.Gauge.Fixed
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kernel elements of the vortex operator with prescribed poles

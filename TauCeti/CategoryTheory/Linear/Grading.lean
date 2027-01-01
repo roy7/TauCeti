@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.GradedModule.Shift
+import TauCeti.Algebra.Module.GradedModule.Shift
 public import TauCeti.CategoryTheory.Preadditive.SingleObj
 public import Mathlib.CategoryTheory.Linear.LinearFunctor
 public import Mathlib.RingTheory.GradedAlgebra.Basic
+public import TauCeti.Algebra.Module.GradedModule.Internal
 
 /-!
 # Internal gradings of linear categories

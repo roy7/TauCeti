@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
+import TauCeti.Analysis.Sobolev.WeakDeriv.Basic
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Iterated.Basic
-public import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
+import TauCeti.Analysis.Distribution.TemperedDistribution.TestFunction
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 import TauCeti.Analysis.Distribution.TemperedDistribution.Deriv
+public import Mathlib.Analysis.Distribution.TemperedDistribution
 
 /-!
 # Weak derivatives and tempered distributions

@@ -5,11 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Evaluation
-public import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.GlobalGeneration
-public import TauCeti.AlgebraicGeometry.ProjectiveBundle.UniversalProperty
-import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Evaluation
+import TauCeti.AlgebraicGeometry.LineBundle.RelativelyAmple.GlobalGeneration
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.UniversalProperty
+public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 import TauCeti.AlgebraicGeometry.ProjectiveBundle.Projection
+public import TauCeti.AlgebraicGeometry.LineBundle.GlobalGeneration.Relative
+import TauCeti.AlgebraicGeometry.ProjectiveBundle.QuotientOfMap.ClassifyingMap
+public import TauCeti.AlgebraicGeometry.ProjectiveBundle.Classifying
+public import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Relative projective maps from generated line bundles

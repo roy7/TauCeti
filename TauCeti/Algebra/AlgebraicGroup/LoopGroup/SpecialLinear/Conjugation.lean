@@ -9,6 +9,10 @@ public import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Basic
 public import TauCeti.Algebra.AlgebraicGroup.SpecialLinear.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.LoopGroup.Unramified
 import TauCeti.Algebra.Ring.SquareZero
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Loops of `SLₙ` with trivial image in `PGLₙ`

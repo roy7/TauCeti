@@ -6,12 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Sporadic.Presentation
-public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.One
 public import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.LeechVectors
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Triangles
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Two.Stabilizer
 import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.MatrixRelation
 import TauCeti.LinearAlgebra.IntegralLattice.Rank24.Leech.InnerProduct
+import TauCeti.GroupTheory.SpecificGroups.Sporadic.Conway.Sextet
+import TauCeti.InformationTheory.Coding.Binary.Golay.Automorphism
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The presented group of `Co₁` maps onto the Conway group

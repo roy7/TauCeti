@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Branching
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Split
 import TauCeti.Combinatorics.Young.StandardTableau.Reading
+import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal.Irreducible
+import TauCeti.LinearAlgebra.ExtendByZero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Corner scalars in the seminormal branching commutant

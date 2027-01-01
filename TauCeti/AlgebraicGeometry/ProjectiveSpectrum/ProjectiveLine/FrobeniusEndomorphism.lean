@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Power
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import Mathlib.RingTheory.Polynomial.Nilpotent
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Endomorphisms of the projective line over the relative Frobenius

@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.ArtinMap
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.ClassGroup
-public import TauCeti.Topology.Algebra.ContinuousMulEquiv
+import TauCeti.NumberTheory.NumberField.Global.Ideles.IdentityComponent.ClassGroup
+import TauCeti.Topology.Algebra.ContinuousMulEquiv
 
 import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.Group.Connected
 
 /-!
 # The kernel of the absolute global Artin map

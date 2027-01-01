@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.GradedAlgebra.SymmetricAlgebra.Pullback
 public import TauCeti.AlgebraicGeometry.RelativeSpec.BaseChange
+import TauCeti.CategoryTheory.Adjunction.Mates
 
 /-!
 # The relative spectrum of a symmetric algebra

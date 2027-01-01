@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Algebra.Opposite
 public import Mathlib.Algebra.Star.Subalgebra
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
-public import TauCeti.Analysis.InnerProductSpace.Isometry
+import TauCeti.Analysis.InnerProductSpace.Isometry
 
 import Mathlib.Algebra.Module.Submodule.EqLocus
 

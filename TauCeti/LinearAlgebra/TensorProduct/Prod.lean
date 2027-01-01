@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.TensorProduct.Prod
-public import TauCeti.Algebra.Algebra.Prod
+import TauCeti.Algebra.Algebra.Prod
 
 /-!
 # Tensor products with binary products

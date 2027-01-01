@@ -9,7 +9,7 @@ public import Mathlib.RingTheory.Ideal.Over
 public import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 public import Mathlib.RingTheory.Norm.Transitivity
 public import TauCeti.LinearAlgebra.Determinant.Projective.Basic
-public import TauCeti.RingTheory.TensorProduct.Maps
+import TauCeti.RingTheory.TensorProduct.Maps
 public import TauCeti.RingTheory.IsTensorProduct.Pushout
 -- The localization criteria are used only in the proof of transitivity, and
 -- `baseChangeTowerAlgEquiv` and its comparison with `rTensor` are used only in the proof of

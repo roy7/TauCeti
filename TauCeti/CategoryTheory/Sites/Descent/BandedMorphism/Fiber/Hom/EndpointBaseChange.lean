@@ -7,6 +7,8 @@ module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.BaseChange
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.EndpointTransport
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Base change of the fibre morphism sheaves commutes with endpoint transport

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.ConnectedMap
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
+import TauCeti.AlgebraicTopology.Homotopy.Relative.ConnectedMap
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Disk
 public import TauCeti.Topology.Homotopy.MappingCylinder
 public import TauCeti.Topology.CWComplex.Classical.CWType
-public import TauCeti.Topology.CWComplex.Classical.Cylinder
+import TauCeti.Topology.CWComplex.Classical.Cylinder
 import TauCeti.Topology.Homotopy.Extension.CWComplex
 import TauCeti.Topology.Homotopy.Homotopic.Rel
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Exact
+public import TauCeti.AlgebraicTopology.Homotopy.Relative.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Whitehead's theorem

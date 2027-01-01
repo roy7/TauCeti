@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-public import TauCeti.Analysis.Complex.RealChart
+import TauCeti.Analysis.Complex.RealChart
 public import TauCeti.Geometry.Symplectic.Floer.Plane.Basic
 public import TauCeti.Geometry.Symplectic.Floer.Pullback
 import TauCeti.Analysis.Complex.EquivRealProd
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The height chart of a PSS plane

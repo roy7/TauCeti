@@ -14,6 +14,7 @@ import TauCeti.GroupTheory.Perm.Cycle.Enumeration
 import TauCeti.GroupTheory.Perm.ProdCongr
 import TauCeti.Order.MinMax
 import TauCeti.SetTheory.Cardinal.Finite
+public import TauCeti.GroupTheory.Perm.Basic
 
 /-!
 # The number of orbits of a permutation

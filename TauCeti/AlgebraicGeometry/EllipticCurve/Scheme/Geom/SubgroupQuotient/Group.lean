@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicGeometry.GroupScheme.Degree
 import TauCeti.AlgebraicGeometry.GroupScheme.CharZero
 import TauCeti.AlgebraicGeometry.GroupScheme.TranslationQuotient
 import TauCeti.CategoryTheory.Monoidal.Cartesian.CommGrp
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The group law on the quotient of an elliptic curve

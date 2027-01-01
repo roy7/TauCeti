@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Ideal.AffineBlowup.Presentation
-public import TauCeti.RingTheory.Kaehler.Hypersurface
+import TauCeti.RingTheory.Ideal.AffineBlowup.Presentation
+import TauCeti.RingTheory.Kaehler.Hypersurface
 public import TauCeti.RingTheory.Regular.RegularSequence
 
 import Mathlib.RingTheory.Kaehler.Polynomial
 import TauCeti.RingTheory.FittingIdeal.BaseChange
 import TauCeti.RingTheory.FittingIdeal.Determinant
 import TauCeti.RingTheory.FittingIdeal.Matrix
+public import TauCeti.RingTheory.Ideal.AffineBlowup.Basic
+public import TauCeti.RingTheory.FittingIdeal.Basic
+public import Mathlib.RingTheory.Kaehler.Basic
 
 /-!
 # Jacobian ideal of an affine blowup chart

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Affinoid.Basic
 public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.ClosedImmersion.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Closed immersions of affinoid adic spaces from quotient mappings

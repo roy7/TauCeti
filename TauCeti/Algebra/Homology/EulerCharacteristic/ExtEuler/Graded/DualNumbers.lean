@@ -5,9 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Ext.Finite
+import TauCeti.Algebra.Category.GradedModuleCat.Ext.Finite
 public import TauCeti.Algebra.Homology.EulerCharacteristic.ExtEuler.Graded.Basic
 public import TauCeti.Algebra.Homology.Ext.GradedDualNumbers
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.TrivSqZeroExt.Finite
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The graded dual numbers: internally finite but not `Ext`-bounded

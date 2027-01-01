@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.RestrictScalars.FirstOrder.Mixed.Twist
 public import TauCeti.Algebra.Lie.Current.AdjointLift.BaseChange.Sugawara
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+public import Mathlib.Algebra.CharP.Invertible
 
 /-!
 # Mixed restrictions along two differentials on `PGL₂`-opers are loop equivariant

@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Flux.CompactSupport.Endpoint
 import TauCeti.Geometry.Symplectic.Hamiltonian.Complete
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The compactly supported Hamiltonian group

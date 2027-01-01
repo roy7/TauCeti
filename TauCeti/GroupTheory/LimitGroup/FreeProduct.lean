@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.LimitGroup.ResiduallyFree
 import TauCeti.GroupTheory.GroupAlgGeom.FreeDiscrimination
 import TauCeti.GroupTheory.GroupAlgGeom.FreeProduct
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Free products with a fully residually free group

@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
-public import TauCeti.Algebra.Homology.LinearYoneda
+import TauCeti.Algebra.Homology.LinearYoneda
+public import Mathlib.Algebra.Homology.LinearYonedaObj
 
 /-!
 # Simplicial cochains as functions on simplices

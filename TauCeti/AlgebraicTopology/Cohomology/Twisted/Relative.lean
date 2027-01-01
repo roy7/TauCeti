@@ -9,6 +9,8 @@ public import Mathlib.Algebra.Homology.HomologySequenceLemmas
 public import TauCeti.AlgebraicTopology.Cohomology.Relative
 public import TauCeti.AlgebraicTopology.Cohomology.Twisted.Basic
 public import TauCeti.AlgebraicTopology.Singular.Twisted.Functoriality
+import TauCeti.Algebra.Homology.HomologicalComplex.Projective.LinearYoneda
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Relative singular cohomology with local coefficients

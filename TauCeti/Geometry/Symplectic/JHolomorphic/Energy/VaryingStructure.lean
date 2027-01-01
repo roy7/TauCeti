@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.CompactSupport
+import TauCeti.Geometry.Symplectic.AlmostComplex.Topology
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.CompactSupport
 import TauCeti.Geometry.Symplectic.Area.Basic
 import TauCeti.Geometry.Symplectic.Duality
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # The `L²` estimate of Cauchy--Riemann operators with domain-dependent structures

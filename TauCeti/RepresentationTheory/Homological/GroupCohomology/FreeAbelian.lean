@@ -22,6 +22,7 @@ import TauCeti.RepresentationTheory.Rep.OfModuleMonoidAlgebra
 import TauCeti.RingTheory.KoszulComplex.Basis
 import TauCeti.RingTheory.KoszulComplex.FreeAbelian
 import TauCeti.RingTheory.KoszulComplex.Resolution
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # Group cohomology of a free abelian group of finite rank

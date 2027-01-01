@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.Dual
-public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+import TauCeti.Algebra.Coalgebra.Comodule.Finite.Preadditive
+public import TauCeti.Algebra.Coalgebra.Comodule.Finite.Basic
+public import TauCeti.Algebra.Coalgebra.Comodule.Preadditive
 
 /-!
 # Duals of finite projective comodules

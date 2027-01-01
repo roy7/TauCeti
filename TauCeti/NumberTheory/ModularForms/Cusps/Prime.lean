@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Cusps.Residue
-public import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.NumberTheory.ModularForms.Cusps.Residue
+import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
 import TauCeti.Data.ZMod.Divisibility
 import Mathlib.Algebra.Field.ZMod
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Index
+public import TauCeti.NumberTheory.ModularForms.Cusps.ConstantTerm
 
 /-!
 # Constant terms at prime level

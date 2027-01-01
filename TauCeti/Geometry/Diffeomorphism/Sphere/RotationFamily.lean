@@ -8,14 +8,16 @@ module
 public import TauCeti.Analysis.InnerProductSpace.PlaneRotation
 public import TauCeti.Geometry.Diffeomorphism.Covered
 public import TauCeti.Geometry.Diffeomorphism.Sphere
-public import TauCeti.Geometry.Manifold.Degree.Homological
+import TauCeti.Geometry.Manifold.Degree.Homological
 public import TauCeti.Geometry.Manifold.Degree.SphereRotation
-public import TauCeti.Geometry.Manifold.IsManifold.Prod
-public import TauCeti.Topology.Algebra.OrthogonalGroup
+import TauCeti.Geometry.Manifold.IsManifold.Prod
+import TauCeti.Topology.Algebra.OrthogonalGroup
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Geometry.Sphere.Connected
 import TauCeti.Geometry.Sphere.Equator
+public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The rotation family of a sphere as a family of diffeomorphisms, and `2`-covering of odd spheres

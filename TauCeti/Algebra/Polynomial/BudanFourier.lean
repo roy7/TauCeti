@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Polynomial.FourierSequence
-public import TauCeti.Algebra.Polynomial.Roots
-public import TauCeti.Algebra.Polynomial.Sturm.Jumps
+import TauCeti.Algebra.Polynomial.Roots
+import TauCeti.Algebra.Polynomial.Sturm.Jumps
 import TauCeti.FieldTheory.RealClosure.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-! # The Budan–Fourier theorem
 

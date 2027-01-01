@@ -6,6 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.RiemannSurface.FlatLine
+import TauCeti.Geometry.Manifold.Instances.Quotient
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The flat line of the trivial character

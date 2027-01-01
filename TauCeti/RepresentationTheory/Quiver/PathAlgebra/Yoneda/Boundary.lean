@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Ext.Projective.FirstBoundary
+import TauCeti.Algebra.Homology.Ext.Projective.FirstBoundary
 public import TauCeti.RepresentationTheory.Quiver.PathAlgebra.Yoneda.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The sign of the degree-one arrow cocycle of a free path algebra

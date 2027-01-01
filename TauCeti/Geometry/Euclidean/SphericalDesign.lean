@@ -8,7 +8,7 @@ module
 public import Mathlib.MeasureTheory.Constructions.HaarToSphere
 public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 public import TauCeti.Analysis.MvPolynomial.InnerProductSpace
-public import TauCeti.Analysis.MvPolynomial.Sphere
+import TauCeti.Analysis.MvPolynomial.Sphere
 
 /-!
 # Spherical designs and the Delsarte–Goethals–Seidel bounds

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Submersion.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Adjoint
+import TauCeti.Geometry.Manifold.Riemannian.Adjoint
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
-public import TauCeti.Geometry.Manifold.VectorField.Related
+import TauCeti.Geometry.Manifold.VectorField.Related
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 
 /-!

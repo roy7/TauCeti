@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
-public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.ImaginaryAxis
+import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Gauss
+import TauCeti.Analysis.SpecialFunctions.JacobiTheta.ImaginaryAxis
 public import Mathlib.Analysis.SpecialFunctions.OrdinaryHypergeometric
 import TauCeti.Analysis.Complex.ReImTopology
 import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Hypergeometric
 import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Limits
+public import TauCeti.Analysis.SpecialFunctions.JacobiTheta.Modulus
+public import TauCeti.Analysis.SpecialFunctions.EllipticIntegral.Legendre
+public import Mathlib.Analysis.SpecialFunctions.ArithmeticGeometricMean
+import TauCeti.Analysis.SpecialFunctions.OrdinaryHypergeometric
 
 /-!
 # The arithmetic-geometric mean, Jacobi's formula and inversion

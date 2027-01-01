@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.GradedModuleCat.Shift
+import TauCeti.Algebra.Category.GradedModuleCat.Shift
 public import Mathlib.CategoryTheory.Preadditive.Injective.Basic
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
 
 /-!
 # Homogeneous extensions into injective graded modules

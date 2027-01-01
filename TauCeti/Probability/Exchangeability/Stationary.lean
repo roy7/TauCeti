@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Contractability
+import TauCeti.Probability.Exchangeability.Contractability
 public import TauCeti.Probability.Process.PathLaw.ProcessShift
+public import TauCeti.Probability.Exchangeability.Basic
+import TauCeti.Probability.Process.PathLaw.Shift
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
 
 /-!
 # Exchangeable laws are stationary

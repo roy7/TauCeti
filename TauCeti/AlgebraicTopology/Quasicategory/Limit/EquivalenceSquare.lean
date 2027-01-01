@@ -10,6 +10,7 @@ import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Edge
 import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
 import TauCeti.AlgebraicTopology.Quasicategory.Limit.Pasting
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.Pushout
 
 /-!
 # Squares with an edge which is an equivalence

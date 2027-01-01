@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Yamabe.Energy
+import TauCeti.Analysis.PDE.Yamabe.Energy
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.Analysis.SpecialFunctions.Pow.PowSign
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.MeasureTheory.Integral.AbsRpow
 import TauCeti.MeasureTheory.Integral.ContinuousMap
+public import TauCeti.Analysis.PDE.Yamabe.ConformalLaplacian
+public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Total
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # The Yamabe quotient and its Euler–Lagrange equation

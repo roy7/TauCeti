@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Hyperfunction.Localization
 import TauCeti.Analysis.Complex.Runge.Approximation
 import TauCeti.Analysis.Complex.Runge.Basic
 import TauCeti.Analysis.Distribution.Support
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The embedding of distributions into one-dimensional hyperfunctions

@@ -13,6 +13,7 @@ import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Rank.One
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Normal
 import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Forget
 import TauCeti.AlgebraicGeometry.SpecialFiber.Normal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Normality of the standard chain incidence scheme in quotient rank one

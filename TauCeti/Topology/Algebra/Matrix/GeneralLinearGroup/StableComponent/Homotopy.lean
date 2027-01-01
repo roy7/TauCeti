@@ -9,6 +9,9 @@ public import Mathlib.Topology.ContinuousMap.Algebra
 public import Mathlib.Topology.Homotopy.Basic
 public import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.StableComponent.Basic
 public import TauCeti.Topology.ContinuousMap.Algebra
+public import Mathlib.Topology.Homotopy.Contractible
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Homotopy invariance of the stable component group of continuous functions

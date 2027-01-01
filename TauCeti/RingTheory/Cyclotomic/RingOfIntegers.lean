@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.Cyclotomic.Basic
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
 import TauCeti.NumberTheory.Cyclotomic.Aut
+import TauCeti.RingTheory.Polynomial.Cyclotomic.Roots
 
 /-!
 # Exact cyclotomic integers and the ring of integers

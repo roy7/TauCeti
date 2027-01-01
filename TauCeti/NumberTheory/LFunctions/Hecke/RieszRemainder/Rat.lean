@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Meromorphic.ZeroFree
 public import TauCeti.NumberTheory.LFunctions.Hecke.FamilyRieszRemainder
 import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.ExplicitFormula
 import TauCeti.NumberTheory.DirichletCharacter.Primitive.Riesz.RayClass
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Bounds for rational ray class Riesz remainders

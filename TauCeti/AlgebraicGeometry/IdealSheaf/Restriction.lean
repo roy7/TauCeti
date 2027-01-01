@@ -5,8 +5,10 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
-public import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+import TauCeti.AlgebraicGeometry.IdealSheaf.Pullback
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
+public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+public import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-!
 # Restriction of ideal sheaves

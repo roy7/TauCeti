@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
-public import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
-public import TauCeti.Algebra.HopfAlgebra.Augmentation
+import TauCeti.Algebra.Coalgebra.Comodule.Convolution.Basic
+import TauCeti.Algebra.HopfAlgebra.Augmentation
 public import Mathlib.RingTheory.Ideal.Height
 import TauCeti.Algebra.Coalgebra.Convolution
 import TauCeti.LinearAlgebra.End.Basic
 import TauCeti.LinearAlgebra.End.LocallyNilpotent
 import TauCeti.LinearAlgebra.End.TensorProduct
+public import TauCeti.Algebra.Bialgebra.Augmentation
 
 /-!
 # Translations of an affine group

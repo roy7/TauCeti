@@ -16,6 +16,8 @@ import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
 import TauCeti.Geometry.Symplectic.Finrank
 import TauCeti.LinearAlgebra.Multilinear.SectionalPolarization
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Berger's mixed-component estimate, strict quarter pinching, and Fubini–Study sharpness

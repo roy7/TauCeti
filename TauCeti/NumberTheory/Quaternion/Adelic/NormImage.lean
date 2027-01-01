@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
+import TauCeti.NumberTheory.NumberField.Global.Adeles.Place.Basic
 public import TauCeti.NumberTheory.Quaternion.Ramification.Basic
 import TauCeti.Algebra.Quaternion.Map
 import TauCeti.NumberTheory.NumberField.Global.Adeles.Basic
@@ -13,6 +13,11 @@ import TauCeti.NumberTheory.Quaternion.NormImage
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.ClassGroup
 import TauCeti.RingTheory.DedekindDomain.SelmerGroup
 import TauCeti.RingTheory.Henselian.BinaryForm
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.Place
+public import Mathlib.NumberTheory.NumberField.AdeleRing
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.ResidueField.Basic
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.Henselian.Basic
 
 /-!
 # The ideles that are reduced norms from an adelic quaternion algebra

@@ -6,9 +6,9 @@ Authors: Claude
 module
 
 public import Mathlib.GroupTheory.Nilpotent
-public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.Basic
+import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Commutator.Basic
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Kostant.RootSubgroup.Elementary.Basic
-public import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.GroupTheory.Commutator.Basic
 import TauCeti.Algebra.Group.Subgroup.Normalizer
 
 /-!

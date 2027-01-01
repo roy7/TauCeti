@@ -16,6 +16,10 @@ import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.LinearSlice
 import TauCeti.Topology.Algebra.Module.Equiv.Fin
 import TauCeti.Topology.OpenPartialHomeomorph.Composition
+import TauCeti.Analysis.Analytic.Submanifold.Transport
+import TauCeti.Geometry.Manifold.ContMDiff.Analytic
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Products, analytic isomorphisms, embeddings, and induced atlases for analytic submanifolds

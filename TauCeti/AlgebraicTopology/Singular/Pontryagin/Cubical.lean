@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
+import TauCeti.AlgebraicTopology.Singular.Cubical.Kunneth
 public import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.Cycles
 public import TauCeti.AlgebraicTopology.Singular.Pontryagin.Basic
+public import TauCeti.Topology.Category.TopCat.MonObj
+public import TauCeti.AlgebraicTopology.Singular.Cubical.CrossProduct.Complex
+public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cubical and the singular Pontryagin products

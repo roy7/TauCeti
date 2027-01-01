@@ -5,13 +5,15 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.ArcLength
-public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import TauCeti.Geometry.Manifold.Riemannian.ArcLength
+import TauCeti.Geometry.Manifold.Riemannian.Distance
 public import Mathlib.Topology.MetricSpace.Holder
-public import TauCeti.Geometry.Manifold.Riemannian.EDistComparison
+import TauCeti.Geometry.Manifold.Riemannian.EDistComparison
 import TauCeti.Geometry.Manifold.Riemannian.Distance.Length
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.CauchySchwarz
 import TauCeti.Topology.MetricSpace.Holder
+public import TauCeti.Geometry.Manifold.PiecewisePath
+public import TauCeti.Geometry.Manifold.Riemannian.Energy
 
 /-!
 # Distance controlled by curve energy

@@ -7,10 +7,10 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.Gal
 public import Mathlib.NumberTheory.DirichletCharacter.GaussSum
-public import TauCeti.NumberTheory.GaussSum.Basic
-public import TauCeti.NumberTheory.DirichletCharacter.Conductor
-public import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
-public import TauCeti.NumberTheory.MulChar.Basic
+import TauCeti.NumberTheory.GaussSum.Basic
+import TauCeti.NumberTheory.DirichletCharacter.Conductor
+import TauCeti.NumberTheory.LegendreSymbol.AddCharacter
+import TauCeti.NumberTheory.MulChar.Basic
 public import Mathlib.Analysis.Fourier.ZMod
 public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import TauCeti.Algebra.Group.AddChar.Basic

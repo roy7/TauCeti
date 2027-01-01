@@ -8,6 +8,9 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.Ramification
 public import TauCeti.Geometry.Symplectic.JHolomorphic.GeneralizedTangent
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The generalized tangent bundle and critical points of composites

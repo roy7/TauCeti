@@ -7,9 +7,12 @@ module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LocalFrame
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Basic
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import all TauCeti.Geometry.Manifold.Riemannian.Sol.Basic
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The Levi-Civita connection of Sol

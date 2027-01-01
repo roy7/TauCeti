@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Norm
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.ArtinMap.Valuation
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Norm
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.ArtinMap.Valuation
 public import TauCeti.RingTheory.Valuation.Ramification.DecompositionGroup.Basic
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.ArtinMap
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.RingTheory.Valuation.Ramification.Group
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Choosing a Frobenius Artin preimage with the required norm

@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.SecondCountable
+import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.SecondCountable
 
 import Mathlib.Topology.Connected.LocallyConnected
 import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Existence
@@ -13,6 +13,12 @@ import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Involutive
 import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Overlap
 import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Topology
 import TauCeti.Geometry.Manifold.Topology
+import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.WeakEmbeddedness
+public import TauCeti.Geometry.Manifold.Distribution.IntegralManifold.Basic
+public import TauCeti.Geometry.Manifold.Distribution
+public import TauCeti.Geometry.Manifold.Distribution.Horizontal
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Global leaves of involutive distributions

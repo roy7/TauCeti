@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Basic
-public import TauCeti.Analysis.Normed.Operator.Dense.Basic
+import TauCeti.Analysis.Normed.Operator.Dense.Basic
+public import Mathlib.Analysis.Normed.Operator.Basic
 
 /-!
 # Yosida approximations of partial linear operators

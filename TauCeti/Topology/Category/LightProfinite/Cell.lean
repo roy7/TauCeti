@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Data.Nat.Pairing
 public import TauCeti.Topology.Category.LightProfinite.Approximation
-public import TauCeti.Topology.Category.LightProfinite.AsLimit
+import TauCeti.Topology.Category.LightProfinite.AsLimit
 
 /-!
 # Indexing the cells of a light profinite set by the convergent sequence

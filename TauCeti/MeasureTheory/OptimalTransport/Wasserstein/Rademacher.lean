@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.KantorovichRubinstein
+import Mathlib.Topology.Separation.CompletelyRegular
 
 /-!
 # The `W₁`-distance from the Rademacher law to a symmetric law

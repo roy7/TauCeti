@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Linearization.Pullback
 public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The linearized Floer operator on the ends of the pair of pants

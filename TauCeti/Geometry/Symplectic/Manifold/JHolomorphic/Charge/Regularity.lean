@@ -15,6 +15,8 @@ import TauCeti.Geometry.Symplectic.Manifold.CauchyRiemann
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Charge.Multiplicity
 import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic.Regularity
 import TauCeti.LinearAlgebra.Complex.Determinant
+import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Regularity of the support of a positive cohomology assignment at its smooth points

@@ -7,7 +7,9 @@ module
 
 public import TauCeti.RepresentationTheory.Tensor.Induction.Resolution
 public import TauCeti.RepresentationTheory.Tensor.Pi.Prepend
-public import TauCeti.RepresentationTheory.Tensor.Pi.Resolution
+import TauCeti.RepresentationTheory.Tensor.Pi.Resolution
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Tensor products of tensor-induced resolutions

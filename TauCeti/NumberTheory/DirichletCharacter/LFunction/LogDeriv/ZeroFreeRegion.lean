@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.GrowthNearOne
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.GrowthNearOne
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.Bounds
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.Basic
 import Mathlib.Analysis.Calculus.MeanValue
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Entire
 
 /-!
 # A zero-free region with a bound for the logarithmic derivative

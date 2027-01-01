@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.ScatteringDiagram.Path.Product
+import TauCeti.Data.Finset.NoncommProd
 
 /-!
 # Wall transport after deleting identity labels

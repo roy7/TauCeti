@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.DataEstimate
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.DataEstimate
 import TauCeti.Analysis.Holder.C2HolderBoundary.Ball
 import TauCeti.Analysis.Holder.C2HolderBoundary.Chart
 import TauCeti.Analysis.Normed.Group.Lipschitz
@@ -13,6 +13,12 @@ import TauCeti.Analysis.PDE.EnergyForm.ChangeOfVariables.Homothety
 import TauCeti.MeasureTheory.Function.Lp.Dilation
 import TauCeti.MeasureTheory.Function.Lp.Translation
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables.Bounds
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 
 /-!
 # The global `C^{1,β}` estimate for the Dirichlet problem under dilations of the domain

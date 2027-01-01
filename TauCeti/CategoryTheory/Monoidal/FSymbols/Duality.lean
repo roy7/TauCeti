@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Rigid.Basic
-public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
+import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.FusionBasis
 import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Extraction
+public import TauCeti.CategoryTheory.Monoidal.FSymbols.Model.Pentagon
+import TauCeti.CategoryTheory.Linear.Endomorphism
+import Mathlib.LinearAlgebra.Matrix.Nonsingular
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Duality of simple objects and F-symbols

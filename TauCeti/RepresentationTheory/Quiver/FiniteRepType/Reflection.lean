@@ -7,9 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.FiniteRepType.Basic
 public import TauCeti.RepresentationTheory.Quiver.Reflection.Admissible
-public import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
-public import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.FullyFaithful
+import TauCeti.RepresentationTheory.Quiver.Reflection.Source.Indecomposable
+import TauCeti.RepresentationTheory.Quiver.Reflection.Indecomposable
 
 /-!
 # Finite representation type does not depend on reflecting at a sink or a source

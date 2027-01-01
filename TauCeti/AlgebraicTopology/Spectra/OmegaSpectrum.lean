@@ -7,6 +7,11 @@ module
 
 public import TauCeti.AlgebraicTopology.Spectra.LevelFactorization
 public import TauCeti.AlgebraicTopology.Spectra.Stabilization
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
 
 /-!
 # Ω-spectra and stabilization mapping spaces

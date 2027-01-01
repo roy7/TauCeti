@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Green.WindingWeight.Bound
-public import TauCeti.Analysis.Green.WindingWeight.FiniteSum
+import TauCeti.Analysis.Green.WindingWeight.Bound
+import TauCeti.Analysis.Green.WindingWeight.FiniteSum
 public import Mathlib.Topology.UniformSpace.UniformConvergence
 import TauCeti.MeasureTheory.Integral.Kernel.Potential
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import TauCeti.Analysis.Green.WindingWeight.Basic
+import TauCeti.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+import TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # `L¹` convergence of winding weights

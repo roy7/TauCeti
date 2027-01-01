@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Algebra.GelfandFormula
-public import TauCeti.Analysis.Matrix.Normed
+import TauCeti.Analysis.Matrix.Normed
 public import TauCeti.Probability.MarkovChain.AbsoluteSpectralGap
 public import TauCeti.Probability.MarkovChain.Mixing
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs

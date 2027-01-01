@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.ModularCharacter
-public import TauCeti.MeasureTheory.Group.Action
-public import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+import TauCeti.MeasureTheory.Group.ModularCharacter
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.FundamentalDomain.Discrete
+public import Mathlib.MeasureTheory.Group.ModularCharacter
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import TauCeti.Algebra.GroupAction.OrbitRelQuotient
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite covolume forces unimodularity

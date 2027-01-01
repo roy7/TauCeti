@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
-public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Level
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Stabilizer
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import TauCeti.Geometry.Lie.Subgroup.Stabilizer
+public import TauCeti.Geometry.Lie.FundamentalVectorField
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Locally free points of a symplectic toric manifold are free

@@ -7,11 +7,13 @@ module
 
 public import Mathlib.Analysis.Distribution.Sobolev
 public import Mathlib.Analysis.Distribution.Support
-public import TauCeti.Analysis.Fourier.LittlewoodPaley.BesselPotential
+import TauCeti.Analysis.Fourier.LittlewoodPaley.BesselPotential
 import TauCeti.Analysis.Complex.NormSq
 import TauCeti.Analysis.Distribution.TemperedDistribution.LittlewoodPaley
 import TauCeti.Analysis.Fourier.L2Multiplier.Basic
 import TauCeti.MeasureTheory.Function.Lp.Star
+import TauCeti.MeasureTheory.Function.Lp.SquareFunction
+public import TauCeti.Analysis.Calculus.BumpFunction.LittlewoodPaley.Inhomogeneous
 
 /-!
 # Bessel-potential norms of series of spectrally localized pieces

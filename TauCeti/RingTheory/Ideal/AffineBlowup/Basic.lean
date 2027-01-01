@@ -14,6 +14,7 @@ import TauCeti.RingTheory.Ideal.Operations
 import TauCeti.RingTheory.Ideal.Span.Pair
 import TauCeti.RingTheory.Regular.RegularSequence
 import Mathlib.RingTheory.Flat.Localization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Affine blowup algebras

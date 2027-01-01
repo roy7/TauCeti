@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.Complex.NormalizedDeterminant
 public import TauCeti.Analysis.Normed.Operator.Rotation.Loop
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Basis
 public import TauCeti.Geometry.Symplectic.ConleyZehnder.FrameChange
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Maslov index of a loop of unitary maps

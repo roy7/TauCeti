@@ -12,6 +12,9 @@ import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Coordinates
 import TauCeti.LinearAlgebra.Determinant.Basic
 import TauCeti.LinearAlgebra.Determinant.Cons
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Topology.Algebra.Module.FiniteDimension
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The punctured plane as a neighbourhood of the zero section of `T*S¹`

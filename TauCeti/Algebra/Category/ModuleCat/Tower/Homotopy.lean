@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.DerivedLimit
 public import TauCeti.Algebra.Homology.HomotopyCategory.MappingCocone.Homotopy
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Homotopy-coherent maps of countable towers

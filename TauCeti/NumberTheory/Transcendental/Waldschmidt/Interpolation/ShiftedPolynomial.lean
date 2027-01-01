@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.HilbertFunction
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Multiplicity
-public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Rank
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Multiplicity
+import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Rank
 import TauCeti.Algebra.MvPolynomial.Equiv
 import TauCeti.RingTheory.Polynomial.DegreeLT
 import Mathlib.Algebra.CharZero.Infinite
+public import TauCeti.NumberTheory.Transcendental.Waldschmidt.Interpolation.Matrix
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Analysis.Complex.Trigonometric
 
 /-!
 # Shifted polynomial representatives of Waldschmidt Laurent families

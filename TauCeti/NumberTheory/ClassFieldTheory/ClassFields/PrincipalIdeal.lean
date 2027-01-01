@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.ClassGroup.ExtendedHom
-public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
+import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RayClassField
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.RingClass.Field
 import TauCeti.NumberTheory.ClassFieldTheory.ClassFields.HilbertTower
 import TauCeti.NumberTheory.NumberField.Global.Ideles.IdealExtension
 import TauCeti.NumberTheory.NumberField.RingOfIntegers.Transport
 import TauCeti.RingTheory.ClassGroup.Extension
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Principal Ideal Theorem

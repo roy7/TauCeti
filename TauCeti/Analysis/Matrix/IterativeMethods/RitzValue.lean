@@ -7,13 +7,19 @@ module
 
 public import Mathlib.RingTheory.Polynomial.Chebyshev
 public import TauCeti.Analysis.Matrix.EnergyNorm
-public import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos
+import TauCeti.Analysis.Matrix.SpectralMeasure.Lanczos
 import TauCeti.Analysis.Matrix.Eigenvalues.Basic
 import TauCeti.Analysis.Matrix.Eigenvalues.Interlacing
 import TauCeti.Analysis.MeanInequalities.WeightedMean
 import TauCeti.Analysis.OrthogonalPolynomials.LargestZero
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Chebyshev.ShiftedResidual
 import TauCeti.LinearAlgebra.Matrix.DotProduct
+public import TauCeti.LinearAlgebra.Matrix.Arnoldi
+public import TauCeti.Analysis.OrthogonalPolynomials.Zeros
+import TauCeti.Analysis.Matrix.SpectralMeasure.Moments
+import TauCeti.Analysis.Matrix.SpectralMeasure.Support
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Vector
+import TauCeti.Analysis.Matrix.Spectrum
 
 /-!
 # The extreme Ritz values

@@ -20,7 +20,7 @@ import Mathlib.Tactic.FieldSimp
 import TauCeti.LinearAlgebra.End.Fitting.Basic
 import TauCeti.LinearAlgebra.End.Prod
 import TauCeti.LinearAlgebra.End.Stable
-import TauCeti.LinearAlgebra.Prod
+public import TauCeti.LinearAlgebra.Prod
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
 
 /-!

@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Ring.Quotient.Basic
-public import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.Continuity
 public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.ClosedIdeal
 public import Mathlib.Topology.Algebra.Algebra.Equiv
+public import TauCeti.RingTheory.Affinoid.Basic
+import TauCeti.Analysis.Normed.Group.Quotient
 
 /-!
 # Quotient norms and the topology of affinoid algebras

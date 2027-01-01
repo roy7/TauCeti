@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.Fricke.LevelOne
-public import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
+import TauCeti.NumberTheory.ModularForms.Fricke.LevelOne
+import TauCeti.NumberTheory.ModularForms.LevelOne.QExpansion
 public import Mathlib.NumberTheory.Padics.PadicVal.Basic
+public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
+public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The auxiliary form `E₄ - 5 ^ 4 · V₅ E₄` at level `5`

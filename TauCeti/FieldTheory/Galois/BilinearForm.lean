@@ -19,6 +19,8 @@ import TauCeti.LinearAlgebra.BilinearForm.Classification
 import TauCeti.Topology.Algebra.MulAction.Discrete
 import TauCeti.RepresentationTheory.GaloisDescent.NonabelianH1
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Nonabelian.ConjClasses
+import Mathlib.CategoryTheory.Category.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Forms of a bilinear form and nonabelian Galois cohomology

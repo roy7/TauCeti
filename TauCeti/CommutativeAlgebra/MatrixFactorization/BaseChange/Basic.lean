@@ -9,10 +9,11 @@ public import Mathlib.LinearAlgebra.TensorProduct.Projective
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Basic
 public import TauCeti.Algebra.Homology.Periodic.Duplex.Basic
 public import TauCeti.Algebra.Category.ModuleCat.ChangeOfRings
-public import TauCeti.CategoryTheory.Linear.FullSubcategory
-public import TauCeti.Algebra.Category.FGModuleCat.Basic
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.CategoryTheory.Linear.FullSubcategory
+import TauCeti.Algebra.Category.FGModuleCat.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 public import Mathlib.RingTheory.Flat.TorsionFree
+public import TauCeti.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-!
 # Reducing matrix factorizations to two-periodic complexes

@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Derivation.ScalarOperator.Gauge
+import TauCeti.RingTheory.Derivation.ScalarOperator.Gauge
+public import TauCeti.RingTheory.Derivation.ScalarOperator.Companion
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperUnitriangular.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Factorization of the scalar operator of a bidiagonal system

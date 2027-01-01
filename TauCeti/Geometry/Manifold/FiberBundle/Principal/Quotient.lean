@@ -10,6 +10,7 @@ public import TauCeti.Geometry.Manifold.FiberBundle.MapFiber
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient
 import TauCeti.Geometry.Manifold.Algebra.LieGroup
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Lie.Interior
 
 /-!
 # Free proper quotients are smooth principal bundles

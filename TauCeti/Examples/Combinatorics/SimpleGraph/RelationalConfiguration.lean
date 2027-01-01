@@ -9,6 +9,10 @@ import TauCeti.Combinatorics.SimpleGraph.RelationalConfiguration
 import TauCeti.Combinatorics.SimpleGraph.Maps
 import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
 import TauCeti.Combinatorics.SimpleGraph.ExtensionProperty
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Regression examples: relational configurations and simple graphs

@@ -8,9 +8,12 @@ module
 public import Mathlib.Algebra.Homology.QuasiIso
 public import Mathlib.Topology.Defs.Filter
 public import Mathlib.CategoryTheory.Functor.ReflectsIso.Jointly
-public import TauCeti.RepresentationTheory.Smooth.Invariants.Exact
+import TauCeti.RepresentationTheory.Smooth.Invariants.Exact
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Exact
 import TauCeti.RepresentationTheory.Stabilizer
+public import TauCeti.RepresentationTheory.Smooth.Invariants
+public import TauCeti.RepresentationTheory.Smooth.Abelian
+public import TauCeti.Topology.Algebra.Group.Profinite.UnitProOrder
 
 /-!
 # Detecting isomorphisms and quasi-isomorphisms by invariants

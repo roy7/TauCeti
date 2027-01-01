@@ -12,7 +12,7 @@ public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 import Mathlib.Algebra.Algebra.Subalgebra.Tower
 import Mathlib.Algebra.MonoidAlgebra.MapDomain
-import Mathlib.RingTheory.AlgebraTower
+public import Mathlib.RingTheory.AlgebraTower
 
 /-!
 # Invariant polynomials of a permutation group and their orbit-sum basis

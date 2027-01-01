@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.LinearChart
+import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.PL.LinearChart
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.LinearExtension.HalfSpace
 import TauCeti.AlgebraicTopology.SimplicialComplex.Subdivision.Edgewise.Subcomplex
@@ -19,6 +19,8 @@ import TauCeti.Geometry.Manifold.SmoothTriangulation.Differential
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Edgewise
 import TauCeti.Geometry.Manifold.SmoothTriangulation.StarImmersion
 import TauCeti.Geometry.Manifold.SmoothTriangulation.Immersion
+public import TauCeti.Geometry.Manifold.PLGroupoid.Basic
+public import TauCeti.AlgebraicTopology.SimplicialComplex.Realization.Star.Basic
 
 /-!
 # Compact smooth manifolds are PL manifolds

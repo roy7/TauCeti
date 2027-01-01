@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
@@ -17,6 +17,7 @@ import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Rescale
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Basic
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Bilinear
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Precomposition with a local diffeomorphism or local isometry of the source

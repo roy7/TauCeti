@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Duality
+import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Duality
 public import TauCeti.CategoryTheory.Bicategory.Adjunction.Precomp
 public import TauCeti.CategoryTheory.Bicategory.Adjunction.Postcomp.Basic
 public import Mathlib.CategoryTheory.Adjunction.FullyFaithful
+public import TauCeti.CategoryTheory.DoubleCategory.WalkingAdjunction.Basic
 
 /-!
 # Cancelling whiskering in the mixed walking-adjunction hom-categories

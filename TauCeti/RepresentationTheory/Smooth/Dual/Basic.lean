@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Smooth.Basic
-public import TauCeti.RepresentationTheory.Intertwining
+import TauCeti.RepresentationTheory.Intertwining
 public import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.Dual.DoubleDual
+import TauCeti.RepresentationTheory.Stabilizer
 
 /-!
 # The smooth dual of a representation

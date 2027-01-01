@@ -17,6 +17,7 @@ import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.Geometry.Symplectic.Complex.TwoDim
 import TauCeti.LinearAlgebra.Complex.Determinant
 import TauCeti.Topology.Algebra.Module.Determinant
+public import TauCeti.Geometry.Symplectic.Complex.Module.Basic
 
 /-!
 # Conformal real linear maps of the complex line

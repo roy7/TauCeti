@@ -10,6 +10,8 @@ public import TauCeti.Algebra.AlgebraicGroup.Product
 public import TauCeti.Algebra.Bialgebra.Hom.Representable
 public import TauCeti.RingTheory.Norm.FullSetOfSections.Basic
 public import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Katz–Mazur generators of finite flat group schemes

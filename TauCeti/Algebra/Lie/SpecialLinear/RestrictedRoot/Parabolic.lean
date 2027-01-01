@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Overalgebra
-public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Positive
+import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Overalgebra
+import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.Positive
 public import TauCeti.Algebra.Lie.SpecialLinear.RestrictedRoot.RootPairing
 import TauCeti.LinearAlgebra.Matrix.Block
+public import TauCeti.Algebra.Lie.CartanInvolution.RestrictedRoot.Parabolic.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Standard parabolic subalgebras of `𝔰𝔩_n(ℝ)` are block upper triangular

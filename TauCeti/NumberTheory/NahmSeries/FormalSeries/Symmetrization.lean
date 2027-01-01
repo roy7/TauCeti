@@ -11,6 +11,7 @@ import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Data.Nat.Choose.Basic
 import TauCeti.LinearAlgebra.Matrix.Block.Diag
 import TauCeti.RingTheory.MvPowerSeries.Rename
+import TauCeti.RingTheory.MvPowerSeries.Equiv
 
 /-!
 # The product of a formal Nahm series with its image under `q ↦ q⁻¹`

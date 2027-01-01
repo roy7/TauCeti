@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.BlochGroup.ModifiedBloch.Exterior
-public import TauCeti.RingTheory.BlochGroup.SmallField
+import TauCeti.RingTheory.BlochGroup.SmallField
 import Mathlib.RingTheory.ZMod.UnitsCyclic
 
 /-!

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.WitnessCocycle
+public import TauCeti.CategoryTheory.Abelian.FunctorCohomology.Basic
 
 /-!
 # Witnessed cocycle classes in degree one

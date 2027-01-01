@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Process.Predictable.Basic
 public import TauCeti.Probability.Finance.BlackScholes.Hedge
+public import Mathlib.Probability.Process.Predictable
 
 /-!
 # Predictable Black–Scholes delta hedges

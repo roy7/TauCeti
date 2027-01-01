@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Pullback.SmoothMap
 public import TauCeti.Analysis.Distribution.WaveFrontSet.Product
-public import TauCeti.Analysis.Distribution.WaveFrontSet.Product.Cone
+import TauCeti.Analysis.Distribution.WaveFrontSet.Product.Cone
 public import TauCeti.Analysis.Distribution.WaveFrontSet.TensorProduct
 import TauCeti.Analysis.Distribution.TestFunction.Postcomp
 import TauCeti.Analysis.Distribution.TestFunction.Prod
@@ -16,7 +16,8 @@ import TauCeti.Analysis.Distribution.WaveFrontSet.Sobolev.Tempered
 import TauCeti.Analysis.Fourier.Continuous
 import TauCeti.Analysis.Fourier.Prod
 import TauCeti.Analysis.Fourier.Mollifier
-import TauCeti.Analysis.InnerProductSpace.ProdL2
+public import TauCeti.Analysis.InnerProductSpace.ProdL2
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The product of distributions as a pullback along the diagonal

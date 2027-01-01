@@ -7,12 +7,14 @@ module
 
 public import Mathlib.RingTheory.PowerSeries.Derivative
 public import TauCeti.Analysis.Normed.Ring.Ultra
-public import TauCeti.NumberTheory.Padics.Basic
+import TauCeti.NumberTheory.Padics.Basic
 public import TauCeti.RingTheory.PowerSeries.Subst.Subring
 import TauCeti.NumberTheory.Padics.Factorial
 import TauCeti.RingTheory.PowerSeries.GaussNorm.CoeffBound
 import TauCeti.RingTheory.PowerSeries.Rescale
 import TauCeti.RingTheory.PowerSeries.Substitution
+public import Mathlib.NumberTheory.Padics.PadicNumbers
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # A derivative bound for integral p-adic series

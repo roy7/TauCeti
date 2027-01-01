@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Continuation.Compactness.SolutionSet.Connecting
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Monotone continuation cylinders between orbits of equal action are stationary

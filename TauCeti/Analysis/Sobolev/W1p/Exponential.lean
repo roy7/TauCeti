@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.Poincare.Planar
+import TauCeti.Analysis.Sobolev.Poincare.Planar
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
 import TauCeti.Data.Nat.Factorial.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Bounds
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Sobolev.W1p.Density
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
+public import Mathlib.Analysis.FunctionalSpaces.SobolevInequality
+public import TauCeti.Analysis.Sobolev.W1p.Basic
 
 /-!
 # Square integrability of `exp u - 1` for planar Sobolev functions

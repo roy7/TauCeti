@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.FormalScheme.Basic
-public import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
+import TauCeti.AlgebraicGeometry.FormalScheme.Spf.Stalk
 public import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.Algebra.Regular.SMul
 import TauCeti.AlgebraicGeometry.FormalScheme.SectionsTopology
 import TauCeti.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.Regular.Localization.Basic
+public import Mathlib.RingTheory.RingHom.Flat
 
 /-!
 # Locally noetherian formal schemes

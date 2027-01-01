@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Classes
+import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Classes
 
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.LinearMap.Ker
 import TauCeti.NumberTheory.Height.Northcott
 import TauCeti.RingTheory.DedekindDomain.SInteger.ClassGroup
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.Volume
+public import TauCeti.NumberTheory.DiophantineApproximation.Subspace.ApproxProd
+public import Mathlib.NumberTheory.Height.NumberField
 
 /-!
 # Reduction of the Subspace Theorem to approximation domains

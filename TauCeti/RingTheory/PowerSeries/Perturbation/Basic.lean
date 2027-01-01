@@ -7,6 +7,9 @@ module
 
 public import TauCeti.RingTheory.PowerSeries.GaussNorm
 import TauCeti.Analysis.Normed.Group.Ultra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Stability of Gauss norms and dominant coefficients

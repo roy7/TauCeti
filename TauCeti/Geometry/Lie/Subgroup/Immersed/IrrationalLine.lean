@@ -15,6 +15,7 @@ import TauCeti.NumberTheory.Real.Irrational
 import TauCeti.Topology.Algebra.Group.Strict
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.LocallyConstant.Lindelof
+public import Mathlib.Analysis.RCLike.Lemmas
 
 /-!
 # The irrational line as an immersed Lie subgroup

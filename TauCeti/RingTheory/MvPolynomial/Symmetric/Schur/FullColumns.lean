@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Bialternant
+public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Prepending full columns to a shape

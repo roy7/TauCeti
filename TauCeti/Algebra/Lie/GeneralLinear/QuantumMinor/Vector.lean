@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Commutator
+import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Commutator
 import Mathlib.GroupTheory.Perm.Fin
 import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.FirstBorder
 import TauCeti.Data.Fin.Tuple.Basic
+public import TauCeti.Algebra.Lie.GeneralLinear.QuantumMinor.Basic
+public import Mathlib.Algebra.Lie.OfAssociative
 
 /-!
 # Vector commutators of quantum minors

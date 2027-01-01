@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.AdjoinRoot
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import Mathlib.RingTheory.SimpleRing.Basic
 public import TauCeti.AlgebraicGeometry.Sites.Big.StructureSheaf
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
 
 /-!
 # Examples: values of `𝔾_a`, `𝔾_m` and `μ_n` on the big site

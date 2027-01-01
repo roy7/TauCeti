@@ -8,6 +8,10 @@ module
 public import TauCeti.QuantumGroups.QuantumInteger.Factorial
 
 import Mathlib.Data.Nat.Choose.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Algebra.EuclideanDomain.Field
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Quantum factorials and divided powers at the parameter `-q`

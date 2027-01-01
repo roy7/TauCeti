@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Sheafify
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Equivalence
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.Over
+public import TauCeti.AlgebraicGeometry.Sites.Etale.Over.Basic
 
 /-!
 # Cohomology on a localized small étale site

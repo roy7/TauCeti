@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Curves.CoherentSheaf.NumericalClass
-public import TauCeti.CategoryTheory.Abelian.StabilityFunction.RankDegree
+import TauCeti.CategoryTheory.Abelian.StabilityFunction.RankDegree
 import TauCeti.AlgebraicGeometry.VectorBundle.Reduced
 import TauCeti.CategoryTheory.GrothendieckGroup.HNFiltration
 import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+public import TauCeti.CategoryTheory.Abelian.StabilityFunction.Basic
+public import TauCeti.CategoryTheory.Abelian.HNFiltration
+public import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.GenericRank
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Abelian
+import TauCeti.AlgebraicGeometry.FinitelyPresentedSheaf.Colimits
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Harder–Narasimhan filtrations of coherent sheaves on a curve

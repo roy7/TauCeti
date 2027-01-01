@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
+import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.Connected
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.UnipotentRadical
-public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.Connected
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Generated.UnipotentRadical
+import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Smooth
+public import TauCeti.Algebra.Lie.G2.ShortRoot.PrimeField.Carrier
+import Mathlib.Combinatorics.SimpleGraph.Init
+import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
+public import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Reductivity of the short-root G₂ carrier over `𝔽₃`

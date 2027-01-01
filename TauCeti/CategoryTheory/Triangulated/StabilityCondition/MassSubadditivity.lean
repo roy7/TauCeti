@@ -11,6 +11,8 @@ import TauCeti.CategoryTheory.GrothendieckGroup.Triangulated.Heart
 import TauCeti.CategoryTheory.Triangulated.Slicing.TStructure
 import TauCeti.CategoryTheory.Triangulated.StabilityCondition.LocalInjectivity
 import TauCeti.Data.Fin.PartialProd
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration
+import TauCeti.CategoryTheory.GrothendieckGroup.EulerCharacteristic
 
 /-!
 # The mass is subadditive on distinguished triangles

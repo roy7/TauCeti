@@ -15,6 +15,13 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.OffFinset
 import TauCeti.Geometry.Symplectic.Floer.Tameness
 import TauCeti.Geometry.Symplectic.Floer.Trajectory.Contractible
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.Levels
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Manifold
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Broken limits of Floer pairs of pants in a closed manifold

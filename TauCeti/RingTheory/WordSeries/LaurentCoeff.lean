@@ -10,6 +10,8 @@ public import TauCeti.Algebra.FreeMonoid.ToFreeGroup
 public import TauCeti.RingTheory.WordSeries.Polynomial
 import TauCeti.Data.Finsupp.Fiber
 import TauCeti.RingTheory.HahnSeries.Summable
+import TauCeti.LinearAlgebra.FreeAlgebra
+import TauCeti.RingTheory.HahnSeries.PowerSeries
 
 /-!
 # Laurent coefficients of word series

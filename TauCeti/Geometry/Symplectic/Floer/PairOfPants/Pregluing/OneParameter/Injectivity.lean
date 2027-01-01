@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Constraint
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.Constraint
 import TauCeti.Analysis.Calculus.Deriv.LevelCrossing
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Dynamics.Flow.Translation
@@ -13,6 +13,8 @@ import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Compactness.End.UniformLimi
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Pregluing.OneParameter.Basic
 import TauCeti.Topology.Order.Compact
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Gluing.Constraint
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing
 
 /-!
 # Glued Floer pairs of pants with different gluing parameters are different

@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Determinant.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Smooth
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.SmoothConnected
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.BaseChange
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Coordinate.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
+import TauCeti.Algebra.AlgebraicGroup.Tangent.InvariantDerivation
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.DualNumber
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.FiniteType
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The tangent Lie algebra of the general linear group

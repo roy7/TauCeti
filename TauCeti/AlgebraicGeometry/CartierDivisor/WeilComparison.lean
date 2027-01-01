@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
+import TauCeti.AlgebraicGeometry.CartierDivisor.Picard
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Cartier.Inverse
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LineBundle
+public import TauCeti.AlgebraicGeometry.CartierDivisor.Representation
+import TauCeti.AlgebraicGeometry.Scheme.Regular
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Comparing the Cartier and Weil divisor sheaves on a curve

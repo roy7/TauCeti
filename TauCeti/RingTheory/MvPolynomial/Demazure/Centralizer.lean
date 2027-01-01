@@ -6,8 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.MvPolynomial.Demazure.Basic
-public import TauCeti.RingTheory.MvPolynomial.End
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Adjacent
+import TauCeti.RingTheory.MvPolynomial.End
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Adjacent
+import TauCeti.Algebra.Algebra.Bilinear
+public import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The centralizer of polynomial nilHecke operators

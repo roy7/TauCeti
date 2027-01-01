@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Milnor.Basic
-public import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
-public import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
+import TauCeti.Algebra.Category.ModuleCat.Tower.TowerLim
+import TauCeti.Algebra.Homology.HomotopyCategory.KInjective
+public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
 
 /-!
 # Limits of towers of complexes of modules as K-injective replacements

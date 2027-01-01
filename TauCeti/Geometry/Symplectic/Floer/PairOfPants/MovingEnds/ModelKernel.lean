@@ -14,6 +14,8 @@ import TauCeti.Analysis.SpecialFunctions.SmoothTransition.Integral
 import TauCeti.Geometry.Symplectic.Floer.Linearization.Quadratic
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.SmoothTransitionIntegral
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Regularity
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The kernel of the quadratic model on spheres with moving input ends

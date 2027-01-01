@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import TauCeti.Algebra.HopfAlgebra.HopfIdeal.SchematicClosure
-public import TauCeti.RingTheory.Ideal.SchematicClosure
+import TauCeti.RingTheory.Ideal.SchematicClosure
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Schematic closures and base change of Hopf ideals

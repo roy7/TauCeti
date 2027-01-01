@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.TranslationFlow
+import TauCeti.MeasureTheory.Measure.TranslationFlow
 public import TauCeti.Probability.BrownianMotion.TwoSided
+public import TauCeti.Topology.MappingSpace.TranslationFlow
 
 /-!
 # The Brownian translation flow

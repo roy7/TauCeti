@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.AdmissibleBaseChange
+import TauCeti.CategoryTheory.Exact.AdmissibleBaseChange
+public import TauCeti.CategoryTheory.Exact.Functor
 
 /-!
 # The exact structure induced along an exact functor

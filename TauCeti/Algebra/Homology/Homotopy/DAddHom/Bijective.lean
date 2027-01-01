@@ -9,6 +9,7 @@ public import TauCeti.Algebra.Homology.Homotopy.DAddHom.Basic
 import TauCeti.Algebra.Homology.Homotopy
 import TauCeti.LinearAlgebra.Pi.Idempotent
 import TauCeti.RingTheory.Idempotents.Triangular
+import TauCeti.LinearAlgebra.Pi.Map
 
 /-!
 # Bijectivity of the differential plus a contraction

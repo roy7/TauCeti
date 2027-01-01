@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Canonical.Bas
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 import Mathlib.Geometry.Manifold.Complex
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Nowhere vanishing holomorphic differentials

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Little
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LowPass
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Little
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LowPass
+public import TauCeti.Analysis.Sobolev.BesselPotential.Besov
 
 /-!
 # The closure of the Schwartz functions in the Besov spaces `B^s_{p,q}`, `q < ∞`

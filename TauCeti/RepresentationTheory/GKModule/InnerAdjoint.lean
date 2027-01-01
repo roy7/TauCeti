@@ -8,14 +8,18 @@ module
 public import TauCeti.Algebra.Lie.Orthogonal.ComplexAd
 public import TauCeti.Analysis.Matrix.L2OpNorm
 public import TauCeti.Geometry.Lie.Adjoint.Representation.Complexification
-public import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
-public import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
+import TauCeti.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+import TauCeti.RepresentationTheory.GKModule.InfinitesimalCharacter
 import TauCeti.Algebra.Lie.GeneralLinear.InnerAutomorphism
 import TauCeti.Algebra.Lie.UniversalEnveloping.InnerAutomorphism
 import TauCeti.Algebra.Matrix.BaseChange
 import TauCeti.Geometry.Lie.Adjoint.Units.InnerAutomorphism
 import TauCeti.Geometry.Lie.EnvelopingAlgebra.Center
 import Mathlib.Analysis.Complex.Polynomial.Basic
+public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
+public import TauCeti.Algebra.Lie.UniversalEnveloping.InfinitesimalCharacter.Basic
+public import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
+public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
 
 /-!
 # Infinitesimal characters for real Lie groups acting by inner automorphisms, such as `GLₙ(ℝ)`

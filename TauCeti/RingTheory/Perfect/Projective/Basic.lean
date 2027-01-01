@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.Perfect
-public import TauCeti.RingTheory.FittingIdeal.Projective.Basic
-public import TauCeti.RingTheory.FittingIdeal.Semilinear
-public import TauCeti.RingTheory.Ideal.Idempotent.FG
+import TauCeti.RingTheory.FittingIdeal.Projective.Basic
+import TauCeti.RingTheory.FittingIdeal.Semilinear
+import TauCeti.RingTheory.Ideal.Idempotent.FG
+public import Mathlib.Algebra.Module.FinitePresentation
 
 /-!
 # Finitely presented Frobenius modules over a perfect ring are projective

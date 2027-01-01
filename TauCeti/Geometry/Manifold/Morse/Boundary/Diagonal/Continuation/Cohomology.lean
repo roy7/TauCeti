@@ -8,6 +8,8 @@ module
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Cochain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Cohomology
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Diagonal.Continuation.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Continuation naturality of the mod-two Morse cup product on cohomology

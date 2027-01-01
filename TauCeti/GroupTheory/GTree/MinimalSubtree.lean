@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.GTree.Bridge
-public import TauCeti.GroupTheory.GTree.OrbitHull
+import TauCeti.GroupTheory.GTree.Bridge
+import TauCeti.GroupTheory.GTree.OrbitHull
+public import TauCeti.GroupTheory.GTree.Axis
+import TauCeti.Combinatorics.Quiver.Symmetric
 
 /-!
 # The minimal invariant subtree of a subgroup

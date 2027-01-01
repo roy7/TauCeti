@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianScheme.Basic
-public import TauCeti.AlgebraicGeometry.Rigidity.Fiber
+import TauCeti.AlgebraicGeometry.Rigidity.Fiber
 import TauCeti.AlgebraicGeometry.Fibers.ResidueField
 import TauCeti.AlgebraicGeometry.Morphisms.Smooth.GeometricallyReduced
 import TauCeti.CategoryTheory.Comma.Over

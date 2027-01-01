@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Isotropic.ZeroExtension
+import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Isotropic.ZeroExtension
 public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Reaction.ODE
+public import TauCeti.Analysis.InnerProductSpace.AlgebraicCurvature.Isotropic.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Analysis.Calculus.Deriv.Comp
 
 /-!
 # PIC preservation by the reaction ODE gives PIC2 preservation

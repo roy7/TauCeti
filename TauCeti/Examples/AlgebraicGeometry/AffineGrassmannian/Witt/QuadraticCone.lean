@@ -7,6 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.AffineGrassmannian.Witt.QuadraticCone.Basic
 import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Nat.Notation
 
 /-!
 # Checks for the quadratic cone chart

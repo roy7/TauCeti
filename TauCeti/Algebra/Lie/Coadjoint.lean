@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Lie.Prod
 public import Mathlib.LinearAlgebra.Dual.Defs
 public import Mathlib.LinearAlgebra.Quotient.Bilinear
 public import TauCeti.Algebra.Lie.Basic
-public import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.Quotient.Prod
 
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import TauCeti.Algebra.Lie.Dual

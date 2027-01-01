@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.TwoForm
+import TauCeti.Topology.Algebra.Module.Alternating.Wedge.TwoForm
 import TauCeti.LinearAlgebra.BilinearMap.Multilinear
+public import TauCeti.Topology.Algebra.Module.Alternating.Wedge.Pow.Basic
 
 /-!
 # The square of a taming form on two complex planes

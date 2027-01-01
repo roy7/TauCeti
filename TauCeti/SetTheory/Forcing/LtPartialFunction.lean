@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.SetTheory.Cardinal.Regular
-public import TauCeti.Order.PFilter.Generic
+import TauCeti.Order.PFilter.Generic
 public import TauCeti.SetTheory.Forcing.ChainCondition
 public import TauCeti.SetTheory.Forcing.Distributive
 public import TauCeti.SetTheory.Forcing.FinitePartialFunction

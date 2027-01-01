@@ -6,13 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.DG.Fibration
-public import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.HomotopyGroup.WeakHomotopyEquivalence
 import TauCeti.Algebra.Homology.DG.Module.Filtration
 import TauCeti.AlgebraicTopology.Singular.Cubical.MonoidAlgebra.WeakHomotopyEquivalence
 import TauCeti.AlgebraicTopology.Singular.Fibration.Cubical.Deformation
 import TauCeti.Geometry.Manifold.Morse.CriticalPoints.Band
 import TauCeti.Geometry.Manifold.Morse.Deformation
 import TauCeti.Topology.Homotopy.SerreFibration.MooreReplacement
+public import TauCeti.Topology.PathSpace.Moore.Pullback
+import TauCeti.Algebra.Homology.DG.Module.Augmentation
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The fibration theorem for the DG Morse complex, one critical level at a time

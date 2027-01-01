@@ -9,13 +9,13 @@ module
 -- `TauCeti.Algebra.tensorOpAlgEquivMatrix`, of which everything below is an instance, and it
 -- re-exports `TauCeti.Algebra.CentralSimple.Degree` (hence `TauCeti.Algebra.deg`) together with
 -- the `⊗[ℝ]` notation and the matrix algebras, which is why none of those is imported again here.
-public import TauCeti.Algebra.CentralSimple.Opposite
+import TauCeti.Algebra.CentralSimple.Opposite
 -- `TauCeti.Algebra.Central.Quaternion` is imported publicly for two reasons: `ℍ[ℝ]` occurs in every
 -- statement below, and it is the instance `TauCeti.Quaternion.instIsCentral` proved there that puts
 -- `ℍ[ℝ]` in the scope of the opposite isomorphism at all. It re-exports
 -- `Mathlib.Algebra.Quaternion`, hence the `ℍ[·]` notation, quaternion conjugation
 -- `Quaternion.starAe`, and `Quaternion.finrank_eq_four`.
-public import TauCeti.Algebra.Central.Quaternion
+import TauCeti.Algebra.Central.Quaternion
 -- `Mathlib.Data.Real.Basic` is imported publicly because the field structure on `ℝ` is what makes
 -- the statements below typecheck: the public imports above reach `Mathlib.Algebra.Quaternion`,
 -- which supplies `ℍ[·]` over an arbitrary base but not `ℝ` itself, so without this import `ℝ` is
@@ -29,6 +29,8 @@ public import Mathlib.LinearAlgebra.Complex.Module
 -- `TauCeti.Quaternion.complexTensorAlgEquivMatrix`.
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import TauCeti.Algebra.CentralSimple.Splitting
+public import Mathlib.Algebra.Quaternion
+public import Mathlib.RingTheory.TensorProduct.Basic
 
 /-!
 # Splitting the real quaternions

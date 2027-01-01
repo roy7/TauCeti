@@ -23,6 +23,10 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Degree
 import Mathlib.LinearAlgebra.Dimension.Constructions
 -- Proof-only: the `module` tactic.
 import Mathlib.Tactic.Module
+import Mathlib.RingTheory.PiTensorProduct
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The subring `ℤ[π_q]` of the endomorphism ring

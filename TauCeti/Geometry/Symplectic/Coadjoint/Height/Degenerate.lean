@@ -8,6 +8,13 @@ module
 public import Mathlib.GroupTheory.DoubleCoset
 public import TauCeti.Geometry.Symplectic.Coadjoint.Height.Weyl
 import TauCeti.Topology.Algebra.Group.Quotient.Basic
+import TauCeti.Geometry.Lie.Subgroup.Weyl.AdjointOrbit
+import TauCeti.Geometry.Lie.Subgroup.Weyl.Finite
+import TauCeti.Geometry.Lie.Adjoint.Representation.Stabilizer
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import TauCeti.Geometry.Lie.Adjoint.InvariantForm
+public import TauCeti.Geometry.Lie.Adjoint.Representation.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Critical sets of degenerate heights on coadjoint orbits

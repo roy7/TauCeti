@@ -14,6 +14,7 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
 import TauCeti.Analysis.Calculus.UniformLimitsDeriv
 import TauCeti.Analysis.Holder.Jet.Bounds
 import TauCeti.Analysis.Holder.MeanValue
+import TauCeti.Topology.MetricSpace.Holder
 
 /-!
 # Bounded `C^{k,α}` maps of every order

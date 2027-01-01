@@ -7,12 +7,14 @@ module
 
 public import Mathlib.Probability.Combinatorics.BinomialRandomGraph.Defs
 public import Mathlib.Probability.Independence.InfinitePi
-public import TauCeti.Probability.Distributions.SetBernoulli
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
-public import TauCeti.Data.Sym.Sym2
-public import TauCeti.Probability.Independence.DisjointBlocks
+import TauCeti.Probability.Distributions.SetBernoulli
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.Data.Sym.Sym2
+import TauCeti.Probability.Independence.DisjointBlocks
 import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.Probability.Independence.Basic
+public import TauCeti.Probability.StochasticOrder.UpperSets
+public import TauCeti.Combinatorics.SimpleGraph.Maps
 
 /-!
 # Finite edge patterns and restriction laws of binomial random graphs

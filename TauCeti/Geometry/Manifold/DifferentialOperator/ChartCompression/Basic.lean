@@ -20,6 +20,7 @@ import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Square
 import TauCeti.Geometry.Manifold.VectorBundle.Section.TestFunction
 import TauCeti.Topology.OpenPartialHomeomorph.Basic
+import TauCeti.Analysis.Distribution.TestFunction.Basic
 
 /-!
 # Differential operators on a manifold, compressed to a chart

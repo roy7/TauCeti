@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.RandomWalk.Group.DirichletForm
-public import TauCeti.Probability.RandomWalk.Group.OperatorNorm
+import TauCeti.Probability.RandomWalk.Group.DirichletForm
+import TauCeti.Probability.RandomWalk.Group.OperatorNorm
 import TauCeti.Topology.Algebra.InfiniteSum.Group
 import TauCeti.Topology.Algebra.InfiniteSum.Real
+public import TauCeti.Probability.RandomWalk.Group.Expansion
+public import TauCeti.Probability.RandomWalk.Group.Basic
+import TauCeti.Analysis.Normed.Lp.DiscreteConvolution
+public import TauCeti.Analysis.Normed.Lp.L2Norm
+import TauCeti.Algebra.Group.Action.Pointwise.Finset
 
 /-!
 # Expansion and the spectral radius of a symmetric walk

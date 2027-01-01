@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Deformation
-public import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Deformation
+import TauCeti.AlgebraicTopology.Singular.Fibration.Skeleton
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import TauCeti.AlgebraicTopology.Singular.Relative
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Homology of a Serre fibration over a base that deforms into a subspace

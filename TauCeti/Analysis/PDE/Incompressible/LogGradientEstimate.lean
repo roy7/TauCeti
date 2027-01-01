@@ -8,14 +8,14 @@ module
 public import Mathlib.Analysis.FunctionalSpaces.BesselPotentialSpace
 public import Mathlib.Analysis.SpecialFunctions.Log.PosLog
 public import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
-public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
+import TauCeti.Analysis.FunctionalSpaces.BesovSpace.Basic
 public import TauCeti.Analysis.InnerProductSpace.Complexification
 public import TauCeti.Analysis.PDE.Incompressible.Vorticity.Basic
 public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
 import TauCeti.Analysis.Distribution.Sobolev
 import TauCeti.Analysis.Distribution.TemperedDistribution.Deriv
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
-import TauCeti.Analysis.FunctionalSpaces.BesovSpace.FourierMultiplier
+public import TauCeti.Analysis.FunctionalSpaces.BesovSpace.FourierMultiplier
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LineDeriv
 import TauCeti.Analysis.FunctionalSpaces.BesovSpace.LogInterpolation
 import TauCeti.Analysis.InnerProductSpace.Adjoint.SubAdjoint
@@ -28,6 +28,7 @@ import TauCeti.Analysis.SpecialFunctions.Log.PosLog
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.MeasureTheory.Measure.OpenPos
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The logarithmic estimate of Beale, Kato and Majda

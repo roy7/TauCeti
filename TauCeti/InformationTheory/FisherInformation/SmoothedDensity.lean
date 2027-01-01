@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.InformationTheory.FisherInformation.Relative
+import TauCeti.InformationTheory.FisherInformation.Relative
 public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
 
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
@@ -17,6 +17,8 @@ import TauCeti.Probability.DenoisingDiffusion.Tweedie
 import TauCeti.Probability.Distributions.Gaussian.Affine
 import TauCeti.Probability.Distributions.Gaussian.Multivariate
 import TauCeti.Probability.Distributions.Gaussian.Sum.Multivariate
+public import TauCeti.InformationTheory.FisherInformation.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Fisher information of a law smoothed by Gaussian noise

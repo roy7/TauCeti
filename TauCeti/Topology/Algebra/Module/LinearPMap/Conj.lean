@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Topology.Algebra.Module.LinearPMap
 public import TauCeti.LinearAlgebra.LinearPMap.Conj
-public import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
+import TauCeti.Topology.Algebra.Module.LinearPMap.ArrowCongr
 public import TauCeti.Topology.Algebra.Module.LinearPMap.Intertwining
 
 /-!

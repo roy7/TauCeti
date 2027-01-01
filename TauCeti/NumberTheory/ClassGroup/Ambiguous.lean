@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassGroup.Equiv
+import TauCeti.NumberTheory.ClassGroup.Equiv
 
 import TauCeti.GroupTheory.FixedSubgroup
 import TauCeti.RingTheory.ClassGroup.Basic
 import TauCeti.RingTheory.FractionalIdeal.Operations
 import TauCeti.RingTheory.Invariant.Basic
+public import Mathlib.RingTheory.ClassGroup.ExtendedHom
 
 /-!
 # Ambiguous ideal classes

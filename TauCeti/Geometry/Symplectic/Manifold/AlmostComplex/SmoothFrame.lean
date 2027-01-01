@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Frame
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.ContMDiff
 
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional

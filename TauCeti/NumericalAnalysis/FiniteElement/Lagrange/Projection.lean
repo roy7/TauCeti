@@ -10,6 +10,11 @@ public import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.Conformity
 public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
 import TauCeti.NumericalAnalysis.FiniteElement.Lagrange.ScottZhang.Approximation
 import TauCeti.NumericalAnalysis.FiniteElement.SobolevSeminorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # L² projection onto continuous Lagrange functions

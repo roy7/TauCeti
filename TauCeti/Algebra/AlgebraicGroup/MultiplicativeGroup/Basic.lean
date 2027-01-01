@@ -7,8 +7,9 @@ module
 
 public import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 public import TauCeti.Algebra.AlgebraicGroup.CharacterValue
-public import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
-public import TauCeti.Algebra.Polynomial.Laurent.Augmentation
+import TauCeti.Algebra.AlgebraicGroup.FunctorOfPoints
+import TauCeti.Algebra.Polynomial.Laurent.Augmentation
+public import TauCeti.Algebra.Polynomial.Laurent.Basic
 
 /-!
 # The multiplicative group example

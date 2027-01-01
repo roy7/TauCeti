@@ -6,12 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.AdjoinRoot
-public import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Ramification
+import TauCeti.AlgebraicGeometry.Morphisms.CodimensionOne.Ramification
 
 import TauCeti.AlgebraicGeometry.ResidueField
 import TauCeti.AlgebraicGeometry.Scheme.DiscreteValuationStalk
 import TauCeti.AlgebraicGeometry.Scheme.Stalk.Specializes
 import TauCeti.RingTheory.DiscreteValuationRing.MinimalPrime
+public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
+public import Mathlib.AlgebraicGeometry.ResidueField
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 
 /-!
 # Codimension-one points of covers outside a divisor

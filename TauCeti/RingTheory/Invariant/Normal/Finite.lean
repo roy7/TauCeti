@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Invariant.Localization
+import TauCeti.RingTheory.Invariant.Localization
 public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 import Mathlib.RingTheory.LocalProperties.Basic
 import Mathlib.RingTheory.Ideal.GoingUp

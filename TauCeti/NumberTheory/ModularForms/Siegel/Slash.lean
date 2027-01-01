@@ -5,16 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.GenusOne
+import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.GenusOne
 public import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Manifold
-public import TauCeti.Geometry.Shimura.AutomorphicBundles.ClassicalForms.Slash
+import TauCeti.Geometry.Shimura.AutomorphicBundles.ClassicalForms.Slash
 public import TauCeti.NumberTheory.ModularForms.Siegel.Weight
-public import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
+import TauCeti.RepresentationTheory.ClassicalGroups.Determinant
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Algebra.Group.AutomorphyFactor.Map
 import TauCeti.Analysis.Calculus.ContDiff.Matrix
 import TauCeti.Analysis.Complex.SiegelUpperHalfSpace.Topology
 import TauCeti.NumberTheory.ModularForms.Basic
+public import Mathlib.NumberTheory.ModularForms.SlashActions
 
 /-!
 # Slash operators for Siegel modular forms

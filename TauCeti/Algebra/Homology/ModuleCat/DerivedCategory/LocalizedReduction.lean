@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 public import Mathlib.Algebra.Category.ModuleCat.Localization
-public import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
-public import TauCeti.Algebra.Homology.DerivedCategory.Linear
+import TauCeti.Algebra.Homology.DerivedCategory.ExactFunctor
+import TauCeti.Algebra.Homology.DerivedCategory.Linear
 import TauCeti.Algebra.Category.ModuleCat.Localization
 import TauCeti.Algebra.Homology.DerivedCategory.TStructure
 import TauCeti.CategoryTheory.Linear.Endomorphism
+import TauCeti.CategoryTheory.Limits.Shapes.ZeroMorphisms
+public import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
+public import Mathlib.Algebra.Homology.DerivedCategory.HomologySequence
 
 /-!
 # Localized derived reductions

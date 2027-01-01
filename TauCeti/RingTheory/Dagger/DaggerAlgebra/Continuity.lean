@@ -15,6 +15,13 @@ import TauCeti.RingTheory.Dagger.QuotientCompletion
 import TauCeti.RingTheory.Dagger.Radius
 import TauCeti.RingTheory.Dagger.TateLift
 import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import TauCeti.RingTheory.Dagger.DaggerAlgebra.Map
+import TauCeti.RingTheory.Dagger.SupSeminorm
+public import TauCeti.Analysis.Normed.Ring.Quotient.Basic
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import TauCeti.Analysis.Normed.Group.Quotient
+import TauCeti.RingTheory.Huber.Normed
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Automatic continuity and the canonical topology of dagger algebras

@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.BrownianMotion.Basic
-public import TauCeti.MeasureTheory.Measure.NNReal
-public import TauCeti.MeasureTheory.Measure.RieszCapacity
-public import TauCeti.Topology.MetricSpace.BoxCountingDimension
+import TauCeti.MeasureTheory.Measure.NNReal
+import TauCeti.MeasureTheory.Measure.RieszCapacity
+import TauCeti.Topology.MetricSpace.BoxCountingDimension
 import TauCeti.Probability.BrownianMotion.GraphDimension
 
 /-!

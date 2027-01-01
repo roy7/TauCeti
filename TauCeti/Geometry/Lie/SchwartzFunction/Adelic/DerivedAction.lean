@@ -8,6 +8,8 @@ module
 public import Mathlib.Algebra.Lie.BaseChange
 public import TauCeti.Geometry.Lie.SchwartzFunction.Adelic.Operations
 import TauCeti.Algebra.Lie.BaseChange.Hom
+public import TauCeti.Geometry.Lie.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The derived action of left translation on adelic Schwartz functions

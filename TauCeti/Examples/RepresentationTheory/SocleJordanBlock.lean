@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Field.ZMod
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 public import TauCeti.RepresentationTheory.Invariants
-public import TauCeti.RepresentationTheory.Unipotent.Semisimple
+import TauCeti.RepresentationTheory.Unipotent.Semisimple
+public import Mathlib.RepresentationTheory.Semisimple
 
 /-!
 # Example: `soc(V) ⊕ V/soc(V)` need not be semisimple

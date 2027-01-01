@@ -9,6 +9,10 @@ public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Category
 public import TauCeti.Algebra.Homology.AInfinity.Module.Right.Hom.Complex
 public import TauCeti.CategoryTheory.DG.HomComplexData
 public import TauCeti.CategoryTheory.DG.ClosedCategory
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The differential graded category of right A-infinity modules

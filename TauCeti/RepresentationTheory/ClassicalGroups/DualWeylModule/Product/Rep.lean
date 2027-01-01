@@ -7,7 +7,7 @@ module
 
 import Mathlib.Topology.Algebra.Group.Matrix
 import Mathlib.Topology.Algebra.Group.ZPow
-public import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
+import TauCeti.LinearAlgebra.Matrix.Kronecker.Pi
 public import TauCeti.RepresentationTheory.ClassicalGroups.DualWeylModule.WeylCharacter.Product
 import TauCeti.Topology.Algebra.Group.Units
 

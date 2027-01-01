@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.NeighborChoice
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Orientation
+import TauCeti.Combinatorics.SimpleGraph.NeighborChoice
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Orientation
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.GradedResolution
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Sinkless
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Koszul complexes of preprojective algebras of graphs which are not trees

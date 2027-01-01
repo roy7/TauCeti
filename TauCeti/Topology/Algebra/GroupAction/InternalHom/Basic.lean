@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Exact.Basic
-public import TauCeti.Algebra.Group.Hom.Instances
-public import TauCeti.Algebra.Module.ZMod.Extend
-public import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.Algebra.Group.Hom.Instances
+import TauCeti.Algebra.Module.ZMod.Extend
+import TauCeti.Topology.Algebra.GroupAction.Discrete
+public import Mathlib.Algebra.Module.Injective
+public import Mathlib.Topology.Algebra.OpenSubgroup
+public import Mathlib.Data.Nat.Prime.Defs
+public import Mathlib.Algebra.Ring.Action.Submonoid
+public import Mathlib.SetTheory.Cardinal.Finite
+public import Mathlib.Algebra.Group.TransferInstance
 
 /-!
 # Conjugation actions on internal homs of discrete modules

@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.UniversalCover.Torus.HigherHomotopy
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Covering
-public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Covering
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
+import TauCeti.AlgebraicTopology.UniversalCover.Torus.HigherHomotopy
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Covering
+import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Covering
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Chern
 public import TauCeti.Geometry.Symplectic.Manifold.Aspherical
-public import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
+import TauCeti.Geometry.Symplectic.Liouville.Radial.Basic
 public import TauCeti.Geometry.Symplectic.Manifold.Torus.Basic
+public import TauCeti.Geometry.Symplectic.Hamiltonian.ContractibleAction.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import Mathlib.Topology.Algebra.ProperAction.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The standard symplectic torus is aspherical but not atoroidal

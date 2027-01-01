@@ -15,6 +15,9 @@ import TauCeti.Probability.Process.Patching
 import TauCeti.Probability.Process.Variation
 import TauCeti.Topology.EMetricSpace.BoundedVariation
 import TauCeti.Topology.Order.Cadlag
+import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.Predictable.Basic
+import TauCeti.Probability.Martingale.Basic
 
 /-!
 # Decompositions into a local martingale and a predictable process are local

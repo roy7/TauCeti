@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
+import TauCeti.Geometry.Symplectic.Liouville.ClosedCharacteristic
 public import TauCeti.Geometry.Symplectic.Liouville.Graph.Basic
 public import TauCeti.Geometry.Symplectic.Liouville.Retraction
 public import TauCeti.Topology.Homotopy.DeformationRetract
 import Mathlib.Geometry.Manifold.Algebra.Structures
+import TauCeti.Geometry.Symplectic.Liouville.CylindricalEnd
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The domain bounded by a Liouville graph

@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.Factor
-public import TauCeti.Dynamics.Ergodic.Action.Map
-public import TauCeti.MeasureTheory.Group.Action
-public import TauCeti.MeasureTheory.Group.Arithmetic
-public import TauCeti.MeasureTheory.OptimalTransport.Coupling
+import TauCeti.Dynamics.Ergodic.Action.Map
+import TauCeti.MeasureTheory.Group.Action
+import TauCeti.MeasureTheory.Group.Arithmetic
+import TauCeti.MeasureTheory.OptimalTransport.Coupling
 public import TauCeti.MeasureTheory.OptimalTransport.GraphPlan.Basic
 
 /-!

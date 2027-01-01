@@ -11,8 +11,8 @@ public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.GlobalPoints
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.ProductLevel
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Basic
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocalUnits
-public import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
-public import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Right
+import TauCeti.RingTheory.DedekindDomain.SInteger.Unit
+import TauCeti.Topology.Algebra.RestrictedProduct.Congr.Right
 import TauCeti.Algebra.Polynomial.Laurent.Adjoin
 import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.RestrictedProduct.Independence
 

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.Topology.Compactification.OnePoint.Sphere
-public import TauCeti.Topology.Compactification.OnePoint.Map
+import TauCeti.Topology.Compactification.OnePoint.Map
 public import TauCeti.Topology.JordanCurve.Basic
 
 /-!

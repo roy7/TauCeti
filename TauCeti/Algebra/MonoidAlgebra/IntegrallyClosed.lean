@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
-public import TauCeti.Algebra.Group.UniqueProds.TorsionFree
+import TauCeti.Algebra.Group.UniqueProds.TorsionFree
 public import TauCeti.Algebra.MonoidAlgebra.GroupCompletion
-public import TauCeti.Algebra.MonoidAlgebra.Saturation
+import TauCeti.Algebra.MonoidAlgebra.Saturation
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
 import TauCeti.Algebra.MonoidAlgebra.Finite
@@ -17,6 +17,11 @@ import TauCeti.Algebra.MvPolynomial.Laurent.IntegrallyClosed
 import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 import TauCeti.RingTheory.IntegralClosure.Transfer
 import TauCeti.RingTheory.Localization.FractionRing
+import TauCeti.Algebra.Module.Torsion.Subgroup
+import TauCeti.Algebra.Group.UniqueProds.Submonoid
+public import TauCeti.Algebra.Group.Submonoid.NSMulSaturation
+import TauCeti.Algebra.MonoidAlgebra.MapDomain
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Integral closure and normality of group and semigroup algebras

@@ -5,10 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.PuncturedDisc
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Radial
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.PuncturedDisc
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Radial
 import TauCeti.Analysis.Calculus.PowerGrowth
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Isoperimetric
+public import TauCeti.Geometry.Symplectic.AlmostComplex
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 
 /-!
 # Power decay of energy at a puncture

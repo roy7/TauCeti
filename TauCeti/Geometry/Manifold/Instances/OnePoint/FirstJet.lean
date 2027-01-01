@@ -8,13 +8,17 @@ module
 public import Mathlib.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Analysis.Calculus.Deriv.Mobius
 import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
-public import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
+import TauCeti.Geometry.Manifold.Instances.OnePoint.Moebius
 public import TauCeti.Topology.Compactification.OnePoint.Stabilizer
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Deriv
+public import TauCeti.Geometry.Manifold.Instances.OnePoint.Basic
+import TauCeti.Topology.Compactification.OnePoint.MultipleTransitivity
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # First jets of Möbius transformations

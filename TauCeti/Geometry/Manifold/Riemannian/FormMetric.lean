@@ -14,6 +14,7 @@ import TauCeti.Analysis.InnerProductSpace.Comass
 import TauCeti.Analysis.InnerProductSpace.Covector
 import TauCeti.Analysis.InnerProductSpace.Orthonormal.Wedge
 import TauCeti.Geometry.Manifold.ContMDiff.Sqrt
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
 
 /-!
 # Regularity of the pointwise metric on differential forms

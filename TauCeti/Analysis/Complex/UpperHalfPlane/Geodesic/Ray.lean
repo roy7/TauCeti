@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.UpperHalfPlane.Geodesic.FromTo
-public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Affine
+import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Affine
 import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Translation
 
 /-!

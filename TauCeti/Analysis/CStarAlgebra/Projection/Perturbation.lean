@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 public import Mathlib.Analysis.CStarAlgebra.Unitary.Connected
 public import Mathlib.Analysis.CStarAlgebra.Unitization
-public import TauCeti.Analysis.CStarAlgebra.Projection.Rotation
+import TauCeti.Analysis.CStarAlgebra.Projection.Rotation
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 import Mathlib.Topology.Connected.Clopen
@@ -16,6 +16,8 @@ import TauCeti.Algebra.Algebra.Unitization
 import TauCeti.Algebra.Star.Projection.Pair
 import TauCeti.Analysis.CStarAlgebra.CStarMatrix
 import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.InvSqrtOneSub
+public import TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann
+import TauCeti.Data.Matrix.Block
 
 /-!
 # Nearby and homotopic projections

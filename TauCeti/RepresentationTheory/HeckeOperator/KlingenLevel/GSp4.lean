@@ -5,10 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.HeckeOperator.KlingenLevel
+import TauCeti.RepresentationTheory.HeckeOperator.KlingenLevel
 public import TauCeti.RepresentationTheory.Smooth.Induction.GSp4
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Smul
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.Cocharacter.Index
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Borel.Basic
+public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Similitude.Cocharacter
+public import TauCeti.LinearAlgebra.Eigenspace.RootProjection
+public import TauCeti.RepresentationTheory.HeckeOperator.Basic
+public import TauCeti.NumberTheory.LocalField.Padic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.RingTheory.AdicCompletion.Noetherian
+import TauCeti.RingTheory.Henselian.Basic
+public import TauCeti.RepresentationTheory.Smooth.Basic
+public import TauCeti.RepresentationTheory.LinearCharacter.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The Klingen Hecke operator on unramified principal series of `GSp₄(ℚ_p)`

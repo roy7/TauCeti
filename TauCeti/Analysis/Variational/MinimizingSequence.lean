@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.WeakSpace.EberleinSmulian
+import TauCeti.Analysis.Normed.Module.WeakSpace.EberleinSmulian
 public import TauCeti.Analysis.Variational.BoundedSublevels
 import TauCeti.Analysis.Normed.Module.DoubleDual
 import TauCeti.Analysis.Normed.Module.Dual.Reflexive.WeakCompact
 import TauCeti.Analysis.Variational.DirectMethod
 import TauCeti.Topology.Algebra.Module.WeakSpace.Basic
 import TauCeti.Topology.Algebra.Module.WeakSpace.Semicontinuity
+import TauCeti.Analysis.Normed.Module.WeakSpace.SeqCompact
+public import TauCeti.Topology.Semicontinuity.Sequences
+import TauCeti.Order.Filter.Extr
+public import Mathlib.Analysis.Normed.Module.DoubleDual
 
 /-!
 # Minimizing sequences and the sequential direct method

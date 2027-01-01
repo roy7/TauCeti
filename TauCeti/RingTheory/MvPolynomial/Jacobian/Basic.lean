@@ -8,13 +8,14 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Dehomogenization
 public import Mathlib.Algebra.Module.LinearMap.Polynomial
 public import Mathlib.LinearAlgebra.Matrix.Rank
-public import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
 public import Mathlib.LinearAlgebra.Projectivization.Basic
 public import Mathlib.Algebra.TrivSqZeroExt.Basic
 import TauCeti.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.RingTheory.MvPolynomial.LinearSubst
 import TauCeti.RingTheory.MvPolynomial.TrivSqZeroExt
 import TauCeti.Algebra.MvPolynomial.PDeriv
+import TauCeti.Algebra.GroupWithZero.Fin.Tuple
 
 /-!
 # Jacobian matrices of polynomial families at a point

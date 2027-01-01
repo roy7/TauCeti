@@ -5,12 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.Lattice.BaseChange
-public import TauCeti.Topology.Algebra.ValuativeRel.Completion
+import TauCeti.Algebra.Module.Lattice.BaseChange
+import TauCeti.Topology.Algebra.ValuativeRel.Completion
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.RingTheory.TensorProduct.IsBaseChange
 import TauCeti.NumberTheory.LocalField.Lattice
 import TauCeti.Topology.Algebra.Module.DenseBaseChange
+public import Mathlib.Topology.Algebra.Valued.ValuativeRel
+public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+public import Mathlib.Topology.Algebra.ValuativeRel.Completion
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+public import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
 
 /-!
 # Descent of full lattices across DVR completion

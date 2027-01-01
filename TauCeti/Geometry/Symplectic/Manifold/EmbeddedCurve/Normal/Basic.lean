@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.NormalBundle
 public import TauCeti.Geometry.Symplectic.Manifold.EmbeddedCurve.Area
+public import TauCeti.Geometry.Manifold.Immersion.NormalSpace.Basic
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The complex normal bundle of an embedded pseudoholomorphic curve

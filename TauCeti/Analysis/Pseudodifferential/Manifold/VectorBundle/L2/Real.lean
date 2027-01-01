@@ -8,11 +8,11 @@ module
 public import Mathlib.Order.Northcott
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Green
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
-public import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+import TauCeti.Geometry.Manifold.DifferentialOperator.FormalAdjoint.Complexification
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification.Lp
 public import TauCeti.LinearAlgebra.LinearPMap.Comap
-public import TauCeti.LinearAlgebra.LinearPMap.RestrictScalars
+import TauCeti.LinearAlgebra.LinearPMap.RestrictScalars
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.Eigenbasis
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.RealForm
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
@@ -20,6 +20,10 @@ import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Cutoff
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Spectrum
 import TauCeti.Topology.Algebra.Module.LinearPMap.Comap
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.WithFiberMetric
+import TauCeti.LinearAlgebra.LinearPMap.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Self-adjoint realizations of real elliptic operators

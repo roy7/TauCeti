@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
-public import TauCeti.RingTheory.Valuation.Ramification.Group
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
+import TauCeti.RingTheory.Valuation.Ramification.Group
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.GoodReduction
+public import Mathlib.RingTheory.Valuation.RamificationGroup
 
 /-!
 # Inertia acts trivially on division points prime to the residue characteristic at good reduction

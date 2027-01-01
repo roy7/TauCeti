@@ -7,14 +7,18 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.CharTwo
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
-public import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Discrete
+import TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeCast
+import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Discrete
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Resolution.ChangeOfGroup
 import TauCeti.RepresentationTheory.Tensor.Induction.Naturality.Resolution
 import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Resolution
 import TauCeti.RepresentationTheory.Tensor.Induction.Transitivity.Ring
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Comparison
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Evens.Norm.Naturality
+import TauCeti.RepresentationTheory.Continuous.TopRep.EqToHom
+public import Mathlib.Topology.Algebra.IsUniformGroup.DiscreteSubgroup
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Transitivity of the Evens norm

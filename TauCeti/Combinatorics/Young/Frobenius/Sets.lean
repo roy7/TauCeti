@@ -11,6 +11,8 @@ public import TauCeti.Combinatorics.Young.Frobenius.Coordinates
 -- used only in proofs.
 import TauCeti.Data.Finset.Range
 import TauCeti.Data.Finset.Threshold
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Order.Lattice.Nat
 
 /-!
 # Frobenius coordinates in set form

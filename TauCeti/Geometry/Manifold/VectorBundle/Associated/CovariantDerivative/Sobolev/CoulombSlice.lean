@@ -5,18 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.AffineExponential
+import TauCeti.Analysis.Normed.Operator.AffineExponential
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Action
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.AdjointSection
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.FormalAdjoint
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.InfinitesimalAction
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Gauge.FormalAdjoint
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.CovariantDerivative.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.InfinitesimalAction
 public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Metric
-public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Slice
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.Coulomb.Slice
 import TauCeti.Geometry.Lie.FundamentalVectorField.Adjoint
 import TauCeti.Geometry.Lie.Tangent.Bracket
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Exponential
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge.Stabilizer.LieAlgebra
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CovariantDerivative.GaugeExponential
+import TauCeti.Geometry.Manifold.FiberBundle.Principal.LocalPotential
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The nonlinear Coulomb slice at a principal connection of Sobolev class

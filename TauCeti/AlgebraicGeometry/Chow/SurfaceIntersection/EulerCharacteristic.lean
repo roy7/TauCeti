@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
-public import TauCeti.AlgebraicGeometry.LineBundle.Power
+import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Bilinear
+import TauCeti.AlgebraicGeometry.LineBundle.Power
 public import Mathlib.Order.Filter.AtTopBot.Basic
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import TauCeti.AlgebraicGeometry.Cohomology.EulerCharacteristic.Truncation
+public import TauCeti.AlgebraicGeometry.Chow.SurfaceIntersection.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The Euler characteristic of line bundles on a surface is a numerical polynomial

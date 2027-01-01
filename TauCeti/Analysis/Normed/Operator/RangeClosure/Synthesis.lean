@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.Finsupp.LSum
-public import TauCeti.Analysis.Normed.Operator.RangeClosure
+import TauCeti.Analysis.Normed.Operator.RangeClosure
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
 import TauCeti.Topology.Algebra.InfiniteSum.Finsupp
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.DFinsupp
 
 /-!
 # Unconditional expansions from bounded finite truncations

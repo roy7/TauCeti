@@ -7,10 +7,19 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.DividedPower.Basic
 public import TauCeti.RepresentationTheory.KLR.Projectives
-public import TauCeti.Algebra.NilHecke.DividedPower.Grading
-public import TauCeti.RepresentationTheory.KLR.SingleColour.Grading
+import TauCeti.Algebra.NilHecke.DividedPower.Grading
+import TauCeti.RepresentationTheory.KLR.SingleColour.Grading
 
 import TauCeti.Algebra.DirectSum.Module
+import TauCeti.RingTheory.Idempotents.DirectPower
+import TauCeti.RingTheory.MvPolynomial.Demazure.Staircase
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.GroupTheory.Perm.LongestElement
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.RingTheory.GradedAlgebra.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Graded divided-power projectives of quiver Hecke algebras

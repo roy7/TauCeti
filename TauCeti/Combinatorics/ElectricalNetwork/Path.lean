@@ -7,9 +7,14 @@ module
 
 public import Mathlib.Combinatorics.SimpleGraph.Hasse
 public import Mathlib.Data.Nat.Dist
-public import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
 import TauCeti.Combinatorics.ElectricalNetwork.Tree
 import TauCeti.Combinatorics.SimpleGraph.PathGraph.Basic
+public import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
+public import TauCeti.Probability.MarkovChain.MeanHittingTime.Basic
+public import TauCeti.Combinatorics.ElectricalNetwork.EffectiveResistance
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Commute times on paths of arbitrary length

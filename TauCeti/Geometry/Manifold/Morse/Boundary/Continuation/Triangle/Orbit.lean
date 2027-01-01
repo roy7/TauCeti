@@ -6,7 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Digon.Basic
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Triangle.Edge
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Triangle.Edge
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Triangle.Basic
+public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Line
+import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Curve
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The orbit continuations of a triangle field

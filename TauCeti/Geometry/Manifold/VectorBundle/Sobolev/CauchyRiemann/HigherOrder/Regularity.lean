@@ -8,6 +8,11 @@ module
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.CauchyRiemann.HigherOrder.Basic
 import TauCeti.Analysis.Complex.Wirtinger.Regularity.ZerothOrder
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Chart.Basic
+import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Local
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.Topology.VectorBundle.RestrictScalars
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Order-raising regularity for smooth real Cauchy–Riemann operators

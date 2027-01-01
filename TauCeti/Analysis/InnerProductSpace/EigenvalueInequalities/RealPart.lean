@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Analysis.InnerProductSpace.SingularValues
 import TauCeti.Analysis.InnerProductSpace.Polar.Finite
 import TauCeti.Analysis.InnerProductSpace.Polar.Unitary
+public import TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot
+import TauCeti.Analysis.InnerProductSpace.Adjoint
+import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+public import Mathlib.Analysis.InnerProductSpace.SingularValues
 
 /-!
 # Eigenvalues of the Hermitian part and comparison by a unitary

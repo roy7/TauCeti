@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.FanDominance
+import TauCeti.Analysis.InnerProductSpace.FanDominance
 public import TauCeti.Analysis.InnerProductSpace.Sylvester.Basic
 public import TauCeti.Analysis.InnerProductSpace.UnitarilyInvariantSeminorm.Frobenius.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Unitarily invariant bounds for the Sylvester equation

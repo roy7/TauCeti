@@ -9,6 +9,7 @@ public import Mathlib.Algebra.DualNumber
 public import TauCeti.LinearAlgebra.Eigenspace.EquivariantBlock
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.Algebra.TrivSqZeroExt.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Examples of modules occurring in blocks

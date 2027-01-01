@@ -6,19 +6,30 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Bockstein
-public import TauCeti.Geometry.Manifold.Morse.Boundary.ChainComplex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.Diffeomorph
-public import TauCeti.Geometry.Manifold.Morse.Boundary.IndexOne
-public import TauCeti.Geometry.Manifold.Morse.Boundary.NonorientableDuality
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
-public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Projectivization
-public import TauCeti.Geometry.Manifold.Projectivization.Signs
+import TauCeti.Geometry.Manifold.Morse.Boundary.ChainComplex
+import TauCeti.Geometry.Manifold.Morse.Boundary.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.Boundary.IndexOne
+import TauCeti.Geometry.Manifold.Morse.Boundary.NonorientableDuality
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedCochainComplex
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Projectivization
+import TauCeti.Geometry.Manifold.Projectivization.Signs
 import TauCeti.Algebra.Homology.ModuleCat.HomologyOfDEqZero
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 import TauCeti.Geometry.Manifold.Morse.Boundary.FundamentalChain
 import TauCeti.Geometry.Manifold.Morse.Boundary.SignedDifferential
 import TauCeti.LinearAlgebra.Finsupp.LSum
+import TauCeti.Geometry.Manifold.Morse.Boundary.UniqueExtremum
+public import TauCeti.Geometry.Manifold.Morse.Boundary.DualOrientation
+public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Complex
+public import TauCeti.Geometry.Manifold.Morse.Projectivization
+import TauCeti.Geometry.Manifold.Projectivization.Map
+public import TauCeti.Topology.VectorBundle.Orientation.LocalSystem
+import TauCeti.LinearAlgebra.Orientation.Basic
+import TauCeti.Geometry.Manifold.Algebra.SMul.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import TauCeti.Data.Finsupp.MapDomain
 
 /-!
 # The Morse complex of the real projective plane

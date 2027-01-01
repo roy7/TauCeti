@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Conformal.BandChart.Restriction
-public import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Index
 
 /-!
 # A conformal band chart onto a punctured plane identifies the Sobolev spaces

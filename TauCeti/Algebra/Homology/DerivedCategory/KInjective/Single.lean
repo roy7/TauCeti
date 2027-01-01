@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DerivedCategory.KInjective
+import TauCeti.Algebra.Homology.DerivedCategory.KInjective
 import TauCeti.Algebra.Homology.Homotopy
+public import Mathlib.Algebra.Homology.HomotopyCategory.KInjective
+public import Mathlib.Algebra.Homology.DerivedCategory.Basic
 
 /-!
 # Morphisms from an object placed in one degree into a K-injective complex

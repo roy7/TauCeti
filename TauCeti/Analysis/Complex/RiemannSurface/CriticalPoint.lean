@@ -8,6 +8,7 @@ module
 public import TauCeti.Analysis.Complex.RiemannSurface.LocalMultiplicity
 import TauCeti.Geometry.Manifold.MFDeriv.RestrictScalars
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Critical points of holomorphic maps between Riemann surfaces

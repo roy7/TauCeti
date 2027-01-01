@@ -8,7 +8,8 @@ module
 public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ExteriorDerivative
 public import TauCeti.Geometry.Manifold.Riemannian.OneForm.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Riesz
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The metric dual of smooth one-forms, on sections

@@ -6,12 +6,19 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Flat.TorsionFree
-public import TauCeti.QuantumGroups.RootOfUnity.WeylProduct
+import TauCeti.QuantumGroups.RootOfUnity.WeylProduct
 import TauCeti.Algebra.BigOperators.ZPow
 import TauCeti.Algebra.Polynomial.Laurent.Units
 import TauCeti.LinearAlgebra.RootSystem.BaseChange.Symmetrizer
 import TauCeti.LinearAlgebra.RootSystem.Positive.Reduction
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector.BaseChange
+public import TauCeti.QuantumGroups.RootOfUnity.LevelPairing.Basic
+public import TauCeti.QuantumGroups.RootOfUnity.QuantumDimension
+public import TauCeti.LinearAlgebra.RootSystem.Weyl.Affine.Basic
+public import TauCeti.LinearAlgebra.AffineSpace.AffineEquiv
+public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Base
+public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # The quantum Weyl dimension at a root of unity and at `±1`

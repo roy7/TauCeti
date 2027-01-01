@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Topology.Compactness.Compact
 public import TauCeti.GroupTheory.QuotientGroup.Map
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
 import Mathlib.Topology.Algebra.ProperAction.Basic
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Topology.Algebra.Group.DirectedIntersection
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Limit
 import TauCeti.Topology.Algebra.Group.Quotient.Limit
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Topology.Metrizable.Basic
+public import Mathlib.Topology.Algebra.OpenSubgroup
 
 /-!
 # Profinite groups: the finite-quotient limit description

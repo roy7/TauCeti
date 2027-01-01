@@ -5,12 +5,16 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.Lie.Reductive.Basic
+import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.Algebra.Lie.Submodule.Interval
 import TauCeti.Algebra.Lie.Weights.Semisimple
 import Mathlib.Algebra.Lie.LieTheorem
 public import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 import Mathlib.Order.CompactlyGenerated.Intervals
+import TauCeti.Algebra.Lie.HighestWeight.CompleteReducibility
+public import Mathlib.Algebra.Lie.Weights.Basic
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.Algebra.Lie.Semisimple.Defs
 
 /-!
 # Complete reducibility for reductive Lie algebras

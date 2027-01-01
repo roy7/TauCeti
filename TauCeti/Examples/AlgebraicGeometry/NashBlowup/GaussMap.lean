@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.NashBlowup.GaussMap
 public import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Free
 import TauCeti.AlgebraicGeometry.Morphisms.Separated
+import TauCeti.AlgebraicGeometry.Grassmannian.Relative.Properties
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Examples of Gauss maps

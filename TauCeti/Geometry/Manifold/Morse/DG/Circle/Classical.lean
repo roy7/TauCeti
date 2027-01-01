@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
-public import TauCeti.AlgebraicTopology.DGLocalSystem.CircleResolution.Coefficients
+import TauCeti.Geometry.Manifold.Morse.DG.Circle.PathLoop
+import TauCeti.AlgebraicTopology.DGLocalSystem.CircleResolution.Coefficients
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Classical.EssImage
-public import TauCeti.Algebra.Homology.DG.Twisted.TwoGenerators
-public import TauCeti.LinearAlgebra.Prod.Swap
+import TauCeti.Algebra.Homology.DG.Twisted.TwoGenerators
+import TauCeti.LinearAlgebra.Prod.Swap
+public import TauCeti.Geometry.Manifold.Morse.DG.Circle.Basic
+import TauCeti.AlgebraicTopology.DGLocalSystem.Covering
+public import TauCeti.Topology.Covering.AddCircle
+public import TauCeti.Topology.PathSpace.Moore.Covering
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Fibration
+import TauCeti.AlgebraicTopology.UniversalCover.Circle.FundamentalGroup
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homotopy
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # DG Morse homology of the circle with coefficients concentrated in degree zero

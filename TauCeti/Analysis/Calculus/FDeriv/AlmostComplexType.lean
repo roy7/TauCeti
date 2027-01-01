@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
+import TauCeti.Analysis.Normed.Module.Alternating.Uncurry.AlmostComplexType
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Linear
 import Mathlib.Analysis.Calculus.FDeriv.Add
+public import TauCeti.Topology.Algebra.Module.Alternating.AlmostComplexType
+public import Mathlib.Analysis.Normed.Operator.Bilinear
 
 /-!
 # Derivatives of families of forms of type `(p,q)`

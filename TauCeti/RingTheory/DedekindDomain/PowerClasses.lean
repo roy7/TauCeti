@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
+public import Mathlib.RingTheory.DedekindDomain.SelmerGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Power classes over fraction fields

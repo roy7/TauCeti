@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LinearAlgebra.TensorCoalgebra.CoalgHom
 public import TauCeti.LinearAlgebra.TensorCoalgebra.Conilpotence
+import TauCeti.LinearAlgebra.TensorCoalgebra.Coaugmented.Basic
 
 /-!
 # The reduced tensor coalgebra is cofree among conilpotent coalgebras

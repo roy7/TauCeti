@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Algebra.Homology.QuasiIso
 public import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Reduced.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Homology.Zero
 
 /-!
 # Homology isomorphisms are isomorphisms on reduced homology

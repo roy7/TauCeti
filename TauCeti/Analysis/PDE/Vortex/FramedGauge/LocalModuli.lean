@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
+import TauCeti.Analysis.Calculus.ImplicitFunction.Basic
 public import TauCeti.Analysis.PDE.Vortex.FramedGauge.RealChart
 import Mathlib.Analysis.LocallyConvex.HahnBanach
 import TauCeti.Analysis.PDE.Vortex.Gauge.IntegrationByParts
 import TauCeti.Analysis.PDE.Vortex.Sobolev.Scale
 import TauCeti.Analysis.Sobolev.BesselPotential.Embedding
 import TauCeti.Analysis.PDE.Vortex.WeakKernel
+import TauCeti.Analysis.PDE.Vortex.EllipticRegularity
+import TauCeti.Analysis.PDE.Vortex.PrincipalPart
+public import TauCeti.Geometry.Manifold.LocallyFlat.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The local moduli of framed plane vortices in the Coulomb slice

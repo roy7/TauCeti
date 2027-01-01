@@ -10,6 +10,8 @@ public import TauCeti.RepresentationTheory.Homological.FinitenessConditions.Basi
 import TauCeti.Algebra.Module.PseudoCoherent.RestrictScalars
 import TauCeti.Algebra.MonoidAlgebra.CosetBasis
 import TauCeti.RepresentationTheory.AsAlgebraHom
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Finiteness types and subgroups of finite index

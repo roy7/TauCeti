@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Cohomology.Basic
-public import TauCeti.AlgebraicGeometry.Cohomology.Affine
-public import TauCeti.CategoryTheory.Sites.SheafCohomology.MayerVietoris
+import TauCeti.AlgebraicGeometry.Cohomology.Affine
+import TauCeti.CategoryTheory.Sites.SheafCohomology.MayerVietoris
 public import Mathlib.AlgebraicGeometry.Morphisms.Proper
 public import Mathlib.Topology.Sheaves.MayerVietoris
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.MayerVietoris
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
 
 /-!
 # Mayer-Vietoris for the cohomology of a sheaf of modules on a scheme

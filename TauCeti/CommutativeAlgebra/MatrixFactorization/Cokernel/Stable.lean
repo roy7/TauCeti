@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CommutativeAlgebra.MatrixFactorization.Cokernel.Basic
-public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Homotopy
+import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Homotopy
 public import TauCeti.CategoryTheory.Exact.Stable.Basic
-public import TauCeti.Algebra.Category.FGModuleCat.Projective
+import TauCeti.Algebra.Category.FGModuleCat.Projective
 public import Mathlib.RingTheory.Ideal.Quotient.Noetherian
+public import TauCeti.CommutativeAlgebra.MatrixFactorization.BaseChange.Basic
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # The stable cokernel functor of matrix factorizations

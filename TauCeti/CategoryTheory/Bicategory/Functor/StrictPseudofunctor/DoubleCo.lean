@@ -6,6 +6,7 @@ Authors: Jin-Cheng Guu
 module
 
 public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor.Co
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Double 2-cell reversal of a bicategory

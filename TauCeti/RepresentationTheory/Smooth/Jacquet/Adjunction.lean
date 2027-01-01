@@ -8,6 +8,9 @@ module
 public import TauCeti.RepresentationTheory.Smooth.Induction.Parabolic
 public import TauCeti.RepresentationTheory.Smooth.Jacquet.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.QuotientKerEquiv
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
 
 /-!
 # First adjointness: the Jacquet functor is left adjoint to parabolic induction

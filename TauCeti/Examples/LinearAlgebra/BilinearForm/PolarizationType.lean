@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.ElementaryDivisors
+import TauCeti.LinearAlgebra.BilinearForm.ElementaryDivisors
 import TauCeti.LinearAlgebra.Matrix.Determinant.FromBlocks
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
 
 /-!
 # Types of integral alternating forms: examples

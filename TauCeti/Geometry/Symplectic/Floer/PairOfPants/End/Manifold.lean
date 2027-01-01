@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Symplectic.Floer.Chart
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Manifold
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Manifold
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pullback
 import Mathlib.Analysis.Convex.PathConnected
 import TauCeti.Geometry.Symplectic.Hamiltonian.PeriodicOrbit
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Chart.Positive
+public import TauCeti.Geometry.Manifold.Flow.Periodic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Asymptotic orbits at the ends of a Floer pair of pants in a manifold

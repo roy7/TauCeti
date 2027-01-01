@@ -7,11 +7,14 @@ module
 
 public import Mathlib.CategoryTheory.Monoidal.Opposite
 public import TauCeti.Algebra.TemperleyLieb.Category.Algebra.Basic
-public import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Basic
+import TauCeti.Algebra.TemperleyLieb.Category.Pivotal.Basic
 public import TauCeti.Algebra.TemperleyLieb.Category.Symmetry
-public import TauCeti.Combinatorics.PlanarMatching.Reflect
+import TauCeti.Combinatorics.PlanarMatching.Reflect
 import Mathlib.LinearAlgebra.Basis.Bilinear
 import TauCeti.CategoryTheory.Monoidal.Linear
+public import TauCeti.Algebra.TemperleyLieb.Category.Rigid
+import TauCeti.CategoryTheory.Monoidal.Rigid.Preadditive
+import TauCeti.CategoryTheory.Monoidal.Rigid.Basic
 
 /-!
 # Horizontal reflection as a functor into the monoidal opposite

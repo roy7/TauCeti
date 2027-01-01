@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
+import TauCeti.Analysis.Normed.Module.Dual.Reflexive.Basic
 public import TauCeti.Geometry.Symplectic.Cotangent.StrongDual
 public import TauCeti.Geometry.Symplectic.Polarization.Observable
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
@@ -15,6 +15,10 @@ import TauCeti.Analysis.Calculus.LineDeriv.Basic
 import TauCeti.Geometry.Manifold.VectorField.Constant
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 import TauCeti.Geometry.Symplectic.Hamiltonian.Manifold.Naturality
+public import TauCeti.Geometry.Symplectic.Hamiltonian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Observables of a linear polarization

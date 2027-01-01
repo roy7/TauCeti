@@ -9,6 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import TauCeti.Analysis.Optimization.ProximalMap.Basic
 public import TauCeti.Analysis.SpecialFunctions.SoftThreshold
 import TauCeti.Analysis.InnerProductSpace.Euclidean.Sparsity
+import TauCeti.Basic.Real.Sign
 
 /-!
 # Soft thresholding is the proximal map of the `ℓ¹` norm

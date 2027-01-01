@@ -5,8 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Product
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Lie.Product
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Tangent
+import Mathlib.Topology.Sheaves.Init
+public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
+public import TauCeti.Algebra.Bialgebra.Tensor.Product
+public import Mathlib.Algebra.Lie.Prod
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Differentials of projections of a closed subgroup of a product

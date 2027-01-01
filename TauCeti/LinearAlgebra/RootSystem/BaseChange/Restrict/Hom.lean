@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.Hom
-public import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
+import TauCeti.LinearAlgebra.RootSystem.BaseChange.Restrict.Basic
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!

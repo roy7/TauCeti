@@ -8,7 +8,7 @@ module
 public import Mathlib.RingTheory.Flat.Basic
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
-public import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
+import TauCeti.Algebra.Coalgebra.Subcomodule.Quotient
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import TauCeti.Algebra.Coalgebra.Subcomodule.Comap
 import TauCeti.Algebra.TensorProduct.MapLinear

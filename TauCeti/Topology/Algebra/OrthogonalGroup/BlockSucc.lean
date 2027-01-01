@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.SpecialOrthogonalGroup.BlockSucc
-public import TauCeti.Topology.Instances.Matrix.BlockSucc
+import TauCeti.Topology.Instances.Matrix.BlockSucc
 
 /-!
 # Closed embeddings in the orthogonal towers

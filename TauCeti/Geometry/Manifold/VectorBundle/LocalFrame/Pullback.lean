@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.LocalFrame
 public import TauCeti.Topology.FiberBundle.Pullback.Atlas
-public import TauCeti.Topology.FiberBundle.Pullback.Section
+import TauCeti.Topology.FiberBundle.Pullback.Section
 public import TauCeti.Topology.VectorBundle.Pullback
 
 /-!

@@ -5,7 +5,9 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Analysis.Convex.Polyhedron.Rational.Stratification.Basic
+import TauCeti.Analysis.Convex.Polyhedron.Rational.Stratification.Basic
+public import TauCeti.Analysis.Convex.Polyhedron.Rational.LocallyClosed
+public import Mathlib.Analysis.Convex.Intrinsic
 
 /-!
 # Common closed charts for semilinear partitions

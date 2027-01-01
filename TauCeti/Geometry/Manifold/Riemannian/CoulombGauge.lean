@@ -12,6 +12,7 @@ import TauCeti.Geometry.Manifold.DeRham.Harmonic
 import TauCeti.Geometry.Manifold.Riemannian.Sobolev.Regularity.Basic
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Support
 import TauCeti.Geometry.Manifold.Riemannian.VolumeForm.Measure
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The global Coulomb gauge for one-forms on a closed Riemannian manifold

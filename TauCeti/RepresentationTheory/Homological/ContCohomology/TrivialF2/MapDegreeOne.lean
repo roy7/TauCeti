@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Map.DegreeOne
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialF2
+import Mathlib.Data.EReal.Inv
 
 /-!
 # First cohomology with trivial `𝔽₂` coefficients in independent universes

@@ -9,10 +9,12 @@ public import Mathlib.FieldTheory.IsAlgClosed.Basic
 public import Mathlib.GroupTheory.Subgroup.Centralizer
 public import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 public import Mathlib.RepresentationTheory.Intertwining
-public import TauCeti.Algebra.Group.Subgroup.Normalizer
-public import TauCeti.RepresentationTheory.AsGroupHom
-public import TauCeti.RepresentationTheory.Irreducible.Absolute
+import TauCeti.Algebra.Group.Subgroup.Normalizer
+import TauCeti.RepresentationTheory.AsGroupHom
+import TauCeti.RepresentationTheory.Irreducible.Absolute
 import TauCeti.RepresentationTheory.Irreducible
+public import Mathlib.RepresentationTheory.Irreducible
+public import Mathlib.Algebra.Central.Defs
 
 /-!
 # The normalizer of a faithful representation

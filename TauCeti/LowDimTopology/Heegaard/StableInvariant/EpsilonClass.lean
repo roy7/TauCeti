@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.SquareZero.Retraction
+import TauCeti.Algebra.Homology.SquareZero.Retraction
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant.Equiv
 public import TauCeti.LowDimTopology.Heegaard.StableInvariant.Summand
 import TauCeti.LinearAlgebra.LinearMap.Range
+import Mathlib.LinearAlgebra.FreeModule.PID
+import TauCeti.LinearAlgebra.TensorProduct.Submodule.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The stable objects of the `ε`-class summands of the hat complex

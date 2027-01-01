@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AffineSpace.BaseChange
+import TauCeti.AlgebraicGeometry.AffineSpace.BaseChange
 public import TauCeti.AlgebraicGeometry.Chow.Cubical.Basic
 public import TauCeti.AlgebraicGeometry.Chow.Pushforward
 import TauCeti.AlgebraicGeometry.AlgebraicCycle.Specializing
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.Basic
+import TauCeti.Topology.KrullDimension.Basic
 
 /-!
 # Proper pushforward of face-admissible cubical cycles

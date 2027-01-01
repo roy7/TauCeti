@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.ContMDiffMap.WeakWhitney.Basic
-public import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
+import TauCeti.Analysis.Calculus.ContDiff.FTaylorSeries
 public import Mathlib.Topology.UniformSpace.CompactConvergence
 public import Mathlib.Topology.UniformSpace.UniformEmbedding
 import TauCeti.Topology.UniformSpace.LocallyUniformConvergence
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Completeness of the weak Whitney topology in one chart

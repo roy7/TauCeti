@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Young.Covers
+import TauCeti.Combinatorics.Young.Covers
 public import TauCeti.Order.DifferentialPoset.Basic
 
 import TauCeti.Order.ModularLattice.Cover
+public import Mathlib.Combinatorics.Young.YoungDiagram
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Young's lattice is `1`-differential

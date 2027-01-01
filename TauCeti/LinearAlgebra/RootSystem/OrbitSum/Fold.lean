@@ -5,12 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Chamber
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Chamber
 import Mathlib.LinearAlgebra.RootSystem.BaseExists
 import TauCeti.LinearAlgebra.RootSystem.Base.Chain
 import TauCeti.LinearAlgebra.RootSystem.Positive.Coordinates
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Orbit.Basic
+import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Orthogonal
+public import TauCeti.LinearAlgebra.RootSystem.OrbitSum.Realization
 
 /-!
 # The orbit-sum fold of an arbitrary diagram automorphism

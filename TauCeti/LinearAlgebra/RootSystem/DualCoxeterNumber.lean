@@ -8,6 +8,8 @@ module
 public import Mathlib.LinearAlgebra.RootSystem.Finite.CanonicalBilinear
 public import TauCeti.LinearAlgebra.RootSystem.HighestRoot.Basic
 public import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
+import Mathlib.Algebra.Order.Star.Int
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # The dual Coxeter number

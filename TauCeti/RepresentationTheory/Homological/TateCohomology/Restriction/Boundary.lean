@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.Basic
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.LowDegree
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Connecting.LowDegree
 
 /-!
 # Restriction across the boundary of the Tate complex

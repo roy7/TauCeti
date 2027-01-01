@@ -10,6 +10,7 @@ public import Mathlib.RingTheory.Trace.Defs
 public import TauCeti.LinearAlgebra.QuadraticForm.ScalarExtension
 
 import TauCeti.LinearAlgebra.Trace.RestrictScalars
+import TauCeti.LinearAlgebra.BilinearForm.BaseChange
 
 /-!
 # Scalar extension of the symplectic-basis Arf sum

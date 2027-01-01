@@ -7,13 +7,15 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Degenerate
 public import TauCeti.AlgebraicTopology.SimplicialObject.GeometricRealization.Basic
-public import TauCeti.AlgebraicTopology.SimplicialObject.TopCat
+import TauCeti.AlgebraicTopology.SimplicialObject.TopCat
 public import TauCeti.AlgebraicTopology.TopologicalSimplex
-public import TauCeti.Topology.Category.TopCat.Compact
-public import TauCeti.Topology.Category.TopCat.Normal
-public import TauCeti.Topology.Compactness.Paracompact
+import TauCeti.Topology.Category.TopCat.Compact
+import TauCeti.Topology.Category.TopCat.Normal
+import TauCeti.Topology.Compactness.Paracompact
 import TauCeti.Topology.Compactness.Lindelof
 import TauCeti.Topology.Convenient.CompactlyGenerated
+import TauCeti.Topology.Category.TopCat.ClosedEmbedding
+public import Mathlib.Topology.Compactness.Paracompact
 
 /-!
 # Normal form, skeletal filtration, and point-set topology of thin geometric realization

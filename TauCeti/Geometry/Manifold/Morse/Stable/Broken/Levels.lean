@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Morse.Stable.Broken.TrajectorySpace
+import TauCeti.Geometry.Manifold.Morse.Stable.LevelSlice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Changing the levels on which broken trajectories are recorded

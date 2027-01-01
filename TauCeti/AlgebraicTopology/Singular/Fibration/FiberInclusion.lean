@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
-public import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
+import TauCeti.AlgebraicTopology.Singular.Homotopy.ConnectedMap
+import TauCeti.AlgebraicTopology.Singular.Homotopy.Invariance
 public import TauCeti.Topology.Homotopy.FiberHomotopyEquiv.Basic
-public import TauCeti.Topology.Homotopy.SerreFibration.Connected
+import TauCeti.Topology.Homotopy.SerreFibration.Connected
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+public import Mathlib.AlgebraicTopology.SingularHomology.Basic
+public import Mathlib.Topology.Homotopy.HomotopyGroup
+public import Mathlib.Algebra.Category.ModuleCat.Colimits
+public import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-!
 # Homology of the fibre inclusion over a highly connected base

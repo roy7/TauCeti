@@ -7,10 +7,16 @@ module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
 public import Mathlib.CategoryTheory.Adjunction.Basic
-public import TauCeti.Algebra.Category.GradedModuleCat.Free
+import TauCeti.Algebra.Category.GradedModuleCat.Free
 public import TauCeti.Algebra.Homology.Curved.Module.Right.Graded.Projective.Basic
-public import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
+import TauCeti.Algebra.Homology.Curved.Module.Right.Homotopy
 import TauCeti.Algebra.Module.GradedModule.Prod
+import TauCeti.Algebra.Homology.Curved.Module.Right.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Projective
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Free curved differential graded right modules over graded modules

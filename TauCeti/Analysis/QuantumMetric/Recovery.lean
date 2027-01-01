@@ -11,6 +11,7 @@ public import TauCeti.Analysis.QuantumMetric.StateEDist
 import TauCeti.Analysis.LocallyConvex.Bipolar
 import TauCeti.Analysis.LocallyConvex.WeakDual.Basic
 import TauCeti.Analysis.Normed.Order.ScalarQuotient
+import TauCeti.Topology.Algebra.Module.Spaces.WeakDual
 
 /-!
 # Recovering a Lipschitz seminorm from the state distance

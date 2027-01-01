@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.AdjointAction.ExpAdSubgroup
-public import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
-public import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
+import TauCeti.Algebra.Lie.AdjointAction.SymmetricInvariants
+import TauCeti.Algebra.Lie.Sl2.JacobsonMorozov
 public import TauCeti.Algebra.Lie.Sl2.SlodowySlice.Basic
+public import TauCeti.LinearAlgebra.SymmetricAlgebra.Lie.Module
 
 /-!
 # Change of triple for the Slodowy slice

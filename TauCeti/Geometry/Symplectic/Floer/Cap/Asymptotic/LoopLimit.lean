@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Flow.Periodic
-public import TauCeti.Geometry.Symplectic.Floer.Cap.EndArea
+import TauCeti.Geometry.Symplectic.Floer.Cap.EndArea
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import TauCeti.Analysis.SpecialFunctions.Sigmoid
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Cylinder.Reflection
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Regularity
 import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Transport
+public import TauCeti.Geometry.Symplectic.Floer.Cap.Area
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Ends whose loops converge in `C¹`

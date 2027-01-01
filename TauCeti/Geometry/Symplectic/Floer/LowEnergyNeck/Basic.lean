@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
-public import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
+import TauCeti.Geometry.Symplectic.Floer.CylindricalEnd
+import TauCeti.Geometry.Symplectic.Floer.HalfCylinder.Basic
 import TauCeti.Analysis.ODE.PeriodicOrbitLimit.Convergence
+public import TauCeti.Geometry.Symplectic.Hamiltonian.TimeDependent
+public import TauCeti.Geometry.Symplectic.Floer.Energy
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Floer cylinders of small energy stay near a single orbit

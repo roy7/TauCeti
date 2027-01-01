@@ -8,8 +8,10 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 public import Mathlib.Topology.Homeomorph.Lemmas
 public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Basic
-public import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
+import TauCeti.AlgebraicTopology.UniversalCover.RealProjective.Projectivization
 public import TauCeti.Geometry.Sphere.Circle
+public import Mathlib.Topology.Algebra.Projectivization
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The real projective line is homeomorphic to the circle

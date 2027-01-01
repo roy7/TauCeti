@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.NowhereVanishing
-public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.NowhereVanishing
+import TauCeti.Analysis.Complex.RiemannSurface.Differential.Residue.Duality
 import TauCeti.Analysis.Complex.RiemannSurface.Differential.IdentityTheorem
 import TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
 import TauCeti.Analysis.Complex.RiemannSurface.Genus
+public import TauCeti.Geometry.Manifold.Complex.FiniteCWType
+public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Genus
+public import TauCeti.Analysis.Complex.RiemannSurface.Differential.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Holomorphic `1`-forms in genus one

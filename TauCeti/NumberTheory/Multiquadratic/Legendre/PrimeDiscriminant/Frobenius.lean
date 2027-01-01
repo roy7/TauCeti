@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminant.Character
-public import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.NumberTheory.NumberField.Frobenius
 import TauCeti.NumberTheory.Multiquadratic.Legendre.PrimeDiscriminants
+public import TauCeti.NumberTheory.NumberField.AutomorphismAction
+public import Mathlib.RingTheory.Frobenius
 
 /-!
 # Frobenius on the square root of a prime-discriminant radicand

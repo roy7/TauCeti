@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Distribution.Sobolev
+import TauCeti.Analysis.Distribution.Sobolev
 public import TauCeti.Analysis.Sobolev.BesselPotential.Operator
 public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
 import TauCeti.Analysis.Distribution.SchwartzSpace.Deriv
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.PDE.Schrodinger.Stationary
 import TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Elliptic regularity of the classical Laplacian on the `L²` Bessel-potential scale

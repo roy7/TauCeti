@@ -10,6 +10,10 @@ public import TauCeti.KnotTheory.Foam.CircleAlgebra.SplitSeparable
 public import Mathlib.LinearAlgebra.Vandermonde
 public import Mathlib.RingTheory.Localization.Away.Basic
 import TauCeti.LinearAlgebra.Vandermonde
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The split specialization of the equivariant coefficient ring

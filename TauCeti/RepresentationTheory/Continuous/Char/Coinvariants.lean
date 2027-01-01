@@ -8,11 +8,11 @@ module
 -- Public: the statements below need `Module.Finite O (CharCoinvariants δ θ)`, which is found
 -- through the instance `Representation.finite_asModule` of `AsModule`.
 public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Basic
 public import TauCeti.RepresentationTheory.LinearCharacter.Coinvariants
 import TauCeti.LinearAlgebra.Span.Basic
 import TauCeti.RepresentationTheory.Continuous.Char.Projector
-import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Continuity
+public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Continuity
 
 /-!
 # Character coinvariants and eigenspaces of continuous representations

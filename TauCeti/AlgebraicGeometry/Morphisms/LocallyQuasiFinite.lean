@@ -9,12 +9,13 @@ module
 public import Mathlib.AlgebraicGeometry.QuasiAffine
 public import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 public import Mathlib.RingTheory.Unramified.LocalStructure
-public import TauCeti.AlgebraicGeometry.Morphisms.Dominant
+import TauCeti.AlgebraicGeometry.Morphisms.Dominant
 public import TauCeti.AlgebraicGeometry.Scheme.Normal
-public import TauCeti.RingTheory.QuasiFinite.Height
+import TauCeti.RingTheory.QuasiFinite.Height
 
 import TauCeti.Topology.KrullDimension.Basic
 import TauCeti.Topology.KrullDimension.Irreducible
+import TauCeti.RingTheory.QuasiFinite.Basic
 
 /-!
 # Locally quasi-finite morphisms

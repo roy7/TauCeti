@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Combinatorics.Digraph.ArrowWalk
 public import TauCeti.Combinatorics.Network.Menger.Adjacent
-public import TauCeti.Combinatorics.Network.Menger.Edge
-public import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Menger.Edge
+import TauCeti.Combinatorics.Network.Menger.SetToSet
+import TauCeti.Combinatorics.Network.Menger.Vertex
 
 /-!
 # Menger's theorem for digraphs

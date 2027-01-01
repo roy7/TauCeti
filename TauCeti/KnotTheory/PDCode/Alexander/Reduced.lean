@@ -8,6 +8,7 @@ module
 public import TauCeti.KnotTheory.PDCode.Alexander.Basic
 public import Mathlib.Algebra.Exact.Basic
 import TauCeti.Algebra.Polynomial.Laurent.Noetherian
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Removing the free summand of a diagram's Alexander module

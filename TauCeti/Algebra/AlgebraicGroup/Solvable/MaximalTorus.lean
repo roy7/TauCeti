@@ -6,13 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.Solvable
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.EssentialImage
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.EssentialImage
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Quotient
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
-public import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
+import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Construction
-public import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.SemidirectProduct
+import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.SemidirectProduct
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeType.SeparablyClosed
 import TauCeti.Algebra.AlgebraicGroup.Smooth.PerfectField
 import TauCeti.Algebra.AlgebraicGroup.Solvable.DiagonalizableConjugacy
@@ -21,6 +21,11 @@ import TauCeti.Algebra.AlgebraicGroup.Solvable.UnipotentRadical.Complement
 import TauCeti.Algebra.AlgebraicGroup.Torus.Characterization
 import TauCeti.Algebra.AlgebraicGroup.Torus.Conjugation
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.Radical.Torus.Complement
+import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Product.Basic
+import TauCeti.RingTheory.TensorProduct.Reduced
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Maximal tori of connected solvable groups

@@ -5,11 +5,14 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
+import TauCeti.AlgebraicGeometry.Modules.Pullback.Fpqc
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Congr
 import TauCeti.AlgebraicGeometry.Modules.Pullback.Flat
 import TauCeti.CategoryTheory.Functor.ReflectsIso.Additive
 import TauCeti.CategoryTheory.Functor.ReflectsIso.Limits
+public import Mathlib.AlgebraicGeometry.Sites.Fpqc
+public import Mathlib.AlgebraicGeometry.Modules.Sheaf
+public import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Exactness of functors that agree on an fpqc covering

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.LaplaceTransform.Watson.Basic
+import TauCeti.Analysis.LaplaceTransform.Watson.Basic
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import TauCeti.Analysis.Calculus.Deriv.MeanValue
 import TauCeti.Analysis.Calculus.MeanValue
+public import TauCeti.Analysis.Asymptotics.Expansion.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Laplace's method by change of variables

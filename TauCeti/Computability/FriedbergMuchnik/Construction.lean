@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Enumeration.Code
-public import TauCeti.Computability.Primrec.Pairing
+import TauCeti.Computability.Enumeration.Code
+import TauCeti.Computability.Primrec.Pairing
 public import TauCeti.Computability.Priority.Initialization
 public import TauCeti.Computability.SingleOracle.Stage
 import TauCeti.Computability.Primrec.Bitwise
 import Mathlib.Data.List.MinMax
+public import TauCeti.Computability.Enumeration.Stage
+import TauCeti.Computability.Primrec.FiniteSet
+import TauCeti.Computability.Primrec.List
 
 /-!
 # The stage machine of the original Friedberg–Muchnik construction

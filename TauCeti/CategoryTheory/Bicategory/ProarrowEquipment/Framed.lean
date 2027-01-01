@@ -7,7 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Bicategory.Adjunction.Mate
 public import Mathlib.CategoryTheory.Bicategory.Strict.Pseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Basic
+import TauCeti.CategoryTheory.Bicategory.Basic
 
 /-!
 # Framed cells from a proarrow equipment

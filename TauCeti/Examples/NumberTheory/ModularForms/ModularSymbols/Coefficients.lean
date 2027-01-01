@@ -7,6 +7,10 @@ module
 
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Basic
 public import TauCeti.NumberTheory.ModularForms.ModularSymbols.Hom.Coefficients
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Checks for the coefficient modules `V_k`

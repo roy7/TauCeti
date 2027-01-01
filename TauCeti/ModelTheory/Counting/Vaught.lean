@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.Basic
-public import TauCeti.ModelTheory.Counting.LanguageEquiv
+import TauCeti.ModelTheory.Basic
+import TauCeti.ModelTheory.Counting.LanguageEquiv
 public import TauCeti.ModelTheory.Counting.Morley
-public import TauCeti.ModelTheory.Counting.Infinite
+import TauCeti.ModelTheory.Counting.Infinite
 import TauCeti.ModelTheory.LanguageMap
+import TauCeti.ModelTheory.Infinitary.SmallPresentation
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Vaught's conjecture and its cardinal form

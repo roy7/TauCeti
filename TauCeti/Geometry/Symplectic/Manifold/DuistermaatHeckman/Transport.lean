@@ -7,8 +7,11 @@ module
 
 public import TauCeti.Geometry.Manifold.DeRham.Map
 public import TauCeti.Geometry.Manifold.GroupAction.Quotient.Descent
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Level.Transport
-public import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.ReducedClass
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.Level.Transport
+import TauCeti.Geometry.Symplectic.Manifold.DuistermaatHeckman.ReducedClass
+public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Quotient.Connection
+public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Duistermaat–Heckman variation of reduced classes over a segment of regular values

@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Analysis.Matrix.EnergyNorm
 public import TauCeti.Analysis.Matrix.IterativeMethods.MinimalResidual
-public import TauCeti.Analysis.Matrix.ConditionNumber
+import TauCeti.Analysis.Matrix.ConditionNumber
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Analysis.InnerProductSpace.Positive
 import TauCeti.Analysis.Matrix.EntrywiseOpNorm
+public import TauCeti.Analysis.Normed.Ring.StableSequence
 
 /-!
 # Residual bounds for GMRES with a non-normal matrix

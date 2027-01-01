@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Vertex
+import TauCeti.Algebra.Category.FGModuleCat.Vertex
 public import TauCeti.RepresentationTheory.Species.Tensor
+public import TauCeti.Algebra.Category.FGModuleCat.Comma
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Reflection for a single species arrow

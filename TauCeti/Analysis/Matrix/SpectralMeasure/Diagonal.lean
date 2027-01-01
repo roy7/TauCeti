@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Basic
-public import TauCeti.Analysis.Matrix.Resolvent.RankBound
-public import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
+import TauCeti.Analysis.Complex.Basic
+import TauCeti.Analysis.Matrix.Resolvent.RankBound
+import TauCeti.Analysis.Matrix.SpectralMeasure.ResolventStability
 public import TauCeti.LinearAlgebra.Matrix.Hermitian.Basic
-public import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+import TauCeti.MeasureTheory.Measure.ResolventTransform.WeakConvergence
+public import TauCeti.Analysis.Matrix.SpectralMeasure.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Negligible diagonal perturbations of empirical spectral measures

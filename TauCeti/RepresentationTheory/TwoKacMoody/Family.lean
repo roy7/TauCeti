@@ -11,6 +11,7 @@ public import Mathlib.CategoryTheory.Preadditive.Mat
 public import TauCeti.LinearAlgebra.Matrix.Cartan.Datum.KacMoody
 public import TauCeti.RepresentationTheory.KLR.BraidPolynomial
 public import TauCeti.RingTheory.MvPolynomial.OrderedEval
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Generating diagrams and relations for the Kac–Moody 2-category

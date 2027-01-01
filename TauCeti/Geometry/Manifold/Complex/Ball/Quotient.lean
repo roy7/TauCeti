@@ -5,14 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Covolume
-public import TauCeti.Geometry.Manifold.Complex.Ball.Geodesic
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Covolume
+import TauCeti.Geometry.Manifold.Complex.Ball.Geodesic
 public import TauCeti.Geometry.Manifold.Complex.Ball.Projective
-public import TauCeti.Geometry.Manifold.Complex.KahlerMetric.Descent
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
+import TauCeti.Geometry.Manifold.Complex.KahlerMetric.Descent
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci
 public import TauCeti.MeasureTheory.Constructions.BorelSpace.OrbitQuotient
-public import TauCeti.Topology.Homotopy.Monodromy.FundamentalGroup
+import TauCeti.Topology.Homotopy.Monodromy.FundamentalGroup
 import TauCeti.Geometry.Manifold.Complex.Ball.Curvature
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.HopfRinow
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Completeness
@@ -21,6 +21,24 @@ import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
 import TauCeti.GroupTheory.GroupAction.FixedBy
 import TauCeti.Topology.Algebra.GroupAction.Cocompact.Basic
 import TauCeti.Topology.Algebra.GroupAction.FreeLocus
+public import TauCeti.Geometry.Manifold.Complex.Ball.Distance
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Unimodular
+public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.InvariantVolume
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Projective
+public import TauCeti.MeasureTheory.Group.Lattice
+public import TauCeti.Geometry.Manifold.Instances.Quotient
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+public import TauCeti.Topology.Algebra.ConstMulAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import TauCeti.Topology.Algebra.Group.Subgroup
+public import TauCeti.Topology.Algebra.Group.Basic
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+import TauCeti.Topology.Algebra.Group.Units
+public import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # Torsion-free ball quotients

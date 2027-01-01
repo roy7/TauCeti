@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Difference
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Difference
 public import TauCeti.AlgebraicGeometry.CartierDivisor.IdealSheaf
 public import TauCeti.AlgebraicGeometry.LineBundle.NonvanishingLocus
+import TauCeti.AlgebraicGeometry.IdealSheaf.Affine
+import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
+import TauCeti.Topology.KrullDimension.Basic
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The canonical section of the line bundle of an effective Cartier divisor

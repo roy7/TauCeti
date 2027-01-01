@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Geometry.Symplectic.Floer.Cap.Orbit
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The augmented action of an orbit in a spherically monotone manifold

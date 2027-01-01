@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Divisible.LocalizationAtPrime
-public import TauCeti.RingTheory.AdicCompletion.Regular.Basis
+import TauCeti.GroupTheory.Divisible.LocalizationAtPrime
+import TauCeti.RingTheory.AdicCompletion.Regular.Basis
 import TauCeti.RingTheory.AdicCompletion.Basic
+import TauCeti.LinearAlgebra.Basis.QuotSMulTop
+import TauCeti.RingTheory.AdicCompletion.Regular.Reduction
+public import TauCeti.GroupTheory.Divisible.MaxDivisible
+public import Mathlib.RingTheory.AdicCompletion.Basic
+public import Mathlib.Algebra.Module.Torsion.Basic
 
 /-!
 # Rational vector spaces associated to completion at a prime

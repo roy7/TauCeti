@@ -8,6 +8,7 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Rescale
 public import TauCeti.RingTheory.MvPolynomial.SAGBI.Basic
 public import TauCeti.RingTheory.MvPolynomial.ToricIdeal.Basic
+public import TauCeti.RingTheory.MvPolynomial.MonomialOrder
 
 /-!
 # Monic normalization of SAGBI generators

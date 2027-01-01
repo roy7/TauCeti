@@ -9,6 +9,7 @@ public import TauCeti.Geometry.Manifold.DeRham.Basic
 public import Mathlib.Analysis.Complex.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Geometry.Manifold.DifferentialForm.Plane.Exactness
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Vanishing of top-degree de Rham cohomology on open subsets of `ℂ`

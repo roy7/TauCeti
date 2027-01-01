@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bochner.Basic
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Bochner.Basic
 import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Density
-import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Map
+public import TauCeti.Analysis.Normed.Interpolation.Bochner
 
 /-!
 # Complex interpolation of operators between Bochner spaces

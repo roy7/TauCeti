@@ -14,6 +14,7 @@ import TauCeti.Combinatorics.SimpleGraph.Connectivity.Decomposition
 import TauCeti.Combinatorics.SimpleGraph.Connectivity.Setoid
 import TauCeti.Combinatorics.SimpleGraph.Finite
 import TauCeti.RingTheory.PowerSeries.Log.Basic
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The exponential formula for labelled graphs

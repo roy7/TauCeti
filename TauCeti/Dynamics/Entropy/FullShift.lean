@@ -9,8 +9,8 @@ public import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLog
 public import Mathlib.Dynamics.SymbolicDynamics.Basic
 public import Mathlib.Dynamics.TopologicalEntropy.CoverEntropy
 public import TauCeti.Dynamics.SymbolicDynamics.Basic
-public import TauCeti.Dynamics.SymbolicDynamics.Shift
-public import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Dynamics.SymbolicDynamics.Shift
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
 import Mathlib.Analysis.Asymptotics.ExpGrowth
 
 /-!

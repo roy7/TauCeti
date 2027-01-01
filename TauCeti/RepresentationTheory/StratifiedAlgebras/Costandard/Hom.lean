@@ -9,6 +9,7 @@ public import Mathlib.Algebra.Category.ModuleCat.Abelian
 public import TauCeti.CategoryTheory.Abelian.Injective.SimpleSocle
 public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Envelope
 import Mathlib.CategoryTheory.Preadditive.Schur
+import TauCeti.CategoryTheory.Abelian.Injective.Envelope
 
 /-!
 # Maps between costandards

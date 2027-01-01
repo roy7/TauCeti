@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
-public import TauCeti.Algebra.Module.Injective.Envelope.CompositionFactor
+import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Support
+import TauCeti.Algebra.Module.Injective.Envelope.CompositionFactor
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.ProperCostandard.Basic
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Costandard.Basic
+import TauCeti.Algebra.Module.Injective.Envelope.ModuleCat
+public import TauCeti.Algebra.Module.Injective.Envelope.Basic
+public import TauCeti.RingTheory.CompositionSeries.Multiplicity
+public import Mathlib.Algebra.Category.ModuleCat.Simple
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Multiplicities above an essential simple socle

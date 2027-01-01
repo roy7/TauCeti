@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Filtration
+import TauCeti.RepresentationTheory.KLR.Polynomial.Filtered
+import TauCeti.RingTheory.MvPolynomial.WeightedHomogeneous
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Top components of coloured polynomial crossings

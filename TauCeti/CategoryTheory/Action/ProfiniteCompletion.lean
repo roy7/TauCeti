@@ -8,6 +8,10 @@ module
 public import Mathlib.CategoryTheory.Galois.Examples
 public import Mathlib.CategoryTheory.Galois.IsFundamentalgroup
 public import TauCeti.Topology.Algebra.Group.Profinite.Completion
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Profinite completion and finite group actions

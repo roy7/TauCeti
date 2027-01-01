@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.MappingSpace
+import TauCeti.AlgebraicTopology.Quasicategory.Cartesian.MappingSpace
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+public import TauCeti.AlgebraicTopology.Quasicategory.Postcomposition
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
 
 /-!
 # Postcomposition with an equivalence on right mapping spaces

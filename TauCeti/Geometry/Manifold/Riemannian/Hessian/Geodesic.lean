@@ -10,6 +10,11 @@ public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
 import TauCeti.Analysis.Calculus.DerivativeTest
 import TauCeti.Analysis.Calculus.SecondOrderExpansion
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Smoothness
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Metric
+import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Scalar Hessians along curves

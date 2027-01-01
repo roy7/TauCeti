@@ -10,7 +10,7 @@ public import Mathlib.Algebra.Polynomial.Monic
 public import Mathlib.RingTheory.PowerSeries.Order
 public import Mathlib.RingTheory.PowerSeries.Restricted
 public import Mathlib.RingTheory.PowerSeries.Trunc
-public import TauCeti.Analysis.Asymptotics.Lemmas
+import TauCeti.Analysis.Asymptotics.Lemmas
 public import TauCeti.RingTheory.Subring.Basic
 import TauCeti.Analysis.SpecificLimits.Normed
 

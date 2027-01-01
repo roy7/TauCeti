@@ -7,6 +7,15 @@ module
 
 public import TauCeti.RingTheory.FormalGroup.Typical.Expansion
 public import TauCeti.RingTheory.FormalGroup.Typical.Universal
+public import TauCeti.RingTheory.PowerSeries.Coordinate.Universal
+import TauCeti.RingTheory.FormalGroup.Logarithm.Naturality
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # Strict isomorphisms of `p`-typical laws are represented by `V[t₁, t₂, …]`

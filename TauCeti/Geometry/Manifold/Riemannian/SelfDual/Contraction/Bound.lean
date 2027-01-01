@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Contraction
+import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Contraction
 import TauCeti.Geometry.Manifold.Riemannian.L2Form.Interior
+public import TauCeti.Geometry.Manifold.Riemannian.SelfDual.Basic
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # A lower bound for the component of a two-form along a unit vector field

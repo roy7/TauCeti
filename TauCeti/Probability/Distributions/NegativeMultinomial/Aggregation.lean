@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.NegativeMultinomial.Basic
-public import TauCeti.Probability.Distributions.Gamma.Poisson
-public import TauCeti.Probability.Distributions.Poisson.Sum
+import TauCeti.Probability.Distributions.Gamma.Poisson
+import TauCeti.Probability.Distributions.Poisson.Sum
+public import TauCeti.Probability.Distributions.NegativeBinomial.Basic
+import TauCeti.Probability.Distributions.Poisson.Measurability
 
 /-!
 # Aggregation and marginals of negative-multinomial laws

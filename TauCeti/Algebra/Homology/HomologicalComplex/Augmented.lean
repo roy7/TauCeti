@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Abelian.Projective.Resolution
-public import TauCeti.Algebra.Homology.Single.Cokernel
+import TauCeti.Algebra.Homology.Single.Cokernel
 
 /-!
 # Comparison maps and homotopy uniqueness for augmented exact complexes

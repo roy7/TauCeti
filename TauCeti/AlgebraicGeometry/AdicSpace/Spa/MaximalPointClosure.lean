@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RationalSubset.Basis
-public import TauCeti.RingTheory.Huber.Basic
+import TauCeti.RingTheory.Huber.Basic
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Cont.DominatingUnit
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Analytic
 import TauCeti.AlgebraicGeometry.AdicSpace.Spa.RankLeOne
 import TauCeti.AlgebraicGeometry.AdicSpace.ValuationSpectrum.VerticalGeneralization
 import TauCeti.RingTheory.Valuation.Continuous.TopologicallyNilpotent
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Spectral
 
 /-!
 # The closure of a point of rank at most one is cut out by rational subsets

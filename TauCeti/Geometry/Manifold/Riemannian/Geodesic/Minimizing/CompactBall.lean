@@ -5,11 +5,17 @@ Authors: Otis Chodosh, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.LengthSpace
-public import TauCeti.Topology.MetricSpace.Length.CompactBall
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.LengthSpace
+import TauCeti.Topology.MetricSpace.Length.CompactBall
 import Mathlib.Analysis.Normed.Module.Normalize
 import TauCeti.Topology.Order.Interval.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Completeness
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Exponential
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Unit-speed minimizing segments in compact intrinsic balls

@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.l2Space
 public import Mathlib.Analysis.InnerProductSpace.Trace
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Diagonal
 public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Projection
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 import Mathlib.Algebra.FiniteSupport.Basic
 import TauCeti.Algebra.Module.Submodule.Finite
 import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Basic
@@ -17,6 +17,9 @@ import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
 import TauCeti.Analysis.Normed.Lp.Finsupp
 import TauCeti.Topology.Algebra.Module.LinearPMap.Basic
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+public import Mathlib.Analysis.InnerProductSpace.LinearPMap
+public import TauCeti.LinearAlgebra.LinearPMap.Shift
+import TauCeti.LinearAlgebra.LinearPMap.Basic
 
 /-!
 # Diagonal operators in a Hilbert basis

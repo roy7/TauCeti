@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.ProdL2
 public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-public import TauCeti.Algebra.Module.ZLattice.Determinant
-public import TauCeti.Algebra.Module.ZLattice.Quotient
+import TauCeti.Algebra.Module.ZLattice.Determinant
+import TauCeti.Algebra.Module.ZLattice.Quotient
 public import TauCeti.Algebra.Module.ZLattice.Shell
 import Mathlib.Data.Set.Card.Arithmetic
+import TauCeti.Algebra.Module.ZLattice.Covolume
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # The orthogonal direct sum of two lattices

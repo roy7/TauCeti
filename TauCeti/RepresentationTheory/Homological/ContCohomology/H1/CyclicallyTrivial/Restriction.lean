@@ -8,6 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.CyclicallyTrivial
 import TauCeti.Algebra.Group.Exponent
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.CoprimeDescent
+import Mathlib.Data.EReal.Inv
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Restriction to a subgroup and cyclically trivial first cohomology

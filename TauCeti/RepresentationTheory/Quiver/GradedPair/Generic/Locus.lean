@@ -7,9 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.Centralizer
 public import TauCeti.RepresentationTheory.Quiver.GradedPair.RankTable
-public import TauCeti.LinearAlgebra.End.GenericRank
+import TauCeti.LinearAlgebra.End.GenericRank
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Algebra.CharZero.Infinite
+public import TauCeti.Topology.Algebra.MvPolynomial.Zariski.Module
 
 /-!
 # Generic path ranks in opposite-degree centralizers

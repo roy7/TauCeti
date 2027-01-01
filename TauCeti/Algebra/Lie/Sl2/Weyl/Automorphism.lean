@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Lie.Weights.Killing
 public import TauCeti.Algebra.Lie.AdjointAction.InnerAutomorphismGroup
-public import TauCeti.Algebra.Lie.Sl2.Basic
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.Algebra.Lie.Sl2.Basic
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
 import Mathlib.Algebra.Ring.Action.ConjAct
 
 /-!

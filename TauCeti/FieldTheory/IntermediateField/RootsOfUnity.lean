@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.FieldTheory.IntermediateField.Basic
-public import TauCeti.RingTheory.RootsOfUnity.Basic
+import TauCeti.RingTheory.RootsOfUnity.Basic
+public import Mathlib.RingTheory.RootsOfUnity.EnoughRootsOfUnity
 
 /-!
 # Roots of unity in an intermediate field

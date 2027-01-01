@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.Flat
 public import TauCeti.AlgebraicGeometry.Quotient.FiniteGroup.Glued.Basic
 import TauCeti.RingTheory.Invariant.BaseChange
+import TauCeti.RingTheory.Invariant.Basic
 
 /-!
 # Quotients by finite groups commute with flat base change

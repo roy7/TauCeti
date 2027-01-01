@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.BoundedVariation.DeGiorgi
-public import TauCeti.Analysis.BoundedVariation.Slicing.Converse
+import TauCeti.Analysis.BoundedVariation.DeGiorgi
+import TauCeti.Analysis.BoundedVariation.Slicing.Converse
 public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
 import TauCeti.Analysis.BoundedVariation.LowerDensityEstimates
 import TauCeti.Analysis.BoundedVariation.OneDimensional.EssentialBoundary
 import TauCeti.MeasureTheory.Covering.EssentialBoundary.LineSection
 import TauCeti.MeasureTheory.Function.Coarea.LineSection
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.BoundedVariation.Perimeter
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import Mathlib.Geometry.Euclidean.Volume.Measure
 
 /-!
 # Federer's criterion for finite perimeter

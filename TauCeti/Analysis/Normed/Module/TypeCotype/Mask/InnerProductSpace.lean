@@ -8,6 +8,7 @@ module
 public import Mathlib.Analysis.InnerProductSpace.Defs
 public import TauCeti.Analysis.Normed.Module.TypeCotype.Mask
 import TauCeti.Probability.RandomSums.Norm.Orthogonal
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mask constants of inner product spaces

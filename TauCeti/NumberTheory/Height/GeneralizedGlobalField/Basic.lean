@@ -8,7 +8,7 @@ module
 public import Mathlib.NumberTheory.Height.NumberField
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.Archimedean
 public import TauCeti.RingTheory.TensorProduct.Reduced
-import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+public import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Basic
 
 /-!

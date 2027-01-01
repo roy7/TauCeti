@@ -11,6 +11,7 @@ import TauCeti.MeasureTheory.Function.Lp.Basic
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Integral.CalderonZygmund.BoundedMeanOscillation
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Calderón–Zygmund operators on essentially bounded functions

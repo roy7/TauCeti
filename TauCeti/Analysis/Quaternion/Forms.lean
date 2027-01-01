@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.GramMatrix
 public import Mathlib.Analysis.Quaternion
-public import TauCeti.Topology.Algebra.Module.Determinant
-public import TauCeti.Topology.Algebra.Module.FiniteDimension
+import TauCeti.Topology.Algebra.Module.Determinant
+import TauCeti.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Algebra.Order.Group.Pointwise.Interval
 import Mathlib.Order.Interval.Set.Pi
+public import Mathlib.Topology.Algebra.Module.Alternating.Basic
 
 /-!
 # The quaternionic forms `dq` and `Dq`

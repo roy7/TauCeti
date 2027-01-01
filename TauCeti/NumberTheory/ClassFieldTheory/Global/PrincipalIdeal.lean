@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
+import TauCeti.NumberTheory.ClassFieldTheory.Global.ClassFormation
 import TauCeti.NumberTheory.ClassFieldTheory.Formation.PrincipalIdeal
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Restriction
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Map
+public import TauCeti.FieldTheory.IsSepClosed
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # The idelic consequence of Furtwängler's theorem

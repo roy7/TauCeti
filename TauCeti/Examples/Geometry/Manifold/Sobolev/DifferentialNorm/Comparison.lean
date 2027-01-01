@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.MFDeriv.Norm.WithMetric
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
+import TauCeti.Geometry.Manifold.MFDeriv.Norm.WithMetric
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Conformal
 public import Mathlib.Geometry.Manifold.Riemannian.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import TauCeti.Geometry.Manifold.MFDeriv.Norm
+public import TauCeti.Geometry.Manifold.Riemannian.WithMetric.Basic
+public import Mathlib.Geometry.Manifold.VectorField.Pullback
 
 /-!
 # Examples: the norm of a differential for two metrics on the line

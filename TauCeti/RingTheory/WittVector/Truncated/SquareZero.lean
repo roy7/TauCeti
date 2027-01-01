@@ -7,10 +7,11 @@ module
 
 public import Mathlib.Algebra.Module.Torsion.Basic
 public import TauCeti.RingTheory.Ideal.Quotient.PowLift
-public import TauCeti.RingTheory.Pullback
+import TauCeti.RingTheory.Pullback
 public import TauCeti.RingTheory.WittVector.Truncated.Verschiebung
 
 import Mathlib.Tactic.FinCases
+public import Mathlib.RingTheory.LocalRing.Pullback
 
 /-!
 # The square-zero extension of the length-two ghost image

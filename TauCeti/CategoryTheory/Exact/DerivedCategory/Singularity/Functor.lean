@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Exact.DerivedCategory.Functor.Conflation
+import TauCeti.CategoryTheory.Exact.DerivedCategory.Functor.Conflation
 public import TauCeti.CategoryTheory.Exact.DerivedCategory.Singularity.Stable.Basic
+public import TauCeti.CategoryTheory.Exact.DerivedCategory.Functor
+public import TauCeti.CategoryTheory.Exact.DerivedCategory.Conflation
+import TauCeti.CategoryTheory.Localization.Triangulated
 
 /-!
 # Conflation-exact functors on singularity categories

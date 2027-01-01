@@ -10,6 +10,7 @@ import TauCeti.Analysis.InnerProductSpace.Gram.ChangeOfFamily
 public import TauCeti.Algebra.QuadraticAlgebra.Basic
 public import TauCeti.Analysis.InnerProductSpace.Euclidean.Weighted
 public import TauCeti.NumberTheory.NumberField.Quadratic.EmbeddingBound
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Euclidean realizations and integer Gram matrices for `ℤ[√d]`-families

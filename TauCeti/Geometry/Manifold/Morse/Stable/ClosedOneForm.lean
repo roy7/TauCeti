@@ -13,6 +13,9 @@ import TauCeti.Geometry.Manifold.DifferentialForm.LocalPrimitive.Basic
 import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Trapping
 import TauCeti.Geometry.Manifold.Morse.Stable.Frame
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Local.Basic
+import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Existence
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Primitives of closed one-forms along a Morse–Smale pseudo-gradient

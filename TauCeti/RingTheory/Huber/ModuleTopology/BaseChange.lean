@@ -7,8 +7,14 @@ module
 
 public import TauCeti.RingTheory.Huber.ModuleTopology.CompletedScalars
 public import Mathlib.RingTheory.IsTensorProduct
-import TauCeti.RingTheory.TensorProduct.IsBaseChange
-import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.RingTheory.TensorProduct.IsBaseChange
+public import TauCeti.Topology.Algebra.Module.ModuleTopology
+public import TauCeti.Topology.Algebra.UniformRing
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Completing a finite scalar extension

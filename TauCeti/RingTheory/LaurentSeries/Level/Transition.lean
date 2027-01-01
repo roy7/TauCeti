@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.PNat.Basic
+import TauCeti.Data.PNat.Basic
 public import TauCeti.RingTheory.LaurentSeries.Level.Residue
 import TauCeti.RingTheory.RootsOfUnity.IntegrallyClosed
+import TauCeti.RingTheory.LaurentSeries.Puiseux.FiniteExtension
+public import TauCeti.RingTheory.LaurentSeries.Level.Kummer
+import TauCeti.RingTheory.LaurentSeries.IntegrallyClosed
 
 /-!
 # Transition maps between ramified Laurent levels and their residues

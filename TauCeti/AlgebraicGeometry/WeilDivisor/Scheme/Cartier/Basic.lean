@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.CartierDivisor.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.Regular
+import TauCeti.AlgebraicGeometry.Scheme.Regular
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.LocallyPrincipal
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Cartier divisor of a locally principal Weil divisor

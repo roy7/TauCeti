@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.Radial
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Local
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Radial
 public import TauCeti.Topology.MetricSpace.Isometry.Group
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.Analysis.Calculus.FDeriv.NormComparison
@@ -18,6 +18,9 @@ import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Distortion
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Uniform
 import TauCeti.Geometry.Manifold.Riemannian.Restriction.Distance
 import TauCeti.Topology.MetricSpace.Isometry.Restrict
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Smoothness of distance-preserving maps of Riemannian manifolds

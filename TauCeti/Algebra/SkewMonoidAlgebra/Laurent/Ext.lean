@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
-public import TauCeti.Algebra.Homology.Ext.Presentation
+import TauCeti.Algebra.Homology.Ext.Presentation
 public import TauCeti.Algebra.SkewMonoidAlgebra.Laurent.Resolution
 import Mathlib.CategoryTheory.Adjunction.Additive
+import TauCeti.Algebra.Homology.Ext.Basic
 
 /-!
 # `Ext` groups for skew Laurent modules

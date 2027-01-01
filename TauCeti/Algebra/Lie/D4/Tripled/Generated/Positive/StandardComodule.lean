@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.D4.Tripled.Generated.Positive.Basic
-public import TauCeti.Algebra.Lie.D4.Tripled.Generated.StandardComodule
+import TauCeti.Algebra.Lie.D4.Tripled.Generated.StandardComodule
 public import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 import TauCeti.Algebra.Lie.Presentation.MinusculeWeightTable.Raising
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.StandardComodule
+public import TauCeti.Algebra.Lie.D4.Tripled.StandardComodule
 
 /-!
 # Invariant subspaces of the positive tripled D₄ subgroup

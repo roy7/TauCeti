@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.TensorCoalgebra.Grading
+import TauCeti.LinearAlgebra.TensorCoalgebra.Grading
 public import TauCeti.LinearAlgebra.TensorCoalgebra.MultiBrace.Basic
 import TauCeti.Algebra.BigOperators.Group.List
 import TauCeti.Algebra.Module.LinearMap.BigOperators

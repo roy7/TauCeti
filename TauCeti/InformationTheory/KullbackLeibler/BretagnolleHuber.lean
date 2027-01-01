@@ -7,7 +7,7 @@ module
 
 public import Mathlib.InformationTheory.KullbackLeibler.Basic
 public import TauCeti.InformationTheory.Hellinger.Basic
-public import TauCeti.MeasureTheory.Measure.TotalVariation.RNDeriv
+import TauCeti.MeasureTheory.Measure.TotalVariation.RNDeriv
 import Mathlib.Analysis.Convex.Integral
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import TauCeti.Analysis.SpecialFunctions.Exp.Half
@@ -15,6 +15,7 @@ import TauCeti.InformationTheory.Hellinger.TotalVariation
 import TauCeti.InformationTheory.KullbackLeibler.Pinsker
 import TauCeti.MeasureTheory.Measure.Decomposition.RNDeriv
 import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import Mathlib.MeasureTheory.Measure.TotalVariation.Defs
 
 /-!
 # The Bretagnolle–Huber inequality

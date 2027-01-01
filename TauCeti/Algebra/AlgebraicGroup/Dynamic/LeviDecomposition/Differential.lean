@@ -7,11 +7,19 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Limit
 public import TauCeti.Algebra.AlgebraicGroup.Dynamic.LeviDecomposition.Tangent
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.Levi.Centralizer
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
-public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Tangent
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Centralizer.Tangent
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Kernel.Tangent
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+public import TauCeti.Algebra.Lie.RestrictScalars
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The differential of the dynamic limit

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Conjugation.Restriction
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.TrivialF2
-public import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.Topology.Algebra.ConstMulAction
+import TauCeti.RepresentationTheory.Homological.ContCohomology.InnerConjugation
+import Mathlib.Data.EReal.Inv
+public import TauCeti.Algebra.Group.Subgroup.Map
 
 /-!
 # Corestriction is invariant under conjugation

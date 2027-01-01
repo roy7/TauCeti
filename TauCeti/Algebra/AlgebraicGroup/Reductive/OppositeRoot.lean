@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
-public import TauCeti.Algebra.AlgebraicGroup.Reductive.RootSpace
+import TauCeti.Algebra.AlgebraicGroup.Reductive.RootSpace
 public import Mathlib.Algebra.Lie.Sl2
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Tangent
 import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace.BaseChange
@@ -16,6 +16,17 @@ import TauCeti.Algebra.Lie.AdjointAction.CentralizerFiltration
 import TauCeti.Algebra.Lie.Reductive.Basic
 import TauCeti.Algebra.Lie.Sl2.RangeKer
 import TauCeti.Algebra.Lie.Sl2.TripleOrZero.EigenspaceMap
+import TauCeti.Algebra.AlgebraicGroup.Reductive.Lie.Basic
+public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Maximal
+public import TauCeti.Algebra.AlgebraicGroup.Tangent.RootSpace
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.RingTheory.DedekindDomain.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Opposite roots of a reductive group

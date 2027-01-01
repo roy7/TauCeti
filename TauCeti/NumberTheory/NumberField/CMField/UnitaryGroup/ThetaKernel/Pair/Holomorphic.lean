@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Pair
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Laws
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.RealPair.Holomorphic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Theta kernels of vectors with holomorphic coefficients

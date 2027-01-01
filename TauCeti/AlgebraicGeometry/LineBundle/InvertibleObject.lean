@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors, Richard Eager
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
+import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 
 /-!
 # Line bundles are invertible objects

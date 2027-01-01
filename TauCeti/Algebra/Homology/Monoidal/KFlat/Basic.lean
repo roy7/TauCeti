@@ -5,11 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.Bifunctor.Colimit
-public import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
-public import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
-public import TauCeti.Algebra.Homology.ShortComplex.Colimit
-public import TauCeti.Algebra.Homology.Single.Coproduct
+import TauCeti.Algebra.Homology.Bifunctor.Colimit
+import TauCeti.Algebra.Homology.Bifunctor.TwoTermSupport
+import TauCeti.Algebra.Homology.Monoidal.Homology.Connecting
+import TauCeti.Algebra.Homology.ShortComplex.Colimit
+import TauCeti.Algebra.Homology.Single.Coproduct
 public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 public import Mathlib.CategoryTheory.Monoidal.Braided.Basic
@@ -22,6 +22,12 @@ import TauCeti.Algebra.Homology.HomologicalComplex.QuasiIso
 import TauCeti.Algebra.Homology.HomologySequenceLemmas
 import TauCeti.Algebra.Homology.HomotopyCategory.ShortExact
 import TauCeti.Algebra.Homology.HomotopyCofiber
+public import TauCeti.CategoryTheory.GradedObject.Monoidal
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+public import Mathlib.Algebra.Homology.Monoidal
+import TauCeti.Algebra.Homology.HomotopyCategory.ShiftSequence
+public import Mathlib.Algebra.Homology.HomotopyCategory.Shift
+import TauCeti.Algebra.Homology.HomologicalComplex.Basic
 
 /-!
 # K-flat cochain complexes

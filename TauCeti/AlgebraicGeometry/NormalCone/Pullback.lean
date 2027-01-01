@@ -8,8 +8,10 @@ module
 public import TauCeti.AlgebraicGeometry.IdealSheaf.ReesAlgebra.Pullback
 public import TauCeti.AlgebraicGeometry.NormalCone.Basic
 public import TauCeti.AlgebraicGeometry.RelativeSpec.BaseChange
-public import TauCeti.AlgebraicGeometry.RelativeSpec.ClosedImmersion
+import TauCeti.AlgebraicGeometry.RelativeSpec.ClosedImmersion
 public import TauCeti.CategoryTheory.Limits.Shapes.Pullback.Mono
+public import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Normal cones under base change

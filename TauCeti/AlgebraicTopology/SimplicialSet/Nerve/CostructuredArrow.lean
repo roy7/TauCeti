@@ -11,6 +11,8 @@ public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Weighted
 public import TauCeti.CategoryTheory.FiberedCategory.Fibered.Comma
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 import TauCeti.CategoryTheory.Comma.StructuredArrow.Pullback
+import TauCeti.AlgebraicTopology.SimplexCategory.Subinterval
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Basic
 
 /-!
 # The nerves of the costructured arrow categories of a functor

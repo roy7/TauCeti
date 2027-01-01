@@ -9,6 +9,7 @@ public import TauCeti.AlgebraicGeometry.Cohomology.LongExactSequence
 public import TauCeti.AlgebraicGeometry.Cohomology.Module.Opens
 public import TauCeti.CategoryTheory.Sites.SheafCohomology.CohomologyPresheafSequence.Basic
 import TauCeti.AlgebraicGeometry.Modules.Linear
+import TauCeti.Algebra.Homology.ShortComplex.FunctorCategory
 
 /-!
 # The long exact cohomology sequence over an open subset

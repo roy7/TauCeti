@@ -10,6 +10,17 @@ import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.FiniteType
 import TauCeti.LinearAlgebra.RootSystem.FiniteType.Dynkin
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.FinCases
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Blocks
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Mutation.Class
+import TauCeti.Algebra.Cluster.ExchangeMatrix.Diagram.Support
+import TauCeti.Algebra.Cluster.ExchangeMatrix.RankTwo.Basic
+import TauCeti.LinearAlgebra.RootSystem.FiniteType.Classical
+import TauCeti.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.LinearAlgebra.Matrix.PosDef.Basic
+import TauCeti.LinearAlgebra.Matrix.Triangular
+import TauCeti.Algebra.BigOperators.Finset.Pairs
+import TauCeti.Data.Matrix.Block
+import TauCeti.SetTheory.Cardinal.Finite
 
 /-!
 # Examples of the Dynkin classification of mutation classes

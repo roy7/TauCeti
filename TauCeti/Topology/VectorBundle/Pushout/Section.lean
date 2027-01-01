@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MilnorSquare.PatchedModule
-public import TauCeti.Topology.VectorBundle.ContinuousSection.Pullback
+import TauCeti.RingTheory.MilnorSquare.PatchedModule
+import TauCeti.Topology.VectorBundle.ContinuousSection.Pullback
 public import TauCeti.Topology.VectorBundle.Pushout.Basic
 import TauCeti.Topology.FiberBundle.Separation
 import TauCeti.Topology.VectorBundle.Contractible
+public import TauCeti.Topology.Category.CompHaus.Pushout
+public import TauCeti.Topology.VectorBundle.ContinuousSection
 
 /-!
 # The sections of a clutched bundle form the patched module

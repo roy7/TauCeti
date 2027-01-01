@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.Coding.Matrix
-public import TauCeti.InformationTheory.Coding.GaloisDual.Frobenius
+import TauCeti.InformationTheory.Coding.GaloisDual.Frobenius
 public import TauCeti.InformationTheory.Coding.Equivalence
-public import TauCeti.FieldTheory.Finite.Four
+import TauCeti.FieldTheory.Finite.Four
 
 import Mathlib.Tactic.FinCases
+public import TauCeti.InformationTheory.Coding.GaloisDual.Basic
+import TauCeti.LinearAlgebra.Matrix.ColumnRowPartitioned
+public import Mathlib.FieldTheory.Finite.GaloisField
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The hexacode and its Hermitian dual

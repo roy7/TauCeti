@@ -9,6 +9,8 @@ public import Mathlib.LinearAlgebra.TensorAlgebra.Grading
 public import TauCeti.LinearAlgebra.SignedSymmetricAlgebra.Grading
 import TauCeti.Algebra.Algebra.Operations
 import TauCeti.Algebra.DirectSum.Internal
+import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+import TauCeti.Algebra.RingQuot
 
 /-!
 # Word length in the signed symmetric algebra

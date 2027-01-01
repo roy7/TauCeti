@@ -9,6 +9,8 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import TauCeti.AlgebraicGeometry.Birational.Iterate
 public import TauCeti.AlgebraicGeometry.Birational.MixedDegree
 import TauCeti.Analysis.SpecialFunctions.Pow.Asymptotics
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Dynamical degrees of rational maps

@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.HopfIdealPoints.Functor
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Topology
 import TauCeti.Topology.Algebra.PointTopology.HopfIdeal
 import TauCeti.Topology.ConnectedComponents
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.Algebra.Order.Algebra
+public import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The point topology of a closed subgroup scheme of `GL_n`

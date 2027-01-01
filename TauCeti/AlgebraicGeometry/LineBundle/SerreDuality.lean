@@ -5,7 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.SerreDuality
+public import TauCeti.AlgebraicGeometry.Cohomology.Genus
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.EulerCharacteristic
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Picard
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.TensorProduct
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PrincipalParts.RepartitionCohomology
+public import TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Canonical line bundles and Serre duality

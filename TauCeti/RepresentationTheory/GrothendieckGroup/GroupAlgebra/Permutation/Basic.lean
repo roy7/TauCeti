@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Group.Action.Sigma
 public import Mathlib.Data.Fintype.Option
-public import TauCeti.Algebra.Category.FGModuleCat.Zero
+import TauCeti.Algebra.Category.FGModuleCat.Zero
 public import TauCeti.Algebra.Category.ModuleCat.CartanMap.Basic
-public import TauCeti.RepresentationTheory.AsModule
-public import TauCeti.RepresentationTheory.Rep.OfMulAction
+import TauCeti.RepresentationTheory.AsModule
+import TauCeti.RepresentationTheory.Rep.OfMulAction
+public import Mathlib.RepresentationTheory.Intertwining
+public import Mathlib.Algebra.Group.Action.Sum
 
 /-!
 # Permutation classes in the Grothendieck group of a group algebra

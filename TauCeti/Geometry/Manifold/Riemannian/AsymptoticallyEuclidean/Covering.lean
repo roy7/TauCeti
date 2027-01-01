@@ -12,6 +12,7 @@ import TauCeti.Analysis.Normed.Module.Ball.Exterior
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
 import TauCeti.Topology.Covering.LiftOn
 import TauCeti.Topology.Covering.Proper
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Lifting asymptotically Euclidean ends to Riemannian coverings

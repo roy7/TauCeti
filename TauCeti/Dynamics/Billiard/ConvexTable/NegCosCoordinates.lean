@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
-public import TauCeti.Dynamics.TwistMap.FiberConj
-public import TauCeti.Analysis.SpecialFunctions.Trigonometric.NegCos
+import TauCeti.Dynamics.Billiard.ConvexTable.MonotoneTwist
+import TauCeti.Dynamics.TwistMap.FiberConj
+import TauCeti.Analysis.SpecialFunctions.Trigonometric.NegCos
+public import TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap
+public import TauCeti.Dynamics.TwistMap.OpenStrip.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The billiard lift in the coordinates `(s, y)`, `y = −cos δ`

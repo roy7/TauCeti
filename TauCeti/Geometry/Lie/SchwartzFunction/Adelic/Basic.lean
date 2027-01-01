@@ -13,6 +13,7 @@ public import TauCeti.Geometry.Lie.SchwartzFunction.Basic
 public import TauCeti.Topology.Algebra.Group.LocallyConstant.BiInvariantSupport
 import TauCeti.Geometry.Manifold.ContMDiffMap.Basic
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Schwartz functions on the product of a Lie group and a locally profinite group

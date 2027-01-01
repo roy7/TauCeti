@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.ModuleCat.HomTensor
-public import TauCeti.RingTheory.KoszulComplex.Cohomology
-public import TauCeti.RingTheory.FormalGlueing.Torsion
+import TauCeti.Algebra.Homology.ModuleCat.HomTensor
+import TauCeti.RingTheory.KoszulComplex.Cohomology
+import TauCeti.RingTheory.FormalGlueing.Torsion
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+public import TauCeti.Algebra.Homology.LinearYoneda
+public import TauCeti.RingTheory.KoszulComplex.Basic
 
 /-!
 # Koszul cohomology under formal-glueing base change

@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Lp.lpSpace
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
-public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
+import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.SpectralFormula
+public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum
+public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.ResidueField
+public import Mathlib.Analysis.Normed.Unbundled.SmoothingSeminorm
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Gelfand transform of a seminormed ring

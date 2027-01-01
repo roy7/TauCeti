@@ -6,15 +6,17 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
-public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Tensor
-public import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
+import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor.Tensor
+import TauCeti.AlgebraicGeometry.Sites.Big.GmGrp
 public import TauCeti.AlgebraicGeometry.Sites.Fppf.Cohomology
-public import TauCeti.AlgebraicGeometry.Sites.Fppf.SheafLift
-public import TauCeti.AlgebraicGeometry.Sites.Fpqc
+import TauCeti.AlgebraicGeometry.Sites.Fppf.SheafLift
+import TauCeti.AlgebraicGeometry.Sites.Fpqc
 public import TauCeti.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
-public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Map
+import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Abelian.Map
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.SheafH.Basic
 public import TauCeti.CategoryTheory.Sites.NonabelianCohomology.Torsor.ULift
+public import TauCeti.AlgebraicGeometry.LineBundle.FrameTorsor
+import TauCeti.CategoryTheory.Sites.LocallyBijective
 
 /-!
 # The Picard group as degree-one cohomology of the multiplicative group

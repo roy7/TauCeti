@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Semigroups.Basic
-public import TauCeti.Analysis.Normed.Operator.Basic
+import TauCeti.Analysis.Normed.Operator.Basic
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!

@@ -8,11 +8,12 @@ module
 public import TauCeti.Analysis.InnerProductSpace.OrientedJacobian
 public import TauCeti.Geometry.Manifold.ExtChartAt.Image
 public import TauCeti.Geometry.Manifold.MFDeriv.Chart.TangentHom
-public import TauCeti.Geometry.Manifold.Orientation.Preserving
+import TauCeti.Geometry.Manifold.Orientation.Preserving
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeForm
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import TauCeti.Geometry.Manifold.Riemannian.Orientation.Preserving
 import TauCeti.Topology.VectorBundle.Coordinates
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
 
 /-!
 # The Jacobian of a map between oriented Riemannian manifolds

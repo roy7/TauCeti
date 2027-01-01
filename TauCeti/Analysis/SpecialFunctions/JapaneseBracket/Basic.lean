@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
-public import TauCeti.Analysis.SpecialFunctions.Beta.Basic
+import TauCeti.Analysis.SpecialFunctions.Beta.Basic
 public import Mathlib.NumberTheory.Harmonic.Defs
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
@@ -20,6 +20,7 @@ import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.Analysis.Normed.Module.Ball
+public import Mathlib.Probability.Distributions.Beta
 
 /-!
 # The integral and the moments of the Japanese bracket

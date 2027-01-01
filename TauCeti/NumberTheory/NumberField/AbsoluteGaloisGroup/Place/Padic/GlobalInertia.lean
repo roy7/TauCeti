@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalArtinMap
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.GlobalArtinMap
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embedding
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.FiniteArtinMap
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
+public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Inertia and decomposition groups through the global Artin map

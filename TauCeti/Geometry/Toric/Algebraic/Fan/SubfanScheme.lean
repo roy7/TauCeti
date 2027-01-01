@@ -8,6 +8,7 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Preimage
 public import TauCeti.Geometry.Toric.Algebraic.Fan.Scheme
+import TauCeti.Geometry.Toric.Algebraic.DualSemigroup.Separation
 
 /-!
 # The open subscheme associated to a subfan

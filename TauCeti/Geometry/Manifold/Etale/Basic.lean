@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Geometry.Manifold.Algebra.SMul
 public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
-public import TauCeti.Topology.CategoryTheory.Etale
+import TauCeti.Topology.CategoryTheory.Etale
 public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
 
 import TauCeti.Geometry.Manifold.ContMDiff.Subtype
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.OpenSubset
+public import TauCeti.CategoryTheory.Groupoid.ActionCategory.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 
 /-!
 # Smooth structure maps and local actions in étale groupoids

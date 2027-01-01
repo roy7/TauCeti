@@ -11,6 +11,7 @@ public import Mathlib.LinearAlgebra.Multilinear.Basic
 import Mathlib.LinearAlgebra.Matrix.Bilinear
 import Mathlib.LinearAlgebra.Multilinear.TensorProduct
 import TauCeti.Algebra.BigOperators.Fin
+public import Mathlib.LinearAlgebra.BilinearMap
 
 /-!
 # Composing multilinear maps valued in linear maps along a split of the inputs

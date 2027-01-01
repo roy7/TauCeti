@@ -7,7 +7,7 @@ module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.NonsingularReduction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel.ValuativeExtension
-public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
 public import TauCeti.NumberTheory.LocalField.Unramified.Inertia.Basic
 -- Proof-only: a Frobenius element satisfies `X² - a_q X + q` on prime-to-`u` torsion.
@@ -16,6 +16,8 @@ import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Frobenius.Reduction
 import TauCeti.AlgebraicGeometry.EllipticCurve.LocalPolynomial.Basic
 -- Proof-only: local-field structures on finite subextensions, and descent of points to them.
 import TauCeti.AlgebraicGeometry.EllipticCurve.TateModule.Inertia
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TorsionReduction
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Galois.Basic
 
 /-!
 # Torsion prime to `p` at good, multiplicative and additive reduction

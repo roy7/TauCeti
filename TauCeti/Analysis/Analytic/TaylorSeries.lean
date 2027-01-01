@@ -19,7 +19,7 @@ import TauCeti.LinearAlgebra.LinearIndependent.Restrict
 import TauCeti.Analysis.Analytic.ExtractZeros
 import TauCeti.Analysis.Analytic.IteratedDeriv
 import TauCeti.Analysis.Analytic.IteratedFDeriv
-public import TauCeti.Analysis.Calculus.DSlope.Basic
+import TauCeti.Analysis.Calculus.DSlope.Basic
 
 /-!
 # Taylor series of functions of one variable

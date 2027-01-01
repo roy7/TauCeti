@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.CharacterModule.MatlisGenerator
+import TauCeti.Algebra.Module.CharacterModule.MatlisGenerator
 public import Mathlib.GroupTheory.SpecificGroups.Cyclic
+public import TauCeti.Algebra.AddCircle
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Characters of a finite cyclic group

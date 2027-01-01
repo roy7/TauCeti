@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Tiling.Lozenge.CharacteristicFunction
 import TauCeti.Analysis.Fourier.InvAddMulExp
 import TauCeti.Analysis.SpecialFunctions.Trigonometric.Arccos
 import Mathlib.MeasureTheory.Integral.Prod
+import TauCeti.Analysis.SpecialFunctions.Complex.Exp.NegOfRealMulI
 
 /-!
 # Checks: zeros of the characteristic function of lozenge type weights

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.AdicCompletion.CofinalLimit
-public import TauCeti.RingTheory.AdicCompletion.Coprime
+import TauCeti.RingTheory.AdicCompletion.Coprime
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic

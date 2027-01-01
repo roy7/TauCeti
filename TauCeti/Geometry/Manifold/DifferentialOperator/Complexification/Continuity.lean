@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
-public import TauCeti.Geometry.Manifold.VectorBundle.Section.Complexification
+import TauCeti.Geometry.Manifold.VectorBundle.Section.Complexification
+public import TauCeti.Geometry.Manifold.VectorBundle.Section.Topology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuity of complexified section operators

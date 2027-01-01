@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Data.ENat.ENNReal
-public import TauCeti.Probability.Renewal.Countdown.Invariant
-public import TauCeti.Probability.Renewal.Countdown.Returns
-public import TauCeti.Probability.Renewal.Countdown.Period
-public import TauCeti.Probability.MarkovChain.ClosedClass
-public import TauCeti.Probability.Kernel.ClosedClass.Invariance
-public import TauCeti.Probability.MarkovChain.Equilibrium
-public import TauCeti.Probability.MarkovChain.Pointwise
+import TauCeti.Data.ENat.ENNReal
+import TauCeti.Probability.Renewal.Countdown.Invariant
+import TauCeti.Probability.Renewal.Countdown.Returns
+import TauCeti.Probability.Renewal.Countdown.Period
+import TauCeti.Probability.MarkovChain.ClosedClass
+import TauCeti.Probability.Kernel.ClosedClass.Invariance
+import TauCeti.Probability.MarkovChain.Equilibrium
+import TauCeti.Probability.MarkovChain.Pointwise
+public import TauCeti.Probability.Renewal.Countdown.Basic
+import TauCeti.Probability.Kernel.Composition.Power
+import TauCeti.MeasureTheory.Measure.TotalVariation.Basic
+public import Mathlib.NumberTheory.FrobeniusNumber
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Convergence of the renewal countdown chain

@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Representation.ScalarExtension
-public import TauCeti.Algebra.Coalgebra.Comodule.PointSeparation
+import TauCeti.Algebra.Coalgebra.Comodule.PointSeparation
 import TauCeti.LinearAlgebra.GeneralLinearGroup.Intertwining
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.Regular
 
 /-!
 # Faithfulness of point automorphisms

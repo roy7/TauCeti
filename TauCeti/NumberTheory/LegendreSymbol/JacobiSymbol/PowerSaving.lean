@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ExceptionalGap
-public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ProgressionCancellation
+import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ExceptionalGap
+import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.ProgressionCancellation
 import TauCeti.NumberTheory.Chebyshev.ExceptionalMainTerm
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.PairUniqueness
 import TauCeti.NumberTheory.MulChar.Real
 import TauCeti.NumberTheory.PrimeCounting.ExceptionalWindow
 import TauCeti.NumberTheory.PrimeCounting.WindowBudget
+public import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.Modulus.Refinement
+public import TauCeti.NumberTheory.Chebyshev.ResidueClass
+public import TauCeti.NumberTheory.LegendreSymbol.JacobiSymbol.Char
+public import TauCeti.Analysis.SpecialFunctions.LogIntegral.Basic
 
 /-!
 # Power savings for Jacobi sums over prime progressions

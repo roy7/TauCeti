@@ -6,17 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.Character
-public import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.FiniteExtension
 public import TauCeti.NumberTheory.ClassFieldTheory.Brauer.Archimedean.ClassFormation
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.FieldArtinMap
 public import TauCeti.NumberTheory.ClassFieldTheory.Local.ExplicitCyclotomicSymbol.Basic
 public import TauCeti.NumberTheory.ClassFieldTheory.LocalExistence.NormSubgroup
-public import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
+import TauCeti.NumberTheory.ClassFieldTheory.UnitsLayer
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Extension
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Cyclotomic.FiniteExtension
 import TauCeti.NumberTheory.Cyclotomic.CyclotomicCharacter
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The archimedean Artin maps

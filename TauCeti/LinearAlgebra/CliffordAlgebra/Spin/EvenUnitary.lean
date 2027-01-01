@@ -8,6 +8,8 @@ module
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Basic
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Spin.Map
+public import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Conjugation
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The even unitary carrier of a Clifford algebra

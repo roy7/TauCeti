@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Topology.VectorBundle.OrthonormalFrame.Reduction.Lift
 public import TauCeti.Geometry.Symplectic.Complex.OrthonormalBasis
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Unitary frames of a fibrewise orthogonal complex structure

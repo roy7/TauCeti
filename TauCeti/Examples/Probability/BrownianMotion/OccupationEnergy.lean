@@ -10,6 +10,7 @@ public import TauCeti.MeasureTheory.Measure.RieszCapacity
 public import TauCeti.Probability.BrownianMotion.Vector.InnerProduct
 import TauCeti.Probability.BrownianMotion.Vector.OccupationEnergy
 import TauCeti.Probability.Distributions.Gaussian.Norm.Moments
+public import Mathlib.Basic.NNReal.Defs
 
 /-!
 # Examples for the energy of the Brownian occupation measure

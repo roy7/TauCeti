@@ -7,8 +7,11 @@ module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Lax
 public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Oplax
-public import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.Pseudofunctor
+import TauCeti.CategoryTheory.Bicategory.Functor.Oplax
+import TauCeti.CategoryTheory.Bicategory.Functor.Lax
+public import Mathlib.CategoryTheory.Bicategory.Functor.StrictPseudofunctor
 
 /-!
 # Pseudo double functors, strict pseudo double functors, and double isomorphisms

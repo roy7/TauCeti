@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Transition
 public import TauCeti.Geometry.Manifold.Morse.Boundary.DigonHomotopy
 public import TauCeti.Geometry.Manifold.Morse.Stable.ParametrizedPair.Basic
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+import TauCeti.Geometry.Manifold.Flow.Parametric
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Digon trajectories through the transition maps of the slab

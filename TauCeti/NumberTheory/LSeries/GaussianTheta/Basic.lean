@@ -10,7 +10,7 @@ public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 public import Mathlib.Data.PNat.Basic
 public import Mathlib.NumberTheory.LSeries.Basic
-public import TauCeti.Analysis.SpecialFunctions.Gaussian.Mellin
+import TauCeti.Analysis.SpecialFunctions.Gaussian.Mellin
 
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.Real.Pi.Bounds
@@ -19,6 +19,7 @@ import TauCeti.Analysis.SpecialFunctions.Gaussian.Basic
 import TauCeti.Analysis.SpecialFunctions.Gaussian.Moments
 import TauCeti.Analysis.SpecificLimits.Normed
 import TauCeti.NumberTheory.LSeries.Dilation
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 
 /-!
 # Gaussian theta series with bounded coefficients

@@ -10,6 +10,7 @@ public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Measures
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.CompletelyMonotone.Closure
+import TauCeti.Analysis.CompletelyMonotone.Integral.Basic
 
 /-!
 # Reconstruction from the Chafaï measures

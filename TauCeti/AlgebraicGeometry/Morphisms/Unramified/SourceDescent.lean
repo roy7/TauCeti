@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Morphisms.Unramified.Basic
-public import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
+import TauCeti.AlgebraicGeometry.Morphisms.StalkMap
 
 /-!
 # Descent of unramifiedness along flat source covers

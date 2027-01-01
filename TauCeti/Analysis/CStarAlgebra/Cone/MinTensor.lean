@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Analysis.CStarAlgebra.Cone.Basic
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Assoc
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.ZeroAtInfty
+import TauCeti.Analysis.CStarAlgebra.MinTensor.ContinuousMap.ZeroAtInfty
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Scalar
 import TauCeti.Topology.Order.Interval.LocallyCompact
 

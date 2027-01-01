@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Complex.Circle
-public import TauCeti.Analysis.Complex.Circle.Basic
-public import TauCeti.Geometry.Sphere.Circle
-public import TauCeti.Topology.CWComplex.Classical.Image
-public import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
+import TauCeti.Analysis.Complex.Circle.Basic
+import TauCeti.Geometry.Sphere.Circle
+import TauCeti.Topology.CWComplex.Classical.Image
+import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
+public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
+public import Mathlib.Topology.Algebra.ProperAction.Basic
 
 /-!
 # The circle has finite CW type

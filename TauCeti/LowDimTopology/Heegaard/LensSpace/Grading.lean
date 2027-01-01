@@ -7,6 +7,7 @@ module
 
 public import TauCeti.LowDimTopology.Heegaard.Grading
 public import TauCeti.LowDimTopology.Heegaard.LensSpace.Diagram
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Maslov gradings on the genus-one diagrams of lens spaces

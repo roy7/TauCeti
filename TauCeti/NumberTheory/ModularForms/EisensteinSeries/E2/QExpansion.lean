@@ -6,8 +6,8 @@ Authors: jcguu95@gmail.com
 module
 
 public import Mathlib.NumberTheory.ModularForms.EisensteinSeries.E2.Summable
-public import TauCeti.NumberTheory.ModularForms.QExpansion.SeriesDerivative
-public import TauCeti.RingTheory.PowerSeries.EvalAt
+import TauCeti.NumberTheory.ModularForms.QExpansion.SeriesDerivative
+import TauCeti.RingTheory.PowerSeries.EvalAt
 
 /-!
 # The formal q-expansion of E₂

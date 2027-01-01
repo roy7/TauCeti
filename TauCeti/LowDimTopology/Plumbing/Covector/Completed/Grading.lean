@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Module.GradedModule.Monomial.PowerSeries
 public import TauCeti.LowDimTopology.Plumbing.Covector.Completed
 public import TauCeti.LowDimTopology.Plumbing.Covector.Grading
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Rat.Floor
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The absolute grading of the completed lattice complex

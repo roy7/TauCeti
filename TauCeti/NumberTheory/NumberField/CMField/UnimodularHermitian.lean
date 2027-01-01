@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.Hermitian
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.Completion.Hermitian
+import TauCeti.NumberTheory.NumberField.CMField.Completion.Hermitian
 import TauCeti.NumberTheory.NumberField.CMField.IntegralAdeleNorm
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.IntegralGL

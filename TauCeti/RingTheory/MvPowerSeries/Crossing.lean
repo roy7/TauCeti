@@ -17,6 +17,8 @@ import TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
 import TauCeti.RingTheory.MvPowerSeries.Rescale
 import TauCeti.RingTheory.Ideal.MinimalPrime.Basic
 import TauCeti.RingTheory.Ideal.Radical
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Crossing elements of multivariate power series

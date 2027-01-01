@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Geometry.Convex.Cone.Alternative
+import TauCeti.Geometry.Convex.Cone.Alternative
 public import Mathlib.Geometry.Convex.Cone.DualFinite
 public import Mathlib.Algebra.Order.Archimedean.Defs
 public import Mathlib.Data.Fintype.Option

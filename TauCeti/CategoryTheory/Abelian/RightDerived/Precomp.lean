@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Abelian.AcyclicResolution
+public import TauCeti.CategoryTheory.Abelian.Injective.Resolution.Basic
 
 /-!
 # Right derived functors of a composite with an exact functor

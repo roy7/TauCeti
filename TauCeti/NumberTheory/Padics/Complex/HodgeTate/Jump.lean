@@ -14,6 +14,7 @@ import TauCeti.LinearAlgebra.Basis.Semilinear
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import TauCeti.LinearAlgebra.LinearIndependent.Restrict
 import TauCeti.NumberTheory.Padics.Complex.FixedPoints
+import TauCeti.NumberTheory.Padics.Complex.GaloisAction
 
 /-!
 # Hodge–Tate maps and Hodge–Tate jumps

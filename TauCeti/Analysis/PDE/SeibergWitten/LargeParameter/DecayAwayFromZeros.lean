@@ -5,11 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.ExponentialDecay
-public import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.PhaseDecay
-public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.ModulusLowerBound
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.ExponentialDecay
+import TauCeti.Analysis.PDE.SeibergWitten.LargeParameter.PhaseDecay
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.ModulusLowerBound
 import TauCeti.Analysis.InnerProductSpace.Comass
 import TauCeti.Analysis.Normed.Module.Ball
+import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.BlowUp
+public import TauCeti.Analysis.PDE.SeibergWitten.ZeroSet.Defect.Energy
+public import TauCeti.Analysis.PDE.SeibergWitten.IteratedCovariantDeriv
+public import TauCeti.Analysis.PDE.SeibergWitten.SelfDualSplitting
+import TauCeti.Analysis.PDE.SeibergWitten.Rescaling
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
+public import TauCeti.Analysis.InnerProductSpace.AlternatingForm
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Exponential decay of flat limits away from their zeros

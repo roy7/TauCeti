@@ -13,6 +13,10 @@ import TauCeti.Geometry.Manifold.VectorBundle.Tangent.Endomorphism.Basic
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Cayley.Cutoff
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Polar
 import TauCeti.Topology.VectorBundle.Coordinates
+import TauCeti.Geometry.Symplectic.Cayley.Smooth
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.CategoryTheory.Category.Init
+import TauCeti.Algebra.Ring.Units
 
 /-!
 # A smooth retraction onto the compatible almost complex structures

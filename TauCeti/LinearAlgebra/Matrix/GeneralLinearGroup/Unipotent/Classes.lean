@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 public import Mathlib.RingTheory.Nilpotent.Defs
-public import TauCeti.LinearAlgebra.End.JordanChain.Partition
+import TauCeti.LinearAlgebra.End.JordanChain.Partition
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.RingTheory.Nilpotent.Lemmas
 import TauCeti.LinearAlgebra.End.JordanChain.Shift

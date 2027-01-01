@@ -6,10 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.BallsIntoBins.Basic
-public import TauCeti.Probability.BallsIntoBins.Poissonization
+import TauCeti.Probability.BallsIntoBins.Poissonization
 import Mathlib.Data.Nat.Choose.Bounds
 import TauCeti.MeasureTheory.Constructions.Pi.MissedSet
 import TauCeti.Probability.Independence.Basic
+public import TauCeti.Combinatorics.Optimization.ListSchedule
+import TauCeti.Probability.Distributions.Uniform.Finite.Basic
+public import Mathlib.Probability.UniformOn
+public import Mathlib.Analysis.Complex.Exponential
 
 /-!
 # Finite tails of the largest load

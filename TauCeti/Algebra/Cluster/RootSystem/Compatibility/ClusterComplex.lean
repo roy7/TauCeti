@@ -7,9 +7,12 @@ module
 
 public import Mathlib.AlgebraicTopology.SimplicialComplex.Basic
 public import Mathlib.Combinatorics.SimpleGraph.Maps
-public import TauCeti.Algebra.Cluster.RootSystem.Compatibility.Duality
+import TauCeti.Algebra.Cluster.RootSystem.Compatibility.Duality
 import Mathlib.Order.Hom.CompleteLattice
 import TauCeti.LinearAlgebra.RootSystem.Positive
+public import TauCeti.Algebra.Cluster.RootSystem.Compatibility.Basic
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The compatibility relation, cluster complex, and cluster exchange graph

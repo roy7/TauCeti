@@ -11,6 +11,8 @@ public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.Geometry.Manifold.Boundary.Collar.Basic
 public import TauCeti.Geometry.Manifold.Boundary.Collar.ClosedBall.Basic
 public import TauCeti.Geometry.Manifold.Instances.ClosedBall.Basic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Collar charts of the closed unit ball

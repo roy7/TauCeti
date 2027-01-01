@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
+import TauCeti.AlgebraicGeometry.Sites.Big.Sheafify
 public import TauCeti.AlgebraicGeometry.Stack.Gerbe.Over
 public import TauCeti.AlgebraicGeometry.Stack.IsomGroupoid
 public import TauCeti.AlgebraicGeometry.Stack.PointSet
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Section
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Section
 
 import TauCeti.AlgebraicGeometry.Stack.LocallyEssSurj
+public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient.Isom
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.IsStack
 
 /-!
 # Gerbes with a section are classifying stacks

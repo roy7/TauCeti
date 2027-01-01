@@ -11,6 +11,7 @@ public import TauCeti.RepresentationTheory.Compact.Intertwiner.Basic
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Continuity
 import TauCeti.MeasureTheory.Function.LpSection.Integral
 import TauCeti.Topology.VectorBundle.IsometricAction.Continuity
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Haar averages of operators between bundles in `L²`

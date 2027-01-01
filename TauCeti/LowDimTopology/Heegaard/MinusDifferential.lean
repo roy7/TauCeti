@@ -9,6 +9,9 @@ public import Mathlib.Algebra.Polynomial.Laurent
 public import TauCeti.LowDimTopology.Heegaard.HatDifferential
 public import TauCeti.LowDimTopology.Heegaard.StrongAdmissibility
 import TauCeti.Algebra.Polynomial.Coeff.Finsum
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.LinearAlgebra.Quotient.Basic
+public import Mathlib.LinearAlgebra.Quotient.Defs
 
 /-!
 # The combinatorial minus, infinity and plus differentials of a Heegaard diagram

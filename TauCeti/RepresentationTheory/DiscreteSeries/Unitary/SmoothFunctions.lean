@@ -9,6 +9,11 @@ public import Mathlib.Geometry.Manifold.Algebra.LieGroup
 public import TauCeti.RepresentationTheory.DiscreteSeries.BumpFunctions
 
 import TauCeti.Geometry.Lie.Subgroup.Units.Extension
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.SecondCountable
+import TauCeti.Topology.MetricSpace.Polish.Matrix
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
+import TauCeti.Topology.Instances.Matrix
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Smooth functions on `U(J)` are the smooth functions on a Lie group

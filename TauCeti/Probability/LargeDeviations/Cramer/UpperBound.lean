@@ -10,6 +10,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.Basic
 import TauCeti.Analysis.SpecialFunctions.Log.ENNRealLog.LargestTerm
 import TauCeti.Probability.LargeDeviations.Chernoff
+import TauCeti.Data.EReal.Operations
 
 /-!
 # The upper bound in Cramér's theorem on the real line

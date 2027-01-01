@@ -5,14 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.Monoidal.ProjectiveDimension
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat.Stalk
+import TauCeti.Algebra.Category.ModuleCat.Monoidal.ProjectiveDimension
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Dualizable
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat.Stalk
 public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.KFlat
 public import TauCeti.Algebra.Homology.ModuleCat.KFlat.DerivedTor
 public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.Map
-public import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.TorAmplitude
+import TauCeti.Algebra.Homology.Monoidal.KFlat.DerivedTor.TorAmplitude
 import TauCeti.Algebra.Category.ModuleCat.AB
+public import TauCeti.Algebra.Homology.Monoidal.KFlat.TorAmplitude
+public import Mathlib.CategoryTheory.Abelian.Projective.Dimension
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Flat
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Germ
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.LocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Exactness
+import Mathlib.Algebra.Order.Archimedean.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Tor sheaves and flat representatives of complexes of sheaves of modules

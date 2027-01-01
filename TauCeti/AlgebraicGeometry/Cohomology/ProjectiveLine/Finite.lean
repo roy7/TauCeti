@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.AffinePushforward
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
-public import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.AffinePushforward
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.Finite
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveSpectrum
+public import TauCeti.AlgebraicGeometry.Cohomology.Module.Base
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
+public import Mathlib.Algebra.Category.ModuleCat.Sheaf.Quasicoherent
+import Mathlib.RingTheory.PicardGroup
 
 /-!
 # Coherent cohomology of finite covers of the projective line

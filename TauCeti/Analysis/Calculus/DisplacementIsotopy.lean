@@ -9,8 +9,9 @@ public import Mathlib.Analysis.Calculus.ContDiff.Deriv
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
+import TauCeti.Geometry.Manifold.Diffeomorph.Perturbation
 import TauCeti.Analysis.Calculus.Deriv.Const
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # The displacement isotopy of a map close to the identity

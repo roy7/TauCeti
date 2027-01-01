@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Pullback
+import TauCeti.AlgebraicTopology.LocalCoefficient.QuotientCovering.Pullback
 public import TauCeti.AlgebraicTopology.LocalCoefficient.UniversalCover
 public import TauCeti.Topology.VectorBundle.Thom.QuotientCovering.Basic
+public import TauCeti.Topology.FiberBundle.Pullback
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Local systems on the total space through a pull-back along a quotient covering map

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.GoodReduction.Witt
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.LinearAction
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.BaseChange
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.SymmetricAlgebra.Basic
 
 /-!
 # Projective spaces over `ℚ` have everywhere Witt good reduction

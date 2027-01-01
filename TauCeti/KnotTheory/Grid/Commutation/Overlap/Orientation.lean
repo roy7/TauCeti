@@ -5,10 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.KnotTheory.Grid.Commutation.Annulus.Diagonal
-public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Reduction
+import TauCeti.KnotTheory.Grid.Commutation.Annulus.Diagonal
+import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Reduction
 public import TauCeti.KnotTheory.Grid.Differential.Square.SideOverlap
 import TauCeti.Algebra.CharP.Two
+public import TauCeti.KnotTheory.Grid.Commutation.Disjoint.Basic
+public import TauCeti.KnotTheory.Grid.Commutation.InitialPentagon.Decomposition
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Orientations of overlapping domains in grid commutation

@@ -9,7 +9,7 @@ public import Mathlib.AlgebraicGeometry.Sites.BigZariski
 public import Mathlib.CategoryTheory.Sites.Over
 public import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 public import TauCeti.AlgebraicGeometry.Over.Opens
-public import TauCeti.Topology.Sheaves.Adapted
+import TauCeti.Topology.Sheaves.Adapted
 import TauCeti.AlgebraicGeometry.Sites.Big.Zariski.Comparison
 
 /-!

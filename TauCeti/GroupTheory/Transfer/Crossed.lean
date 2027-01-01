@@ -6,11 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Basic
-public import TauCeti.Algebra.GroupAction.TypeTags
-public import TauCeti.GroupTheory.Transfer.Basic
+import TauCeti.Algebra.GroupAction.TypeTags
+import TauCeti.GroupTheory.Transfer.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Basic
 
 import TauCeti.RepresentationTheory.Homological.GroupCohomology.Cocycle
+public import Mathlib.GroupTheory.Transfer
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The crossed transfer of a multiplicative crossed homomorphism

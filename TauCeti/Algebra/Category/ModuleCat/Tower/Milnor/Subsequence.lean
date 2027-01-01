@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Category.ModuleCat.Tower.Milnor.Naturality
-public import TauCeti.Algebra.Category.ModuleCat.Tower.Subsequence
+import TauCeti.Algebra.Category.ModuleCat.Tower.Subsequence
 import TauCeti.Algebra.Homology.HomologicalComplex.Basic
+public import TauCeti.Algebra.Category.ModuleCat.Tower.Subsequence.LimOne
+import TauCeti.CategoryTheory.Limits.Final
 
 /-!
 # Cofinal restriction of limit complexes

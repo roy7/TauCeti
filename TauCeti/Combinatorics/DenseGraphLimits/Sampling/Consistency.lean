@@ -6,9 +6,9 @@ Authors: Claude
 module
 
 public import TauCeti.Combinatorics.DenseGraphLimits.Sampling.Finite
-public import TauCeti.Combinatorics.SimpleGraph.Maps
-public import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
-public import TauCeti.MeasureTheory.Constructions.Pi
+import TauCeti.Combinatorics.SimpleGraph.Maps
+import TauCeti.Combinatorics.SimpleGraph.Measurable.Basic
+import TauCeti.MeasureTheory.Constructions.Pi
 
 /-!
 # Consistency of graphon sampling under restriction of labels

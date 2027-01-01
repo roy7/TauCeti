@@ -16,6 +16,7 @@ import TauCeti.Algebra.Module.FinitePresentation
 import TauCeti.RingTheory.Noetherian.ULift
 import TauCeti.Topology.LocallyConstant.Algebra
 import TauCeti.Topology.LocallyConstant.MapCoeff
+import TauCeti.Condensed.Solid
 
 /-!
 # Solidity and restriction of scalars

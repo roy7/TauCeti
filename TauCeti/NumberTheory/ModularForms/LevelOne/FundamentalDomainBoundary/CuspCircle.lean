@@ -18,6 +18,7 @@ import Mathlib.NumberTheory.ModularForms.LevelOne.Basic
 import TauCeti.NumberTheory.ModularForms.Basic
 import TauCeti.Analysis.Analytic.Order
 import TauCeti.Analysis.Contour.Argument.Principle
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The ceiling of the boundary contour maps to a `q`-circle

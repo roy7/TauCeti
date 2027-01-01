@@ -10,6 +10,10 @@ public import TauCeti.GroupTheory.GroupAlgGeom.Quadratic.Standard.Map
 public import TauCeti.GroupTheory.LimitGroup.NTQ.Regular
 import TauCeti.GroupTheory.GroupAlgGeom.FreeDiscrimination
 import TauCeti.GroupTheory.LimitGroup.NTQ.Block
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Triangular quasi-quadratic systems under a change of the coefficient group

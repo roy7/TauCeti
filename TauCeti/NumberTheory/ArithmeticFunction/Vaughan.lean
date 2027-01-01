@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
 public import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
-public import TauCeti.NumberTheory.ArithmeticFunction.Misc
+import TauCeti.NumberTheory.ArithmeticFunction.Misc
 
 /-!
 # Vaughan's identity

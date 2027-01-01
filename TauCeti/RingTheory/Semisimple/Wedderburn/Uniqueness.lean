@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Semisimple.MatrixDivisionRing
+import TauCeti.RingTheory.Semisimple.MatrixDivisionRing
 import Mathlib.RingTheory.SimpleRing.Matrix
 import TauCeti.RingTheory.SimpleRing.Pi
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.Algebra.Group.End
+public import Mathlib.Algebra.Field.Defs
 
 /-!
 # Uniqueness of Wedderburn blocks

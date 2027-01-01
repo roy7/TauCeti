@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Coadjoint.RootPlane
-public import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
-public import TauCeti.LinearAlgebra.Dimension.DirectSum
-public import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.LinearAlgebra.BilinearForm.Orthogonal
+import TauCeti.LinearAlgebra.Dimension.DirectSum
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+public import Mathlib.LinearAlgebra.QuadraticForm.Signature
+import TauCeti.Algebra.Lie.InvariantForm.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Critical points and Hessians of heights on coadjoint orbits

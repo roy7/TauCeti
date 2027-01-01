@@ -8,10 +8,10 @@ module
 public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 public import Mathlib.Topology.Algebra.Valued.NormedValued
 public import TauCeti.NumberTheory.HeckeRing.GLn.FractionRing
-public import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Basic
-public import TauCeti.NumberTheory.HeckeRing.Normalizer
+import TauCeti.NumberTheory.HeckeRing.Map.Submonoid.Basic
+import TauCeti.NumberTheory.HeckeRing.Normalizer
 public import TauCeti.NumberTheory.Padics.GeneralLinearGroup.Integral
-public import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
+import TauCeti.Topology.Algebra.Group.CompactOpenSubgroup
 
 import TauCeti.GroupTheory.Commensurable
 import TauCeti.GroupTheory.GroupAction.ConjAct
@@ -20,6 +20,7 @@ import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.NumberTheory.Padics.Matrix
 import TauCeti.NumberTheory.Padics.RingHoms
 import TauCeti.RingTheory.DiscreteValuationRing.Basic
+public import TauCeti.NumberTheory.HeckeRing.Associativity
 
 /-!
 # The local `p`-adic Hecke rings of `GL_n`

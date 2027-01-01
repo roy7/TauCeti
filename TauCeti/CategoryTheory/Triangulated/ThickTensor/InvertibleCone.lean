@@ -7,12 +7,16 @@ module
 
 public import TauCeti.CategoryTheory.Monoidal.InvertibleObject
 public import TauCeti.CategoryTheory.Triangulated.ThickTensor.Prime.Basic
-public import TauCeti.CategoryTheory.Triangulated.ThickTensor.TensorNilpotent
+import TauCeti.CategoryTheory.Triangulated.ThickTensor.TensorNilpotent
 import TauCeti.CategoryTheory.Monoidal.Category
 import TauCeti.CategoryTheory.Monoidal.Preadditive.OfAdditive
 import TauCeti.CategoryTheory.Monoidal.Shift
 import TauCeti.CategoryTheory.Monoidal.TensorPow.Two
 import TauCeti.CategoryTheory.Monoidal.ZeroMorphisms
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.Nilpotent
+import TauCeti.CategoryTheory.Monoidal.TensorIdeal
+public import Mathlib.CategoryTheory.Shift.CommShiftTwo
+import Mathlib.CategoryTheory.ObjectProperty.EpiMono
 
 /-!
 # Cones of morphisms from the unit to invertible objects

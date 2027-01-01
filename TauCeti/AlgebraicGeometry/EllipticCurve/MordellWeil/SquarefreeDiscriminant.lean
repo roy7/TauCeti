@@ -11,6 +11,7 @@ import TauCeti.RingTheory.DedekindDomain.AdicValuation.FieldNorm
 import TauCeti.RingTheory.Polynomial.Resultant.AdjoinRoot
 import TauCeti.RingTheory.Valuation.Polynomial.Basic
 import TauCeti.RingTheory.Valuation.Root.Monic
+import TauCeti.RingTheory.DedekindDomain.SelmerGroup
 
 /-!
 # Step 6 of weak Mordell–Weil at primes where `disc f` is squarefree

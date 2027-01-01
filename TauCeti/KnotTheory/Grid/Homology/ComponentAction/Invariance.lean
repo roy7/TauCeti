@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.ComponentAction.Bigraded
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Invariance of `GH⁻` with one variable per link component

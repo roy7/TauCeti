@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Measure.NNReal
-public import TauCeti.Probability.Distributions.Exponential.Basic
-public import TauCeti.Probability.Renewal.Lattice.Basic
+import TauCeti.MeasureTheory.Measure.NNReal
+import TauCeti.Probability.Distributions.Exponential.Basic
+import TauCeti.Probability.Renewal.Lattice.Basic
 
 /-!
 # Examples: the two ends of the lattice dichotomy

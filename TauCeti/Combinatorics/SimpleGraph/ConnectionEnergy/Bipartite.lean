@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
-public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Vanishing
+import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Vanishing
+public import TauCeti.Combinatorics.SimpleGraph.ConnectionEnergy.Defect
 
 /-!
 # Exchange of the connection energies on a bipartite graph

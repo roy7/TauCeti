@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.PoissonIntegral.Analytic
+import TauCeti.Analysis.PDE.PoissonIntegral.Analytic
 import TauCeti.Analysis.InnerProductSpace.Harmonic.Ball
+public import Mathlib.Analysis.InnerProductSpace.Harmonic.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Harmonic functions are real analytic

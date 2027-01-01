@@ -6,7 +6,9 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.InternalHom.Evaluation
-public import TauCeti.AlgebraicGeometry.Modules.Reflexive.Basic
+import TauCeti.AlgebraicGeometry.Modules.Reflexive.Basic
+public import TauCeti.CategoryTheory.Monoidal.Rigid.DoubleDual
+import TauCeti.CategoryTheory.Monoidal.Closed.Basic
 
 /-!
 # Detecting vanishing of a pulled-back map on its dual

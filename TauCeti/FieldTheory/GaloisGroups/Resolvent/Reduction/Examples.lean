@@ -6,11 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Reduction.Basic
-public import TauCeti.FieldTheory.GaloisGroups.Certificate.Dihedral
+import TauCeti.FieldTheory.GaloisGroups.Certificate.Dihedral
 
 import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Pure
 import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Trinomial
 import Mathlib.Tactic.ReduceModChar
+public import TauCeti.FieldTheory.GaloisGroups.Resolvent.Quintic.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Good and bad reductions of quintic resolvents

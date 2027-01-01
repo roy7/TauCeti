@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Laurent.Expansion
+import TauCeti.Analysis.Complex.Laurent.Expansion
 import TauCeti.Analysis.Complex.SeparationOfSingularities
 import TauCeti.Topology.MetricSpace.EBall
+public import TauCeti.Analysis.Complex.Laurent.Series
 
 /-!
 # The Laurent decomposition on an annulus

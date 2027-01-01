@@ -5,11 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
-public import TauCeti.Combinatorics.SimpleGraph.NeighborChoice
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
+import TauCeti.Combinatorics.SimpleGraph.Dart.Basic
+import TauCeti.Combinatorics.SimpleGraph.NeighborChoice
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Augmentation
 public import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.Corner
-public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Syzygy
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Syzygy
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Projective.Basic
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Signless.KoszulComplex
+import TauCeti.RepresentationTheory.Quiver.Zigzag.Multiplication
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+import TauCeti.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The Koszul complex of a zigzag simple module

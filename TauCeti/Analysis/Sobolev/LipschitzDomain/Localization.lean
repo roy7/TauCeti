@@ -8,10 +8,11 @@ module
 public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
 public import TauCeti.Analysis.Sobolev.W1p.BoundaryPart
 public import TauCeti.Analysis.Sobolev.W1p.MeasurePreserving
-public import TauCeti.Analysis.Sobolev.W1p.Localization
+import TauCeti.Analysis.Sobolev.W1p.Localization
 import TauCeti.Analysis.Calculus.BumpFunction.Cutoff
 import TauCeti.Analysis.Sobolev.W1p.BoundaryPart.ChangeOfVariables
 import TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Sobolev localization in Lipschitz boundary charts

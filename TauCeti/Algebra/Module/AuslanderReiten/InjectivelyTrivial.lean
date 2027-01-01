@@ -7,8 +7,14 @@ module
 
 public import TauCeti.Algebra.Module.AuslanderReiten.Kernel
 public import TauCeti.Algebra.Module.Nakayama.Hom
-public import TauCeti.Algebra.Module.Injective.Hom
-public import TauCeti.LinearAlgebra.Dual.Annihilator
+import TauCeti.Algebra.Module.Injective.Hom
+import TauCeti.LinearAlgebra.Dual.Annihilator
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Injectively trivial maps into the Auslander–Reiten translate

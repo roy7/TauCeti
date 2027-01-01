@@ -7,9 +7,12 @@ module
 
 public import TauCeti.NumberTheory.Padics.Distribution.Dilation
 public import TauCeti.NumberTheory.Padics.Distribution.Residue
-public import TauCeti.NumberTheory.Padics.Measure.PhiPsi
+import TauCeti.NumberTheory.Padics.Measure.PhiPsi
 import TauCeti.Data.ZMod.MulCastHom
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The operator `ψ` on locally analytic distributions on `ℤ_p`

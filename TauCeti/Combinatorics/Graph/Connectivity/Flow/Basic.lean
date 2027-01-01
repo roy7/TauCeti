@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Combinatorics.Graph.Connectivity.CutCapacity
 public import TauCeti.Combinatorics.Graph.Connectivity.Walk.Bidirected
-public import TauCeti.Combinatorics.Network.Acyclic
-public import TauCeti.Combinatorics.Network.MinimumCut.Residual
-public import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.Acyclic
+import TauCeti.Combinatorics.Network.MinimumCut.Residual
+import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.AugmentingPath
+public import TauCeti.Combinatorics.Network.Flow
 
 /-!
 # Flows of weighted multigraphs and undirected max-flow/min-cut

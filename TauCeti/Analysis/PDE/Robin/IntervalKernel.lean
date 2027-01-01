@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Robin.HeatKernel
 import TauCeti.Analysis.PDE.Robin.SmallTime
 import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 import TauCeti.MeasureTheory.Integral.IntervalIntegral.Affine
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Robin heat kernel as a function of the boundary data

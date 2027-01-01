@@ -5,8 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.ZigzagCartan
-public import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.NonDynkin
+import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.ZigzagCartan
+import TauCeti.RepresentationTheory.Quiver.Preprojective.Koszul.NonDynkin
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.CartanMatrix
+public import TauCeti.RepresentationTheory.Quiver.Preprojective.HilbertSeries.Basic
+public import TauCeti.RepresentationTheory.Quiver.Zigzag.Orientation
+public import TauCeti.LinearAlgebra.RootSystem.FiniteType.Diagram
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Preprojective Hilbert series of non-Dynkin graphs as inverse zigzag Cartan matrices

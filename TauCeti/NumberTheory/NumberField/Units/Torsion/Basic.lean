@@ -7,7 +7,7 @@ module
 
 public import Mathlib.NumberTheory.Cyclotomic.CyclotomicCharacter
 public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
-public import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
+import TauCeti.Algebra.Group.PowerClassGroup.QuotSMulTop
 public import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Basic
@@ -15,6 +15,7 @@ import TauCeti.Algebra.CharZero.OrderOfNegOne
 import TauCeti.Algebra.Group.PowMonoidHom
 import TauCeti.Algebra.Module.ZMod.TensorProduct
 import TauCeti.RingTheory.RootsOfUnity.PrimitiveRoots
+public import Mathlib.RingTheory.QuotSMulTop
 
 /-!
 # Torsion units of a number field

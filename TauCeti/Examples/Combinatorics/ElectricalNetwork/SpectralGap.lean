@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.ElectricalNetwork.SpectralGap
+import TauCeti.Combinatorics.ElectricalNetwork.SpectralGap
 public import TauCeti.Examples.Combinatorics.ElectricalNetwork.Capacity
 import TauCeti.Examples.Combinatorics.ElectricalNetwork.EquilibriumHittingTime
-public import TauCeti.Examples.Combinatorics.ElectricalNetwork.HittingTime
+import TauCeti.Examples.Combinatorics.ElectricalNetwork.HittingTime
+public import TauCeti.Examples.Combinatorics.ElectricalNetwork.EscapeProbability
+public import TauCeti.Probability.MarkovChain.DirichletForm
+import TauCeti.Combinatorics.ElectricalNetwork.CommuteTime
+import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The Poincaré inequality from hitting times on small networks

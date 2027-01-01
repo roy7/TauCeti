@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.ContinuousQuantization
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.ContinuousQuantization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Symbol.Quantization
 import TauCeti.Geometry.Manifold.PartitionOfUnity.Compact
+public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.Completion
+public import TauCeti.Analysis.Pseudodifferential.HomogeneousSymbol.Topology
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Continuous quantization of principal symbols between vector bundles

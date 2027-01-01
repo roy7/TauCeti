@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.CapClass
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.LeftCapping
 import TauCeti.Geometry.Symplectic.Floer.Manifold.Pullback
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.LeftCapping
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Asymptotic
+public import TauCeti.Geometry.Symplectic.Floer.Cap.ThricePuncturedSphere
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Energy.Recentring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The energy of the input-exchange family capped at `0` at cap classes of its asymptotic orbits

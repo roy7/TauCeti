@@ -10,6 +10,8 @@ public import Mathlib.RingTheory.Ideal.Quotient.Operations
 public import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative
 
 import TauCeti.Algebra.Star.Free
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Skew derivatives on quotients of the free algebra

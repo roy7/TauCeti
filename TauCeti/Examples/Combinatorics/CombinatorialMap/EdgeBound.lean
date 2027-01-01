@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.CombinatorialMap.EdgeBound
-public import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import TauCeti.Combinatorics.CombinatorialMap.EdgeBound
+import TauCeti.Examples.Combinatorics.CombinatorialMap.SmallMaps
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Examples for the number of edges of a simple graph in a planar map

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Data.Set.NAry
 public import Mathlib.Logic.Equiv.Prod
-public import TauCeti.Geometry.Neuromanifold.Transport
+import TauCeti.Geometry.Neuromanifold.Transport
+public import TauCeti.Geometry.Neuromanifold.Basic
 
 /-!
 # Composition of realization maps

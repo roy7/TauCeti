@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Core
 public import Mathlib.CategoryTheory.Subobject.MonoOver
 public import TauCeti.AlgebraicGeometry.LineBundle.Germ
-public import TauCeti.AlgebraicGeometry.LineBundle.Stalk
+import TauCeti.AlgebraicGeometry.LineBundle.Stalk
 
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

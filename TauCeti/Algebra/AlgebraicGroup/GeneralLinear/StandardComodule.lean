@@ -5,14 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
+import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.FunctorOfPoints
 public import TauCeti.Algebra.Coalgebra.Comodule.GroupLike
-public import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.FromMatrix
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Faithful.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.ChangeBasis
 import TauCeti.Algebra.Coalgebra.Comodule.Character
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonzeroVectors
+import TauCeti.Algebra.Coalgebra.Comodule.MatrixCoefficient.PointAction
+public import Mathlib.LinearAlgebra.TensorProduct.Pi
+public import Mathlib.LinearAlgebra.Charpoly.Basic
+import Mathlib.Logic.Equiv.PartialEquiv
 
 /-!
 # The standard representation of the general linear group

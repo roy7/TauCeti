@@ -8,6 +8,9 @@ module
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LayerInvariant
 public import TauCeti.NumberTheory.ClassFieldTheory.Global.LiftingObstruction
 import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Naturality
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+public import TauCeti.RingTheory.Henselian.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Lifts of idele-class cohomology to the ideles and their local invariants

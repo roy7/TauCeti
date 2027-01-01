@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Order.Interval.Basic
-public import TauCeti.Algebra.Order.Group.Pointwise.Interval
+import TauCeti.Algebra.Order.Group.Pointwise.Interval
 
 /-!
 # Exact pointwise operations on closed intervals

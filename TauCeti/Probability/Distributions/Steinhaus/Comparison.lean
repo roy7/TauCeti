@@ -11,6 +11,8 @@ public import TauCeti.Probability.Distributions.Steinhaus.PhaseLaw
 public import TauCeti.Probability.RandomSums.Norm
 import TauCeti.Probability.Distributions.Rademacher.Realization
 import TauCeti.Probability.RandomSums.Norm.Realification
+import TauCeti.Probability.RandomSums.Realization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Comparing independent phases and real signs

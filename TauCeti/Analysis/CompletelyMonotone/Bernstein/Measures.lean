@@ -8,7 +8,10 @@ module
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.CompletelyMonotone.Closure
-public import TauCeti.Analysis.CompletelyMonotone.Integral.Basic
+import TauCeti.Analysis.CompletelyMonotone.Integral.Basic
+public import TauCeti.Analysis.CompletelyMonotone.Basic
+import TauCeti.Analysis.Calculus.IteratedDeriv.Within
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-!
 # Chafaï approximating measures

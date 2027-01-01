@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LineBundle.Dual
-public import TauCeti.CategoryTheory.Skeletal
+import TauCeti.CategoryTheory.Skeletal
 
 /-!
 # Isomorphism classes of line bundles

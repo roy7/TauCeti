@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
+import TauCeti.Geometry.Manifold.DifferentialForm.Gauge.Curvature
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
 public import TauCeti.Geometry.Manifold.FiberBundle.Principal.Gauge
 
 import TauCeti.Geometry.Lie.Adjoint.Representation.Coadjoint.Stabilizer
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Submersion
+import TauCeti.Geometry.Manifold.FiberBundle.Submersion
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
 
 /-!
 # The central curvature class of a principal bundle

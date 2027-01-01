@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Ergodic.Action.Basic
-public import TauCeti.Dynamics.Ergodic.ToralEndomorphism.Ergodic
+import TauCeti.Dynamics.Ergodic.ToralEndomorphism.Ergodic
 public import TauCeti.Geometry.Manifold.Instances.AddCircle.Torus
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.GroupTheory.Amenable.Basic
@@ -19,6 +19,8 @@ import TauCeti.GroupTheory.Amenable.SLTwo
 import TauCeti.GroupTheory.SemidirectProduct.SpecialLinear
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ModularGroup
 import TauCeti.MeasureTheory.Group.ErgodicExtreme
+public import TauCeti.Dynamics.Ergodic.ToralEndomorphism
+public import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-!
 # Ergodicity and essential freeness of integral linear actions on the torus

@@ -13,6 +13,7 @@ import TauCeti.Geometry.Manifold.Measure.Atlas
 import TauCeti.Geometry.Manifold.Sobolev.Map.ChainRule
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SobolevMap
 import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.WeakDifferential
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The derivative of a Sobolev map in a chart of the space of maps

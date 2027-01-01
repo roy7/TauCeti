@@ -8,8 +8,9 @@ module
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Combinatorics.SimpleGraph.Clique
 public import Mathlib.Data.Fin.VecNotation
-public import TauCeti.Combinatorics.SimpleGraph.Coloring.EdgeLabeling
+import TauCeti.Combinatorics.SimpleGraph.Coloring.EdgeLabeling
 import Mathlib.Tactic.FinCases
+public import Mathlib.Combinatorics.SimpleGraph.Coloring.EdgeLabeling
 
 /-!
 # Ramsey numbers of complete graphs

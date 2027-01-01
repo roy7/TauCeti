@@ -12,6 +12,7 @@ public import Mathlib.Analysis.Complex.UpperHalfPlane.Topology
 import Mathlib.Analysis.Complex.UpperHalfPlane.Manifold
 import TauCeti.Analysis.Complex.UpperHalfPlane.Rotation
 import TauCeti.NumberTheory.ModularForms.Basic
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # The unitary slash action of `GL(2, ℝ)`

@@ -10,6 +10,7 @@ public import TauCeti.Combinatorics.SimpleGraph.Johnson.Basic
 import Mathlib.Tactic.Module
 import TauCeti.Combinatorics.Design.StronglyRegular
 import TauCeti.Data.Set.PowersetCard
+import TauCeti.Combinatorics.SimpleGraph.StronglyRegular.Basic
 
 /-!
 # Triangular graphs are strongly regular

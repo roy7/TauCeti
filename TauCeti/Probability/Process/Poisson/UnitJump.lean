@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.Poisson.Microscopic
+import TauCeti.Probability.Process.Poisson.Microscopic
 import TauCeti.Basic.NNReal.MonotoneAdditive
 import TauCeti.MeasureTheory.Measure.Continuity
 import TauCeti.Probability.Process.SimpleCountingPath
+import TauCeti.Probability.Independence.Process.HasIndepIncrements
+public import Mathlib.Probability.Independence.Process.HasIndepIncrements.Basic
+public import Mathlib.Probability.Distributions.Poisson.Basic
+public import Mathlib.Probability.IdentDistrib
+import TauCeti.Topology.Order.Cadlag
 
 /-!
 # Counting processes with unit jumps are Poisson

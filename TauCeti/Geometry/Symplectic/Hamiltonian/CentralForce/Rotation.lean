@@ -6,18 +6,21 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Lie.FundamentalVectorField.Circle
-public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce
+import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Integrable
 public import TauCeti.Geometry.Symplectic.Hamiltonian.CentralForce.Radial
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
 public import Mathlib.Geometry.Euclidean.Angle.Oriented.Rotation
-public import TauCeti.Topology.Algebra.ProperAction.Basic
+import TauCeti.Topology.Algebra.ProperAction.Basic
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Complex.Isometry
 import TauCeti.Analysis.Complex.Circle.Basic
 import TauCeti.Analysis.Complex.Inner
 import TauCeti.Analysis.InnerProductSpace.TwoDim
 import TauCeti.Geometry.Euclidean.Circle
+import TauCeti.Geometry.Symplectic.Hamiltonian.Standard
+import Mathlib.Combinatorics.Matroid.Init
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # The rotational moment map of planar central forces

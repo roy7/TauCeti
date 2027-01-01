@@ -15,6 +15,8 @@ import TauCeti.Algebra.Module.Trace.Idempotent
 import TauCeti.Algebra.Module.Trace.Isotypic
 import TauCeti.RingTheory.Idempotents.Primitive.Lifting
 import TauCeti.RingTheory.Ideal.Idempotent.Reduction
+import TauCeti.RingTheory.TwoSidedIdeal.Operations
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # Supports of two-sided ideals in the radical quotient

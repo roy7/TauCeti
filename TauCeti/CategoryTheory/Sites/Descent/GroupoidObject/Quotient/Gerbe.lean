@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.CategoryTheory.Bicategory.Functor.Pi
+import TauCeti.CategoryTheory.Bicategory.Functor.Pi
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Functoriality
 public import TauCeti.CategoryTheory.Sites.Descent.GroupoidObject.Quotient
-public import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Composition
+import TauCeti.CategoryTheory.Sites.Descent.RelativeGerbe.Composition
+import TauCeti.CategoryTheory.Sites.Descent.Stackification.Equivalence
+public import TauCeti.CategoryTheory.Sites.Descent.Stackification.Map
 
 /-!
 # Quotient stacks and relative gerbes

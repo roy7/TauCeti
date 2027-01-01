@@ -10,6 +10,9 @@ public import Mathlib.MeasureTheory.Group.Measure
 import Mathlib.MeasureTheory.Measure.OpenPos
 import TauCeti.Analysis.Calculus.Sard.OutermostStratum
 import TauCeti.MeasureTheory.Measure.LocallyNull
+import TauCeti.Analysis.Fredholm.LevelSet.Parametric
+import Mathlib.MeasureTheory.Measure.Haar.Basic
+import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Parametric transversality in finite dimensions: the exceptional parameters are null

@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
-public import TauCeti.Examples.Dynamics.Ergodic.Koopman
+import TauCeti.Analysis.Semigroups.Group.SpectralMeasure.Atoms
+import TauCeti.Examples.Dynamics.Ergodic.Koopman
 import TauCeti.Analysis.SpecialFunctions.Integrals.Basic
+public import TauCeti.Dynamics.Ergodic.Action.Koopman
+import TauCeti.Analysis.Semigroups.Group.MeanErgodic
+public import TauCeti.Analysis.Semigroups.Group.Eigenspace
+public import TauCeti.MeasureTheory.Measure.AddCircle
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
+public import TauCeti.MeasureTheory.Constructions.BorelSpace.Basic
 
 /-!
 # Checks: twisted averages of the translation flow on the circle

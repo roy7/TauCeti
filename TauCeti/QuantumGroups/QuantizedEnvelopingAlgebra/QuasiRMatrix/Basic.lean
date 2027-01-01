@@ -15,6 +15,7 @@ import TauCeti.QuantumGroups.HalfAlgebra.Braiding
 import TauCeti.QuantumGroups.HalfAlgebra.SkewDerivative.Separation
 import TauCeti.RingTheory.TensorProduct.Maps
 import TauCeti.RingTheory.TensorProduct.SecondFactor
+import TauCeti.LinearAlgebra.TensorProduct.Basic
 
 /-!
 # The quasi-R-matrix

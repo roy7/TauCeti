@@ -9,6 +9,7 @@ public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import Mathlib.RingTheory.DedekindDomain.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.SpecialLinear
 import TauCeti.RingTheory.Ideal.Quotient.DedekindDomain
+import TauCeti.RingTheory.StableRange.Commutative
 
 /-!
 # Surjective reduction of special linear groups

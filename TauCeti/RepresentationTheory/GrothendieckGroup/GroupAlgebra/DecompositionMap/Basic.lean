@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Ring
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
-public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.StableLattice
-public import TauCeti.RepresentationTheory.FDRep.Prod
-public import TauCeti.RepresentationTheory.Subrepresentation
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Universal
+import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.StableLattice
+import TauCeti.RepresentationTheory.FDRep.Prod
+import TauCeti.RepresentationTheory.Subrepresentation
 public import Mathlib.RepresentationTheory.FinGroupCharZero
+public import TauCeti.RepresentationTheory.GrothendieckGroup.GroupAlgebra.Reduction
+import TauCeti.RepresentationTheory.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
+public import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.RingTheory.DiscreteValuationRing.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # The decomposition map

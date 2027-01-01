@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.MvPolynomial.Hyperbolic.Complex
+import TauCeti.Analysis.MvPolynomial.Hyperbolic.Complex
 public import TauCeti.Analysis.PDE.ConstantCoefficient
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # The weighted `L²` estimate for hyperbolic operators

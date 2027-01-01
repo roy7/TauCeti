@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Topology.VectorBundle.IdempotentRange
 public import TauCeti.Topology.VectorBundle.RestrictScalars
-public import TauCeti.Geometry.Manifold.VectorBundle.Prod
+import TauCeti.Geometry.Manifold.VectorBundle.Prod
 public import Mathlib.Geometry.Manifold.Diffeomorph
-public import TauCeti.Geometry.Manifold.ContMDiff.IdempotentRange
+import TauCeti.Geometry.Manifold.ContMDiff.IdempotentRange
+import TauCeti.Analysis.Normed.Operator.IdempotentRange
+import TauCeti.Topology.VectorBundle.Trivialization
 
 /-!
 # Smooth range bundles of idempotent families

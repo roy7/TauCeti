@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Map
+import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary.Map
 public import TauCeti.Algebra.Category.Ring.Pullback.FilteredColimits
 
 import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.FilteredColimits
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stable.FilteredColimits
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.MilnorBoundary
+public import TauCeti.Algebra.Category.ModuleCat.FiniteProjective.KZero.Map
 
 /-!
 # The Milnor boundary commutes with filtered colimits of squares

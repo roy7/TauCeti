@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.RingHom.Etale
-public import TauCeti.RingTheory.Node.Branches
+import TauCeti.RingTheory.Node.Branches
 import TauCeti.Algebra.Polynomial.Smooth
 import TauCeti.RingTheory.Flat.Annihilator
 import TauCeti.RingTheory.Flat.Ideal
@@ -17,6 +17,9 @@ import TauCeti.RingTheory.Localization.Ideal
 import TauCeti.RingTheory.Localization.Normal
 import TauCeti.RingTheory.RingHom.Etale
 import TauCeti.RingTheory.Smooth.Normal
+public import TauCeti.RingTheory.Node.Basic
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Pairs of ideals at a node, each the annihilator of the other

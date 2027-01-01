@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
-public import TauCeti.Probability.Exchangeability.PathSpace.HewittSavage
+import TauCeti.Probability.Exchangeability.ConditionallyIID.PathDisintegration
+import TauCeti.Probability.Exchangeability.PathSpace.HewittSavage
 import TauCeti.MeasureTheory.Measure.ProductKernel
+public import TauCeti.Probability.Exchangeability.PathSpace.Exchangeable.Sigma
+public import TauCeti.Probability.Exchangeability.ConditionallyIID.Basic
+public import Mathlib.Probability.ProductMeasure
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Exchangeable events of a conditionally i.i.d. process are events of its directing measure

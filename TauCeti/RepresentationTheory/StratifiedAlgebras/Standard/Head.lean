@@ -5,8 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
+import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Support
 import TauCeti.CategoryTheory.Abelian.Projective.Cover
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.Standard.Basic
+public import TauCeti.Algebra.Module.ProjectiveCover.Support
+import TauCeti.CategoryTheory.Abelian.SerreClass.Orthogonal
+public import TauCeti.CategoryTheory.Projective.Cover
+import TauCeti.RingTheory.CompositionSeries.Additivity
+import TauCeti.Algebra.Module.Submodule.Superfluous
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Simple heads of standard modules

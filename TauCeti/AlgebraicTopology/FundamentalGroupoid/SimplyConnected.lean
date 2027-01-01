@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-public import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
+import TauCeti.AlgebraicTopology.FundamentalGroupoid.Basic
 
 /-!
 # The fundamental groupoid of a simply connected space

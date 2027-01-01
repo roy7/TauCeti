@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Topology.Homotopy.HomotopyPullback.Cartesian
-public import TauCeti.Topology.Homotopy.MappingPath.Lift
+import TauCeti.Topology.Homotopy.MappingPath.Lift
+import TauCeti.Topology.Homotopy.HurewiczFibration.WeakHomotopyEquivalence
+import TauCeti.Topology.Homotopy.SerreFibration.MappingPath
 
 /-!
 # Quasifibrations

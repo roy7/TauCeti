@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.InnerProductSpace.PiL2
-public import TauCeti.Analysis.CStarAlgebra.Category.Simple
+import TauCeti.Analysis.CStarAlgebra.Category.Simple
 public import TauCeti.CategoryTheory.Linear.SplitSimpleFamily
 import TauCeti.Analysis.CStarAlgebra.Category.Idempotent
-import TauCeti.Analysis.CStarAlgebra.Category.Order
+public import TauCeti.Analysis.CStarAlgebra.Category.Order
 import TauCeti.CategoryTheory.Linear.Endomorphism
+public import TauCeti.CategoryTheory.Dagger.Biproduct
 
 /-!
 # The inner product on arrows out of a simple object of a C*-category

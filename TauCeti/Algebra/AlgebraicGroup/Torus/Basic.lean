@@ -11,6 +11,7 @@ public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Basic
 import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Rank.One
 import TauCeti.Algebra.Coalgebra.BaseChange
 import TauCeti.Algebra.Coalgebra.Cocommutative
+import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.BaseChange
 
 /-!
 # Tori over a field

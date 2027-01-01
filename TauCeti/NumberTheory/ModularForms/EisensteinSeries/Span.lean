@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Subspace
-public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Projection
+import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Projection
 import TauCeti.Data.ZMod.Divisibility
+public import TauCeti.NumberTheory.ModularForms.EisensteinSeries.Congruence
+import Mathlib.Tactic.NormNum.Parity
 
 /-!
 # Character Eisenstein series in the primitive Eisenstein span

@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Green.Orientation
-public import TauCeti.Geometry.Manifold.Orientation.Rectangle
+import TauCeti.Geometry.Manifold.Orientation.Rectangle
+public import TauCeti.Geometry.Manifold.Instances.Rectangle
+public import TauCeti.Analysis.Green.Cell
+public import TauCeti.Geometry.Manifold.Orientation.Interval
+public import TauCeti.Geometry.Manifold.Orientation.Prod
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Actual outward-first orientations of rectangle faces

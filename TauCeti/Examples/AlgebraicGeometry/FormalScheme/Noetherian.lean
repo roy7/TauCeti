@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.FormalScheme.Noetherian
 public import TauCeti.RingTheory.Huber.Padic.Basic
 public import TauCeti.RingTheory.MvPolynomial.Ideal
+public import Mathlib.Topology.Order
+public import Mathlib.Algebra.MvPolynomial.Basic
 
 /-!
 # Checks for locally noetherian formal schemes

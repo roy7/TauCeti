@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.GroupTheory.CrossedCocycle.Splitting
+import TauCeti.GroupTheory.GroupExtension.Splitting
 
 /-!
 # Wild inertial parameters

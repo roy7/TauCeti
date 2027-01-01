@@ -7,8 +7,10 @@ module
 
 public import TauCeti.NumberTheory.NumberField.Global.Adeles.Norm.LocalUnits
 public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
-public import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
+import TauCeti.NumberTheory.NumberField.InfinitePlace.Completion.Norm
 import TauCeti.NumberTheory.NumberField.Global.Ideles.FiniteIdeal
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Norm
+import TauCeti.Algebra.BigOperators.Finprod
 
 /-!
 # Relative norms preserve the global idele norm

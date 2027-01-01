@@ -7,6 +7,11 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.ReducedWord
 public import TauCeti.GroupTheory.Coxeter.Hecke.Basis
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
 
 /-!
 # The basis theorem for the type-A Hecke algebra

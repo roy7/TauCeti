@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Polynomial.Cubic.SplittingSymbol.Basic
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.NonzeroVectors
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
 
 /-!
 # Binary cubic forms with a repeated factor

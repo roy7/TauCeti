@@ -17,6 +17,9 @@ import TauCeti.Combinatorics.Enumerative.Stirling.Bell
 import TauCeti.Combinatorics.Enumerative.TreeFunction
 import TauCeti.Combinatorics.SimpleGraph.LapMatrix.CompleteGraph
 import TauCeti.RingTheory.PowerSeries.TreeFunction
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Special values of the Bell polynomials

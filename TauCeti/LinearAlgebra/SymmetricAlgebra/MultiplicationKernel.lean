@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.SymmetricAlgebra.RelativeQuadratic
-public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
 
 /-!
 # The quadratic multiplication kernel of the symmetric algebra

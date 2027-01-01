@@ -8,8 +8,8 @@ module
 public import Mathlib.RingTheory.Ideal.GoingDown
 public import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 public import Mathlib.RingTheory.ZariskisMainTheorem
-public import TauCeti.RingTheory.KrullDimension.Integral
-public import TauCeti.RingTheory.QuasiFinite.Basic
+import TauCeti.RingTheory.KrullDimension.Integral
+import TauCeti.RingTheory.QuasiFinite.Basic
 import TauCeti.RingTheory.Ideal.GoingDown
 import TauCeti.RingTheory.Ideal.Height
 

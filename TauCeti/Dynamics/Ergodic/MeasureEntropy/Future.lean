@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.MeasureEntropy.Basic
-public import TauCeti.InformationTheory.CondExpPartitionEntropy.Filtration
+import TauCeti.InformationTheory.CondExpPartitionEntropy.Filtration
 import TauCeti.Analysis.SpecificLimits.Cesaro.ENNReal
+public import TauCeti.InformationTheory.CondExpPartitionEntropy.Countable
+public import Mathlib.Probability.Process.Filtration
 
 /-!
 # The entropy rate as a conditional entropy given the future

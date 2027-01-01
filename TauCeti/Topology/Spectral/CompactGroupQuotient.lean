@@ -6,14 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.MulAction
-public import TauCeti.Topology.Spectral.ConstructibleTopology
-public import TauCeti.Topology.Spectral.Quotient
+import TauCeti.Topology.Spectral.ConstructibleTopology
+import TauCeti.Topology.Spectral.Quotient
 import Mathlib.Topology.WithTopology
 import TauCeti.Topology.Algebra.GroupAction.Quotient
 import TauCeti.Topology.Algebra.MulAction.CompactOpen
 import TauCeti.Topology.Algebra.ProperAction.Basic
 import TauCeti.Topology.Spectral.Limits.Basic
 import TauCeti.Topology.Spectral.SpectralMap
+public import TauCeti.Topology.Spectral.LocallyProConstructible
+import TauCeti.Topology.Maps.OpenQuotient
 
 /-!
 # Orbit spaces of spectral spaces under compact groups

@@ -11,6 +11,7 @@ public import TauCeti.Algebra.Coalgebra.Subcomodule.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.StandardComodule.Quotient
 import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Weight.Parabolic.StandardComodule
 import TauCeti.Algebra.Coalgebra.Subcomodule.Corestrict
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Invariant subspaces of the positive E₇ minuscule subgroup

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.Partition.Grade
-public import TauCeti.Order.Partition.Semimodular
+import TauCeti.Order.Partition.Grade
+import TauCeti.Order.Partition.Semimodular
+public import TauCeti.Order.Partition.Lattice
 
 /-!
 # The partitions of a four-element set are semimodular but not modular

@@ -8,7 +8,8 @@ module
 public import Mathlib.Algebra.Module.Submodule.Equiv
 public import Mathlib.Algebra.Module.Submodule.Range
 public import Mathlib.Order.SupIndep
-public import TauCeti.LinearAlgebra.Contraction
+import TauCeti.LinearAlgebra.Contraction
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-!
 # Submodules of spaces of linear maps

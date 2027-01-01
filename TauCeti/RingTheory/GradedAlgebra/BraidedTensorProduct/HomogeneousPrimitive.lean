@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.LinearIndependent.Defs
 public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Augmentation
-public import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
+import TauCeti.RingTheory.GradedAlgebra.BraidedTensorProduct.Grading
 
 import TauCeti.Algebra.DirectSum.Supported
 import TauCeti.LinearAlgebra.LinearIndependent.AddSubmonoidClosure

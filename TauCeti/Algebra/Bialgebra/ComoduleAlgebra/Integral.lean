@@ -6,9 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Basic
-public import TauCeti.Algebra.HopfAlgebra.TensorShear
+import TauCeti.Algebra.HopfAlgebra.TensorShear
 public import TauCeti.LinearAlgebra.Charpoly.Projective
 import TauCeti.RingTheory.TensorProduct.Maps
+public import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-!
 # Integrality over the coinvariants of a finite locally free group action

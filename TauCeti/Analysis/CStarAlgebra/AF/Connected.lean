@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 public import TauCeti.Analysis.CStarAlgebra.AF.Basic
-public import TauCeti.Topology.ContinuousMap.FiniteDimensional
+import TauCeti.Topology.ContinuousMap.FiniteDimensional
 
 /-!
 # AF algebras of continuous functions on a connected space are trivial

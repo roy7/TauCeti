@@ -8,7 +8,7 @@ module
 public import Mathlib.CategoryTheory.Adjunction.Triple
 public import Mathlib.CategoryTheory.ObjectProperty.ContainsZero
 import TauCeti.CategoryTheory.Adjunction.IsZero
-import TauCeti.CategoryTheory.EssentialImage
+public import TauCeti.CategoryTheory.EssentialImage
 
 /-!
 # Recollements

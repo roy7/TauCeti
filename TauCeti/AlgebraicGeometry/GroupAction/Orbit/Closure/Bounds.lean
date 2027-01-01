@@ -6,11 +6,19 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Orbit.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.ImageDimension
+import TauCeti.AlgebraicGeometry.Scheme.ImageDimension
 import TauCeti.AlgebraicGeometry.Noetherian
 import TauCeti.Topology.Spectral.Prespectral
 import TauCeti.AlgebraicGeometry.Pullback.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.Topology.KrullDimension.ClosedCover
+import Mathlib.RingTheory.DedekindDomain.Basic
+public import Mathlib.RingTheory.Valuation.ValuationRing
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Dimension bounds for unions of orbits and translates

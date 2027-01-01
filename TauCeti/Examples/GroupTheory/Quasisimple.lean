@@ -7,8 +7,8 @@ module
 
 public import Mathlib.Algebra.Group.PUnit
 public import Mathlib.Data.ZMod.Defs
-public import TauCeti.GroupTheory.Commutator.Basic
-public import TauCeti.GroupTheory.SpecificGroups.Alternating.Quasisimple
+import TauCeti.GroupTheory.Commutator.Basic
+import TauCeti.GroupTheory.SpecificGroups.Alternating.Quasisimple
 
 /-!
 # Quasisimple and almost simple groups: examples

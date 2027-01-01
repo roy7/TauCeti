@@ -7,7 +7,9 @@ module
 
 public import TauCeti.SetTheory.Forcing.BName.FilterQuotient
 public import TauCeti.SetTheory.Forcing.PName
-public import TauCeti.SetTheory.Forcing.RegularCompletion.Filter
+import TauCeti.SetTheory.Forcing.RegularCompletion.Filter
+public import TauCeti.SetTheory.Forcing.RegularCompletion
+import TauCeti.Order.PFilter
 
 /-!
 # Atomic Boolean values of poset names at a generic filter, and the generic quotient

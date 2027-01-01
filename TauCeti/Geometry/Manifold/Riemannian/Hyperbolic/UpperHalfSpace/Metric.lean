@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
-public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Completeness
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Curvature
+import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.Completeness
 public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic
+public import TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.UpperHalfSpace.Basic
 
 /-!
 # The complete hyperbolic metric on upper half-space

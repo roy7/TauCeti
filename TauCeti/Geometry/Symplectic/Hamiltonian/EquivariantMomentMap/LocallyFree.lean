@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
-public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Orbit
+import TauCeti.Geometry.Manifold.GroupAction.LocallyFree
+import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Orbit
+public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Basic
+import TauCeti.Geometry.Lie.Subgroup.Commutative
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Moment maps of effective actions of compact commutative Lie groups

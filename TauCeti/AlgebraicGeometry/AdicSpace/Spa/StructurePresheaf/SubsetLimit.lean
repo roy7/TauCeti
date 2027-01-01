@@ -7,7 +7,9 @@ module
 
 public import Mathlib.CategoryTheory.Sites.Spaces
 public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Cofinality
-public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+import TauCeti.AlgebraicGeometry.AdicSpace.Spa.StructurePresheaf.Rational.Basic
+public import TauCeti.AlgebraicGeometry.AdicSpace.Spa.Localization.PresentationIndependence
+public import TauCeti.Topology.Category.TopCommRingCat.CompleteSeparated.Limits
 
 /-!
 # The presentation limit is the limit over rational subsets

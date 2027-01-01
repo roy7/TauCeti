@@ -6,10 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Calculus.Gradient.Basic
-public import TauCeti.Geometry.Symplectic.Complex.ImInner.Manifold
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.ForcedDisc
+import TauCeti.Geometry.Symplectic.Complex.ImInner.Manifold
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.ForcedDisc
 import TauCeti.Analysis.Calculus.Gradient
 import TauCeti.Analysis.Complex.Wirtinger.ConstantForcing
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Integral
+public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
+public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Basic
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleMap
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The a priori bounds of Gromov's forced discs

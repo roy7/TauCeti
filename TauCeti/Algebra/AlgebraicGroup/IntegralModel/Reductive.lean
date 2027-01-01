@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Reductive.Over
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Reductive models and hyperspecial subgroups

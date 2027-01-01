@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.CrossedCocycle.DeterminesStabilizer
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Coaction
+import TauCeti.Algebra.AlgebraicGroup.CrossedCocycle.DeterminesStabilizer
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Coaction
 public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
-public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.LinearlyReductive
+import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.LinearlyReductive
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.CrossedCocycle
 public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
 import TauCeti.Algebra.Category.CommAlgCat.HasColimits
@@ -17,6 +17,8 @@ import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.Orbit
 import TauCeti.GroupTheory.CrossedCocycle.FinitePresentation
 import TauCeti.GroupTheory.CrossedCocycle.FreeGroup.Functor
 import TauCeti.GroupTheory.CrossedCocycle.Restriction.Coaction
+public import TauCeti.Algebra.Bialgebra.ComoduleAlgebra.Orbit
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 
 /-!
 # Coordinates of crossed cocycles as evaluations of invariants

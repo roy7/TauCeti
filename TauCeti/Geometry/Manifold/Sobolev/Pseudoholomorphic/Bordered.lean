@@ -7,16 +7,17 @@ module
 
 public import TauCeti.Analysis.Complex.CauchyRiemann.Weak
 public import TauCeti.Geometry.Manifold.Boundary.MapsBoundaryInto
-public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
+import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered
-public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Chart
+import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Family.Chart
 public import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Inhomogeneous.Chart
 import TauCeti.Analysis.Complex.CauchyRiemann.Weak.Locality
 import TauCeti.Geometry.Manifold.ContMDiff.Atlas
 import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Locality
 import TauCeti.Geometry.Manifold.Sobolev.Pseudoholomorphic
 import TauCeti.Topology.ContinuousOn.NhdsWithin
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weak pseudoholomorphic maps from a Riemann surface with boundary

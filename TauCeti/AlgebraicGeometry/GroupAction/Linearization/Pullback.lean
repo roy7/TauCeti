@@ -7,7 +7,12 @@ module
 
 public import TauCeti.AlgebraicGeometry.GroupAction.Linearization
 public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.Descent.QuasicoherentSheaf.PullHom
+import TauCeti.CategoryTheory.Sites.Descent.DescentData
+public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Monoidal
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Linearised sheaves pulled back along an invariant morphism

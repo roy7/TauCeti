@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.Quartic.Basic
-public import TauCeti.Topology.Compactification.SeparationMatrix
+import TauCeti.Analysis.Calculus.Morse.Quartic.Basic
+import TauCeti.Topology.Compactification.SeparationMatrix
 public import TauCeti.Topology.Compactification.SeparationMatrix.Polytope
+public import TauCeti.Analysis.Calculus.Morse.IntervalBase.Basic
+import TauCeti.Topology.Instances.EReal
 
 /-!
 # The compactified unstable cell of the Euclidean quartic

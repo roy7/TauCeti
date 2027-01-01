@@ -13,6 +13,7 @@ import TauCeti.Algebra.Module.LinearMap.FiniteRank
 import TauCeti.Analysis.Fredholm.Compatibility
 import TauCeti.Analysis.Fredholm.FiniteRank
 import TauCeti.Analysis.InnerProductSpace.RankOne
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Integral equations with degenerate kernels

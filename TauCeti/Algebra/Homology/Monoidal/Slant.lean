@@ -7,14 +7,15 @@ module
 
 public import Mathlib.Algebra.Category.ModuleCat.Projective
 public import TauCeti.Algebra.Category.ModuleCat.Monoidal.TensorMk
-public import TauCeti.Algebra.Homology.Bifunctor.Homotopy
-public import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
+import TauCeti.Algebra.Homology.Bifunctor.Homotopy
+import TauCeti.Algebra.Homology.HomologicalComplex.ZeroDifferential
 public import TauCeti.Algebra.Homology.Kronecker
-public import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 public import TauCeti.Algebra.Homology.Monoidal.Cup
 public import TauCeti.Algebra.Homology.Monoidal.Homology.Cross
-public import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
-public import TauCeti.Algebra.Homology.Split
+import TauCeti.Algebra.Homology.Monoidal.Tensor.Differential
+import TauCeti.Algebra.Homology.Split
+import TauCeti.Algebra.Homology.Bifunctor.Basic
 
 /-!
 # Slant products of cochains with chains

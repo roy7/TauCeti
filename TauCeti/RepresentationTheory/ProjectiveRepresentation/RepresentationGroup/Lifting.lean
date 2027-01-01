@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.RepresentationGroup.Basic
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Lifting
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.RepresentationGroup.Basic
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.PGL.Lifting
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Projective
 
 /-!
 # Finite stem extensions lifting all matrix projective representations

@@ -11,6 +11,13 @@ import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Data.Set.InjOnUnion
 import TauCeti.Geometry.Symplectic.Manifold.NeighborhoodGerm
 import TauCeti.Geometry.Symplectic.Manifold.Sphere.Ruling.Straighten
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Ambient
+import TauCeti.Geometry.Symplectic.Manifold.Opens
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective
+import TauCeti.Geometry.Manifold.Diffeomorph.Basic
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Constructions
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Recognizing `ℝ⁴` from a product structure on the capped manifold

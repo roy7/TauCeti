@@ -10,6 +10,7 @@ public import TauCeti.RingTheory.MvPolynomial.FactorizationType
 import TauCeti.Algebra.BigOperators.Multiset.WeightedSum
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.RingTheory.MvPolynomial.Prime
+import Mathlib.Algebra.MvPolynomial.Division
 
 /-!
 # The splitting symbol of a binary cubic form

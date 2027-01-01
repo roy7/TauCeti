@@ -11,6 +11,11 @@ import Mathlib.Algebra.Group.Shrink
 import TauCeti.GroupTheory.Coset.Card
 import TauCeti.RepresentationTheory.Induction.Brauer.Induction
 import TauCeti.RepresentationTheory.Induction.Monomial
+import TauCeti.RepresentationTheory.Induction.Character
+import TauCeti.RepresentationTheory.Induction.Restriction
+import TauCeti.RepresentationTheory.Simple.Basic
+import TauCeti.RepresentationTheory.Irreducible
+import TauCeti.GroupTheory.Index.Basic
 
 /-!
 # Brauer's theorem in degree zero

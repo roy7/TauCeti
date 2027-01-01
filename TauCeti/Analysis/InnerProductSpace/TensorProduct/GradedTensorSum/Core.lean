@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.InnerProductSpace.TensorProduct.GradedTensorSum.Basic
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjointMaximal
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Uniqueness and cores of the graded tensor sum

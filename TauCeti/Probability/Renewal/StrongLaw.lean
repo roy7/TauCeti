@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Probability.Renewal.Count
-public import TauCeti.Probability.StrongLaw
+import TauCeti.Probability.StrongLaw
 import TauCeti.Probability.IdentDistrib.Basic
 
 /-!

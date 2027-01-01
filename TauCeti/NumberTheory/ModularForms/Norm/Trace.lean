@@ -9,6 +9,8 @@ public import Mathlib.NumberTheory.ModularForms.NormTrace
 public import TauCeti.NumberTheory.ModularForms.Cusps.Basic
 public import TauCeti.NumberTheory.ModularForms.GaloisProd
 import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
+import TauCeti.NumberTheory.ModularForms.QExpansion.Order
+import TauCeti.Analysis.Complex.UpperHalfPlane.Topology
 
 /-!
 # Analytic properties of the translate package, and the norm decomposition at `∞`

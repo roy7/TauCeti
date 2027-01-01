@@ -5,14 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Ext.Comparison
+import TauCeti.Algebra.Category.FGModuleCat.Ext.Comparison
 public import TauCeti.Algebra.Category.FGModuleCat.MatlisDuality.Basic
-public import TauCeti.Algebra.Homology.Ext.Equivalence
+import TauCeti.Algebra.Homology.Ext.Equivalence
 public import TauCeti.Algebra.Homology.Ext.Opposite
 public import TauCeti.Logic.Small.Opposite
 public import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 import Mathlib.RingTheory.HopkinsLevitzki
 import TauCeti.Algebra.Category.FGModuleCat.Projective
+public import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
+public import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
+public import Mathlib.Algebra.Category.FGModuleCat.Abelian
 
 /-!
 # Matlis duality on `Ext`

@@ -6,10 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Action
-public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.Sheaf
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.Sheaf
 public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Fiber.Hom.Transport
-public import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Restriction
-public import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Basic
+import TauCeti.CategoryTheory.Sites.Descent.BandedMorphism.Restriction
+import TauCeti.CategoryTheory.Sites.Descent.IsomTorsor.Basic
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
 
 /-!
 # Base change of the fibre morphism sheaves

@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.Modular.Orbits
+import TauCeti.NumberTheory.Modular.Orbits
+public import Mathlib.NumberTheory.Modular
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 
 /-!
 # Small representatives modulo translations

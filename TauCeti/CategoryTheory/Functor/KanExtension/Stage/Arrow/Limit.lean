@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Functor.KanExtension.Stage.Arrow.Weights
-public import TauCeti.CategoryTheory.Elements.CostructuredArrow
+import TauCeti.CategoryTheory.Elements.CostructuredArrow
+public import Mathlib.CategoryTheory.Functor.KanExtension.Pointwise
 
 /-!
 # Comparing stage arrow weights to the limit

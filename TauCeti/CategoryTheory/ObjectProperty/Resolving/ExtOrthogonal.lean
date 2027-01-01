@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
-public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Abelian
+import TauCeti.CategoryTheory.ObjectProperty.Resolving.Abelian
 import TauCeti.Algebra.Homology.Ext.Efface
+public import TauCeti.CategoryTheory.ObjectProperty.Resolving.Basic
+import TauCeti.CategoryTheory.Preadditive.Injective.Basic
+import TauCeti.CategoryTheory.Preadditive.Projective.Basic
 
 /-!
 # Ext orthogonals of resolving and coresolving subcategories

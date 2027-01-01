@@ -8,12 +8,13 @@ module
 public import Mathlib.NumberTheory.LegendreSymbol.Basic
 public import Mathlib.NumberTheory.NumberField.Cyclotomic.Galois
 public import TauCeti.NumberTheory.DirichletCharacter.FrobeniusCoset
-public import TauCeti.NumberTheory.NumberField.SplitsCompletely.CMField
+import TauCeti.NumberTheory.NumberField.SplitsCompletely.CMField
 import TauCeti.FieldTheory.Galois.Restriction
 import TauCeti.NumberTheory.NumberField.AutomorphismAction
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Coset
 import TauCeti.NumberTheory.NumberField.Cyclotomic.MaximalRealSubfield
 import TauCeti.NumberTheory.NumberField.Frobenius.Restriction
+public import Mathlib.NumberTheory.NumberField.CMField
 
 /-!
 # Splitting above an auxiliary prime in cyclotomic CM fields

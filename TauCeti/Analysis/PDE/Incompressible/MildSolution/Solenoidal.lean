@@ -9,6 +9,7 @@ public import TauCeti.Analysis.PDE.Incompressible.MildSolution.Basic
 public import TauCeti.Analysis.PDE.Incompressible.Solenoidal
 import TauCeti.Analysis.PDE.Incompressible.Convolution
 import TauCeti.Analysis.PDE.Incompressible.OseenKernel.LerayProjection
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Mild solutions with solenoidal initial data are solenoidal

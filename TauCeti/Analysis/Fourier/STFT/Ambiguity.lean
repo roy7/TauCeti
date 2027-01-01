@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.STFT.Moyal
+import TauCeti.Analysis.Fourier.STFT.Moyal
 public import TauCeti.Analysis.Fourier.STFT.PhaseSpace
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.Fourier.ChangeOfVariables
 import TauCeti.MeasureTheory.Measure.Haar.Prod.Basic
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.Tactic.Module
+public import TauCeti.Analysis.Fourier.STFT.Basic
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-!
 # Centered shifts and the cross-ambiguity function

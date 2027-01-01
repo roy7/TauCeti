@@ -8,7 +8,7 @@ module
 public import TauCeti.InformationTheory.ConditionalLabelEntropy
 public import TauCeti.Probability.Ergodic.SubadditiveProcess
 public import TauCeti.Probability.MarkovChain.RandomWalk
-public import TauCeti.Probability.Process.PathLaw.Basic
+import TauCeti.Probability.Process.PathLaw.Basic
 public import TauCeti.Probability.RandomWalk.Group.AvezEntropy
 public import Mathlib.Probability.ProductMeasure
 import TauCeti.InformationTheory.ConditionalLabelEntropy.Countable
@@ -16,6 +16,7 @@ import TauCeti.Probability.Ergodic.Bernoulli.Shift
 import TauCeti.Probability.Ergodic.Kingman
 import TauCeti.Probability.Independence.ConvolutionPower
 import TauCeti.Probability.Process.PathLaw.Shift
+import TauCeti.InformationTheory.PartitionEntropy.Convolution
 
 /-!
 # Pathwise entropy of a random walk

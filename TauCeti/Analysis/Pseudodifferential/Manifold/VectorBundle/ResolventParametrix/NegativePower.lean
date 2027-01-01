@@ -5,10 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Balakrishnan
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.ApproximateResolvent
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.Sobolev
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Balakrishnan
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.ApproximateResolvent
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.Sobolev
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Complexification
+public import TauCeti.LinearAlgebra.Complex.Complexification.Basis
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ChartQuantization.Sobolev
+public import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.LaplaceType
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.Map
+import TauCeti.Analysis.Pseudodifferential.Symbol.Parameter.OperatorParametrix
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PrincipalSymbol.Complexification
+public import TauCeti.Geometry.Manifold.DifferentialOperator.Complexification.Section
+public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Section
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Negative powers from Seeley's resolvent parametrix on a vector bundle

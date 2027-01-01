@@ -7,6 +7,8 @@ module
 
 public import TauCeti.AlgebraicGeometry.Compactification.Correspondence
 public import TauCeti.CategoryTheory.Bicategory.Span.Iterate
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Compactified correspondences and their projections

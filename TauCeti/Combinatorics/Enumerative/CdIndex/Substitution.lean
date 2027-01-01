@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.FreeAlgebra.Grading
+import TauCeti.Algebra.FreeAlgebra.Grading
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.Data.Nat.Fib.Basic
 
@@ -13,6 +13,9 @@ import Mathlib.Tactic.NoncommRing
 import TauCeti.Algebra.FreeAlgebra
 import TauCeti.Data.Fin.VecNotation
 import TauCeti.Data.List.Finite
+import TauCeti.LinearAlgebra.FreeAlgebra
+public import Mathlib.LinearAlgebra.FreeAlgebra
+public import TauCeti.RingTheory.GradedAlgebra.Generators
 
 /-!
 # The substitution defining the cd-index

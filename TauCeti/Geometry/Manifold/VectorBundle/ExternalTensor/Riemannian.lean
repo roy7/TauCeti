@@ -6,15 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
-public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
+import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Complex
 public import TauCeti.Geometry.Manifold.VectorBundle.ExternalTensor.Hermitian
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.LocalFrame
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.LocalFrame
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Analysis.Normed.Module.TensorProduct.FiniteDimension
 import TauCeti.Geometry.Manifold.VectorBundle.LocalFrame
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Inner
 import TauCeti.Geometry.Manifold.VectorBundle.Trivialization
+import TauCeti.Geometry.Manifold.VectorBundle.TensorProduct
+import TauCeti.Geometry.Manifold.VectorBundle.Pullback
+public import TauCeti.Topology.VectorBundle.RestrictScalars
 
 /-!
 # Smoothness of the fibre metric of an external tensor product

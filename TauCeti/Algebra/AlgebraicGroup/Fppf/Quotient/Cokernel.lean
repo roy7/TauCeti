@@ -6,11 +6,13 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Exact
-public import TauCeti.CategoryTheory.Monoidal.Grp.Cokernel
+import TauCeti.CategoryTheory.Monoidal.Grp.Cokernel
 import Mathlib.CategoryTheory.Sites.RegularEpi
 import Mathlib.CategoryTheory.Sites.CartesianClosed
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 import Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Torsor
+import TauCeti.Algebra.AlgebraicGroup.Fppf.Quotient.Projection
 
 /-!
 # The cokernel property of fppf quotient projections

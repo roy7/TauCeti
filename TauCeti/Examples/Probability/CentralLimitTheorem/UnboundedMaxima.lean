@@ -6,7 +6,7 @@ Authors: Claude Code
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.CentralLimitTheorem.McLeish
+import TauCeti.Probability.CentralLimitTheorem.McLeish
 import Mathlib.Probability.CentralLimitTheorem
 import Mathlib.Probability.HasLawExists
 import TauCeti.Algebra.Order.Field.Power
@@ -15,6 +15,9 @@ import TauCeti.MeasureTheory.Integral.Lebesgue.Basic
 import TauCeti.MeasureTheory.Measure.Lebesgue.Basic
 import TauCeti.Probability.Distributions.Bernoulli.Uniform
 import TauCeti.Probability.Independence.Basic
+public import TauCeti.Probability.Martingale.Difference.Array
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Rare spikes: the `L²` bound on the row maxima in McLeish's theorem is needed

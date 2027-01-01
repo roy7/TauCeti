@@ -17,6 +17,7 @@ import TauCeti.Analysis.Matrix.MaxAbsRowSum
 import TauCeti.LinearAlgebra.Dimension.Submodule
 
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Scalar
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Slope zero for analytic difference equations

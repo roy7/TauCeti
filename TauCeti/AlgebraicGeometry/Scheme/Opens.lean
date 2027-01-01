@@ -8,8 +8,8 @@ module
 public import Mathlib.AlgebraicGeometry.AffineScheme
 public import Mathlib.AlgebraicGeometry.Morphisms.Affine
 public import Mathlib.Topology.LocallyConstant.Basic
-public import TauCeti.CategoryTheory.Limits.Lattice
-public import TauCeti.Topology.Sheaves.DisjointGluing
+import TauCeti.CategoryTheory.Limits.Lattice
+import TauCeti.Topology.Sheaves.DisjointGluing
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 import TauCeti.CategoryTheory.Thin
 import TauCeti.Topology.Irreducible

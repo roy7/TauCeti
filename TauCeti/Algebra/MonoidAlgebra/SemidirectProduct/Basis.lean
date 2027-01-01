@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.GroupTheory.SemidirectProduct
-public import TauCeti.Algebra.MonoidAlgebra.CosetBasis
+import TauCeti.Algebra.MonoidAlgebra.CosetBasis
+public import Mathlib.Algebra.MonoidAlgebra.MapDomain
+public import Mathlib.LinearAlgebra.DFinsupp
+public import Mathlib.LinearAlgebra.Basis.Defs
 
 /-!
 # A basis of a semidirect product group algebra

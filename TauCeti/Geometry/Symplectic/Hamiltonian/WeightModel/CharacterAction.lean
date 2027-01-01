@@ -8,10 +8,12 @@ module
 public import Mathlib.Analysis.Complex.Circle
 public import TauCeti.Geometry.Symplectic.Hamiltonian.EquivariantMomentMap.Linear
 public import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.Twist
-public import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.FundamentalVectorField
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.FundamentalVectorField
 import Mathlib.Geometry.Manifold.Instances.Sphere
 import TauCeti.Geometry.Lie.AutomaticSmoothness
 import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Twist
+import TauCeti.Geometry.Symplectic.Hamiltonian.WeightModel.Orbit
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The weight model as a Hamiltonian space of a group acting through characters

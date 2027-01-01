@@ -10,17 +10,23 @@ public import Mathlib.AlgebraicTopology.SimplicialSet.CompStruct
 public import Mathlib.AlgebraicTopology.SimplicialSet.PiZero
 public import Mathlib.AlgebraicTopology.SimplicialSet.StrictSegal
 public import TauCeti.AlgebraicTopology.Quasicategory.FullSubcategory
-public import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
-public import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
-public import TauCeti.AlgebraicTopology.SimplexCategory.JoinVertex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
+import TauCeti.AlgebraicTopology.Quasicategory.HomotopyCategory
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
+import TauCeti.AlgebraicTopology.SimplexCategory.JoinVertex
+import TauCeti.AlgebraicTopology.SimplicialSet.Discrete
 public import TauCeti.AlgebraicTopology.SimplicialSet.Fiber
-public import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
-public import TauCeti.AlgebraicTopology.SimplicialSet.Slice.Basic
-public import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
-public import TauCeti.AlgebraicTopology.SimplicialSet.ULift
+import TauCeti.AlgebraicTopology.SimplicialSet.Join.StdSimplex
+import TauCeti.AlgebraicTopology.SimplicialSet.Slice.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.StrictSegal
+import TauCeti.AlgebraicTopology.SimplicialSet.ULift
 import Mathlib.AlgebraicTopology.SimplicialSet.HornColimits
-public import TauCeti.AlgebraicTopology.Quasicategory.Slice
+import TauCeti.AlgebraicTopology.Quasicategory.Slice
+public import TauCeti.AlgebraicTopology.SimplicialSet.Slice.Model
+public import Mathlib.AlgebraicTopology.SimplicialSet.HomotopyCat
+import TauCeti.AlgebraicTopology.SimplicialSet.Homotopy.Basic
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
+import TauCeti.AlgebraicTopology.SimplicialSet.CompStruct
+import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
 
 /-!
 # Right mapping spaces of simplicial sets

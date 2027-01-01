@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.Iterate
 import TauCeti.Logic.Equiv.Fin.Basic
 import TauCeti.RingTheory.MvPowerSeries.Equiv
+public import TauCeti.RingTheory.PowerSeries.TateAlgebra
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Splitting the first variable of a restricted power series

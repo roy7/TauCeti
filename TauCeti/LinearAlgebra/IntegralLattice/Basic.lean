@@ -7,7 +7,8 @@ module
 
 public import Mathlib.LinearAlgebra.BilinearForm.DualLattice
 public import Mathlib.LinearAlgebra.Matrix.BilinearForm
-public import TauCeti.Algebra.Module.Lattice
+import TauCeti.Algebra.Module.Lattice
+public import Mathlib.Algebra.Module.Lattice.Full
 
 /-!
 # Integral symmetric lattices

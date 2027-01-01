@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Basic
+import TauCeti.AlgebraicGeometry.Blowup.StrictTransform.Basic
 import TauCeti.AlgebraicGeometry.Blowup.Restriction
 import TauCeti.AlgebraicGeometry.IdealSheaf.Colon
 import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
 import TauCeti.AlgebraicGeometry.IdealSheaf.Flat
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.FlatBaseChange
+public import TauCeti.AlgebraicGeometry.Blowup.Pullback
+import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+import TauCeti.AlgebraicGeometry.IdealSheaf.BaseChange
 
 /-!
 # Restriction and flat base change of strict transforms

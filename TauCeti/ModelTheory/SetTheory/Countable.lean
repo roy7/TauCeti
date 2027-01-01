@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.ModelTheory.SetTheory.Choice
-public import TauCeti.ModelTheory.SetTheory.Finite
-public import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.ModelTheory.SetTheory.Choice
+import TauCeti.ModelTheory.SetTheory.Finite
+import TauCeti.SetTheory.ZFC.Ordinal
+import TauCeti.ModelTheory.SetTheory.Rank
+public import TauCeti.ModelTheory.SetTheory.Function
+import TauCeti.ModelTheory.SetTheory.Definable
+import TauCeti.ModelTheory.Definability.Basic
+import TauCeti.SetTheory.ZFC.Basic
 
 /-!
 # Countable sets in a transitive model of ZFC

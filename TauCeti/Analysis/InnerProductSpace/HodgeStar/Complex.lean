@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
+import TauCeti.Analysis.InnerProductSpace.HodgeStar.Isometry
 public import TauCeti.LinearAlgebra.BilinearForm.Complexification
 public import TauCeti.LinearAlgebra.ExteriorPower.AlmostComplexType
+public import TauCeti.Analysis.InnerProductSpace.HodgeStar.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The complex-linear Hodge star and the conjugate Hodge star

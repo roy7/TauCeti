@@ -9,11 +9,15 @@ public import Mathlib.Algebra.Ring.Action.Invariant
 public import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 public import Mathlib.RingTheory.IsGaloisGroup.Basic
 public import Mathlib.RingTheory.Valuation.RamificationGroup
-public import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
-public import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Action
-public import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
+import TauCeti.NumberTheory.LocalField.FiniteExtension.Basic
+import TauCeti.NumberTheory.LocalField.IntegerRing.Basic
+import TauCeti.RingTheory.Valuation.ValuativeRel.Action
+import TauCeti.RingTheory.Valuation.ValuativeRel.Extension
 import TauCeti.NumberTheory.LocalField.RingHom.Basic
+public import TauCeti.NumberTheory.LocalField.AlgebraicExtension.Basic
+public import Mathlib.FieldTheory.Galois.Basic
+public import Mathlib.RingTheory.Flat.TorsionFree
+public import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
 /-!
 # Automorphisms of finite extensions acting on integral and residue data

@@ -8,7 +8,7 @@ module
 public import Mathlib.Analysis.Normed.Module.Basic
 public import Mathlib.Geometry.Manifold.ChartedSpace
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
-public import TauCeti.AlgebraicTopology.Singular.CompactSupport
+import TauCeti.AlgebraicTopology.Singular.CompactSupport
 public import TauCeti.AlgebraicTopology.Singular.LocalHomology.System
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 import Mathlib.Algebra.Ring.ULift
@@ -22,6 +22,7 @@ import TauCeti.AlgebraicTopology.Singular.LocalHomology.MayerVietoris
 import TauCeti.AlgebraicTopology.Singular.LocalHomology.TopHomology
 import TauCeti.Geometry.Manifold.ModelTransport.Finrank
 import TauCeti.Topology.Compactness.Compact
+import TauCeti.AlgebraicTopology.Singular.Basic
 
 /-!
 # Vanishing of top singular homology on noncompact manifolds

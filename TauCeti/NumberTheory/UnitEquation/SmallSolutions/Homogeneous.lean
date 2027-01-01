@@ -5,12 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.UnitEquation.SmallSolutions.RatioInduction
+import TauCeti.NumberTheory.UnitEquation.SmallSolutions.RatioInduction
 
 import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Length
 import TauCeti.LinearAlgebra.Matrix.MvPolynomial.SupportCollision
 import TauCeti.NumberTheory.Height.PowerVanishing
 import TauCeti.NumberTheory.UnitEquation.SmallSolutions.DeterminantCutoff
+public import TauCeti.NumberTheory.UnitEquation.Nondegenerate
+public import TauCeti.NumberTheory.Height.ScalarSum
+import TauCeti.LinearAlgebra.Matrix.MvPolynomial.Basic
 
 /-!
 # A uniform count for normalized homogeneous unit equations at small height

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Basic
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+public import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
+public import TauCeti.RingTheory.GradedAlgebra.Homogeneous.Maps
+public import TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
 
 /-!
 # Unit rescaling of global projective coordinates

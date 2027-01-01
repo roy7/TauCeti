@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
-public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.UniversalProperty
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.TwistingSheaf.Pullback
+public import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveMap.TwistingSheaf
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Polynomial.Basic
 
 /-!
 # Changes of homogeneous coordinates for projective maps

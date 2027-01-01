@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.NumberField.Discriminant.OfIntegralBasis
 import TauCeti.FieldTheory.Trace
 import TauCeti.NumberTheory.NumberField.Internal.QuadraticIntegralBasis
 import Mathlib.FieldTheory.KummerPolynomial
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Worked examples: the effective bounds on the named quadratic fields

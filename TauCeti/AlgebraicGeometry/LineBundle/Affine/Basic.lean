@@ -7,10 +7,11 @@ module
 
 public import TauCeti.Algebra.Category.ModuleCat.Invertible
 public import TauCeti.AlgebraicGeometry.LineBundle.Monoidal
-public import TauCeti.AlgebraicGeometry.LineBundle.Pullback
+import TauCeti.AlgebraicGeometry.LineBundle.Pullback
 public import TauCeti.AlgebraicGeometry.VectorBundle.Affine.Dual
-public import TauCeti.RingTheory.PicardGroup.RankOne
+import TauCeti.RingTheory.PicardGroup.RankOne
 import TauCeti.AlgebraicGeometry.Modules.Localization
+public import TauCeti.AlgebraicGeometry.Modules.Tilde.Basic
 
 /-!
 # Invertible sheaves on an affine scheme

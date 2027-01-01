@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Toric.Analytic.Fan.GlueData
-public import TauCeti.Geometry.Toric.Analytic.Character.Action
-public import TauCeti.Topology.Category.TopCat.GlueData
+import TauCeti.Geometry.Toric.Analytic.Character.Action
+import TauCeti.Topology.Category.TopCat.GlueData
 
 /-!
 # The complex torus action on a fan realization

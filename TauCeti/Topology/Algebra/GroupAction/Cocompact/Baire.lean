@@ -12,6 +12,10 @@ import TauCeti.Topology.Algebra.Group.Baire
 import TauCeti.Topology.Algebra.Group.SigmaCompact
 import TauCeti.Topology.Algebra.Group.Subgroup
 import TauCeti.Topology.Algebra.GroupAction.Minimal
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Compact orbit spaces without cocompactness

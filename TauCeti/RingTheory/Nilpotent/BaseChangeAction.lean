@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Nilpotent.Exp.Basic
+import TauCeti.RingTheory.Nilpotent.Exp.Basic
 public import Mathlib.RingTheory.Nilpotent.Defs
 public import Mathlib.LinearAlgebra.TensorProduct.Tower
 import TauCeti.Algebra.BigOperators.Finset.Range
+public import TauCeti.RingTheory.DividedPowers.Associative
+public import Mathlib.RingTheory.Nilpotent.Exp
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Base change of integral nilpotent exponentials

@@ -20,6 +20,8 @@ import TauCeti.AlgebraicGeometry.Pullback.SpecMap
 import TauCeti.AlgebraicGeometry.Restrict
 import TauCeti.AlgebraicGeometry.Scheme.CoefficientInvertibility
 import TauCeti.RingTheory.Finiteness.Comp
+import TauCeti.AlgebraicGeometry.ModularCurve.CoarseModuli.Quotient
+import TauCeti.AlgebraicGeometry.ModularCurve.Simultaneous.Basic
 
 /-!
 # Coarse moduli schemes are finite over the `j`-line

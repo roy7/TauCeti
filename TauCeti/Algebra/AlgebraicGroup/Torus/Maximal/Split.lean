@@ -13,6 +13,11 @@ import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Character.Lattice
 import TauCeti.Algebra.AlgebraicGroup.Torus.AlgebraicallyClosed
 import TauCeti.Algebra.AlgebraicGroup.Torus.Existence
 import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.BaseChange
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Maximal tori over an algebraically closed field are chosen split maximal tori

@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RationalInvariance
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.SpaceOfData.RationalInvariance
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.ThetaKernel.Basic
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Rational
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Rational
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.RationalVectors
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Weil.Pair.Basic
+public import TauCeti.Analysis.HeisenbergModel.ThetaFunctional
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rational points and the theta kernel of a pair

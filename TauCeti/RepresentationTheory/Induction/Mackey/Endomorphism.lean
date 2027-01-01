@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Induction.Mackey.Irreducible
+import TauCeti.RepresentationTheory.Induction.Mackey.Intertwining
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Endomorphisms of induced representations

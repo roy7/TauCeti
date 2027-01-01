@@ -13,6 +13,7 @@ import TauCeti.AlgebraicTopology.SimplicialSet.BoundaryColimits
 import TauCeti.AlgebraicTopology.SimplicialSet.ProdStdSimplex.One
 import Mathlib.AlgebraicTopology.Quasicategory.TwoTruncatedQuasicategory
 import TauCeti.AlgebraicTopology.SimplicialSet.Vertex
+import TauCeti.AlgebraicTopology.Quasicategory.OuterHorn.Basic
 
 /-!
 # Two-sided mapping spaces

@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Rigid.DualFunctor
-public import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
+import TauCeti.CategoryTheory.Monoidal.Rigid.Mate
 
 /-!
 # Double right adjoint mates

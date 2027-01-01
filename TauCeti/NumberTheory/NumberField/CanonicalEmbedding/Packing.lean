@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Basic
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
 import TauCeti.Analysis.Normed.Module.AffinePacking
+public import Mathlib.NumberTheory.NumberField.House
 
 /-!
 # Archimedean packing of number-field tuples

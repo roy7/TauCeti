@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Algebra.Module.LinearMap.Index
 public import Mathlib.LinearAlgebra.Dimension.Free
-public import TauCeti.LinearAlgebra.Pi.Map
-public import TauCeti.LinearAlgebra.Quotient.Prod
-public import TauCeti.LinearAlgebra.TensorProduct.Quotient
+import TauCeti.LinearAlgebra.Pi.Map
+import TauCeti.LinearAlgebra.Quotient.Prod
+import TauCeti.LinearAlgebra.TensorProduct.Quotient
 public import Mathlib.RingTheory.Flat.Equalizer
 
 import TauCeti.Algebra.Module.Equiv.Basic

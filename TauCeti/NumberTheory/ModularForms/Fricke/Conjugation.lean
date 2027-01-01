@@ -9,6 +9,7 @@ public import Mathlib.NumberTheory.ModularForms.CongruenceSubgroups
 public import TauCeti.NumberTheory.ModularForms.Degeneracy.ConjScale
 public import TauCeti.NumberTheory.ModularForms.Fricke.Matrix
 import TauCeti.NumberTheory.ModularForms.CongruenceSubgroups.Basic
+import TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.Basic
 
 /-!
 # Conjugating `Γ₀(N)` and `Γ₁(N)` by the Fricke matrix

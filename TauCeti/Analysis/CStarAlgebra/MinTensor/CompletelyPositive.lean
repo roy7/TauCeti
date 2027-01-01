@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CStarAlgebra.MinTensor.Comm
-public import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
-public import TauCeti.Analysis.CStarAlgebra.Stinespring.Basic
+import TauCeti.Analysis.CStarAlgebra.MinTensor.Product
+import TauCeti.Analysis.CStarAlgebra.Stinespring.Basic
 import TauCeti.Analysis.Normed.Operator.Dense.Basic
+public import TauCeti.Analysis.CStarAlgebra.CompletelyPositiveMap.Order
+import TauCeti.Analysis.CStarAlgebra.Representation.GNS
+public import TauCeti.Analysis.CStarAlgebra.Hom
 
 /-!
 # Tensoring completely positive maps on the minimal tensor product

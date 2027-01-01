@@ -8,14 +8,16 @@ module
 public import Mathlib.Algebra.Lie.Abelian
 public import Mathlib.Algebra.Lie.Solvable
 public import Mathlib.Topology.Algebra.ContinuousMonoidHom
-public import TauCeti.Geometry.Lie.Covering
-public import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.SimplyConnected
-public import TauCeti.Geometry.Lie.Prod
+import TauCeti.Geometry.Lie.Covering
+import TauCeti.Geometry.Lie.Exponential.CommutativeGroup.SimplyConnected
+import TauCeti.Geometry.Lie.Prod
 public import TauCeti.Geometry.Lie.Subgroup.Immersed.Existence
 import TauCeti.Algebra.Lie.Basic
 import TauCeti.Algebra.Lie.Perfect
 import TauCeti.AlgebraicTopology.FundamentalGroup.Product
 import TauCeti.Topology.Algebra.ContinuousMulEquiv
+public import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
+public import Mathlib.RingTheory.Finiteness.Prod
 
 /-!
 # Splitting a simply connected Lie group along complementary ideals

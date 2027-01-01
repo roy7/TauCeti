@@ -5,7 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.MixedPower
+import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction.MixedPower
+public import TauCeti.Geometry.Manifold.Complex.EigenvalueFunction
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The top power and relative spectrum of a real (1,1)-form

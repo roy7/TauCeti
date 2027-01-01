@@ -10,6 +10,8 @@ public import TauCeti.AlgebraicGeometry.AdicSpace.PreAdicSpace.CyclicQuotient
 
 import TauCeti.CategoryTheory.Thin
 import TauCeti.Topology.Category.TopCat.CyclicQuotient
+import TauCeti.Topology.Homeomorph.Semiconj
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Frobenius orbit space as a pre-adic space

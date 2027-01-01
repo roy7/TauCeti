@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-public import TauCeti.Algebra.MvPolynomial.Monomial
+import TauCeti.Algebra.MvPolynomial.Monomial
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Basic
-public import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+import TauCeti.RingTheory.MvPolynomial.Symmetric.Schur.Branching
+import TauCeti.Combinatorics.Young.Partitions
+public import TauCeti.Combinatorics.Young.Diagram
+import Mathlib.Basic.ENNReal.Real
 
 /-!
 # The Schur polynomial of a one-row shape

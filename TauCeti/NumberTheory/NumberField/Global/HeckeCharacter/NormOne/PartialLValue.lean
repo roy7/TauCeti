@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.BaseChange
-public import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.ContinuationAtOne
+import TauCeti.NumberTheory.NumberField.Global.HeckeCharacter.NormOne.ContinuationAtOne
+public import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.BoundedCoefficients
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+import TauCeti.RingTheory.Ideal.Norm.AbsNorm
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Partial L-values of characters of the norm-one torus

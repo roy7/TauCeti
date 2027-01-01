@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Group.Subgroup.ZPowers.Basic
 public import Mathlib.Analysis.Normed.Group.AddCircle
 public import Mathlib.GroupTheory.GroupAction.IterateAct
 public import Mathlib.Topology.UniformSpace.Equiv
-public import TauCeti.Topology.MetricSpace.Isometry.Group
-public import TauCeti.Topology.MetricSpace.Pseudo.Basic
+import TauCeti.Topology.MetricSpace.Isometry.Group
+import TauCeti.Topology.MetricSpace.Pseudo.Basic
 import Mathlib.Topology.Separation.Connected
 import TauCeti.Algebra.AddCircle
 import TauCeti.Topology.Homeomorph.Semiconj

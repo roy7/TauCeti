@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.CrossedProduct.CupProduct
+import TauCeti.Algebra.CrossedProduct.CupProduct
 public import TauCeti.NumberTheory.HilbertSymbol.Basic
+public import TauCeti.RepresentationTheory.Homological.ContCohomology.Cup.TrivialF2.Basic
+public import TauCeti.FieldTheory.GaloisCohomology.MuTwo.Basic
+public import TauCeti.Algebra.Quaternion.BrauerClass
+import TauCeti.Algebra.Quaternion.SplittingCriterion
 
 /-!
 # The cup-norm theorem

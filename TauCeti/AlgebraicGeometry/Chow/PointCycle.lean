@@ -9,6 +9,7 @@ public import Mathlib.AlgebraicGeometry.Group.Affine
 public import TauCeti.AlgebraicGeometry.AffineSpace.Line
 public import TauCeti.AlgebraicGeometry.Chow.Pushforward
 public import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+import TauCeti.AlgebraicGeometry.AlgebraicCycle.OverField
 
 /-!
 # Cycles of closed points

@@ -9,8 +9,8 @@ public import Mathlib.Algebra.Algebra.Spectrum.Basic
 public import Mathlib.Analysis.Complex.Trigonometric
 public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 public import TauCeti.Analysis.ODE.Hill
-public import TauCeti.Algebra.Ring.Periodic
-public import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
+import TauCeti.Algebra.Ring.Periodic
+import TauCeti.Analysis.SpecialFunctions.Exp.Periodic
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs

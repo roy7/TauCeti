@@ -5,8 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
-public import TauCeti.Geometry.Symplectic.Lagrangian.Hamiltonian
+import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Graph
+import TauCeti.Geometry.Symplectic.Lagrangian.Hamiltonian
+public import TauCeti.Geometry.Symplectic.Flux.Hamiltonian
+public import TauCeti.Geometry.Symplectic.Cotangent.Bundle.Liouville
+public import TauCeti.Geometry.Symplectic.Lagrangian.Exact
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Hamiltonian images of the zero section and of exact graphs

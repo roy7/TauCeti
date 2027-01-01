@@ -5,13 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
-public import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
-public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.Unit
-public import TauCeti.AlgebraicTopology.Cohomology.Cap.MayerVietoris.Basic
+import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.Orientation.Smooth
+import TauCeti.AlgebraicTopology.Singular.LocalHomology.FundamentalClass
+import TauCeti.AlgebraicTopology.Singular.Sphere
+import TauCeti.AlgebraicTopology.Cohomology.Cap.Unit
+import TauCeti.AlgebraicTopology.Cohomology.Cap.MayerVietoris.Basic
 public import Mathlib.Data.ZMod.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.Duality.Basic
+public import TauCeti.AlgebraicTopology.Cohomology.CompactSupport.MayerVietoris
+public import Mathlib.Geometry.Manifold.Instances.Sphere
+public import TauCeti.CategoryTheory.Monoidal.Preadditive
+public import Mathlib.Topology.GDelta.MetrizableSpace
+public import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-! # Signed connecting maps and degree-zero duality
 

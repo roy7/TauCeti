@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Comparison.Excision
 public import TauCeti.AlgebraicTopology.Singular.Cubical.Cone
 public import TauCeti.Topology.PathSpace.Moore.From
+import Mathlib.Data.EReal.Inv
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The homology suspension of the based Moore path fibration

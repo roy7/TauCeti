@@ -11,6 +11,8 @@ import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 import TauCeti.Analysis.Normed.Group.Ultra
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.NumberTheory.Padics.RingHoms
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Rational-centred enclosures of `p`-adic numbers

@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Gram.Basic
-public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+import TauCeti.LinearAlgebra.Matrix.Gram.Basic
+import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Reduced
+public import TauCeti.LinearAlgebra.RootSystem.SimplyConnectedRootDatum.Assembly
 
 /-!
 # Roots and coroots of the pinned datum of a simply-laced type

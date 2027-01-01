@@ -8,6 +8,8 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.BaseChange.CommGrp
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Geom.Torsion.Tower
 public import TauCeti.AlgebraicGeometry.GroupScheme.BarsottiTate.Hom
+import Mathlib.Basic.NNReal.Defs
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The Barsotti–Tate group of an elliptic curve

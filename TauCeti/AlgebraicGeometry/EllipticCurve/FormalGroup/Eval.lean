@@ -8,10 +8,12 @@ module
 public import Mathlib.RingTheory.PowerSeries.Evaluation
 public import Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology
 public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Inverse
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.WExpansion
-public import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
-public import TauCeti.RingTheory.MvPowerSeries.Substitution
-public import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.WExpansion
+import TauCeti.RingTheory.MvPowerSeries.Evaluation.Basic
+import TauCeti.RingTheory.MvPowerSeries.Substitution
+import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+import TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+import TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
 
 /-!
 # Evaluating the `w`-expansion and the formal inverse at a parameter

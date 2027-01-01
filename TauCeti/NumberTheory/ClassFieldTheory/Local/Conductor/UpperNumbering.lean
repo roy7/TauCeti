@@ -14,6 +14,8 @@ import TauCeti.NumberTheory.LocalField.Herbrand.UpperQuotient
 import TauCeti.NumberTheory.LocalField.Norm.Conductor
 import TauCeti.NumberTheory.LocalField.Norm.Herbrand
 import TauCeti.RingTheory.Norm.Equiv
+import TauCeti.NumberTheory.LocalField.Norm.Surjectivity
+import TauCeti.FieldTheory.Galois.FixedField
 
 /-!
 # The conductor and the upper numbering

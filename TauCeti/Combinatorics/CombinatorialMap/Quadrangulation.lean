@@ -8,13 +8,15 @@ module
 public import Mathlib.Logic.Equiv.Bool
 public import TauCeti.Combinatorics.CombinatorialMap.Bipartite
 public import TauCeti.Combinatorics.CombinatorialMap.Dual
-public import TauCeti.Combinatorics.CombinatorialMap.Mirror
-public import TauCeti.Combinatorics.CombinatorialMap.Relabelling
+import TauCeti.Combinatorics.CombinatorialMap.Mirror
+import TauCeti.Combinatorics.CombinatorialMap.Relabelling
 import Mathlib.SetTheory.Cardinal.Arithmetic
 import TauCeti.GroupTheory.Perm.Cycle.PeriodicOrbit
 import TauCeti.GroupTheory.Perm.FiberSubgroup
 import TauCeti.GroupTheory.Perm.ProdCongr
 import TauCeti.Logic.Equiv.Prod
+import TauCeti.GroupTheory.Perm.PermCongr
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Tutte's quadrangulation of a combinatorial map

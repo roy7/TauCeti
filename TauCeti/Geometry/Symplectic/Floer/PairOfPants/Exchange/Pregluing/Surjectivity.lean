@@ -5,9 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Gluing
+import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange.Pregluing.Gluing
 import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.Exhaustion
 import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Newton.Family
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.End.Pregluing.Affine
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Sobolev.W1p
+public import TauCeti.Geometry.Symplectic.Floer.Sobolev.Conformal.Section
+public import TauCeti.Geometry.Symplectic.Floer.PairOfPants.Exchange
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # Members of the input-exchange family converging to a broken configuration are glued solutions

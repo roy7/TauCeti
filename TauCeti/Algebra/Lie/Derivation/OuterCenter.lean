@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.LieRinehartAlgebra.Defs
-public import TauCeti.Algebra.Lie.Derivation.Center
+import TauCeti.Algebra.Lie.Derivation.Center
 public import TauCeti.Algebra.Lie.Derivation.Continuous
 public import TauCeti.Algebra.Lie.Quotient
 

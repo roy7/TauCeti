@@ -5,8 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ProjectiveCover.Decomposition
-public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
+import TauCeti.Algebra.Module.ProjectiveCover.Decomposition
+import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Criterion
+public import TauCeti.RepresentationTheory.StratifiedAlgebras.AdaptedOrder.Basic
+public import Mathlib.Algebra.Category.ModuleCat.Biproducts
+import Mathlib.Tactic.Continuity.Init
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Finite projective standard kernels for adapted orders

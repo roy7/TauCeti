@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
-public import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+import TauCeti.CategoryTheory.Monoidal.Cartesian.Mon
+public import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
+public import TauCeti.CategoryTheory.Yoneda
 
 /-!
 # The points of a group object built from a representing presheaf

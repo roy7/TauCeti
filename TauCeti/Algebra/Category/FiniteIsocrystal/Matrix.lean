@@ -9,6 +9,7 @@ public import Mathlib.CategoryTheory.IsomorphismClasses
 public import TauCeti.Algebra.Category.FiniteIsocrystal.Basic
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Semilinear
 public import TauCeti.LinearAlgebra.Matrix.TwistedCommutant
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Finite isocrystals and twisted conjugacy classes of matrices

@@ -5,11 +5,20 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Stabilizer
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Dynamic.WeightFiltration.Stabilizer
 import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight.Bounds
 import TauCeti.Algebra.Coalgebra.Comodule.Finite.MatrixCoefficient
 import TauCeti.Algebra.Module.Filtration.Unipotent
+public import TauCeti.Algebra.AlgebraicGroup.Dynamic.Parabolic
+import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Points
+public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.Weight
+public import TauCeti.Algebra.AlgebraicGroup.Representation.PointsAction.Basic
+import TauCeti.Algebra.Coalgebra.Subcomodule.Finite
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # The dynamic unipotent subgroup and the graded pieces of the weight filtration

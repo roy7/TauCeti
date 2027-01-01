@@ -5,13 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.GroupWithZero.Fin.Tuple
-public import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
-public import TauCeti.RingTheory.Nullstellensatz
+import TauCeti.Algebra.GroupWithZero.Fin.Tuple
+import TauCeti.RingTheory.MvPolynomial.Homogeneous.Basic
+import TauCeti.RingTheory.Nullstellensatz
 public import Mathlib.RingTheory.MvPolynomial.EulerIdentity
 import Mathlib.RingTheory.MvPolynomial.Tower
 import TauCeti.Algebra.MvPolynomial.Degrees
 import TauCeti.Data.Finsupp.Weight
+public import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-!
 # Dehomogenization and the affine gradient criterion

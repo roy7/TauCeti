@@ -6,9 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Dynamics.Ergodic.Action.Homogeneous.Orbit
-public import TauCeti.Dynamics.Ergodic.EmpiricalMeasure.Flow.Limit
+import TauCeti.Dynamics.Ergodic.EmpiricalMeasure.Flow.Limit
 import Mathlib.Topology.ContinuousMap.BoundedCompactlySupported
 import TauCeti.GroupTheory.Subgroup.OneParameterRange
+public import TauCeti.Dynamics.Ergodic.EmpiricalMeasure.Flow.Basic
+import TauCeti.MeasureTheory.Group.Action
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Invariance of weak limits of flow averages

@@ -7,6 +7,7 @@ module
 
 public import TauCeti.InformationTheory.KullbackLeibler.Projection
 public import TauCeti.MeasureTheory.OptimalTransport.Entropic.Basic
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Iterative proportional fitting

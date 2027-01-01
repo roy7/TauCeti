@@ -7,7 +7,11 @@ module
 
 public import Mathlib.Algebra.Category.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.GaloisPoints.Basic
-public import TauCeti.RingTheory.FiniteType.FaithfullyFlatPoints
+import TauCeti.RingTheory.FiniteType.FaithfullyFlatPoints
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.RingTheory.Spectrum.Prime.RingHom
 
 /-!
 # Surjectivity on Galois points

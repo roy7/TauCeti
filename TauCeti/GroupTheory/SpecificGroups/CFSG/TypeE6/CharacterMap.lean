@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.TypeE6.Basic
 public import TauCeti.GroupTheory.SpecificGroups.CFSG.Datum.Assembly
 public import TauCeti.LinearAlgebra.Basis.DiagonalTorus.CharacterMap
+import Mathlib.Combinatorics.SimpleGraph.Init
 
 /-!
 # Character pullback of the untwisted E₆ Steinberg map

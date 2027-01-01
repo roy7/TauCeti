@@ -6,9 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.IsTensorProduct
-public import TauCeti.RingTheory.Invariant.Basic
-public import TauCeti.RingTheory.IsTensorProduct.Pushout
-public import TauCeti.RingTheory.Invariant.ModuleDescent
+import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.IsTensorProduct.Pushout
+import TauCeti.RingTheory.Invariant.ModuleDescent
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Logic.Equiv.PartialEquiv
+import Mathlib.Tactic.Continuity.Init
+public import Mathlib.Algebra.Algebra.Subalgebra.Operations
 
 /-!
 # Galois descent of algebras along a free action of a finite group

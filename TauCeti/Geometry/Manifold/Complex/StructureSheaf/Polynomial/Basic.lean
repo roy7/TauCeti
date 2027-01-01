@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
+import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Basic
 public import Mathlib.Algebra.MvPolynomial.Eval
 public import TauCeti.Geometry.Manifold.Complex.StructureSheaf.Germ
 

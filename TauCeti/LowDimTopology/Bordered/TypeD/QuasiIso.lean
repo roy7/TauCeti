@@ -7,6 +7,9 @@ module
 
 public import TauCeti.LowDimTopology.Bordered.InducedModule
 public import TauCeti.LowDimTopology.Bordered.TypeA.Homology
+import TauCeti.Algebra.CharP.Two
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Quasi-isomorphisms of height-bounded type `D` structures are homotopy equivalences

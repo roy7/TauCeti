@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.ZeroFreeRegion
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.LogDeriv.ZeroFreeRegion
 import TauCeti.Analysis.SpecialFunctions.Log.Asymptotics
 import TauCeti.NumberTheory.DirichletCharacter.LFunction.FiniteFamily.Quadratic
+public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 
 /-!
 # Uniform zero-free bounds for powers of a fixed modulus

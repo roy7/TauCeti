@@ -7,14 +7,17 @@ module
 
 public import Mathlib.Topology.Algebra.Group.Matrix
 public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
-public import TauCeti.RepresentationTheory.Smooth.CentralCharacter
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.RepresentationTheory.Smooth.CentralCharacter
+import TauCeti.Topology.Algebra.PointTopology.Group
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.Group.Units
 import TauCeti.Topology.Algebra.Matrix.GeneralLinearGroup.Scalar
 import TauCeti.Topology.Algebra.PointTopology.Separation
 import TauCeti.Topology.Instances.Matrix
+public import TauCeti.Topology.Algebra.Group.SmoothCharacter
+public import TauCeti.RepresentationTheory.Smooth.Basic
+public import TauCeti.Topology.Algebra.PointTopology.Basic
 
 /-!
 # Central characters of representations of the points of an algebraic group

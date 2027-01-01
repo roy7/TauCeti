@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.OddSplitting
-public import TauCeti.RepresentationTheory.Spin.Structure
+import TauCeti.LinearAlgebra.CliffordAlgebra.OddSplitting
+import TauCeti.RepresentationTheory.Spin.Structure
 -- Non-public: the coordinate surjection out of a product, the simplicity of a matrix algebra, the
 -- finite-dimensional injectivity criterion and the anisotropic orthogonal basis carrying the
 -- volume element are all used only inside proofs.
@@ -14,6 +14,11 @@ import TauCeti.RingTheory.CentralIdempotent
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
 import Mathlib.RingTheory.SimpleRing.Matrix
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import TauCeti.RepresentationTheory.Spin.Polarization.Exists
+public import TauCeti.RepresentationTheory.Spin.Representation
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Grading
+public import Mathlib.FieldTheory.IsSepClosed
 
 /-!
 # The structure theorem for an odd-dimensional Clifford algebra

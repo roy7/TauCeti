@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Compactification.DenseReplacement.Basic
-public import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
-public import TauCeti.AlgebraicGeometry.Restrict
+import TauCeti.AlgebraicGeometry.Compactification.Uniqueness
+import TauCeti.AlgebraicGeometry.Restrict
 
 /-!
 # Restricting scheme compactifications over opens of the base

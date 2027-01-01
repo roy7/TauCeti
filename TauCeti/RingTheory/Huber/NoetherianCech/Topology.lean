@@ -7,9 +7,10 @@ module
 
 public import TauCeti.Algebra.Module.LocalizedModule.Cech
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Basic
-public import TauCeti.RingTheory.Huber.ModuleTopology.Basic
+import TauCeti.RingTheory.Huber.ModuleTopology.Basic
 public import Mathlib.Topology.Algebra.IsUniformGroup.Defs
 import Mathlib.Topology.Algebra.Algebra
+public import Mathlib.Topology.Algebra.Module.ModuleTopology
 
 /-!
 # The topology of the Čech complex of uncompleted rational localisations

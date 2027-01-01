@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Algebra.Module.FiniteDimensionBilinear
-public import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
+import TauCeti.Geometry.Manifold.VectorBundle.Associated.Bilinear
 public import TauCeti.Topology.VectorBundle.SpinStructure.Vector
+public import TauCeti.Topology.VectorBundle.SpinStructure.Spinor
 
 /-!
 # Clifford multiplication of a `Spinᶜ` structure as a smooth bundle map

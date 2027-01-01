@@ -12,6 +12,7 @@ public import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Symbol
 import TauCeti.NumberTheory.LocalField.QuadraticForm.OddResidue.Formula
 import TauCeti.NumberTheory.Padics.PadicInt.Basic
 import TauCeti.Algebra.Group.Units.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Hilbert symbols over `ℚ_p` for odd `p`

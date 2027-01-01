@@ -7,6 +7,8 @@ module
 
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Factors
 public import TauCeti.RepresentationTheory.Quiver.Zigzag.Braid.Adjacent.Basic
+import TauCeti.LinearAlgebra.TensorProduct.Balanced.OuterFactors
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 
 /-!
 # The top tensor term of an adjacent braid product

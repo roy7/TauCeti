@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicGeometry.AffineScheme
-public import TauCeti.AlgebraicGeometry.ResidueField
+import TauCeti.AlgebraicGeometry.ResidueField
 public import TauCeti.AlgebraicGeometry.Scheme.BaseAlgebra
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.Analytification
 public import TauCeti.Analysis.Normed.Ring.BerkovichSpectrum.ResidueField
-public import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.FractionField
+import TauCeti.Analysis.Normed.Unbundled.MulRingSeminorm.FractionField
 import TauCeti.AlgebraicGeometry.Morphisms.FiniteType.Basic
 import TauCeti.AlgebraicGeometry.Morphisms.Separated.AffineOverlap
 import TauCeti.AlgebraicGeometry.Pullback.SpecMap

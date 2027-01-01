@@ -5,9 +5,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.PointedConvergence
+import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.PointedConvergence
 public import TauCeti.Geometry.RicciFlow.Noncollapsing.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Distance.LocalCoverage
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+public import TauCeti.Geometry.Manifold.Riemannian.Distance
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Preservation of noncollapse in pointed limits

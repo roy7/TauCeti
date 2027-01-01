@@ -6,9 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.ExteriorPower.Duality
-public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Continuity
+import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Continuity
 public import TauCeti.RepresentationTheory.Continuous.ContinuousRep.Operations
-public import TauCeti.RepresentationTheory.Continuous.ExteriorPower
+import TauCeti.RepresentationTheory.Continuous.ExteriorPower
+public import TauCeti.RepresentationTheory.ExteriorPower
+import TauCeti.LinearAlgebra.ExteriorPower.WedgePairing
+public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Exterior powers of jointly continuous representations

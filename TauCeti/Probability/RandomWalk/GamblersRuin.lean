@@ -18,6 +18,8 @@ import TauCeti.Probability.Process.HittingTime.Basic
 import TauCeti.Probability.Process.HittingTime.IntegerPath
 import TauCeti.Probability.RandomWalk.Unbounded
 import TauCeti.Probability.Ruin.ExponentialMartingale
+import TauCeti.Probability.Process.StoppedValue.Basic
+import Mathlib.Algebra.Order.Floor.Semifield
 
 /-!
 # Gambler's ruin for nearest-neighbour walks

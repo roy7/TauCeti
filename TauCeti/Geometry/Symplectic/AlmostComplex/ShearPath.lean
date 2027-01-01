@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.AlmostComplex.StructureVariation
+import TauCeti.Geometry.Symplectic.AlmostComplex.StructureVariation
 public import TauCeti.Geometry.Symplectic.Prod.Basic
-public import TauCeti.Geometry.Symplectic.Standard.Compatible
+import TauCeti.Geometry.Symplectic.Standard.Compatible
 public import TauCeti.Geometry.Symplectic.TameMetric
 
 import TauCeti.Analysis.Normed.Algebra.NilpotentExponential
+public import Mathlib.Analysis.Normed.Algebra.Exponential
 
 /-!
 # A path of tame structures on `ℝ⁴` that leaves the compatible ones

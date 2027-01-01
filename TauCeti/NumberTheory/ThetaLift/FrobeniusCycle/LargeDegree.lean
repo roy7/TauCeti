@@ -8,6 +8,8 @@ module
 public import TauCeti.NumberTheory.ThetaLift.FrobeniusCycle.Basic
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.Complex.ExponentialBounds
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Large degrees for Frobenius cycles

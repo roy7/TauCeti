@@ -7,16 +7,20 @@ module
 
 public import TauCeti.Geometry.Manifold.Complex.AlmostComplexStructure
 public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.FubiniStudy
+import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.FubiniStudy
 public import TauCeti.Geometry.Manifold.Instances.ComplexProjectiveSpace.Hopf.Basic
 public import TauCeti.Geometry.Symplectic.Complex.ImInner.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.Descent
-public import TauCeti.Geometry.Symplectic.Manifold.Rescale
+import TauCeti.Geometry.Symplectic.Manifold.Descent
+import TauCeti.Geometry.Symplectic.Manifold.Rescale
 import TauCeti.Geometry.Contact.Sphere
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import TauCeti.Analysis.InnerProductSpace.Complex.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
+public import TauCeti.Analysis.InnerProductSpace.FubiniStudy.Basic
+public import TauCeti.Geometry.Symplectic.Manifold.TwoForm
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The Fubini–Study symplectic form of complex projective space

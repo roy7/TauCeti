@@ -7,6 +7,7 @@ module
 
 import TauCeti.NumberTheory.ModularForms.DedekindEta.Character
 import TauCeti.NumberTheory.ModularForms.LevelOne.CubeRootJ
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Checks for the characters of `SL(2, ℤ)`

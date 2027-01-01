@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.Affinoid.Restricted
 
 import TauCeti.Topology.Algebra.Ring.Ideal
+import TauCeti.RingTheory.MvPowerSeries.TateAlgebra.UniversalProperty
+import TauCeti.RingTheory.Affinoid.Continuity
+import TauCeti.RingTheory.Affinoid.FiniteQuotient
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Laurent fractions of affinoid algebras

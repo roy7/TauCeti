@@ -8,10 +8,16 @@ module
 public import TauCeti.RingTheory.Dagger.Omega.Basic
 public import TauCeti.RingTheory.Dagger.Noetherian
 public import TauCeti.RingTheory.Kaehler.DeRham.Basic
-public import TauCeti.RingTheory.Derivation.ExtDeriv
+import TauCeti.RingTheory.Derivation.ExtDeriv
 import TauCeti.LinearAlgebra.CliffordAlgebra.Functoriality
 import TauCeti.LinearAlgebra.ExteriorAlgebra.Derivation.Basic
 import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.LinearAlgebra.ExteriorAlgebra.Contraction
+public import Mathlib.LinearAlgebra.ExteriorPower.Basic
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The exterior derivative on universally finite differential forms

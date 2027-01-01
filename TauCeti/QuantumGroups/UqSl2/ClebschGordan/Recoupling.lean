@@ -7,8 +7,8 @@ module
 
 public import TauCeti.QuantumGroups.UqSl2.ClebschGordan.Projection
 public import TauCeti.RepresentationTheory.SU2.ClebschGordan.Triad
-public import TauCeti.Algebra.Bialgebra.Module.Pi
-public import TauCeti.LinearAlgebra.Pi
+import TauCeti.Algebra.Bialgebra.Module.Pi
+import TauCeti.LinearAlgebra.Pi
 
 import TauCeti.Algebra.BigOperators.Pi
 

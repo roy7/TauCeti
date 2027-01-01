@@ -19,6 +19,8 @@ import TauCeti.LinearAlgebra.Matrix.Trace.Basic
 import TauCeti.MeasureTheory.Integral.ContinuousMap
 import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 import TauCeti.Topology.Instances.Matrix
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Pow
 
 /-!
 # Unitary orbital integrals

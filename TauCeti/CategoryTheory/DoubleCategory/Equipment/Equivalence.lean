@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Basic
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Preservation.Lax
-public import TauCeti.CategoryTheory.DoubleCategory.Equipment.Functor.Pseudo
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.CompatibleEquivalence
-public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Fiber
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Companion.Preservation.Lax
+import TauCeti.CategoryTheory.DoubleCategory.Equipment.Functor.Pseudo
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.CompatibleEquivalence
+import TauCeti.CategoryTheory.DoubleCategory.Pseudo.Functor.Fiber
+public import TauCeti.CategoryTheory.DoubleCategory.Pseudo.DblCat.Basic
+public import Mathlib.CategoryTheory.Bicategory.Adjunction.Basic
+import Mathlib.Tactic.Bound.Init
+import Mathlib.Tactic.NormNum.Basic
+import Mathlib.Tactic.SetLike
 
 /-!
 # Equipments and equivalences of double categories

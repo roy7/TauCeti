@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Order.UpperLower
-public import TauCeti.Order.Antichain
+import TauCeti.Order.UpperLower
+import TauCeti.Order.Antichain
 public import Mathlib.Data.Fintype.Sets
 public import Mathlib.Data.Fintype.Powerset
 public import Mathlib.SetTheory.Cardinal.Finite

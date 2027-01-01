@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Group.FundamentalDomain
-public import TauCeti.NumberTheory.Modular.Stabilizer
+import TauCeti.MeasureTheory.Group.FundamentalDomain
+import TauCeti.NumberTheory.Modular.Stabilizer
+public import TauCeti.Analysis.Complex.UpperHalfPlane.PSL.Action
+public import Mathlib.MeasureTheory.Group.FundamentalDomain
 
 /-!
 # A fundamental domain for integer translations of the upper half-plane

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Computability.Hierarchy.Post
+import TauCeti.Computability.Hierarchy.Post
 public import TauCeti.Computability.Join
 public import TauCeti.Computability.Jump.Omega
 public import TauCeti.SecondOrderArithmetic.OmegaModels.Basic
+import TauCeti.Computability.Jump.Iterate
+import TauCeti.Computability.Hierarchy.Closure
+public import TauCeti.Computability.Hierarchy.Basic
 
 /-!
 # The arithmetical sets `ARITH`

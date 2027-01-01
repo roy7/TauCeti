@@ -7,8 +7,8 @@ module
 
 public import TauCeti.NumberTheory.HeckeRing.GLn.Padic.Cartan
 public import TauCeti.NumberTheory.HeckeRing.GLn.PPrimary
-public import TauCeti.NumberTheory.HeckeRing.Map.Injective
-public import TauCeti.NumberTheory.HeckeRing.Map.SubgroupExtension
+import TauCeti.NumberTheory.HeckeRing.Map.Injective
+import TauCeti.NumberTheory.HeckeRing.Map.SubgroupExtension
 
 import TauCeti.GroupTheory.GroupAction.ConjAct
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Cartan.DiscreteValuationRing

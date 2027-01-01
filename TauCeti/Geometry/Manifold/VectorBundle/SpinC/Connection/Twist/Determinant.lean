@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Twist.Basic
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Uniqueness
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Uniqueness
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.Connection.Affine.Basic
 import TauCeti.Geometry.Manifold.FiberBundle.Principal.TensorialForm.EquivariantMap
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Determinant
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Connection.Clifford
 
 /-!
 # The rotation and determinant parts of a twisted `Spinᶜ` connection

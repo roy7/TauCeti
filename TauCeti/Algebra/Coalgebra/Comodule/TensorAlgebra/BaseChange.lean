@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Coalgebra.Comodule.TensorAlgebra.Basic
 public import TauCeti.LinearAlgebra.TensorAlgebra.BaseChange
+import TauCeti.Algebra.Coalgebra.Comodule.Algebra.PointsAction
+public import TauCeti.Algebra.Coalgebra.Comodule.PointsAction
 
 /-!
 # Point actions on tensor algebras and scalar extension

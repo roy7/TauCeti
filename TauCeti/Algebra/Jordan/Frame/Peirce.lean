@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Jordan.Spectral
 import Mathlib.Tactic.Module
 import TauCeti.Algebra.DirectSum.Internal
 import TauCeti.Algebra.Group.Action.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Peirce decomposition of a complete system of idempotents

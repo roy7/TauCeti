@@ -11,7 +11,7 @@ public import Mathlib.Data.Matrix.Basis
 public import Mathlib.Algebra.CharP.Defs
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.SetTheory.Cardinal.Finite
-public import TauCeti.Algebra.Ring.Invertible
+import TauCeti.Algebra.Ring.Invertible
 -- Non-public: `Fintype.natCard_subtype_lt` counts the pairs above the diagonal.
 import TauCeti.SetTheory.Cardinal.Finite
 

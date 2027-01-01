@@ -7,7 +7,7 @@ module
 
 import TauCeti.Algebra.Algebra.Tower
 public import TauCeti.NumberTheory.HeckeRing.Algebra
-public import TauCeti.NumberTheory.HeckeRing.Inversion
+import TauCeti.NumberTheory.HeckeRing.Inversion
 public import TauCeti.NumberTheory.HeckeRing.Representation
 
 /-!

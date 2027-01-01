@@ -21,6 +21,9 @@ import TauCeti.Geometry.Manifold.VectorField.Regularity
 import TauCeti.Topology.FiberBundle.Trivialization
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Invertible
+import TauCeti.Geometry.Manifold.DifferentialForm.Naturality
+import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The Legendre map of a Lagrangian

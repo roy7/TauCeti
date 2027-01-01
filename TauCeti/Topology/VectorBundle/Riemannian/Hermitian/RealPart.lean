@@ -8,9 +8,10 @@ module
 public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 public import Mathlib.Topology.VectorBundle.Riemannian
 import TauCeti.Analysis.LocallyConvex.SeparatingDual
-import TauCeti.Analysis.RCLike.SesquilinearForm
+public import TauCeti.Analysis.RCLike.SesquilinearForm
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.VectorBundle.Riemannian.FiniteDimensional
+import TauCeti.Analysis.RCLike.Basic
 
 /-!
 # Real fibre metrics from Hermitian forms

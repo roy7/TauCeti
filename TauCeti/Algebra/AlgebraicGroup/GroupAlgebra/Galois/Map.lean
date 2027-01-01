@@ -6,8 +6,9 @@ Authors: Codex
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Splitting
-public import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Twisted
-public import TauCeti.Algebra.HopfAlgebra.Basic
+import TauCeti.Algebra.AlgebraicGroup.GroupAlgebra.Galois.Twisted
+import TauCeti.Algebra.HopfAlgebra.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morphisms of descended group algebras

@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.MonoidAlgebra.ScalarExtension
 public import TauCeti.RepresentationTheory.PermutationForm
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The permutation form and a change of coefficients

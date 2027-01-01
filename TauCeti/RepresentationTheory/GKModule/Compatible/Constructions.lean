@@ -6,10 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.GKModule.Compatible
-public import TauCeti.RepresentationTheory.GKModule.Hom
+import TauCeti.RepresentationTheory.GKModule.Hom
 public import TauCeti.RepresentationTheory.GKModule.Tensor.Basic
 public import TauCeti.RepresentationTheory.GKModule.Trivial
-public import TauCeti.RepresentationTheory.GKModule.Twist
+import TauCeti.RepresentationTheory.GKModule.Twist
 public import TauCeti.RepresentationTheory.GKModule.Twist.PairCharacter
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.TensorProduct.Separation

@@ -10,7 +10,7 @@ public import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.Hilbert.Curve.RelativeDivisor
 public import TauCeti.AlgebraicGeometry.PicardFunctor.Abel.Represented
 public import TauCeti.AlgebraicGeometry.PicardFunctor.ComponentTorsor.Basic
-public import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Over
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Over
 import Mathlib.AlgebraicGeometry.Noetherian
 import TauCeti.AlgebraicGeometry.Cohomology.FlatBaseChange
 import TauCeti.AlgebraicGeometry.Hilbert.Curve.Geometry
@@ -24,6 +24,11 @@ import TauCeti.AlgebraicGeometry.RationalPoint.Image
 import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.GeometricallyIntegral
 import TauCeti.CategoryTheory.Comma.Over
 import TauCeti.Topology.KrullDimension.Basic
+public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.RiemannRoch.Finiteness
+import TauCeti.AlgebraicGeometry.SchemeTheoreticImage.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The locus of effective classes in a Picard component of a curve

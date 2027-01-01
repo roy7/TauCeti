@@ -10,6 +10,8 @@ public import TauCeti.Geometry.Manifold.Projectivization.CoordLine
 public import TauCeti.Geometry.Symplectic.BottSamelson.Restriction
 import TauCeti.Geometry.Manifold.SmoothEmbedding.Basic
 import TauCeti.LinearAlgebra.ExtendByZero
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The word `121` Bott–Samelson variety at the boundary weight `a = 0`

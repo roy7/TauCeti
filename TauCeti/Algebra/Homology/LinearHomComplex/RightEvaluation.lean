@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Homology.LinearHomComplex.Evaluation
 public import TauCeti.Algebra.Homology.LinearHomComplex.Sewing
+import TauCeti.Algebra.Homology.ModuleCat.Tensor.Basic
 
 /-!
 # The right evaluation of a chain complex of modules and its regrading

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Lattice
 public import TauCeti.NumberTheory.Quaternion.Order.Basic
 public import TauCeti.RingTheory.IntegralOrder.LeftOrder
 import TauCeti.LinearAlgebra.SesquilinearForm.Dual.Lattice
+import Mathlib.Data.Rat.Floor
 
 /-!
 # The trace dual of a lattice in a quaternion algebra, and the codifferent of an order

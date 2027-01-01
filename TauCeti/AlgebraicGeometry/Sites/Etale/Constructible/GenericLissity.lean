@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Sites.Etale.Constructible.Derived
 import TauCeti.AlgebraicGeometry.Sites.Etale.LocallyConstant.Opens
 import TauCeti.Topology.LocallyClosed
+import TauCeti.AlgebraicGeometry.Sites.Etale.FiniteLisse.Products
 
 /-!
 # Generic lissity of constructible étale sheaves

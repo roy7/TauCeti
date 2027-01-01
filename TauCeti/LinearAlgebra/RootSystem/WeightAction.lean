@@ -7,7 +7,7 @@ module
 
 public import Mathlib.LinearAlgebra.RootSystem.WeylGroup
 public import Mathlib.RepresentationTheory.Basic
-public import TauCeti.LinearAlgebra.Reflection
+import TauCeti.LinearAlgebra.Reflection
 import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 
 /-!

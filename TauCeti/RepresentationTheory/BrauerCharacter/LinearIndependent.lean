@@ -15,6 +15,8 @@ import TauCeti.LinearAlgebra.LinearIndependent.Evaluation
 import TauCeti.RepresentationTheory.Character.LinearIndependent
 import TauCeti.RepresentationTheory.CharacterTable.Values
 import TauCeti.RepresentationTheory.GroupAlgebra.Split.EnoughRootsOfUnity
+import TauCeti.LinearAlgebra.Eigenspace.Split
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Linear independence of the irreducible Brauer characters

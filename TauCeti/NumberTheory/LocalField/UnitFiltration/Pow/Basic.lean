@@ -10,6 +10,7 @@ public import TauCeti.NumberTheory.LocalField.UnitFiltration.Basic
 public import Mathlib.RingTheory.RootsOfUnity.Basic
 import Mathlib.Data.Nat.Choose.Dvd
 import Mathlib.Data.Nat.Factorization.Induction
+import TauCeti.RingTheory.Valuation.ValuativeRel.Basic
 
 /-!
 # Powers of deep units

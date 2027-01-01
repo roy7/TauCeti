@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Group.Conj
 public import TauCeti.MeasureTheory.Group.OrbitCutoff.OrbitalIntegral
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Charpoly
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound.Irreducible
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound.Irreducible
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PartialKernel
 import Mathlib.GroupTheory.GroupAction.ConjAct
 import TauCeti.Algebra.Group.Conj
@@ -25,6 +25,9 @@ import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.FiniteVolume
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Haar
 import TauCeti.NumberTheory.NumberField.Countable
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Topology.Algebra.Group.Basic
+import TauCeti.Algebra.Group.Subgroup.Ker
 
 /-!
 # Orbital integrals on adelic unitary groups

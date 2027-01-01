@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Stack.Immersion
-public import TauCeti.AlgebraicGeometry.Stack.Representable.Descent
+import TauCeti.AlgebraicGeometry.Stack.Representable.Descent
 import TauCeti.AlgebraicGeometry.Descent.Immersion
+import TauCeti.AlgebraicGeometry.Descent.MorphismProperty
 
 /-!
 # Fppf descent of immersions of stacks

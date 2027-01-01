@@ -6,8 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.CategoryTheory.Monoidal.Mon
-public import TauCeti.CategoryTheory.Monoidal.TensorPow.SplitMono
+import TauCeti.CategoryTheory.Monoidal.TensorPow.SplitMono
 import TauCeti.CategoryTheory.Monoidal.Mono
+import TauCeti.CategoryTheory.Monoidal.ZeroMorphisms
+public import TauCeti.CategoryTheory.Monoidal.TensorPow.Basic
+public import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Zero
 
 /-!
 # Weak rings in a monoidal category

@@ -6,6 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.GradedAlgebra.QuadraticPresentation.Components
+import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Square
+public import TauCeti.LinearAlgebra.TensorAlgebra.RelativeQuadratic.Relations
 
 /-!
 # The relation space and the degree-two quotient of a presentation

@@ -5,8 +5,14 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.DegreeThree
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.DegreeThree
 import TauCeti.NumberTheory.NumberField.InfinitePlace.Ramification
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.LocalDegrees
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.SIdeles
+import TauCeti.NumberTheory.NumberField.Frobenius.DecompositionGroup
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Cyclic decomposition groups and the third cohomology of the units

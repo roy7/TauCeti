@@ -7,6 +7,7 @@ module
 
 public import TauCeti.CategoryTheory.Triangulated.Slicing.Interval
 import TauCeti.CategoryTheory.Triangulated.HomExact
+import TauCeti.CategoryTheory.Triangulated.Slicing.Filtration
 
 /-!
 # The slices of a slicing have kernels

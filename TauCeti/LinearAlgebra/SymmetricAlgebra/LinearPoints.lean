@@ -6,7 +6,12 @@ Authors: Codex
 module
 
 public import Mathlib.Algebra.Category.CommAlgCat.Basic
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.Scalar
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Scalar
+import TauCeti.LinearAlgebra.SymmetricAlgebra.GradedMap
+import TauCeti.LinearAlgebra.SymmetricAlgebra.Basic
+public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
+public import Mathlib.GroupTheory.GroupAction.Ring
+public import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-!
 # Scalar-equivariant natural transformations of linear point functors

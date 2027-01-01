@@ -10,6 +10,7 @@ public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.BaseChange
 public import Mathlib.RingTheory.RingHomProperties
 import Mathlib.RingTheory.Flat.Equalizer
 import TauCeti.RingTheory.TensorProduct.Descent
+import TauCeti.Algebra.Coalgebra.BaseChange
 
 /-!
 # Flat base change of coinvariant algebras

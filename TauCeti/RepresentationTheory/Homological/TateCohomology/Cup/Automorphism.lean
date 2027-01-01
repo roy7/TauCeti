@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Data.ZMod.Units
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.Functoriality
 public import TauCeti.RepresentationTheory.Homological.TateCohomology.Cup.LaurentExterior
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Module.Torsion.Basic
@@ -15,6 +15,7 @@ import TauCeti.Algebra.Module.ZMod.Val
 import TauCeti.FieldTheory.Finite.PowNeOne
 import TauCeti.GroupTheory.SpecificGroups.Cyclic.MulAut
 import TauCeti.RepresentationTheory.Homological.TateCohomology.Restriction.AllDegrees
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.FiniteCyclic
 
 /-!
 # Automorphisms of a cyclic group acting on Tate cohomology with trivial coefficients

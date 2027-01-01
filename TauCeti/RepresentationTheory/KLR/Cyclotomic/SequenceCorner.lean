@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.BaseChange.Basic
-public import TauCeti.RingTheory.Idempotents.Corner.BaseChange
+import TauCeti.RingTheory.Idempotents.Corner.BaseChange
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import TauCeti.RingTheory.Idempotents.Corner.Basic
 
 /-!
 # Scalar extension of cyclotomic sequence corners

@@ -6,7 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.AlgebraicGeometry.Neron.MappingProperty
-public import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.BaseChange
+import TauCeti.AlgebraicGeometry.Morphisms.Smooth.Locus.BaseChange
 public import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 public import Mathlib.AlgebraicGeometry.Morphisms.Separated
 public import Mathlib.RingTheory.KrullDimension.LocalRing
@@ -19,6 +19,7 @@ import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import TauCeti.RingTheory.Localization.DimensionOne
 import TauCeti.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import TauCeti.AlgebraicGeometry.Descent.Extension
+import TauCeti.CategoryTheory.Comma.Over.Pullback
 
 /-!
 # Descent of the Néron mapping property

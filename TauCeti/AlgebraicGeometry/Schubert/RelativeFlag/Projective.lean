@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors, Richard Eager
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Projective
+import TauCeti.AlgebraicGeometry.Schubert.AffineFlag.Projective
 public import TauCeti.AlgebraicGeometry.Schubert.RelativeFlag.Basic
 import TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Basic
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveOver.Basic
+import Mathlib.LinearAlgebra.ExteriorPower.Basis
+public import Mathlib.LinearAlgebra.ExteriorAlgebra.Basic
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Projectivity of the flag bundle over every affine open

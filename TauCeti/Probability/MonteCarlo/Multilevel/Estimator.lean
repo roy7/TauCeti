@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Moments.Variance
-public import TauCeti.Probability.MonteCarlo.Multilevel.Budget
+import TauCeti.Probability.MonteCarlo.Multilevel.Budget
 import TauCeti.Probability.Moments.Variance
 
 /-!

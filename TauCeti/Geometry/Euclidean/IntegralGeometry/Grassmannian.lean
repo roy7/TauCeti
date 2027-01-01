@@ -9,6 +9,9 @@ public import TauCeti.Geometry.Euclidean.IntegralGeometry.Rotation
 import Mathlib.MeasureTheory.Function.Floor
 import TauCeti.Analysis.InnerProductSpace.Projection.Trace
 import TauCeti.Topology.Grassmannian.StarProjection.Action
+import TauCeti.Analysis.Matrix.MeasurableSpace
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The invariant probability on the Grassmannian

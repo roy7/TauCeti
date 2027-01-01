@@ -8,7 +8,10 @@ module
 public import Mathlib.Algebra.Order.Antidiag.Finsupp
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import TauCeti.RingTheory.MvPolynomial.Block.Subst
-public import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+import TauCeti.RingTheory.MvPolynomial.HasseDeriv.Taylor
+public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Hasse derivatives after a linear substitution

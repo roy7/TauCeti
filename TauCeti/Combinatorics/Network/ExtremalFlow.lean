@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.ShortestAugmentation
+import TauCeti.Combinatorics.Network.AugmentingPath
+public import TauCeti.Combinatorics.Network.Flow
 
 /-!
 # Extremal bounded flows as residual maximum flows

@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.AlgebraicTopology.SimplicialSet.Subdivision
-public import TauCeti.AlgebraicTopology.SimplicialSet.Colimits
-public import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Finite
+import TauCeti.AlgebraicTopology.SimplicialSet.Colimits
+import TauCeti.AlgebraicTopology.SimplicialSet.Nerve.Finite
 import Mathlib.Data.Finset.Preimage
+public import Mathlib.Algebra.Group.End
 
 /-!
 # The last-vertex map of a simplicial set

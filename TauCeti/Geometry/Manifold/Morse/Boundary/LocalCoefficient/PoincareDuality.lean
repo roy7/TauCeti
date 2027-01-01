@@ -8,6 +8,9 @@ module
 public import TauCeti.Algebra.Homology.LinearHomComplex.Bidual
 public import TauCeti.Geometry.Manifold.Morse.Boundary.LocalCoefficient.Cochain
 public import TauCeti.Geometry.Manifold.Morse.Boundary.TwistedDual
+import TauCeti.Algebra.Homology.CochainComplex.Offset
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Poincaré duality for Morse homology with local coefficients

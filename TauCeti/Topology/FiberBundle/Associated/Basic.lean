@@ -9,7 +9,7 @@ public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.Homeomorph.Quotient
 public import TauCeti.Topology.FiberBundle.GroupCocycle
 public import TauCeti.Topology.FiberBundle.Trivialization
-public import TauCeti.Topology.Maps.LocalSections
+import TauCeti.Topology.Maps.LocalSections
 
 /-!
 # Associated bundles

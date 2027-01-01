@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Ellipticity.InverseCoercive
-public import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Normalized
+import TauCeti.Analysis.PDE.Regularity.DivergenceFormSchauder.Normalized
 import TauCeti.Analysis.PDE.EnergyForm.LowerOrder
 import TauCeti.Analysis.PDE.EnergyForm.SmallDrift
 import TauCeti.Analysis.PDE.MaximumPrinciple.GlobalBoundedness.ZeroBoundary
@@ -20,6 +20,15 @@ import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
 import TauCeti.MeasureTheory.Function.LpSeminorm.HolderOnWith
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Topology.MetricSpace.Holder
+import TauCeti.Analysis.PDE.DirichletProblem.Poincare
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Basic
+import TauCeti.Analysis.Sobolev.FiniteMeasure
+import TauCeti.Analysis.InnerProductSpace.Dual
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import TauCeti.MeasureTheory.Measure.Restrict
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Normed.Operator.Basic
 
 /-!
 # Global `C^{1,β}` well-posedness for divergence-form equations, with bounds by the data

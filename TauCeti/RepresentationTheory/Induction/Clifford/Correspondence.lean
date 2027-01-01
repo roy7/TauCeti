@@ -5,12 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.Induction.Clifford.LiesOver
-public import TauCeti.RepresentationTheory.Induction.Mackey.Split
-public import TauCeti.RepresentationTheory.Maschke
+import TauCeti.RepresentationTheory.Induction.Clifford.LiesOver
+import TauCeti.RepresentationTheory.Induction.Mackey.Split
+import TauCeti.RepresentationTheory.Maschke
 import TauCeti.RepresentationTheory.AsModule
 import TauCeti.RepresentationTheory.Irreducible
 import TauCeti.RepresentationTheory.Simple.Basic
+public import TauCeti.RepresentationTheory.Induction.LiesOver
+public import TauCeti.RepresentationTheory.Induction.Inertia
+public import TauCeti.RepresentationTheory.Induction.Mackey.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Data.Rat.Floor
 
 /-!
 # Induction from the inertia group

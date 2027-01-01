@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Chart
+import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Chart
 
 import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FiniteType.Chart
 import TauCeti.RingTheory.Huber.NoetherianType.TopologicallyFiniteType
+public import TauCeti.AlgebraicGeometry.AdicSpace.Morphisms.FinitePresentation.Basic
+import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Comp
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Cancellation and open restriction for morphisms locally of finite presentation

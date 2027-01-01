@@ -5,9 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.AInfinity.Algebra.Map
-public import TauCeti.Algebra.Homology.SquareZero
-public import TauCeti.CategoryTheory.AInfinity.HomotopyCategory
+import TauCeti.Algebra.Homology.AInfinity.Algebra.Map
+import TauCeti.Algebra.Homology.SquareZero
+import TauCeti.CategoryTheory.AInfinity.HomotopyCategory
+public import TauCeti.CategoryTheory.AInfinity.Basic
+public import TauCeti.Algebra.Homology.AInfinity.Algebra.Cohomology
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The cohomology of the Hom complexes of an A-infinity category

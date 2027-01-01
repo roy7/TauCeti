@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Matrix.GeneralLinearGroup.SingularValueGap
-public import TauCeti.Geometry.Group.WordMetric.Basic
+import TauCeti.Geometry.Group.WordMetric.Basic
+public import Mathlib.Geometry.Group.WordMetric
 
 /-!
 # Anosov representations in singular-value-gap form

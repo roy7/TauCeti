@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.SimpleGraph.RootRepresentation
 public import TauCeti.LinearAlgebra.IntegralLattice.RootLattice.CoordinateRoots
 import TauCeti.LinearAlgebra.Matrix.Rank
 import TauCeti.LinearAlgebra.Matrix.Rank.Hadamard
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Graphs with a root representation are bounded

@@ -8,7 +8,7 @@ module
 public import Mathlib.Algebra.Module.Equiv.Opposite
 public import Mathlib.Algebra.Module.GradedModule
 public import Mathlib.RingTheory.GradedAlgebra.Basic
-public import TauCeti.Algebra.Module.GradedModule.Internal
+import TauCeti.Algebra.Module.GradedModule.Internal
 public import TauCeti.Algebra.Module.GradedModule.Trivial
 
 /-!

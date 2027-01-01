@@ -5,8 +5,12 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.Center.BaseChange
+import TauCeti.Algebra.AlgebraicGroup.Center.BaseChange
 import Mathlib.RingTheory.Finiteness.Descent
+public import TauCeti.Algebra.AlgebraicGroup.Center.Basic
+public import Mathlib.RingTheory.PicardGroup
+public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Descent of finiteness of the center

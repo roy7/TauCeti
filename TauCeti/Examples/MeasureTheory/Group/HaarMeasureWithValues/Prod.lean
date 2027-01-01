@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.MeasureTheory.Group.HaarMeasureWithValues.Prod
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Examples of products of Haar measures with values in a ring

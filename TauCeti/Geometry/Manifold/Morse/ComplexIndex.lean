@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Calculus.Morse.ComplexIndex
+import TauCeti.Analysis.Calculus.Morse.ComplexIndex
 public import TauCeti.Geometry.Manifold.Morse.Index
+public import TauCeti.Geometry.Symplectic.Finrank
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Complex bounds for the manifold Morse index

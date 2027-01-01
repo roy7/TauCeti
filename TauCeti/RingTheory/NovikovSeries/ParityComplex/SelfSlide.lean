@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovSeries.ParityComplex.BasisChange
-public import TauCeti.RingTheory.NovikovSeries.SelfSlide
+import TauCeti.RingTheory.NovikovSeries.ParityComplex.BasisChange
+import TauCeti.RingTheory.NovikovSeries.SelfSlide
+public import TauCeti.RingTheory.NovikovSeries.ParityComplex.SignRefined
+public import TauCeti.GroupTheory.SelfSlide.CyclicQuotient
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The parity torsion and the zeta factor of a self-slide

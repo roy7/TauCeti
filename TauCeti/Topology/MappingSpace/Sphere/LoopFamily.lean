@@ -8,6 +8,8 @@ module
 public import TauCeti.Topology.Sphere.StandardCircle
 import Mathlib.Topology.Maps.Proper.Basic
 import TauCeti.Topology.Homotopy.Path
+import TauCeti.Topology.Homotopy.Cube.Basic
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # Families of loops as maps from the circle, and conjugate loops

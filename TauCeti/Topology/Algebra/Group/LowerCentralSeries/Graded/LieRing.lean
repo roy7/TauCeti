@@ -7,6 +7,10 @@ module
 
 public import TauCeti.Algebra.Lie.Graded.DirectSum
 public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.PadicModule
+public import TauCeti.Topology.Algebra.Group.LowerCentralSeries.Graded.Basic
+public import Mathlib.NumberTheory.Padics.PadicIntegers
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # The graded Lie ring of the lower `p`-series

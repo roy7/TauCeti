@@ -14,6 +14,8 @@ import TauCeti.Analysis.MellinTransform.Sawtooth
 import TauCeti.Analysis.SpecialFunctions.Integrals.ComplexPower
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import Mathlib.Analysis.Analytic.IsolatedZeros
+import TauCeti.Analysis.Asymptotics.Sum.EulerMaclaurin
+import TauCeti.Analysis.MellinTransform.UpperTail
 
 /-!
 # The continuation of `ζ` by the first-order Euler–Maclaurin formula

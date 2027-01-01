@@ -15,6 +15,8 @@ import TauCeti.Analysis.Matrix.Realify
 import TauCeti.Topology.Algebra.Matrix.Realify
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Real principal coefficients of the Levi form

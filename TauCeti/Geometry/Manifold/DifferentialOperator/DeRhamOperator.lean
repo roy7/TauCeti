@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.DifferentialOperator.Codifferential
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.Prod
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Extension
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # The de Rham operator `d + d*` as a differential operator between form bundles

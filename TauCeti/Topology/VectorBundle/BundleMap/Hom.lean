@@ -8,6 +8,7 @@ module
 public import Mathlib.Topology.VectorBundle.Hom
 public import TauCeti.Topology.VectorBundle.BundleMap
 import TauCeti.Topology.VectorBundle.Hom
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # Continuous sections of `Hom(E, E')` as bundle maps

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Current.ExtendedAffine.Basic
-public import TauCeti.Algebra.Lie.Current.LeftIdeal
-public import TauCeti.Algebra.OreExtension.LeftIdeal
+import TauCeti.Algebra.Lie.Current.LeftIdeal
+import TauCeti.Algebra.OreExtension.LeftIdeal
 
 /-!
 # Left ideals of high-order currents in the extended affine enveloping algebra

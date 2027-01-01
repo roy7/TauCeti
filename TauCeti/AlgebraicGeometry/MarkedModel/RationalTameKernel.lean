@@ -6,9 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.MarkedModel.TameKernel
-public import TauCeti.GroupTheory.Torsion.DivisionHull
+import TauCeti.GroupTheory.Torsion.DivisionHull
 import TauCeti.AlgebraicGeometry.Blowup.Tower.TameSymbol
 import TauCeti.AlgebraicGeometry.ValuativeCriterion
+import Mathlib.AlgebraicGeometry.OrderOfVanishing.DVR
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The rational tame kernel of a regular proper model of a curve

@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
+import TauCeti.NumberTheory.DirichletCharacter.LFunction.Basic
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import TauCeti.NumberTheory.DirichletCharacter.Basic
 import TauCeti.NumberTheory.LFunctions.Zeros.ZeroFreeRegion.Dirichlet
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import Mathlib.Analysis.Analytic.Order
 
 /-!
 # Separating an exceptional Dirichlet zero at every height

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 public import TauCeti.Geometry.Symplectic.AlmostComplex
-public import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Ball
+import TauCeti.MeasureTheory.Integral.DivergenceTheorem.Ball
 import TauCeti.Analysis.Calculus.DifferentialForm.Basic
 import TauCeti.Analysis.InnerProductSpace.HodgeStar.Kahler.Basic
 import TauCeti.Analysis.Normed.Module.Alternating.Bilinear
@@ -16,6 +16,9 @@ import TauCeti.Geometry.Symplectic.Complex.InnerProductSpace
 import TauCeti.MeasureTheory.Measure.Haar.NormedSpace
 import TauCeti.Topology.Algebra.Module.Alternating.Basic
 import TauCeti.Analysis.Normed.MulAction
+import TauCeti.MeasureTheory.Constructions.HaarToSphere
+public import Mathlib.MeasureTheory.Constructions.HaarToSphere
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Taubes's monotonicity inequality for the defect energy

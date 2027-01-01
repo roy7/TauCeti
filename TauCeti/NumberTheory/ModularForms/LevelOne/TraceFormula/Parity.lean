@@ -5,7 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.HeckeSymbol
+import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.HeckeSymbol
+public import TauCeti.NumberTheory.ModularForms.LevelOne.PeriodPolynomial.CuspForm
+public import TauCeti.NumberTheory.ModularForms.LevelOne.TraceFormula.PeriodAction
+public import TauCeti.NumberTheory.ModularForms.LevelOne.Hecke
+import Mathlib.RingTheory.Radical.NatInt
+import TauCeti.RepresentationTheory.OfMulAction
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # The parity symmetry of the period relation and Hecke equivariance of `r_f^±`

@@ -8,14 +8,21 @@ module
 public import Mathlib.Analysis.Complex.Polynomial.Basic
 public import TauCeti.Algebra.GroupWithZero.Divisibility
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Basic
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Translation
+import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Translation
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Theta
-public import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.WeilPairingFunction
+import TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.WeilPairingFunction
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.WeilPairing
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.WeilPairing.Compatibility
 import TauCeti.Analysis.SpecialFunctions.Elliptic.Isogeny
 import TauCeti.RingTheory.RootsOfUnity.ZMod
+import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Place
+public import TauCeti.Analysis.SpecialFunctions.Elliptic.FunctionField.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Dual.Basic
+import TauCeti.FieldTheory.FunctionField.Place.Degree
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.Topology.Sheaves.Init
+import Mathlib.RingTheory.RootsOfUnity.Complex
 
 /-!
 # The Weil pairing under complex uniformization

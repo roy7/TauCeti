@@ -5,13 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LowDimTopology.Heegaard.CoherentSigns.Multipointed
+import TauCeti.LowDimTopology.Heegaard.CoherentSigns.Multipointed
 public import TauCeti.LowDimTopology.Heegaard.Flavor.Signed.Basic
 public import TauCeti.LowDimTopology.Heegaard.Knot.Full.Basic
-public import TauCeti.LinearAlgebra.Finsupp.BaseChange
+import TauCeti.LinearAlgebra.Finsupp.BaseChange
 public import TauCeti.RingTheory.MvPolynomial.Rescale
 import TauCeti.Algebra.BigOperators.Ring.Int
 import TauCeti.Algebra.Module.Equiv.Basic
+public import TauCeti.LowDimTopology.Heegaard.CoherentSigns.Unpointed
+import TauCeti.LinearAlgebra.Finsupp.LinearCombination
+import Mathlib.Data.Nat.Totient
 
 /-!
 # The signed full multi-pointed differential of a Heegaard diagram

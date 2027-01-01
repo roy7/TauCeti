@@ -7,7 +7,7 @@ module
 
 public import TauCeti.Geometry.Manifold.SmoothTriangulation.Basic
 public import TauCeti.Geometry.Manifold.Measure
-public import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
+import TauCeti.AlgebraicTopology.SimplicialComplex.Simplex.Realization
 import TauCeti.Analysis.Convex.StdSimplex.HausdorffDimension
 import TauCeti.Geometry.Manifold.Sard.Basic
 import TauCeti.Geometry.Manifold.SmoothTriangulation.LocallyFinite

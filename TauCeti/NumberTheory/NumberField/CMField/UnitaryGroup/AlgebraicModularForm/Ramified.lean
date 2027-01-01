@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Module.ShortGenerators
+import TauCeti.Analysis.Normed.Module.ShortGenerators
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AlgebraicModularForm.Centralizer
 import TauCeti.LinearAlgebra.End.CyclicNorm
 

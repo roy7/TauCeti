@@ -5,11 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.EquivariantIndex
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Normalization
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.EquivariantIndex
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power.Normalization
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Adjoint
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Positivity
 import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.ResolventParametrix.WeakParameter.ClassicalOperator
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.IdAddComp
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Power
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.PolarDecomposition
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Power
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.SelfAdjoint
 
 /-!
 # Normalizing an equivariant elliptic operator within the classical calculus

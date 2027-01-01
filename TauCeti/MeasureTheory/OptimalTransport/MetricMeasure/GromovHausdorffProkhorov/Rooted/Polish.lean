@@ -10,6 +10,7 @@ import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkh
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Rooted.Continuity
 import TauCeti.MeasureTheory.OptimalTransport.MetricMeasure.GromovHausdorffProkhorov.Space.Polish
 import TauCeti.Topology.Compactness.Lindelof
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # The rooted Gromov–Hausdorff–Prokhorov space is Polish

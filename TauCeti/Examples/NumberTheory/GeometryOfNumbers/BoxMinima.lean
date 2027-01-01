@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.GeometryOfNumbers.BoxMinima
+import TauCeti.NumberTheory.GeometryOfNumbers.BoxMinima
+public import TauCeti.Algebra.Module.ZLattice.SuccessiveMinima
 
 /-!
 # Successive minima of the standard lattice for explicit boxes

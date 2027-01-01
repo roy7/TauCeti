@@ -6,9 +6,12 @@ Authors: Axel Delaval, Zhiyuan Zhang, Leheng Chen
 module
 
 public import TauCeti.Geometry.RicciFlow.Equation
-public import TauCeti.Geometry.RicciFlow.Width.Filling.MetricComparison
+import TauCeti.Geometry.RicciFlow.Width.Filling.MetricComparison
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
 import TauCeti.Geometry.Manifold.Riemannian.RicciFlow.MetricComparison
+public import TauCeti.Geometry.RicciFlow.Width.Filling.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Filling widths along Ricci flow

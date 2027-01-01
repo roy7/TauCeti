@@ -8,6 +8,8 @@ module
 public import TauCeti.CategoryTheory.Exact.ExtOrthogonal
 public import TauCeti.CategoryTheory.ObjectProperty.Approximation
 import TauCeti.Algebra.Homology.Ext.Realization
+import TauCeti.Algebra.Homology.Ext.Basic
+import TauCeti.Algebra.Homology.ShortComplex.ShortExact
 
 /-!
 # Special approximations and double Ext orthogonals

@@ -6,7 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.PoleRelation
-public import TauCeti.AlgebraicGeometry.Curves.Genus.One.SectionPowers
+import TauCeti.AlgebraicGeometry.Curves.Genus.One.SectionPowers
+import TauCeti.AlgebraicGeometry.Cohomology.CohomologyAndBaseChange
+public import TauCeti.AlgebraicGeometry.EffectiveCartierDivisor.Section.LineBundle
+public import TauCeti.AlgebraicGeometry.Cohomology.Fiber.BaseChange
+public import Mathlib.AlgebraicGeometry.Geometrically.Connected
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Lifting weighted equations from the closed fibre of a genus-one family

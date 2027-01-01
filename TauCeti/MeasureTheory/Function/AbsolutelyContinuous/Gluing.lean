@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
+import TauCeti.MeasureTheory.Function.MetricDerivative.Basic
 import Mathlib.Analysis.Normed.Affine.AddTorsor
+public import Mathlib.MeasureTheory.Function.AbsolutelyContinuous
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Gluing absolutely continuous curves

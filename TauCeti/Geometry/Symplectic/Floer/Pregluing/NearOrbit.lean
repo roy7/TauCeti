@@ -5,9 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Floer.Pregluing
+import TauCeti.Geometry.Symplectic.Floer.Pregluing
 import TauCeti.Analysis.Calculus.FDeriv.Prod
 import TauCeti.Topology.UniformSpace.HeineCantor
+public import TauCeti.Geometry.Symplectic.Floer.Linearization.Basic
+import TauCeti.Geometry.Symplectic.Hamiltonian.Variation
 
 /-!
 # The Floer operator on the cylinder along maps close to an orbit

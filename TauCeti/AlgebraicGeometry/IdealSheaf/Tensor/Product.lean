@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.IdealSheaf.Module
-public import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
+import TauCeti.AlgebraicGeometry.IdealSheaf.Module
+import TauCeti.AlgebraicGeometry.Modules.Tensor.Product
 public import TauCeti.AlgebraicGeometry.IdealSheaf.Image.Basic
 public import TauCeti.AlgebraicGeometry.Modules.Dual
 public import TauCeti.AlgebraicGeometry.Modules.InternalHom.Quasicoherent
@@ -14,6 +14,7 @@ import Mathlib.LinearAlgebra.TensorProduct.Submodule
 import TauCeti.Algebra.Category.ModuleCat.Sheaf.TensorProduct.Desc
 import TauCeti.AlgebraicGeometry.Modules.Sections
 import TauCeti.AlgebraicGeometry.Modules.Sheaf
+import Mathlib.CategoryTheory.ExtremalEpi
 
 /-!
 # Tensor products and multiplication of ideal sheaves

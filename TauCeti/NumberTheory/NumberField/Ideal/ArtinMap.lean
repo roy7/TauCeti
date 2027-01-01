@@ -12,6 +12,9 @@ import Mathlib.Algebra.Group.IsCommutative
 import TauCeti.Algebra.Group.Conj
 import TauCeti.NumberTheory.NumberField.Cyclotomic.Frobenius.Basic
 import TauCeti.NumberTheory.Padics.HeightOneSpectrum.Norm
+public import TauCeti.NumberTheory.NumberField.Unramified.Tower
+import TauCeti.NumberTheory.NumberField.Frobenius
+import TauCeti.RingTheory.Frobenius
 
 /-!
 # The ideal-theoretic Artin map away from a finite set of primes

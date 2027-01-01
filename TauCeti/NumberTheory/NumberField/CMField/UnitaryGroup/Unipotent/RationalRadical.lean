@@ -5,11 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical
+import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.CentralPhase
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Charpoly
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Radical
 import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.UnipotentRadical.Charpoly
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Rational points of the unipotent radical of a cusp

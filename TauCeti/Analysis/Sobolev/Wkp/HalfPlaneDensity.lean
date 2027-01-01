@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.ReImTopology
-public import TauCeti.Analysis.Sobolev.Wkp.ShiftedMollification
+import TauCeti.Analysis.Sobolev.Wkp.ShiftedMollification
+public import TauCeti.Analysis.Sobolev.Wkp.Zero
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Approximation up to the real axis in `W^{k,p}` of an upper half, for compact support in `Ω`

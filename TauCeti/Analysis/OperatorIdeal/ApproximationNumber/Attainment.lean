@@ -6,11 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Operator.Compact.Basic
-public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.EckartYoung
 import Mathlib.Analysis.Normed.Operator.Completeness
 import Mathlib.Topology.Algebra.SeparationQuotient.Section
 import TauCeti.Analysis.InnerProductSpace.Projection.Basic
 import TauCeti.Analysis.Normed.Operator.FiniteDimensional
+import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.MinMax
+public import TauCeti.Analysis.OperatorIdeal.ApproximationNumber.Basic
+public import TauCeti.Analysis.InnerProductSpace.SingularValues
+import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Rank
 
 /-!
 # Attainment of approximation numbers

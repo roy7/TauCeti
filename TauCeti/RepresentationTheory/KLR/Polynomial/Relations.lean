@@ -7,6 +7,10 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Polynomial.Braid
 import TauCeti.Data.Fin.VecNotation
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Local relations for polynomial crossings

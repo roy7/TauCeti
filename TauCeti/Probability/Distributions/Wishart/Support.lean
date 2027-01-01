@@ -6,6 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.Wishart.Inverse.Basic
+import TauCeti.MeasureTheory.Measure.WithDensity
+import TauCeti.Analysis.Matrix.PosDef
+public import Mathlib.MeasureTheory.Measure.Support
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Topological support of the Wishart density families

@@ -8,6 +8,7 @@ module
 public import TauCeti.MeasureTheory.Measure.ProbabilityMeasure.LocalConvergence.Basic
 public import TauCeti.Probability.Gibbs.Closed
 import TauCeti.MeasureTheory.Integral.Bochner.SetwiseConvergence
+import Mathlib.Probability.Moments.Variance
 
 /-!
 # Local limits of resampled measures are Gibbs

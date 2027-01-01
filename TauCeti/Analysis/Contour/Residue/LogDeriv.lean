@@ -5,9 +5,11 @@ Authors: Chris Birkbeck
 -/
 module
 
-public import TauCeti.Analysis.Contour.Argument.Principle
-public import TauCeti.Analysis.Contour.Residue.SimplePole
+import TauCeti.Analysis.Contour.Argument.Principle
+import TauCeti.Analysis.Contour.Residue.SimplePole
 import TauCeti.Analysis.Meromorphic.Basic
+public import TauCeti.Analysis.Contour.Residue.Basic
+import TauCeti.Analysis.Calculus.LogDeriv
 
 /-!
 # The residue of the logarithmic derivative is the meromorphic order

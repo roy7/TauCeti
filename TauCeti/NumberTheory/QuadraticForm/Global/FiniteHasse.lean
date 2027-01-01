@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.NumberTheory.LocalField.QuadraticForm.Hasse
-public import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
-public import TauCeti.NumberTheory.QuadraticForm.Global.Operations
+import TauCeti.NumberTheory.QuadraticForm.Global.Discriminant
+import TauCeti.NumberTheory.QuadraticForm.Global.Operations
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
+public import TauCeti.NumberTheory.QuadraticForm.Global.Localization
+public import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # The Hasse sign of a quadratic form at a finite place

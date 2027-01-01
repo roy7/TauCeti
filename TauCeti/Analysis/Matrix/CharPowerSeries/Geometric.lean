@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.CharPowerSeries.Diagonal
+import TauCeti.Analysis.Matrix.CharPowerSeries.Diagonal
 public import TauCeti.Algebra.Ring.QPochhammer.Basic
 import TauCeti.Analysis.Matrix.Normed
 import TauCeti.Analysis.SpecialFunctions.QPochhammer
 import TauCeti.RingTheory.QCalculus.Series
 import TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+public import TauCeti.Analysis.Matrix.CharPowerSeries.Basic
+import TauCeti.Analysis.Normed.Ring.Ultra
+import TauCeti.Analysis.Normed.Ring.Basic
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
 
 /-!
 # Fredholm coefficients of a geometric diagonal

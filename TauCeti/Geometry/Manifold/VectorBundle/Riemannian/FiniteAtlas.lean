@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartSectionTopology
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartSectionTopology
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteAtlas
 import TauCeti.Geometry.Manifold.ExtChartAt
 import TauCeti.Geometry.Manifold.ExtChartAt.LocallyCompact
 import TauCeti.Topology.VectorBundle.Bilinear
+public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.FiniteOrderTopology
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Finite-atlas `C^k` topologies and distances on Riemannian metrics

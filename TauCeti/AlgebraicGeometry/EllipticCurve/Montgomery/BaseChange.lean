@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Montgomery.Coordinates
 -- Proof-only: transport of points along an equality of curves keeps their coordinates.
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Basic

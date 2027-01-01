@@ -10,6 +10,7 @@ import Mathlib.Data.FunLike.Fintype
 import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.LinearAlgebra.End.OrbitType.Charpoly
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Card
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cycle indices of matrix algebras in small cases

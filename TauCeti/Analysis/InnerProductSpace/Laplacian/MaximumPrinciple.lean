@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.Laplacian.LocalExtr
-public import TauCeti.Topology.Order.Compact
+import TauCeti.Analysis.InnerProductSpace.Laplacian.LocalExtr
+import TauCeti.Topology.Order.Compact
+public import Mathlib.Analysis.InnerProductSpace.Laplacian
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Boundary maximum principles for strictly subharmonic functions

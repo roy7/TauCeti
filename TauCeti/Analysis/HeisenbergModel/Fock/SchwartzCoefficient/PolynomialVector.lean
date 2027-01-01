@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
+import TauCeti.Analysis.HeisenbergModel.Fock.PolynomialVector
 public import TauCeti.Analysis.HeisenbergModel.Fock.SchwartzCoefficient
 import TauCeti.Analysis.Distribution.TemperateGrowth
 import TauCeti.Analysis.Fourier.STFT.SchroedingerSchwartz
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Polynomial vectors from Schwartz coefficients

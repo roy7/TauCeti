@@ -7,7 +7,8 @@ module
 
 public import TauCeti.AlgebraicTopology.Cellular.FreeAction
 public import TauCeti.AlgebraicTopology.Cellular.Resolution
-public import TauCeti.AlgebraicTopology.EilenbergMacLane.Contractible
+import TauCeti.AlgebraicTopology.EilenbergMacLane.Contractible
+public import TauCeti.AlgebraicTopology.EilenbergMacLane.Basic
 
 /-!
 # The cellular resolution of an aspherical space

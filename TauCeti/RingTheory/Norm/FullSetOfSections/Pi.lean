@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Norm.FullSetOfSections.Basic
-public import TauCeti.RingTheory.TensorProduct.Pi
+import TauCeti.RingTheory.TensorProduct.Pi
+import TauCeti.RingTheory.NormTrace.Pi
 
 /-!
 # Full sets of sections of disjoint unions

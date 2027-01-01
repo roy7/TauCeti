@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZMod.Injective
+import TauCeti.Algebra.Module.ZMod.Injective
 public import TauCeti.FieldTheory.GaloisCohomology.DiscreteGalRep
 public import TauCeti.FieldTheory.GaloisCohomology.Kummer.Basic
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.TrivialFp
+public import TauCeti.Algebra.Module.ZMod.SMulCommClass
+public import TauCeti.Topology.Algebra.MulAction.Discrete
 
 /-!
 # The roots of unity as a coefficient object, and the transported Kummer isomorphism

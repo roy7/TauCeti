@@ -7,6 +7,8 @@ module
 
 public import Mathlib.Algebra.Star.Orthogonal
 public import TauCeti.LinearAlgebra.Matrix.MurrayVonNeumann
+public import TauCeti.LinearAlgebra.Matrix.StarProjection.Basic
+public import TauCeti.Data.Matrix.Block
 
 /-!
 # The projection monoid `V(R)`

@@ -5,8 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
-public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Infinite
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Ring
+import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Infinite
+public import TauCeti.AlgebraicTopology.Cohomology.Cup.Ring
+public import TauCeti.AlgebraicTopology.Cellular.ComplexProjective.Cohomology.Basic
+public import TauCeti.Topology.ComplexProjectiveSpace.Grassmannian
+import TauCeti.AlgebraicTopology.Cohomology.ConnectedMap
+import TauCeti.Algebra.DirectSum.Pow
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Algebra.Module.Equiv.SpanSingleton
+import Mathlib.Tactic.Measurability.Init
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # The cohomology ring of infinite complex projective space

@@ -6,15 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Complex.Family.Block
-public import TauCeti.Geometry.Manifold.DeRham.Basic
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
-public import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
-public import TauCeti.Geometry.Manifold.Orientation.Basic
+import TauCeti.Geometry.Manifold.DeRham.Basic
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Positivity
+import TauCeti.Geometry.Manifold.DifferentialForm.Integration.Regularity
+import TauCeti.Geometry.Manifold.DifferentialForm.Pullback.Smooth
+import TauCeti.Geometry.Manifold.Orientation.Basic
 public import TauCeti.Geometry.Manifold.TwoForm.Basic
-public import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
+import TauCeti.Geometry.Symplectic.Manifold.JHolomorphic
 
-import TauCeti.Geometry.Manifold.DeRham.Map
+public import TauCeti.Geometry.Manifold.DeRham.Map
 import TauCeti.Geometry.Manifold.DeRham.NormedSpace
 import TauCeti.Geometry.Manifold.DeRham.PoincarePairing.Basic
 import TauCeti.Geometry.Manifold.DifferentialForm.Integration.BoundarylessStokes
@@ -22,6 +22,7 @@ import TauCeti.Geometry.Manifold.DifferentialForm.MapCoeff
 import TauCeti.Geometry.Manifold.MFDeriv.Constancy
 import TauCeti.Geometry.Manifold.TwoForm.Closed
 import TauCeti.Geometry.Symplectic.Manifold.AlmostComplex.Orientation
+public import TauCeti.Geometry.Manifold.DifferentialForm.Integration.TopForm
 
 /-!
 # Pairings of two-forms with pseudoholomorphic curves

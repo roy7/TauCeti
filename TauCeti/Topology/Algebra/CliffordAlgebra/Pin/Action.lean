@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Pin.Action
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Pin.Basic
-public import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Action
+import TauCeti.Topology.Algebra.CliffordAlgebra.Pin.Basic
+import TauCeti.Topology.Algebra.CliffordAlgebra.Lipschitz.Action
+public import TauCeti.Topology.Algebra.CliffordAlgebra.Basic
+public import TauCeti.Topology.Algebra.Module.GeneralLinearGroup
 
 /-!
 # Continuity of the Pin representation

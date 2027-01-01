@@ -6,12 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Geometry.Manifold.VectorBundle.ContMDiffSection
-public import TauCeti.Analysis.Sobolev.Local.Coordinates
+import TauCeti.Analysis.Sobolev.Local.Coordinates
 public import TauCeti.Geometry.Manifold.VectorBundle.FiniteBundleAtlas.HalfPlane
 public import TauCeti.Geometry.Manifold.VectorBundle.Sobolev.SectionChartData.Basic
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 import TauCeti.Analysis.Sobolev.Local.Wkp
 import TauCeti.Analysis.Sobolev.Wkp.Classical
+public import TauCeti.Analysis.Sobolev.Local.Iterated
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev spaces of sections over surfaces with boundary

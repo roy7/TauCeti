@@ -12,6 +12,8 @@ import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import TauCeti.Analysis.Complex.UpperHalfPlane.Cayley
 import TauCeti.Analysis.Complex.UpperHalfPlane.Hardy.Cauchy
 import TauCeti.Analysis.Complex.UpperHalfPlane.Poisson.Basic
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Checks for Hardy spaces of the upper half-plane

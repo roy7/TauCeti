@@ -10,6 +10,9 @@ import TauCeti.Probability.Distributions.Affine
 import TauCeti.Probability.Distributions.GeneralizedPareto.Relations
 import TauCeti.Probability.HasLaw
 import TauCeti.Probability.Moments.IntegrableExpMul
+import TauCeti.Probability.Distributions.Pareto.Basic
+import TauCeti.Probability.Distributions.Exponential.Basic
+public import Mathlib.Probability.Moments.IntegrableExpMul
 
 /-!
 # Exponential integrability of generalized Pareto laws

@@ -10,6 +10,7 @@ import TauCeti.Analysis.BoundedVariation.EssentialBoundary
 import TauCeti.Analysis.BoundedVariation.Weighted.Cluster.Gaussian.Model.FaceMeasure
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.MeasureTheory.Measure.Haar.HalfSpace
+public import TauCeti.MeasureTheory.Covering.EssentialBoundary.Basic
 
 /-!
 # Interface areas of canonical Gaussian model clusters

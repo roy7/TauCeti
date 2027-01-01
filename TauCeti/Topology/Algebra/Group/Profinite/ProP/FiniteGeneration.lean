@@ -5,9 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.Algebra.Group.Generation.Basic
-public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
+import TauCeti.Topology.Algebra.Group.Generation.Basic
+import TauCeti.Topology.Algebra.Group.Profinite.ProP.Burnside
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.TopologicallyFinitelyGenerated
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Frattini.Basic
+public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+import Mathlib.Tactic.Bound
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Finite generation and the Frattini quotient

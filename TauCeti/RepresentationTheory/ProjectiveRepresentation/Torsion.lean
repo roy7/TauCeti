@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.Finite
-public import TauCeti.RepresentationTheory.ProjectiveRepresentation.RootsOfUnity
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.Finite
+import TauCeti.RepresentationTheory.ProjectiveRepresentation.RootsOfUnity
 import Mathlib.Algebra.CharP.Reduced
 import Mathlib.GroupTheory.FiniteAbelian.Basic
+public import TauCeti.RepresentationTheory.ProjectiveRepresentation.SchurMultiplier
 
 /-!
 # The characteristic does not divide the order of a factor-set class

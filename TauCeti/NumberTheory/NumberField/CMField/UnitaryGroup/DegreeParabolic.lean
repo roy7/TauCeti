@@ -5,9 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
-public import TauCeti.LinearAlgebra.Matrix.RaisesDegree
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Basic
+import TauCeti.LinearAlgebra.Matrix.RaisesDegree
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Discrete
 public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.GradedBessel
 
 /-!

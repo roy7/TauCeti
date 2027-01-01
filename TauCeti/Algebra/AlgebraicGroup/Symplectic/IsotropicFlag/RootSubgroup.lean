@@ -7,8 +7,9 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.IsotropicFlag.Scheme
 public import TauCeti.Algebra.AlgebraicGroup.Symplectic.DiagonalTorus.Base
-public import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
+import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Basic
 import TauCeti.Algebra.AlgebraicGroup.Symplectic.RootSubgroup.Surjective
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.ClosedImmersion
 
 /-!
 # Positive root subgroups of the symplectic isotropic flag subgroup

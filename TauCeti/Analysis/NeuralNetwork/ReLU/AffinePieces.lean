@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.NeuralNetwork.ReLU.Basic
-public import TauCeti.Analysis.Real.AffineOffFinset
+import TauCeti.Analysis.Real.AffineOffFinset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith
+public import TauCeti.Analysis.NeuralNetwork.ReLU.Breakpoints
 
 /-!
 # Counting the affine pieces of univariate ReLU networks

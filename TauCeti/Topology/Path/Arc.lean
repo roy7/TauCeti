@@ -6,9 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Path
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
 import TauCeti.Topology.Path.Basic
 import TauCeti.Topology.UnitInterval.Basic
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-!
 # Arcs: ranges of injective paths in Hausdorff spaces

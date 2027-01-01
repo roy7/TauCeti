@@ -5,10 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.SpecialOrthogonal
+import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Cotangent.SpecialOrthogonal
 public import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.OrbitFiberProduct.Shifting
 
 import TauCeti.Geometry.Symplectic.Manifold.Prod
+public import TauCeti.Geometry.Manifold.Instances.Unitary.Special
+import TauCeti.Topology.FiberBundle.Separation
+import TauCeti.Topology.Algebra.UnitaryGroup
+import Mathlib.RingTheory.PicardGroup
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-!
 # The shifting construction for the rotations of `T*ℝ³`

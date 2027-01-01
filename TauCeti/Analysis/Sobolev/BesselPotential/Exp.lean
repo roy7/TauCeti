@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Sobolev.BesselPotential.PowerSeries
+import TauCeti.Analysis.Sobolev.BesselPotential.PowerSeries
 public import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import TauCeti.Analysis.SpecialFunctions.Complex.Exp.Series
+public import TauCeti.Analysis.Sobolev.BesselPotential.Algebra
 
 /-!
 # The exponential on `H^s`, `s > n / 2`, as a smooth map

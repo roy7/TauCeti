@@ -5,7 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Matrix.Polar.FinTwo
+import TauCeti.Analysis.Matrix.Polar.FinTwo
+public import TauCeti.Analysis.Matrix.Polar.SpecialLinear
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Examples of the closed-form polar decomposition of `SL(2, 𝕜)`

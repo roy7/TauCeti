@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.Minpoly
-public import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import TauCeti.NumberTheory.NumberField.Minpoly
+import TauCeti.NumberTheory.NumberField.Units.Regulator.Basic
+import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.NumberTheory.NumberField.Units.DirichletTheorem
 
 /-!
 # Conjugates of a unit in unit rank one

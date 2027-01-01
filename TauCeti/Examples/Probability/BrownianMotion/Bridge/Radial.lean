@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.BrownianMotion.Bridge.Radial
+import TauCeti.Probability.BrownianMotion.Bridge.Radial
 
 /-!
 # Examples: the transition kernels of the Bessel bridge

@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.BCHGroup
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # BCH products modulo brackets

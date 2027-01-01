@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
+import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart
 public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Block.Triangular
 import TauCeti.LinearAlgebra.Matrix.Block.DiagonalPart.Triangular
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The projection of a standard parabolic subgroup of `GL m R` onto its Levi subgroup

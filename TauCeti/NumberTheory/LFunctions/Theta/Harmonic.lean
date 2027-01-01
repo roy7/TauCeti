@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 public import TauCeti.Analysis.SpecialFunctions.Gaussian.Harmonic
-public import TauCeti.NumberTheory.LFunctions.Theta.Inversion
+import TauCeti.NumberTheory.LFunctions.Theta.Inversion
 public import TauCeti.NumberTheory.LFunctions.Theta.Surface.Haar
 public import TauCeti.NumberTheory.NumberField.Global.InfinityType.IdentityComponent
 import Mathlib.MeasureTheory.Integral.Pi
@@ -17,6 +17,9 @@ import TauCeti.Analysis.MellinTransform
 import TauCeti.Analysis.SpecialFunctions.Pow.Complex
 import TauCeti.Analysis.SpecialFunctions.Pow.Real
 import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.Basic
+public import TauCeti.NumberTheory.LFunctions.Theta.Gaussian
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.MulVolume
+import TauCeti.Analysis.Distribution.SchwartzSpace.ZLattice
 
 /-!
 # Harmonic polynomials, Hecke's Fourier lemma, and weighted gamma integrals

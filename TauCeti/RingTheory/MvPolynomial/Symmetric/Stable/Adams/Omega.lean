@@ -8,6 +8,10 @@ module
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Adams.Basic
 public import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.Omega
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Stable.MultiplicativeBasis
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
+import Mathlib.Tactic.Positivity.Finset
 
 /-!
 # The involution `ω` and the Adams operations

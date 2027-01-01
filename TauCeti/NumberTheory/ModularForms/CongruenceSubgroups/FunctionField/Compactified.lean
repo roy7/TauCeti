@@ -5,17 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
+import TauCeti.Analysis.Complex.Fuchsian.LevelOne.Sphere
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField
 public import TauCeti.NumberTheory.ModularForms.LevelOne.FunctionField.UpperHalfPlane
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.Comap
-public import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
-public import TauCeti.Analysis.Complex.Fuchsian.Compactification.FiniteHolomorphicMap
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.Comap
+import TauCeti.Analysis.Complex.Fuchsian.Arithmetic.Basic
+import TauCeti.Analysis.Complex.Fuchsian.Compactification.FiniteHolomorphicMap
 import TauCeti.Analysis.Complex.ModularForms.CongruenceSubgroups.Degree
 import TauCeti.Analysis.Complex.RiemannSurface.FunctionField.PointSeparation
 import TauCeti.Analysis.Complex.RiemannSurface.RationalFunction
 import Mathlib.FieldTheory.RatFunc.IntermediateField
 import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.Topology.Sheaves.Init
+import TauCeti.Data.Setoid.Basic
 
 /-!
 # The meromorphic function field of a compactified modular curve on the upper half-plane

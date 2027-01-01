@@ -8,10 +8,11 @@ module
 public import Mathlib.CategoryTheory.Subobject.ArtinianObject
 public import Mathlib.CategoryTheory.Subobject.NoetherianObject
 public import Mathlib.RingTheory.Artinian.Module
-public import TauCeti.Algebra.Category.GradedModuleCat.Abelian
+import TauCeti.Algebra.Category.GradedModuleCat.Abelian
 import TauCeti.Algebra.Category.ModuleCat.Artinian
 import TauCeti.Algebra.Category.ModuleCat.Noetherian
 import TauCeti.CategoryTheory.Subobject.Functor
+public import TauCeti.Algebra.Category.GradedModuleCat.Basic
 
 /-!
 # Chain conditions on graded modules

@@ -14,6 +14,9 @@ import TauCeti.Geometry.Manifold.SmoothEmbedding.Diffeomorph
 import TauCeti.Geometry.Symplectic.Hamiltonian.MomentMap.ReducedForm
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Level.Flow
 import TauCeti.Geometry.Symplectic.Hamiltonian.Reduction.Symmetry
+import TauCeti.Geometry.Manifold.LocalDiffeomorph.Composition
+import TauCeti.Topology.Maps.Proper.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Presentations of the levels of a Hamiltonian torus action

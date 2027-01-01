@@ -6,11 +6,18 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.AlgebraicGeometry.Curves.Degree.Power
-public import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Zero
+import TauCeti.AlgebraicGeometry.Curves.Degree.Pullback.Zero
 public import TauCeti.AlgebraicGeometry.Cohomology.Genus
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.PicZero
-public import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
+import TauCeti.AlgebraicGeometry.Cohomology.Proper.Basic
 import TauCeti.AlgebraicGeometry.LineBundle.SectionDegree
+import TauCeti.AlgebraicGeometry.CartierDivisor.Effective.Degree
+public import TauCeti.AlgebraicGeometry.Morphisms.RelativeDimension
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Line bundles on curves of genus zero

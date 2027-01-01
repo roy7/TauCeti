@@ -7,9 +7,13 @@ module
 
 public import TauCeti.NumberTheory.ClassFieldTheory.ClassField
 public import TauCeti.NumberTheory.ClassFieldTheory.Formation.NormLimitation
-public import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
-public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
-public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Open
+import TauCeti.NumberTheory.ClassFieldTheory.Formation.Refinement
+import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Norm
+import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Open
+public import TauCeti.NumberTheory.ClassFieldTheory.Global.IdeleClass.Level
+public import TauCeti.NumberTheory.NumberField.Global.Ideles.Norm.Relative
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Global norm subgroups

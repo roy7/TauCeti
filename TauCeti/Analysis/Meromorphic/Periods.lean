@@ -6,9 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Group.Periods
-public import TauCeti.Analysis.Meromorphic.Identity
+import TauCeti.Analysis.Meromorphic.Identity
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Topology.Algebra.Group.Basic
+public import Mathlib.Analysis.Meromorphic.Basic
 
 /-!
 # Periods of meromorphic functions

@@ -5,12 +5,21 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.MomentEstimate
-public import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Approximation
+import TauCeti.NumericalAnalysis.FiniteElement.RaviartThomas.MomentEstimate
+import TauCeti.NumericalAnalysis.FiniteElement.BrokenPolynomial.Approximation
 import TauCeti.Analysis.Convex.Combination
 import TauCeti.Analysis.Convex.Measure
 import TauCeti.MeasureTheory.Function.LpSeminorm.LpNorm
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
+import TauCeti.NumericalAnalysis.FiniteElement.PolynomialNorm
+public import TauCeti.NumericalAnalysis.FiniteElement.Cell.Basic
+public import TauCeti.Analysis.Sobolev.LipschitzDomain.Trace.Simplex
+public import TauCeti.Analysis.MvPolynomial.RaviartThomas.Trace
+public import TauCeti.Analysis.Sobolev.Wkp.Seminorm
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Combinatorics.SimpleGraph.Init
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # L² approximation from Raviart–Thomas moments

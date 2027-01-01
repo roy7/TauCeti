@@ -5,11 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Matrix
+import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Matrix
 public import TauCeti.Probability.Martingale.TypeCotype
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
 import TauCeti.Probability.Martingale.TypeCotype.Matrix
 import TauCeti.Probability.Martingale.TypeCotype.OnCover
+public import TauCeti.Analysis.Normed.Interpolation.ComplexMethod.Basic
+import TauCeti.Data.ENNReal.InterpolatedExponent
 
 /-!
 # Complex interpolation of martingale type and cotype

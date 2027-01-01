@@ -5,13 +5,18 @@ Authors: Otis Chodosh, The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.PDE.EnergyForm.TestFunction
-public import TauCeti.Analysis.PDE.DirichletProblem
-public import TauCeti.Analysis.Sobolev.WeakDeriv.Gradient
-public import TauCeti.Analysis.Sobolev.W1p.ContDiff
+import TauCeti.Analysis.PDE.EnergyForm.TestFunction
+import TauCeti.Analysis.PDE.DirichletProblem
+import TauCeti.Analysis.Sobolev.WeakDeriv.Gradient
+import TauCeti.Analysis.Sobolev.W1p.ContDiff
 public import TauCeti.Geometry.Euclidean.MinimalGraph.Equation.Linearization
 import TauCeti.Analysis.Calculus.ContDiff.FDeriv.Apply
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
+public import TauCeti.Analysis.Sobolev.WeakDeriv.Divergence.Basic
+public import TauCeti.Analysis.PDE.EnergyForm.Sobolev
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import TauCeti.Analysis.Calculus.Gradient
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Weak linearization of the minimal graph equation at finite regularity

@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.InnerProductSpace.Adjoint
 public import TauCeti.Analysis.Distribution.TestFunction.Gradient
-public import TauCeti.Analysis.Distribution.TestFunction.Lp
+import TauCeti.Analysis.Distribution.TestFunction.Lp
 public import TauCeti.Analysis.PDE.Incompressible.Solenoidal
 
 /-!

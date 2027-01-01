@@ -8,6 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.DifferenceConnection.Modification
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.AlgebraicGeometry.VectorBundle.LocalLattice.RegularLocus
+import TauCeti.AlgebraicGeometry.DifferenceConnection.LocalLattice
 
 /-!
 # Singular support under modification

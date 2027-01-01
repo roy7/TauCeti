@@ -12,6 +12,8 @@ import TauCeti.Geometry.Symplectic.Complex.ImInner.QuadraticHamiltonian
 import TauCeti.Geometry.Symplectic.Floer.Plane.Curvature.Pointwise
 import TauCeti.Geometry.Symplectic.Floer.Plane.ModuliSpace.Output
 import TauCeti.Geometry.Symplectic.Floer.Plane.Quadratic
+import Mathlib.Analysis.InnerProductSpace.Calculus
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Floer planes of a nonpositive quadratic Hamiltonian

@@ -8,12 +8,15 @@ module
 public import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 public import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Basic
 import TauCeti.AlgebraicGeometry.Modules.Derived.DQCoh.Affine
-public import TauCeti.AlgebraicGeometry.Modules.Derived.BaseChange
+import TauCeti.AlgebraicGeometry.Modules.Derived.BaseChange
 public import TauCeti.AlgebraicGeometry.Modules.Derived.Pullback
 import TauCeti.Algebra.Homology.DerivedCategory.Grothendieck
 import TauCeti.AlgebraicGeometry.Modules.Derived.Affine.Pushforward
 import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.Pushforward.QuasiSeparated
 import TauCeti.AlgebraicGeometry.Scheme.Induction
+import TauCeti.AlgebraicGeometry.Modules.Quasicoherent.WeakSerre
+import TauCeti.Algebra.Homology.DerivedCategory.Homology.In
+import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-!
 # Total direct image and quasi-coherent cohomology

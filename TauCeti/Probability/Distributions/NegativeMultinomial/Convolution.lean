@@ -6,8 +6,10 @@ Authors: Codex
 module
 
 public import TauCeti.Probability.Distributions.NegativeMultinomial.Basic
-public import TauCeti.Probability.Distributions.Poisson.Sum
+import TauCeti.Probability.Distributions.Poisson.Sum
 import Mathlib.Probability.Kernel.Composition.Lemmas
+import TauCeti.Probability.Distributions.Poisson.Measurability
+import TauCeti.Probability.Distributions.Gamma.Basic
 
 /-!
 # Convolution of negative-multinomial laws

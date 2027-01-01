@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Calculus.Morse.Cerf.Cubic
-public import TauCeti.Analysis.Calculus.Morse.Cerf.Isolated
+import TauCeti.Analysis.Calculus.Morse.Cerf.Isolated
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import TauCeti.Analysis.Calculus.ContDiff.Prod
 import TauCeti.Analysis.Calculus.IteratedFDeriv.Basic
@@ -15,6 +15,12 @@ import TauCeti.Analysis.Normed.Operator.Surjective
 import TauCeti.Topology.Algebra.Module.FiniteDimension
 import TauCeti.Topology.MetricSpace.HausdorffDistance
 import TauCeti.Topology.UniformSpace.HeineCantor
+import TauCeti.Analysis.Calculus.Morse.Cerf
+public import TauCeti.Analysis.Calculus.Morse.BirthDeath
+import TauCeti.Analysis.Calculus.SecondDerivative
+import TauCeti.Analysis.Calculus.FDeriv.Prod
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 /-!
 # Persistence and genericity of families with only birth–death degeneracies

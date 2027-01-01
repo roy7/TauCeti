@@ -18,6 +18,8 @@ import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Character
 import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Split
 import TauCeti.Algebra.Bialgebra.GroupLike.BaseChange
 import TauCeti.RingTheory.Smooth.GeometricallyReduced
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Characters of a reductive group are determined on the center

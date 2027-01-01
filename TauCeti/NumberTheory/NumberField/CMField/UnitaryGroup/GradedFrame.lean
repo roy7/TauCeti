@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Signature
+import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Signature
 public import TauCeti.NumberTheory.NumberField.CMField.AdeleStar.Basic
 import TauCeti.Analysis.Real.Sqrt
+public import TauCeti.LinearAlgebra.Matrix.IndefiniteUnitaryGroup.Graded.Basic
 
 /-!
 # Archimedean frames of graded Gram matrices

@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
-public import TauCeti.Combinatorics.NoncrossingPartition.Interval
-public import TauCeti.Data.Finset.Sort
+import TauCeti.Combinatorics.Enumerative.IncidenceAlgebra
+import TauCeti.Combinatorics.NoncrossingPartition.Interval
+import TauCeti.Data.Finset.Sort
 import TauCeti.Algebra.BigOperators.Group.List
+public import Mathlib.Combinatorics.Enumerative.IncidenceAlgebra
+public import TauCeti.Combinatorics.NoncrossingPartition.Basic
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # Free cumulants

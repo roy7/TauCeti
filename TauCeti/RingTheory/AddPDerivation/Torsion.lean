@@ -5,7 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.AddPDerivation.Basic
+import TauCeti.RingTheory.AddPDerivation.Basic
+public import TauCeti.RingTheory.DeltaRing.Basic
+public import TauCeti.RingTheory.Ideal.ScalarTorsion
 
 /-!
 # Torsion in rings with an additive `p`-derivation

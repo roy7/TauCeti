@@ -9,6 +9,8 @@ public import TauCeti.RingTheory.Prismatic.Flat.Family
 public import TauCeti.RingTheory.Prismatic.Prod
 import TauCeti.RingTheory.Ideal.Prod
 import TauCeti.RingTheory.RingHom.Flat
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # Flatness of the projections of a product of prisms

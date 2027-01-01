@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.Covering.Besicovitch
-public import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
+import TauCeti.MeasureTheory.Covering.Besicovitch
+import TauCeti.MeasureTheory.Measure.Lebesgue.OrthogonalSlices
 public import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 
 /-!

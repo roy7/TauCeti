@@ -6,7 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RingTheory.Derivation.FormallyEtale
-public import TauCeti.RingTheory.Derivation.PCurvature.BaseChange
+import TauCeti.RingTheory.Derivation.PCurvature.BaseChange
+public import TauCeti.RingTheory.Derivation.PCurvature.Basic
 
 /-!
 # The `p`-curvature along étale pullback and localization

@@ -10,7 +10,7 @@ public import Mathlib.RingTheory.Ideal.GoingUp
 public import Mathlib.RingTheory.RegularLocalRing.Defs
 public import TauCeti.RingTheory.AdicCompletion.Localization.Basic
 public import TauCeti.RingTheory.Ideal.Pointwise
-public import TauCeti.RingTheory.Invariant.Basic
+import TauCeti.RingTheory.Invariant.Basic
 
 import Mathlib.RingTheory.AdicCompletion.Exactness
 import TauCeti.RingTheory.AdicCompletion.CofinalLimit
@@ -24,6 +24,8 @@ import TauCeti.RingTheory.Ideal.Maps
 import TauCeti.RingTheory.Ideal.Quotient.Finite
 import TauCeti.RingTheory.LocalRing.FixedPoints.ResidueField
 import TauCeti.RingTheory.LocalRing.Pointwise
+public import Mathlib.RingTheory.Invariant.Defs
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Adic completions of invariant rings and completed-local quotient comparison

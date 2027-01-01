@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass
+import TauCeti.AlgebraicTopology.Singular.Fibration.FundamentalClass
 public import TauCeti.AlgebraicTopology.Sphere.Abundant.Basic
 import TauCeti.Topology.MappingSpace.Fibration
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
 
 /-!
 # Abundance with 2-spheres from a fibered family of 2-spheres

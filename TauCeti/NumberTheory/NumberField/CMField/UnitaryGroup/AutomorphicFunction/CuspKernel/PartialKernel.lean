@@ -5,12 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel.Decay
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound.Irreducible
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PartialKernel
-public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PartialKernel.Charpoly
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel.Decay
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound.Irreducible
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PartialKernel
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.PartialKernel.Charpoly
 import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.Kernel.Form
 import TauCeti.Topology.Algebra.Group.OpenSubgroup.Basic
+import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.CuspCovering
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.Unipotent.Radical
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AutomorphicFunction.CuspKernel
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.Charpoly
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.KernelBound
+public import TauCeti.NumberTheory.NumberField.CMField.UnitaryGroup.AdelicFrame.CentralPhase
+import Mathlib.Analysis.SpecialFunctions.Bernstein
 
 /-!
 # Partial kernels of a cusp kernel on the diagonal

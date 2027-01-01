@@ -9,6 +9,11 @@ public import TauCeti.RingTheory.MvPolynomial.Quasisymmetric.Monomial
 import TauCeti.Combinatorics.Enumerative.Composition.Refinement
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Complete.Basic
 import TauCeti.RingTheory.MvPolynomial.Symmetric.Elementary
+import TauCeti.Algebra.MvPolynomial.Rename
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # Fundamental quasisymmetric polynomials

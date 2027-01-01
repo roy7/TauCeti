@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Stein.LocalDependence
+import TauCeti.Probability.Distributions.Gaussian.Stein.LocalDependence
 public import TauCeti.Probability.Independence.DependencyGraph
 import TauCeti.Algebra.BigOperators.Finset.SumComm
 import TauCeti.Algebra.Order.BigOperators.Sum.Neighbourhood
 import TauCeti.Algebra.Order.Chebyshev
 import TauCeti.Data.ENNReal.Holder
 import TauCeti.Probability.Moments.Covariance.Sum
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import Mathlib.Probability.Distributions.Gaussian.Real
 
 /-!
 # Normal approximation of sums with a dependency graph

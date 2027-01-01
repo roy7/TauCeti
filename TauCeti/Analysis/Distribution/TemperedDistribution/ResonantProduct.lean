@@ -17,10 +17,12 @@ import TauCeti.Analysis.Distribution.TemperedDistribution.FourierMultiplier
 import TauCeti.Analysis.Distribution.TemperedDistribution.Lp
 import TauCeti.Analysis.PDE.HeatKernel.CarlesonEstimate
 import TauCeti.Analysis.PDE.HeatKernel.Dyadic.Times
-import TauCeti.Analysis.PDE.HeatKernel.TemperedDistribution
+public import TauCeti.Analysis.PDE.HeatKernel.TemperedDistribution
 import TauCeti.MeasureTheory.Function.Holder
 import TauCeti.MeasureTheory.Function.Lp.Norm
 import TauCeti.MeasureTheory.Function.Lp.Star
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The endpoint estimate for resonant products with a bounded factor

@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.GeneralLinear.Root.ExtendedAffine
-public import TauCeti.GroupTheory.TwistedConjClasses
-public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
+import TauCeti.GroupTheory.TwistedConjClasses
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UpperTriangular.Iwahori.Basic
 public import TauCeti.NumberTheory.HeckeStacks.ADLV.Basic
 public import TauCeti.RingTheory.Isocrystal.TwistedConjClasses.Newton.Order
 import TauCeti.NumberTheory.HeckeStacks.ADLV.GeneralLinearGroup

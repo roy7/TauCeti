@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.MeanCurvature
-public import TauCeti.Geometry.Manifold.Riemannian.Isometry.AlongMap
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.AlongMap
 public import TauCeti.Geometry.Manifold.Riemannian.Restriction.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Restriction
+public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
+import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Tangent
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Immersion geometry under ambient isometries

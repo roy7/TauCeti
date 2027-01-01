@@ -6,9 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.CategoryTheory.Monoidal.Grading.Universal
-public import TauCeti.CategoryTheory.Monoidal.Linear
+import TauCeti.CategoryTheory.Monoidal.Linear
 public import TauCeti.CategoryTheory.Monoidal.NaturalTransformation
-public import TauCeti.CategoryTheory.Semisimple.CatCenter
+import TauCeti.CategoryTheory.Semisimple.CatCenter
 
 /-!
 # Monoidal automorphisms of the identity from characters of the universal grading group

@@ -5,10 +5,11 @@ Authors: Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.MetricSpace.CoveringNumbers
+import TauCeti.Topology.MetricSpace.CoveringNumbers
 public import Mathlib.Topology.MetricSpace.Bounded
 public import Mathlib.Analysis.Normed.MulAction
 public import Mathlib.Analysis.Normed.Group.Uniform
+public import Mathlib.Topology.MetricSpace.Cover
 
 /-!
 # The ball-cover measure of noncompactness

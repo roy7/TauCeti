@@ -6,10 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.TensorProduct.Maps
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.BaseChange
-public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Product
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.BaseChange
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Torus.Product
 import TauCeti.FieldTheory.Finite.TensorProduct
 import TauCeti.RingTheory.TensorProduct.BaseChange.Eval
+public import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.LabelChar.Basic
+import TauCeti.RepresentationTheory.CharacterTable.GLn.HallAlgebra.Cuspidal.Basic
+import TauCeti.FieldTheory.Finite.Minpoly.BaseChange
+import TauCeti.FieldTheory.Minpoly.BaseChange
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The torus identity for a base-changed label character

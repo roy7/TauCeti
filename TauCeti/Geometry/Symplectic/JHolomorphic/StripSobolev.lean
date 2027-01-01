@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Strip.Fredholm
-public import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Strip
+import TauCeti.Geometry.Symplectic.JHolomorphic.Energy.Strip
 public import TauCeti.Geometry.Symplectic.Lagrangian.Basic
 import TauCeti.Analysis.Distribution.DuBoisReymond
 import TauCeti.Analysis.Fredholm.Basic
@@ -16,6 +16,8 @@ import TauCeti.Analysis.Sobolev.Strip.ProductSection
 import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator
 import TauCeti.Geometry.Symplectic.Floer.AsymptoticOperator.ChordEigenbasis
 import TauCeti.MeasureTheory.Function.Lp.Norm
+import TauCeti.Analysis.Sobolev.Strip.Operator
+public import TauCeti.Geometry.Symplectic.JHolomorphic.Line
 
 /-!
 # The Cauchy--Riemann operator on `W^{1,2}` of the strip

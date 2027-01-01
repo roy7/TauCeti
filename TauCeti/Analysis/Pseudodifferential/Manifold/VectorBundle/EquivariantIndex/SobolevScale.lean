@@ -7,7 +7,9 @@ module
 
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.EquivariantIndex
 public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Sobolev.Representation
-public import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.Regularity
+import TauCeti.RepresentationTheory.Continuous.EquivariantIndex.Regularity
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Composition
 
 /-!
 # The equivariant index on the Sobolev scale

@@ -5,10 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.Rank
+import TauCeti.LinearAlgebra.Matrix.Rank
 public import TauCeti.Topology.Algebra.MvPolynomial.Zariski.Basic
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.Order.ConditionallyCompleteLattice.Finset
+public import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!
 # Simultaneous generic ranks of polynomial matrix families

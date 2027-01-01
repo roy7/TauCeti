@@ -11,6 +11,7 @@ public import TauCeti.AlgebraicTopology.AlexanderSpanier.Basic
 public import TauCeti.Topology.Sheaves.Cech.Colimit
 public import TauCeti.Topology.Sheaves.Cech.ConstantSection
 import TauCeti.Topology.Sets.Opens
+public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
 
 /-!
 # From Alexander–Spanier cohomology to Čech cohomology

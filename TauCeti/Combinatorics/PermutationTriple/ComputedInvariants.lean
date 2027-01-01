@@ -7,9 +7,11 @@ module
 
 public import TauCeti.Combinatorics.PermutationTriple.EulerCharacteristic
 public import TauCeti.Combinatorics.PermutationTriple.GeometryType
-public import TauCeti.GroupTheory.Perm.ComputedCycleType
+import TauCeti.GroupTheory.Perm.ComputedCycleType
 import TauCeti.Combinatorics.PermutationTriple.Examples
 import TauCeti.Combinatorics.PermutationTriple.Decidable
+import Mathlib.Data.Rat.Floor
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Executable invariants of permutation triples

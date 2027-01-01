@@ -7,9 +7,9 @@ module
 
 public import Mathlib.Dynamics.SymbolicDynamics.Basic
 public import Mathlib.Topology.MetricSpace.PiNat
-public import TauCeti.Dynamics.Entropy.FullShift
+import TauCeti.Dynamics.Entropy.FullShift
 public import TauCeti.Dynamics.Entropy.Pressure
-public import TauCeti.Topology.UniformSpace.DiscreteUniformity
+import TauCeti.Topology.UniformSpace.DiscreteUniformity
 import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLog
 import TauCeti.Dynamics.SymbolicDynamics.Shift
 import TauCeti.Dynamics.TopologicalEntropy.Separated

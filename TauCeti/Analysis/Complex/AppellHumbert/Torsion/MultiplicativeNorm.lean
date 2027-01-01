@@ -5,13 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Module.ZLattice.ComapIndex
+import TauCeti.Algebra.Module.ZLattice.ComapIndex
 public import TauCeti.Analysis.Complex.AppellHumbert.HermitianAction.AveragedPullback
 public import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Sizes
 import TauCeti.Algebra.Module.ZLattice.Basic
 import TauCeti.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 import TauCeti.Basic.NNReal.ISup
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import TauCeti.Analysis.Complex.AppellHumbert.Frobenius
+import TauCeti.Analysis.Complex.AppellHumbert.Torsion.Translation
+import TauCeti.Algebra.Module.ZLattice.TorsionPoints
+import TauCeti.RingTheory.Valuation.Basic
 
 /-!
 # The multiplicative theta norm from multiplications with small inverses

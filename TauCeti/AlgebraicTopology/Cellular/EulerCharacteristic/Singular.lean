@@ -6,8 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.Basic
-public import TauCeti.AlgebraicTopology.Cellular.Comparison
-public import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.AlgebraicTopology.Cellular.Comparison
+import TauCeti.AlgebraicTopology.Singular.Empty
+import TauCeti.Algebra.Homology.EulerCharacteristic.ChainComplex
+import TauCeti.Algebra.Category.ModuleCat.AB
+public import Mathlib.CategoryTheory.Limits.HasExactLimitsOfShape
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Order.Ring.Star
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Data.Sym.Sym2.Init
+import Mathlib.Tactic.NormNum.GCD
 
 /-!
 # Singular Euler--Poincaré for finite CW pairs

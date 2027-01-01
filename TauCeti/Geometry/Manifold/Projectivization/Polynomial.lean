@@ -7,12 +7,16 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Geometry.Manifold.MFDeriv.Defs
-public import TauCeti.Analysis.MvPolynomial.Jacobian
+import TauCeti.Analysis.MvPolynomial.Jacobian
 public import TauCeti.Geometry.Manifold.Instances.Projectivization
 public import TauCeti.LinearAlgebra.Projectivization.ZeroLocus
 
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import TauCeti.Geometry.Manifold.RegularValue
+import TauCeti.Analysis.Calculus.ContDiff.FinInsertNth
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
+public import Mathlib.Analysis.InnerProductSpace.Basic
 
 /-!
 # Differentials of homogeneous equations in projective charts

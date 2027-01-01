@@ -7,11 +7,13 @@ module
 
 public import Mathlib.CategoryTheory.Linear.Yoneda
 public import TauCeti.CategoryTheory.Preadditive.Compact.Basic
-public import TauCeti.RepresentationTheory.Induction.Permutation
+import TauCeti.RepresentationTheory.Induction.Permutation
 public import TauCeti.RepresentationTheory.OfMulAction.Coset.Lift
 public import TauCeti.RepresentationTheory.Smooth.Invariants
 import TauCeti.CategoryTheory.Adjunction.Linear
 import TauCeti.RepresentationTheory.Smooth.Invariants.Coproducts
+import TauCeti.RepresentationTheory.Rep.InvariantsCoproducts
+public import Mathlib.RepresentationTheory.Coinduced
 
 /-!
 # Representability of invariants

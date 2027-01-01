@@ -6,6 +6,7 @@ Authors: Codex
 module
 
 public import TauCeti.CategoryTheory.Grothendieck.Pushforward
+import TauCeti.CategoryTheory.Limits.Reindex
 
 /-!
 # Intertwiners of represented actions over different bases

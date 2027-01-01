@@ -5,13 +5,22 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.GroupTheory.Index.Prime.Part
-public import TauCeti.GroupTheory.QuotientGroup.Index
+import TauCeti.GroupTheory.Index.Prime.Part
+import TauCeti.GroupTheory.QuotientGroup.Index
 public import TauCeti.NumberTheory.Supernatural
-public import TauCeti.Topology.Algebra.Group.Profinite.Basic
-public import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
+import TauCeti.Topology.Algebra.Group.Profinite.Basic
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.FiniteIndex
 import TauCeti.Topology.Algebra.Group.Profinite.Generation
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
+import TauCeti.Topology.Algebra.Group.OpenNormalSubgroup
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.EReal.Inv
+public import Mathlib.Topology.Algebra.OpenSubgroup
+import Mathlib.Data.Nat.Totient
+public import Mathlib.GroupTheory.Index
+import Mathlib.Tactic.ContinuousFunctionalCalculus
+import Mathlib.Order.CompletePartialOrder
 
 /-!
 # Indices of subgroups of profinite groups

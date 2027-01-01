@@ -5,13 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Field.IsAlgClosed
+import TauCeti.Analysis.Normed.Field.IsAlgClosed
 public import TauCeti.RingTheory.AlgebraicIndependent.Topological
 public import TauCeti.FieldTheory.IntermediateField.Adjoin.AlgebraicClosure
 public import TauCeti.Topology.Algebra.IntermediateField
 import TauCeti.Analysis.Normed.Field.AlgebraicRadius
 import TauCeti.FieldTheory.IntermediateField.Algebraic
 import TauCeti.Topology.Algebra.Field
+public import Mathlib.Topology.MetricSpace.Ultra.Basic
+public import Mathlib.Analysis.Normed.Field.Lemmas
 
 /-!
 # Topological generators of complete algebraically closed fields

@@ -5,10 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
+import TauCeti.Analysis.Normed.Operator.RowCompact.BaseChange
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.FredholmDet
 public import TauCeti.Analysis.Normed.Operator.Nonarchimedean.RieszProjection.Basic
 public import TauCeti.RingTheory.PowerSeries.Entire.GoodZero
+public import TauCeti.Topology.ContinuousMap.ZeroAtInfty.BaseChange
+import TauCeti.Analysis.Normed.Operator.Nonarchimedean.Cyclicity
+import TauCeti.RingTheory.PowerSeries.Entire.Eval
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Coefficientwise base change of Fredholm series, resolvents and Riesz projectors

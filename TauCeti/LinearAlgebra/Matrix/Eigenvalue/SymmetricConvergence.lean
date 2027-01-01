@@ -11,6 +11,9 @@ import TauCeti.Analysis.Matrix.QR
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.RCLike.Basic
 import TauCeti.Data.Matrix.Mul
+import Mathlib.Algebra.Order.Star.Real
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The unshifted QR algorithm for a real symmetric matrix

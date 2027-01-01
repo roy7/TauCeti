@@ -7,7 +7,7 @@ module
 
 public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 public import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Invertible
-public import TauCeti.Topology.Maps.DomRestrict
+import TauCeti.Topology.Maps.DomRestrict
 public import Mathlib.Topology.OpenPartialHomeomorph.Basic
 public import Mathlib.Analysis.RCLike.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs

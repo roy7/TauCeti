@@ -8,6 +8,7 @@ module
 public import TauCeti.Geometry.Manifold.Sobolev.LocalMap.Bordered
 import TauCeti.Analysis.Sobolev.Local.Morrey.HalfDisc
 import TauCeti.Geometry.Manifold.Complex.BorderedHolomorphic.Basic
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Morrey's embedding up to the boundary for local Sobolev maps

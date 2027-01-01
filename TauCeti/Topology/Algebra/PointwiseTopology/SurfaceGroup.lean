@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Topology.Homeomorph.Lemmas
-public import TauCeti.GroupTheory.SurfaceGroup.Free
+import TauCeti.GroupTheory.SurfaceGroup.Free
 public import TauCeti.GroupTheory.SurfaceGroup.HolonomyTuple
 public import TauCeti.Topology.Algebra.PointwiseTopology.Basic
 

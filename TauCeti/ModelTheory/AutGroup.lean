@@ -10,6 +10,10 @@ public import TauCeti.Topology.Algebra.Group.ClosedSubgroup
 public import TauCeti.Topology.Algebra.Group.Perm
 public import TauCeti.Topology.Algebra.Group.Subgroup
 import Mathlib.Topology.Algebra.MulAction
+import Mathlib.Analysis.Complex.Order
+import Mathlib.Algebra.Order.BigOperators.Expect
+import Mathlib.Data.Nat.Totient
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # Automorphism groups of first-order structures

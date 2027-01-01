@@ -8,6 +8,7 @@ module
 public import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.WeylLattice.BaseChange
 import TauCeti.LinearAlgebra.Basis.MaxSupport
 import TauCeti.QuantumGroups.QuantizedEnvelopingAlgebra.Module.RankOneString
+import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # The generators of the integral form on the rank-one Weyl lattice

@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Dissociated
-public import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Separate.Representation
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Dissociated
+import TauCeti.Probability.Exchangeability.Arrays.AldousHoover.Separate.Representation
+public import TauCeti.Probability.Process.Array.AldousHoover.Basic
+public import TauCeti.Probability.Exchangeability.Arrays.Dissociated
 
 /-!
 # Dissociated separately exchangeable arrays need no global variable

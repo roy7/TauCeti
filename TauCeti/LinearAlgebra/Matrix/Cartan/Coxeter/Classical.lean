@@ -19,6 +19,8 @@ import TauCeti.LinearAlgebra.Matrix.Cartan.Chain
 import TauCeti.LinearAlgebra.Matrix.Charpoly.Companion
 import TauCeti.LinearAlgebra.Matrix.Permutation
 import TauCeti.LinearAlgebra.Matrix.Polynomial.Basic
+import TauCeti.Algebra.Polynomial.Reverse
+public import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-!
 # Coxeter elements of the classical Cartan matrices

@@ -5,15 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Tensor
-public import TauCeti.Topology.Homotopy.Monodromy.Basic
-public import TauCeti.Topology.IsLocalHomeomorph.Basic
+import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Tensor
+import TauCeti.Topology.Homotopy.Monodromy.Basic
+import TauCeti.Topology.IsLocalHomeomorph.Basic
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Fiberwise
 public import TauCeti.Topology.VectorBundle.Orientation.Cover.Transport
 
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import TauCeti.Topology.Homotopy.Covering
 import TauCeti.Topology.Homotopy.Monodromy.Functoriality
+public import TauCeti.AlgebraicTopology.LocalCoefficient.Sign.Basic
+import TauCeti.LinearAlgebra.Orientation.Basic
+import Mathlib.Topology.VectorBundle.FiniteDimensional
+import Mathlib.Analysis.Complex.Order
 
 /-!
 # The orientation local system of a real vector bundle

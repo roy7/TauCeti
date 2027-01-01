@@ -6,10 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.Quasicategory.CoCartesian.Basic
-public import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
+import TauCeti.AlgebraicTopology.Quasicategory.EquivalenceCartesian
 public import TauCeti.AlgebraicTopology.Quasicategory.MappingSpace.RelativePostcomposition
 import TauCeti.AlgebraicTopology.Quasicategory.RightFibration.Fiberwise
 import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence.TrivialFibration
+import TauCeti.AlgebraicTopology.SimplicialSet.AnodyneExtensions.LeftRight.Slice
+public import TauCeti.AlgebraicTopology.SimplicialSet.WeakHomotopyEquivalence
+import TauCeti.AlgebraicTopology.SimplicialSet.Horn
 
 /-!
 # The mapping-space criterion for Cartesian edges

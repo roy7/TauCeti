@@ -5,11 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Perturbation
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Perturbation
 public import TauCeti.Analysis.InnerProductSpace.LinearPMap.Spectral.Separation
-public import TauCeti.Analysis.Normed.Operator.Resolvent.RealSpectrum
-public import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
+import TauCeti.Analysis.Normed.Operator.Resolvent.RealSpectrum
+import TauCeti.Topology.Algebra.Module.LinearPMap.Resolvent.Conj
 import TauCeti.Topology.Algebra.Module.LinearPMap.GraphCore
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.KatoRellich
+public import TauCeti.Analysis.Normed.Operator.LinearPMap.Relative.Bound
+public import TauCeti.Analysis.InnerProductSpace.LinearPMap.ProjValMeasure.Basic
+import TauCeti.Analysis.InnerProductSpace.LinearPMap.Resolvent
+import TauCeti.Analysis.InnerProductSpace.QuadraticForm.OpNorm
 
 /-!
 # The bottom of the spectrum

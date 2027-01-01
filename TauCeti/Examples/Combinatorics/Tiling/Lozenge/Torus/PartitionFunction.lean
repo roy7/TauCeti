@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.Tiling.Lozenge.Torus.PartitionFunction
-public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
+import TauCeti.Combinatorics.Tiling.Lozenge.Torus.PartitionFunction
+import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Boltzmann
+public import TauCeti.Examples.Combinatorics.Tiling.Lozenge.Torus.Kasteleyn
 
 /-!
 # Checks: the torus partition function from four determinants

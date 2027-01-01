@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
+import TauCeti.NumberTheory.NumberField.CanonicalEmbedding.IdealLattice
 public import TauCeti.NumberTheory.NumberField.Global.RayClass.Modulus
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import Mathlib.NumberTheory.NumberField.Discriminant.Defs
+public import Mathlib.NumberTheory.NumberField.CanonicalEmbedding.Basic
 
 /-!
 # The congruence lattice of a modulus

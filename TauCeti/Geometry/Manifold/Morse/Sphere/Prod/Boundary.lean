@@ -7,11 +7,16 @@ module
 
 public import TauCeti.Geometry.Manifold.IsManifold.Prod
 public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedChainComplex
-public import TauCeti.Geometry.Manifold.Morse.Boundary.SignedUniqueExtremum
-public import TauCeti.Geometry.Manifold.Morse.Sphere.Prod.Basic
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedUniqueExtremum
+import TauCeti.Geometry.Manifold.Morse.Sphere.Prod.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.Orientation.Prod
 import TauCeti.Geometry.Manifold.Orientation.Sphere.Basic
+import TauCeti.Geometry.Manifold.Morse.Boundary.SignedAugmentation
+import TauCeti.Geometry.Manifold.Morse.Prod
+public import TauCeti.Geometry.Manifold.Morse.Sphere.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # The Morse complexes of the sum of two height functions on a product of spheres

@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.HeckeSum.BaseChange
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.HeckeSum.BaseChange
 public import TauCeti.AlgebraicGeometry.ModularCurve.MultiplicativeLevel.WeakArithmeticForm
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.HeckeSum.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Pointed.BaseChange
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Hecke sums of arithmetic modular forms under extension of the field

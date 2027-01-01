@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Lie.BaseChange
-public import TauCeti.Algebra.Lie.Weights.Basic
+import TauCeti.Algebra.Lie.Weights.Basic
 public import Mathlib.LinearAlgebra.Dual.BaseChange
 public import Mathlib.RingTheory.Flat.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import TauCeti.LinearAlgebra.TensorProduct.Kernel
+public import Mathlib.Algebra.Lie.Weights.Basic
 
 /-!
 # Lie-module weight spaces under extension of scalars

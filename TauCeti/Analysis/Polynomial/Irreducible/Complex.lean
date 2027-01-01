@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import TauCeti.Analysis.Polynomial.Irreducible.Basic
+import TauCeti.Analysis.Polynomial.Irreducible.Basic
 
 /-!
 # Irreducibility from a single complex root outside the open unit disc

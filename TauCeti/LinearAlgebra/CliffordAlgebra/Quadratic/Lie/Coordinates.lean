@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.CliffordAlgebra.Quadratic.Lie.Representation
+import TauCeti.LinearAlgebra.BilinearForm.Dual.Basis
 
 /-!
 # Coordinate formulas for quadratic Clifford lifts

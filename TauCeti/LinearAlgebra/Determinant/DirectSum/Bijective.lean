@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Determinant.DirectSum.LinearMap
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 
 /-!
 # Direct sums with a bijective summand

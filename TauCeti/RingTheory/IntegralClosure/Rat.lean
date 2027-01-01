@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
-public import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+import TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
 
 /-!
 # Rational algebraic integers

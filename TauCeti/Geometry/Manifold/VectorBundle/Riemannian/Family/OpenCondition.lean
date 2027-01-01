@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.SectionTopology
-public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
+import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
 import TauCeti.Analysis.Calculus.ContDiff.TimeReparametrization
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartSectionTopology
 import TauCeti.Geometry.Manifold.VectorBundle.Section.SequentialFamily
 import TauCeti.Topology.Algebra.Module.BilinearForm
 import TauCeti.Topology.VectorBundle.Bilinear
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Open conditions on Riemannian metrics

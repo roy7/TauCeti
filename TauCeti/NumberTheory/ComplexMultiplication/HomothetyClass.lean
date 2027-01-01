@@ -7,8 +7,10 @@ module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.LatticeClassification
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.Period.Lattice
-public import TauCeti.NumberTheory.ComplexMultiplication.LatticeClass
+import TauCeti.NumberTheory.ComplexMultiplication.LatticeClass
 import TauCeti.NumberTheory.NumberField.Global.Orders.Quadratic.Basic
+public import TauCeti.NumberTheory.ComplexMultiplication.Ideal.Lattice
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Picard group of an imaginary quadratic order and homothety classes of CM lattices

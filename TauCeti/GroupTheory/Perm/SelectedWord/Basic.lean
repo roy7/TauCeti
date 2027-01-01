@@ -8,10 +8,11 @@ module
 public import Mathlib.Algebra.Group.Indicator
 public import Mathlib.Algebra.BigOperators.Group.Finset.Defs
 public import Mathlib.Algebra.Group.Pointwise.Set.Basic
-public import TauCeti.GroupTheory.Perm.ProdCongr
+import TauCeti.GroupTheory.Perm.ProdCongr
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Algebra.Group.Pointwise.Set.ListOfFn
+public import Mathlib.Algebra.Group.End
 
 /-!
 # Words of gates selected by an address

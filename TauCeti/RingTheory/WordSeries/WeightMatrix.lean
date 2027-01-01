@@ -8,6 +8,11 @@ module
 public import TauCeti.RingTheory.WordSeries.Hadamard
 public import Mathlib.Data.Matrix.Basic
 import TauCeti.RingTheory.WordSeries.Matrix
+import Mathlib.Algebra.Module.BigOperators
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Tactic.NormNum.Abs
+import Mathlib.Tactic.NormNum.DivMod
+import Mathlib.Tactic.NormNum.OfScientific
 
 /-!
 # Weighting a word series by a multiplicative family of matrices

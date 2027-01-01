@@ -6,7 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.QuadraticAlgebra.Defs
-public import TauCeti.AlgebraicGeometry.Sites.Big.Unit
+import TauCeti.AlgebraicGeometry.Sites.Big.Unit
+public import TauCeti.AlgebraicGeometry.Sites.Big.Sheaf.Basic
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Examples: values of the big-site module of the structure sheaf

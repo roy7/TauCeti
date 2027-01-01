@@ -7,12 +7,14 @@ module
 
 public import TauCeti.RingTheory.Huber.LocalizationTopology.Completion
 public import TauCeti.RingTheory.Huber.TopologicallyFiniteType.Basic
-public import TauCeti.RingTheory.Huber.WeightedEval.Completion
-public import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenIdeal
+import TauCeti.RingTheory.Huber.WeightedEval.Completion
+import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.OpenIdeal
 
 import TauCeti.RingTheory.Huber.WeightedRestrictedSeries.FirstCountable
 import TauCeti.Topology.Algebra.Group.Basic
 import TauCeti.Topology.Algebra.Nonarchimedean.Completion.Surjective
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+import TauCeti.Topology.Algebra.Nonarchimedean.Basic
 
 /-!
 # Rational localisation as a quotient of a weighted restricted power-series ring

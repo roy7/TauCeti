@@ -6,14 +6,15 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Algebra.Homology.Embedding.ExtendHomology
-public import TauCeti.Algebra.Category.ModuleCat.Products
+import TauCeti.Algebra.Category.ModuleCat.Products
 public import TauCeti.Algebra.Homology.Embedding.DownNatDownInt
 public import TauCeti.Algebra.Homology.DG.Twisted.RowFinite.SpectralSequence.Coefficients
-public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Homology
+import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Homology
 public import TauCeti.AlgebraicTopology.Cellular.LocalCoefficients.Naturality
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.BrownModel.SpectralSequence
 public import TauCeti.AlgebraicTopology.DGLocalSystem.Path.TwistedCellularComparison
-public import TauCeti.AlgebraicTopology.DGLocalSystem.SecondPage
+import TauCeti.AlgebraicTopology.DGLocalSystem.SecondPage
+public import TauCeti.AlgebraicTopology.DGLocalSystem.Homology
 
 /-!
 # The second page of the Serre spectral sequence as homology with local coefficients

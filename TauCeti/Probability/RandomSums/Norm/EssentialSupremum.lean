@@ -10,6 +10,8 @@ import TauCeti.MeasureTheory.Constructions.Pi
 import TauCeti.MeasureTheory.Function.EssSup.Pi
 import TauCeti.Probability.RandomSums.Norm.Semicontinuity
 import TauCeti.Probability.RandomSums.Norm.Symmetric
+import TauCeti.Probability.RandomSums.UnitRandomization
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Essential suprema of symmetric random sums

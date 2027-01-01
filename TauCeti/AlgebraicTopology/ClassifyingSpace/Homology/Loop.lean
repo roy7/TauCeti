@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.Homology.Basic
-public import TauCeti.AlgebraicTopology.Singular.ModuleChains.LiftedLoop
+import TauCeti.AlgebraicTopology.Singular.ModuleChains.LiftedLoop
 public import TauCeti.AlgebraicTopology.ClassifyingSpace.FirstHomology
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.One.Naturality
+import TauCeti.RepresentationTheory.Homological.GroupHomology.LowDegree
+import TauCeti.AlgebraicTopology.FundamentalGroup.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # Lifted representatives of loop classes in group homology

@@ -5,9 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Determinant.Basic
+import TauCeti.LinearAlgebra.Determinant.Basic
 public import Mathlib.LinearAlgebra.Projection
 import TauCeti.Algebra.Ring.Idempotent.Basic
+public import Mathlib.LinearAlgebra.Determinant
 
 /-!
 # Determinants of operators built from an idempotent

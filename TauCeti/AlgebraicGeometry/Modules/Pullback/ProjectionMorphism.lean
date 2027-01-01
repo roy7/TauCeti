@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.Modules.Pullback.Basic
+import TauCeti.CategoryTheory.Monoidal.Epi
 
 /-!
 # Maps from a tensor product to a direct image

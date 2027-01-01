@@ -5,8 +5,10 @@ Authors: Claude
 -/
 module
 
-public import TauCeti.Geometry.PolynomialPartitioning.Incidence
+import TauCeti.Geometry.PolynomialPartitioning.Incidence
 import TauCeti.Analysis.SpecialFunctions.Pow.Absorb
+public import TauCeti.Geometry.PolynomialPartitioning.LineOrCircle
+public import TauCeti.Combinatorics.Incidence.Basic
 
 /-!
 # Rich points of families of lines and circles

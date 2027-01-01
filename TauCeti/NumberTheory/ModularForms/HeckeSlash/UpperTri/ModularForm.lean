@@ -6,8 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Holomorphic
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Cusps
-public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Invariance
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Cusps
+import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Invariance
+public import TauCeti.NumberTheory.ModularForms.HeckeSlash.UpperTri.Sum
+public import Mathlib.NumberTheory.ModularForms.Basic
 
 /-!
 # The upper-triangular Hecke operator on `M_k(Γ₁(N))` and `S_k(Γ₁(N))`

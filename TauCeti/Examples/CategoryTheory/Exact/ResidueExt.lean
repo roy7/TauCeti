@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Category.FGModuleCat.Residue.Ext
-public import TauCeti.Data.ZMod.LocalRing
-public import TauCeti.Data.ZMod.Nilpotent
+import TauCeti.Algebra.Category.FGModuleCat.Residue.Ext
+import TauCeti.Data.ZMod.LocalRing
+import TauCeti.Data.ZMod.Nilpotent
 import TauCeti.RingTheory.LocalRing.ResidueField.Quotient
+public import Mathlib.RingTheory.ZMod.LocalRing
+public import TauCeti.Algebra.Category.FGModuleCat.Residue.Basic
+public import TauCeti.CategoryTheory.Exact.YonedaExt.BaerSum
 
 /-!
 # Self-extensions of `ℤ/pℤ` over `ℤ/p²ℤ`

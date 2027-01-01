@@ -6,8 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.Points.BaseChange
-public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Coordinate
+import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Coordinate
 public import TauCeti.Topology.Algebra.Module.FGContinuous.Basic
+public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Comodule.CrossedCocycle
+public import TauCeti.Algebra.AlgebraicGroup.InvariantWord.Comparison
+public import Mathlib.RingTheory.Nilpotent.GeometricallyReduced
+public import TauCeti.Algebra.Coalgebra.Comodule.LinearlyReductive
 
 /-!
 # FG-continuity of a crossed cocycle from its invariants

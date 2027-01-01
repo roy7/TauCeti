@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Normed.Module.Bases.Dual.Basic
+import TauCeti.Analysis.Normed.Module.Bases.Basic
 
 /-!
 # Shrinking bases and bounded completeness of the dual basic sequence

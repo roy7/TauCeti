@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Local.Factor
+import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Local.Factor
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Map
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.Multiplicity
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel.Local.Level
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.CongruenceLevel
+public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.GeneralLinearGroup
+import TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
 
 /-!
 # Checks for the local factors of the adelic congruence levels

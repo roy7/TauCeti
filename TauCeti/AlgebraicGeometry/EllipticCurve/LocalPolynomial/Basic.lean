@@ -7,13 +7,16 @@ module
 
 public import Mathlib.AlgebraicGeometry.EllipticCurve.LFunction
 public import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.PotentialGoodReduction
-public import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
+import TauCeti.AlgebraicGeometry.EllipticCurve.SingularPointCount
 import Mathlib.Analysis.Complex.Norm
 import Mathlib.Tactic.ComputeDegree
 import TauCeti.AlgebraicGeometry.EllipticCurve.HasseBound
 import TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
-import TauCeti.AlgebraicGeometry.EllipticCurve.NodePolynomial
+public import TauCeti.AlgebraicGeometry.EllipticCurve.NodePolynomial
 import TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+import TauCeti.AlgebraicGeometry.EllipticCurve.MinimalModel.Basic
+public import TauCeti.AlgebraicGeometry.EllipticCurve.PointCount
+import TauCeti.Algebra.Polynomial.QuadraticDiscriminant
 
 /-!
 # The Frobenius trace of a reduction, and the local polynomial

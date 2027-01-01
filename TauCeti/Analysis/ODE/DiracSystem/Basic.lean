@@ -6,8 +6,8 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.ODE.DiracCoefficient
-public import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
-public import TauCeti.Analysis.ODE.Propagator.Liouville
+import TauCeti.Analysis.ODE.Propagator.Holomorphic.Basic
+import TauCeti.Analysis.ODE.Propagator.Liouville
 public import Mathlib.Analysis.CStarAlgebra.Matrix
 import TauCeti.Analysis.Calculus.FDeriv.Matrix
 import TauCeti.Analysis.Matrix.EuclideanLin

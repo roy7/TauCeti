@@ -6,13 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Quaternion.UnitaryMatrix
-public import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
-public import TauCeti.Topology.Algebra.Matrix.CornerBlock
-public import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
+import TauCeti.Topology.Algebra.Group.Quotient.LocalSection
+import TauCeti.Topology.Algebra.Matrix.CornerBlock
+import TauCeti.Topology.Homotopy.SerreFibration.FiberBundle
 import TauCeti.Algebra.Quaternion.NormForm
 import TauCeti.Analysis.Quaternion.Basic
 import TauCeti.Topology.Algebra.GroupAction.Transitive
 import TauCeti.Topology.Homeomorph.Quotient
+public import TauCeti.LinearAlgebra.Matrix.UnitaryGroup.CornerBlock
+public import TauCeti.Topology.Homotopy.SerreFibration.Basic
+import TauCeti.LinearAlgebra.Matrix.Defs
 
 /-!
 # The first-column fibration `Sp(n) → Sp(n + 1) → S^(4n + 3)`

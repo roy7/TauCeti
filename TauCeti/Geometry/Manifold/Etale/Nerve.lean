@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Instances.Comap.Basic
-public import TauCeti.Topology.CategoryTheory.ComposableArrows
+import TauCeti.Geometry.Manifold.Instances.Comap.Basic
+import TauCeti.Topology.CategoryTheory.ComposableArrows
 
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Basic
+public import TauCeti.Topology.CategoryTheory.Nerve
+public import TauCeti.Topology.CategoryTheory.Groupoid.Basic
+public import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-!
 # The first face of an étale groupoid's smooth nerve

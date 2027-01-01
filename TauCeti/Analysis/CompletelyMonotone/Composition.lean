@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.CompletelyMonotone.Bernstein.Basic
-public import TauCeti.Analysis.CompletelyMonotone.OpenClosure
+import TauCeti.Analysis.CompletelyMonotone.OpenClosure
 
 /-!
 # Composing completely monotone and Bernstein functions

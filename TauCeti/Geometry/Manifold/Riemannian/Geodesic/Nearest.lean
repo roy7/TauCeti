@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FirstVariation
-public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.FirstVariation
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Immersion.Normal.Bundle
 import TauCeti.Geometry.Manifold.ContMDiff.Prod
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.EndpointVariation
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.ConstantSpeed
+import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Reparametrization
+public import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Basic
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 /-!
 # Shortest geodesics to a set leave it orthogonally

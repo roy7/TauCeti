@@ -11,6 +11,7 @@ public import TauCeti.Probability.LocalLimit.MaximalSpan.Basic
 import TauCeti.Probability.Distributions.Gaussian.Smooth
 import TauCeti.Probability.LocalLimit.RealLattice
 import TauCeti.Probability.RandomWalk.HittingTime
+import TauCeti.Probability.Distributions.Gaussian.Basic
 
 /-!
 # Local limit theorems for the first passage of left-continuous walks

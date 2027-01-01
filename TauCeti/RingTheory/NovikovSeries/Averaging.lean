@@ -5,7 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.NovikovSeries.ExpLog
+import TauCeti.RingTheory.NovikovSeries.ExpLog
+public import TauCeti.RingTheory.NovikovSeries.PowerSeries
+import TauCeti.Topology.Algebra.TopologicallyNilpotent.ExpLog
+import TauCeti.Topology.Algebra.IsUniformGroup.Subring
+public import Mathlib.Analysis.Normed.Algebra.Exponential
+public import Mathlib.RingTheory.PowerSeries.Exp
+import Mathlib.Tactic.Positivity.Finset
+import Mathlib.Tactic.NormNum.GCD
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Averaging over a finite group of classes in a Novikov ring

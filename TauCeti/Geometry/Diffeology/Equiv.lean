@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Geometry.Diffeology.Induced
 public import TauCeti.Geometry.Diffeology.Prod
+import TauCeti.Geometry.Diffeology.Basic
 
 /-!
 # Diffeomorphisms of diffeological spaces

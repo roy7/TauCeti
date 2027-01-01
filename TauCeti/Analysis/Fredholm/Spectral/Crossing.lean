@@ -17,6 +17,14 @@ import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Eigenvector
 import TauCeti.Analysis.InnerProductSpace.Symmetric.Signature
 import TauCeti.Analysis.Normed.Operator.Restrict
 import TauCeti.LinearAlgebra.End.Idempotent
+import TauCeti.Analysis.Fredholm.Spectral.Projection
+import TauCeti.Analysis.InnerProductSpace.Spectral.FiniteRank
+import TauCeti.Analysis.InnerProductSpace.Spectral.ContinuousFunctionalCalculus
+import TauCeti.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Projection
+import TauCeti.Topology.Algebra.Module.BilinearForm
+import TauCeti.LinearAlgebra.QuadraticForm.Signature
+import Mathlib.MeasureTheory.Covering.Besicovitch
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # The spectral flow at a regular crossing

@@ -5,10 +5,19 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
-public import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Smooth
+import TauCeti.AlgebraicGeometry.Cohomology.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Smooth
 public import TauCeti.AlgebraicGeometry.Curves.PointedPrestable.DualGraph
-public import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Prestable
+import TauCeti.AlgebraicGeometry.Curves.ProjectiveLine.Prestable
+import TauCeti.AlgebraicGeometry.Curves.Node.DualGraph.Iso
+import TauCeti.RingTheory.Nagata
+public import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.ProjectiveLine.Basic
+import TauCeti.AlgebraicGeometry.ProjectiveSpectrum.Smooth
+import TauCeti.RingTheory.Coherent.Basic
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Data.EReal.Operations
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Pointed prestable families with total space the projective line

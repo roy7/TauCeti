@@ -9,8 +9,9 @@ public import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 public import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.CharacterLattice.Basic
 public import TauCeti.Algebra.AlgebraicGroup.Connected.CommHopfAlgCat
 public import TauCeti.Algebra.AlgebraicGroup.GeometricallyReduced.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
-public import TauCeti.Algebra.Bialgebra.GroupLike.Torsion
+import TauCeti.Algebra.AlgebraicGroup.Smooth.GeometricallyReduced
+import TauCeti.Algebra.Bialgebra.GroupLike.Torsion
+public import TauCeti.Algebra.AlgebraicGroup.Smooth.CommHopfAlgCat
 
 /-!
 # The characters of a geometrically reduced, geometrically connected affine group are torsion free

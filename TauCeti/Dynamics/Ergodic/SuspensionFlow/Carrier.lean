@@ -6,12 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Dynamics.Ergodic.Conservative
-public import TauCeti.Dynamics.Ergodic.SuspensionFlow.Factor
+import TauCeti.Dynamics.Ergodic.SuspensionFlow.Factor
 import TauCeti.Dynamics.Ergodic.Conservative
 import TauCeti.Dynamics.Ergodic.IsomorphicModNull
 import TauCeti.Dynamics.Ergodic.MeasurePreserving
 import TauCeti.GroupTheory.Perm.Basic
 import TauCeti.MeasureTheory.MeasurableSpace.Embedding
+public import TauCeti.Dynamics.Ergodic.SuspensionFlow.Measure
+public import TauCeti.Dynamics.Ergodic.Action.IsomorphicModNull
 
 /-!
 # The suspension flow over the carrier of an almost everywhere positive roof

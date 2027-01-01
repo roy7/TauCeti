@@ -5,9 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.FirstChernClass
+import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor.FirstChernClass
 public import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Turaev
 import TauCeti.Topology.VectorBundle.SpinStructure.PlaneField.Classification
+public import TauCeti.Geometry.Manifold.VectorBundle.SpinC.Torsor
+public import TauCeti.Geometry.Manifold.SmoothGoodCover.CircleBundle.TransitionSign
+public import TauCeti.Topology.VectorBundle.SpinStructure.FirstChernClass
 
 /-!
 # The action of `H²(M; ℤ)` on classes of vector fields

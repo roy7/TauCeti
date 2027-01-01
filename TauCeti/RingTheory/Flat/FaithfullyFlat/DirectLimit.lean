@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.RingTheory.Ideal.GoingDown
 import Mathlib.RingTheory.Spectrum.Prime.Chevalley
 import TauCeti.Algebra.Colimit.Ring.Ideal
-public import TauCeti.RingTheory.RingHom.FaithfullyFlat
+import TauCeti.RingTheory.RingHom.FaithfullyFlat
 
 /-!
 # Faithful flatness at a finite stage

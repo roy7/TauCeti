@@ -8,10 +8,11 @@ module
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.Riesz.Basic
 public import TauCeti.NumberTheory.ArithmeticDirichletSeries.VonMangoldt
 public import TauCeti.NumberTheory.LFunctions.DedekindZeta.EulerKronecker
-public import TauCeti.NumberTheory.LFunctions.Hecke.Conjugate
+import TauCeti.NumberTheory.LFunctions.Hecke.Conjugate
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 import TauCeti.Analysis.MellinTransform.Basic
 import TauCeti.NumberTheory.ArithmeticDirichletSeries.EulerProduct.Logarithm.VonMangoldtCoeff
+public import TauCeti.NumberTheory.LFunctions.Hecke.Basic
 
 /-!
 # First Riesz remainders for primitive ray class characters

@@ -12,6 +12,7 @@ import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import TauCeti.MeasureTheory.Integral.Bochner.MeasurePreserving
 import TauCeti.MeasureTheory.Integral.WeakContinuity
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
 
 /-!
 # Transport along a measure-preserving flow

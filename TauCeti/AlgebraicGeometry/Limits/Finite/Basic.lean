@@ -5,11 +5,11 @@ Authors: Axel Delaval, Jie Xu, Shitan Xu
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Morphism
-public import TauCeti.AlgebraicGeometry.Scheme.Opens
-public import TauCeti.AlgebraicGeometry.Limits.Affine.Coordinates
-public import TauCeti.AlgebraicGeometry.Morphisms.Finite.Local
-public import TauCeti.RingTheory.FiniteType.FilteredColimits
+import TauCeti.AlgebraicGeometry.Limits.Affine.Morphism
+import TauCeti.AlgebraicGeometry.Scheme.Opens
+import TauCeti.AlgebraicGeometry.Limits.Affine.Coordinates
+import TauCeti.AlgebraicGeometry.Morphisms.Finite.Local
+import TauCeti.RingTheory.FiniteType.FilteredColimits
 public import Mathlib.AlgebraicGeometry.Morphisms.Finite
 public import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 public import Mathlib.AlgebraicGeometry.Pullbacks
@@ -21,6 +21,9 @@ import TauCeti.AlgebraicGeometry.Limits.Finite.Presentation
 import TauCeti.AlgebraicGeometry.Limits.BaseChange
 import TauCeti.AlgebraicGeometry.Morphisms.Finite.TargetLocal
 import TauCeti.CategoryTheory.MorphismProperty.Limits
+import TauCeti.AlgebraicGeometry.Pullback.Over
+import TauCeti.Order.Interval.Set.Directed
+public import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 
 /-!
 # Finite morphisms at a finite stage

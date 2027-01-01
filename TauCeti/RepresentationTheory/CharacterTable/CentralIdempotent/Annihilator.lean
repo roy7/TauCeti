@@ -9,6 +9,8 @@ public import TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
 public import TauCeti.RepresentationTheory.CharacterTable.CentralIdempotent
 
 import TauCeti.RepresentationTheory.SubgroupCharSum
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
 
 /-!
 # Annihilators of character sums and primitive central idempotents

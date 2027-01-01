@@ -10,6 +10,8 @@ public import Mathlib.Topology.Algebra.Ring.Real
 public import Mathlib.Topology.Order.IntermediateValue
 public import TauCeti.Geometry.RealAlgebraic.SignInvariant
 public import TauCeti.RingTheory.MvPolynomial.OrderAt
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Constant order and constant sign

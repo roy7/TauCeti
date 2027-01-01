@@ -7,6 +7,7 @@ module
 
 public import Mathlib.CategoryTheory.Enriched.Basic
 public import TauCeti.Algebra.Homology.LinearHomComplex.Composition
+public import TauCeti.Algebra.Homology.Monoidal.Braiding
 
 /-!
 # Cochain complexes enriched in their linear Hom complexes

@@ -11,9 +11,10 @@ public import TauCeti.Algebra.Module.ZMod.SMulCommClass
 public import TauCeti.FieldTheory.GaloisCohomology.Coefficients
 public import TauCeti.LinearAlgebra.PiTensorProduct.ChangeScalars
 public import TauCeti.LinearAlgebra.TensorPower.ZPow.TensorPower
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.TensorPower
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Coefficients.TensorPower
 import TauCeti.Algebra.Module.ZMod.Val
 import TauCeti.LinearAlgebra.LinearEquiv.Basic
+public import TauCeti.RepresentationTheory.Tensor.Power
 
 /-!
 # The finite Tate twists `ℤ/n(j)` of a field and their primitive-root bases

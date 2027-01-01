@@ -7,9 +7,14 @@ module
 
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Commutation
 public import TauCeti.Geometry.Manifold.Morse.Boundary.Continuation.Transition
-public import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
+import TauCeti.Geometry.Manifold.Morse.Stable.Diffeomorph
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+public import TauCeti.Geometry.Manifold.Morse.PseudoGradient.Diffeomorph
+public import TauCeti.Geometry.Manifold.Morse.Stable.Pair
+import TauCeti.Geometry.Manifold.Morse.LocalDiffeomorph
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Transverse continuations have finite continuation counts

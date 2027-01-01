@@ -5,10 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Fibers
+import TauCeti.AlgebraicGeometry.Fibers
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.BaseChange
 public import TauCeti.AlgebraicGeometry.LocalModel.StandardChain.Strata
 import TauCeti.Topology.Irreducible
+import TauCeti.Topology.KrullDimension.Basic
+import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!
 # The special fibre of the standard chain incidence scheme in quotient rank one

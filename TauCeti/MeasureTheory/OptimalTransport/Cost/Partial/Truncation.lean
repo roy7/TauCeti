@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Cost.Partial.Integrable
+import TauCeti.MeasureTheory.OptimalTransport.Cost.Partial.Integrable
+public import TauCeti.MeasureTheory.OptimalTransport.Cost.Partial.Basic
 
 /-!
 # Cost truncation and the relaxed transport value

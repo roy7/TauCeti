@@ -12,6 +12,8 @@ import TauCeti.Analysis.Complex.Wirtinger.HalfPlaneAdjoint.Basic
 import TauCeti.Analysis.Complex.Wirtinger.HalfPlaneAdjoint.Dual
 import TauCeti.Analysis.Distribution.TestFunction.Inner
 import TauCeti.MeasureTheory.Measure.Lebesgue.Complex
+import TauCeti.MeasureTheory.Function.LocallyIntegrable
+import Mathlib.Combinatorics.Matroid.Init
 
 /-!
 # Weak solutions of real Cauchy–Riemann equations on half-discs with a boundary condition

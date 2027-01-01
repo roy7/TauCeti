@@ -10,6 +10,8 @@ public import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Basic
 
 import TauCeti.LinearAlgebra.CliffordAlgebra.CentralSimple.Even
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalBasis
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.VolumeElement.Reverse
 
 /-!
 # Reversal on the centre of the even Clifford algebra

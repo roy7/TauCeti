@@ -13,6 +13,8 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear
 import TauCeti.Analysis.Calculus.IteratedDeriv.Integral
 import TauCeti.MeasureTheory.Function.LocallyIntegrable
 import TauCeti.Analysis.InnerProductSpace.CourantFischer.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Nodal error of discontinuous Galerkin time stepping

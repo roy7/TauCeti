@@ -7,11 +7,14 @@ module
 
 public import Mathlib.Analysis.Complex.UpperHalfPlane.FunctionsBoundedAtInfty
 public import TauCeti.Algebra.Module.ZLattice.GaussSum
-public import TauCeti.Algebra.Module.ZLattice.Scaling
-public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
+import TauCeti.Algebra.Module.ZLattice.Scaling
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Inversion
 import TauCeti.Algebra.Module.ZLattice.Summable
 import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
 import TauCeti.NumberTheory.ModularForms.ThetaSeries.Cusp
+import TauCeti.NumberTheory.ModularForms.ThetaSeries.Translation
+public import TauCeti.NumberTheory.ModularForms.ThetaSeries.Basic
+public import TauCeti.Algebra.Module.ZLattice.Quotient
 
 /-!
 # Theta series near the cusps `0` and `a / c`

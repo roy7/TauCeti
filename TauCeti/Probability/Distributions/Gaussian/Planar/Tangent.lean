@@ -5,9 +5,11 @@ Authors: Codex
 -/
 module
 
-public import TauCeti.Probability.Distributions.Gaussian.Planar.HalfPlane
-public import TauCeti.Analysis.Convex.Strong
+import TauCeti.Probability.Distributions.Gaussian.Planar.HalfPlane
+import TauCeti.Analysis.Convex.Strong
 import TauCeti.Probability.HasLaw
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.CDF
 
 /-!
 # Gaussian mass bounds from a supporting tangent

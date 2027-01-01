@@ -12,6 +12,8 @@ import TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion.Basic
 import TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.DivisionValues
 import TauCeti.NumberTheory.ModularForms.EisensteinSeries.WeightTwo.Weighted
+import TauCeti.Analysis.Complex.UpperHalfPlane.MoebiusAction
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # The Tate normal form of `(E_z, 1 / N)`

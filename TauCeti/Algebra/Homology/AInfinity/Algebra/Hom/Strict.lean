@@ -7,6 +7,8 @@ module
 
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Hom.Component
 public import TauCeti.Algebra.Homology.AInfinity.Algebra.Unit
+import TauCeti.Algebra.Module.GradedModule.Multilinear.Basic
+import TauCeti.Algebra.Module.GradedModule.TensorProduct.Basic
 
 /-!
 # Strict morphisms of A-infinity algebras

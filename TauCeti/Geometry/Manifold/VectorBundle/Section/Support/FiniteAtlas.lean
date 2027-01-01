@@ -9,6 +9,10 @@ public import TauCeti.Geometry.Manifold.VectorBundle.Section.FiniteAtlas
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Complete
 import TauCeti.Geometry.Manifold.VectorBundle.Section.Evaluation
 import TauCeti.Geometry.Manifold.VectorBundle.Section.FixedLocus
+import TauCeti.Geometry.Manifold.VectorBundle.Section.WithSeminorms
+import TauCeti.Geometry.Manifold.VectorBundle.Section.FrameCover
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 
 /-!
 # The Banach space of `C^k` sections supported in a closed set

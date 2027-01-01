@@ -5,12 +5,16 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Basic
+import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.Basic
 public import Mathlib.LinearAlgebra.QuadraticForm.Radical
 -- The quaternion model and Clifford-group characterization enter only the membership proof.
 import TauCeti.LinearAlgebra.CliffordAlgebra.Even.Quaternion
 import TauCeti.LinearAlgebra.CliffordAlgebra.Lipschitz.CliffordGroup
 import TauCeti.LinearAlgebra.CliffordAlgebra.Reversal.Four
+public import Mathlib.LinearAlgebra.CliffordAlgebra.SpinGroup
+import TauCeti.LinearAlgebra.QuadraticForm.Radical
+import Mathlib.Combinatorics.Matroid.Init
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Units of ternary even Clifford algebras

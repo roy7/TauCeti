@@ -12,8 +12,8 @@ public import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.PolynomialFunction
 -- The subalgebra-generic behaviour of matrix coefficients under change of basis, quotients,
 -- tensor products and tensor powers; this module also supplies `Basis.piTensorProduct`, the basis
 -- the tensor-power results below are stated against.
-public import TauCeti.RepresentationTheory.MatrixCoefficients
-public import TauCeti.LinearAlgebra.ExteriorPower.Basic
+import TauCeti.RepresentationTheory.MatrixCoefficients
+import TauCeti.LinearAlgebra.ExteriorPower.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.ExteriorPower
 public import TauCeti.RepresentationTheory.ClassicalGroups.SymmetricPower.Basic
 public import TauCeti.RepresentationTheory.ClassicalGroups.TensorPower.Basic

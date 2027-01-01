@@ -12,6 +12,7 @@ public import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.Basic
 import TauCeti.Analysis.Complex.VerticalStrip.HarmonicMajorant
 import TauCeti.Analysis.Complex.VerticalStrip.PoissonKernel.CircleAverage
 import TauCeti.Analysis.SpecialFunctions.Exp.Limits
+import TauCeti.Analysis.Complex.VerticalStrip.Basic
 
 /-!
 # Harmonic majorants bound the complex interpolation norm

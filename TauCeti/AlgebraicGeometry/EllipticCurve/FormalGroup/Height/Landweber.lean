@@ -5,11 +5,17 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Ideal
+import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Ideal
 public import TauCeti.AlgebraicGeometry.EllipticCurve.VariableChange.Representable
 public import TauCeti.RingTheory.FormalGroup.Height.Regular
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Bound
 import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Height.Flat
+public import TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Basic
+import Mathlib.Algebra.Order.Field.Power
+import Mathlib.Data.EReal.Inv
+import Mathlib.Topology.Algebra.InfiniteSum.Order
+import Mathlib.Analysis.Normed.Group.Basic
+import Mathlib.Topology.MetricSpace.Bounded
 
 /-!
 # Landweber exactness of the formal group of a Weierstrass curve

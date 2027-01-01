@@ -7,6 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Smooth.Center.Distribution
 public import TauCeti.RepresentationTheory.Smooth.CompactSupport.Distribution
+import TauCeti.Topology.Algebra.Group.OpenSubgroup.Compact
 
 /-!
 # The smooth centre is the space of essentially compact invariant distributions

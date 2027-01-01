@@ -8,6 +8,7 @@ module
 public import TauCeti.GroupTheory.Coxeter.Reye.IsometryExtension
 public import TauCeti.LinearAlgebra.BilinearForm.Enriques.ReyeLattice
 import TauCeti.LinearAlgebra.Reflection
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The extra reflection of the Reye lattice

@@ -7,7 +7,10 @@ module
 
 public import TauCeti.LinearAlgebra.FiniteBilinearModule.Quadratic.Quotient
 public import TauCeti.LinearAlgebra.IntegralLattice.Overlattice.Dual
-public import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Unimodular
+import TauCeti.LinearAlgebra.IntegralLattice.Discriminant.Cardinality
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-!
 # The discriminant form of an even overlattice

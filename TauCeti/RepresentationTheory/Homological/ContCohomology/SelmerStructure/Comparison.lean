@@ -9,6 +9,7 @@ public import TauCeti.RepresentationTheory.Homological.ContCohomology.SelmerStru
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.Algebra.Exact.Basic
 import Mathlib.GroupTheory.Index
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Changing the local conditions of a Selmer group

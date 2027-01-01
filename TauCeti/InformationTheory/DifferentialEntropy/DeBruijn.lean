@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.InformationTheory.DifferentialEntropy.Basic
-public import TauCeti.InformationTheory.FisherInformation.Laplacian
+import TauCeti.InformationTheory.FisherInformation.Laplacian
 public import TauCeti.Probability.DenoisingDiffusion.SmoothedDensity
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Probability.Distributions.Gaussian.Fernique
@@ -14,6 +14,10 @@ import TauCeti.InformationTheory.FisherInformation.SmoothedDensity
 import TauCeti.MeasureTheory.Group.Convolution.Integrable
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.Probability.ScoreBasedDiffusion.FokkerPlanck
+public import TauCeti.InformationTheory.FisherInformation.Basic
+import TauCeti.Analysis.InnerProductSpace.Laplacian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # De Bruijn's identity

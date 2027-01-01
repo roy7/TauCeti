@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.LocalModel.ModuleChain.PeriodicSystem
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphisms of periodic systems of modules

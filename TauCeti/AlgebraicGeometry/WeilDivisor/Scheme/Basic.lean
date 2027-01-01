@@ -8,7 +8,7 @@ module
 public import TauCeti.AlgebraicGeometry.Scheme.CodimensionOnePoint
 public import TauCeti.AlgebraicGeometry.WeilDivisor.Basic
 public import Mathlib.AlgebraicGeometry.AlgebraicCycle.Basic
-public import TauCeti.Topology.LocallyFinsupp.Finsupp
+import TauCeti.Topology.LocallyFinsupp.Finsupp
 
 /-!
 # Weil divisors on schemes

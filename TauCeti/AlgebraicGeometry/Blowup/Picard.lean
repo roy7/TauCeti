@@ -5,8 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
-public import TauCeti.AlgebraicGeometry.Blowup.Regular
+import TauCeti.AlgebraicGeometry.Blowup.Point.ExceptionalCurve
+import TauCeti.AlgebraicGeometry.Blowup.Regular
 
 import TauCeti.AlgebraicGeometry.Blowup.Modification
 
@@ -15,6 +15,16 @@ import TauCeti.AlgebraicGeometry.IdealSheaf.ResidueField
 import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 import TauCeti.AlgebraicGeometry.Scheme.GenericPoint.Basic
 import TauCeti.RingTheory.RegularLocalRing.UniqueFactorization
+public import TauCeti.AlgebraicGeometry.IntersectionNumber.ExceptionalCurve.Basic
+import TauCeti.AlgebraicGeometry.Blowup.Restriction
+public import TauCeti.AlgebraicGeometry.Blowup.EffectiveCartier
+import TauCeti.AlgebraicGeometry.LineBundle.ProjectiveLine.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Regular.Scheme
+import TauCeti.AlgebraicGeometry.Scheme.KrullDimension
+import TauCeti.AlgebraicGeometry.IdealSheaf.Comap
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Picard groups of point blowups

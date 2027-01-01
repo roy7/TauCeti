@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
+import TauCeti.NumberTheory.NumberField.FinitePlace.Basic
 public import Mathlib.Data.Int.Log
+public import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 
 /-!
 # Rounding a bound to a finite-place value

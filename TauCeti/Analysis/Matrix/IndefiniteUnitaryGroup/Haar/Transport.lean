@@ -9,6 +9,8 @@ public import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup.Haar.Basic
 import Mathlib.MeasureTheory.Group.Measure
 import TauCeti.MeasureTheory.Measure.Haar.Matrix.SkewAdjoint
 import TauCeti.LinearAlgebra.Matrix.Determinant.Involution
+import TauCeti.Analysis.Matrix.IndefiniteUnitaryGroup
+import TauCeti.Topology.Algebra.Matrix.UnitaryGroup.Basic
 
 /-!
 # Transport of the Cayley measure between unitary groups of congruent forms

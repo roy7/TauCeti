@@ -6,13 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.LinearAlgebra.RootSystem.Finite.Nondegenerate
-public import TauCeti.LinearAlgebra.RootSystem.EquivComp
-public import TauCeti.LinearAlgebra.RootSystem.HomInvariance
+import TauCeti.LinearAlgebra.RootSystem.EquivComp
+import TauCeti.LinearAlgebra.RootSystem.HomInvariance
 public import TauCeti.LinearAlgebra.RootSystem.InvariantForm.MulAction
 
 import TauCeti.LinearAlgebra.QuadraticForm.PosDef
 import TauCeti.LinearAlgebra.RootSystem.Flip
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Group
+public import Mathlib.LinearAlgebra.RootSystem.Hom
 
 /-!
 # Invariant forms under morphisms of root pairings

@@ -9,7 +9,7 @@ public import Mathlib.Analysis.InnerProductSpace.Defs
 public import Mathlib.Analysis.LocallyConvex.WeakSpace
 public import Mathlib.MeasureTheory.Function.LpSpace.Basic
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import Mathlib.MeasureTheory.Function.Holder
+public import Mathlib.MeasureTheory.Function.Holder
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import TauCeti.Analysis.Normed.Module.WeakSpace.Bounded

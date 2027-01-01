@@ -10,6 +10,7 @@ import TauCeti.Analysis.Complex.UpperHalfPlane.IdentityTheorem
 import TauCeti.LinearAlgebra.Eigenspace.Split.Complex
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Conjugation
 import TauCeti.LinearAlgebra.Matrix.MulVec.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # Intertwiners acting on the coefficients of vector-valued forms

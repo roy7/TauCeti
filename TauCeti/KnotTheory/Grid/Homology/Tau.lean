@@ -6,8 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.KnotTheory.Grid.Homology.Bigraded.Relation
-public import TauCeti.KnotTheory.Grid.Homology.NonTorsion
+import TauCeti.KnotTheory.Grid.Homology.NonTorsion
 import TauCeti.KnotTheory.Grid.Homology.Transpose
+import TauCeti.Algebra.Module.Torsion.Basic
 
 /-!
 # The invariant `τ` of a knot grid diagram

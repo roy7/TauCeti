@@ -5,10 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Moment
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.Const
-public import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
+import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Moment
+import TauCeti.Probability.Exchangeability.ConditionallyIID.Const
+import TauCeti.Probability.Exchangeability.ConditionallyIID.WeakConvergence
 public import Mathlib.Probability.StrongLaw
+public import TauCeti.MeasureTheory.OptimalTransport.Wasserstein.Basic
+public import TauCeti.Probability.Process.EmpiricalMeasure
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Empirical measures converge in the Wasserstein distance

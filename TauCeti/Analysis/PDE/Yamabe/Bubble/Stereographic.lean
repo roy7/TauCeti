@@ -6,10 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.PDE.Yamabe.Bubble.Basic
-public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Stereographic
+import TauCeti.Geometry.Manifold.Riemannian.Sphere.Stereographic
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.ChangeOfVariables
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Null
+public import TauCeti.Geometry.Manifold.Riemannian.Sphere.Basic
 
 /-!
 # The Yamabe bubbles as stereographic pullbacks of the round sphere

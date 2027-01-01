@@ -5,13 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.GradedTensorSum
 import TauCeti.Analysis.InnerProductSpace.LinearPMap.ClosedRange
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Elliptic.Cokernel
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Fredholm
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Rellich
 import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.Spectrum
 import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum.Kernel
+import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.HermitianDilation
+public import TauCeti.MeasureTheory.Function.LpSection.ExternalTensor.GradedTensorSum
+public import TauCeti.Analysis.Pseudodifferential.Manifold.VectorBundle.L2
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Kernel and cokernel of the external product block of two elliptic operators

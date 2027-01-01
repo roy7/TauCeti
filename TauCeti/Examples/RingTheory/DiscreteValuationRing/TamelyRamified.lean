@@ -7,16 +7,18 @@ module
 
 public import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 public import Mathlib.Tactic.ComputeDegree
-public import TauCeti.Algebra.QuadraticAlgebra.Etale
-public import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
-public import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
-public import TauCeti.RingTheory.DiscreteValuationRing.Eisenstein
-public import TauCeti.RingTheory.DiscreteValuationRing.Kummer.Basic
-public import TauCeti.RingTheory.DiscreteValuationRing.BaseChange.Unramified
-public import TauCeti.RingTheory.Etale.IntegralClosure
-public import TauCeti.RingTheory.LocalRing.Basic
-public import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
+import TauCeti.Algebra.QuadraticAlgebra.Etale
+import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import TauCeti.RingTheory.DedekindDomain.Localization.AtPrime
+import TauCeti.RingTheory.DiscreteValuationRing.Eisenstein
+import TauCeti.RingTheory.DiscreteValuationRing.Kummer.Basic
+import TauCeti.RingTheory.DiscreteValuationRing.BaseChange.Unramified
+import TauCeti.RingTheory.Etale.IntegralClosure
+import TauCeti.RingTheory.LocalRing.Basic
+import TauCeti.RingTheory.Polynomial.Eisenstein.DiscreteValuationRing
 import TauCeti.RingTheory.RootsOfUnity.Basic
+public import TauCeti.RingTheory.DiscreteValuationRing.TamelyRamified
+public import TauCeti.RingTheory.Localization.AtPrime.FractionRing
 
 /-!
 # Tests for unramified, tamely and totally ramified extensions of a discrete valuation ring

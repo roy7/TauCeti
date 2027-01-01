@@ -6,6 +6,9 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.VectorBundle.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.FiniteLocallyFree
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Quasicoherent.Refinement
+import TauCeti.AlgebraicGeometry.Modules.Restriction.Basic
 
 /-!
 # Finite local freeness is local on the scheme

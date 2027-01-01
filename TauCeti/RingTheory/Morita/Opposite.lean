@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.Morita.AlgEquiv
+import TauCeti.RingTheory.Morita.AlgEquiv
 import TauCeti.RingTheory.Morita.Progenerator
+public import Mathlib.RingTheory.Morita.Basic
 
 /-!
 # Morita equivalence of opposite algebras

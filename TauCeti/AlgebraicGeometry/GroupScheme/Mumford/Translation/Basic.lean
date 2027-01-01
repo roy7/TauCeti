@@ -16,6 +16,7 @@ import TauCeti.AlgebraicGeometry.LineBundle.FieldExtension
 import TauCeti.AlgebraicGeometry.LineBundle.TranslationLift
 import TauCeti.AlgebraicGeometry.RationalPoint.Over
 import TauCeti.CategoryTheory.Monoidal.Cartesian.Over
+import TauCeti.AlgebraicGeometry.LineBundle.LocalRing
 
 /-!
 # Translation-invariant classes and `Pic⁰` by points

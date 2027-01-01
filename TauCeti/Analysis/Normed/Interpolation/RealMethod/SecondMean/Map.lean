@@ -9,6 +9,7 @@ public import TauCeti.Analysis.Normed.Interpolation.RealMethod.SecondMean.Basic
 public import TauCeti.Analysis.Normed.Interpolation.CompatibleCouple.Map
 import TauCeti.Analysis.Normed.Group.Basic
 import TauCeti.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 
 /-!
 # Exact interpolation for the Lions–Peetre second mean

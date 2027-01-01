@@ -7,11 +7,12 @@ module
 
 public import Mathlib.Algebra.Category.Grp.Ulift
 public import TauCeti.Algebra.Category.ModuleCat.FilteredColimits
-public import TauCeti.Algebra.Category.ModuleCat.Sheaf.Universe
+import TauCeti.Algebra.Category.ModuleCat.Sheaf.Universe
 public import TauCeti.Algebra.Category.ModuleCat.ULift
 public import TauCeti.AlgebraicGeometry.Sites.Etale.ULift
 public import TauCeti.AlgebraicGeometry.Sites.Proetale.EtaleComparison
 public import TauCeti.CategoryTheory.Sites.ConstantSheaf
+public import TauCeti.Algebra.Category.Grp.FilteredColimits
 
 /-!
 # The étale to pro-étale comparison with lifted coefficients

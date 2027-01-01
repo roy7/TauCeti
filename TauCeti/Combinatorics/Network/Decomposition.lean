@@ -9,6 +9,7 @@ public import TauCeti.Combinatorics.Network.Augmentation
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Algebra.Order.Group.Int
+public import Mathlib.Combinatorics.Quiver.Cast
 
 /-!
 # Path–cycle decomposition of nonnegative arrow assignments

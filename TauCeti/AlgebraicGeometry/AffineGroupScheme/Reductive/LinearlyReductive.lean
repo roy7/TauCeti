@@ -6,9 +6,16 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.Reductive.Basic
-public import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
+import TauCeti.Algebra.AlgebraicGroup.LinearlyReductive
 public import TauCeti.AlgebraicGeometry.AffineGroupScheme.LinearlyReductive
 import TauCeti.Algebra.AlgebraicGroup.Reductive.CompleteReducibility
+import TauCeti.Algebra.AlgebraicGroup.Reductive.LinearlyReductive
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Smooth
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Connected
+import Mathlib.Data.Nat.Choose.Multinomial
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Reductivity and linear reductivity of affine group schemes

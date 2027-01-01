@@ -6,16 +6,29 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.NumberTheory.LocalField.Basic
-public import TauCeti.Algebra.AlgebraicGroup.Parabolic.UnipotentRadical
+import TauCeti.Algebra.AlgebraicGroup.Parabolic.UnipotentRadical
 public import TauCeti.Algebra.AlgebraicGroup.Solvable.Radical.Construction
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Basic
-public import TauCeti.RepresentationTheory.FinitelyGenerated
-public import TauCeti.RepresentationTheory.Smooth.Character
-public import TauCeti.Topology.Algebra.PointTopology.Group
+import TauCeti.RepresentationTheory.FinitelyGenerated
+import TauCeti.RepresentationTheory.Smooth.Character
+import TauCeti.Topology.Algebra.PointTopology.Group
 import TauCeti.Algebra.AlgebraicGroup.Parabolic.Solvable
 import TauCeti.Algebra.AlgebraicGroup.Torus.SolvableRadical
 import TauCeti.Algebra.AlgebraicGroup.Unipotent.CompactExhaustion
 import TauCeti.RepresentationTheory.Smooth.Coinvariants.Exact
+public import TauCeti.Topology.Algebra.Group.SmoothCharacter
+public import TauCeti.Algebra.AlgebraicGroup.Parabolic.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.UnipotentRadical
+import TauCeti.RepresentationTheory.Rep.ChangeOfGroup
+public import TauCeti.RepresentationTheory.Smooth.Basic
+public import TauCeti.RepresentationTheory.Character.Twist
+import TauCeti.RepresentationTheory.Coinvariants
+public import TauCeti.Topology.Algebra.PointTopology.Basic
+import Mathlib.Data.Nat.Choose.Multinomial
+import TauCeti.LinearAlgebra.Exact
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
+import Mathlib.Algebra.Order.Ring.Star
 
 /-!
 # Quasi-cuspidal and cuspidal representations

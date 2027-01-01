@@ -5,11 +5,15 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Complex.Conformal.Jordan.CrossRatio
-public import TauCeti.Analysis.Complex.Conformal.Jordan.UpperHalfPlane
-public import TauCeti.Analysis.Complex.UpperHalfPlane.Log
+import TauCeti.Analysis.Complex.Conformal.Jordan.CrossRatio
+import TauCeti.Analysis.Complex.Conformal.Jordan.UpperHalfPlane
+import TauCeti.Analysis.Complex.UpperHalfPlane.Log
 import TauCeti.Analysis.Complex.Conformal.Strip.Automorphism
 import TauCeti.Analysis.Complex.Conformal.Strip.Basic
+public import TauCeti.Topology.JordanCurve.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Calculus.FDeriv.Defs
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Conformal maps of the strip onto a Jordan domain with two marked boundary points

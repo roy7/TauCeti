@@ -9,7 +9,7 @@ public import Mathlib.Analysis.Normed.Operator.Compact.Basic
 public import TauCeti.Analysis.Normed.Lp.PiLp.Basic
 public import TauCeti.Analysis.Normed.Operator.RangeClosure
 public import TauCeti.Analysis.Sobolev.BesselPotential.Inclusion
-public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
+import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Schwartz
 public import TauCeti.Geometry.Manifold.VectorBundle.Section.CutoffFrame
 import TauCeti.Analysis.Distribution.SchwartzSpace.Cutoff
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
@@ -17,6 +17,8 @@ import TauCeti.Analysis.Sobolev.BesselPotential.MatrixMultiplier
 import TauCeti.Analysis.Sobolev.BesselPotential.Rellich.Basic
 import TauCeti.Geometry.Manifold.Sobolev.ChartReading
 import TauCeti.Geometry.Manifold.Sobolev.Completion
+import TauCeti.Geometry.Manifold.VectorBundle.Section.ComplexModule
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Sobolev spaces of sections of a vector bundle as completions of smooth sections

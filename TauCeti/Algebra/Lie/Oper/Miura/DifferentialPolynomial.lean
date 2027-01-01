@@ -6,11 +6,17 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Lie.Killing.Basic
-public import TauCeti.Algebra.Lie.Oper.Miura.Basic
+import TauCeti.Algebra.Lie.Oper.Miura.Basic
 public import TauCeti.LinearAlgebra.RootSystem.CoweightLattice.Basis
 public import TauCeti.RingTheory.DifferentialPolynomial.Screening
 import TauCeti.Algebra.Lie.Oper.Miura.Regular
 import TauCeti.RingTheory.Derivation.FormalFlow
+public import TauCeti.Algebra.Lie.Sl2.DrinfeldSokolov
+import TauCeti.Algebra.Lie.Sl2.Principal
+public import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.Data.EReal.Basic
+import Mathlib.Algebra.Order.Module.Field
+import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 /-!
 # The Miura transformation on differential polynomials

@@ -7,11 +7,12 @@ module
 
 public import TauCeti.Analysis.Sobolev.Conformal.W1p
 public import TauCeti.Geometry.Symplectic.Floer.CovariantLinearization.ConformalJet
-public import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Frame
+import TauCeti.Geometry.Symplectic.Hamiltonian.Localized.Frame
 import Mathlib.Analysis.InnerProductSpace.Convex
 import TauCeti.Analysis.Sobolev.Conformal.UniqueContinuation
 import TauCeti.Geometry.Symplectic.Floer.Perturbation.Manifold
 import TauCeti.MeasureTheory.Function.Lp.Dual.SupSpan
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Hamiltonian variations of Floer maps into a manifold on `W^{1,p}`

@@ -7,7 +7,8 @@ module
 
 public import Mathlib.Algebra.Exact.Basic
 public import Mathlib.Algebra.Module.Projective
-public import TauCeti.LinearAlgebra.Trace.Prod
+import TauCeti.LinearAlgebra.Trace.Prod
+public import Mathlib.LinearAlgebra.Trace
 
 /-!
 # The trace of an endomorphism of a short exact sequence

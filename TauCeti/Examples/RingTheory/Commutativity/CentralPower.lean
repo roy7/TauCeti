@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Matrix.Notation
 public import Mathlib.RingTheory.TwoSidedIdeal.Operations
 public import Mathlib.SetTheory.Cardinal.Finite
 public import TauCeti.LinearAlgebra.Matrix.Triangular
-public import TauCeti.RingTheory.Commutativity.CentralPower
+import TauCeti.RingTheory.Commutativity.CentralPower
 import Mathlib.Data.Matrix.Basis
 import Mathlib.Data.ZMod.Basic
 import TauCeti.Algebra.Algebra.Hom

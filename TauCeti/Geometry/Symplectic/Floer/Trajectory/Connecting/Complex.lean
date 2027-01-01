@@ -5,8 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Homology.DG.Twisted.GeneratorBasis
+import TauCeti.Algebra.Homology.DG.Twisted.GeneratorBasis
 public import TauCeti.Geometry.Symplectic.Floer.Trajectory.Connecting.Differential
+public import TauCeti.Algebra.Homology.DG.Twisted.SpectralInvariant
+public import TauCeti.Algebra.Homology.ModuleCat.GradedMatrix
 
 /-!
 # The mod-two Floer complex and its action filtration

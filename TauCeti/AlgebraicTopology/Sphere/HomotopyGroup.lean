@@ -6,20 +6,23 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Analysis.Normed.Module.Connected
-public import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
+import TauCeti.AlgebraicTopology.Homotopy.Hurewicz.Comparison
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.FirstHomology
 public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.Hurewicz
-public import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ReducedHomology
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
 public import TauCeti.AlgebraicTopology.Singular.Sphere
-public import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
-public import TauCeti.Analysis.Quaternion.Basic
-public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
-public import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
-public import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
+import TauCeti.Analysis.Normed.Module.Ball.Homeomorph
+import TauCeti.Analysis.Quaternion.Basic
+import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
+import TauCeti.Topology.Homotopy.HomotopyGroup.BasepointChange
+import TauCeti.Topology.Homotopy.HomotopyGroup.Homeomorph
 import TauCeti.Topology.Homotopy.HomotopyGroup.Basic
 import TauCeti.Topology.Homotopy.HomotopyGroup.HomotopyEquiv
 import TauCeti.Topology.Homotopy.Punctured.StarConvex
+public import Mathlib.Analysis.Quaternion
+public import Mathlib.CategoryTheory.Limits.Lattice
+public import Mathlib.CategoryTheory.Limits.Sifted
 
 /-!
 # Homotopy groups of spheres up to their dimension

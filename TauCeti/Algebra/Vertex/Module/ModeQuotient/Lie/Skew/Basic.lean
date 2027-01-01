@@ -6,10 +6,11 @@ Authors: Fedor K. Popov, jcguu95
 module
 
 public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Bracket
-public import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Skew.Expansion
+import TauCeti.Algebra.Vertex.Module.ModeQuotient.Lie.Skew.Expansion
 import TauCeti.RingTheory.Binomial.Convolution
 import TauCeti.Algebra.BigOperators.Finset.Range
 import TauCeti.Algebra.Vertex.Truncation
+import Mathlib.Data.Nat.Choose.Multinomial
 
 /-!
 # Skew symmetry of the quotient bracket

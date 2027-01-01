@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.LinearAlgebra.Matrix.SemilinearMap
+import TauCeti.LinearAlgebra.Matrix.SemilinearMap
 public import TauCeti.Analysis.Meromorphic.DifferenceEquation.PureNormalForm.Basic
+public import TauCeti.Algebra.Group.Hom.TwistedNorm.Basic
 
 /-!
 # Iterates of pure rational-slope normal forms

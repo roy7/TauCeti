@@ -6,11 +6,12 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.LinearAlgebra.Matrix.NormTwoShell.Basic
-public import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
-public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Action
+import TauCeti.LinearAlgebra.Matrix.ToQuadraticForm
+import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Action
 public import Mathlib.Algebra.Group.Action.End
 import Mathlib.Data.Fintype.Perm
 import TauCeti.LinearAlgebra.Span.GroupAction
+public import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 
 /-!
 # The orthogonal action on an integral norm-two shell

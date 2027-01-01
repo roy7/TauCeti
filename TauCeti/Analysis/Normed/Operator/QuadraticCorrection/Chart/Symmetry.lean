@@ -7,6 +7,7 @@ module
 
 public import Mathlib.GroupTheory.GroupAction.Defs
 public import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Chart.Basic
+import TauCeti.Analysis.Normed.Operator.QuadraticCorrection.Basic
 
 /-!
 # Charts of a Lyapunov–Schmidt reduction: symmetry laws

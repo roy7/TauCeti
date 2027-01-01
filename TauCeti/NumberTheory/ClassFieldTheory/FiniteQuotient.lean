@@ -6,12 +6,13 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RepresentationTheory.FDRep
-public import TauCeti.GroupTheory.SpecificGroups.Cyclic.Action.Kernel
+import TauCeti.GroupTheory.SpecificGroups.Cyclic.Action.Kernel
 public import TauCeti.NumberTheory.ClassFieldTheory.MuNRep
 public import TauCeti.RepresentationTheory.Continuous.TopRep.Discrete
-public import TauCeti.Topology.Algebra.GroupAction.Discrete
+import TauCeti.Topology.Algebra.GroupAction.Discrete
 
 import TauCeti.RepresentationTheory.Continuous.Restriction
+import Mathlib.Algebra.Field.ZMod
 
 /-!
 # Finite-quotient Galois coefficient representations

@@ -7,11 +7,16 @@ module
 
 public import Mathlib.GroupTheory.Nilpotent
 public import Mathlib.RepresentationTheory.Homological.GroupCohomology.LowDegree
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.InflationRestriction
-public import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sylow
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.DimensionShift
-public import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.InflationRestriction
+import TauCeti.RepresentationTheory.Homological.GroupCohomology.Sylow
+import TauCeti.RepresentationTheory.Homological.TateCohomology.DimensionShift
+import TauCeti.RepresentationTheory.Homological.TateCohomology.Periodic
 import TauCeti.RepresentationTheory.Homological.TateCohomology.LowDegree
+public import Mathlib.RepresentationTheory.Homological.TateCohomology.Basic
+public import Mathlib.RepresentationTheory.Coinduced
+import Mathlib.Algebra.Order.Algebra
+import Mathlib.Algebra.Torsor.Defs
+import Mathlib.Tactic.Continuity.Init
 
 /-!
 # Tate's cohomological triviality criterion

@@ -7,9 +7,12 @@ module
 
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.CoefficientGrading
 public import TauCeti.RepresentationTheory.KLR.Cyclotomic.Content.HomogeneousFibre.Basic
-public import TauCeti.RepresentationTheory.KLR.Cyclotomic.HomogeneousFibre.Grading
+import TauCeti.RepresentationTheory.KLR.Cyclotomic.HomogeneousFibre.Grading
 import TauCeti.Algebra.Module.GradedModule.ChangeScalars
 import TauCeti.LinearAlgebra.Graded.Splitting
+import TauCeti.RepresentationTheory.KLR.Parameters.Universal.Grading
+public import TauCeti.RepresentationTheory.KLR.UniversalCoefficients.Grading
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 /-!
 # Graded homogeneous reduction of cyclotomic content blocks

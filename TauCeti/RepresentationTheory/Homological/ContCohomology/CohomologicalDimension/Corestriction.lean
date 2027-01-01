@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.CohomologicalDimension.Basic
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
+import TauCeti.RepresentationTheory.Homological.ContCohomology.ContinuousCohomologyIso
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.Conjugation
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.TraceExact
-public import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Corestriction.TraceExact
+import TauCeti.RepresentationTheory.Homological.ContCohomology.Torsion
 import TauCeti.Algebra.Group.Primary.Basic
+import TauCeti.Topology.Algebra.GroupAction.QuotientAddGroup
+import TauCeti.GroupTheory.Torsion.Basic
+import Mathlib.Data.EReal.Inv
 
 /-!
 # Corestriction in the top degree of strict cohomological dimension

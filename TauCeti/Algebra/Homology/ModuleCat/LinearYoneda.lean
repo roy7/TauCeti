@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Algebra.Module.Projective
 public import Mathlib.RingTheory.Finiteness.Defs
-public import TauCeti.Algebra.Homology.LinearYoneda
+import TauCeti.Algebra.Homology.LinearYoneda
 public import TauCeti.Algebra.Module.Generator
 import TauCeti.Algebra.Category.ModuleCat.AdditiveClosure
 import TauCeti.CategoryTheory.ObjectProperty.FiniteProducts
+public import Mathlib.Algebra.Homology.LinearYonedaObj
+import TauCeti.CategoryTheory.ObjectProperty.Retract
 
 /-!
 # Cochains of `Hom(X, Y)` for complexes of modules

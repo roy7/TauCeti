@@ -5,10 +5,10 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Fourier.BooleanCube.DegreeOne
+import TauCeti.Analysis.Fourier.BooleanCube.DegreeOne
 public import TauCeti.Analysis.Fourier.BooleanCube.Influence
 public import TauCeti.Analysis.Fourier.BooleanCube.Noise.Basic
-public import TauCeti.Algebra.BigOperators.Finset.Powerset
+import TauCeti.Algebra.BigOperators.Finset.Powerset
 public import Mathlib.Algebra.Polynomial.Eval.Defs
 public import Mathlib.Analysis.Calculus.Deriv.Add
 public import Mathlib.Analysis.Calculus.Deriv.Mul

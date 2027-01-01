@@ -7,6 +7,9 @@ module
 
 public import TauCeti.Algebra.TypeAHeckeAlgebra.Seminormal
 public import TauCeti.Combinatorics.Young.StandardTableau.Corner.Fun
+import TauCeti.LinearAlgebra.ExtendByZero
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Data.Nat.Totient
 
 /-!
 # Branching of the seminormal representations

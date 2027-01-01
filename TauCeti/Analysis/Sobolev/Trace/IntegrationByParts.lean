@@ -6,11 +6,14 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Sobolev.Trace.Extension
-public import TauCeti.Analysis.Sobolev.W1p.IntegrationByParts
+import TauCeti.Analysis.Sobolev.W1p.IntegrationByParts
 import TauCeti.MeasureTheory.Integral.DivergenceTheorem.ProdHalfSpace
 import TauCeti.Analysis.Normed.Lp.ProdLp
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import TauCeti.MeasureTheory.Function.Holder
+import TauCeti.Analysis.Calculus.FDeriv.Integrable.Basic
+import TauCeti.Analysis.Sobolev.W1p.Density
+import Mathlib.MeasureTheory.Covering.Besicovitch
 
 /-!
 # Integration by parts on a half-space, and functions of zero trace

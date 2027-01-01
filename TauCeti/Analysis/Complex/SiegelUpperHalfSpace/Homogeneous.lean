@@ -10,6 +10,7 @@ public import TauCeti.LinearAlgebra.Matrix.Realify
 import Mathlib.GroupTheory.GroupAction.Transitive
 import TauCeti.Analysis.Matrix.Sqrt
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Symplectic.Unitary
+import TauCeti.LinearAlgebra.Matrix.OfReal
 
 /-!
 # The Siegel upper half space as a homogeneous space of `Sp_{2g}(ℝ)`

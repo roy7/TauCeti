@@ -8,6 +8,7 @@ module
 public import TauCeti.Probability.StochasticHeatEquation.MildSolution.Basic
 import TauCeti.MeasureTheory.Integral.Bochner.WithDensity
 import TauCeti.MeasureTheory.Measure.Tilted
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # Hopf–Cole solutions of the KPZ equation

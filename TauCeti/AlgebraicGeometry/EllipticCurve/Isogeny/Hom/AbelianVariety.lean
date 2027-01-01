@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Degree
-public import TauCeti.AlgebraicGeometry.AbelianVariety.MorphismGroup
+import TauCeti.AlgebraicGeometry.AbelianVariety.MorphismGroup
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.AbelianVariety
@@ -15,6 +15,9 @@ import TauCeti.AlgebraicGeometry.AbelianVariety.Hom.Rigidity
 import TauCeti.AlgebraicGeometry.AbelianVariety.Isogeny.Dimension
 import TauCeti.AlgebraicGeometry.AbelianVariety.Simple
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.ProjModel.Degree
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # Homomorphisms of elliptic curves as homomorphisms of abelian varieties

@@ -7,6 +7,7 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Sphere
 public import TauCeti.Geometry.Manifold.Instances.EuclideanProd
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # Euclidean charts on the two-dimensional torus

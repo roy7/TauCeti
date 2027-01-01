@@ -10,7 +10,8 @@ public import Mathlib.RingTheory.DedekindDomain.AdicValuation.Completion
 
 import TauCeti.RingTheory.DedekindDomain.AdicValuation.IdealCompletion
 import TauCeti.RingTheory.Huber.CompleteRankOneBase.FractionRing
-import TauCeti.Topology.Algebra.UniformRing
+public import TauCeti.Topology.Algebra.UniformRing
+public import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-!
 # The valued fraction field of a complete discrete valuation ring

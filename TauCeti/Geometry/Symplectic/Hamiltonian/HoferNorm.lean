@@ -10,7 +10,7 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import Mathlib.MeasureTheory.Function.LocallyIntegrable
 public import Mathlib.MeasureTheory.Measure.OpenPos
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-public import TauCeti.Topology.Semicontinuity.CompactInfimum
+import TauCeti.Topology.Semicontinuity.CompactInfimum
 public import Mathlib.Basic.Real.Pointwise
 
 /-!

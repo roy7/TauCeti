@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Combinatorics.SimpleGraph.Diam
-public import TauCeti.Combinatorics.SimpleGraph.Metric
+import TauCeti.Combinatorics.SimpleGraph.Diam
+import TauCeti.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Combinatorics.SimpleGraph.Diam
 
 /-!
 # Separated balls along a diameter path

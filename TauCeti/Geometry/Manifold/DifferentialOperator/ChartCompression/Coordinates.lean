@@ -5,12 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
+import TauCeti.Geometry.Manifold.Algebra.VanishingIdeal.Pow
 public import TauCeti.Geometry.Manifold.DifferentialOperator.ChartCompression.Basic
-public import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
+import TauCeti.Geometry.Manifold.DifferentialOperator.Coordinates
 import TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Preferred
 import TauCeti.Geometry.Manifold.VectorBundle.Cotangent.Basic
+public import TauCeti.Algebra.BigOperators.Fin
 
 /-!
 # Differential operators on a manifold in local coordinates

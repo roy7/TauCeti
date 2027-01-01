@@ -8,13 +8,14 @@ module
 public import Mathlib.CategoryTheory.Subfunctor.Basic
 public import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
 public import Mathlib.RingTheory.TensorProduct.Free
-public import TauCeti.LinearAlgebra.Basis.Basic
+import TauCeti.LinearAlgebra.Basis.Basic
 public import TauCeti.LinearAlgebra.Finsupp.LinearCombination
-public import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
+import TauCeti.LinearAlgebra.SymmetricAlgebra.FiniteType
 public import TauCeti.RingTheory.Grassmannian.Basic
 public import TauCeti.RingTheory.Spectrum.Prime.FreeLocus
 
 import Mathlib.RingTheory.Flat.LocallyFree
+public import Mathlib.RingTheory.FinitePresentation
 
 /-!
 # Standard affine charts of the Grassmannian

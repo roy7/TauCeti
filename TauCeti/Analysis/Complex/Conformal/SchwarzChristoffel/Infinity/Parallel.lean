@@ -6,7 +6,10 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Logarithmic
-public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.EdgeIntersection
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.EdgeIntersection
+import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Infinity.Ray
+public import TauCeti.Analysis.Complex.Conformal.SchwarzChristoffel.Polygon.Basic
+import TauCeti.Algebra.Order.BigOperators.Sum.Filter
 
 /-!
 # Separation of logarithmic Schwarz--Christoffel ends

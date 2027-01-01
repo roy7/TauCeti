@@ -9,8 +9,11 @@ public import Mathlib.Geometry.Manifold.VectorBundle.Hom
 public import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 public import Mathlib.Geometry.Manifold.VectorBundle.Tangent
 public import TauCeti.Analysis.InnerProductSpace.HilbertSchmidt.Inner
-public import TauCeti.Geometry.Manifold.Riemannian.Section
+import TauCeti.Geometry.Manifold.Riemannian.Section
 import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartGram
+import TauCeti.Geometry.Manifold.Riemannian.Basic
+import TauCeti.Topology.VectorBundle.Riemannian.Basic
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
 
 /-!
 # The Hilbert–Schmidt metric on vector-valued one-forms

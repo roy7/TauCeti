@@ -5,7 +5,12 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.RingTheory.KrullDimension.FiniteType
+import TauCeti.RingTheory.KrullDimension.FiniteType
+import Mathlib.CategoryTheory.Category.Init
+public import Mathlib.RingTheory.KrullDimension.Basic
+public import Mathlib.RingTheory.Algebraic.Defs
+public import Mathlib.RingTheory.IntegralClosure.Algebra.Defs
+public import Mathlib.RingTheory.FiniteType
 
 /-!
 # Noether normalization in dimension one

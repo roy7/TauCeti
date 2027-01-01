@@ -12,6 +12,8 @@ import TauCeti.Data.Fin.SuccAbove
 import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.UnimodularFrame.StableRange
 import TauCeti.LinearAlgebra.Matrix.OneSubVecMulVec
 import TauCeti.LinearAlgebra.Unimodular.List.Acyclic
+import TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.Stability.Surjective
+import TauCeti.LinearAlgebra.Unimodular
 
 /-!
 # The frame complexes of the groups fixing columns and rows

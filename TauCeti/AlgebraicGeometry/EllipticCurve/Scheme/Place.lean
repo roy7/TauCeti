@@ -5,19 +5,27 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicGeometry.Curves.Category
+import TauCeti.AlgebraicGeometry.Curves.Category
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
-public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.FunctionField
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.Smooth.Basic
 public import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.TautologicalPoint
-public import TauCeti.AlgebraicGeometry.Scheme.FunctionField
-public import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
-public import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
-public import TauCeti.FieldTheory.FunctionField.Place.Equiv
+import TauCeti.AlgebraicGeometry.Scheme.FunctionField
+import TauCeti.AlgebraicGeometry.Scheme.Place.Proper
+import TauCeti.AlgebraicGeometry.WeilDivisor.Scheme.Place
+import TauCeti.FieldTheory.FunctionField.Place.Equiv
 public import TauCeti.FieldTheory.FunctionField.Place.Residue
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.XYIdealMaximal
 import TauCeti.AlgebraicGeometry.EllipticCurve.Scheme.ZeroSection
 import TauCeti.AlgebraicGeometry.RationalPoint.Basic
+public import TauCeti.AlgebraicGeometry.Scheme.Place.Basic
+public import Mathlib.AlgebraicGeometry.OrderOfVanishing.Basic
+import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+public import TauCeti.RingTheory.RegularLocalRing.ProjectiveDimension
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
+public import TauCeti.RingTheory.LocalRing.Basic
 
 /-!
 # Points of the projective model and places of the function field

@@ -6,11 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Algebra.Algebra.Equiv
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
-public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Decomposition
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Inertia.Above.Basic
+import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Frobenius.Basic
 public import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.ValuationSubring
-public import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
+import TauCeti.NumberTheory.NumberField.FinitePlace.Transport
 public import TauCeti.RepresentationTheory.Homological.ContCohomology.H1.RelationValue
 public import TauCeti.RingTheory.Valuation.Ramification.TameGenerator.Basic
 
@@ -22,6 +22,8 @@ import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Embeddin
 import TauCeti.NumberTheory.NumberField.AbsoluteGaloisGroup.Place.Padic.Tame.Basic
 import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 import TauCeti.RingTheory.Valuation.ValuationSubring
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.FieldTheory.IsSepClosed
 
 /-!
 # Continuous `H¹` detection at tamely ramified places

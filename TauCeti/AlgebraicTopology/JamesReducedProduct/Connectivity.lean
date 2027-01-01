@@ -5,16 +5,18 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
+import TauCeti.AlgebraicTopology.Homotopy.Relative.Skeleton
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.CWComplex
 public import TauCeti.AlgebraicTopology.JamesReducedProduct.JamesMap
-public import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
-public import TauCeti.Topology.CWComplex.Classical.Subcomplex
+import TauCeti.Topology.CWComplex.Classical.Sphere.Subtype
+import TauCeti.Topology.CWComplex.Classical.Subcomplex
 import TauCeti.AlgebraicTopology.Homotopy.LoopSpace.ConnectedMap
 import TauCeti.AlgebraicTopology.JamesReducedProduct.JamesTheorem
 import TauCeti.Topology.CWComplex.Classical.Normal
 import TauCeti.Topology.CWComplex.Classical.PathComponent
 import TauCeti.Topology.CWComplex.Classical.Zero
+public import TauCeti.Topology.CWComplex.Classical.Sphere.Basic
+public import TauCeti.Topology.Homotopy.HomotopyGroup.ConnectedMap.Basic
 
 /-!
 # Connectivity of the stages of the James reduced product

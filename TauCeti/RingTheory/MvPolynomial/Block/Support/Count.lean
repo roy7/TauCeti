@@ -11,6 +11,8 @@ public import TauCeti.RingTheory.MvPolynomial.MultiHomogeneous.Basic
 import TauCeti.Algebra.Order.Antidiag.Moments
 import TauCeti.Combinatorics.Enumerative.AntidiagLargeDeviation
 import TauCeti.Probability.Distributions.Uniform.Finite.Hoeffding
+import Mathlib.Probability.Moments.Variance
+import TauCeti.Data.Finsupp.Weight
 
 /-!
 # Weighted support counts for multihomogeneous polynomials

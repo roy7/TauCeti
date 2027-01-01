@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.Polynomial.AtInfinity
+import TauCeti.Analysis.Polynomial.AtInfinity
 public import TauCeti.Analysis.Sobolev.W1p.Basic
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.FDeriv.Basic
@@ -22,6 +22,8 @@ import TauCeti.Analysis.SpecialFunctions.Exp.Modular
 import TauCeti.Analysis.Real.Sqrt
 import TauCeti.Analysis.Sobolev.Poincare.Planar
 import TauCeti.MeasureTheory.Integral.Bochner.CauchySchwarz
+public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
+public import Mathlib.Algebra.Polynomial.Derivative
 
 /-!
 # Taubes's functional for the prescribed-zero vortex problem and its coercivity

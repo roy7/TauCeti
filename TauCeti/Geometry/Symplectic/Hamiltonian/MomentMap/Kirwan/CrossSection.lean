@@ -10,6 +10,13 @@ public import TauCeti.RepresentationTheory.ReflectingHyperplane.FundamentalDomai
 import TauCeti.Algebra.Group.Action.Pointwise.Set
 import TauCeti.Geometry.Lie.Adjoint.InvariantForm
 import TauCeti.Geometry.Lie.Subgroup.Torus.OrbitType
+import Mathlib.Analysis.SpecialFunctions.Bernstein
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import TauCeti.LinearAlgebra.FiniteDimensional.ScalarTower
+import TauCeti.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Combinatorics.Matroid.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-!
 # The principal cross-section of an equivariant moment map

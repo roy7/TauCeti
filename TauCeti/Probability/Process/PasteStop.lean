@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Probability.Process.LocalProperty
+import TauCeti.Probability.Process.LocalProperty
+public import TauCeti.Probability.Process.StopIndicator
 
 /-!
 # Pasting processes along a sequence of random times

@@ -7,13 +7,14 @@ module
 
 public import Mathlib.Geometry.Manifold.Instances.Real
 public import Mathlib.Topology.Order.UpperLowerSetTopology
-public import TauCeti.Topology.OpenPartialHomeomorph.Constructions
+import TauCeti.Topology.OpenPartialHomeomorph.Constructions
 import TauCeti.Data.Set.Restrict
 import TauCeti.Geometry.Manifold.Boundary.Charts
 import TauCeti.Geometry.Manifold.Boundary.Corner.Basic
 import TauCeti.Geometry.Manifold.Instances.Icc.Boundary
 import TauCeti.Order.Interval.Set.Prod
 import TauCeti.Topology.Homeomorph.SetCongr
+import Mathlib.CategoryTheory.Category.Init
 
 /-!
 # Cell-like stratifications

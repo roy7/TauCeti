@@ -11,6 +11,8 @@ import TauCeti.Analysis.InnerProductSpace.Spectral.BlockSum
 import TauCeti.LinearAlgebra.Eigenspace.TensorProduct.Involution
 import TauCeti.LinearAlgebra.LinearPMap.Basic
 import TauCeti.Topology.Algebra.Module.ContinuousLinearMap.Basic
+import Mathlib.Topology.GDelta.MetrizableSpace
+import Mathlib.Tactic.Measurability.Init
 
 /-!
 # The even and odd parts of the kernel of the graded tensor sum

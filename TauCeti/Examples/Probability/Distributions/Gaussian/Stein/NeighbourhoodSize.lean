@@ -6,7 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.Probability.Distributions.Bernoulli
-public import TauCeti.Probability.Distributions.Gaussian.Stein.DependencyGraph
+import TauCeti.Probability.Distributions.Gaussian.Stein.DependencyGraph
 public import TauCeti.Probability.Distributions.Rademacher.Basic
 import Mathlib.Analysis.Real.Pi.Bounds
 import TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp
@@ -16,6 +16,7 @@ import TauCeti.Probability.Distributions.Bernoulli.Basic
 import TauCeti.Probability.Distributions.Rademacher.FourthMoment
 import TauCeti.Probability.Distributions.Rademacher.SecondMoment
 import TauCeti.Probability.Moments.Covariance.Sum
+public import TauCeti.Probability.Independence.DependencyGraph
 
 /-!
 # Checks for the bound in terms of the largest neighbourhood

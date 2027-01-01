@@ -6,7 +6,11 @@ Authors: The Tau Ceti contributors
 module
 
 public import TauCeti.Analysis.SpecialFunctions.Elliptic.CMLattice.Basic
-public import TauCeti.NumberTheory.BinaryQuadraticForm.PicAction
+import TauCeti.NumberTheory.BinaryQuadraticForm.PicAction
+public import TauCeti.NumberTheory.QuadraticOrder.ComplexFractionalIdeal
+public import TauCeti.NumberTheory.BinaryQuadraticForm.ComplexMultiplication
+import Mathlib.Analysis.Normed.Algebra.GelfandRadius
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 /-!
 # CM lattices and ideal classes

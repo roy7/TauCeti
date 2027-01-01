@@ -5,9 +5,13 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
-public import TauCeti.Analysis.InnerProductSpace.L2.TensorProduct
-public import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
+import TauCeti.Analysis.InnerProductSpace.HilbertBasis.Map
+import TauCeti.Analysis.InnerProductSpace.L2.TensorProduct
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.HilbertBasis
+import TauCeti.Analysis.InnerProductSpace.TensorProduct.Basic
+public import Mathlib.Analysis.InnerProductSpace.TensorProduct
+public import Mathlib.Analysis.InnerProductSpace.l2Space
+public import Mathlib.MeasureTheory.Function.L2Space
 
 /-!
 # Vector-valued `L²` of a product measure is the completed Hilbert tensor product

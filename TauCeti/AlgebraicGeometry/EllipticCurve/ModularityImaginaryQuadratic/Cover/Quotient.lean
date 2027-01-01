@@ -8,6 +8,9 @@ module
 public import TauCeti.AlgebraicGeometry.EllipticCurve.ModularityImaginaryQuadratic.Cover.Symmetry
 public import TauCeti.FieldTheory.Kummer.Quotient
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import Mathlib.Geometry.Convex.ConvexSpace.Defs
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Algebra.Order.Algebra
 
 /-!
 # The quotient maps between elliptic cyclic covers

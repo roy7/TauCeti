@@ -5,7 +5,8 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.MonoidAlgebra.TropicalMutation
+import TauCeti.Algebra.MonoidAlgebra.TropicalMutation
+import Mathlib.Tactic.ContinuousFunctionalCalculus
 
 /-!
 # The tropical mutation of the plane

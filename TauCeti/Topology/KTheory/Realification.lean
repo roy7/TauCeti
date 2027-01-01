@@ -5,8 +5,11 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Topology.KTheory.CoordinateFunctor
-public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Realification
+import TauCeti.Topology.KTheory.CoordinateFunctor
+import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.Realification
+public import TauCeti.Topology.VectorBundle.FiniteRank.Atlas.CoordinateFunctor
+public import TauCeti.Topology.VectorBundle.FiniteRank.Realification
+public import TauCeti.Topology.KTheory.Pullback
 
 /-!
 # Realification on topological `K⁰`

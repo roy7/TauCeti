@@ -16,6 +16,8 @@ import TauCeti.Analysis.InnerProductSpace.Laplacian.StrongMaximumPrinciple
 import TauCeti.Analysis.PDE.PoissonIntegral.Ball
 import TauCeti.MeasureTheory.Group.Integral
 import TauCeti.MeasureTheory.Integral.SubMeanValue.Basic
+import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+import Mathlib.Data.Nat.Factorial.DoubleFactorial
 
 /-!
 # Continuous subharmonic functions
